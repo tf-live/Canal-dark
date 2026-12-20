@@ -1,0 +1,242 @@
+{
+  "titulo": "O polvo",
+  "cenas": [
+    {
+      "fala": "O polvo tem três corações. E você aí, com um só, reclamando que tá cansado.",
+      "fala_voz": "[sarcastic] O polvo tem três corações. E você aí, com um só, reclamando que tá cansado.",
+      "emoji": "Octopus",
+      "destaque": "3 CORAÇÕES",
+      "cor": "#ff4d6d",
+      "fundo": [
+        "#14062b",
+        "#3b0a45"
+      ],
+      "extras": [
+        {
+          "emoji": "Anatomical heart",
+          "palavra": "três",
+          "x": 400,
+          "y": 530,
+          "tam": 112,
+          "atraso": 0.0
+        },
+        {
+          "emoji": "Anatomical heart",
+          "palavra": "três",
+          "x": 540,
+          "y": 530,
+          "tam": 112,
+          "atraso": 0.18
+        },
+        {
+          "emoji": "Anatomical heart",
+          "palavra": "três",
+          "x": 680,
+          "y": 530,
+          "tam": 112,
+          "atraso": 0.36
+        },
+        {
+          "emoji": "Face exhaling",
+          "palavra": "cansado",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        }
+      ]
+    },
+    {
+      "fala": "E o melhor: quando ele nada, o coração principal simplesmente... para. Por isso o polvo prefere andar. Nadar cansa. Ele te entende.",
+      "fala_voz": "[excited] E o melhor: quando ele nada, o coração principal simplesmente... para. [laughs] Por isso o polvo prefere andar. Nadar cansa. Ele te entende.",
+      "emoji": "Anatomical heart",
+      "efeito": {
+        "tipo": "pulsa_ate",
+        "palavra": "para"
+      },
+      "destaque": "O CORAÇÃO PARA",
+      "destaque_palavra": "para",
+      "cor": "#ff7a45",
+      "fundo": [
+        "#061a33",
+        "#0e3d63"
+      ],
+      "extras": [
+        {
+          "emoji": "Water wave",
+          "palavra": "nada",
+          "x": 190,
+          "y": 1010,
+          "tam": 180
+        },
+        {
+          "emoji": "Sweat droplets",
+          "palavra": "cansa",
+          "x": 900,
+          "y": 560,
+          "tam": 170
+        },
+        {
+          "emoji": "Smirking face",
+          "palavra": "entende",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        }
+      ]
+    },
+    {
+      "fala": "Ah, e o sangue dele é azul. Azul! O bicho é literalmente da realeza... e mora num buraco de pedra. Pose de rico, vida de aluguel.",
+      "fala_voz": "Ah, e o sangue dele é azul. Azul! O bicho é literalmente da realeza... [sarcastic] e mora num buraco de pedra. Pose de rico, vida de aluguel.",
+      "emoji": "Droplet",
+      "destaque": "SANGUE AZUL",
+      "destaque_palavra": "azul",
+      "cor": "#3ea6ff",
+      "fundo": [
+        "#050f2e",
+        "#0c2c66"
+      ],
+      "extras": [
+        {
+          "emoji": "Crown",
+          "palavra": "realeza",
+          "x": 540,
+          "y": 520,
+          "tam": 210
+        },
+        {
+          "emoji": "Rock",
+          "palavra": "pedra",
+          "x": 190,
+          "y": 1010,
+          "tam": 180
+        },
+        {
+          "emoji": "House",
+          "palavra": "aluguel",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        }
+      ]
+    },
+    {
+      "fala": "Agora o mais bizarro: dois terços dos neurônios dele ficam nos braços. Cada braço praticamente pensa sozinho. É tipo ter oito estagiários... só que eles trabalham.",
+      "fala_voz": "[curious] Agora o mais bizarro: dois terços dos neurônios dele ficam nos braços. Cada braço praticamente pensa sozinho. É tipo ter oito estagiários... [laughs] só que eles trabalham.",
+      "emoji": "Brain",
+      "destaque": "OS BRAÇOS PENSAM",
+      "destaque_palavra": "braços",
+      "cor": "#b36bff",
+      "fundo": [
+        "#160630",
+        "#3a1366"
+      ],
+      "extras": [
+        {
+          "emoji": "Exploding head",
+          "palavra": "bizarro",
+          "x": 900,
+          "y": 560,
+          "tam": 170
+        },
+        {
+          "emoji": "Octopus",
+          "palavra": "braço",
+          "x": 180,
+          "y": 560,
+          "tam": 170
+        },
+        {
+          "emoji": "Briefcase",
+          "palavra": "estagiários",
+          "x": 190,
+          "y": 1010,
+          "tam": 170
+        },
+        {
+          "emoji": "Grinning squinting face",
+          "palavra": "trabalham",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        }
+      ]
+    },
+    {
+      "fala": "E pra fechar: ele provavelmente nem enxerga cores. Mesmo assim, é o mestre da camuflagem. Daltônico... e se veste melhor que você.",
+      "fala_voz": "E pra fechar: ele provavelmente nem enxerga cores. Mesmo assim, é o mestre da camuflagem. Daltônico... e se veste melhor que você.",
+      "emoji": "Octopus",
+      "efeito": {
+        "tipo": "camuflagem",
+        "palavra": "camuflagem"
+      },
+      "destaque": "DALTÔNICO?!",
+      "destaque_palavra": "daltônico",
+      "cor": "#2ee59d",
+      "fundo": [
+        "#04261f",
+        "#0a4a3c"
+      ],
+      "extras": [
+        {
+          "emoji": "Eyes",
+          "palavra": "enxerga",
+          "x": 180,
+          "y": 560,
+          "tam": 170
+        },
+        {
+          "emoji": "Rainbow",
+          "palavra": "cores",
+          "x": 900,
+          "y": 560,
+          "tam": 180
+        },
+        {
+          "emoji": "T-shirt",
+          "palavra": "veste",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        },
+        {
+          "emoji": "Sunglasses",
+          "palavra": "melhor",
+          "x": 190,
+          "y": 1010,
+          "tam": 170
+        }
+      ]
+    },
+    {
+      "fala": "Segue o canal, que amanhã tem bicho ainda mais esquisito.",
+      "fala_voz": "[cheerful] Segue o canal, que amanhã tem bicho ainda mais esquisito.",
+      "emoji": "Bell",
+      "efeito": {
+        "tipo": "sino"
+      },
+      "destaque": "SEGUE AÍ!",
+      "cor": "#ffc53d",
+      "fundo": [
+        "#2a1604",
+        "#5a360b"
+      ],
+      "extras": [
+        {
+          "emoji": "Squid",
+          "palavra": "bicho",
+          "x": 190,
+          "y": 1010,
+          "tam": 180
+        },
+        {
+          "emoji": "Crab",
+          "palavra": "esquisito",
+          "x": 850,
+          "y": 1010,
+          "tam": 180
+        }
+      ]
+    }
+  ],
+  "titulo_youtube": "O polvo tem 3 corações (e um deles PARA quando ele nada)"
+}

@@ -1,0 +1,65 @@
+"""Chamadas a API do ElevenLabs usando so a biblioteca padrao do Python.
+A chave vem do Secret ELEVENLABS_API_KEY do GitHub (nunca fica no codigo)."""
+import base64
+import json
+import os
+import urllib.error
+import urllib.parse
+import urllib.request
+
+API = "https://api.elevenlabs.io"
+
+
+class FaltaChave(Exception):
+    pass
+
+
+class ErroAPI(Exception):
+    def __init__(self, status, corpo):
+        super().__init__(f"HTTP {status}: {corpo[:600]}")
+        self.status = status
+        self.corpo = corpo
+
+
+def _chave():
+    k = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not k:
+        raise FaltaChave("Falta o Secret ELEVENLABS_API_KEY no repositorio (Settings > Secrets and variables > Actions).")
+    return k
+
+
+def req(metodo, caminho, corpo=None, params=None, timeout=240):
+    url = API + caminho
+    if params:
+        url += "?" + urllib.parse.urlencode(params, doseq=True)
+    dados = json.dumps(corpo).encode("utf-8") if corpo is not None else None
+    r = urllib.request.Request(url, data=dados, method=metodo, headers={
+        "xi-api-key": _chave(), "Content-Type": "application/json", "Accept": "*/*"})
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            bruto = resp.read()
+            if "audio" in resp.headers.get("Content-Type", ""):
+                return bruto
+            return json.loads(bruto or b"{}")
+    except urllib.error.HTTPError as e:
+        raise ErroAPI(e.code, e.read().decode("utf-8", "replace"))
+
+
+def tts(texto, voz_id, cfg):
+    """Gera a fala. Tenta com marcacao de tempo por caractere; se o modelo nao aceitar, gera sem."""
+    corpo = {
+        "text": texto,
+        "model_id": cfg.get("modelo", "eleven_v4"),
+        "voice_settings": {"stability": cfg.get("estabilidade", 0.5),
+                           "similarity_boost": cfg.get("similaridade", 0.8)},
+    }
+    params = {"output_format": "mp3_44100_128"}
+    try:
+        r = req("POST", f"/v1/text-to-speech/{voz_id}/with-timestamps", corpo, params)
+        audio = base64.b64decode(r["audio_base64"])
+        return audio, {"alignment": r.get("alignment"), "normalized_alignment": r.get("normalized_alignment")}, "com-tempos"
+    except ErroAPI as e:
+        if e.status in (401, 402, 403, 429):
+            raise
+        audio = req("POST", f"/v1/text-to-speech/{voz_id}", corpo, params)
+        return audio, None, f"sem-tempos (with-timestamps deu HTTP {e.status})"
