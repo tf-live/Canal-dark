@@ -1,0 +1,30 @@
+[
+ {
+  "nome": "Will - Deep, Smooth and Affectionate",
+  "voz_id": "CstacWqMhJQlnfLPxRG4",
+  "origem": "biblioteca",
+  "detalhe": "male middle_aged brazilian calm narrative_story",
+  "arquivo": "amostras/1.mp3"
+ },
+ {
+  "nome": "Diego - Confident Announcer",
+  "voz_id": "rpNe0HOx7heUulPiOEaG",
+  "origem": "biblioteca",
+  "detalhe": "male middle_aged brazilian confident advertisement",
+  "arquivo": "amostras/2.mp3"
+ },
+ {
+  "nome": "Paulo - Expressive and Confident",
+  "voz_id": "Qrdut83w0Cr152Yb4Xn3",
+  "origem": "biblioteca",
+  "detalhe": "male middle_aged brazilian formal informative_educational",
+  "arquivo": "amostras/3.mp3"
+ },
+ {
+  "nome": "Keren - Sweet, Vibrant and Rhythmic",
+  "voz_id": "33B4UnXyTNbgLmdEDh5P",
+  "origem": "biblioteca",
+  "detalhe": "female young brazilian excited narrative_story",
+  "arquivo": "amostras/4.mp3"
+ }
+]
