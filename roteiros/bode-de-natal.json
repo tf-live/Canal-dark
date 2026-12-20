@@ -1,0 +1,1439 @@
+{
+ "titulo": "O bode de Natal",
+ "formato": "horizontal",
+ "cenas": [
+  {
+   "fala": "Imagina uma cidade que, todo Natal, constrói um bode de palha de 13 metros de altura... sabendo que tem uma chance enorme de alguém tacar fogo nele.",
+   "fala_voz": "[sarcastic] Imagina uma cidade que, todo Natal, constrói um bode de palha de 13 metros de altura... sabendo que tem uma chance enorme de alguém tacar fogo nele.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "13 METROS",
+    "palavra": "13",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Fire",
+     "palavra": "fogo",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "gancho"
+  },
+  {
+   "fala": "Isso não é imaginação. É Gävle, na Suécia. E acontece há 60 anos.",
+   "fala_voz": "Isso não é imaginação. É Iévle, na Suécia. E acontece há 60 anos.",
+   "fotos": [
+    {
+     "f": "MAPA"
+    },
+    {
+     "f": "GAVLE",
+     "p": "acontece"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "GÄVLE, SUÉCIA",
+    "palavra": "Gävle,",
+    "cor": "#3ea6ff"
+   },
+   "extras": [],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Das 60 edições até o ano passado, 30 terminaram em chamas.",
+   "fala_voz": "Das 60 edições até o ano passado, 30 terminaram em chamas.",
+   "fotos": [
+    {
+     "f": "BODE_QUEIMADO"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "30 QUEIMADOS",
+    "palavra": "30",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Fire",
+     "palavra": "chamas",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E as formas de destruir esse bode são tão absurdas que parecem roteiro de filme: teve Papai Noel com flecha de fogo, plano de sequestro de helicóptero... e até ataque de passarinho.",
+   "fala_voz": "[excited] E as formas de destruir esse bode são tão absurdas que parecem roteiro de filme: teve Papai Noel com flecha de fogo, plano de sequestro de helicóptero... e até ataque de passarinho.",
+   "fotos": [
+    {
+     "f": "BODE_DIA"
+    },
+    {
+     "f": "GENGIBRE",
+     "p": "Papai"
+    },
+    {
+     "f": "HELICOPTERO",
+     "p": "helicóptero..."
+    },
+    {
+     "f": "GRALHA",
+     "p": "passarinho."
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Bow and arrow",
+     "palavra": "flecha",
+     "x": 280,
+     "y": 330,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Helicopter",
+     "palavra": "helicóptero...",
+     "x": 1640,
+     "y": 330,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Bird",
+     "palavra": "passarinho.",
+     "x": 280,
+     "y": 600,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Fica até o final, porque o jeito que ele caiu no ano passado ninguém esperava. E o bode deste ano... bom, a gente chega lá.",
+   "fala_voz": "Fica até o final, porque o jeito que ele caiu no ano passado ninguém esperava. E o bode deste ano... bom, a gente chega lá.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "E ESSE ANO?",
+    "palavra": "deste",
+    "cor": "#ffc53d"
+   },
+   "extras": [
+    {
+     "emoji": "Eyes",
+     "palavra": "chega",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Primeiro: por que um bode?",
+   "fala_voz": "Primeiro: por que um bode?",
+   "fotos": [
+    {
+     "f": "JULBOCK"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "POR QUE UM BODE?",
+    "palavra": "Primeiro:",
+    "cor": "#ffc53d"
+   },
+   "extras": [],
+   "card": null,
+   "secao": "origem"
+  },
+  {
+   "fala": "Nos países nórdicos, o bode de palha com fita vermelha é um enfeite de Natal clássico. Tipo a nossa guirlanda de porta... só que com chifre.",
+   "fala_voz": "Nos países nórdicos, o bode de palha com fita vermelha é um enfeite de Natal clássico. Tipo a nossa guirlanda de porta... só que com chifre.",
+   "fotos": [
+    {
+     "f": "JULBOCK"
+    },
+    {
+     "f": "JULBOCK2",
+     "p": "Tipo"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Christmas tree",
+     "palavra": "guirlanda",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Ninguém sabe ao certo de onde veio. Uma das teorias liga o bode ao deus Thor, que andava numa carruagem puxada por dois bodes: Tanngrisnir e Tanngnjóstr. Boa sorte pra pronunciar.",
+   "fala_voz": "Ninguém sabe ao certo de onde veio. Uma das teorias liga o bode ao deus Thor, que andava numa carruagem puxada por dois bodes: Tângrisnir e Tângnióstur. Boa sorte pra pronunciar.",
+   "fotos": [
+    {
+     "f": "THOR"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Goat",
+     "palavra": "bodes:",
+     "x": 1640,
+     "y": 330,
+     "tam": 190,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Goat",
+     "palavra": "bodes:",
+     "x": 1640,
+     "y": 560,
+     "tam": 190,
+     "atraso": 0.2
+    },
+    {
+     "emoji": "Face with spiral eyes",
+     "palavra": "Boa",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E antes do Papai Noel virar moda por lá, quem entregava os presentes era... o bode.",
+   "fala_voz": "E antes do Papai Noel virar moda por lá, quem entregava os presentes era... o bode.",
+   "fotos": [
+    {
+     "f": "NYSTROM"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Wrapped gift",
+     "palavra": "presentes",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Tanto que na Finlândia, até hoje, o Papai Noel se chama Joulupukki. Que quer dizer, literalmente, bode de Natal.",
+   "fala_voz": "Tanto que na Finlândia, até hoje, o Papai Noel se chama Iôulupúki. Que quer dizer, literalmente, bode de Natal.",
+   "fotos": [
+    {
+     "f": "JOULUPUKKI"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "JOULUPUKKI = BODE DE NATAL",
+    "palavra": "literalmente,",
+    "cor": "#3ea6ff"
+   },
+   "extras": [],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E tinha até uma pegadinha clássica: esconder um bode de palha na casa do vizinho, sem ele ver. E o vizinho tinha que devolver do mesmo jeito. O amigo secreto mais tenso da história.",
+   "fala_voz": "[mischievously] E tinha até uma pegadinha clássica: esconder um bode de palha na casa do vizinho, sem ele ver. E o vizinho tinha que devolver do mesmo jeito. O amigo secreto mais tenso da história.",
+   "fotos": [
+    {
+     "f": "JULBOCK3"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "House",
+     "palavra": "vizinho,",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Shushing face",
+     "palavra": "ver.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Grinning squinting face",
+     "palavra": "amigo",
+     "x": 1640,
+     "y": 620,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Agora, Gävle. Em 1966, um publicitário chamado Stig Gavlén teve uma ideia pra chamar atenção pro comércio da cidade: construir um bode de Natal gigante.",
+   "fala_voz": "Agora, Iévle. Em 1966, um publicitário chamado Stig Gavlén teve uma ideia pra chamar atenção pro comércio da cidade: construir um bode de Natal gigante.",
+   "fotos": [
+    {
+     "f": "GAVLE2"
+    },
+    {
+     "f": "BODE_ANTIGO",
+     "p": "construir"
+    }
+   ],
+   "ano": "1966",
+   "destaque": null,
+   "extras": [],
+   "card": null,
+   "secao": "1966"
+  },
+  {
+   "fala": "Quem desenhou o projeto foi o irmão dele, Jörgen... que era o chefe dos bombeiros da cidade. Guarda essa informação.",
+   "fala_voz": "[mischievously] Quem desenhou o projeto foi o irmão dele, Iórguen... que era o chefe dos bombeiros da cidade. Guarda essa informação.",
+   "fotos": [
+    {
+     "f": "BODE_ANTIGO"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "CHEFE DOS BOMBEIROS",
+    "palavra": "chefe",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Fire engine",
+     "palavra": "bombeiros",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "No dia 1º de dezembro de 1966, o bode ficou pronto: 13 metros de altura, 7 de comprimento e 3 toneladas.",
+   "fala_voz": "No dia primeiro de dezembro de 1966, o bode ficou pronto: 13 metros de altura, 7 de comprimento e 3 toneladas.",
+   "fotos": [
+    {
+     "f": "BODE_DIA2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "13 M • 7 M • 3 TONELADAS",
+    "palavra": "13",
+    "cor": "#ffc53d"
+   },
+   "extras": [],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Sucesso total. Durou até a noite de Ano-Novo... quando alguém tacou fogo nele.",
+   "fala_voz": "Sucesso total. Durou até a noite de Ano-Novo... quando alguém tacou fogo nele.",
+   "fotos": [
+    {
+     "f": "BODE_DIA2"
+    },
+    {
+     "f": "CHAMAS",
+     "p": "quando"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Fireworks",
+     "palavra": "Ano-Novo...",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Fire",
+     "palavra": "fogo",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "O incendiário foi condenado. E o bode... tinha seguro. Pelo jeito, alguém já desconfiava.",
+   "fala_voz": "O incendiário foi condenado. E o bode... tinha seguro. Pelo jeito, alguém já desconfiava.",
+   "fotos": [
+    {
+     "f": "BODE_QUEIMADO2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "TINHA SEGURO",
+    "palavra": "seguro.",
+    "cor": "#2ee59d"
+   },
+   "extras": [
+    {
+     "emoji": "Thinking face",
+     "palavra": "desconfiava.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E aí começou uma guerra. De um lado, a cidade tentando proteger o bode. Do outro, gente tentando queimar.",
+   "fala_voz": "E aí começou uma guerra. De um lado, a cidade tentando proteger o bode. Do outro, gente tentando queimar.",
+   "fotos": [
+    {
+     "f": "BODE_CERCA"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "A GUERRA COMEÇOU",
+    "palavra": "guerra.",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Shield",
+     "palavra": "proteger",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Fire",
+     "palavra": "queimar.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "guerra"
+  },
+  {
+   "fala": "Primeiro veio uma cerca. Depois, tela de galinheiro por dentro da palha. Depois, guardas e até soldados.",
+   "fala_voz": "Primeiro veio uma cerca. Depois, tela de galinheiro por dentro da palha. Depois, guardas e até soldados.",
+   "fotos": [
+    {
+     "f": "BODE_CERCA"
+    },
+    {
+     "f": "BODE_DIA3",
+     "p": "guardas"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Chicken",
+     "palavra": "galinheiro",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Military helmet",
+     "palavra": "soldados.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 1985, um bode de palha de Gävle entrou pro Guinness como o maior do mundo. Em 1996, vieram as câmeras, 24 horas por dia, com transmissão pela internet.",
+   "fala_voz": "Em 1985, um bode de palha de Iévle entrou pro Guinness como o maior do mundo. Em 1996, vieram as câmeras, 24 horas por dia, com transmissão pela internet.",
+   "fotos": [
+    {
+     "f": "BODE_DIA3"
+    },
+    {
+     "f": "BODE_NOITE3",
+     "p": "câmeras,"
+    }
+   ],
+   "ano": "1985",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Trophy",
+     "palavra": "Guinness",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Video camera",
+     "palavra": "câmeras,",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2006, pulverizaram nele um produto antichamas usado em avião. Em 2011, tentaram outra estratégia: molhar o bode inteiro pra ele congelar.",
+   "fala_voz": "Em 2006, pulverizaram nele um produto antichamas usado em avião. Em 2011, tentaram outra estratégia: molhar o bode inteiro pra ele congelar.",
+   "fotos": [
+    {
+     "f": "BODE_NEVE"
+    }
+   ],
+   "ano": "2006",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Airplane",
+     "palavra": "avião.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Ice",
+     "palavra": "congelar.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E aqui eu preciso te contar o que aconteceu em 2012.",
+   "fala_voz": "E aqui eu preciso te contar o que aconteceu em 2012.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "2012...",
+    "palavra": "2012.",
+    "cor": "#ffc53d"
+   },
+   "extras": [],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2012, o bode já tinha até perfil no Twitter. Naquela noite, os bombeiros reforçaram a camada de gelo.",
+   "fala_voz": "Em 2012, o bode já tinha até perfil no Twitter. Naquela noite, os bombeiros reforçaram a camada de gelo.",
+   "fotos": [
+    {
+     "f": "BODE_NEVE2"
+    }
+   ],
+   "ano": "2012",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Mobile phone",
+     "palavra": "perfil",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Ice",
+     "palavra": "gelo.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "2012"
+  },
+  {
+   "fala": "Às 23h46, o perfil oficial do bode postou: me sentindo bem.",
+   "fala_voz": "Às 23h46, o perfil oficial do bode postou: me sentindo bem.",
+   "fotos": [
+    {
+     "f": "BODE_NEVE2"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [],
+   "card": {
+    "texto": "me sentindo bem 😌",
+    "hora": "23:46",
+    "palavra": "postou:"
+   },
+   "secao": null
+  },
+  {
+   "fala": "Dez minutos depois, ele estava pegando fogo.",
+   "fala_voz": "[deadpan] Dez minutos depois, ele estava pegando fogo.",
+   "fotos": [
+    {
+     "f": "CHAMAS2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "23:56",
+    "palavra": "Dez",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Fire",
+     "palavra": "fogo.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Queimou inteiro antes do socorro chegar. O último post mais azarado da internet.",
+   "fala_voz": "Queimou inteiro antes do socorro chegar. O último post mais azarado da internet.",
+   "fotos": [
+    {
+     "f": "BODE_QUEIMADO"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Skull",
+     "palavra": "inteiro",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Loudly crying face",
+     "palavra": "azarado",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E isso nem é o mais absurdo. Bora pro hall da fama.",
+   "fala_voz": "E isso nem é o mais absurdo. Bora pro hall da fama.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "HALL DA FAMA",
+    "palavra": "hall",
+    "cor": "#ffc53d"
+   },
+   "extras": [
+    {
+     "emoji": "Trophy",
+     "palavra": "hall",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "hall"
+  },
+  {
+   "fala": "Em 1976, um estudante acertou as patas traseiras do bode com um Volvo. Um Volvo. Na Suécia. Patriotismo até na hora do crime.",
+   "fala_voz": "[sarcastic] Em 1976, um estudante acertou as patas traseiras do bode com um Volvo. Um Volvo. Na Suécia. Patriotismo até na hora do crime.",
+   "fotos": [
+    {
+     "f": "VOLVO"
+    }
+   ],
+   "ano": "1976",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Automobile",
+     "palavra": "Volvo.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Face with tears of joy",
+     "palavra": "Patriotismo",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2001, um turista americano de 51 anos tacou fogo no bode. A desculpa? Ele achou que era tradição. E que era permitido.",
+   "fala_voz": "Em 2001, um turista americano de 51 anos tacou fogo no bode. A desculpa? Ele achou que era tradição. E que era permitido.",
+   "fotos": [
+    {
+     "f": "CLEVELAND"
+    },
+    {
+     "f": "BODE_QUEIMADO2",
+     "p": "tacou"
+    }
+   ],
+   "ano": "2001",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Person shrugging",
+     "palavra": "achou",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Pegou 18 dias de cadeia, foi condenado a pagar 100 mil coroas... e voltou pros Estados Unidos sem pagar.",
+   "fala_voz": "Pegou 18 dias de cadeia, foi condenado a pagar 100 mil coroas... e voltou pros Estados Unidos sem pagar.",
+   "fotos": [
+    {
+     "f": "BODE_QUEIMADO2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "18 DIAS DE CADEIA",
+    "palavra": "18",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Money with wings",
+     "palavra": "pagar.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Airplane",
+     "palavra": "voltou",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2005, vândalos fantasiados de Papai Noel e de boneco de gengibre acertaram o bode com uma flecha de fogo. Sim, flecha. Sim, de fogo.",
+   "fala_voz": "Em 2005, vândalos fantasiados de Papai Noel e de boneco de gengibre acertaram o bode com uma flecha de fogo. Sim, flecha. Sim, de fogo.",
+   "fotos": [
+    {
+     "f": "GENGIBRE"
+    },
+    {
+     "f": "CHAMAS3",
+     "p": "flecha"
+    }
+   ],
+   "ano": "2005",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Santa claus",
+     "palavra": "Papai",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Bow and arrow",
+     "palavra": "flecha",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Fire",
+     "palavra": "fogo.",
+     "x": 1640,
+     "y": 620,
+     "tam": 190,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2009, derrubaram as câmeras do bode com um ataque hacker... pouco antes de queimar ele. Profissionais.",
+   "fala_voz": "Em 2009, derrubaram as câmeras do bode com um ataque hacker... pouco antes de queimar ele. Profissionais.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE3"
+    }
+   ],
+   "ano": "2009",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Laptop",
+     "palavra": "hacker...",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Ninja",
+     "palavra": "Profissionais.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2010, a imprensa sueca revelou um plano de sequestro: ofereceram 50 mil coroas pra um segurança sair do posto, pra levar o bode de helicóptero até Estocolmo. Não deu certo. O bode sobreviveu.",
+   "fala_voz": "Em 2010, a imprensa sueca revelou um plano de sequestro: ofereceram 50 mil coroas pra um segurança sair do posto, pra levar o bode de helicóptero até Estocolmo. Não deu certo. O bode sobreviveu.",
+   "fotos": [
+    {
+     "f": "HELICOPTERO"
+    },
+    {
+     "f": "ESTOCOLMO",
+     "p": "Estocolmo."
+    },
+    {
+     "f": "BODE_DIA",
+     "p": "sobreviveu."
+    }
+   ],
+   "ano": "2010",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Money bag",
+     "palavra": "50",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Helicopter",
+     "palavra": "helicóptero",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Flexed biceps",
+     "palavra": "sobreviveu.",
+     "x": 1640,
+     "y": 620,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
+   "fala_voz": "Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
+   "fotos": [
+    {
+     "f": "CHAMAS"
+    },
+    {
+     "f": "BODE_QUEIMADO",
+     "p": "confessou"
+    }
+   ],
+   "ano": "2015",
+   "destaque": {
+    "texto": "“UMA IDEIA EXTREMAMENTE RUIM”",
+    "palavra": "ideia",
+    "cor": "#ffc53d"
+   },
+   "extras": [
+    {
+     "emoji": "Fuel pump",
+     "palavra": "gasolina",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Woozy face",
+     "palavra": "sincero.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2016, no aniversário de 50 anos, o bode queimou poucas horas depois da inauguração. Colocaram no lugar um bode menor, feito por estudantes. Ele foi atropelado.",
+   "fala_voz": "Em 2016, no aniversário de 50 anos, o bode queimou poucas horas depois da inauguração. Colocaram no lugar um bode menor, feito por estudantes. Ele foi atropelado.",
+   "fotos": [
+    {
+     "f": "BODE_2016"
+    },
+    {
+     "f": "JULBOCK2",
+     "p": "Colocaram"
+    }
+   ],
+   "ano": "2016",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Birthday cake",
+     "palavra": "aniversário",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Fire",
+     "palavra": "queimou",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Automobile",
+     "palavra": "atropelado.",
+     "x": 1640,
+     "y": 620,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E em 2019, alguém levou um bode de Natal em miniatura... e tacou fogo nele. Ensaio? Homenagem? Até hoje ninguém sabe.",
+   "fala_voz": "E em 2019, alguém levou um bode de Natal em miniatura... e tacou fogo nele. Ensaio? Homenagem? Até hoje ninguém sabe.",
+   "fotos": [
+    {
+     "f": "JULBOCK3"
+    }
+   ],
+   "ano": "2019",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Pinching hand",
+     "palavra": "miniatura...",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Face with raised eyebrow",
+     "palavra": "Ensaio?",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Detalhe: queimar o bode é crime. A pena costuma ser de três meses de prisão. Em 2021, o último que conseguiu queimar o bode pegou seis meses de cadeia e teve que pagar 109 mil coroas.",
+   "fala_voz": "Detalhe: queimar o bode é crime. A pena costuma ser de três meses de prisão. Em 2021, o último que conseguiu queimar o bode pegou seis meses de cadeia e teve que pagar 109 mil coroas.",
+   "fotos": [
+    {
+     "f": "TRIBUNAL"
+    },
+    {
+     "f": "BODE_QUEIMADO2",
+     "p": "2021,"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "É CRIME",
+    "palavra": "crime.",
+    "cor": "#ff4d4d"
+   },
+   "extras": [
+    {
+     "emoji": "Balance scale",
+     "palavra": "crime.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "crime"
+  },
+  {
+   "fala": "E mesmo assim, desde 1988 tem casa de apostas aceitando palpite sobre o destino do bode. Queima ou sobrevive? Virou bolão de Natal.",
+   "fala_voz": "E mesmo assim, desde 1988 tem casa de apostas aceitando palpite sobre o destino do bode. Queima ou sobrevive? Virou bolão de Natal.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE"
+    }
+   ],
+   "ano": "1988",
+   "destaque": {
+    "texto": "BOLÃO DE NATAL",
+    "palavra": "bolão",
+    "cor": "#2ee59d"
+   },
+   "extras": [
+    {
+     "emoji": "Game die",
+     "palavra": "apostas",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Money bag",
+     "palavra": "bolão",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Nos últimos anos, a segurança ficou pesada: cerca dupla, guardas 24 horas e câmera ao vivo. E desde 2021, ninguém mais conseguiu queimar o bode.",
+   "fala_voz": "Nos últimos anos, a segurança ficou pesada: cerca dupla, guardas 24 horas e câmera ao vivo. E desde 2021, ninguém mais conseguiu queimar o bode.",
+   "fotos": [
+    {
+     "f": "BODE_CERCA2"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Shield",
+     "palavra": "segurança",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Video camera",
+     "palavra": "câmera",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "inimigos"
+  },
+  {
+   "fala": "Só que aí apareceram inimigos que nenhum segurança esperava.",
+   "fala_voz": "Só que aí apareceram inimigos que nenhum segurança esperava.",
+   "fotos": [
+    {
+     "f": "BODE_DIA3"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "NOVOS INIMIGOS",
+    "palavra": "inimigos",
+    "cor": "#ff4d4d"
+   },
+   "extras": [],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2023, foram as gralhas. A palha daquele ano veio cheia de sementes, e os pássaros foram desmontando o bode aos poucos. Bicada por bicada.",
+   "fala_voz": "Em 2023, foram as gralhas. A palha daquele ano veio cheia de sementes, e os pássaros foram desmontando o bode aos poucos. Bicada por bicada.",
+   "fotos": [
+    {
+     "f": "GRALHA"
+    },
+    {
+     "f": "PALHA",
+     "p": "palha"
+    },
+    {
+     "f": "GRALHA2",
+     "p": "pássaros"
+    }
+   ],
+   "ano": "2023",
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Bird",
+     "palavra": "gralhas.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Sheaf of rice",
+     "palavra": "sementes,",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Em 2024, ele sobreviveu inteiro. Mas viralizou um vídeo falso, feito com inteligência artificial, mostrando o bode pegando fogo. O bode lá, de pé... e a internet já tinha queimado ele.",
+   "fala_voz": "Em 2024, ele sobreviveu inteiro. Mas viralizou um vídeo falso, feito com inteligência artificial, mostrando o bode pegando fogo. O bode lá, de pé... e a internet já tinha queimado ele.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE2"
+    }
+   ],
+   "ano": "2024",
+   "destaque": {
+    "texto": "FAKE!",
+    "palavra": "falso,",
+    "cor": "#b36bff"
+   },
+   "extras": [
+    {
+     "emoji": "Robot",
+     "palavra": "inteligência",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Mobile phone",
+     "palavra": "viralizou",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E em 2025... o bode sobreviveu aos incendiários, aos pássaros e às fake news... e foi derrubado pelo vento. A tempestade Johannes passou por Gävle dois dias depois do Natal e deitou o bode no chão.",
+   "fala_voz": "E em 2025... o bode sobreviveu aos incendiários, aos pássaros e às fake news... e foi derrubado pelo vento. A tempestade Iorrânes passou por Iévle dois dias depois do Natal e deitou o bode no chão.",
+   "fotos": [
+    {
+     "f": "TEMPESTADE"
+    }
+   ],
+   "ano": "2025",
+   "destaque": {
+    "texto": "DERRUBADO PELO VENTO",
+    "palavra": "vento.",
+    "cor": "#3ea6ff"
+   },
+   "extras": [
+    {
+     "emoji": "Tornado",
+     "palavra": "vento.",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Face with spiral eyes",
+     "palavra": "chão.",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E agora, em 2026, o bode completa 60 anos. Ganhou estrutura nova de madeira e palha de trigo, mais grossa, que é pra ver se os passarinhos desistem.",
+   "fala_voz": "E agora, em 2026, o bode completa 60 anos. Ganhou estrutura nova de madeira e palha de trigo, mais grossa, que é pra ver se os passarinhos desistem.",
+   "fotos": [
+    {
+     "f": "BODE_RECENTE"
+    },
+    {
+     "f": "PALHA",
+     "p": "palha"
+    }
+   ],
+   "ano": "2026",
+   "destaque": {
+    "texto": "60 ANOS",
+    "palavra": "60",
+    "cor": "#ffc53d"
+   },
+   "extras": [
+    {
+     "emoji": "Party popper",
+     "palavra": "60",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Bird",
+     "palavra": "passarinhos",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "2026"
+  },
+  {
+   "fala": "Foi inaugurado no dia 29 de novembro. E até a gravação deste vídeo, ele continuava de pé. Dá até pra assistir ao vivo, 24 horas, pela câmera oficial da cidade.",
+   "fala_voz": "Foi inaugurado no dia 29 de novembro. E até a gravação deste vídeo, ele continuava de pé. Dá até pra assistir ao vivo, 24 horas, pela câmera oficial da cidade.",
+   "fotos": [
+    {
+     "f": "BODE_RECENTE2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "● AO VIVO",
+    "palavra": "vivo,",
+    "cor": "#ff3b3b"
+   },
+   "extras": [
+    {
+     "emoji": "Video camera",
+     "palavra": "câmera",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "E sabe o que acontece com o bode quando ele sobrevive? Em janeiro, desmontam tudo... e a palha vira calor e energia pra cidade.",
+   "fala_voz": "E sabe o que acontece com o bode quando ele sobrevive? Em janeiro, desmontam tudo... e a palha vira calor e energia pra cidade.",
+   "fotos": [
+    {
+     "f": "INVERNO"
+    },
+    {
+     "f": "ENERGIA",
+     "p": "calor"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "High voltage",
+     "palavra": "energia",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Ou seja: de um jeito ou de outro, esse bode sempre termina esquentando Gävle.",
+   "fala_voz": "[sarcastic] Ou seja: de um jeito ou de outro, esse bode sempre termina esquentando Iévle.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE"
+    }
+   ],
+   "ano": null,
+   "destaque": null,
+   "extras": [
+    {
+     "emoji": "Smirking face",
+     "palavra": "esquentando",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": null
+  },
+  {
+   "fala": "Agora me conta aí nos comentários: esse ano ele chega inteiro em janeiro? E se inscreve no canal, porque tradição bizarra é o que não falta... e a próxima é ainda mais estranha.",
+   "fala_voz": "[cheerful] Agora me conta aí nos comentários: esse ano ele chega inteiro em janeiro? E se inscreve no canal, porque tradição bizarra é o que não falta... e a próxima é ainda mais estranha.",
+   "fotos": [
+    {
+     "f": "BODE_NOITE2"
+    }
+   ],
+   "ano": null,
+   "destaque": {
+    "texto": "ELE CHEGA EM JANEIRO?",
+    "palavra": "janeiro?",
+    "cor": "#ffc53d"
+   },
+   "extras": [
+    {
+     "emoji": "Speech balloon",
+     "palavra": "comentários:",
+     "x": 280,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    },
+    {
+     "emoji": "Bell",
+     "palavra": "inscreve",
+     "x": 1640,
+     "y": 380,
+     "tam": 210,
+     "atraso": 0.0
+    }
+   ],
+   "card": null,
+   "secao": "final"
+  }
+ ]
+}
