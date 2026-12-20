@@ -1,0 +1,895 @@
+{
+ "titulo": "A história real do Natal",
+ "vozes_por_bloco": true,
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Existe uma noite que dividiu a história em duas. Literalmente: até o calendário que você usa hoje conta os anos a partir dela.",
+   "fala_voz": "Existe uma noite que dividiu a história em duas. Literalmente: até o calendário que você usa hoje conta os anos a partir dela.",
+   "secao": "abertura"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que, entre presépios, filmes e peças de escola, muita coisa foi sendo acrescentada... e muita coisa importante foi ficando de fora.",
+   "fala_voz": "Só que, entre presépios, filmes e peças de escola, muita coisa foi sendo acrescentada... e muita coisa importante foi ficando de fora."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Hoje a gente vai contar essa história do jeito que a Bíblia conta, com a ajuda de estudiosos que passaram a vida inteira investigando esses textos.",
+   "fala_voz": "Hoje a gente vai contar essa história do jeito que a Bíblia conta, com a ajuda de estudiosos que passaram a vida inteira investigando esses textos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E um dos primeiros investigadores foi o próprio Lucas. Logo no começo do seu evangelho, ele avisa que pesquisou tudo com cuidado, desde o princípio, ouvindo quem viu de perto.",
+   "fala_voz": "E um dos primeiros investigadores foi o próprio Lucas. Logo no começo do seu evangelho, ele avisa que pesquisou tudo com cuidado, desde o princípio, ouvindo quem viu de perto.",
+   "ref": "Lucas 1:1-4"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Muitos estudiosos acham que uma dessas testemunhas foi a própria Maria. Duas vezes, Lucas faz questão de contar que ela guardava tudo no coração.",
+   "fala_voz": "Muitos estudiosos acham que uma dessas testemunhas foi a própria Maria. Duas vezes, Lucas faz questão de contar que ela guardava tudo no coração.",
+   "ref": "Lucas 2:19 e 2:51"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem outra coisa que pouca gente percebe: só dois evangelhos contam o nascimento de Jesus, Mateus e Lucas. E cada um conta de um ângulo. Lucas segue Maria: o anjo, os pastores, o Templo. Mateus segue José: os sonhos, os magos, a fuga para o Egito.",
+   "fala_voz": "E tem outra coisa que pouca gente percebe: só dois evangelhos contam o nascimento de Jesus, Mateus e Lucas. E cada um conta de um ângulo. Lucas segue Maria: o anjo, os pastores, o Templo. Mateus segue José: os sonhos, os magos, a fuga para o Egito."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não são versões que brigam. São duas câmeras filmando a mesma história. E hoje a gente vai juntar as duas.",
+   "fala_voz": "Não são versões que brigam. São duas câmeras filmando a mesma história. E hoje a gente vai juntar as duas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então pega um café, ou um pedaço de panetone, e vem com a gente. Essa é a história real do Natal.",
+   "fala_voz": "Então pega um café, ou um pedaço de panetone, e vem com a gente. Essa é a história real do Natal."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra entender essa noite, a gente precisa voltar uns dois mil anos e olhar o mapa. O mundo era de Roma. E Roma tinha um dono: o imperador César Augusto.",
+   "fala_voz": "Pra entender essa noite, a gente precisa voltar uns dois mil anos e olhar o mapa. O mundo era de Roma. E Roma tinha um dono: o imperador César Augusto.",
+   "secao": "mundo"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Augusto tinha acabado com décadas de guerra civil, e o império o tratava quase como um deus. Numa inscrição de pedra do ano nove antes de Cristo, achada na cidade de Priene, ele é chamado de salvador... e o dia do seu nascimento, de boa notícia para o mundo.",
+   "fala_voz": "Augusto tinha acabado com décadas de guerra civil, e o império o tratava quase como um deus. Numa inscrição de pedra do ano nove antes de Cristo, achada na cidade de Priêne, ele é chamado de salvador... e o dia do seu nascimento, de boa notícia para o mundo.",
+   "ref": "Inscrição de Priene (9 a.C.)"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Guarda essas duas palavras: salvador e boa notícia. Elas vão voltar.",
+   "fala_voz": "Guarda essas duas palavras: salvador e boa notícia. Elas vão voltar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na Judeia, quem mandava em nome de Roma era o rei Herodes, o Grande. Um construtor genial, que reformou o Templo de Jerusalém e ergueu palácios e fortalezas. E um homem tão desconfiado que mandou matar a própria esposa e três dos próprios filhos.",
+   "fala_voz": "Na Judeia, quem mandava em nome de Roma era o rei Herodes, o Grande. Um construtor genial, que reformou o Templo de Jerusalém e ergueu palácios e fortalezas. E um homem tão desconfiado que mandou matar a própria esposa e três dos próprios filhos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Conta-se que até o imperador fez piada com isso: melhor ser porco de Herodes do que filho dele. Como os judeus não comem carne de porco... o porco, pelo menos, estava a salvo.",
+   "fala_voz": "[sarcastic] Conta-se que até o imperador fez piada com isso: melhor ser porco de Herodes do que filho dele. Como os judeus não comem carne de porco... o porco, pelo menos, estava a salvo.",
+   "ref": "Macróbio, Saturnais 2.4.11"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Imagina o clima: soldados romanos nas estradas, impostos pesados para Roma e para o rei, e um governante que não confiava nem na própria família.",
+   "fala_voz": "Imagina o clima: soldados romanos nas estradas, impostos pesados para Roma e para o rei, e um governante que não confiava nem na própria família."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o povo judeu, debaixo de tudo isso, esperava. Havia séculos, os profetas falavam de um rei da família de Davi, um Messias, que viria salvar o seu povo. A pergunta era: quando?",
+   "fala_voz": "E o povo judeu, debaixo de tudo isso, esperava. Havia séculos, os profetas falavam de um rei da família de Davi, um Messias, que viria salvar o seu povo. A pergunta era: quando?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A resposta começa num lugar inesperado: no Templo de Jerusalém, com um sacerdote idoso chamado Zacarias.",
+   "fala_voz": "A resposta começa num lugar inesperado: no Templo de Jerusalém, com um sacerdote idoso chamado Zacarias.",
+   "secao": "zacarias",
+   "ref": "Lucas 1:5-25"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele e a esposa, Isabel, eram justos diante de Deus. Mas carregavam uma tristeza: nunca tiveram filhos. E os dois já eram de idade avançada.",
+   "fala_voz": "Ele e a esposa, Isabel, eram justos diante de Deus. Mas carregavam uma tristeza: nunca tiveram filhos. E os dois já eram de idade avançada."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Naquele dia, Zacarias foi sorteado para entrar no santuário e queimar incenso diante de Deus. Com tantos sacerdotes, muitos faziam isso uma única vez na vida.",
+   "fala_voz": "Naquele dia, Zacarias foi sorteado para entrar no santuário e queimar incenso diante de Deus. Com tantos sacerdotes, muitos faziam isso uma única vez na vida."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá fora, uma multidão orava, esperando o sacerdote sair. E foi ali dentro, sozinho no meio da fumaça do incenso, que Zacarias viu um anjo, em pé, ao lado do altar.",
+   "fala_voz": "Lá fora, uma multidão orava, esperando o sacerdote sair. E foi ali dentro, sozinho no meio da fumaça do incenso, que Zacarias viu um anjo, em pé, ao lado do altar.",
+   "ref": "Lucas 1:10-11"
+  },
+  {
+   "voz": "anjo",
+   "fala": "Não tenha medo, Zacarias. A sua oração foi ouvida. Isabel, sua mulher, vai lhe dar um filho, e você vai chamá-lo de João. Ele vai ser motivo de alegria para muita gente. Vai ter o espírito e o poder do profeta Elias, e vai preparar o povo para o Senhor.",
+   "fala_voz": "Não tenha medo, Zacarias. A sua oração foi ouvida. Isabel, sua mulher, vai lhe dar um filho, e você vai chamá-lo de João. Ele vai ser motivo de alegria para muita gente. Vai ter o espírito e o poder do profeta Elias, e vai preparar o povo para o Senhor.",
+   "ref": "Lucas 1:13-17"
+  },
+  {
+   "voz": "zacarias",
+   "fala": "Como vou ter certeza disso? Eu já sou velho... e a minha mulher também já tem bastante idade.",
+   "fala_voz": "[nervous] Como vou ter certeza disso? Eu já sou velho... e a minha mulher também já tem bastante idade.",
+   "ref": "Lucas 1:18"
+  },
+  {
+   "voz": "anjo",
+   "fala": "Eu sou Gabriel. Eu fico na presença de Deus, e fui enviado para lhe trazer esta boa notícia. E, como você não acreditou, vai ficar mudo até o dia em que tudo isso acontecer.",
+   "fala_voz": "Eu sou Gabriel. Eu fico na presença de Deus, e fui enviado para lhe trazer esta boa notícia. E, como você não acreditou, vai ficar mudo até o dia em que tudo isso acontecer.",
+   "ref": "Lucas 1:19-20"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá fora, o povo estranhava a demora. Quando Zacarias finalmente saiu, não conseguia dizer uma palavra. Só fazia sinais. Imagina explicar uma visita de anjo... por mímica.",
+   "fala_voz": "Lá fora, o povo estranhava a demora. Quando Zacarias finalmente saiu, não conseguia dizer uma palavra. Só fazia sinais. Imagina explicar uma visita de anjo... por mímica."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pouco tempo depois, Isabel ficou grávida. E escondeu a gravidez por cinco meses, dizendo que Deus tinha olhado por ela.",
+   "fala_voz": "Pouco tempo depois, Isabel ficou grávida. E escondeu a gravidez por cinco meses, dizendo que Deus tinha olhado por ela.",
+   "ref": "Lucas 1:24-25"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No sexto mês da gravidez de Isabel, o mesmo anjo Gabriel foi enviado a outro lugar: Nazaré, uma vilazinha da Galileia que não aparece em nenhuma profecia do Antigo Testamento.",
+   "fala_voz": "No sexto mês da gravidez de Isabel, o mesmo anjo Gabriel foi enviado a outro lugar: Nazaré, uma vilazinha da Galileia que não aparece em nenhuma profecia do Antigo Testamento.",
+   "secao": "anunciacao",
+   "ref": "Lucas 1:26-38"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os arqueólogos estimam que viviam ali só algumas centenas de pessoas. Casas de pedra, um poço, oliveiras, gente simples. Era o tipo de lugar de onde, como alguém diria mais tarde, não podia sair nada de bom.",
+   "fala_voz": "Os arqueólogos estimam que viviam ali só algumas centenas de pessoas. Casas de pedra, um poço, oliveiras, gente simples. Era o tipo de lugar de onde, como alguém diria mais tarde, não podia sair nada de bom.",
+   "ref": "João 1:46"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá morava uma jovem chamada Maria. Ela estava prometida em casamento a um homem chamado José, descendente do rei Davi.",
+   "fala_voz": "Lá morava uma jovem chamada Maria. Ela estava prometida em casamento a um homem chamado José, descendente do rei Davi."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Naquela época, o noivado judaico já era um compromisso tão sério quanto o casamento: só podia ser desfeito com um divórcio. Mas os noivos ainda moravam separados.",
+   "fala_voz": "Naquela época, o noivado judaico já era um compromisso tão sério quanto o casamento: só podia ser desfeito com um divórcio. Mas os noivos ainda moravam separados."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Bíblia não diz onde Maria estava. Uma tradição antiga conta que foi perto do poço da vila, e até hoje há duas igrejas em Nazaré lembrando esse momento. O que Lucas registra são as palavras do anjo.",
+   "fala_voz": "A Bíblia não diz onde Maria estava. Uma tradição antiga conta que foi perto do poço da vila, e até hoje há duas igrejas em Nazaré lembrando esse momento. O que Lucas registra são as palavras do anjo."
+  },
+  {
+   "voz": "anjo",
+   "fala": "Alegre-se, cheia da graça de Deus! O Senhor está com você.",
+   "fala_voz": "Alegre-se, cheia da graça de Deus! O Senhor está com você.",
+   "ref": "Lucas 1:28"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lucas diz que Maria ficou muito perturbada com essas palavras, pensando no que aquela saudação queria dizer.",
+   "fala_voz": "Lucas diz que Maria ficou muito perturbada com essas palavras, pensando no que aquela saudação queria dizer."
+  },
+  {
+   "voz": "anjo",
+   "fala": "Não tenha medo, Maria. Deus olhou para você com bondade. Você vai ficar grávida e terá um filho, e vai chamá-lo de Jesus. Ele será grande, será chamado Filho do Altíssimo... e o seu reino não terá fim.",
+   "fala_voz": "Não tenha medo, Maria. Deus olhou para você com bondade. Você vai ficar grávida e terá um filho, e vai chamá-lo de Jesus. Ele será grande, será chamado Filho do Altíssimo... e o seu reino não terá fim.",
+   "ref": "Lucas 1:30-33"
+  },
+  {
+   "voz": "maria",
+   "fala": "Como isso vai acontecer, se eu sou virgem?",
+   "fala_voz": "Como isso vai acontecer, se eu sou virgem?",
+   "ref": "Lucas 1:34"
+  },
+  {
+   "voz": "anjo",
+   "fala": "O Espírito Santo virá sobre você, e o poder do Altíssimo vai cobri-la com a sua sombra. Por isso o menino será chamado santo, Filho de Deus. Até Isabel, sua parente, vai ter um filho na velhice... porque para Deus nada é impossível.",
+   "fala_voz": "O Espírito Santo virá sobre você, e o poder do Altíssimo vai cobri-la com a sua sombra. Por isso o menino será chamado santo, Filho de Deus. Até Isabel, sua parente, vai ter um filho na velhice... porque para Deus nada é impossível.",
+   "ref": "Lucas 1:35-37"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Repara na diferença. Zacarias perguntou como ia ter certeza, e pediu uma prova. Maria perguntou como ia acontecer, e só quis entender. E a resposta dela é uma das frases mais corajosas da Bíblia:",
+   "fala_voz": "Repara na diferença. Zacarias perguntou como ia ter certeza, e pediu uma prova. Maria perguntou como ia acontecer, e só quis entender. E a resposta dela é uma das frases mais corajosas da Bíblia:"
+  },
+  {
+   "voz": "maria",
+   "fala": "Aqui está a serva do Senhor. Que aconteça comigo conforme a sua palavra.",
+   "fala_voz": "Aqui está a serva do Senhor. Que aconteça comigo conforme a sua palavra.",
+   "ref": "Lucas 1:38"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma jovem, numa vila esquecida, dizendo sim a algo que podia custar a sua reputação, o seu noivado... e até a sua segurança. Porque uma noiva grávida, naquele tempo, era um escândalo.",
+   "fala_voz": "Uma jovem, numa vila esquecida, dizendo sim a algo que podia custar a sua reputação, o seu noivado... e até a sua segurança. Porque uma noiva grávida, naquele tempo, era um escândalo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aqui entra o lado da história que Mateus conta: o lado de José.",
+   "fala_voz": "E aqui entra o lado da história que Mateus conta: o lado de José.",
+   "secao": "jose",
+   "ref": "Mateus 1:18-25"
+  },
+  {
+   "voz": "narrador",
+   "fala": "José era o que o Novo Testamento chama de tékton: um artesão, que trabalhava com madeira e talvez com pedra. A uns seis quilômetros de Nazaré, a cidade de Séforis estava sendo reconstruída, e alguns estudiosos imaginam que ele trabalhou lá.",
+   "fala_voz": "José era o que o Novo Testamento chama de técton: um artesão, que trabalhava com madeira e talvez com pedra. A uns seis quilômetros de Nazaré, a cidade de Séforis estava sendo reconstruída, e alguns estudiosos imaginam que ele trabalhou lá.",
+   "ref": "Mateus 13:55"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora imagina a cena. José descobre que a noiva está grávida. E ele sabe que o filho não é dele.",
+   "fala_voz": "Agora imagina a cena. José descobre que a noiva está grávida. E ele sabe que o filho não é dele."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele podia expor Maria em público. Mas Mateus diz que José era um homem justo, e não quis envergonhá-la. Resolveu terminar o noivado em segredo.",
+   "fala_voz": "Ele podia expor Maria em público. Mas Mateus diz que José era um homem justo, e não quis envergonhá-la. Resolveu terminar o noivado em segredo.",
+   "ref": "Mateus 1:19"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele ainda pensava nisso quando pegou no sono. E, num sonho, um anjo do Senhor apareceu.",
+   "fala_voz": "Ele ainda pensava nisso quando pegou no sono. E, num sonho, um anjo do Senhor apareceu."
+  },
+  {
+   "voz": "anjo",
+   "fala": "José, filho de Davi, não tenha medo de receber Maria como sua esposa. O que foi gerado nela vem do Espírito Santo. Ela vai ter um filho, e você vai chamá-lo de Jesus, porque ele vai salvar o seu povo dos seus pecados.",
+   "fala_voz": "José, filho de Davi, não tenha medo de receber Maria como sua esposa. O que foi gerado nela vem do Espírito Santo. Ela vai ter um filho, e você vai chamá-lo de Jesus, porque ele vai salvar o seu povo dos seus pecados.",
+   "ref": "Mateus 1:20-21"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Jesus, em hebraico Yeshua, quer dizer: Deus salva. E Mateus lembra uma profecia de Isaías: a virgem ficará grávida e terá um filho, e ele será chamado Emanuel... que quer dizer Deus conosco.",
+   "fala_voz": "Jesus, em hebraico Iêshua, quer dizer: Deus salva. E Mateus lembra uma profecia de Isaías: a virgem ficará grávida e terá um filho, e ele será chamado Emanuel... que quer dizer Deus conosco.",
+   "ref": "Isaías 7:14 · Mateus 1:23"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando acordou, José fez exatamente o que o anjo mandou e recebeu Maria em casa. Curiosidade: a Bíblia não registra uma única palavra dita por José. Mas o que ele faz fala por ele.",
+   "fala_voz": "Quando acordou, José fez exatamente o que o anjo mandou e recebeu Maria em casa. Curiosidade: a Bíblia não registra uma única palavra dita por José. Mas o que ele faz fala por ele."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Enquanto isso, Maria foi às pressas visitar Isabel, numa cidade nas montanhas da Judeia. A tradição aponta para Ein Karem, perto de Jerusalém: uns cento e cinquenta quilômetros de viagem.",
+   "fala_voz": "Enquanto isso, Maria foi às pressas visitar Isabel, numa cidade nas montanhas da Judeia. A tradição aponta para Ein Karém, perto de Jerusalém: uns cento e cinquenta quilômetros de viagem.",
+   "secao": "visita",
+   "ref": "Lucas 1:39-56"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Assim que ouviu a saudação de Maria, o bebê de Isabel deu um pulo dentro da barriga. E Isabel, cheia do Espírito Santo, exclamou:",
+   "fala_voz": "Assim que ouviu a saudação de Maria, o bebê de Isabel deu um pulo dentro da barriga. E Isabel, cheia do Espírito Santo, exclamou:"
+  },
+  {
+   "voz": "isabel",
+   "fala": "Bendita é você entre as mulheres, e bendito é o fruto do seu ventre! Quem sou eu, para que a mãe do meu Senhor venha me visitar? Quando ouvi a sua voz, o bebê pulou de alegria dentro de mim!",
+   "fala_voz": "[excited] Bendita é você entre as mulheres, e bendito é o fruto do seu ventre! Quem sou eu, para que a mãe do meu Senhor venha me visitar? Quando ouvi a sua voz, o bebê pulou de alegria dentro de mim!",
+   "ref": "Lucas 1:42-44"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E Maria respondeu com um cântico que a igreja canta até hoje, conhecido como Magnificat.",
+   "fala_voz": "E Maria respondeu com um cântico que a igreja canta até hoje, conhecido como Magníficat."
+  },
+  {
+   "voz": "maria",
+   "fala": "A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque ele olhou para a pequenez da sua serva. Ele derrubou dos tronos os poderosos... e levantou os humildes.",
+   "fala_voz": "A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque ele olhou para a pequenez da sua serva. Ele derrubou dos tronos os poderosos... e levantou os humildes.",
+   "ref": "Lucas 1:46-52"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Repara no que ela está cantando. Lá em Roma, um imperador era chamado de salvador. Aqui, uma moça pobre canta que Deus derruba os poderosos dos seus tronos. O Natal já começa virando o mundo de cabeça pra baixo.",
+   "fala_voz": "Repara no que ela está cantando. Lá em Roma, um imperador era chamado de salvador. Aqui, uma moça pobre canta que Deus derruba os poderosos dos seus tronos. O Natal já começa virando o mundo de cabeça pra baixo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Maria ficou com Isabel uns três meses. Depois, nasceu o filho de Isabel. No oitavo dia, os parentes já tinham decidido: o menino ia se chamar Zacarias, igual ao pai.",
+   "fala_voz": "Maria ficou com Isabel uns três meses. Depois, nasceu o filho de Isabel. No oitavo dia, os parentes já tinham decidido: o menino ia se chamar Zacarias, igual ao pai.",
+   "ref": "Lucas 1:57-66"
+  },
+  {
+   "voz": "isabel",
+   "fala": "Não! Ele vai se chamar João.",
+   "fala_voz": "Não! Ele vai se chamar João.",
+   "ref": "Lucas 1:60"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ninguém da família tinha esse nome. Então perguntaram ao pai, por sinais. Zacarias pediu uma tabuinha e escreveu: o nome dele é João. Na mesma hora, a sua boca se abriu.",
+   "fala_voz": "Ninguém da família tinha esse nome. Então perguntaram ao pai, por sinais. Zacarias pediu uma tabuinha e escreveu: o nome dele é João. Na mesma hora, a sua boca se abriu.",
+   "ref": "Lucas 1:63-64"
+  },
+  {
+   "voz": "zacarias",
+   "fala": "Bendito seja o Senhor, o Deus de Israel, porque visitou o seu povo e o libertou!",
+   "fala_voz": "[excited] Bendito seja o Senhor, o Deus de Israel, porque visitou o seu povo e o libertou!",
+   "ref": "Lucas 1:68"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E depois de tantos meses calado... pode ter certeza: ele tinha muita coisa pra falar.",
+   "fala_voz": "[laughs] E depois de tantos meses calado... pode ter certeza: ele tinha muita coisa pra falar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Alguns meses depois, chegou uma ordem de Roma. César Augusto decretou um recenseamento, e cada um devia se alistar na cidade dos seus antepassados.",
+   "fala_voz": "Alguns meses depois, chegou uma ordem de Roma. César Augusto decretou um recenseamento, e cada um devia se alistar na cidade dos seus antepassados.",
+   "secao": "viagem",
+   "ref": "Lucas 2:1-5"
+  },
+  {
+   "voz": "arauto",
+   "fala": "Por ordem de César Augusto, imperador de Roma: todos devem se alistar, cada um na sua cidade!",
+   "fala_voz": "Por ordem de César Augusto, imperador de Roma: todos devem se alistar, cada um na sua cidade!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lucas diz que esse foi o primeiro recenseamento, quando Quirino governava a Síria. E aqui mora um dos debates mais famosos entre os estudiosos: segundo o historiador Flávio Josefo, Quirino fez um censo no ano seis depois de Cristo, uns dez anos depois da morte de Herodes.",
+   "fala_voz": "Lucas diz que esse foi o primeiro recenseamento, quando Quirino governava a Síria. E aqui mora um dos debates mais famosos entre os estudiosos: segundo o historiador Flávio Josefo, Quirino fez um censo no ano seis depois de Cristo, uns dez anos depois da morte de Herodes.",
+   "ref": "Lucas 2:2"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Há quem veja aí um erro de data. Outros lembram que a frase em grego também pode ser traduzida como um censo anterior ao de Quirino. O debate continua. O que é certo é o resultado: José e Maria precisavam ir para Belém.",
+   "fala_voz": "Há quem veja aí um erro de data. Outros lembram que a frase em grego também pode ser traduzida como um censo anterior ao de Quirino. O debate continua. O que é certo é o resultado: José e Maria precisavam ir para Belém."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Eram uns cento e cinquenta quilômetros de Nazaré até Belém. Vários dias de caminhada, provavelmente junto com outras famílias, descendo pelo vale do rio Jordão e depois subindo as montanhas da Judeia.",
+   "fala_voz": "Eram uns cento e cinquenta quilômetros de Nazaré até Belém. Vários dias de caminhada, provavelmente junto com outras famílias, descendo pelo vale do rio Jordão e depois subindo as montanhas da Judeia."
+  },
+  {
+   "voz": "narrador",
+   "fala": "De dia, sol forte e poeira. De noite, frio. E nas estradas, o risco de assaltantes, que Jesus usaria anos depois numa das suas parábolas mais famosas. Para uma mulher grávida, não era nenhum passeio.",
+   "fala_voz": "De dia, sol forte e poeira. De noite, frio. E nas estradas, o risco de assaltantes, que Jesus usaria anos depois numa das suas parábolas mais famosas. Para uma mulher grávida, não era nenhum passeio."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E sim, a gente colocou um burrinho na história. Mas ele não está na Bíblia! Ele apareceu num livro do século dois, o Protoevangelho de Tiago... e nunca mais saiu do presépio.",
+   "fala_voz": "[laughs] E sim, a gente colocou um burrinho na história. Mas ele não está na Bíblia! Ele apareceu num livro do século dois, o Protoevangelho de Tiago... e nunca mais saiu do presépio."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O boi também não está em Lucas nem em Mateus. Ele veio de um versículo de Isaías: o boi conhece o seu dono, e o jumento, a manjedoura do seu senhor.",
+   "fala_voz": "O boi também não está em Lucas nem em Mateus. Ele veio de um versículo de Isaías: o boi conhece o seu dono, e o jumento, a manjedoura do seu senhor.",
+   "ref": "Isaías 1:3"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas por que Belém? Porque Belém era a cidade do rei Davi. Foi ali que Davi, ainda menino, cuidava das ovelhas do pai, antes de virar rei.",
+   "fala_voz": "Mas por que Belém? Porque Belém era a cidade do rei Davi. Foi ali que Davi, ainda menino, cuidava das ovelhas do pai, antes de virar rei."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E uns setecentos anos antes, o profeta Miqueias tinha escrito: e você, Belém, pequena entre as cidades de Judá, de você sairá aquele que vai governar o meu povo.",
+   "fala_voz": "E uns setecentos anos antes, o profeta Miqueias tinha escrito: e você, Belém, pequena entre as cidades de Judá, de você sairá aquele que vai governar o meu povo.",
+   "ref": "Miqueias 5:2"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ah, e um detalhe: Belém, em hebraico, quer dizer casa do pão. Guarda isso também.",
+   "fala_voz": "Ah, e um detalhe: Belém, em hebraico, quer dizer casa do pão. Guarda isso também."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E chegamos à parte que todo mundo conhece. Ou acha que conhece.",
+   "fala_voz": "E chegamos à parte que todo mundo conhece. Ou acha que conhece.",
+   "secao": "nascimento"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na versão das peças de escola, José e Maria chegam de noite, batem de porta em porta, e um dono de hospedaria mal-humorado responde: não tem vaga!",
+   "fala_voz": "Na versão das peças de escola, José e Maria chegam de noite, batem de porta em porta, e um dono de hospedaria mal-humorado responde: não tem vaga!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pois é... esse dono de hospedaria não aparece na Bíblia. Foi mal, a todo mundo que fez esse papel na escola.",
+   "fala_voz": "[laughs] Pois é... esse dono de hospedaria não aparece na Bíblia. Foi mal, a todo mundo que fez esse papel na escola."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lucas não diz que eles chegaram naquela noite. Ele diz: enquanto estavam lá, chegou o tempo de Maria dar à luz. Ou seja, eles podem ter passado dias em Belém.",
+   "fala_voz": "Lucas não diz que eles chegaram naquela noite. Ele diz: enquanto estavam lá, chegou o tempo de Maria dar à luz. Ou seja, eles podem ter passado dias em Belém.",
+   "ref": "Lucas 2:6"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a palavra que muitas bíblias traduzem como hospedaria é, em grego, katáluma. O mesmo Lucas usa essa palavra para a sala onde Jesus fez a última ceia: um cômodo de hóspedes, numa casa de família.",
+   "fala_voz": "E a palavra que muitas bíblias traduzem como hospedaria é, em grego, catáluma. O mesmo Lucas usa essa palavra para a sala onde Jesus fez a última ceia: um cômodo de hóspedes, numa casa de família.",
+   "ref": "Lucas 22:11"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando quer falar de uma hospedaria de verdade, como na parábola do bom samaritano, Lucas usa outra palavra. Por isso estudiosos como Kenneth Bailey, que viveu décadas no Oriente Médio, propõem outra cena.",
+   "fala_voz": "Quando quer falar de uma hospedaria de verdade, como na parábola do bom samaritano, Lucas usa outra palavra. Por isso estudiosos como Kênet Bêili, que viveu décadas no Oriente Médio, propõem outra cena.",
+   "ref": "Lucas 10:34"
+  },
+  {
+   "voz": "narrador",
+   "fala": "José chega à terra dos seus antepassados e é recebido por parentes, como mandava a hospitalidade. Mas o cômodo de hóspedes já estava cheio, provavelmente de gente que chegou antes para o mesmo recenseamento.",
+   "fala_voz": "José chega à terra dos seus antepassados e é recebido por parentes, como mandava a hospitalidade. Mas o cômodo de hóspedes já estava cheio, provavelmente de gente que chegou antes para o mesmo recenseamento."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nas casas simples da região, os animais passavam a noite num canto mais baixo, dentro da própria casa. E as manjedouras, os cochos onde eles comiam, ficavam ali. Já no século dois, outra tradição falava de uma gruta, que hoje fica debaixo da Basílica da Natividade.",
+   "fala_voz": "Nas casas simples da região, os animais passavam a noite num canto mais baixo, dentro da própria casa. E as manjedouras, os cochos onde eles comiam, ficavam ali. Já no século dois, outra tradição falava de uma gruta, que hoje fica debaixo da Basílica da Natividade."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Numa casa cheia ou numa gruta, o essencial é o mesmo. E Lucas conta o momento mais importante da história humana... numa única frase.",
+   "fala_voz": "Numa casa cheia ou numa gruta, o essencial é o mesmo. E Lucas conta o momento mais importante da história humana... numa única frase."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E ela deu à luz o seu filho primogênito, envolveu-o em panos e o deitou numa manjedoura, porque não havia lugar para eles no cômodo de hóspedes.",
+   "fala_voz": "E ela deu à luz o seu filho primogênito, envolveu-o em panos e o deitou numa manjedoura, porque não havia lugar para eles no cômodo de hóspedes.",
+   "ref": "Lucas 2:7"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nenhum anjo nessa frase. Nenhuma trombeta. Uma jovem mãe, um pai cansado e um recém-nascido enrolado em panos, como toda mãe cuidadosa fazia com o seu bebê.",
+   "fala_voz": "Nenhum anjo nessa frase. Nenhuma trombeta. Uma jovem mãe, um pai cansado e um recém-nascido enrolado em panos, como toda mãe cuidadosa fazia com o seu bebê."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Imagina o primeiro choro. Maria exausta, segurando o filho pela primeira vez. José ali do lado, sem saber direito o que fazer, mas sem sair de perto. Uma cena que se repete todos os dias no mundo inteiro... só que, desta vez, era Deus quem chorava no colo da mãe.",
+   "fala_voz": "Imagina o primeiro choro. Maria exausta, segurando o filho pela primeira vez. José ali do lado, sem saber direito o que fazer, mas sem sair de perto. Uma cena que se repete todos os dias no mundo inteiro... só que, desta vez, era Deus quem chorava no colo da mãe."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Criador do universo... deitado no cocho onde os animais comiam. Na cidade cujo nome quer dizer casa do pão. Desde os primeiros séculos, muitos cristãos viram aí um sinal: aquele menino ia dizer, um dia, eu sou o pão da vida.",
+   "fala_voz": "O Criador do universo... deitado no cocho onde os animais comiam. Na cidade cujo nome quer dizer casa do pão. Desde os primeiros séculos, muitos cristãos viram aí um sinal: aquele menino ia dizer, um dia, eu sou o pão da vida.",
+   "ref": "João 6:35"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O apóstolo João resumiu esse mistério assim: o Verbo se fez carne, e habitou entre nós. E Paulo diria que ele esvaziou a si mesmo e assumiu a forma de servo. Deus não mandou um recado. Ele veio.",
+   "fala_voz": "O apóstolo João resumiu esse mistério assim: o Verbo se fez carne, e habitou entre nós. E Paulo diria que ele esvaziou a si mesmo e assumiu a forma de servo. Deus não mandou um recado. Ele veio.",
+   "ref": "João 1:14 · Filipenses 2:7"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Naquela mesma noite, nos campos perto de Belém, um grupo de pastores vigiava os rebanhos.",
+   "fala_voz": "Naquela mesma noite, nos campos perto de Belém, um grupo de pastores vigiava os rebanhos.",
+   "secao": "pastores",
+   "ref": "Lucas 2:8-20"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pastor era gente simples, que passava a noite ao relento. Tempos depois, textos de rabinos chegariam a colocar a profissão numa lista de ofícios de má fama.",
+   "fala_voz": "Pastor era gente simples, que passava a noite ao relento. Tempos depois, textos de rabinos chegariam a colocar a profissão numa lista de ofícios de má fama."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Alguns estudiosos lembram que os campos de Belém criavam ovelhas que iam para os sacrifícios no Templo, ali perto. Se for isso, os pastores que cuidavam dos cordeiros do Templo foram os primeiros a ver aquele que João Batista chamaria de Cordeiro de Deus.",
+   "fala_voz": "Alguns estudiosos lembram que os campos de Belém criavam ovelhas que iam para os sacrifícios no Templo, ali perto. Se for isso, os pastores que cuidavam dos cordeiros do Templo foram os primeiros a ver aquele que João Batista chamaria de Cordeiro de Deus.",
+   "ref": "João 1:29"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E foi justamente pra eles, e não pra Herodes nem pra César, que o céu resolveu anunciar a notícia. A Bíblia não registra a conversa deles... mas a gente imagina que foi mais ou menos assim.",
+   "fala_voz": "E foi justamente pra eles, e não pra Herodes nem pra César, que o céu resolveu anunciar a notícia. A Bíblia não registra a conversa deles... mas a gente imagina que foi mais ou menos assim."
+  },
+  {
+   "voz": "pastor1",
+   "fala": "Ei... acorda. Acorda! Tem uma luz ali.",
+   "fala_voz": "[whispers] Ei... acorda. Acorda! Tem uma luz ali."
+  },
+  {
+   "voz": "pastor2",
+   "fala": "Luz? Que luz? Ainda é madrugada, homem...",
+   "fala_voz": "Luz? Que luz? Ainda é madrugada, homem..."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um anjo do Senhor apareceu diante deles, e a glória de Deus brilhou ao redor. Lucas diz que eles ficaram com muito medo.",
+   "fala_voz": "Um anjo do Senhor apareceu diante deles, e a glória de Deus brilhou ao redor. Lucas diz que eles ficaram com muito medo."
+  },
+  {
+   "voz": "anjo",
+   "fala": "Não tenham medo! Eu trago uma boa notícia, que vai ser de grande alegria para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
+   "fala_voz": "Não tenham medo! Eu trago uma boa notícia, que vai ser de grande alegria para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
+   "ref": "Lucas 2:10-11"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra da inscrição de Augusto? Salvador. Boa notícia. As mesmas palavras. Para muitos estudiosos, Lucas faz esse contraste de propósito: o verdadeiro Salvador não está num trono em Roma... está num cocho em Belém.",
+   "fala_voz": "Lembra da inscrição de Augusto? Salvador. Boa notícia. As mesmas palavras. Para muitos estudiosos, Lucas faz esse contraste de propósito: o verdadeiro Salvador não está num trono em Roma... está num cocho em Belém."
+  },
+  {
+   "voz": "anjo",
+   "fala": "E este será o sinal para vocês: vão encontrar um bebê envolto em panos e deitado numa manjedoura.",
+   "fala_voz": "E este será o sinal para vocês: vão encontrar um bebê envolto em panos e deitado numa manjedoura.",
+   "ref": "Lucas 2:12"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o sinal era perfeito para eles. Um rei num palácio, pastor nenhum ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa.",
+   "fala_voz": "E o sinal era perfeito para eles. Um rei num palácio, pastor nenhum ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, de repente, junto com o anjo, apareceu uma multidão do exército do céu, louvando a Deus.",
+   "fala_voz": "E, de repente, junto com o anjo, apareceu uma multidão do exército do céu, louvando a Deus."
+  },
+  {
+   "voz": "anjo",
+   "fala": "Glória a Deus nas alturas, e paz na terra às pessoas que ele ama!",
+   "fala_voz": "[excited] Glória a Deus nas alturas, e paz na terra às pessoas que ele ama!",
+   "ref": "Lucas 2:14"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, tão de repente como apareceram, os anjos se foram. E os pastores ficaram ali, no escuro, olhando uns para os outros.",
+   "fala_voz": "E, tão de repente como apareceram, os anjos se foram. E os pastores ficaram ali, no escuro, olhando uns para os outros."
+  },
+  {
+   "voz": "pastor2",
+   "fala": "Você viu o que eu vi?",
+   "fala_voz": "Você viu o que eu vi?"
+  },
+  {
+   "voz": "pastor1",
+   "fala": "Vi! E ouvi! Vamos pra Belém agora!",
+   "fala_voz": "[excited] Vi! E ouvi! Vamos pra Belém agora!",
+   "ref": "Lucas 2:15"
+  },
+  {
+   "voz": "pastor2",
+   "fala": "E as ovelhas?",
+   "fala_voz": "E as ovelhas?"
+  },
+  {
+   "voz": "pastor1",
+   "fala": "As ovelhas se viram!",
+   "fala_voz": "[laughs] As ovelhas se viram!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Bíblia não diz quem ficou com as ovelhas. Mas diz que eles foram depressa. E encontraram tudo exatamente como o anjo tinha dito: Maria, José e o bebê deitado na manjedoura.",
+   "fala_voz": "A Bíblia não diz quem ficou com as ovelhas. Mas diz que eles foram depressa. E encontraram tudo exatamente como o anjo tinha dito: Maria, José e o bebê deitado na manjedoura.",
+   "ref": "Lucas 2:16"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois, saíram contando pra todo mundo o que tinham visto e ouvido. Os primeiros a espalhar a notícia do Natal foram pastores com cheiro de ovelha.",
+   "fala_voz": "Depois, saíram contando pra todo mundo o que tinham visto e ouvido. Os primeiros a espalhar a notícia do Natal foram pastores com cheiro de ovelha."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E Lucas fecha a cena com um detalhe delicado: Maria guardava todas essas coisas, e pensava nelas no seu coração.",
+   "fala_voz": "E Lucas fecha a cena com um detalhe delicado: Maria guardava todas essas coisas, e pensava nelas no seu coração.",
+   "ref": "Lucas 2:19"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Oito dias depois, o menino foi circuncidado e recebeu o nome que o anjo tinha dado: Jesus.",
+   "fala_voz": "Oito dias depois, o menino foi circuncidado e recebeu o nome que o anjo tinha dado: Jesus.",
+   "secao": "templo",
+   "ref": "Lucas 2:21"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, passados os dias da purificação, José e Maria levaram Jesus ao Templo de Jerusalém para apresentá-lo a Deus, como mandava a lei de Moisés.",
+   "fala_voz": "E, passados os dias da purificação, José e Maria levaram Jesus ao Templo de Jerusalém para apresentá-lo a Deus, como mandava a lei de Moisés.",
+   "ref": "Lucas 2:22-24"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A oferta deles diz muito: um par de rolinhas ou dois pombinhos. A lei permitia essa oferta para quem não tinha condições de oferecer um cordeiro. Era a oferta dos pobres.",
+   "fala_voz": "A oferta deles diz muito: um par de rolinhas ou dois pombinhos. A lei permitia essa oferta para quem não tinha condições de oferecer um cordeiro. Era a oferta dos pobres.",
+   "ref": "Levítico 12:8"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Templo, um homem idoso chamado Simeão esperava. Deus tinha prometido que ele não morreria antes de ver o Messias.",
+   "fala_voz": "No Templo, um homem idoso chamado Simeão esperava. Deus tinha prometido que ele não morreria antes de ver o Messias."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando viu aquele casal simples com o bebê, Simeão tomou o menino nos braços e disse:",
+   "fala_voz": "Quando viu aquele casal simples com o bebê, Simeão tomou o menino nos braços e disse:"
+  },
+  {
+   "voz": "simeao",
+   "fala": "Agora, Senhor, já podes deixar o teu servo partir em paz, como prometeste. Porque os meus olhos viram a tua salvação: luz para iluminar as nações.",
+   "fala_voz": "Agora, Senhor, já podes deixar o teu servo partir em paz, como prometeste. Porque os meus olhos viram a tua salvação: luz para iluminar as nações.",
+   "ref": "Lucas 2:29-32"
+  },
+  {
+   "voz": "narrador",
+   "fala": "José e Maria ficaram admirados com o que se dizia do menino. Mas, antes de devolvê-lo, Simeão olhou para Maria e disse uma coisa que ela nunca ia esquecer.",
+   "fala_voz": "José e Maria ficaram admirados com o que se dizia do menino. Mas, antes de devolvê-lo, Simeão olhou para Maria e disse uma coisa que ela nunca ia esquecer.",
+   "ref": "Lucas 2:33"
+  },
+  {
+   "voz": "simeao",
+   "fala": "E uma espada vai atravessar a sua própria alma.",
+   "fala_voz": "[sad] E uma espada vai atravessar a sua própria alma.",
+   "ref": "Lucas 2:35"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No meio da festa, Simeão já apontava para a cruz. Logo depois chegou Ana, uma profetisa já bem idosa, que vivia no Templo orando. Ela agradeceu a Deus, e falava do menino a todos que esperavam a libertação de Jerusalém.",
+   "fala_voz": "No meio da festa, Simeão já apontava para a cruz. Logo depois chegou Ana, uma profetisa já bem idosa, que vivia no Templo orando. Ela agradeceu a Deus, e falava do menino a todos que esperavam a libertação de Jerusalém.",
+   "ref": "Lucas 2:36-38"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, a parte do Natal que mais ganhou enfeite ao longo dos séculos: os magos.",
+   "fala_voz": "Agora, a parte do Natal que mais ganhou enfeite ao longo dos séculos: os magos.",
+   "secao": "magos",
+   "ref": "Mateus 2:1-12"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mateus diz apenas que vieram magos do Oriente. Não diz que eram reis. Não diz que eram três. E não diz o nome de nenhum deles.",
+   "fala_voz": "Mateus diz apenas que vieram magos do Oriente. Não diz que eram reis. Não diz que eram três. E não diz o nome de nenhum deles."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O número três veio dos três presentes. E os nomes Gaspar, Melchior e Baltasar só aparecem uns quinhentos anos depois, em textos e mosaicos.",
+   "fala_voz": "O número três veio dos três presentes. E os nomes Gaspar, Melchior e Baltasar só aparecem uns quinhentos anos depois, em textos e mosaicos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os magos eram, provavelmente, sábios de uma classe sacerdotal da Pérsia ou da Babilônia: gente que estudava o céu e acreditava que as estrelas anunciavam grandes acontecimentos.",
+   "fala_voz": "Os magos eram, provavelmente, sábios de uma classe sacerdotal da Pérsia ou da Babilônia: gente que estudava o céu e acreditava que as estrelas anunciavam grandes acontecimentos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os camelos? Também não estão em Mateus. Vieram de profecias que os cristãos ligaram a essa visita: Isaías fala de camelos trazendo ouro e incenso, e um salmo fala de reis trazendo presentes. Daí os magos viraram reis... e ganharam camelos.",
+   "fala_voz": "E os camelos? Também não estão em Mateus. Vieram de profecias que os cristãos ligaram a essa visita: Isaías fala de camelos trazendo ouro e incenso, e um salmo fala de reis trazendo presentes. Daí os magos viraram reis... e ganharam camelos.",
+   "ref": "Isaías 60:6 · Salmo 72:10"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o que eles viram? Ninguém sabe ao certo. Em mil seiscentos e seis, o astrônomo Johannes Kepler propôs uma resposta: no ano sete antes de Cristo, os planetas Júpiter e Saturno se encontraram três vezes no céu, na constelação de Peixes.",
+   "fala_voz": "E o que eles viram? Ninguém sabe ao certo. Em mil seiscentos e seis, o astrônomo Johannes Képler propôs uma resposta: no ano sete antes de Cristo, os planetas Júpiter e Saturno se encontraram três vezes no céu, na constelação de Peixes."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Para os astrólogos antigos, Júpiter era o planeta dos reis. Outros pesquisadores falam de um cometa, ou de uma estrela nova anotada por astrônomos chineses, por volta do ano cinco antes de Cristo.",
+   "fala_voz": "Para os astrólogos antigos, Júpiter era o planeta dos reis. Outros pesquisadores falam de um cometa, ou de uma estrela nova anotada por astrônomos chineses, por volta do ano cinco antes de Cristo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E muitos teólogos lembram que, para Mateus, o importante não é explicar a estrela. É mostrar que até o céu apontava para aquele menino, como dizia uma antiga profecia: uma estrela sairá de Jacó.",
+   "fala_voz": "E muitos teólogos lembram que, para Mateus, o importante não é explicar a estrela. É mostrar que até o céu apontava para aquele menino, como dizia uma antiga profecia: uma estrela sairá de Jacó.",
+   "ref": "Números 24:17"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Da Babilônia até Jerusalém eram mais de mil quilômetros. Meses de viagem, por desertos e estradas de caravana, atrás de um sinal no céu.",
+   "fala_voz": "Da Babilônia até Jerusalém eram mais de mil quilômetros. Meses de viagem, por desertos e estradas de caravana, atrás de um sinal no céu."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Chegando lá, os magos fizeram uma coisa lógica... e desastrosa: foram direto ao palácio do rei, em Jerusalém. Afinal, onde mais nasceria um rei?",
+   "fala_voz": "Chegando lá, os magos fizeram uma coisa lógica... e desastrosa: foram direto ao palácio do rei, em Jerusalém. Afinal, onde mais nasceria um rei?"
+  },
+  {
+   "voz": "mago",
+   "fala": "Onde está o rei dos judeus que acaba de nascer? Nós vimos a estrela dele no Oriente e viemos adorá-lo.",
+   "fala_voz": "Onde está o rei dos judeus que acaba de nascer? Nós vimos a estrela dele no Oriente e viemos adorá-lo.",
+   "ref": "Mateus 2:2"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Imagina chegar no palácio do homem mais desconfiado do mundo... e perguntar onde está o novo rei.",
+   "fala_voz": "[sarcastic] Imagina chegar no palácio do homem mais desconfiado do mundo... e perguntar onde está o novo rei."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mateus diz que Herodes ficou perturbado, e Jerusalém inteira com ele. Quando Herodes ficava nervoso, todo mundo tinha motivo pra ficar também.",
+   "fala_voz": "Mateus diz que Herodes ficou perturbado, e Jerusalém inteira com ele. Quando Herodes ficava nervoso, todo mundo tinha motivo pra ficar também."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele reuniu os sacerdotes e os escribas e perguntou onde o Messias deveria nascer. A resposta veio na hora.",
+   "fala_voz": "Ele reuniu os sacerdotes e os escribas e perguntou onde o Messias deveria nascer. A resposta veio na hora."
+  },
+  {
+   "voz": "arauto",
+   "fala": "Em Belém da Judeia. Porque assim escreveu o profeta.",
+   "fala_voz": "Em Belém da Judeia. Porque assim escreveu o profeta.",
+   "ref": "Mateus 2:5-6"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Herodes chamou os magos em segredo, descobriu quando a estrela tinha aparecido... e fez a sua melhor cara de bom moço.",
+   "fala_voz": "Herodes chamou os magos em segredo, descobriu quando a estrela tinha aparecido... e fez a sua melhor cara de bom moço."
+  },
+  {
+   "voz": "herodes",
+   "fala": "Vão e procurem com cuidado esse menino. Quando o encontrarem, me avisem... para que eu também vá adorá-lo.",
+   "fala_voz": "Vão e procurem com cuidado esse menino. Quando o encontrarem, me avisem... para que eu também vá adorá-lo.",
+   "ref": "Mateus 2:8"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Spoiler: ele não queria adorar ninguém.",
+   "fala_voz": "[sarcastic] Spóiler: ele não queria adorar ninguém."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os magos partiram, e a estrela foi à frente deles até parar sobre o lugar onde estava o menino. Mateus diz que, ao verem a estrela, eles se encheram de alegria.",
+   "fala_voz": "Os magos partiram, e a estrela foi à frente deles até parar sobre o lugar onde estava o menino. Mateus diz que, ao verem a estrela, eles se encheram de alegria.",
+   "ref": "Mateus 2:9-10"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E repara: Mateus fala de uma casa. E chama Jesus de menino, não de recém-nascido. Por isso muitos estudiosos acham que os magos chegaram meses depois, talvez mais de um ano depois.",
+   "fala_voz": "E repara: Mateus fala de uma casa. E chama Jesus de menino, não de recém-nascido. Por isso muitos estudiosos acham que os magos chegaram meses depois, talvez mais de um ano depois.",
+   "ref": "Mateus 2:11"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Eles se ajoelharam, adoraram o menino e abriram os seus tesouros: ouro, incenso e mirra.",
+   "fala_voz": "Eles se ajoelharam, adoraram o menino e abriram os seus tesouros: ouro, incenso e mirra."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Desde os primeiros séculos, os cristãos viram um sentido em cada presente. Ouro, para um rei. Incenso, que se queimava no culto a Deus. E mirra, usada para perfumar os mortos... um anúncio de que aquele menino ia sofrer.",
+   "fala_voz": "Desde os primeiros séculos, os cristãos viram um sentido em cada presente. Ouro, para um rei. Incenso, que se queimava no culto a Deus. E mirra, usada para perfumar os mortos... um anúncio de que aquele menino ia sofrer."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Avisados em sonho para não voltar até Herodes, os magos voltaram para a sua terra... por outro caminho.",
+   "fala_voz": "Avisados em sonho para não voltar até Herodes, os magos voltaram para a sua terra... por outro caminho.",
+   "ref": "Mateus 2:12"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Logo que os magos partiram, José teve outro sonho.",
+   "fala_voz": "Logo que os magos partiram, José teve outro sonho.",
+   "secao": "fuga",
+   "ref": "Mateus 2:13-23"
+  },
+  {
+   "voz": "anjo",
+   "fala": "Levante-se, pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Herodes vai procurar o menino para matá-lo.",
+   "fala_voz": "Levante-se, pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Herodes vai procurar o menino para matá-lo.",
+   "ref": "Mateus 2:13"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, de novo, José não diz nada. Levanta no meio da noite, pega a família e vai. O Egito tinha grandes comunidades judaicas, onde uma família estrangeira podia recomeçar.",
+   "fala_voz": "E, de novo, José não diz nada. Levanta no meio da noite, pega a família e vai. O Egito tinha grandes comunidades judaicas, onde uma família estrangeira podia recomeçar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mateus vê ali o eco de uma profecia de Oseias: do Egito chamei o meu filho. E a igreja do Egito guarda, até hoje, a tradição de vários lugares por onde a família teria passado.",
+   "fala_voz": "Mateus vê ali o eco de uma profecia de Oseias: do Egito chamei o meu filho. E a igreja do Egito guarda, até hoje, a tradição de vários lugares por onde a família teria passado.",
+   "ref": "Oseias 11:1 · Mateus 2:15"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Filho de Deus começou a vida como refugiado.",
+   "fala_voz": "O Filho de Deus começou a vida como refugiado."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando percebeu que os magos não voltariam, Herodes ficou furioso. E deu uma ordem cruel: matar todos os meninos de dois anos para baixo, em Belém e arredores.",
+   "fala_voz": "Quando percebeu que os magos não voltariam, Herodes ficou furioso. E deu uma ordem cruel: matar todos os meninos de dois anos para baixo, em Belém e arredores.",
+   "ref": "Mateus 2:16"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Belém era uma vila pequena, de algumas centenas de habitantes. Por isso estudiosos estimam que foram poucas crianças, provavelmente menos de vinte. Pequeno demais para os historiadores de Roma... mas não para as mães de Belém.",
+   "fala_voz": "Belém era uma vila pequena, de algumas centenas de habitantes. Por isso estudiosos estimam que foram poucas crianças, provavelmente menos de vinte. Pequeno demais para os historiadores de Roma... mas não para as mães de Belém."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mateus lembra a profecia de Jeremias: Raquel chora pelos seus filhos, e não quer ser consolada.",
+   "fala_voz": "Mateus lembra a profecia de Jeremias: Raquel chora pelos seus filhos, e não quer ser consolada.",
+   "ref": "Jeremias 31:15"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pouco tempo depois, Herodes morreu. A maioria dos historiadores coloca a morte dele no ano quatro antes de Cristo. Ou seja: Jesus nasceu alguns anos antes disso, entre sete e quatro antes de Cristo.",
+   "fala_voz": "Pouco tempo depois, Herodes morreu. A maioria dos historiadores coloca a morte dele no ano quatro antes de Cristo. Ou seja: Jesus nasceu alguns anos antes disso, entre sete e quatro antes de Cristo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então o anjo voltou a falar com José em sonho: os que queriam matar o menino já tinham morrido. E a família voltou para Nazaré. Ali Jesus cresceu, e ficou conhecido como Jesus de Nazaré.",
+   "fala_voz": "Então o anjo voltou a falar com José em sonho: os que queriam matar o menino já tinham morrido. E a família voltou para Nazaré. Ali Jesus cresceu, e ficou conhecido como Jesus de Nazaré.",
+   "ref": "Mateus 2:19-23"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Espera aí: Jesus nasceu antes de Cristo? Pois é. No ano quinhentos e vinte e cinco, um monge chamado Dionísio, o Exíguo, calculou o ano do nascimento de Jesus para montar o calendário que usamos até hoje. E errou por alguns anos.",
+   "fala_voz": "Espera aí: Jesus nasceu antes de Cristo? Pois é. No ano quinhentos e vinte e cinco, um monge chamado Dionísio, o Exíguo, calculou o ano do nascimento de Jesus para montar o calendário que usamos até hoje. E errou por alguns anos.",
+   "secao": "final"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O dia vinte e cinco de dezembro também não está na Bíblia. Ele aparece num calendário de Roma do século quatro. Uns dizem que a data substituiu uma festa pagã do sol. Outros, como o historiador Andrew McGowan, mostram que cristãos antigos calcularam a data a partir da Páscoa.",
+   "fala_voz": "O dia vinte e cinco de dezembro também não está na Bíblia. Ele aparece num calendário de Roma do século quatro. Uns dizem que a data substituiu uma festa pagã do sol. Outros, como o historiador Andrew Mac Gáuan, mostram que cristãos antigos calcularam a data a partir da Páscoa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas nada disso muda o principal. O Natal nunca foi sobre a data exata. É sobre o que aconteceu.",
+   "fala_voz": "Mas nada disso muda o principal. O Natal nunca foi sobre a data exata. É sobre o que aconteceu."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um Deus que podia ter vindo num palácio... escolheu uma casa cheia, numa vila pequena, nos braços de uma família pobre.",
+   "fala_voz": "Um Deus que podia ter vindo num palácio... escolheu uma casa cheia, numa vila pequena, nos braços de uma família pobre."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Que foi anunciado primeiro a pastores, adorado por estrangeiros, e que virou refugiado antes de aprender a andar.",
+   "fala_voz": "Que foi anunciado primeiro a pastores, adorado por estrangeiros, e que virou refugiado antes de aprender a andar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Repara em quem recebeu Jesus naquele primeiro Natal: uma moça de uma vila sem importância, um artesão que não disse uma palavra, pastores com cheiro de ovelha, estrangeiros que estudavam estrelas, e dois idosos que esperaram a vida inteira. Os poderosos... ficaram de fora.",
+   "fala_voz": "Repara em quem recebeu Jesus naquele primeiro Natal: uma moça de uma vila sem importância, um artesão que não disse uma palavra, pastores com cheiro de ovelha, estrangeiros que estudavam estrelas, e dois idosos que esperaram a vida inteira. Os poderosos... ficaram de fora."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Séculos antes, Isaías tinha escrito: o povo que andava nas trevas viu uma grande luz... porque um menino nos nasceu, um filho nos foi dado.",
+   "fala_voz": "Séculos antes, Isaías tinha escrito: o povo que andava nas trevas viu uma grande luz... porque um menino nos nasceu, um filho nos foi dado.",
+   "ref": "Isaías 9:2 e 9:6"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Emanuel. Deus conosco. Não um Deus distante, olhando de longe. Deus aqui, no meio da bagunça, da pobreza, do medo... e da esperança.",
+   "fala_voz": "Emanuel. Deus conosco. Não um Deus distante, olhando de longe. Deus aqui, no meio da bagunça, da pobreza, do medo... e da esperança."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso, neste Natal, no meio da correria, da ceia e dos presentes, a gente te convida a fazer como Maria: guardar essa história no coração.",
+   "fala_voz": "Por isso, neste Natal, no meio da correria, da ceia e dos presentes, a gente te convida a fazer como Maria: guardar essa história no coração."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daqui do canal, a gente te deseja um Natal cheio de paz, com quem você ama por perto. E, se a saudade apertar, lembra: foi exatamente pra isso que ele veio. Pra ninguém ficar sozinho no escuro.",
+   "fala_voz": "Daqui do canal, a gente te deseja um Natal cheio de paz, com quem você ama por perto. E, se a saudade apertar, lembra: foi exatamente pra isso que ele veio. Pra ninguém ficar sozinho no escuro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se essa história tocou você, compartilha com alguém que precisa ouvir. E conta aqui nos comentários: de onde você está assistindo neste Natal?",
+   "fala_voz": "Se essa história tocou você, compartilha com alguém que precisa ouvir. E conta aqui nos comentários: de onde você está assistindo neste Natal?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Feliz Natal!",
+   "fala_voz": "Feliz Natal!"
+  }
+ ],
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "maria": "RGymW84CSmfVugnA5tvA",
+  "anjo": "YNOujSUmHtgN6anjqXPf",
+  "isabel": "tafm7ExcoJRarAhYvRDv",
+  "zacarias": "X3j2R63Qu4Gdv6dsU2hB",
+  "simeao": "zJ72ys7tsUtDi2rbhNPg",
+  "herodes": "hwnuNyWkl9DjdTFykrN6",
+  "pastor1": "tS45q0QcrDHqHoaWdCDR",
+  "pastor2": "7i7dgyCkKt4c16dLtwT3",
+  "mago": "Dps47AVoFamqqkDShRDS",
+  "arauto": "rpNe0HOx7heUulPiOEaG"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "maria": "Roberta (Smooth and Confident)",
+  "anjo": "Victor Power",
+  "isabel": "Ester",
+  "zacarias": "Moutella",
+  "simeao": "Begonsi",
+  "herodes": "Adriano",
+  "pastor1": "Lax",
+  "pastor2": "David",
+  "mago": "Fabio Oliveira",
+  "arauto": "Diego"
+ }
+}
