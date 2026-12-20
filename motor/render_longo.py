@@ -439,6 +439,57 @@ def trilha(planos, linha_fotos, duracao):
     return SFX.mixar(ev, duracao)
 
 
+def ganho_db(voz, de, dur, alvo=-14.0):
+    """ganho FIXO que leva a voz a -14 LUFS (medido antes, numa passada separada).
+    Nada de loudnorm no meio da mixagem: ele segura ~3 s de audio e o amix cortava o FIM da narracao."""
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-ss", f"{de:.3f}", "-t", f"{dur:.3f}", "-i", voz,
+                          "-af", "ebur128=framelog=quiet", "-f", "null", "-"], capture_output=True, text=True).stderr
+    medido = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", err)[-1])
+    return alvo - medido
+
+
+def duracao_stream(arq, tipo):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", tipo, "-show_entries", "stream=duration",
+                          "-of", "csv=p=0", arq], capture_output=True, text=True).stdout.strip()
+    return float(out)
+
+
+def montar_audio(video, voz, ef, mus, dur, de, saida, musica, tempos=None):
+    """junta voz + efeitos + trilha ao video e CONFERE que o audio vai ate o fim, com a ultima fala audivel"""
+    tmp = saida[:-4] + ".tmp.mp4"
+    if voz:
+        g = ganho_db(voz, de, dur)
+        filtro = (f"[1:a]atrim=start={de}:duration={dur},asetpts=PTS-STARTPTS,aresample=48000,volume={g:.2f}dB[v];"
+                  f"[2:a]aresample=48000,volume=0.32[e];[3:a]aresample=48000,volume={musica}[m];"
+                  "[v][e][m]amix=inputs=3:normalize=0:duration=longest,apad,"
+                  "alimiter=limit=0.84:level=0:latency=1,pan=stereo|c0=c0|c1=c0[a]")
+        entradas = ["-i", voz, "-i", ef, "-i", mus]
+    else:
+        filtro = (f"[1:a]aresample=48000,volume=0.6[e];[2:a]aresample=48000,volume={musica * 2}[m];"
+                  "[e][m]amix=inputs=2:normalize=0:duration=longest,apad,alimiter=limit=0.84:level=0:latency=1,"
+                  "pan=stereo|c0=c0|c1=c0[a]")
+        entradas = ["-i", ef, "-i", mus]
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video] + entradas +
+                   ["-filter_complex", filtro, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
+                    "-t", f"{dur:.3f}", "-movflags", "+faststart", tmp], check=True)
+    # conferencia 1: o audio tem de durar o mesmo que o video
+    dv, da = duracao_stream(tmp, "v"), duracao_stream(tmp, "a")
+    if da < dv - 0.1:
+        sys.exit(f"ERRO: o audio acaba {dv - da:.2f}s antes do video em {saida}")
+    # conferencia 2: a ultima fala tem de estar audivel (bem acima do fundo que sobra no fim)
+    if tempos:
+        bruto = subprocess.run(["ffmpeg", "-v", "error", "-i", tmp, "-map", "0:a", "-ac", "1", "-ar", "16000",
+                                "-f", "f32le", "pipe:1"], capture_output=True).stdout
+        x = np.frombuffer(bruto, dtype=np.float32).astype(np.float64)
+        rms = lambda a, b: np.sqrt(np.mean(x[int(a * 16000):max(int(a * 16000) + 1, int(b * 16000))] ** 2)) + 1e-9
+        ult = [p for p in tempos["palavras"] if p["fim"] - de <= dur][-3:]
+        fala = rms(ult[0]["ini"] - de, ult[-1]["fim"] - de)
+        fundo = rms(dur - 0.8, dur - 0.05)
+        if 20 * np.log10(fala / fundo) < 6:
+            sys.exit(f"ERRO: a ultima fala ('{' '.join(p['w'] for p in ult)}') nao esta audivel em {saida}")
+    os.replace(tmp, saida)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("roteiro")
@@ -453,6 +504,7 @@ def main():
     ap.add_argument("--de", type=float, default=None)
     ap.add_argument("--ate", type=float, default=None)
     ap.add_argument("--musica", type=float, default=0.10)
+    ap.add_argument("--remux", action="store_true", help="refaz so o audio de um video ja renderizado")
     a = ap.parse_args()
     L = Layout(a.vertical)
     roteiro = json.load(open(a.roteiro, encoding="utf-8"))
@@ -466,6 +518,16 @@ def main():
     motor = Motor(planos, linha, fim, a.midia, base.Emojis(a.emojis), creditos, L)
     pasta = os.path.dirname(os.path.abspath(a.saida))
     nome = os.path.splitext(os.path.basename(a.saida))[0]
+
+    if a.remux:
+        video = os.path.join(pasta, f"{nome}_video.mp4")
+        if not os.path.exists(video):
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", a.saida, "-map", "0:v", "-c", "copy", video], check=True)
+        dur = duracao_stream(video, "v")
+        montar_audio(video, a.voz, os.path.join(pasta, f"{nome}_efeitos.wav"), os.path.join(pasta, f"{nome}_musica.wav"),
+                     dur, 0.0, a.saida, a.musica, tempos if a.voz else None)
+        print(f"audio refeito: {a.saida} ({dur:.1f}s)")
+        return
 
     if a.stills:
         for ts in a.stills.split(","):
@@ -510,19 +572,7 @@ def main():
     sf.write(ef, efeitos, SFX.SR)
     mus = os.path.join(pasta, f"{nome}_musica.wav")
     sf.write(mus, SFX.caixinha_de_musica(dur), SFX.SR)
-    tmp = a.saida[:-4] + ".tmp.mp4"
-    if a.voz:
-        filtro = (f"[1:a]atrim=start={de}:duration={dur},asetpts=PTS-STARTPTS,aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[v];"
-                  f"[2:a]volume=0.32[e];[3:a]volume={a.musica}[m];"
-                  "[v][e][m]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89:level=0,aresample=48000,pan=stereo|c0=c0|c1=c0[a]")
-        entradas = ["-i", a.voz, "-i", ef, "-i", mus]
-    else:
-        filtro = f"[1:a]volume=0.6[e];[2:a]volume={a.musica * 2}[m];[e][m]amix=inputs=2:normalize=0,loudnorm=I=-20:TP=-2,aresample=48000,pan=stereo|c0=c0|c1=c0[a]"
-        entradas = ["-i", ef, "-i", mus]
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video] + entradas +
-                   ["-filter_complex", filtro, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
-                    "-t", f"{dur:.3f}", "-movflags", "+faststart", tmp], check=True)
-    os.replace(tmp, a.saida)
+    montar_audio(video, a.voz, ef, mus, dur, de, a.saida, a.musica, tempos if a.voz else None)
     print(f"pronto: {a.saida} ({dur:.1f}s)")
 
 
