@@ -1,0 +1,855 @@
+{
+ "texto": "O povo tem três corações, e você aí com um só reclamando que está cansado. E o melhor, quando ele nada, o coração principal simplesmente para. Por isso, o povo prefere andar. Nadar cansa, ele te entende. Ah, e o sangue dele é azul. Azul! O bicho é literalmente da realeza, e mora num buraco de pedra. Pose de rico, vida de aluguel. Agora o mais bizarro. Dois terços dos neurônios dele ficam nos braços. Cada braço praticamente pensa sozinho. É tipo ter oito estagiários. Só que eles trabalham. E pra fechar, ele provavelmente nem enxerga cores. Mesmo assim, é o mestre da camuflagem. Dá o tônico e se veste melhor que você. Segue o canal, que amanhã tem bicho ainda mais esquisito.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.54,
+   "texto": "O povo tem três corações, e você aí com um só reclamando que está cansado.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.88
+    },
+    {
+     "w": "povo",
+     "ini": 0.26,
+     "fim": 0.62,
+     "p": 0.9
+    },
+    {
+     "w": "tem",
+     "ini": 0.62,
+     "fim": 0.86,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 0.86,
+     "fim": 1.28,
+     "p": 0.79
+    },
+    {
+     "w": "corações,",
+     "ini": 1.28,
+     "fim": 1.88,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 2.38,
+     "fim": 2.52,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 2.52,
+     "fim": 2.76,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 2.76,
+     "fim": 3.06,
+     "p": 0.87
+    },
+    {
+     "w": "com",
+     "ini": 3.06,
+     "fim": 3.36,
+     "p": 0.47
+    },
+    {
+     "w": "um",
+     "ini": 3.36,
+     "fim": 3.52,
+     "p": 0.98
+    },
+    {
+     "w": "só",
+     "ini": 3.52,
+     "fim": 3.86,
+     "p": 1.0
+    },
+    {
+     "w": "reclamando",
+     "ini": 3.86,
+     "fim": 4.64,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 4.64,
+     "fim": 4.78,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 4.78,
+     "fim": 4.88,
+     "p": 0.61
+    },
+    {
+     "w": "cansado.",
+     "ini": 4.88,
+     "fim": 5.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.8,
+   "fim": 10.12,
+   "texto": "E o melhor, quando ele nada, o coração principal simplesmente para.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 5.8,
+     "fim": 6.02,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 6.02,
+     "fim": 6.08,
+     "p": 0.98
+    },
+    {
+     "w": "melhor,",
+     "ini": 6.08,
+     "fim": 6.3,
+     "p": 1.0
+    },
+    {
+     "w": "quando",
+     "ini": 6.78,
+     "fim": 6.94,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 6.94,
+     "fim": 7.12,
+     "p": 1.0
+    },
+    {
+     "w": "nada,",
+     "ini": 7.12,
+     "fim": 7.46,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 7.8,
+     "fim": 7.8,
+     "p": 1.0
+    },
+    {
+     "w": "coração",
+     "ini": 7.8,
+     "fim": 8.04,
+     "p": 1.0
+    },
+    {
+     "w": "principal",
+     "ini": 8.04,
+     "fim": 8.58,
+     "p": 1.0
+    },
+    {
+     "w": "simplesmente",
+     "ini": 8.58,
+     "fim": 9.2,
+     "p": 0.99
+    },
+    {
+     "w": "para.",
+     "ini": 9.2,
+     "fim": 10.12,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 10.72,
+   "fim": 12.7,
+   "texto": "Por isso, o povo prefere andar.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 10.72,
+     "fim": 11.32,
+     "p": 0.72
+    },
+    {
+     "w": "isso,",
+     "ini": 11.32,
+     "fim": 11.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 11.74,
+     "fim": 11.84,
+     "p": 1.0
+    },
+    {
+     "w": "povo",
+     "ini": 11.84,
+     "fim": 12.0,
+     "p": 1.0
+    },
+    {
+     "w": "prefere",
+     "ini": 12.0,
+     "fim": 12.4,
+     "p": 0.91
+    },
+    {
+     "w": "andar.",
+     "ini": 12.4,
+     "fim": 12.7,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 13.14,
+   "fim": 14.86,
+   "texto": "Nadar cansa, ele te entende.",
+   "palavras": [
+    {
+     "w": "Nadar",
+     "ini": 13.14,
+     "fim": 13.38,
+     "p": 0.73
+    },
+    {
+     "w": "cansa,",
+     "ini": 13.38,
+     "fim": 13.9,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 14.08,
+     "fim": 14.3,
+     "p": 0.91
+    },
+    {
+     "w": "te",
+     "ini": 14.3,
+     "fim": 14.44,
+     "p": 0.99
+    },
+    {
+     "w": "entende.",
+     "ini": 14.44,
+     "fim": 14.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.34,
+   "fim": 17.22,
+   "texto": "Ah, e o sangue dele é azul.",
+   "palavras": [
+    {
+     "w": "Ah,",
+     "ini": 15.34,
+     "fim": 15.48,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 15.8,
+     "fim": 15.86,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 15.86,
+     "fim": 15.94,
+     "p": 0.99
+    },
+    {
+     "w": "sangue",
+     "ini": 15.94,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 16.3,
+     "fim": 16.5,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 16.5,
+     "fim": 16.78,
+     "p": 0.99
+    },
+    {
+     "w": "azul.",
+     "ini": 16.78,
+     "fim": 17.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.6,
+   "fim": 22.68,
+   "texto": "Azul! O bicho é literalmente da realeza, e mora num buraco de pedra.",
+   "palavras": [
+    {
+     "w": "Azul!",
+     "ini": 17.6,
+     "fim": 18.2,
+     "p": 0.89
+    },
+    {
+     "w": "O",
+     "ini": 18.58,
+     "fim": 18.68,
+     "p": 0.99
+    },
+    {
+     "w": "bicho",
+     "ini": 18.68,
+     "fim": 18.92,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 18.92,
+     "fim": 19.04,
+     "p": 0.99
+    },
+    {
+     "w": "literalmente",
+     "ini": 19.04,
+     "fim": 19.88,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 19.88,
+     "fim": 20.06,
+     "p": 1.0
+    },
+    {
+     "w": "realeza,",
+     "ini": 20.06,
+     "fim": 20.64,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 20.9,
+     "fim": 21.1,
+     "p": 0.99
+    },
+    {
+     "w": "mora",
+     "ini": 21.1,
+     "fim": 21.46,
+     "p": 0.98
+    },
+    {
+     "w": "num",
+     "ini": 21.46,
+     "fim": 21.58,
+     "p": 0.89
+    },
+    {
+     "w": "buraco",
+     "ini": 21.58,
+     "fim": 22.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 22.02,
+     "fim": 22.18,
+     "p": 1.0
+    },
+    {
+     "w": "pedra.",
+     "ini": 22.18,
+     "fim": 22.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.04,
+   "fim": 24.8,
+   "texto": "Pose de rico, vida de aluguel.",
+   "palavras": [
+    {
+     "w": "Pose",
+     "ini": 23.04,
+     "fim": 23.28,
+     "p": 0.58
+    },
+    {
+     "w": "de",
+     "ini": 23.28,
+     "fim": 23.46,
+     "p": 0.99
+    },
+    {
+     "w": "rico,",
+     "ini": 23.46,
+     "fim": 23.78,
+     "p": 0.97
+    },
+    {
+     "w": "vida",
+     "ini": 24.08,
+     "fim": 24.34,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 24.34,
+     "fim": 24.5,
+     "p": 1.0
+    },
+    {
+     "w": "aluguel.",
+     "ini": 24.5,
+     "fim": 24.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 25.22,
+   "fim": 26.48,
+   "texto": "Agora o mais bizarro.",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 25.22,
+     "fim": 25.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 25.48,
+     "fim": 25.68,
+     "p": 0.63
+    },
+    {
+     "w": "mais",
+     "ini": 25.68,
+     "fim": 25.92,
+     "p": 1.0
+    },
+    {
+     "w": "bizarro.",
+     "ini": 25.92,
+     "fim": 26.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.48,
+   "fim": 29.62,
+   "texto": "Dois terços dos neurônios dele ficam nos braços.",
+   "palavras": [
+    {
+     "w": "Dois",
+     "ini": 26.48,
+     "fim": 27.18,
+     "p": 0.53
+    },
+    {
+     "w": "terços",
+     "ini": 27.18,
+     "fim": 27.6,
+     "p": 0.96
+    },
+    {
+     "w": "dos",
+     "ini": 27.6,
+     "fim": 27.78,
+     "p": 0.98
+    },
+    {
+     "w": "neurônios",
+     "ini": 27.78,
+     "fim": 28.3,
+     "p": 0.98
+    },
+    {
+     "w": "dele",
+     "ini": 28.3,
+     "fim": 28.56,
+     "p": 0.96
+    },
+    {
+     "w": "ficam",
+     "ini": 28.56,
+     "fim": 28.96,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 28.96,
+     "fim": 29.1,
+     "p": 0.97
+    },
+    {
+     "w": "braços.",
+     "ini": 29.1,
+     "fim": 29.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.02,
+   "fim": 32.24,
+   "texto": "Cada braço praticamente pensa sozinho.",
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 30.02,
+     "fim": 30.22,
+     "p": 0.99
+    },
+    {
+     "w": "braço",
+     "ini": 30.22,
+     "fim": 30.76,
+     "p": 1.0
+    },
+    {
+     "w": "praticamente",
+     "ini": 30.76,
+     "fim": 31.16,
+     "p": 0.94
+    },
+    {
+     "w": "pensa",
+     "ini": 31.16,
+     "fim": 31.7,
+     "p": 1.0
+    },
+    {
+     "w": "sozinho.",
+     "ini": 31.7,
+     "fim": 32.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.56,
+   "fim": 34.0,
+   "texto": "É tipo ter oito estagiários.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 32.56,
+     "fim": 32.66,
+     "p": 0.99
+    },
+    {
+     "w": "tipo",
+     "ini": 32.66,
+     "fim": 32.82,
+     "p": 0.98
+    },
+    {
+     "w": "ter",
+     "ini": 32.82,
+     "fim": 33.06,
+     "p": 0.99
+    },
+    {
+     "w": "oito",
+     "ini": 33.06,
+     "fim": 33.32,
+     "p": 0.87
+    },
+    {
+     "w": "estagiários.",
+     "ini": 33.32,
+     "fim": 34.0,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 34.38,
+   "fim": 35.76,
+   "texto": "Só que eles trabalham.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 34.38,
+     "fim": 34.88,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 34.88,
+     "fim": 35.04,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 35.04,
+     "fim": 35.16,
+     "p": 0.99
+    },
+    {
+     "w": "trabalham.",
+     "ini": 35.16,
+     "fim": 35.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 36.16,
+   "fim": 39.34,
+   "texto": "E pra fechar, ele provavelmente nem enxerga cores.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 36.16,
+     "fim": 36.24,
+     "p": 0.94
+    },
+    {
+     "w": "pra",
+     "ini": 36.24,
+     "fim": 36.38,
+     "p": 0.67
+    },
+    {
+     "w": "fechar,",
+     "ini": 36.38,
+     "fim": 36.86,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 37.08,
+     "fim": 37.24,
+     "p": 1.0
+    },
+    {
+     "w": "provavelmente",
+     "ini": 37.24,
+     "fim": 38.06,
+     "p": 1.0
+    },
+    {
+     "w": "nem",
+     "ini": 38.06,
+     "fim": 38.44,
+     "p": 0.99
+    },
+    {
+     "w": "enxerga",
+     "ini": 38.44,
+     "fim": 38.96,
+     "p": 0.99
+    },
+    {
+     "w": "cores.",
+     "ini": 38.96,
+     "fim": 39.34,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 39.78,
+   "fim": 42.08,
+   "texto": "Mesmo assim, é o mestre da camuflagem.",
+   "palavras": [
+    {
+     "w": "Mesmo",
+     "ini": 39.78,
+     "fim": 40.12,
+     "p": 1.0
+    },
+    {
+     "w": "assim,",
+     "ini": 40.12,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 40.66,
+     "fim": 40.74,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 40.74,
+     "fim": 40.82,
+     "p": 1.0
+    },
+    {
+     "w": "mestre",
+     "ini": 40.82,
+     "fim": 41.38,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 41.38,
+     "fim": 41.46,
+     "p": 0.99
+    },
+    {
+     "w": "camuflagem.",
+     "ini": 41.46,
+     "fim": 42.08,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 42.44,
+   "fim": 44.74,
+   "texto": "Dá o tônico e se veste melhor que você.",
+   "palavras": [
+    {
+     "w": "Dá",
+     "ini": 42.44,
+     "fim": 42.58,
+     "p": 0.37
+    },
+    {
+     "w": "o",
+     "ini": 42.58,
+     "fim": 42.7,
+     "p": 0.96
+    },
+    {
+     "w": "tônico",
+     "ini": 42.7,
+     "fim": 43.1,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 43.1,
+     "fim": 43.52,
+     "p": 0.74
+    },
+    {
+     "w": "se",
+     "ini": 43.52,
+     "fim": 43.64,
+     "p": 0.99
+    },
+    {
+     "w": "veste",
+     "ini": 43.64,
+     "fim": 43.94,
+     "p": 0.97
+    },
+    {
+     "w": "melhor",
+     "ini": 43.94,
+     "fim": 44.24,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 44.24,
+     "fim": 44.42,
+     "p": 0.98
+    },
+    {
+     "w": "você.",
+     "ini": 44.42,
+     "fim": 44.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.12,
+   "fim": 48.2,
+   "texto": "Segue o canal, que amanhã tem bicho ainda mais esquisito.",
+   "palavras": [
+    {
+     "w": "Segue",
+     "ini": 45.12,
+     "fim": 45.44,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 45.44,
+     "fim": 45.54,
+     "p": 0.99
+    },
+    {
+     "w": "canal,",
+     "ini": 45.54,
+     "fim": 45.76,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 46.04,
+     "fim": 46.08,
+     "p": 0.98
+    },
+    {
+     "w": "amanhã",
+     "ini": 46.08,
+     "fim": 46.44,
+     "p": 0.93
+    },
+    {
+     "w": "tem",
+     "ini": 46.44,
+     "fim": 46.56,
+     "p": 1.0
+    },
+    {
+     "w": "bicho",
+     "ini": 46.56,
+     "fim": 46.9,
+     "p": 0.98
+    },
+    {
+     "w": "ainda",
+     "ini": 46.9,
+     "fim": 47.1,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 47.1,
+     "fim": 47.58,
+     "p": 1.0
+    },
+    {
+     "w": "esquisito.",
+     "ini": 47.58,
+     "fim": 48.2,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

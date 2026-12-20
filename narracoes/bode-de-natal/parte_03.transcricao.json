@@ -1,0 +1,1430 @@
+{
+ "texto": "Em 2023 foram as gralhas. A palha daquele ano veio cheia de sementes, e os pássaros foram desmontando o bode aos poucos, bicada por bicada. Em 2024 ele sobreviveu inteiro, mas viralizou um vídeo falso, feito com inteligência artificial, mostrando o bode pegando fogo. O bode lá, de pé, e a internet já tinha queimado ele. Em 2025 o bode sobreviveu aos incendiários, aos pássaros e as fake news, e foi derrubado pelo vento. A tempestade jorranês passou por Eveli dois dias depois do natal e deitou o bode no chão. E agora, em 2026, o bode completa 60 anos. Ganhou estrutura nova de madeira e palha de trigo, mais grossa, que é pra ver se os passarinhos desistem. Foi inaugurado no dia 29 de novembro, e até a gravação deste vídeo ele continuava de pé. Dá até pra assistir ao vivo 24 horas pela câmera oficial da cidade. E sabe o que acontece com o bode quando ele sobrevive? Em janeiro desmontam tudo e a palha vira calor e energia pra cidade. Ou seja, de um jeito ou de outro, esse bode sempre termina esquentando Eveli. Agora me conta aí nos comentários. Esse ano ele chega inteiro em janeiro e se inscreve no canal, porque tradição bizarra é o que não falta. E a próxima é ainda mais estranha.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.68,
+   "texto": "Em 2023 foram as gralhas. A palha daquele ano veio cheia de sementes,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.96
+    },
+    {
+     "w": "2023",
+     "ini": 0.16,
+     "fim": 0.82,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 0.82,
+     "fim": 1.66,
+     "p": 0.49
+    },
+    {
+     "w": "as",
+     "ini": 1.66,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "gralhas.",
+     "ini": 1.94,
+     "fim": 2.4,
+     "p": 0.82
+    },
+    {
+     "w": "A",
+     "ini": 2.92,
+     "fim": 3.12,
+     "p": 0.99
+    },
+    {
+     "w": "palha",
+     "ini": 3.12,
+     "fim": 3.46,
+     "p": 0.98
+    },
+    {
+     "w": "daquele",
+     "ini": 3.46,
+     "fim": 3.72,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 3.72,
+     "fim": 4.04,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 4.04,
+     "fim": 4.26,
+     "p": 1.0
+    },
+    {
+     "w": "cheia",
+     "ini": 4.26,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.86,
+     "fim": 5.02,
+     "p": 1.0
+    },
+    {
+     "w": "sementes,",
+     "ini": 5.02,
+     "fim": 5.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 5.82,
+   "fim": 8.96,
+   "texto": "e os pássaros foram desmontando o bode aos poucos,",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 5.82,
+     "fim": 6.04,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 6.04,
+     "fim": 6.22,
+     "p": 1.0
+    },
+    {
+     "w": "pássaros",
+     "ini": 6.22,
+     "fim": 6.64,
+     "p": 0.99
+    },
+    {
+     "w": "foram",
+     "ini": 6.64,
+     "fim": 6.94,
+     "p": 1.0
+    },
+    {
+     "w": "desmontando",
+     "ini": 6.94,
+     "fim": 7.82,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.82,
+     "fim": 8.02,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 8.02,
+     "fim": 8.24,
+     "p": 0.75
+    },
+    {
+     "w": "aos",
+     "ini": 8.24,
+     "fim": 8.4,
+     "p": 1.0
+    },
+    {
+     "w": "poucos,",
+     "ini": 8.4,
+     "fim": 8.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.46,
+   "fim": 14.46,
+   "texto": "bicada por bicada. Em 2024 ele sobreviveu inteiro,",
+   "palavras": [
+    {
+     "w": "bicada",
+     "ini": 9.46,
+     "fim": 10.1,
+     "p": 0.73
+    },
+    {
+     "w": "por",
+     "ini": 10.1,
+     "fim": 10.5,
+     "p": 0.99
+    },
+    {
+     "w": "bicada.",
+     "ini": 10.5,
+     "fim": 11.04,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 11.62,
+     "fim": 11.76,
+     "p": 1.0
+    },
+    {
+     "w": "2024",
+     "ini": 11.76,
+     "fim": 12.52,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 12.52,
+     "fim": 13.16,
+     "p": 0.64
+    },
+    {
+     "w": "sobreviveu",
+     "ini": 13.16,
+     "fim": 13.84,
+     "p": 0.99
+    },
+    {
+     "w": "inteiro,",
+     "ini": 13.84,
+     "fim": 14.46,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 14.96,
+   "fim": 20.88,
+   "texto": "mas viralizou um vídeo falso, feito com inteligência artificial, mostrando o bode pegando fogo.",
+   "palavras": [
+    {
+     "w": "mas",
+     "ini": 14.96,
+     "fim": 15.26,
+     "p": 1.0
+    },
+    {
+     "w": "viralizou",
+     "ini": 15.26,
+     "fim": 15.94,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 15.94,
+     "fim": 16.04,
+     "p": 0.99
+    },
+    {
+     "w": "vídeo",
+     "ini": 16.04,
+     "fim": 16.2,
+     "p": 0.99
+    },
+    {
+     "w": "falso,",
+     "ini": 16.2,
+     "fim": 16.82,
+     "p": 0.99
+    },
+    {
+     "w": "feito",
+     "ini": 17.02,
+     "fim": 17.26,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 17.26,
+     "fim": 17.48,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 17.48,
+     "fim": 18.04,
+     "p": 0.99
+    },
+    {
+     "w": "artificial,",
+     "ini": 18.04,
+     "fim": 18.74,
+     "p": 0.99
+    },
+    {
+     "w": "mostrando",
+     "ini": 19.02,
+     "fim": 19.44,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 19.44,
+     "fim": 19.7,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 19.7,
+     "fim": 19.92,
+     "p": 0.99
+    },
+    {
+     "w": "pegando",
+     "ini": 19.92,
+     "fim": 20.36,
+     "p": 0.99
+    },
+    {
+     "w": "fogo.",
+     "ini": 20.36,
+     "fim": 20.88,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.2,
+   "fim": 25.46,
+   "texto": "O bode lá, de pé, e a internet já tinha queimado ele.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 21.2,
+     "fim": 21.36,
+     "p": 0.98
+    },
+    {
+     "w": "bode",
+     "ini": 21.36,
+     "fim": 21.64,
+     "p": 0.99
+    },
+    {
+     "w": "lá,",
+     "ini": 21.64,
+     "fim": 21.9,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 22.28,
+     "fim": 22.34,
+     "p": 1.0
+    },
+    {
+     "w": "pé,",
+     "ini": 22.34,
+     "fim": 22.66,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 23.1,
+     "fim": 23.2,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 23.2,
+     "fim": 23.26,
+     "p": 1.0
+    },
+    {
+     "w": "internet",
+     "ini": 23.26,
+     "fim": 23.68,
+     "p": 0.96
+    },
+    {
+     "w": "já",
+     "ini": 23.68,
+     "fim": 24.1,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 24.1,
+     "fim": 24.52,
+     "p": 1.0
+    },
+    {
+     "w": "queimado",
+     "ini": 24.52,
+     "fim": 25.16,
+     "p": 1.0
+    },
+    {
+     "w": "ele.",
+     "ini": 25.16,
+     "fim": 25.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.46,
+   "fim": 31.94,
+   "texto": "Em 2025 o bode sobreviveu aos incendiários, aos pássaros e as fake news,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 25.46,
+     "fim": 26.18,
+     "p": 0.03
+    },
+    {
+     "w": "2025",
+     "ini": 26.18,
+     "fim": 26.92,
+     "p": 0.82
+    },
+    {
+     "w": "o",
+     "ini": 26.92,
+     "fim": 27.96,
+     "p": 0.13
+    },
+    {
+     "w": "bode",
+     "ini": 27.96,
+     "fim": 28.18,
+     "p": 0.55
+    },
+    {
+     "w": "sobreviveu",
+     "ini": 28.18,
+     "fim": 28.9,
+     "p": 0.99
+    },
+    {
+     "w": "aos",
+     "ini": 28.9,
+     "fim": 29.04,
+     "p": 0.98
+    },
+    {
+     "w": "incendiários,",
+     "ini": 29.04,
+     "fim": 29.78,
+     "p": 0.98
+    },
+    {
+     "w": "aos",
+     "ini": 30.18,
+     "fim": 30.34,
+     "p": 0.98
+    },
+    {
+     "w": "pássaros",
+     "ini": 30.34,
+     "fim": 30.9,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 30.9,
+     "fim": 31.28,
+     "p": 0.96
+    },
+    {
+     "w": "as",
+     "ini": 31.28,
+     "fim": 31.48,
+     "p": 0.51
+    },
+    {
+     "w": "fake",
+     "ini": 31.48,
+     "fim": 31.64,
+     "p": 0.94
+    },
+    {
+     "w": "news,",
+     "ini": 31.64,
+     "fim": 31.94,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 32.42,
+   "fim": 40.68,
+   "texto": "e foi derrubado pelo vento. A tempestade jorranês passou por Eveli dois dias depois do natal e deitou o bode no chão.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 32.42,
+     "fim": 32.66,
+     "p": 0.95
+    },
+    {
+     "w": "foi",
+     "ini": 32.66,
+     "fim": 32.8,
+     "p": 1.0
+    },
+    {
+     "w": "derrubado",
+     "ini": 32.8,
+     "fim": 33.42,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 33.42,
+     "fim": 33.84,
+     "p": 0.99
+    },
+    {
+     "w": "vento.",
+     "ini": 33.84,
+     "fim": 34.46,
+     "p": 0.99
+    },
+    {
+     "w": "A",
+     "ini": 34.8,
+     "fim": 34.92,
+     "p": 0.96
+    },
+    {
+     "w": "tempestade",
+     "ini": 34.92,
+     "fim": 35.48,
+     "p": 1.0
+    },
+    {
+     "w": "jorranês",
+     "ini": 35.48,
+     "fim": 36.12,
+     "p": 0.65
+    },
+    {
+     "w": "passou",
+     "ini": 36.12,
+     "fim": 36.48,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 36.48,
+     "fim": 36.74,
+     "p": 0.99
+    },
+    {
+     "w": "Eveli",
+     "ini": 36.74,
+     "fim": 37.2,
+     "p": 0.57
+    },
+    {
+     "w": "dois",
+     "ini": 37.2,
+     "fim": 37.5,
+     "p": 0.88
+    },
+    {
+     "w": "dias",
+     "ini": 37.5,
+     "fim": 37.88,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 37.88,
+     "fim": 38.26,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 38.26,
+     "fim": 38.5,
+     "p": 1.0
+    },
+    {
+     "w": "natal",
+     "ini": 38.5,
+     "fim": 38.9,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 38.9,
+     "fim": 39.3,
+     "p": 0.9
+    },
+    {
+     "w": "deitou",
+     "ini": 39.3,
+     "fim": 39.8,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 39.8,
+     "fim": 40.0,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 40.0,
+     "fim": 40.22,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 40.22,
+     "fim": 40.4,
+     "p": 0.99
+    },
+    {
+     "w": "chão.",
+     "ini": 40.4,
+     "fim": 40.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.18,
+   "fim": 48.68,
+   "texto": "E agora, em 2026, o bode completa 60 anos. Ganhou estrutura nova de madeira e palha de trigo,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 41.18,
+     "fim": 41.26,
+     "p": 0.7
+    },
+    {
+     "w": "agora,",
+     "ini": 41.26,
+     "fim": 41.56,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 41.86,
+     "fim": 41.96,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 41.96,
+     "fim": 42.94,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 43.5,
+     "fim": 43.5,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 43.5,
+     "fim": 43.74,
+     "p": 0.99
+    },
+    {
+     "w": "completa",
+     "ini": 43.74,
+     "fim": 44.26,
+     "p": 0.99
+    },
+    {
+     "w": "60",
+     "ini": 44.26,
+     "fim": 44.84,
+     "p": 0.89
+    },
+    {
+     "w": "anos.",
+     "ini": 44.84,
+     "fim": 45.44,
+     "p": 1.0
+    },
+    {
+     "w": "Ganhou",
+     "ini": 45.86,
+     "fim": 46.16,
+     "p": 1.0
+    },
+    {
+     "w": "estrutura",
+     "ini": 46.16,
+     "fim": 46.64,
+     "p": 0.92
+    },
+    {
+     "w": "nova",
+     "ini": 46.64,
+     "fim": 47.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 47.02,
+     "fim": 47.26,
+     "p": 0.99
+    },
+    {
+     "w": "madeira",
+     "ini": 47.26,
+     "fim": 47.76,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 47.76,
+     "fim": 47.88,
+     "p": 1.0
+    },
+    {
+     "w": "palha",
+     "ini": 47.88,
+     "fim": 48.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 48.16,
+     "fim": 48.3,
+     "p": 0.97
+    },
+    {
+     "w": "trigo,",
+     "ini": 48.3,
+     "fim": 48.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 48.82,
+   "fim": 54.54,
+   "texto": "mais grossa, que é pra ver se os passarinhos desistem. Foi inaugurado no dia 29 de novembro,",
+   "palavras": [
+    {
+     "w": "mais",
+     "ini": 48.82,
+     "fim": 49.06,
+     "p": 0.94
+    },
+    {
+     "w": "grossa,",
+     "ini": 49.06,
+     "fim": 49.52,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 49.78,
+     "fim": 49.86,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 49.86,
+     "fim": 49.96,
+     "p": 0.99
+    },
+    {
+     "w": "pra",
+     "ini": 49.96,
+     "fim": 50.02,
+     "p": 0.56
+    },
+    {
+     "w": "ver",
+     "ini": 50.02,
+     "fim": 50.26,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 50.26,
+     "fim": 50.38,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 50.38,
+     "fim": 50.48,
+     "p": 0.95
+    },
+    {
+     "w": "passarinhos",
+     "ini": 50.48,
+     "fim": 50.96,
+     "p": 0.97
+    },
+    {
+     "w": "desistem.",
+     "ini": 50.96,
+     "fim": 51.5,
+     "p": 0.78
+    },
+    {
+     "w": "Foi",
+     "ini": 51.86,
+     "fim": 52.06,
+     "p": 0.99
+    },
+    {
+     "w": "inaugurado",
+     "ini": 52.06,
+     "fim": 52.58,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 52.58,
+     "fim": 52.76,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 52.76,
+     "fim": 52.98,
+     "p": 1.0
+    },
+    {
+     "w": "29",
+     "ini": 52.98,
+     "fim": 53.66,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 53.66,
+     "fim": 54.0,
+     "p": 1.0
+    },
+    {
+     "w": "novembro,",
+     "ini": 54.0,
+     "fim": 54.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.54,
+   "fim": 61.86,
+   "texto": "e até a gravação deste vídeo ele continuava de pé. Dá até pra assistir ao vivo 24 horas pela câmera",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 54.54,
+     "fim": 54.96,
+     "p": 0.61
+    },
+    {
+     "w": "até",
+     "ini": 54.96,
+     "fim": 55.22,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 55.22,
+     "fim": 55.34,
+     "p": 0.99
+    },
+    {
+     "w": "gravação",
+     "ini": 55.34,
+     "fim": 55.86,
+     "p": 1.0
+    },
+    {
+     "w": "deste",
+     "ini": 55.86,
+     "fim": 56.08,
+     "p": 0.95
+    },
+    {
+     "w": "vídeo",
+     "ini": 56.08,
+     "fim": 56.46,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 56.46,
+     "fim": 56.84,
+     "p": 0.54
+    },
+    {
+     "w": "continuava",
+     "ini": 56.84,
+     "fim": 57.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 57.62,
+     "fim": 57.88,
+     "p": 1.0
+    },
+    {
+     "w": "pé.",
+     "ini": 57.88,
+     "fim": 58.14,
+     "p": 1.0
+    },
+    {
+     "w": "Dá",
+     "ini": 58.38,
+     "fim": 58.66,
+     "p": 0.93
+    },
+    {
+     "w": "até",
+     "ini": 58.66,
+     "fim": 58.94,
+     "p": 0.99
+    },
+    {
+     "w": "pra",
+     "ini": 58.94,
+     "fim": 59.06,
+     "p": 0.31
+    },
+    {
+     "w": "assistir",
+     "ini": 59.06,
+     "fim": 59.36,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 59.36,
+     "fim": 59.6,
+     "p": 1.0
+    },
+    {
+     "w": "vivo",
+     "ini": 59.6,
+     "fim": 59.88,
+     "p": 0.99
+    },
+    {
+     "w": "24",
+     "ini": 59.88,
+     "fim": 60.5,
+     "p": 0.8
+    },
+    {
+     "w": "horas",
+     "ini": 60.5,
+     "fim": 61.12,
+     "p": 0.96
+    },
+    {
+     "w": "pela",
+     "ini": 61.12,
+     "fim": 61.5,
+     "p": 0.99
+    },
+    {
+     "w": "câmera",
+     "ini": 61.5,
+     "fim": 61.86,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 61.86,
+   "fim": 68.34,
+   "texto": "oficial da cidade. E sabe o que acontece com o bode quando ele sobrevive? Em janeiro desmontam tudo",
+   "palavras": [
+    {
+     "w": "oficial",
+     "ini": 61.86,
+     "fim": 62.52,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 62.52,
+     "fim": 62.68,
+     "p": 1.0
+    },
+    {
+     "w": "cidade.",
+     "ini": 62.68,
+     "fim": 63.12,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 63.5,
+     "fim": 63.68,
+     "p": 0.91
+    },
+    {
+     "w": "sabe",
+     "ini": 63.68,
+     "fim": 63.84,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 63.84,
+     "fim": 63.94,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 63.94,
+     "fim": 63.98,
+     "p": 1.0
+    },
+    {
+     "w": "acontece",
+     "ini": 63.98,
+     "fim": 64.4,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 64.4,
+     "fim": 64.68,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 64.68,
+     "fim": 64.82,
+     "p": 0.98
+    },
+    {
+     "w": "bode",
+     "ini": 64.82,
+     "fim": 65.1,
+     "p": 0.54
+    },
+    {
+     "w": "quando",
+     "ini": 65.1,
+     "fim": 65.34,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 65.34,
+     "fim": 65.5,
+     "p": 1.0
+    },
+    {
+     "w": "sobrevive?",
+     "ini": 65.5,
+     "fim": 66.06,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 66.52,
+     "fim": 66.7,
+     "p": 0.96
+    },
+    {
+     "w": "janeiro",
+     "ini": 66.7,
+     "fim": 67.16,
+     "p": 0.99
+    },
+    {
+     "w": "desmontam",
+     "ini": 67.16,
+     "fim": 67.9,
+     "p": 0.88
+    },
+    {
+     "w": "tudo",
+     "ini": 67.9,
+     "fim": 68.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 68.34,
+   "fim": 74.86,
+   "texto": "e a palha vira calor e energia pra cidade. Ou seja, de um jeito ou de outro, esse bode",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 68.34,
+     "fim": 68.88,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 68.88,
+     "fim": 69.0,
+     "p": 0.97
+    },
+    {
+     "w": "palha",
+     "ini": 69.0,
+     "fim": 69.4,
+     "p": 0.96
+    },
+    {
+     "w": "vira",
+     "ini": 69.4,
+     "fim": 69.68,
+     "p": 0.99
+    },
+    {
+     "w": "calor",
+     "ini": 69.68,
+     "fim": 70.1,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 70.1,
+     "fim": 70.46,
+     "p": 0.99
+    },
+    {
+     "w": "energia",
+     "ini": 70.46,
+     "fim": 70.9,
+     "p": 1.0
+    },
+    {
+     "w": "pra",
+     "ini": 70.9,
+     "fim": 71.1,
+     "p": 0.55
+    },
+    {
+     "w": "cidade.",
+     "ini": 71.1,
+     "fim": 71.58,
+     "p": 0.99
+    },
+    {
+     "w": "Ou",
+     "ini": 71.88,
+     "fim": 72.06,
+     "p": 0.99
+    },
+    {
+     "w": "seja,",
+     "ini": 72.06,
+     "fim": 72.46,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 72.92,
+     "fim": 72.98,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 72.98,
+     "fim": 73.12,
+     "p": 1.0
+    },
+    {
+     "w": "jeito",
+     "ini": 73.12,
+     "fim": 73.4,
+     "p": 1.0
+    },
+    {
+     "w": "ou",
+     "ini": 73.4,
+     "fim": 73.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 73.68,
+     "fim": 73.76,
+     "p": 0.99
+    },
+    {
+     "w": "outro,",
+     "ini": 73.76,
+     "fim": 74.1,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 74.3,
+     "fim": 74.5,
+     "p": 0.94
+    },
+    {
+     "w": "bode",
+     "ini": 74.5,
+     "fim": 74.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 74.86,
+   "fim": 78.78,
+   "texto": "sempre termina esquentando Eveli. Agora me conta aí nos comentários.",
+   "palavras": [
+    {
+     "w": "sempre",
+     "ini": 74.86,
+     "fim": 75.38,
+     "p": 1.0
+    },
+    {
+     "w": "termina",
+     "ini": 75.38,
+     "fim": 75.98,
+     "p": 0.98
+    },
+    {
+     "w": "esquentando",
+     "ini": 75.98,
+     "fim": 76.56,
+     "p": 0.98
+    },
+    {
+     "w": "Eveli.",
+     "ini": 76.56,
+     "fim": 77.08,
+     "p": 0.46
+    },
+    {
+     "w": "Agora",
+     "ini": 77.32,
+     "fim": 77.58,
+     "p": 0.99
+    },
+    {
+     "w": "me",
+     "ini": 77.58,
+     "fim": 77.82,
+     "p": 0.9
+    },
+    {
+     "w": "conta",
+     "ini": 77.82,
+     "fim": 78.08,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 78.08,
+     "fim": 78.24,
+     "p": 0.89
+    },
+    {
+     "w": "nos",
+     "ini": 78.24,
+     "fim": 78.36,
+     "p": 0.99
+    },
+    {
+     "w": "comentários.",
+     "ini": 78.36,
+     "fim": 78.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.78,
+   "fim": 85.6,
+   "texto": "Esse ano ele chega inteiro em janeiro e se inscreve no canal, porque tradição bizarra é o que não falta.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 78.78,
+     "fim": 79.54,
+     "p": 0.04
+    },
+    {
+     "w": "ano",
+     "ini": 79.54,
+     "fim": 79.82,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 79.82,
+     "fim": 79.94,
+     "p": 0.78
+    },
+    {
+     "w": "chega",
+     "ini": 79.94,
+     "fim": 80.14,
+     "p": 0.96
+    },
+    {
+     "w": "inteiro",
+     "ini": 80.14,
+     "fim": 80.66,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 80.66,
+     "fim": 80.82,
+     "p": 0.98
+    },
+    {
+     "w": "janeiro",
+     "ini": 80.82,
+     "fim": 81.26,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 81.26,
+     "fim": 81.72,
+     "p": 0.81
+    },
+    {
+     "w": "se",
+     "ini": 81.72,
+     "fim": 81.82,
+     "p": 1.0
+    },
+    {
+     "w": "inscreve",
+     "ini": 81.82,
+     "fim": 82.32,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 82.32,
+     "fim": 82.4,
+     "p": 1.0
+    },
+    {
+     "w": "canal,",
+     "ini": 82.4,
+     "fim": 82.72,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 82.98,
+     "fim": 83.16,
+     "p": 0.99
+    },
+    {
+     "w": "tradição",
+     "ini": 83.16,
+     "fim": 83.84,
+     "p": 0.97
+    },
+    {
+     "w": "bizarra",
+     "ini": 83.84,
+     "fim": 84.54,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 84.54,
+     "fim": 84.7,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.7,
+     "fim": 84.78,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 84.78,
+     "fim": 84.92,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 84.92,
+     "fim": 85.14,
+     "p": 1.0
+    },
+    {
+     "w": "falta.",
+     "ini": 85.14,
+     "fim": 85.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 86.0,
+   "fim": 88.46,
+   "texto": "E a próxima é ainda mais estranha.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 86.0,
+     "fim": 86.02,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 86.02,
+     "fim": 86.12,
+     "p": 0.99
+    },
+    {
+     "w": "próxima",
+     "ini": 86.12,
+     "fim": 86.56,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 86.56,
+     "fim": 86.96,
+     "p": 0.98
+    },
+    {
+     "w": "ainda",
+     "ini": 86.96,
+     "fim": 87.28,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 87.28,
+     "fim": 87.82,
+     "p": 1.0
+    },
+    {
+     "w": "estranha.",
+     "ini": 87.82,
+     "fim": 88.46,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

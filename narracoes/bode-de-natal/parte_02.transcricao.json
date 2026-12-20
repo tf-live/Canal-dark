@@ -1,0 +1,2915 @@
+{
+ "texto": "Em 2006, pulverizaram nele um produto anti-chamas usado em avião. Em 2011, tentaram outra estratégia, molhar o bode inteiro para ele congelar. E aqui eu preciso te contar o que aconteceu em 2012. Em 2012, o bode já tinha até perfil no Twitter. Naquela noite, os bombeiros reforçaram a camada de gelo. Às 23h46 minutos, o perfil oficial do bode postou. Me sentindo bem. 10 minutos depois, ele estava pegando fogo. Queimou inteiro antes do socorro chegar. O último post mais azarado da internet. E isso nem é o mais absurdo. Bora pro rol da fama. Em 1976, um estudante acertou as patas traseiras do bode com um vovo. Um vovo. Na Suécia. Patriotismo até na hora do crime. Em 2001, um turista americano de 51 anos tacou o fogo no bode. A desculpa, ele achou que era a tradição e que era permitido. Pegou 18 dias de cadeia, foi condenado a pagar 100 mil coroas e voltou pros Estados Unidos sem pagar. Em 2005, vândalos fantasiados de papai Noel e de boneco de gengibre acertaram o bode com uma flecha de fogo. Sim, flecha. Sim, de fogo. Em 2009, derrubaram as câmeras do bode com um ataque hacker. Pouco antes de queimar ele. Profissionais. Em 2010, a imprensa sueca revelou um plano de sequestro. Ofereceram 50 mil coroas para um segurança sair do posto para levar o bode de helicóptero até Estocomo. Não deu certo. O bode sobreviveu. Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado cheirando a gasolina e com um esqueiro na mão. Ele confessou e chamou o que fez, de abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero. Em 2016, no aniversário de 50 anos, o bode queimou poucas horas depois da inauguração. Colocaram no lugar um bode menor feito por estudantes. Ele foi atropelado. E em 2019, alguém levou um bode de natal em miniatura e tacou fogo nele. Ensaiu? Omenagem? Até hoje ninguém sabe. Detalhe, queimar o bode é crime. A pena costuma ser de três meses de prisão. Em 2021, o último que conseguiu queimar o bode pegou seis meses de cadeia e teve que pagar 109 mil coroas. E mesmo assim, desde 1988, tem casa de apostas aceitando palpite sobre o destino do bode. Queima ou sobrevive? Virou bolão de natal. Nos últimos anos, a segurança ficou pesada. Cerca dupla, guardas 24 horas e câmera ao vivo. E desde 2021, ninguém mais conseguiu queimar o bode. Só que aí apareceram inimigos que nenhuma segurança esperava.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.14,
+   "texto": "Em 2006, pulverizaram nele um produto anti-chamas usado em avião.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.93
+    },
+    {
+     "w": "2006,",
+     "ini": 0.18,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "pulverizaram",
+     "ini": 1.12,
+     "fim": 1.78,
+     "p": 0.96
+    },
+    {
+     "w": "nele",
+     "ini": 1.78,
+     "fim": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 2.02,
+     "fim": 2.1,
+     "p": 0.99
+    },
+    {
+     "w": "produto",
+     "ini": 2.1,
+     "fim": 2.36,
+     "p": 1.0
+    },
+    {
+     "w": "anti",
+     "ini": 2.36,
+     "fim": 2.74,
+     "p": 0.36
+    },
+    {
+     "w": "-chamas",
+     "ini": 2.74,
+     "fim": 3.2,
+     "p": 0.93
+    },
+    {
+     "w": "usado",
+     "ini": 3.2,
+     "fim": 3.66,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 3.66,
+     "fim": 3.78,
+     "p": 0.99
+    },
+    {
+     "w": "avião.",
+     "ini": 3.78,
+     "fim": 4.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.6,
+   "fim": 10.04,
+   "texto": "Em 2011, tentaram outra estratégia, molhar o bode inteiro para ele congelar.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 4.6,
+     "fim": 4.78,
+     "p": 0.99
+    },
+    {
+     "w": "2011,",
+     "ini": 4.78,
+     "fim": 5.4,
+     "p": 1.0
+    },
+    {
+     "w": "tentaram",
+     "ini": 5.82,
+     "fim": 6.08,
+     "p": 0.98
+    },
+    {
+     "w": "outra",
+     "ini": 6.08,
+     "fim": 6.54,
+     "p": 0.99
+    },
+    {
+     "w": "estratégia,",
+     "ini": 6.54,
+     "fim": 7.26,
+     "p": 1.0
+    },
+    {
+     "w": "molhar",
+     "ini": 7.56,
+     "fim": 8.0,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 8.0,
+     "fim": 8.16,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 8.16,
+     "fim": 8.4,
+     "p": 0.82
+    },
+    {
+     "w": "inteiro",
+     "ini": 8.4,
+     "fim": 9.0,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 9.0,
+     "fim": 9.28,
+     "p": 0.62
+    },
+    {
+     "w": "ele",
+     "ini": 9.28,
+     "fim": 9.4,
+     "p": 0.97
+    },
+    {
+     "w": "congelar.",
+     "ini": 9.4,
+     "fim": 10.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.44,
+   "fim": 13.92,
+   "texto": "E aqui eu preciso te contar o que aconteceu em 2012.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.44,
+     "fim": 10.54,
+     "p": 0.89
+    },
+    {
+     "w": "aqui",
+     "ini": 10.54,
+     "fim": 10.78,
+     "p": 0.95
+    },
+    {
+     "w": "eu",
+     "ini": 10.78,
+     "fim": 11.0,
+     "p": 0.71
+    },
+    {
+     "w": "preciso",
+     "ini": 11.0,
+     "fim": 11.38,
+     "p": 1.0
+    },
+    {
+     "w": "te",
+     "ini": 11.38,
+     "fim": 11.6,
+     "p": 0.97
+    },
+    {
+     "w": "contar",
+     "ini": 11.6,
+     "fim": 11.92,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 11.92,
+     "fim": 12.14,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 12.14,
+     "fim": 12.24,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu",
+     "ini": 12.24,
+     "fim": 12.84,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 12.84,
+     "fim": 13.08,
+     "p": 1.0
+    },
+    {
+     "w": "2012.",
+     "ini": 13.08,
+     "fim": 13.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.56,
+   "fim": 17.76,
+   "texto": "Em 2012, o bode já tinha até perfil no Twitter.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 14.56,
+     "fim": 14.7,
+     "p": 0.99
+    },
+    {
+     "w": "2012,",
+     "ini": 14.7,
+     "fim": 15.3,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 15.7,
+     "fim": 15.8,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 15.8,
+     "fim": 16.06,
+     "p": 0.98
+    },
+    {
+     "w": "já",
+     "ini": 16.06,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 16.3,
+     "fim": 16.52,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 16.52,
+     "fim": 16.82,
+     "p": 1.0
+    },
+    {
+     "w": "perfil",
+     "ini": 16.82,
+     "fim": 17.42,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 17.42,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "Twitter.",
+     "ini": 17.56,
+     "fim": 17.76,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 18.34,
+   "fim": 21.68,
+   "texto": "Naquela noite, os bombeiros reforçaram a camada de gelo.",
+   "palavras": [
+    {
+     "w": "Naquela",
+     "ini": 18.34,
+     "fim": 18.62,
+     "p": 0.98
+    },
+    {
+     "w": "noite,",
+     "ini": 18.62,
+     "fim": 18.96,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 19.36,
+     "fim": 19.42,
+     "p": 0.99
+    },
+    {
+     "w": "bombeiros",
+     "ini": 19.42,
+     "fim": 19.82,
+     "p": 0.98
+    },
+    {
+     "w": "reforçaram",
+     "ini": 19.82,
+     "fim": 20.62,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 20.62,
+     "fim": 20.78,
+     "p": 0.99
+    },
+    {
+     "w": "camada",
+     "ini": 20.78,
+     "fim": 21.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 21.12,
+     "fim": 21.3,
+     "p": 1.0
+    },
+    {
+     "w": "gelo.",
+     "ini": 21.3,
+     "fim": 21.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.0,
+   "fim": 26.92,
+   "texto": "Às 23h46 minutos, o perfil oficial do bode postou.",
+   "palavras": [
+    {
+     "w": "Às",
+     "ini": 22.0,
+     "fim": 22.32,
+     "p": 0.89
+    },
+    {
+     "w": "23h46",
+     "ini": 22.32,
+     "fim": 23.54,
+     "p": 0.82
+    },
+    {
+     "w": "minutos,",
+     "ini": 23.54,
+     "fim": 24.36,
+     "p": 0.71
+    },
+    {
+     "w": "o",
+     "ini": 24.86,
+     "fim": 24.9,
+     "p": 1.0
+    },
+    {
+     "w": "perfil",
+     "ini": 24.9,
+     "fim": 25.24,
+     "p": 1.0
+    },
+    {
+     "w": "oficial",
+     "ini": 25.24,
+     "fim": 25.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 25.84,
+     "fim": 26.06,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 26.06,
+     "fim": 26.36,
+     "p": 0.99
+    },
+    {
+     "w": "postou.",
+     "ini": 26.36,
+     "fim": 26.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.32,
+   "fim": 28.24,
+   "texto": "Me sentindo bem.",
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 27.32,
+     "fim": 27.54,
+     "p": 0.98
+    },
+    {
+     "w": "sentindo",
+     "ini": 27.54,
+     "fim": 27.96,
+     "p": 0.99
+    },
+    {
+     "w": "bem.",
+     "ini": 27.96,
+     "fim": 28.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.24,
+   "fim": 31.56,
+   "texto": "10 minutos depois, ele estava pegando fogo.",
+   "palavras": [
+    {
+     "w": "10",
+     "ini": 28.24,
+     "fim": 29.0,
+     "p": 0.22
+    },
+    {
+     "w": "minutos",
+     "ini": 29.0,
+     "fim": 29.3,
+     "p": 0.98
+    },
+    {
+     "w": "depois,",
+     "ini": 29.3,
+     "fim": 29.82,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 30.28,
+     "fim": 30.48,
+     "p": 0.96
+    },
+    {
+     "w": "estava",
+     "ini": 30.48,
+     "fim": 30.72,
+     "p": 0.97
+    },
+    {
+     "w": "pegando",
+     "ini": 30.72,
+     "fim": 31.1,
+     "p": 1.0
+    },
+    {
+     "w": "fogo.",
+     "ini": 31.1,
+     "fim": 31.56,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 32.0,
+   "fim": 34.04,
+   "texto": "Queimou inteiro antes do socorro chegar.",
+   "palavras": [
+    {
+     "w": "Queimou",
+     "ini": 32.0,
+     "fim": 32.28,
+     "p": 0.94
+    },
+    {
+     "w": "inteiro",
+     "ini": 32.28,
+     "fim": 32.82,
+     "p": 0.94
+    },
+    {
+     "w": "antes",
+     "ini": 32.82,
+     "fim": 33.14,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 33.14,
+     "fim": 33.32,
+     "p": 0.99
+    },
+    {
+     "w": "socorro",
+     "ini": 33.32,
+     "fim": 33.7,
+     "p": 0.98
+    },
+    {
+     "w": "chegar.",
+     "ini": 33.7,
+     "fim": 34.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 34.5,
+   "fim": 37.32,
+   "texto": "O último post mais azarado da internet.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 34.5,
+     "fim": 34.68,
+     "p": 0.95
+    },
+    {
+     "w": "último",
+     "ini": 34.68,
+     "fim": 35.02,
+     "p": 0.99
+    },
+    {
+     "w": "post",
+     "ini": 35.02,
+     "fim": 35.5,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 35.5,
+     "fim": 36.04,
+     "p": 0.99
+    },
+    {
+     "w": "azarado",
+     "ini": 36.04,
+     "fim": 36.8,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 36.8,
+     "fim": 36.92,
+     "p": 1.0
+    },
+    {
+     "w": "internet.",
+     "ini": 36.92,
+     "fim": 37.32,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 37.84,
+   "fim": 39.76,
+   "texto": "E isso nem é o mais absurdo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 37.84,
+     "fim": 38.06,
+     "p": 0.83
+    },
+    {
+     "w": "isso",
+     "ini": 38.06,
+     "fim": 38.38,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 38.38,
+     "fim": 38.68,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 38.68,
+     "fim": 38.98,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 38.98,
+     "fim": 39.06,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 39.06,
+     "fim": 39.24,
+     "p": 1.0
+    },
+    {
+     "w": "absurdo.",
+     "ini": 39.24,
+     "fim": 39.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.18,
+   "fim": 41.36,
+   "texto": "Bora pro rol da fama.",
+   "palavras": [
+    {
+     "w": "Bora",
+     "ini": 40.18,
+     "fim": 40.36,
+     "p": 0.96
+    },
+    {
+     "w": "pro",
+     "ini": 40.36,
+     "fim": 40.56,
+     "p": 0.54
+    },
+    {
+     "w": "rol",
+     "ini": 40.56,
+     "fim": 40.82,
+     "p": 0.13
+    },
+    {
+     "w": "da",
+     "ini": 40.82,
+     "fim": 40.96,
+     "p": 0.99
+    },
+    {
+     "w": "fama.",
+     "ini": 40.96,
+     "fim": 41.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.72,
+   "fim": 47.54,
+   "texto": "Em 1976, um estudante acertou as patas traseiras do bode com um vovo.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 41.72,
+     "fim": 41.92,
+     "p": 0.99
+    },
+    {
+     "w": "1976,",
+     "ini": 41.92,
+     "fim": 43.12,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 43.9,
+     "fim": 43.96,
+     "p": 0.99
+    },
+    {
+     "w": "estudante",
+     "ini": 43.96,
+     "fim": 44.42,
+     "p": 0.98
+    },
+    {
+     "w": "acertou",
+     "ini": 44.42,
+     "fim": 44.88,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 44.88,
+     "fim": 45.06,
+     "p": 0.98
+    },
+    {
+     "w": "patas",
+     "ini": 45.06,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "traseiras",
+     "ini": 45.4,
+     "fim": 46.0,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 46.0,
+     "fim": 46.22,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 46.22,
+     "fim": 46.6,
+     "p": 0.68
+    },
+    {
+     "w": "com",
+     "ini": 46.6,
+     "fim": 46.84,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 46.84,
+     "fim": 47.14,
+     "p": 0.97
+    },
+    {
+     "w": "vovo.",
+     "ini": 47.14,
+     "fim": 47.54,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 47.94,
+   "fim": 48.92,
+   "texto": "Um vovo.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 47.94,
+     "fim": 48.16,
+     "p": 0.96
+    },
+    {
+     "w": "vovo.",
+     "ini": 48.16,
+     "fim": 48.92,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 49.14,
+   "fim": 50.16,
+   "texto": "Na Suécia.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 49.14,
+     "fim": 49.42,
+     "p": 0.98
+    },
+    {
+     "w": "Suécia.",
+     "ini": 49.42,
+     "fim": 50.16,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 50.64,
+   "fim": 52.42,
+   "texto": "Patriotismo até na hora do crime.",
+   "palavras": [
+    {
+     "w": "Patriotismo",
+     "ini": 50.64,
+     "fim": 51.32,
+     "p": 0.92
+    },
+    {
+     "w": "até",
+     "ini": 51.32,
+     "fim": 51.62,
+     "p": 0.9
+    },
+    {
+     "w": "na",
+     "ini": 51.62,
+     "fim": 51.82,
+     "p": 0.99
+    },
+    {
+     "w": "hora",
+     "ini": 51.82,
+     "fim": 52.02,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 52.02,
+     "fim": 52.16,
+     "p": 1.0
+    },
+    {
+     "w": "crime.",
+     "ini": 52.16,
+     "fim": 52.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.9,
+   "fim": 57.7,
+   "texto": "Em 2001, um turista americano de 51 anos tacou o fogo no bode.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 52.9,
+     "fim": 53.04,
+     "p": 0.99
+    },
+    {
+     "w": "2001,",
+     "ini": 53.04,
+     "fim": 53.54,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 53.96,
+     "fim": 53.98,
+     "p": 1.0
+    },
+    {
+     "w": "turista",
+     "ini": 53.98,
+     "fim": 54.32,
+     "p": 1.0
+    },
+    {
+     "w": "americano",
+     "ini": 54.32,
+     "fim": 54.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 54.86,
+     "fim": 55.08,
+     "p": 0.97
+    },
+    {
+     "w": "51",
+     "ini": 55.08,
+     "fim": 55.56,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 55.56,
+     "fim": 56.14,
+     "p": 0.99
+    },
+    {
+     "w": "tacou",
+     "ini": 56.14,
+     "fim": 56.7,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 56.7,
+     "fim": 56.88,
+     "p": 0.7
+    },
+    {
+     "w": "fogo",
+     "ini": 56.88,
+     "fim": 57.22,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 57.22,
+     "fim": 57.32,
+     "p": 0.99
+    },
+    {
+     "w": "bode.",
+     "ini": 57.32,
+     "fim": 57.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 57.7,
+   "fim": 61.92,
+   "texto": "A desculpa, ele achou que era a tradição e que era permitido.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 57.7,
+     "fim": 58.16,
+     "p": 0.42
+    },
+    {
+     "w": "desculpa,",
+     "ini": 58.16,
+     "fim": 58.64,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 58.94,
+     "fim": 59.12,
+     "p": 0.99
+    },
+    {
+     "w": "achou",
+     "ini": 59.12,
+     "fim": 59.46,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 59.46,
+     "fim": 59.62,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 59.62,
+     "fim": 59.76,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 59.76,
+     "fim": 59.88,
+     "p": 0.8
+    },
+    {
+     "w": "tradição",
+     "ini": 59.88,
+     "fim": 60.4,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 60.4,
+     "fim": 60.9,
+     "p": 0.74
+    },
+    {
+     "w": "que",
+     "ini": 60.9,
+     "fim": 61.04,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 61.04,
+     "fim": 61.22,
+     "p": 1.0
+    },
+    {
+     "w": "permitido.",
+     "ini": 61.22,
+     "fim": 61.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.22,
+   "fim": 68.28,
+   "texto": "Pegou 18 dias de cadeia, foi condenado a pagar 100 mil coroas e voltou pros Estados Unidos",
+   "palavras": [
+    {
+     "w": "Pegou",
+     "ini": 62.22,
+     "fim": 62.5,
+     "p": 0.99
+    },
+    {
+     "w": "18",
+     "ini": 62.5,
+     "fim": 62.96,
+     "p": 0.94
+    },
+    {
+     "w": "dias",
+     "ini": 62.96,
+     "fim": 63.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 63.42,
+     "fim": 63.56,
+     "p": 1.0
+    },
+    {
+     "w": "cadeia,",
+     "ini": 63.56,
+     "fim": 64.06,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 64.28,
+     "fim": 64.38,
+     "p": 1.0
+    },
+    {
+     "w": "condenado",
+     "ini": 64.38,
+     "fim": 64.9,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 64.9,
+     "fim": 65.0,
+     "p": 0.99
+    },
+    {
+     "w": "pagar",
+     "ini": 65.0,
+     "fim": 65.22,
+     "p": 1.0
+    },
+    {
+     "w": "100",
+     "ini": 65.22,
+     "fim": 65.68,
+     "p": 0.92
+    },
+    {
+     "w": "mil",
+     "ini": 65.68,
+     "fim": 65.96,
+     "p": 0.86
+    },
+    {
+     "w": "coroas",
+     "ini": 65.96,
+     "fim": 66.5,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 66.5,
+     "fim": 66.9,
+     "p": 0.84
+    },
+    {
+     "w": "voltou",
+     "ini": 66.9,
+     "fim": 67.3,
+     "p": 1.0
+    },
+    {
+     "w": "pros",
+     "ini": 67.3,
+     "fim": 67.5,
+     "p": 0.42
+    },
+    {
+     "w": "Estados",
+     "ini": 67.5,
+     "fim": 67.8,
+     "p": 0.95
+    },
+    {
+     "w": "Unidos",
+     "ini": 67.8,
+     "fim": 68.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.28,
+   "fim": 69.0,
+   "texto": "sem pagar.",
+   "palavras": [
+    {
+     "w": "sem",
+     "ini": 68.28,
+     "fim": 68.62,
+     "p": 0.98
+    },
+    {
+     "w": "pagar.",
+     "ini": 68.62,
+     "fim": 69.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 69.48,
+   "fim": 75.6,
+   "texto": "Em 2005, vândalos fantasiados de papai Noel e de boneco de gengibre acertaram o bode com",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 69.48,
+     "fim": 69.58,
+     "p": 0.99
+    },
+    {
+     "w": "2005,",
+     "ini": 69.58,
+     "fim": 70.22,
+     "p": 1.0
+    },
+    {
+     "w": "vândalos",
+     "ini": 70.68,
+     "fim": 71.0,
+     "p": 0.84
+    },
+    {
+     "w": "fantasiados",
+     "ini": 71.0,
+     "fim": 71.74,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 71.74,
+     "fim": 71.96,
+     "p": 0.99
+    },
+    {
+     "w": "papai",
+     "ini": 71.96,
+     "fim": 72.32,
+     "p": 0.82
+    },
+    {
+     "w": "Noel",
+     "ini": 72.32,
+     "fim": 72.58,
+     "p": 0.72
+    },
+    {
+     "w": "e",
+     "ini": 72.58,
+     "fim": 72.84,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 72.84,
+     "fim": 72.96,
+     "p": 0.96
+    },
+    {
+     "w": "boneco",
+     "ini": 72.96,
+     "fim": 73.36,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 73.36,
+     "fim": 73.5,
+     "p": 0.99
+    },
+    {
+     "w": "gengibre",
+     "ini": 73.5,
+     "fim": 74.06,
+     "p": 0.93
+    },
+    {
+     "w": "acertaram",
+     "ini": 74.06,
+     "fim": 74.9,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 74.9,
+     "fim": 75.1,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 75.1,
+     "fim": 75.36,
+     "p": 0.65
+    },
+    {
+     "w": "com",
+     "ini": 75.36,
+     "fim": 75.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 75.6,
+   "fim": 76.96,
+   "texto": "uma flecha de fogo.",
+   "palavras": [
+    {
+     "w": "uma",
+     "ini": 75.6,
+     "fim": 75.8,
+     "p": 1.0
+    },
+    {
+     "w": "flecha",
+     "ini": 75.8,
+     "fim": 76.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 76.32,
+     "fim": 76.48,
+     "p": 1.0
+    },
+    {
+     "w": "fogo.",
+     "ini": 76.48,
+     "fim": 76.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 77.3,
+   "fim": 78.54,
+   "texto": "Sim, flecha.",
+   "palavras": [
+    {
+     "w": "Sim,",
+     "ini": 77.3,
+     "fim": 77.54,
+     "p": 0.97
+    },
+    {
+     "w": "flecha.",
+     "ini": 78.04,
+     "fim": 78.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 79.0,
+   "fim": 80.14,
+   "texto": "Sim, de fogo.",
+   "palavras": [
+    {
+     "w": "Sim,",
+     "ini": 79.0,
+     "fim": 79.12,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 79.5,
+     "fim": 79.58,
+     "p": 0.99
+    },
+    {
+     "w": "fogo.",
+     "ini": 79.58,
+     "fim": 80.14,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 80.48,
+   "fim": 84.42,
+   "texto": "Em 2009, derrubaram as câmeras do bode com um ataque hacker.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 80.48,
+     "fim": 80.62,
+     "p": 0.99
+    },
+    {
+     "w": "2009,",
+     "ini": 80.62,
+     "fim": 81.2,
+     "p": 1.0
+    },
+    {
+     "w": "derrubaram",
+     "ini": 81.6,
+     "fim": 82.12,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 82.12,
+     "fim": 82.32,
+     "p": 0.99
+    },
+    {
+     "w": "câmeras",
+     "ini": 82.32,
+     "fim": 82.76,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 82.76,
+     "fim": 82.86,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 82.86,
+     "fim": 83.2,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 83.2,
+     "fim": 83.42,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 83.42,
+     "fim": 83.58,
+     "p": 0.92
+    },
+    {
+     "w": "ataque",
+     "ini": 83.58,
+     "fim": 83.9,
+     "p": 0.99
+    },
+    {
+     "w": "hacker.",
+     "ini": 83.9,
+     "fim": 84.42,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 84.42,
+   "fim": 86.38,
+   "texto": "Pouco antes de queimar ele.",
+   "palavras": [
+    {
+     "w": "Pouco",
+     "ini": 84.42,
+     "fim": 85.12,
+     "p": 0.68
+    },
+    {
+     "w": "antes",
+     "ini": 85.12,
+     "fim": 85.44,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 85.44,
+     "fim": 85.68,
+     "p": 1.0
+    },
+    {
+     "w": "queimar",
+     "ini": 85.68,
+     "fim": 86.08,
+     "p": 0.98
+    },
+    {
+     "w": "ele.",
+     "ini": 86.08,
+     "fim": 86.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 86.9,
+   "fim": 87.54,
+   "texto": "Profissionais.",
+   "palavras": [
+    {
+     "w": "Profissionais.",
+     "ini": 86.9,
+     "fim": 87.54,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 87.98,
+   "fim": 91.78,
+   "texto": "Em 2010, a imprensa sueca revelou um plano de sequestro.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 87.98,
+     "fim": 88.14,
+     "p": 0.93
+    },
+    {
+     "w": "2010,",
+     "ini": 88.14,
+     "fim": 88.72,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 89.1,
+     "fim": 89.14,
+     "p": 0.99
+    },
+    {
+     "w": "imprensa",
+     "ini": 89.14,
+     "fim": 89.56,
+     "p": 0.97
+    },
+    {
+     "w": "sueca",
+     "ini": 89.56,
+     "fim": 90.04,
+     "p": 0.91
+    },
+    {
+     "w": "revelou",
+     "ini": 90.04,
+     "fim": 90.48,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 90.48,
+     "fim": 90.62,
+     "p": 0.99
+    },
+    {
+     "w": "plano",
+     "ini": 90.62,
+     "fim": 90.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 90.94,
+     "fim": 91.12,
+     "p": 1.0
+    },
+    {
+     "w": "sequestro.",
+     "ini": 91.12,
+     "fim": 91.78,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 92.1,
+   "fim": 97.9,
+   "texto": "Ofereceram 50 mil coroas para um segurança sair do posto para levar o bode de helicóptero",
+   "palavras": [
+    {
+     "w": "Ofereceram",
+     "ini": 92.1,
+     "fim": 92.7,
+     "p": 0.84
+    },
+    {
+     "w": "50",
+     "ini": 92.7,
+     "fim": 93.16,
+     "p": 0.94
+    },
+    {
+     "w": "mil",
+     "ini": 93.16,
+     "fim": 93.58,
+     "p": 0.94
+    },
+    {
+     "w": "coroas",
+     "ini": 93.58,
+     "fim": 94.12,
+     "p": 0.94
+    },
+    {
+     "w": "para",
+     "ini": 94.12,
+     "fim": 94.28,
+     "p": 0.75
+    },
+    {
+     "w": "um",
+     "ini": 94.28,
+     "fim": 94.38,
+     "p": 0.56
+    },
+    {
+     "w": "segurança",
+     "ini": 94.38,
+     "fim": 94.86,
+     "p": 0.98
+    },
+    {
+     "w": "sair",
+     "ini": 94.86,
+     "fim": 95.28,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 95.28,
+     "fim": 95.46,
+     "p": 0.99
+    },
+    {
+     "w": "posto",
+     "ini": 95.46,
+     "fim": 96.0,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 96.0,
+     "fim": 96.2,
+     "p": 0.74
+    },
+    {
+     "w": "levar",
+     "ini": 96.2,
+     "fim": 96.5,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 96.5,
+     "fim": 96.72,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 96.72,
+     "fim": 96.98,
+     "p": 0.73
+    },
+    {
+     "w": "de",
+     "ini": 96.98,
+     "fim": 97.18,
+     "p": 0.99
+    },
+    {
+     "w": "helicóptero",
+     "ini": 97.18,
+     "fim": 97.9,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 97.9,
+   "fim": 98.74,
+   "texto": "até Estocomo.",
+   "palavras": [
+    {
+     "w": "até",
+     "ini": 97.9,
+     "fim": 98.14,
+     "p": 0.99
+    },
+    {
+     "w": "Estocomo.",
+     "ini": 98.14,
+     "fim": 98.74,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 99.12,
+   "fim": 99.74,
+   "texto": "Não deu certo.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 99.12,
+     "fim": 99.36,
+     "p": 0.99
+    },
+    {
+     "w": "deu",
+     "ini": 99.36,
+     "fim": 99.48,
+     "p": 1.0
+    },
+    {
+     "w": "certo.",
+     "ini": 99.48,
+     "fim": 99.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 100.18,
+   "fim": 101.38,
+   "texto": "O bode sobreviveu.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 100.18,
+     "fim": 100.3,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 100.3,
+     "fim": 100.6,
+     "p": 0.99
+    },
+    {
+     "w": "sobreviveu.",
+     "ini": 100.6,
+     "fim": 101.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 101.68,
+   "fim": 108.06,
+   "texto": "Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado cheirando a gasolina",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 101.68,
+     "fim": 101.82,
+     "p": 0.99
+    },
+    {
+     "w": "2015,",
+     "ini": 101.82,
+     "fim": 102.42,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 102.82,
+     "fim": 102.9,
+     "p": 1.0
+    },
+    {
+     "w": "rapaz",
+     "ini": 102.9,
+     "fim": 103.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 103.24,
+     "fim": 103.38,
+     "p": 0.99
+    },
+    {
+     "w": "26",
+     "ini": 103.38,
+     "fim": 103.86,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 103.86,
+     "fim": 104.3,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 104.3,
+     "fim": 104.52,
+     "p": 0.97
+    },
+    {
+     "w": "pego",
+     "ini": 104.52,
+     "fim": 104.78,
+     "p": 0.99
+    },
+    {
+     "w": "fugindo",
+     "ini": 104.78,
+     "fim": 105.36,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 105.36,
+     "fim": 105.6,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 105.6,
+     "fim": 105.76,
+     "p": 0.97
+    },
+    {
+     "w": "rosto",
+     "ini": 105.76,
+     "fim": 106.0,
+     "p": 0.99
+    },
+    {
+     "w": "chamuscado",
+     "ini": 106.0,
+     "fim": 106.78,
+     "p": 0.82
+    },
+    {
+     "w": "cheirando",
+     "ini": 106.78,
+     "fim": 107.5,
+     "p": 0.84
+    },
+    {
+     "w": "a",
+     "ini": 107.5,
+     "fim": 107.64,
+     "p": 0.96
+    },
+    {
+     "w": "gasolina",
+     "ini": 107.64,
+     "fim": 108.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 108.06,
+   "fim": 109.6,
+   "texto": "e com um esqueiro na mão.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 108.06,
+     "fim": 108.44,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 108.44,
+     "fim": 108.6,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 108.6,
+     "fim": 108.72,
+     "p": 0.97
+    },
+    {
+     "w": "esqueiro",
+     "ini": 108.72,
+     "fim": 109.22,
+     "p": 0.84
+    },
+    {
+     "w": "na",
+     "ini": 109.22,
+     "fim": 109.38,
+     "p": 1.0
+    },
+    {
+     "w": "mão.",
+     "ini": 109.38,
+     "fim": 109.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 109.6,
+   "fim": 115.38,
+   "texto": "Ele confessou e chamou o que fez, de abre aspas, uma ideia extremamente ruim.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 109.6,
+     "fim": 110.1,
+     "p": 0.78
+    },
+    {
+     "w": "confessou",
+     "ini": 110.1,
+     "fim": 110.72,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 110.72,
+     "fim": 111.06,
+     "p": 0.88
+    },
+    {
+     "w": "chamou",
+     "ini": 111.06,
+     "fim": 111.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 111.38,
+     "fim": 111.5,
+     "p": 0.87
+    },
+    {
+     "w": "que",
+     "ini": 111.5,
+     "fim": 111.54,
+     "p": 1.0
+    },
+    {
+     "w": "fez,",
+     "ini": 111.54,
+     "fim": 111.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 112.08,
+     "fim": 112.16,
+     "p": 0.98
+    },
+    {
+     "w": "abre",
+     "ini": 112.16,
+     "fim": 112.6,
+     "p": 0.23
+    },
+    {
+     "w": "aspas,",
+     "ini": 112.6,
+     "fim": 113.02,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 113.36,
+     "fim": 113.5,
+     "p": 0.98
+    },
+    {
+     "w": "ideia",
+     "ini": 113.5,
+     "fim": 113.92,
+     "p": 0.98
+    },
+    {
+     "w": "extremamente",
+     "ini": 113.92,
+     "fim": 115.04,
+     "p": 0.99
+    },
+    {
+     "w": "ruim.",
+     "ini": 115.04,
+     "fim": 115.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 115.8,
+   "fim": 117.24,
+   "texto": "Pelo menos foi sincero.",
+   "palavras": [
+    {
+     "w": "Pelo",
+     "ini": 115.8,
+     "fim": 116.08,
+     "p": 0.99
+    },
+    {
+     "w": "menos",
+     "ini": 116.08,
+     "fim": 116.4,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 116.4,
+     "fim": 116.64,
+     "p": 0.9
+    },
+    {
+     "w": "sincero.",
+     "ini": 116.64,
+     "fim": 117.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 117.52,
+   "fim": 123.78,
+   "texto": "Em 2016, no aniversário de 50 anos, o bode queimou poucas horas depois da inauguração.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 117.52,
+     "fim": 117.66,
+     "p": 0.99
+    },
+    {
+     "w": "2016,",
+     "ini": 117.66,
+     "fim": 118.46,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 118.82,
+     "fim": 118.9,
+     "p": 0.99
+    },
+    {
+     "w": "aniversário",
+     "ini": 118.9,
+     "fim": 119.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 119.42,
+     "fim": 119.58,
+     "p": 1.0
+    },
+    {
+     "w": "50",
+     "ini": 119.58,
+     "fim": 120.02,
+     "p": 0.95
+    },
+    {
+     "w": "anos,",
+     "ini": 120.02,
+     "fim": 120.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 120.9,
+     "fim": 120.96,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 120.96,
+     "fim": 121.2,
+     "p": 0.74
+    },
+    {
+     "w": "queimou",
+     "ini": 121.2,
+     "fim": 121.64,
+     "p": 0.98
+    },
+    {
+     "w": "poucas",
+     "ini": 121.64,
+     "fim": 122.18,
+     "p": 1.0
+    },
+    {
+     "w": "horas",
+     "ini": 122.18,
+     "fim": 122.52,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 122.52,
+     "fim": 122.88,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 122.88,
+     "fim": 123.14,
+     "p": 1.0
+    },
+    {
+     "w": "inauguração.",
+     "ini": 123.14,
+     "fim": 123.78,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 124.1,
+   "fim": 127.12,
+   "texto": "Colocaram no lugar um bode menor feito por estudantes.",
+   "palavras": [
+    {
+     "w": "Colocaram",
+     "ini": 124.1,
+     "fim": 124.56,
+     "p": 0.8
+    },
+    {
+     "w": "no",
+     "ini": 124.56,
+     "fim": 124.7,
+     "p": 0.76
+    },
+    {
+     "w": "lugar",
+     "ini": 124.7,
+     "fim": 125.02,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 125.02,
+     "fim": 125.22,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 125.22,
+     "fim": 125.46,
+     "p": 0.99
+    },
+    {
+     "w": "menor",
+     "ini": 125.46,
+     "fim": 125.88,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 125.88,
+     "fim": 126.34,
+     "p": 0.67
+    },
+    {
+     "w": "por",
+     "ini": 126.34,
+     "fim": 126.56,
+     "p": 1.0
+    },
+    {
+     "w": "estudantes.",
+     "ini": 126.56,
+     "fim": 127.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 127.52,
+   "fim": 128.58,
+   "texto": "Ele foi atropelado.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 127.52,
+     "fim": 127.72,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 127.72,
+     "fim": 127.94,
+     "p": 1.0
+    },
+    {
+     "w": "atropelado.",
+     "ini": 127.94,
+     "fim": 128.58,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 129.02,
+   "fim": 134.64,
+   "texto": "E em 2019, alguém levou um bode de natal em miniatura e tacou fogo nele.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 129.02,
+     "fim": 129.08,
+     "p": 0.82
+    },
+    {
+     "w": "em",
+     "ini": 129.08,
+     "fim": 129.18,
+     "p": 0.86
+    },
+    {
+     "w": "2019,",
+     "ini": 129.18,
+     "fim": 130.04,
+     "p": 1.0
+    },
+    {
+     "w": "alguém",
+     "ini": 130.4,
+     "fim": 130.72,
+     "p": 1.0
+    },
+    {
+     "w": "levou",
+     "ini": 130.72,
+     "fim": 131.08,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 131.08,
+     "fim": 131.22,
+     "p": 0.99
+    },
+    {
+     "w": "bode",
+     "ini": 131.22,
+     "fim": 131.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 131.52,
+     "fim": 131.7,
+     "p": 0.99
+    },
+    {
+     "w": "natal",
+     "ini": 131.7,
+     "fim": 132.1,
+     "p": 0.82
+    },
+    {
+     "w": "em",
+     "ini": 132.1,
+     "fim": 132.28,
+     "p": 0.99
+    },
+    {
+     "w": "miniatura",
+     "ini": 132.28,
+     "fim": 132.92,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 132.92,
+     "fim": 133.38,
+     "p": 0.93
+    },
+    {
+     "w": "tacou",
+     "ini": 133.38,
+     "fim": 133.8,
+     "p": 0.98
+    },
+    {
+     "w": "fogo",
+     "ini": 133.8,
+     "fim": 134.3,
+     "p": 0.88
+    },
+    {
+     "w": "nele.",
+     "ini": 134.3,
+     "fim": 134.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 135.0,
+   "fim": 135.6,
+   "texto": "Ensaiu?",
+   "palavras": [
+    {
+     "w": "Ensaiu?",
+     "ini": 135.0,
+     "fim": 135.6,
+     "p": 0.44
+    }
+   ]
+  },
+  {
+   "ini": 135.94,
+   "fim": 136.42,
+   "texto": "Omenagem?",
+   "palavras": [
+    {
+     "w": "Omenagem?",
+     "ini": 135.94,
+     "fim": 136.42,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 136.86,
+   "fim": 138.38,
+   "texto": "Até hoje ninguém sabe.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 136.86,
+     "fim": 137.2,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 137.2,
+     "fim": 137.58,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 137.58,
+     "fim": 137.92,
+     "p": 0.71
+    },
+    {
+     "w": "sabe.",
+     "ini": 137.92,
+     "fim": 138.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 138.38,
+   "fim": 141.08,
+   "texto": "Detalhe, queimar o bode é crime.",
+   "palavras": [
+    {
+     "w": "Detalhe,",
+     "ini": 138.38,
+     "fim": 139.32,
+     "p": 0.89
+    },
+    {
+     "w": "queimar",
+     "ini": 139.52,
+     "fim": 139.94,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 139.94,
+     "fim": 140.1,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 140.1,
+     "fim": 140.44,
+     "p": 0.61
+    },
+    {
+     "w": "é",
+     "ini": 140.44,
+     "fim": 140.72,
+     "p": 1.0
+    },
+    {
+     "w": "crime.",
+     "ini": 140.72,
+     "fim": 141.08,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 141.48,
+   "fim": 144.12,
+   "texto": "A pena costuma ser de três meses de prisão.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 141.48,
+     "fim": 141.66,
+     "p": 0.99
+    },
+    {
+     "w": "pena",
+     "ini": 141.66,
+     "fim": 141.92,
+     "p": 0.94
+    },
+    {
+     "w": "costuma",
+     "ini": 141.92,
+     "fim": 142.34,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 142.34,
+     "fim": 142.58,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 142.58,
+     "fim": 142.74,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 142.74,
+     "fim": 143.14,
+     "p": 0.59
+    },
+    {
+     "w": "meses",
+     "ini": 143.14,
+     "fim": 143.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 143.52,
+     "fim": 143.72,
+     "p": 1.0
+    },
+    {
+     "w": "prisão.",
+     "ini": 143.72,
+     "fim": 144.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 144.48,
+   "fim": 150.12,
+   "texto": "Em 2021, o último que conseguiu queimar o bode pegou seis meses de cadeia e teve que",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 144.48,
+     "fim": 144.62,
+     "p": 0.99
+    },
+    {
+     "w": "2021,",
+     "ini": 144.62,
+     "fim": 145.24,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 145.68,
+     "fim": 145.8,
+     "p": 1.0
+    },
+    {
+     "w": "último",
+     "ini": 145.8,
+     "fim": 146.12,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 146.12,
+     "fim": 146.3,
+     "p": 0.99
+    },
+    {
+     "w": "conseguiu",
+     "ini": 146.3,
+     "fim": 146.8,
+     "p": 1.0
+    },
+    {
+     "w": "queimar",
+     "ini": 146.8,
+     "fim": 147.16,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 147.16,
+     "fim": 147.34,
+     "p": 1.0
+    },
+    {
+     "w": "bode",
+     "ini": 147.34,
+     "fim": 147.66,
+     "p": 0.99
+    },
+    {
+     "w": "pegou",
+     "ini": 147.66,
+     "fim": 148.06,
+     "p": 0.97
+    },
+    {
+     "w": "seis",
+     "ini": 148.06,
+     "fim": 148.46,
+     "p": 0.86
+    },
+    {
+     "w": "meses",
+     "ini": 148.46,
+     "fim": 148.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 148.86,
+     "fim": 149.06,
+     "p": 1.0
+    },
+    {
+     "w": "cadeia",
+     "ini": 149.06,
+     "fim": 149.56,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 149.56,
+     "fim": 149.8,
+     "p": 0.95
+    },
+    {
+     "w": "teve",
+     "ini": 149.8,
+     "fim": 149.98,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 149.98,
+     "fim": 150.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 150.12,
+   "fim": 152.28,
+   "texto": "pagar 109 mil coroas.",
+   "palavras": [
+    {
+     "w": "pagar",
+     "ini": 150.12,
+     "fim": 150.38,
+     "p": 1.0
+    },
+    {
+     "w": "109",
+     "ini": 150.38,
+     "fim": 151.3,
+     "p": 0.9
+    },
+    {
+     "w": "mil",
+     "ini": 151.3,
+     "fim": 151.64,
+     "p": 0.96
+    },
+    {
+     "w": "coroas.",
+     "ini": 151.64,
+     "fim": 152.28,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 152.66,
+   "fim": 159.78,
+   "texto": "E mesmo assim, desde 1988, tem casa de apostas aceitando palpite sobre o destino do bode.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 152.66,
+     "fim": 152.8,
+     "p": 0.86
+    },
+    {
+     "w": "mesmo",
+     "ini": 152.8,
+     "fim": 153.08,
+     "p": 0.86
+    },
+    {
+     "w": "assim,",
+     "ini": 153.08,
+     "fim": 153.44,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 153.78,
+     "fim": 153.98,
+     "p": 1.0
+    },
+    {
+     "w": "1988,",
+     "ini": 153.98,
+     "fim": 155.26,
+     "p": 0.97
+    },
+    {
+     "w": "tem",
+     "ini": 156.14,
+     "fim": 156.26,
+     "p": 0.97
+    },
+    {
+     "w": "casa",
+     "ini": 156.26,
+     "fim": 156.62,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 156.62,
+     "fim": 156.76,
+     "p": 1.0
+    },
+    {
+     "w": "apostas",
+     "ini": 156.76,
+     "fim": 157.28,
+     "p": 0.97
+    },
+    {
+     "w": "aceitando",
+     "ini": 157.28,
+     "fim": 157.8,
+     "p": 0.95
+    },
+    {
+     "w": "palpite",
+     "ini": 157.8,
+     "fim": 158.38,
+     "p": 0.83
+    },
+    {
+     "w": "sobre",
+     "ini": 158.38,
+     "fim": 158.72,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 158.72,
+     "fim": 158.82,
+     "p": 1.0
+    },
+    {
+     "w": "destino",
+     "ini": 158.82,
+     "fim": 159.28,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 159.28,
+     "fim": 159.42,
+     "p": 1.0
+    },
+    {
+     "w": "bode.",
+     "ini": 159.42,
+     "fim": 159.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 160.16,
+   "fim": 161.5,
+   "texto": "Queima ou sobrevive?",
+   "palavras": [
+    {
+     "w": "Queima",
+     "ini": 160.16,
+     "fim": 160.54,
+     "p": 0.97
+    },
+    {
+     "w": "ou",
+     "ini": 160.54,
+     "fim": 160.9,
+     "p": 0.95
+    },
+    {
+     "w": "sobrevive?",
+     "ini": 160.9,
+     "fim": 161.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 161.94,
+   "fim": 163.38,
+   "texto": "Virou bolão de natal.",
+   "palavras": [
+    {
+     "w": "Virou",
+     "ini": 161.94,
+     "fim": 162.24,
+     "p": 0.98
+    },
+    {
+     "w": "bolão",
+     "ini": 162.24,
+     "fim": 162.76,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 162.76,
+     "fim": 162.94,
+     "p": 1.0
+    },
+    {
+     "w": "natal.",
+     "ini": 162.94,
+     "fim": 163.38,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 163.64,
+   "fim": 166.46,
+   "texto": "Nos últimos anos, a segurança ficou pesada.",
+   "palavras": [
+    {
+     "w": "Nos",
+     "ini": 163.64,
+     "fim": 163.8,
+     "p": 0.99
+    },
+    {
+     "w": "últimos",
+     "ini": 163.8,
+     "fim": 164.1,
+     "p": 1.0
+    },
+    {
+     "w": "anos,",
+     "ini": 164.1,
+     "fim": 164.54,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 164.94,
+     "fim": 165.02,
+     "p": 1.0
+    },
+    {
+     "w": "segurança",
+     "ini": 165.02,
+     "fim": 165.4,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 165.4,
+     "fim": 165.78,
+     "p": 1.0
+    },
+    {
+     "w": "pesada.",
+     "ini": 165.78,
+     "fim": 166.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 166.46,
+   "fim": 170.96,
+   "texto": "Cerca dupla, guardas 24 horas e câmera ao vivo.",
+   "palavras": [
+    {
+     "w": "Cerca",
+     "ini": 166.46,
+     "fim": 167.24,
+     "p": 0.68
+    },
+    {
+     "w": "dupla,",
+     "ini": 167.24,
+     "fim": 167.74,
+     "p": 0.92
+    },
+    {
+     "w": "guardas",
+     "ini": 168.08,
+     "fim": 168.48,
+     "p": 0.97
+    },
+    {
+     "w": "24",
+     "ini": 168.48,
+     "fim": 169.06,
+     "p": 0.99
+    },
+    {
+     "w": "horas",
+     "ini": 169.06,
+     "fim": 169.52,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 169.52,
+     "fim": 169.86,
+     "p": 0.96
+    },
+    {
+     "w": "câmera",
+     "ini": 169.86,
+     "fim": 170.34,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 170.34,
+     "fim": 170.64,
+     "p": 1.0
+    },
+    {
+     "w": "vivo.",
+     "ini": 170.64,
+     "fim": 170.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 171.56,
+   "fim": 175.04,
+   "texto": "E desde 2021, ninguém mais conseguiu queimar o bode.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 171.56,
+     "fim": 171.62,
+     "p": 0.74
+    },
+    {
+     "w": "desde",
+     "ini": 171.62,
+     "fim": 171.88,
+     "p": 0.91
+    },
+    {
+     "w": "2021,",
+     "ini": 171.88,
+     "fim": 172.56,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 173.14,
+     "fim": 173.48,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 173.48,
+     "fim": 173.76,
+     "p": 0.99
+    },
+    {
+     "w": "conseguiu",
+     "ini": 173.76,
+     "fim": 174.28,
+     "p": 1.0
+    },
+    {
+     "w": "queimar",
+     "ini": 174.28,
+     "fim": 174.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 174.56,
+     "fim": 174.72,
+     "p": 1.0
+    },
+    {
+     "w": "bode.",
+     "ini": 174.72,
+     "fim": 175.04,
+     "p": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 175.42,
+   "fim": 179.28,
+   "texto": "Só que aí apareceram inimigos que nenhuma segurança esperava.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 175.42,
+     "fim": 175.68,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 175.68,
+     "fim": 175.82,
+     "p": 1.0
+    },
+    {
+     "w": "aí",
+     "ini": 175.82,
+     "fim": 176.08,
+     "p": 0.94
+    },
+    {
+     "w": "apareceram",
+     "ini": 176.08,
+     "fim": 176.76,
+     "p": 0.92
+    },
+    {
+     "w": "inimigos",
+     "ini": 176.76,
+     "fim": 177.3,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 177.3,
+     "fim": 177.54,
+     "p": 1.0
+    },
+    {
+     "w": "nenhuma",
+     "ini": 177.54,
+     "fim": 178.0,
+     "p": 0.59
+    },
+    {
+     "w": "segurança",
+     "ini": 178.0,
+     "fim": 178.66,
+     "p": 0.98
+    },
+    {
+     "w": "esperava.",
+     "ini": 178.66,
+     "fim": 179.28,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}
