@@ -28,11 +28,21 @@ jobs:
       - name: Amostras de voz (quando pedido)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ALT_ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          ALT_ELEVEN_LABS_API_KEY: ${{ secrets.ELEVEN_LABS_API_KEY }}
+          ALT_ELEVENLABS: ${{ secrets.ELEVENLABS }}
+          ALT_API_KEY: ${{ secrets.API_KEY }}
+          VAR_ELEVENLABS_API_KEY: ${{ vars.ELEVENLABS_API_KEY }}
         run: python3 scripts/amostras_vozes.py
 
       - name: Narracoes dos roteiros
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ALT_ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          ALT_ELEVEN_LABS_API_KEY: ${{ secrets.ELEVEN_LABS_API_KEY }}
+          ALT_ELEVENLABS: ${{ secrets.ELEVENLABS }}
+          ALT_API_KEY: ${{ secrets.API_KEY }}
+          VAR_ELEVENLABS_API_KEY: ${{ vars.ELEVENLABS_API_KEY }}
         run: python3 scripts/gerar_narracoes.py
 
       - name: Salvar resultados no repositorio

@@ -21,11 +21,21 @@ class ErroAPI(Exception):
         self.corpo = corpo
 
 
+# nome principal e variacoes comuns (inclusive se a chave foi salva em "Variables" em vez de "Secrets")
+NOMES = [("ELEVENLABS_API_KEY", "secret ELEVENLABS_API_KEY"), ("ALT_ELEVENLABS_KEY", "secret ELEVENLABS_KEY"),
+         ("ALT_ELEVEN_LABS_API_KEY", "secret ELEVEN_LABS_API_KEY"), ("ALT_ELEVENLABS", "secret ELEVENLABS"),
+         ("ALT_API_KEY", "secret API_KEY"), ("VAR_ELEVENLABS_API_KEY", "variable ELEVENLABS_API_KEY")]
+ORIGEM = None
+
+
 def _chave():
-    k = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-    if not k:
-        raise FaltaChave("Falta o Secret ELEVENLABS_API_KEY no repositorio (Settings > Secrets and variables > Actions).")
-    return k
+    global ORIGEM
+    for env, desc in NOMES:
+        k = os.environ.get(env, "").strip().strip('"').strip("'").strip()
+        if k:
+            ORIGEM = desc
+            return k
+    raise FaltaChave("Falta o Secret ELEVENLABS_API_KEY no repositorio (Settings > Secrets and variables > Actions > aba Secrets).")
 
 
 def req(metodo, caminho, corpo=None, params=None, timeout=240):

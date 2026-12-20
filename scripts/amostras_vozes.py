@@ -95,6 +95,7 @@ def main():
             except eleven.ErroAPI as e:
                 c["erro"] = str(e)[:300]
         json.dump(candidatos, open("amostras/vozes.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        open("amostras/chave_origem.txt", "w").write(f"chave lida de: {eleven.ORIGEM}\n")
         print(f"{len(candidatos)} amostras")
     except Exception as e:
         open("amostras/erro.txt", "w", encoding="utf-8").write(f"{type(e).__name__}: {e}\n")
