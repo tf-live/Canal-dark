@@ -1,0 +1,14 @@
+{
+  "largura": 1920,
+  "itens": [
+    {"id": "mapa", "arquivos": ["File:Sweden location map.svg"], "n": 1, "min_lado": 300},
+    {"id": "helicoptero", "busca": "helicopter in flight sky", "n": 3},
+    {"id": "gavle", "busca": "Gävle Rådhus", "n": 2},
+    {"id": "praca", "busca": "Stortorget Gävle", "n": 2},
+    {"id": "fogo", "busca": "bonfire night flames", "n": 3},
+    {"id": "fogopalha", "busca": "burning straw fire", "n": 2},
+    {"id": "energia", "busca": "district heating plant Sweden", "n": 2},
+    {"id": "queimado", "busca": "Gävle goat 1998", "n": 2},
+    {"id": "queimado2", "busca": "burned Gävle goat", "n": 3}
+  ]
+}
