@@ -188,6 +188,10 @@ def relatorio_creditos():
             txt += f"sobram: {limite - usado} ({100 * (limite - usado) / limite:.0f}%)\n"
         if sub.get("status"):
             txt += f"situacao: {sub.get('status')}\n"
+        if sub.get("has_open_invoices"):
+            txt += "fatura em aberto: sim\n"
+        if sub.get("voice_limit"):
+            txt += f"vozes na conta: {sub.get('voice_slots_used')} de {sub.get('voice_limit')}\n"
     except Exception as e:
         txt = f"nao deu pra ler os creditos: {e}\n"
     os.makedirs("logs", exist_ok=True)
