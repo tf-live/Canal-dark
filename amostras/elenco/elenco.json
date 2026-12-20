@@ -1,0 +1,161 @@
+[
+ {
+  "papel": "maria",
+  "texto": "Aqui está a serva do Senhor. Que aconteça comigo conforme a sua palavra. A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador.",
+  "candidatos": [
+   {
+    "voz_id": "33B4UnXyTNbgLmdEDh5P",
+    "nome": "Keren - Sweet, Vibrant and Rhythmic",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/maria_1.mp3"
+   },
+   {
+    "voz_id": "OYTbf65OHHFELVut7v2H",
+    "nome": "Hope - Natural, Clear and Calm",
+    "origem": "biblioteca",
+    "detalhe": "female young american crisp conversational",
+    "arquivo": "amostras/elenco/maria_2.mp3"
+   },
+   {
+    "voz_id": "kiaJRdXJzloFWi6AtFBf",
+    "nome": "Tarini - Calm and Measured",
+    "origem": "biblioteca",
+    "detalhe": "female young standard confident conversational",
+    "arquivo": "amostras/elenco/maria_3.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "anjo",
+  "texto": "Não tenham medo! Eu trago uma boa notícia, que vai ser de grande alegria para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador.",
+  "candidatos": [
+   {
+    "voz_id": "rpNe0HOx7heUulPiOEaG",
+    "nome": "Diego - Confident Announcer",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/anjo_1.mp3"
+   },
+   {
+    "voz_id": "YNOujSUmHtgN6anjqXPf",
+    "nome": "Victor Power - Wise, Dramatic and Deep",
+    "origem": "biblioteca",
+    "detalhe": "male middle_aged brazilian calm narrative_story",
+    "arquivo": "amostras/elenco/anjo_2.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "isabel",
+  "texto": "[excited] Bendita é você entre as mulheres! Quem sou eu, para que a mãe do meu Senhor venha me visitar? O bebê pulou de alegria dentro de mim!",
+  "candidatos": [
+   {
+    "voz_id": "RILOU7YmBhvwJGDGjNmP",
+    "nome": "Jane - Professional Audiobook Reader",
+    "origem": "biblioteca",
+    "detalhe": "female old british professional narrative_story",
+    "arquivo": "amostras/elenco/isabel_1.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "zacarias",
+  "texto": "[nervous] Como vou ter certeza disso? Eu já sou velho... e a minha mulher também já tem bastante idade.",
+  "candidatos": [
+   {
+    "voz_id": "NOpBlnGInO9m6vDvFkFC",
+    "nome": "Spuds Oxley - Grandpa ",
+    "origem": "biblioteca",
+    "detalhe": "male old american gentle narrative_story",
+    "arquivo": "amostras/elenco/zacarias_1.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "herodes",
+  "texto": "Vão e procurem com cuidado esse menino. Quando o encontrarem, me avisem... para que eu também vá adorá-lo.",
+  "candidatos": [
+   {
+    "voz_id": "U5UjeJMsOvyhYhXfZdvZ",
+    "nome": "Adam - Classic Scottish Storyteller",
+    "origem": "biblioteca",
+    "detalhe": "male old scottish crisp narrative_story",
+    "arquivo": "amostras/elenco/herodes_1.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "simeao",
+  "texto": "Agora, Senhor, já podes deixar o teu servo partir em paz, como prometeste. Porque os meus olhos viram a tua salvação.",
+  "candidatos": [
+   {
+    "voz_id": "6EW6z8IiJRtePnNUNPKW",
+    "nome": "Bill Oxley - English, Clear & Understandable",
+    "origem": "biblioteca",
+    "detalhe": "male old american calm social_media",
+    "arquivo": "amostras/elenco/simeao_1.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "pastor1",
+  "texto": "[whispers] Ei... acorda. Acorda! Tem uma luz ali. [excited] Vi! E ouvi! Vamos pra Belém agora! [laughs] As ovelhas se viram!",
+  "candidatos": [
+   {
+    "voz_id": "rpNe0HOx7heUulPiOEaG",
+    "nome": "Diego - Confident Announcer",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/pastor1_1.mp3"
+   },
+   {
+    "voz_id": "tS45q0QcrDHqHoaWdCDR",
+    "nome": "Lax - Funny, Sarcastic and Smooth",
+    "origem": "biblioteca",
+    "detalhe": "male young brazilian casual entertainment_tv",
+    "arquivo": "amostras/elenco/pastor1_2.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "mago",
+  "texto": "Onde está o rei dos judeus que acaba de nascer? Nós vimos a estrela dele no Oriente e viemos adorá-lo.",
+  "candidatos": [
+   {
+    "voz_id": "Qrdut83w0Cr152Yb4Xn3",
+    "nome": "Paulo - Expressive and Confident",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/mago_1.mp3"
+   },
+   {
+    "voz_id": "Dps47AVoFamqqkDShRDS",
+    "nome": "Fabio Oliveira - Deep Portuguese",
+    "origem": "biblioteca",
+    "detalhe": "male middle_aged brazilian confident conversational",
+    "arquivo": "amostras/elenco/mago_2.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "pastor2",
+  "texto": "Luz? Que luz? Ainda é madrugada, homem... Você viu o que eu vi? E as ovelhas?",
+  "candidatos": [
+   {
+    "voz_id": "Qrdut83w0Cr152Yb4Xn3",
+    "nome": "Paulo - Expressive and Confident",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/pastor2_1.mp3"
+   }
+  ]
+ },
+ {
+  "papel": "arauto",
+  "texto": "Por ordem de César Augusto, imperador de Roma: todos devem se alistar, cada um na sua cidade!",
+  "candidatos": [
+   {
+    "voz_id": "rpNe0HOx7heUulPiOEaG",
+    "nome": "Diego - Confident Announcer",
+    "origem": "sua conta",
+    "arquivo": "amostras/elenco/arauto_1.mp3"
+   }
+  ]
+ }
+]
