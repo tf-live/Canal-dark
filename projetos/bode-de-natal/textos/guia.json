@@ -1,0 +1,18 @@
+{"nome": "VÍDEO 1: O BODE DE NATAL",
+ "ordem": ["Vídeo longo hoje (o bode fica de pé até 7 de janeiro, então quanto antes, melhor).",
+           "Short 1 no mesmo dia e Short 2 no dia seguinte.",
+           "Nos dois Shorts, em \"Vídeo relacionado\", escolha o vídeo longo (vira um link direto pra ele)."],
+ "todos": ["\"Conteúdo alterado ou sintético\": marque SIM (a voz é de IA; é mais seguro declarar).",
+           "Público: \"Não é conteúdo para crianças\".",
+           "Idioma do vídeo: Português (Brasil)."],
+ "videos": [
+  {"rotulo": "VÍDEO LONGO", "arquivo": "1 - Longo - O bode de Natal.mp4",
+   "titulos": ["Por que tentam queimar esse bode TODO Natal?", "O bode de Natal mais azarado do mundo",
+               "Papai Noel com flecha de fogo e plano de helicóptero: a saga do bode de Natal"],
+   "thumbnail": "Thumbnail - O bode de Natal.jpg",
+   "tags": ["curiosidades", "bode de natal", "gavle", "suécia", "natal", "curiosidades de natal", "gävlebocken", "história"],
+   "descricao": "textos/descricao_longo.txt"},
+  {"rotulo": "SHORT 1", "arquivo": "2 - Short - Me sentindo bem.mp4",
+   "titulos": ["Ele postou \"me sentindo bem\"... 10 minutos depois 🔥 #shorts"], "descricao": "textos/descricao_s1.txt"},
+  {"rotulo": "SHORT 2", "arquivo": "3 - Short - Inimigos inesperados.mp4",
+   "titulos": ["Escapou do fogo... mas não das gralhas 🐦 #shorts"], "descricao": "textos/descricao_s2.txt"}]}

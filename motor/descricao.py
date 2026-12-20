@@ -2,6 +2,7 @@
 """Monta a descricao do YouTube: texto, capitulos (pelos tempos reais), fontes e creditos das imagens usadas.
 uso: descricao.py roteiro.json tempos.json mapa_fotos.json creditos.json fontes.txt saida.txt"""
 import json
+import re
 import sys
 
 CAPITULOS = {"gancho": "O bode mais azarado do mundo", "origem": "Por que um bode de Natal?",
@@ -17,6 +18,18 @@ LICENCAS = {"CC BY 2.0": "https://creativecommons.org/licenses/by/2.0/",
             "CC BY-SA 2.5": "https://creativecommons.org/licenses/by-sa/2.5/",
             "CC BY-SA 3.0": "https://creativecommons.org/licenses/by-sa/3.0/",
             "CC BY-SA 4.0": "https://creativecommons.org/licenses/by-sa/4.0/"}
+
+
+def limpar_autor(a):
+    """Tira restos de marcacao do Commons: 'The original uploader was X at English Wikipedia .' -> 'X (Wikipedia em inglês)'."""
+    a = (a or "").strip()
+    a = re.sub(r"^The original uploader was\s+", "", a)
+    a = re.sub(r"\s+at English Wikipedia\s*\.?$", " (Wikipedia em inglês)", a)
+    a = re.sub(r"\(\s*[a-z]{2}:(?:Användare|User|Usuário):([^)]+?)\s*\)", r"(\1)", a)
+    a = re.sub(r"\(\s+", "(", a)
+    a = re.sub(r"\s+\)", ")", a)
+    a = re.sub(r"\s+([.,])", r"\1", a).strip(" .")
+    return a
 
 
 def mmss(t):
@@ -50,7 +63,11 @@ def main():
         lic = c["licenca"].replace(" (adaptado)", "")
         extra = " — adaptado (marcador e nomes)" if "adaptado" in c["licenca"] else ""
         titulo = c["titulo"].replace("File:", "").rsplit(".", 1)[0]
-        linhas.append(f"• \"{titulo}\" — {c['autor'] or 'autor desconhecido'} — {lic}{extra}")
+        autor = limpar_autor(c["autor"]) or "autor desconhecido"
+        linha = f"• \"{titulo}\" — {autor} — {lic}{extra}"
+        if linha in linhas:  # mesma foto usada em mais de uma cena
+            continue
+        linhas.append(linha)
         if lic in LICENCAS:
             lics.add(lic)
     texto = []
