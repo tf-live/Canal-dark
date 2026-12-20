@@ -1,0 +1,91 @@
+[
+ {
+  "id": "mapa",
+  "pedido": "arquivos",
+  "achados": 1,
+  "aceitos": 1,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "helicoptero",
+  "pedido": "helicopter in flight sky",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [
+   "OGL v1.0"
+  ],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "gavle",
+  "pedido": "Gävle Rådhus",
+  "achados": 22,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "praca",
+  "pedido": "Stortorget Gävle",
+  "achados": 15,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "fogo",
+  "pedido": "bonfire night flames",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [
+   "No restrictions"
+  ],
+  "recusados_tipo": 8,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "fogopalha",
+  "pedido": "burning straw fire",
+  "achados": 40,
+  "aceitos": 2,
+  "recusados_licenca": [
+   "OGL 3"
+  ],
+  "recusados_tipo": 6,
+  "recusados_tamanho": 2
+ },
+ {
+  "id": "energia",
+  "pedido": "district heating plant Sweden",
+  "achados": 40,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "queimado",
+  "pedido": "Gävle goat 1998",
+  "achados": 3,
+  "aceitos": 0,
+  "recusados_licenca": [
+   "OGL 3"
+  ],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 2
+ },
+ {
+  "id": "queimado2",
+  "pedido": "burned Gävle goat",
+  "achados": 5,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ }
+]
