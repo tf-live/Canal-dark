@@ -1,0 +1,237 @@
+[
+ {
+  "id": "bodearq",
+  "pedido": "arquivos",
+  "achados": 4,
+  "aceitos": 4,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "bode",
+  "pedido": "Gävlebocken",
+  "achados": 26,
+  "aceitos": 20,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 6
+ },
+ {
+  "id": "bodeb",
+  "pedido": "Gävle goat",
+  "achados": 0,
+  "aceitos": 0,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0,
+  "erro": "RuntimeError: API: cirrussearch-too-busy-error Search is currently too busy. Please try again later."
+ },
+ {
+  "id": "bodec",
+  "pedido": "Gävle bock",
+  "achados": 8,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 2,
+  "recusados_tamanho": 3
+ },
+ {
+  "id": "bodefogo",
+  "pedido": "Gävlebocken brinner",
+  "achados": 0,
+  "aceitos": 0,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "bauer",
+  "pedido": "John Bauer julbock",
+  "achados": 2,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "julbock",
+  "pedido": "julbock halm",
+  "achados": 1,
+  "aceitos": 1,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "yulegoat",
+  "pedido": "Yule goat straw",
+  "achados": 40,
+  "aceitos": 4,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "thor",
+  "pedido": "Thor goats chariot painting",
+  "achados": 40,
+  "aceitos": 1,
+  "recusados_licenca": [],
+  "recusados_tipo": 38,
+  "recusados_tamanho": 1
+ },
+ {
+  "id": "nystrom",
+  "pedido": "Jenny Nyström julbock",
+  "achados": 1,
+  "aceitos": 0,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 1
+ },
+ {
+  "id": "gavle",
+  "pedido": "Gävle city centre",
+  "achados": 7,
+  "aceitos": 2,
+  "recusados_licenca": [
+   "OGL 3"
+  ],
+  "recusados_tipo": 4,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "mapa",
+  "pedido": "Sweden location map Gävle",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [
+   "No restrictions",
+   "No restrictions"
+  ],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "volvo",
+  "pedido": "Volvo Amazon",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "cleveland",
+  "pedido": "Cleveland Ohio skyline",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "gengibre",
+  "pedido": "gingerbread man cookie",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "helicoptero",
+  "pedido": "helicopter flying Sweden",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 6,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "estocolmo",
+  "pedido": "Stockholm skyline",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 1
+ },
+ {
+  "id": "gralha",
+  "pedido": "Coloeus monedula",
+  "achados": 40,
+  "aceitos": 4,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "tempestade",
+  "pedido": "storm fallen trees Sweden",
+  "achados": 40,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 38,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "palha",
+  "pedido": "wheat straw bales",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 11
+ },
+ {
+  "id": "tribunal",
+  "pedido": "Svea hovrätt",
+  "achados": 40,
+  "aceitos": 2,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "chamas",
+  "pedido": "bonfire flames close up",
+  "achados": 40,
+  "aceitos": 2,
+  "recusados_licenca": [
+   "No restrictions"
+  ],
+  "recusados_tipo": 36,
+  "recusados_tamanho": 1
+ },
+ {
+  "id": "inverno",
+  "pedido": "Gävle winter snow",
+  "achados": 19,
+  "aceitos": 3,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ },
+ {
+  "id": "joulupukki",
+  "pedido": "Joulupukki",
+  "achados": 40,
+  "aceitos": 3,
+  "recusados_licenca": [
+   "Attribution"
+  ],
+  "recusados_tipo": 1,
+  "recusados_tamanho": 2
+ },
+ {
+  "id": "energia",
+  "pedido": "Gävle kraftvärmeverk",
+  "achados": 0,
+  "aceitos": 0,
+  "recusados_licenca": [],
+  "recusados_tipo": 0,
+  "recusados_tamanho": 0
+ }
+]

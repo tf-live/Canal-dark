@@ -1,5 +1,440 @@
 [
  {
+  "arquivo": "bodearq_1.jpg",
+  "id": "bodearq",
+  "titulo": "File:Gavle christmas billy goat.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_christmas_billy_goat.jpg",
+  "autor": "Christian Gidlöf",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "The Gävle goat 2003.",
+  "data": "2003-12-09",
+  "tamanho_original": [
+   1276,
+   948
+  ]
+ },
+ {
+  "arquivo": "bodearq_2.jpg",
+  "id": "bodearq",
+  "titulo": "File:Gävle Goat 2011.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_Goat_2011.jpg",
+  "autor": "Tomiwoj",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat (Gävlebocken), photographed on 26 November 2011, day before its inauguration. It was burned down by vandals on 2 December.",
+  "data": "2011-11-26",
+  "tamanho_original": [
+   1920,
+   2233
+  ]
+ },
+ {
+  "arquivo": "bodearq_3.jpg",
+  "id": "bodearq",
+  "titulo": "File:Gävle bock 2011 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_bock_2011_1.jpg",
+  "autor": "Tomiwoj",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat (\"Gävlebocken\") in Gävle, Sweden, photographed on 26 November 2011, day before its inauguration. It was burned down by vandals on 2 December.",
+  "data": "2011-11-26",
+  "tamanho_original": [
+   1920,
+   1081
+  ]
+ },
+ {
+  "arquivo": "bodearq_4.jpg",
+  "id": "bodearq",
+  "titulo": "File:John Bauer Julbock.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJohn_Bauer_Julbock.jpg",
+  "autor": "John Bauer",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "",
+  "data": "1912 date QS:P571,+1912-00-00T00:00:00Z/",
+  "tamanho_original": [
+   3945,
+   4771
+  ]
+ },
+ {
+  "arquivo": "bode_1.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle christmas billy goat.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_christmas_billy_goat.jpg",
+  "autor": "Christian Gidlöf",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "The Gävle goat 2003.",
+  "data": "2003-12-09",
+  "tamanho_original": [
+   1276,
+   948
+  ]
+ },
+ {
+  "arquivo": "bode_2.jpg",
+  "id": "bode",
+  "titulo": "File:Christmas-Goat.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AChristmas-Goat.JPG",
+  "autor": "Baltica at English Wikipedia",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "The Gävle Goat",
+  "data": "2004",
+  "tamanho_original": [
+   1600,
+   1200
+  ]
+ },
+ {
+  "arquivo": "bode_3.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle christmas goat 2006.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_christmas_goat_2006.jpg",
+  "autor": "The original uploader was Stefan at English Wikipedia .",
+  "licenca": "CC BY-SA 2.5",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "descricao": "Taken by user:Stefan 23 December 2006. Stefan 14:47, 23 December 2006 (UTC)",
+  "data": "23 December 2006 (original upload date)",
+  "tamanho_original": [
+   3504,
+   2336
+  ]
+ },
+ {
+  "arquivo": "bode_4.jpg",
+  "id": "bode",
+  "titulo": "File:Yule goat Gefle Sweden 2009.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AYule_goat_Gefle_Sweden_2009.jpg",
+  "autor": "Tony Nordin",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Picture of the huge straw Yule goat in Gefle Sweden. The picture was taken at noon december 21, 2009.",
+  "data": "2009-12-21",
+  "tamanho_original": [
+   1024,
+   768
+  ]
+ },
+ {
+  "arquivo": "bode_5.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle Goat 2011.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_Goat_2011.jpg",
+  "autor": "Tomiwoj",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat (Gävlebocken), photographed on 26 November 2011, day before its inauguration. It was burned down by vandals on 2 December.",
+  "data": "2011-11-26",
+  "tamanho_original": [
+   1920,
+   2233
+  ]
+ },
+ {
+  "arquivo": "bode_6.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle bock 2011 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_bock_2011_1.jpg",
+  "autor": "Tomiwoj",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat (\"Gävlebocken\") in Gävle, Sweden, photographed on 26 November 2011, day before its inauguration. It was burned down by vandals on 2 December.",
+  "data": "2011-11-26",
+  "tamanho_original": [
+   1920,
+   1081
+  ]
+ },
+ {
+  "arquivo": "bode_7.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle goat on December 21, 2009.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_goat_on_December_21%2C_2009.jpg",
+  "autor": "Seppo Laine",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "descricao": "Gävle goat on December 21, 2009.",
+  "data": "2009-12-21 23:56:21",
+  "tamanho_original": [
+   2400,
+   1831
+  ]
+ },
+ {
+  "arquivo": "bode_8.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle Goat.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_Goat.JPG",
+  "autor": "Szary Wilk",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat",
+  "data": "2011-12-03",
+  "tamanho_original": [
+   1632,
+   1224
+  ]
+ },
+ {
+  "arquivo": "bode_9.jpg",
+  "id": "bode",
+  "titulo": "File:Bocken Again! (11439149914).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABocken_Again%21_%2811439149914%29.jpg",
+  "autor": "Johan Hansson from Gävle, Sweden",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "descricao": "From the grand opening of 2013! See it live at www.visitgavle.se/sv/gavlebocken",
+  "data": "2013-12-01 16:06",
+  "tamanho_original": [
+   853,
+   1280
+  ]
+ },
+ {
+  "arquivo": "bode_10.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle goats 2019.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_goats_2019.jpg",
+  "autor": "Sinikka Halme",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Gävle goats 2019 - this is the first time in history that the main goat seen in the background has survived three consequtive Xmas holiday seasons. The goat 2019 has been turned 180 degrees for a better view while approaching it - and also to make it easier to take selfies wit the goat.",
+  "data": "2019-12-22 12:18:13",
+  "tamanho_original": [
+   3779,
+   2833
+  ]
+ },
+ {
+  "arquivo": "bode_11.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle goat 2019.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_goat_2019.jpg",
+  "autor": "Sinikka Halme",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Gävle goat 2019 - this is the first time in history that the goat has survived three consequtive Xmas holiday seasons. The building in the background is Gävle Town Hall. The goat 2019 has been turned 180 degrees for a better view while approaching it - and also to make it easier to take selfies wit ",
+  "data": "2019-12-22 12:01:30",
+  "tamanho_original": [
+   4000,
+   3000
+  ]
+ },
+ {
+  "arquivo": "bode_12.jpg",
+  "id": "bode",
+  "titulo": "File:Burning gavle goat in kungsör miniature kingdom-1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABurning_gavle_goat_in_kungs%C3%B6r_miniature_kingdom-1.jpg",
+  "autor": "Sinikka Halme",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "A scale model of the burning Gävle goat in Miniature Kingdom in Kungsör, Sweden. December 28, 2019.",
+  "data": "2019-12-28 14:23:59",
+  "tamanho_original": [
+   3840,
+   2820
+  ]
+ },
+ {
+  "arquivo": "bode_13.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle goat traffic signs.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_goat_traffic_signs.jpg",
+  "autor": "Sinikka Halme",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "New pedastrian crossings marked with special traffic signs were introduced in 2019, to enable an easier access to Gävle goat. December 22, 2019.",
+  "data": "2019-12-22 11:15:31",
+  "tamanho_original": [
+   4032,
+   3024
+  ]
+ },
+ {
+  "arquivo": "bode_14.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle goat with double fence since 2017.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_goat_with_double_fence_since_2017.jpg",
+  "autor": "Sinikka Halme",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Gävle goat is since 2017 protected by a double fence. December 21, 2019.",
+  "data": "2019-12-21 17:13:45",
+  "tamanho_original": [
+   4032,
+   3024
+  ]
+ },
+ {
+  "arquivo": "bode_15.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle goat 2009 DotM banner.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_goat_2009_DotM_banner.jpg",
+  "autor": "Seppo Laine",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "descricao": "Gävle goat on December 21, 2009.",
+  "data": "2009-12-21 23:56:21",
+  "tamanho_original": [
+   2400,
+   801
+  ]
+ },
+ {
+  "arquivo": "bode_16.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle burned NF goat 2006.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_burned_NF_goat_2006.jpg",
+  "autor": "Stefan at English Wikipedia",
+  "licenca": "CC BY-SA 2.5",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "descricao": "The remains of the burned NF goat 2006.",
+  "data": "23 December 2006 (original upload date)",
+  "tamanho_original": [
+   3296,
+   1884
+  ]
+ },
+ {
+  "arquivo": "bode_17.png",
+  "id": "bode",
+  "titulo": "File:Gavle goat is down of burnt (2012).png",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_goat_is_down_of_burnt_%282012%29.png",
+  "autor": "CineHeathen",
+  "licenca": "CC0",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "descricao": "Polandball comic on the news that the Gävle goat burns, ten days after it was erected ( video link )",
+  "data": "2012-12-13",
+  "tamanho_original": [
+   705,
+   1297
+  ]
+ },
+ {
+  "arquivo": "bode_18.jpg",
+  "id": "bode",
+  "titulo": "File:Warmup (8257311920).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AWarmup_%288257311920%29.jpg",
+  "autor": "Johan Hansson from Gävle, Sweden",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "descricao": "Players of Brynäs IF warming up for the Swedish Elite League ice hockey game against Timrå IK at Gävlebocken Arena in Gävle, Sweden. Brynäs IF won, 3-0.",
+  "data": "2012-12-08 19:02",
+  "tamanho_original": [
+   1280,
+   1280
+  ]
+ },
+ {
+  "arquivo": "bode_19.jpg",
+  "id": "bode",
+  "titulo": "File:Gavle Christmas goat under deconstruction.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_Christmas_goat_under_deconstruction.jpg",
+  "autor": "Niklasew",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Gavle Christmas goat under deconstruction",
+  "data": "2020-03-03",
+  "tamanho_original": [
+   4032,
+   3024
+  ]
+ },
+ {
+  "arquivo": "bode_20.jpg",
+  "id": "bode",
+  "titulo": "File:Gävle, Miniature Kingdom - 20260307 - 02.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle%2C_Miniature_Kingdom_-_20260307_-_02.jpg",
+  "autor": "AleWi",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Vy över Gävle med Gävlebocken",
+  "data": "2026-03-07 13:01:51",
+  "tamanho_original": [
+   4080,
+   3072
+  ]
+ },
+ {
+  "arquivo": "bodec_1.jpg",
+  "id": "bodec",
+  "titulo": "File:Gävle bock 2011 1.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_bock_2011_1.jpg",
+  "autor": "Tomiwoj",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle Goat (\"Gävlebocken\") in Gävle, Sweden, photographed on 26 November 2011, day before its inauguration. It was burned down by vandals on 2 December.",
+  "data": "2011-11-26",
+  "tamanho_original": [
+   1920,
+   1081
+  ]
+ },
+ {
+  "arquivo": "bodec_2.jpg",
+  "id": "bodec",
+  "titulo": "File:BS-Gavle.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABS-Gavle.jpg",
+  "autor": "ChrisPsi",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Concrete roadblock in the shape of a ram. Gävle, Sweden.",
+  "data": "2010-06-12 15:43:44",
+  "tamanho_original": [
+   2592,
+   1552
+  ]
+ },
+ {
+  "arquivo": "bodec_3.jpg",
+  "id": "bodec",
+  "titulo": "File:Betonghinder, Gävle.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABetonghinder%2C_G%C3%A4vle.jpg",
+  "autor": "I99pema",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Betonghinder i form av en bock, Gävle",
+  "data": "2021-06-05 11:43:23",
+  "tamanho_original": [
+   4288,
+   2848
+  ]
+ },
+ {
+  "arquivo": "bauer_1.jpg",
+  "id": "bauer",
+  "titulo": "File:Julbocken 1912.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJulbocken_1912.jpg",
+  "autor": "John Bauer",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "",
+  "data": "1912 date QS:P571,+1912-00-00T00:00:00Z/",
+  "tamanho_original": [
+   1323,
+   1617
+  ]
+ },
+ {
+  "arquivo": "bauer_2.jpg",
+  "id": "bauer",
+  "titulo": "File:John Bauer Julbock.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJohn_Bauer_Julbock.jpg",
+  "autor": "John Bauer",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "",
+  "data": "1912 date QS:P571,+1912-00-00T00:00:00Z/",
+  "tamanho_original": [
+   3945,
+   4771
+  ]
+ },
+ {
   "arquivo": "julbock_1.jpg",
   "id": "julbock",
   "titulo": "File:Julbockar 004.jpg",
@@ -12,6 +447,66 @@
   "tamanho_original": [
    6000,
    4000
+  ]
+ },
+ {
+  "arquivo": "yulegoat_1.jpg",
+  "id": "yulegoat",
+  "titulo": "File:Julbocken 1912.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJulbocken_1912.jpg",
+  "autor": "John Bauer",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "",
+  "data": "1912 date QS:P571,+1912-00-00T00:00:00Z/",
+  "tamanho_original": [
+   1323,
+   1617
+  ]
+ },
+ {
+  "arquivo": "yulegoat_2.jpg",
+  "id": "yulegoat",
+  "titulo": "File:Yule Goat on the christmas tree.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AYule_Goat_on_the_christmas_tree.JPG",
+  "autor": "Pilecka",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "descricao": "Yule Goat - a scandinavian Christmas symbol",
+  "data": "2007",
+  "tamanho_original": [
+   1773,
+   1939
+  ]
+ },
+ {
+  "arquivo": "yulegoat_3.jpg",
+  "id": "yulegoat",
+  "titulo": "File:Yule Goat on the christmas tree 2.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AYule_Goat_on_the_christmas_tree_2.JPG",
+  "autor": "Pilecka",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "descricao": "Yule Goat - a scandinavian Christmas symbol",
+  "data": "2007",
+  "tamanho_original": [
+   1025,
+   1209
+  ]
+ },
+ {
+  "arquivo": "yulegoat_4.jpg",
+  "id": "yulegoat",
+  "titulo": "File:Yule goat Gefle Sweden 2009.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AYule_goat_Gefle_Sweden_2009.jpg",
+  "autor": "Tony Nordin",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Picture of the huge straw Yule goat in Gefle Sweden. The picture was taken at noon december 21, 2009.",
+  "data": "2009-12-21",
+  "tamanho_original": [
+   1024,
+   768
   ]
  },
  {
@@ -60,6 +555,96 @@
   ]
  },
  {
+  "arquivo": "mapa_1.jpg",
+  "id": "mapa",
+  "titulo": "File:Gävle brandstation June 2013.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AG%C3%A4vle_brandstation_June_2013.jpg",
+  "autor": "ArildV",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Gävle brandstation (fire station).",
+  "data": "2013-06-16 20:58:01",
+  "tamanho_original": [
+   5389,
+   3597
+  ]
+ },
+ {
+  "arquivo": "mapa_2.jpg",
+  "id": "mapa",
+  "titulo": "File:Frimurarhuset Gävle October 2013 02.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AFrimurarhuset_G%C3%A4vle_October_2013_02.jpg",
+  "autor": "Arild Vågen",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Frimurarhuset (Freemasons building), Gävle. This is a photo of a protected building in Sweden, number 21300000012266 in the RAÄ buildings database.",
+  "data": "2013-10-19 12:56:55",
+  "tamanho_original": [
+   4862,
+   3890
+  ]
+ },
+ {
+  "arquivo": "mapa_3.jpg",
+  "id": "mapa",
+  "titulo": "File:Frimurarhuset Gävle October 2013 01.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AFrimurarhuset_G%C3%A4vle_October_2013_01.jpg",
+  "autor": "Arild Vågen",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Frimurarhuset (Freemasons building), Gävle. This is a photo of a protected building in Sweden, number 21300000012266 in the RAÄ buildings database.",
+  "data": "2013-10-19 12:58:32",
+  "tamanho_original": [
+   3821,
+   4776
+  ]
+ },
+ {
+  "arquivo": "volvo_1.jpg",
+  "id": "volvo",
+  "titulo": "File:P130-P220 WIKI-NL.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AP130-P220_WIKI-NL.JPG",
+  "autor": "Macfip at Dutch Wikipedia",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "descricao": "Volvo Amazon P130 and P220, bij Vuurtoren Eierland (Texel)",
+  "data": "2008-10",
+  "tamanho_original": [
+   3072,
+   2048
+  ]
+ },
+ {
+  "arquivo": "volvo_2.jpg",
+  "id": "volvo",
+  "titulo": "File:Volvo Amazon BW 2016-09-03 13-33-04.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AVolvo_Amazon_BW_2016-09-03_13-33-04.jpg",
+  "autor": "Berthold Werner",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Volvo Amazon, 1960, 1600cm³, 4 Zyl., 60 PS , Bitburg Classic 2016, Das Nummernschild ist verfälscht!",
+  "data": "2016-09-03",
+  "tamanho_original": [
+   6016,
+   4000
+  ]
+ },
+ {
+  "arquivo": "volvo_3.jpg",
+  "id": "volvo",
+  "titulo": "File:Volvo P121 Amazon Sachs Franken Classic 2018 P5190478.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AVolvo_P121_Amazon_Sachs_Franken_Classic_2018_P5190478.jpg",
+  "autor": "Ermell",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Volvo P121 Amazon at the Sachs Franken Classic Rally 2018",
+  "data": "2018-05-19 16:59:08",
+  "tamanho_original": [
+   3061,
+   2296
+  ]
+ },
+ {
   "arquivo": "cleveland_1.jpg",
   "id": "cleveland",
   "titulo": "File:Cleveland, Ohio Skyline and the Guardians of Traffic (8754519918).jpg",
@@ -102,6 +687,141 @@
   "tamanho_original": [
    2781,
    2460
+  ]
+ },
+ {
+  "arquivo": "gengibre_1.jpg",
+  "id": "gengibre",
+  "titulo": "File:Christmas Cookies Plateful.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AChristmas_Cookies_Plateful.JPG",
+  "autor": "Fagles",
+  "licenca": "CC BY-SA 2.5",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "descricao": "Plateful of Christmas Cookies",
+  "data": "2011-12-06",
+  "tamanho_original": [
+   2048,
+   1536
+  ]
+ },
+ {
+  "arquivo": "gengibre_2.jpg",
+  "id": "gengibre",
+  "titulo": "File:Gingerbread men.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGingerbread_men.jpg",
+  "autor": "Gaetan Lee",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "descricao": "Two gingerbread men in a basket of cookies",
+  "data": "2008-04-20 10:25:12",
+  "tamanho_original": [
+   2592,
+   3872
+  ]
+ },
+ {
+  "arquivo": "gengibre_3.jpg",
+  "id": "gengibre",
+  "titulo": "File:Gingy Cookie.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGingy_Cookie.jpg",
+  "autor": "Jorge Barrios",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "A cookie similar to \"Gingerbread Man\" character from the Shrek movie series.",
+  "data": "2009-01-07",
+  "tamanho_original": [
+   1920,
+   2560
+  ]
+ },
+ {
+  "arquivo": "helicoptero_1.jpg",
+  "id": "helicoptero",
+  "titulo": "File:The H-21 is a heavy transport helicopter developed by the Piasecki Aircraft Corporation.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_H-21_is_a_heavy_transport_helicopter_developed_by_the_Piasecki_Aircraft_Corporation.jpg",
+  "autor": "HawkeyeUK",
+  "licenca": "CC BY-SA 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "descricao": "c/n C.187 Built 1956 and allocated the US military serial 56-2025. Delivered directly to the French Army where she served with the serial FR41 and code ARB. Her military callsign was F-MARB. She saw action during the Algerian Civil War before returning to France until being retired in 1970. She arri",
+  "data": "2020-10-02 15:06:58",
+  "tamanho_original": [
+   5068,
+   3379
+  ]
+ },
+ {
+  "arquivo": "helicoptero_2.jpg",
+  "id": "helicoptero",
+  "titulo": "File:The bee a flying paradox? gravity vs the genius of the evolution.tif",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AThe_bee_a_flying_paradox%3F_gravity_vs_the_genius_of_the_evolution.tif",
+  "autor": "Sw3dPix",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "It was said in the thirties that the honeybee would not be able to create enough lifting force due to its relatively small wings to be able to fly - a paradox?! In reality, the bees flight is characterized by an oscillating wing, more reminiscent of a helicopter blade, than an aircraft wing. In addi",
+  "data": "2007-06-07",
+  "tamanho_original": [
+   3508,
+   2458
+  ]
+ },
+ {
+  "arquivo": "helicoptero_3.jpg",
+  "id": "helicoptero",
+  "titulo": "File:U S and Sweden continue bilateral CSAR exercise (9106193).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AU_S_and_Sweden_continue_bilateral_CSAR_exercise_%289106193%29.jpg",
+  "autor": "U.S. Air Force photo by Staff Sgt. Brooke Rogers",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "Swedish air force pilots assigned to the 1st Helicopter Squadron based out of Kallax Air Base, Sweden, prepare an NH-90 helicopter for takeoff during bilateral training at Kallax Air Base, Sweden, June 11, 2025. Pilots practiced low-level evasive flying maneuvers to utilize the terrain for cover aga",
+  "data": "Taken on 11 June 2025",
+  "tamanho_original": [
+   4888,
+   3838
+  ]
+ },
+ {
+  "arquivo": "estocolmo_1.jpg",
+  "id": "estocolmo",
+  "titulo": "File:Södermalmstorg and Stockholm skyline from Södermalm.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AS%C3%B6dermalmstorg_and_Stockholm_skyline_from_S%C3%B6dermalm.jpg",
+  "autor": "Alex Nordstrom",
+  "licenca": "CC BY-SA 2.5",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "descricao": "Södermalmstorg ( the Square of Södermalm ) seen from Södermalm with Ryssgården and Ryssgårdstorget to the left and in the foreground. Behind it is Centralbron ( Central Bridge ) and the skyline of Stockholm with City Hall , Riddarholmskyrkan , and Tyska kyrkan ( the German church , being renovated) ",
+  "data": "2005-07-16",
+  "tamanho_original": [
+   2283,
+   1230
+  ]
+ },
+ {
+  "arquivo": "estocolmo_2.jpg",
+  "id": "estocolmo",
+  "titulo": "File:Stockholms skyline, Engelbrektskyrkan.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AStockholms_skyline%2C_Engelbrektskyrkan.JPG",
+  "autor": "I99pema",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Engelbrektskyrkan sedd från Stadshagen",
+  "data": "2014-01-13 11:27:56",
+  "tamanho_original": [
+   4193,
+   2795
+  ]
+ },
+ {
+  "arquivo": "estocolmo_3.jpg",
+  "id": "estocolmo",
+  "titulo": "File:Stockholms skyline, Sankt Erikspalatset.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AStockholms_skyline%2C_Sankt_Erikspalatset.jpg",
+  "autor": "I99pema",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "descricao": "Sankt Erikspalatset och Sportpalatset sedda från Stadshagen",
+  "data": "2014-01-13 11:28:07",
+  "tamanho_original": [
+   3796,
+   2531
   ]
  },
  {
@@ -165,6 +885,36 @@
   ]
  },
  {
+  "arquivo": "tempestade_1.jpg",
+  "id": "tempestade",
+  "titulo": "File:Building crushed by fallen tree by Myrstigen.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABuilding_crushed_by_fallen_tree_by_Myrstigen.jpg",
+  "autor": "W.carter",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Old utility building crushed by a fallen tree during a storm next to Myrstigen trail in Tuntorp, Brastad, Lysekil Municipality, Sweden.",
+  "data": "2023-03-19 15:57:45",
+  "tamanho_original": [
+   4925,
+   3283
+  ]
+ },
+ {
+  "arquivo": "tempestade_2.jpg",
+  "id": "tempestade",
+  "titulo": "File:Storm in Helsinki 1933 (10 079; JOKAHBL3B D04-3).tif",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AStorm_in_Helsinki_1933_%2810_079%3B_JOKAHBL3B_D04-3%29.tif",
+  "autor": "Hugo Sundström",
+  "licenca": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "descricao": "Storm in Helsinki 12.10.1933. Toppled trees.",
+  "data": "12 October 1933 date QS:P571,+1933-10-12",
+  "tamanho_original": [
+   6377,
+   4488
+  ]
+ },
+ {
   "arquivo": "palha_1.png",
   "id": "palha",
   "titulo": "File:Straw bales in Tippecanoe County, Indiana.png",
@@ -210,6 +960,36 @@
   ]
  },
  {
+  "arquivo": "tribunal_1.jpg",
+  "id": "tribunal",
+  "titulo": "File:Wrangelska palatset 050701.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AWrangelska_palatset_050701.jpg",
+  "autor": "Nord68",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "descricao": "Wrangel Palace at Riddarholmen, Stockholm.",
+  "data": "2005-07-01",
+  "tamanho_original": [
+   1024,
+   768
+  ]
+ },
+ {
+  "arquivo": "tribunal_2.jpg",
+  "id": "tribunal",
+  "titulo": "File:Svea hovrätt vapen.svg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ASvea_hovr%C3%A4tt_vapen.svg",
+  "autor": "Lokal_Profil",
+  "licenca": "CC BY-SA 2.5",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "descricao": "Coat of arms of Svea hovrätt (Svea Court of Appeal).",
+  "data": "2009-01-12",
+  "tamanho_original": [
+   301,
+   495
+  ]
+ },
+ {
   "arquivo": "chamas_1.jpg",
   "id": "chamas",
   "titulo": "File:Bonfire flames (Unsplash).jpg",
@@ -237,6 +1017,51 @@
   "tamanho_original": [
    1600,
    1097
+  ]
+ },
+ {
+  "arquivo": "inverno_1.jpg",
+  "id": "inverno",
+  "titulo": "File:Gavle christmas billy goat.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavle_christmas_billy_goat.jpg",
+  "autor": "Christian Gidlöf",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "The Gävle goat 2003.",
+  "data": "2003-12-09",
+  "tamanho_original": [
+   1276,
+   948
+  ]
+ },
+ {
+  "arquivo": "inverno_2.jpg",
+  "id": "inverno",
+  "titulo": "File:Gavlean.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AGavlean.JPG",
+  "autor": "User Trebor on sv.wikipedia",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "descricao": "Gavleån mellan Drottningbron och Gammelbron i Gävle.",
+  "data": "",
+  "tamanho_original": [
+   1280,
+   960
+  ]
+ },
+ {
+  "arquivo": "inverno_3.jpg",
+  "id": "inverno",
+  "titulo": "File:Christmas-Goat.JPG",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AChristmas-Goat.JPG",
+  "autor": "Baltica at English Wikipedia",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "descricao": "The Gävle Goat",
+  "data": "2004",
+  "tamanho_original": [
+   1600,
+   1200
   ]
  },
  {
