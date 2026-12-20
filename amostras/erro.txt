@@ -1,1 +1,1 @@
-FaltaChave: Falta o Secret ELEVENLABS_API_KEY no repositorio (Settings > Secrets and variables > Actions).
+FaltaChave: Falta o Secret ELEVENLABS_API_KEY no repositorio (Settings > Secrets and variables > Actions > aba Secrets).
