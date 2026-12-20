@@ -9,7 +9,8 @@ import numpy as np
 
 def carregar(caminho):
     """Decodifica com o ffmpeg (16 kHz mono) pra nao depender do PyAV."""
-    bruto = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", caminho, "-f", "f32le", "-ac", "1",
+    import imageio_ffmpeg
+    bruto = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-nostdin", "-loglevel", "error", "-i", caminho, "-f", "f32le", "-ac", "1",
                             "-ar", "16000", "-"], capture_output=True, check=True).stdout
     return np.frombuffer(bruto, np.float32)
 
