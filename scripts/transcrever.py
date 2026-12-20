@@ -2,6 +2,17 @@
 import glob
 import json
 import os
+import subprocess
+
+import numpy as np
+
+
+def carregar(caminho):
+    """Decodifica com o ffmpeg (16 kHz mono) pra nao depender do PyAV."""
+    bruto = subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-i", caminho, "-f", "f32le", "-ac", "1",
+                            "-ar", "16000", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(bruto, np.float32)
+
 
 pendentes = [p for p in sorted(glob.glob("narracoes/*/parte_*.mp3")) if not os.path.exists(p[:-4] + ".transcricao.json")]
 if not pendentes:
@@ -10,7 +21,7 @@ else:
     from faster_whisper import WhisperModel
     modelo = WhisperModel("small", device="cpu", compute_type="int8")
     for p in pendentes:
-        segs, _ = modelo.transcribe(p, language="pt", beam_size=1, word_timestamps=True)
+        segs, _ = modelo.transcribe(carregar(p), language="pt", beam_size=1, word_timestamps=True)
         out = []
         for s in segs:
             out.append({"ini": round(s.start, 2), "fim": round(s.end, 2), "texto": s.text.strip(),

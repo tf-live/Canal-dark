@@ -72,7 +72,7 @@ jobs:
           done
           if [ "$precisa" = "1" ]; then
             mkdir -p logs
-            ( python -m pip install -q faster-whisper && python scripts/transcrever.py ) > logs/transcricao.txt 2>&1 || echo "falhou" >> logs/transcricao.txt
+            ( python -m pip install -q faster-whisper "av<14" && python scripts/transcrever.py ) > logs/transcricao.txt 2>&1 || echo "falhou" >> logs/transcricao.txt
             tail -c 6000 logs/transcricao.txt > logs/t.tmp && mv logs/t.tmp logs/transcricao.txt
           else
             echo "Nada pra transcrever."
