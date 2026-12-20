@@ -14,3 +14,8 @@
 8. **Áudio até o fim**: o render confere sozinho e para com erro se o áudio acabar antes do vídeo ou se a
    última fala não estiver audível (a mixagem não usa mais loudnorm no meio: ele cortava os 3 s finais).
 9. **Frames**: conferir quadros do vídeo inteiro (nada cortado, sobreposto ou com palavra solta na legenda).
+10. **Animação (bonecos palito)**: nenhum bloco começa com tela vazia esperando a palavra-chave (algo já
+    aparece no começo); nada cortado na borda (no vertical cabem só ~675 px do mundo na largura); balões,
+    rótulos e ícones sem cobrir rosto, legenda ou um ao outro; folhas de contato do MP4 final conferidas.
+11. **Anos na tela**: o selo de ano fica o bloco inteiro; se o bloco fala de mais de um ano (ou de algo que
+    se repete até hoje), usar o ano como texto na cena, só no trecho certo.

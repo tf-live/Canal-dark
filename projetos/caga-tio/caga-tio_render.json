@@ -1,0 +1,4856 @@
+{
+ "titulo": "O tronco que faz cocô de presente (Caga Tió)",
+ "estilo": "palito",
+ "cenas": [
+  {
+   "fala": "Imagina passar o mês de dezembro inteiro dando comida pra um pedaço de pau. E cobrindo ele com um cobertorzinho, pra ele não passar frio.",
+   "fala_voz": "Imagina passar o mês de dezembro inteiro dando comida pra um pedaço de pau. E cobrindo ele com um cobertorzinho, pra ele não passar frio.",
+   "secao": "inicio",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1150,
+      "chao": 930,
+      "escala": 1.05,
+      "olha": -1,
+      "cobertor_t": "@cobrindo+0.35",
+      "dormindo": [
+       [
+        "@frio.",
+        "@frio.+3.4"
+       ]
+      ],
+      "acoes": []
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 380,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "pao",
+      "acoes": [
+       {
+        "t": 0.15,
+        "acao": "andar",
+        "ate": "@dezembro+0.4",
+        "x1": 770
+       },
+       {
+        "t": "@comida",
+        "acao": "alimentar",
+        "ate": "@pau.+0.5"
+       },
+       {
+        "t": "@cobrindo",
+        "acao": "espalhar",
+        "ate": "@cobertorzinho,+0.4"
+       },
+       {
+        "t": "@frio.",
+        "acao": "piscar",
+        "ate": "@frio.+1.2"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "calendario",
+      "t": "@dezembro",
+      "x": 420,
+      "chao": 680,
+      "escala": 1.1,
+      "linha1": "DEZ",
+      "linha2": "MÊS TODO",
+      "ate": "@pau."
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@pau.",
+      "x": 1150,
+      "chao": 640,
+      "texto": "PEDAÇO DE PAU",
+      "alvo": [
+       1120,
+       790
+      ],
+      "escala": 1.5,
+      "ate": "@cobrindo"
+     },
+     {
+      "tipo": "zzz",
+      "t": "@frio.",
+      "x": 990,
+      "chao": 760,
+      "escala": 1.4,
+      "ate": "@frio.+3.4"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.45,
+     "cx": 980,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Aí, na véspera de Natal, você pega um bastão... e desce a lenha nele. Cantando. Até ele fazer cocô. De presente.",
+   "fala_voz": "Aí, na véspera de Natal, você pega um bastão... e desce a lenha nele. Cantando. Até ele fazer cocô. De presente.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@pega",
+       "acao": "levantar",
+       "ate": "@lenha",
+       "segura": "bastao"
+      },
+      {
+       "t": "@lenha",
+       "acao": "bater",
+       "ate": "@coco.+0.2",
+       "alvo": "tio"
+      },
+      {
+       "t": "@presente.",
+       "acao": "comemorar",
+       "ate": "@presente.+2.0"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "calendario",
+      "t": "@vespera",
+      "x": 420,
+      "chao": 680,
+      "escala": 1.1,
+      "linha1": "24",
+      "linha2": "DEZ",
+      "ate": "@bastao+0.6"
+     },
+     {
+      "tipo": "coco",
+      "t": "@coco.",
+      "x": 1430,
+      "chao": 930,
+      "escala": 1.6,
+      "sai_de": "tio",
+      "ate": "@presente."
+     },
+     {
+      "tipo": "presente",
+      "t": "@presente.",
+      "x": 1430,
+      "chao": 930,
+      "escala": 1.25,
+      "cor": "#e63946",
+      "laco": "#ffd166"
+     }
+    ],
+    "baloes": [],
+    "notas": [
+     {
+      "t": "@Cantando.",
+      "ate": "@presente.",
+      "de": "menina"
+     }
+    ],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "nervoso": [
+       [
+        "@lenha+0.3",
+        "@presente."
+       ]
+      ]
+     }
+    },
+    "movs": [
+     {
+      "t": "@lenha",
+      "dur": 0.9,
+      "cx": 1060,
+      "zoom": 1.55
+     },
+     {
+      "t": "@coco.",
+      "dur": 0.8,
+      "cx": 1150,
+      "zoom": 1.45
+     }
+    ]
+   },
+   "destaque": {
+    "texto": "COCÔ DE PRESENTE?!",
+    "cor": "#e63946",
+    "palavra": "presente."
+   }
+  },
+  {
+   "fala": "Parece pesadelo de Natal, mas é tradição. E das mais queridas. E calma, que o cocô não para no tronco: no presépio, escondido num cantinho, tem um sujeito fazendo exatamente isso.",
+   "fala_voz": "Parece pesadelo de Natal, mas é tradição. E das mais queridas. E calma, que o cocô não para no tronco: no presépio, escondido num cantinho, tem um sujeito fazendo exatamente isso.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1180,
+        "chao": 930,
+        "escala": 1.1,
+        "olha": -1,
+        "acoes": []
+       },
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 640,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "acoes": [
+         {
+          "t": "@pesadelo",
+          "acao": "susto",
+          "ate": "@tradicao."
+         }
+        ]
+       },
+       {
+        "id": "pai",
+        "tipo": "pessoa",
+        "x": 380,
+        "chao": 930,
+        "olha": 1,
+        "acessorios": [
+         "bigode"
+        ],
+        "cor": "#264653",
+        "escala": 1.08,
+        "entra_t": "@tradicao.",
+        "acoes": [
+         {
+          "t": "@tradicao.",
+          "acao": "comemorar",
+          "ate": "@calma"
+         }
+        ]
+       },
+       {
+        "id": "mae",
+        "tipo": "pessoa",
+        "x": 1450,
+        "chao": 930,
+        "olha": -1,
+        "acessorio": "cabelo",
+        "cor": "#9b5de5",
+        "escala": 1.0,
+        "entra_t": "@tradicao.+0.15",
+        "acoes": [
+         {
+          "t": "@tradicao.",
+          "acao": "comemorar",
+          "ate": "@calma"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "exclamacao",
+        "t": "@pesadelo",
+        "x": 640,
+        "chao": 560,
+        "escala": 1.2,
+        "ate": "@tradicao."
+       },
+       {
+        "tipo": "coracao",
+        "t": "@queridas.",
+        "x": 1180,
+        "chao": 690,
+        "escala": 1.6
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.36,
+       "cx": 980,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "cidade_presepio",
+      "atores": [
+       {
+        "id": "cag",
+        "tipo": "caganer",
+        "x": 600,
+        "chao": 925,
+        "escala": 0.62,
+        "olha": 1
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "exclamacao",
+        "t": "@sujeito",
+        "x": 600,
+        "chao": 700,
+        "escala": 0.9
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.7,
+       "zoom_fim": 1.75,
+       "cx": 1200,
+       "cy": 700,
+       "movs": [
+        {
+         "t": "@escondido",
+         "dur": 1.3,
+         "cx": 560,
+         "cy": 790,
+         "zoom": 2.3
+        }
+       ]
+      },
+      "t": "@presepio,"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Bem-vindo ao Natal mais escatológico do planeta. E fica até o final, porque essa história tem até briga com a prefeitura.",
+   "fala_voz": "Bem-vindo ao Natal mais escatológico do planeta. E fica até o final, porque essa história tem até briga com a prefeitura.",
+   "anim": {
+    "fundo": "palco",
+    "atores": [
+     {
+      "id": "apres",
+      "tipo": "pessoa",
+      "x": 760,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "gravata"
+      ],
+      "cor": "#7b2cbf",
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "acenar",
+        "ate": "@planeta."
+       },
+       {
+        "t": "@fica",
+        "acao": "apontar",
+        "ate": "@final,+0.6"
+       },
+       {
+        "t": "@briga",
+        "acao": "ombros",
+        "ate": "@prefeitura.+1.5"
+       }
+      ]
+     },
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 1110,
+      "chao": 930,
+      "escala": 0.85,
+      "olha": 1,
+      "entra_t": "@briga"
+     },
+     {
+      "id": "pref",
+      "tipo": "pessoa",
+      "x": 1420,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "gravata",
+       "bigode"
+      ],
+      "cor": "#343a40",
+      "escala": 1.08,
+      "entra_t": "@prefeitura.",
+      "segura": "placa",
+      "placa_texto": "PROIBIDO!",
+      "acoes": [
+       {
+        "t": "@prefeitura.",
+        "acao": "protesto"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "holofote",
+      "t": 0,
+      "x": 760,
+      "chao": 930
+     },
+     {
+      "tipo": "holofote",
+      "t": "@briga",
+      "x": 1260,
+      "chao": 930
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 1000,
+     "cy": 700
+    }
+   },
+   "destaque": {
+    "texto": "O NATAL MAIS ESCATOLÓGICO",
+    "cor": "#7b2cbf",
+    "palavra": "escatologico"
+   }
+  },
+  {
+   "fala": "A gente tá na Catalunha, no nordeste da Espanha, a região de Barcelona.",
+   "fala_voz": "A gente tá na Catalunha, no nordeste da Espanha, a região de Barcelona.",
+   "secao": "onde",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 330,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "lupa",
+      "acoes": [
+       {
+        "t": 0.1,
+        "acao": "procurar",
+        "ate": "@Barcelona."
+       },
+       {
+        "t": "@Barcelona.",
+        "acao": "apontar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "mapa",
+      "t": 0,
+      "x": 980,
+      "chao": 600,
+      "escala": 1.25,
+      "destaca_em": 1.0
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.05,
+     "zoom_fim": 1.1,
+     "cx": 960,
+     "cy": 600,
+     "movs": [
+      {
+       "t": "@Barcelona.",
+       "dur": 1.0,
+       "cx": 1250,
+       "cy": 440,
+       "zoom": 1.6
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fala": "Lá, quem chega primeiro com doce não é o Papai Noel. É ele: o Tió de Nadal, o tronco de Natal. Mas todo mundo chama pelo apelido: Caga Tió.",
+   "fala_voz": "Lá, quem chega primeiro com doce não é o Papai Noel. É ele: o Tió de Nadal, o tronco de Natal. Mas todo mundo chama pelo apelido: Caga Tió.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "noel",
+      "tipo": "pessoa",
+      "x": 1800,
+      "chao": 930,
+      "olha": -1,
+      "acessorio": "gorro",
+      "acessorios": [
+       "barba"
+      ],
+      "cor": "#d62828",
+      "escala": 1.1,
+      "segura": "presente",
+      "acoes": [
+       {
+        "t": "@chega",
+        "acao": "carregar",
+        "ate": "@doce+0.9",
+        "x1": 1290
+       },
+       {
+        "t": "@Noel.",
+        "acao": "ombros",
+        "ate": "@ele:+0.3"
+       },
+       {
+        "t": "@ele:+0.3",
+        "acao": "andar",
+        "ate": "@Nadal,+1.6",
+        "x1": 1900,
+        "olha": 1,
+        "segura": null
+       }
+      ]
+     },
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 760,
+      "chao": 930,
+      "escala": 1.1,
+      "olha": 1,
+      "entra_t": "@ele:",
+      "acoes": []
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "check",
+      "t": "@nao",
+      "x": 1290,
+      "chao": 440,
+      "escala": 1.5,
+      "ok": false,
+      "ate": "@ele:"
+     },
+     {
+      "tipo": "puf",
+      "t": "@ele:",
+      "x": 760,
+      "chao": 930,
+      "escala": 1.4
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@Nadal,",
+      "x": 760,
+      "chao": 640,
+      "texto": "TIÓ DE NADAL",
+      "alvo": [
+       760,
+       780
+      ],
+      "escala": 1.5,
+      "ate": "@apelido:"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 1040,
+     "cy": 700
+    }
+   },
+   "destaque": {
+    "texto": "CAGA TIÓ",
+    "cor": "#e63946",
+    "palavra": "Caga"
+   }
+  },
+  {
+   "fala": "E sim. O nome é literal.",
+   "fala_voz": "[sarcastic] E sim. O nome é literal.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "tio": [
+      {
+       "t": "@literal.",
+       "acao": "piscar",
+       "ate": "@literal.+1.2"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "coco",
+      "t": "@literal.",
+      "x": 560,
+      "chao": 930,
+      "escala": 1.7,
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 1240,
+      "chao": 930,
+      "olha": -1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "entra_t": "@sim.",
+      "acoes": [
+       {
+        "t": "@literal.+0.25",
+        "acao": "nariz"
+       }
+      ]
+     }
+    ],
+    "estado": {},
+    "movs": []
+   }
+  },
+  {
+   "fala": "O Tió é um tronco de verdade, com duas perninhas na frente, uma carinha sorridente pintada na ponta e, na cabeça, uma barretina, o gorrinho vermelho típico dos catalães.",
+   "fala_voz": "O Tió é um tronco de verdade, com duas perninhas na frente, uma carinha sorridente pintada na ponta e, na cabeça, uma barretina, o gorrinho vermelho típico dos catalães.",
+   "secao": "tio",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1120,
+      "chao": 930,
+      "escala": 1.5,
+      "olha": -1,
+      "sem_cobertor": true,
+      "acoes": []
+     },
+     {
+      "id": "catalao",
+      "tipo": "pessoa",
+      "x": 1520,
+      "chao": 930,
+      "olha": -1,
+      "acessorio": "barretina",
+      "cor": "#e63946",
+      "escala": 1.05,
+      "entra_t": "@tipico",
+      "acoes": [
+       {
+        "t": "@tipico",
+        "acao": "acenar",
+        "ate": "@catalaes.+1.5"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "rotulo",
+      "t": "@tronco",
+      "x": 1250,
+      "chao": 580,
+      "texto": "TRONCO DE VERDADE",
+      "alvo": [
+       1210,
+       790
+      ],
+      "escala": 1.15,
+      "ate": "@perninhas"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@perninhas",
+      "x": 600,
+      "chao": 800,
+      "texto": "2 PERNINHAS",
+      "alvo": [
+       880,
+       900
+      ],
+      "escala": 1.15,
+      "id": "r_pernas"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@carinha",
+      "x": 600,
+      "chao": 600,
+      "texto": "CARINHA PINTADA",
+      "alvo": [
+       860,
+       770
+      ],
+      "escala": 1.15,
+      "id": "r_cara"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@barretina,",
+      "x": 960,
+      "chao": 450,
+      "texto": "BARRETINA",
+      "alvo": [
+       930,
+       650
+      ],
+      "escala": 1.15,
+      "id": "r_barretina"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 1000,
+     "cy": 720
+    }
+   }
+  },
+  {
+   "fala": "A carinha e a barretina, aliás, são coisa recente. O Tió raiz era só um tronco bruto.",
+   "fala_voz": "A carinha e a barretina, aliás, são coisa recente. O Tió raiz era só um tronco bruto.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "catalao": [
+      {
+       "t": "@bruto.",
+       "acao": "ombros"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "brilho",
+      "t": "@recente.",
+      "x": 860,
+      "chao": 760,
+      "escala": 1.6,
+      "ate": "@raiz"
+     },
+     {
+      "tipo": "brilho",
+      "t": "@recente.+0.15",
+      "x": 960,
+      "chao": 620,
+      "escala": 1.3,
+      "ate": "@raiz"
+     },
+     {
+      "tipo": "puf",
+      "t": "@raiz",
+      "x": 1120,
+      "chao": 930,
+      "escala": 1.6
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@raiz",
+      "x": 1120,
+      "chao": 600,
+      "texto": "TIÓ RAIZ",
+      "alvo": [
+       1120,
+       760
+      ],
+      "escala": 1.5
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "raiz_t": "@raiz"
+     }
+    },
+    "movs": [],
+    "fim_objetos": {
+     "r_pernas": "@alias,",
+     "r_cara": "@raiz",
+     "r_barretina": "@raiz"
+    }
+   }
+  },
+  {
+   "fala": "E ele não chega de qualquer jeito. Em muita casa, ele aparece do nada. Em alguns lugares, as famílias vão buscar o Tió no bosque, como quem adota um bichinho.",
+   "fala_voz": "E ele não chega de qualquer jeito. Em muita casa, ele aparece do nada. Em alguns lugares, as famílias vão buscar o Tió no bosque, como quem adota um bichinho.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "quarto",
+      "atores": [
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 760,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "assobiar",
+          "ate": "@nada."
+         },
+         {
+          "t": "@nada.+0.15",
+          "acao": "susto",
+          "ate": "@nada.+2.0"
+         }
+        ]
+       },
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1120,
+        "chao": 930,
+        "escala": 1.0,
+        "olha": -1,
+        "entra_t": "@nada.",
+        "acoes": []
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "puf",
+        "t": "@nada.",
+        "x": 1120,
+        "chao": 930,
+        "escala": 1.5
+       },
+       {
+        "tipo": "exclamacao",
+        "t": "@nada.+0.2",
+        "x": 760,
+        "chao": 560,
+        "escala": 1.1
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.35,
+       "zoom_fim": 1.4,
+       "cx": 960,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "bosque",
+      "atores": [
+       {
+        "id": "pai",
+        "tipo": "pessoa",
+        "x": 360,
+        "chao": 930,
+        "olha": 1,
+        "acessorios": [
+         "bigode"
+        ],
+        "cor": "#264653",
+        "escala": 1.08,
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "andar",
+          "ate": "@Tio+0.3",
+          "x1": 640
+         },
+         {
+          "t": "@Tio+0.3",
+          "acao": "procurar",
+          "segura": "lupa"
+         }
+        ]
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 160,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "andar",
+          "ate": "@Tio+0.3",
+          "x1": 860
+         },
+         {
+          "t": "@bosque,",
+          "acao": "apontar",
+          "ate": "@bichinho."
+         },
+         {
+          "t": "@bichinho.",
+          "acao": "comemorar"
+         }
+        ]
+       },
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1230,
+        "chao": 930,
+        "escala": 1.0,
+        "olha": -1,
+        "acoes": []
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "coracao",
+        "t": "@bichinho.",
+        "x": 1230,
+        "chao": 700,
+        "escala": 1.6
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.38,
+       "cx": 860,
+       "cy": 700
+      },
+      "t": "@alguns"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "A temporada começa no dia 8 de dezembro, dia da Imaculada Conceição. A partir daí, toda noite, a criançada alimenta o Tió.",
+   "fala_voz": "A temporada começa no dia oito de dezembro, dia da Imaculada Conceição. A partir daí, toda noite, a criançada alimenta o Tió.",
+   "secao": "comida",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "papel",
+      "atores": [],
+      "objetos": [
+       {
+        "tipo": "calendario",
+        "t": 0.15,
+        "x": 960,
+        "chao": 880,
+        "escala": 1.9,
+        "linha1": "8",
+        "linha2": "DEZ"
+       },
+       {
+        "tipo": "brilho",
+        "t": "@Imaculada",
+        "x": 760,
+        "chao": 520,
+        "escala": 1.6
+       },
+       {
+        "tipo": "brilho",
+        "t": "@Imaculada+0.2",
+        "x": 1170,
+        "chao": 470,
+        "escala": 1.3
+       },
+       {
+        "tipo": "brilho",
+        "t": "@Conceicao.",
+        "x": 1220,
+        "chao": 760,
+        "escala": 1.1
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.4,
+       "cx": 960,
+       "cy": 640
+      },
+      "t": 0
+     },
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1250,
+        "chao": 930,
+        "escala": 1.05,
+        "olha": -1,
+        "sem_cobertor": true,
+        "acoes": []
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 700,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "segura": "pao",
+        "acoes": [
+         {
+          "t": "@alimenta",
+          "acao": "alimentar"
+         }
+        ]
+       },
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 480,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "acoes": [
+         {
+          "t": "@alimenta+0.2",
+          "acao": "alimentar"
+         }
+        ]
+       }
+      ],
+      "objetos": [],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.35,
+       "zoom_fim": 1.42,
+       "cx": 960,
+       "cy": 700
+      },
+      "noite": true,
+      "t": "@toda"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Casca de laranja, pão duro, castanha, fruta seca, um copinho de água. Antigamente, tinha até quem desse vinho.",
+   "fala_voz": "Casca de laranja, pão duro, castanha, fruta seca, um copinho de água. Antigamente, tinha até quem desse vinho.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@Antigamente,",
+       "acao": "parado",
+       "ate": "@vinho."
+      },
+      {
+       "t": "@vinho.",
+       "acao": "susto",
+       "ate": "@vinho.+1.0"
+      }
+     ],
+     "menino": [
+      {
+       "t": "@Antigamente,",
+       "acao": "parado"
+      },
+      {
+       "t": "@vinho.+0.6",
+       "acao": "comemorar",
+       "ate": "@vinho.+1.8"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "laranja",
+      "t": "@laranja,",
+      "x": 790,
+      "chao": 930,
+      "escala": 1.3,
+      "id": "f1"
+     },
+     {
+      "tipo": "pao",
+      "t": "@pao",
+      "x": 852,
+      "chao": 930,
+      "escala": 1.0,
+      "id": "f2"
+     },
+     {
+      "tipo": "castanha",
+      "t": "@castanha,",
+      "x": 908,
+      "chao": 930,
+      "escala": 0.85,
+      "id": "f3"
+     },
+     {
+      "tipo": "fruta_seca",
+      "t": "@fruta",
+      "x": 958,
+      "chao": 930,
+      "escala": 1.0,
+      "id": "f4"
+     },
+     {
+      "tipo": "copo",
+      "t": "@copinho",
+      "x": 1006,
+      "chao": 930,
+      "escala": 0.95,
+      "id": "f5"
+     },
+     {
+      "tipo": "vinho",
+      "t": "@vinho.",
+      "x": 1050,
+      "chao": 930,
+      "escala": 0.95,
+      "id": "f6"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "vinho_t": "@vinho.+0.5"
+     }
+    },
+    "movs": [
+     {
+      "t": "@laranja,",
+      "dur": 1.0,
+      "cx": 960,
+      "zoom": 1.6
+     },
+     {
+      "t": "@vinho.",
+      "dur": 0.8,
+      "cx": 1020,
+      "zoom": 1.65
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E toda noite ele ganha o cobertor, pra não passar frio. De manhã, a comida sumiu. Mistério. Ou pai com fome.",
+   "fala_voz": "E toda noite ele ganha o cobertor, pra não passar frio. De manhã, a comida sumiu. Mistério. Ou pai com fome.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1250,
+        "chao": 930,
+        "escala": 1.05,
+        "olha": -1,
+        "cobertor_t": "@cobertor,",
+        "dormindo": [
+         [
+          "@frio.",
+          30
+         ]
+        ],
+        "acoes": []
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 700,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "parado"
+         },
+         {
+          "t": "@ganha",
+          "acao": "espalhar",
+          "ate": "@cobertor,+0.8"
+         },
+         {
+          "t": "@frio.",
+          "acao": "piscar"
+         }
+        ]
+       },
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 480,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "acoes": []
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "laranja",
+        "t": -2,
+        "x": 790,
+        "chao": 930,
+        "escala": 1.3
+       },
+       {
+        "tipo": "pao",
+        "t": -2,
+        "x": 852,
+        "chao": 930,
+        "escala": 1.0
+       },
+       {
+        "tipo": "castanha",
+        "t": -2,
+        "x": 908,
+        "chao": 930,
+        "escala": 0.85
+       },
+       {
+        "tipo": "fruta_seca",
+        "t": -2,
+        "x": 958,
+        "chao": 930,
+        "escala": 1.0
+       },
+       {
+        "tipo": "copo",
+        "t": -2,
+        "x": 1006,
+        "chao": 930,
+        "escala": 0.95
+       },
+       {
+        "tipo": "vinho",
+        "t": -2,
+        "x": 1050,
+        "chao": 930,
+        "escala": 0.95
+       },
+       {
+        "tipo": "zzz",
+        "t": "@frio.",
+        "x": 1090,
+        "chao": 760,
+        "escala": 1.4
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.5,
+       "zoom_fim": 1.55,
+       "cx": 1020,
+       "cy": 700
+      },
+      "noite": true,
+      "t": 0
+     },
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1250,
+        "chao": 930,
+        "escala": 1.05,
+        "olha": -1,
+        "acoes": []
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 760,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "segura": "lupa",
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "procurar"
+         },
+         {
+          "t": "@pai+0.4",
+          "acao": "apontar",
+          "olha": -1,
+          "segura": null
+         }
+        ]
+       },
+       {
+        "id": "pai",
+        "tipo": "pessoa",
+        "x": 300,
+        "chao": 930,
+        "olha": 1,
+        "acessorios": [
+         "bigode"
+        ],
+        "cor": "#264653",
+        "escala": 1.08,
+        "entra_t": "@pai",
+        "segura": "pao",
+        "acoes": [
+         {
+          "t": "@pai",
+          "acao": "comer",
+          "ate": "@fome.+1.5",
+          "x1": 420
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "puf",
+        "t": "@sumiu.",
+        "x": 810,
+        "chao": 930,
+        "escala": 0.9
+       },
+       {
+        "tipo": "puf",
+        "t": "@sumiu.",
+        "x": 920,
+        "chao": 930,
+        "escala": 0.9
+       },
+       {
+        "tipo": "puf",
+        "t": "@sumiu.",
+        "x": 1030,
+        "chao": 930,
+        "escala": 0.9
+       },
+       {
+        "tipo": "interrogacao",
+        "t": "@Misterio.",
+        "x": 740,
+        "chao": 520,
+        "escala": 1.1,
+        "ate": "@pai+0.4"
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.4,
+       "zoom_fim": 1.45,
+       "cx": 900,
+       "cy": 700
+      },
+      "t": "@De"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Quanto mais a criança cuida, mais o Tió engorda. E quanto mais ele engorda... você já entendeu onde isso vai parar.",
+   "fala_voz": "Quanto mais a criança cuida, mais o Tió engorda. E quanto mais ele engorda... você já entendeu onde isso vai parar.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1180,
+      "chao": 930,
+      "escala": 1.05,
+      "olha": -1,
+      "engorda": [
+       "@cuida,",
+       "@entendeu",
+       1.0,
+       1.42
+      ],
+      "nervoso": [
+       [
+        "@parar.",
+        30
+       ]
+      ],
+      "acoes": []
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 700,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "pao",
+      "acoes": [
+       {
+        "t": 0.1,
+        "acao": "alimentar",
+        "ate": "@entendeu"
+       },
+       {
+        "t": "@entendeu",
+        "acao": "levantar",
+        "ate": "@parar.",
+        "segura": "bastao"
+       },
+       {
+        "t": "@parar.",
+        "acao": "piscar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "laranja",
+      "t": "@cuida,",
+      "x": 880,
+      "chao": 930,
+      "escala": 1.4
+     },
+     {
+      "tipo": "pao",
+      "t": "@engorda.",
+      "x": 940,
+      "chao": 930,
+      "escala": 1.3
+     },
+     {
+      "tipo": "castanha",
+      "t": "@engorda#2",
+      "x": 820,
+      "chao": 930,
+      "escala": 1.0
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.48,
+     "cx": 1000,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Aí chega a véspera de Natal. Antigamente, antes da pancadaria, as crianças iam pra outro cômodo rezar pelos presentes. Hoje, elas costumam ir pra cozinha... esquentar o bastão no fogo.",
+   "fala_voz": "Aí chega a véspera de Natal. Antigamente, antes da pancadaria, as crianças iam pra outro cômodo rezar pelos presentes. Hoje, elas costumam ir pra cozinha... esquentar o bastão no fogo.",
+   "secao": "ritual",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1180,
+        "chao": 930,
+        "escala": 1.4,
+        "olha": -1,
+        "acoes": []
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "calendario",
+        "t": "@vespera",
+        "x": 620,
+        "chao": 700,
+        "escala": 1.3,
+        "linha1": "24",
+        "linha2": "DEZ"
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.36,
+       "cx": 960,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "quarto",
+      "atores": [
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 640,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "acoes": [
+         {
+          "t": "@outro",
+          "acao": "rezar"
+         }
+        ]
+       },
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 860,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "acoes": [
+         {
+          "t": "@outro+0.2",
+          "acao": "rezar"
+         }
+        ]
+       }
+      ],
+      "objetos": [],
+      "baloes": [
+       {
+        "t": "@rezar",
+        "de": "menina",
+        "texto": "PRESENTES, POR FAVOR!",
+        "ate": "@Hoje,"
+       }
+      ],
+      "notas": [],
+      "camera": {
+       "zoom": 1.45,
+       "zoom_fim": 1.5,
+       "cx": 820,
+       "cy": 700
+      },
+      "t": "@Antigamente,"
+     },
+     {
+      "fundo": "cozinha",
+      "atores": [
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 1000,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "segura": "bastao",
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "aquecer"
+         }
+        ]
+       },
+       {
+        "id": "menino",
+        "tipo": "pessoa",
+        "x": 820,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "gorro",
+        "cor": "#2a9d8f",
+        "escala": 0.84,
+        "segura": "bastao",
+        "acoes": [
+         {
+          "t": 0.2,
+          "acao": "aquecer"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "brilho",
+        "t": "@fogo.",
+        "x": 1330,
+        "chao": 760,
+        "escala": 1.3
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.4,
+       "zoom_fim": 1.48,
+       "cx": 1080,
+       "cy": 700
+      },
+      "t": "@Hoje,"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Enquanto isso, na sala, algum adulto muito suspeito fica sozinho com o tronco. Coincidência, claro.",
+   "fala_voz": "[sarcastic] Enquanto isso, na sala, algum adulto muito suspeito fica sozinho com o tronco. Coincidência, claro.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1100,
+      "chao": 930,
+      "escala": 1.4,
+      "olha": -1,
+      "acoes": []
+     },
+     {
+      "id": "pai",
+      "tipo": "pessoa",
+      "x": 1820,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "bigode"
+      ],
+      "cor": "#264653",
+      "escala": 1.08,
+      "segura": "presente",
+      "acoes": [
+       {
+        "t": "@sala,",
+        "acao": "furtivo",
+        "ate": "@sozinho",
+        "x1": 1420
+       },
+       {
+        "t": "@sozinho",
+        "acao": "agachar",
+        "ate": "@Coincidencia,",
+        "segura": null
+       },
+       {
+        "t": "@Coincidencia,",
+        "acao": "assobiar",
+        "ate": "@claro."
+       },
+       {
+        "t": "@claro.",
+        "acao": "piscar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "rotulo",
+      "t": "@suspeito",
+      "x": 1420,
+      "chao": 520,
+      "texto": "MUITO SUSPEITO",
+      "alvo": [
+       1460,
+       640
+      ],
+      "escala": 1.5,
+      "ate": "@Coincidencia,"
+     },
+     {
+      "tipo": "presente",
+      "t": "@sozinho+0.3",
+      "x": 1330,
+      "chao": 930,
+      "escala": 1.0,
+      "cor": "#e9c46a",
+      "laco": "#e63946"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 1180,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Aí as crianças voltam, cada uma com o seu bastão, e começam a bater no Tió, cantando a música mais sincera do Natal.",
+   "fala_voz": "Aí as crianças voltam, cada uma com o seu bastão, e começam a bater no Tió, cantando a música mais sincera do Natal.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1150,
+      "chao": 930,
+      "escala": 1.4,
+      "olha": -1,
+      "nervoso": [
+       [
+        "@bater",
+        "@bater+11.5"
+       ]
+      ],
+      "acoes": []
+     },
+     {
+      "id": "pai",
+      "tipo": "pessoa",
+      "x": 1560,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "bigode"
+      ],
+      "cor": "#264653",
+      "escala": 1.08,
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "assobiar"
+       }
+      ]
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 200,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "bastao",
+      "acoes": [
+       {
+        "t": "@voltam,",
+        "acao": "andar",
+        "ate": "@bastao,+0.6",
+        "x1": 720
+       },
+       {
+        "t": "@bater",
+        "acao": "bater",
+        "ate": "@cantando,",
+        "alvo": "tio"
+       },
+       {
+        "t": "@cantando,",
+        "acao": "cantar"
+       }
+      ]
+     },
+     {
+      "id": "menino",
+      "tipo": "pessoa",
+      "x": 60,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "gorro",
+      "cor": "#2a9d8f",
+      "escala": 0.84,
+      "segura": "bastao",
+      "acoes": [
+       {
+        "t": "@voltam,+0.3",
+        "acao": "andar",
+        "ate": "@bastao,+0.9",
+        "x1": 540
+       },
+       {
+        "t": "@bater+0.3",
+        "acao": "bater",
+        "alvo": "tio"
+       }
+      ]
+     }
+    ],
+    "objetos": [],
+    "baloes": [],
+    "notas": [
+     {
+      "t": "@cantando,",
+      "ate": "@Natal.+2.0",
+      "de": "menina"
+     }
+    ],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.4,
+     "cx": 1000,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Caga tió, tió de Nadal! Não faz arenque, que é salgado demais! Faz torrone, que é muito mais gostoso!",
+   "fala_voz": "[excited] Caga tió, tió de Nadal! Não faz arenque, que é salgado demais! Faz torrone, que é muito mais gostoso!",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menino": [
+      {
+       "t": "@Nao",
+       "acao": "cantar"
+      },
+      {
+       "t": "@Faz#2",
+       "acao": "bater",
+       "alvo": "tio"
+      }
+     ],
+     "menina": [
+      {
+       "t": "@Caga",
+       "acao": "bater",
+       "ate": "@Nao",
+       "alvo": "tio"
+      },
+      {
+       "t": "@Nao",
+       "acao": "cantar"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "arenque",
+      "t": "@arenque,",
+      "x": 1300,
+      "chao": 600,
+      "escala": 1.6,
+      "ate": "@Faz#2"
+     },
+     {
+      "tipo": "check",
+      "t": "@salgado",
+      "x": 1440,
+      "chao": 560,
+      "escala": 1.2,
+      "ok": false,
+      "ate": "@Faz#2"
+     },
+     {
+      "tipo": "torrone",
+      "t": "@torrone,",
+      "x": 1300,
+      "chao": 600,
+      "escala": 1.6,
+      "ate": "@gostoso!+1.2"
+     },
+     {
+      "tipo": "check",
+      "t": "@gostoso!",
+      "x": 1440,
+      "chao": 560,
+      "escala": 1.2,
+      "ok": true,
+      "ate": "@gostoso!+1.2"
+     }
+    ],
+    "baloes": [
+     {
+      "t": "@Caga",
+      "de": "menina",
+      "texto": "CAGA TIÓ!",
+      "ate": "@Nao"
+     },
+     {
+      "t": "@Nao",
+      "de": "menino",
+      "texto": "NADA DE ARENQUE!",
+      "ate": "@Faz#2"
+     },
+     {
+      "t": "@Faz#2",
+      "de": "menina",
+      "texto": "FAZ TORRONE!",
+      "ate": "@gostoso!+1.0"
+     }
+    ],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {},
+    "movs": []
+   }
+  },
+  {
+   "fala": "Aí alguém levanta o cobertor e... surpresa: doce, torrone, chocolate, lembrancinha. O Tió fez cocô de presente.",
+   "fala_voz": "Aí alguém levanta o cobertor e... surpresa: doce, torrone, chocolate, lembrancinha. O Tió fez cocô de presente.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@surpresa:",
+       "acao": "comemorar"
+      }
+     ],
+     "menino": [
+      {
+       "t": "@surpresa:+0.15",
+       "acao": "pular",
+       "ate": "@presente."
+      },
+      {
+       "t": "@presente.",
+       "acao": "comemorar"
+      }
+     ],
+     "pai": [
+      {
+       "t": "@alguem",
+       "acao": "apontar",
+       "ate": "@surpresa:"
+      },
+      {
+       "t": "@surpresa:",
+       "acao": "piscar"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "doce",
+      "t": "@doce,",
+      "x": 1430,
+      "chao": 930,
+      "escala": 1.4,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "torrone",
+      "t": "@torrone,",
+      "x": 1540,
+      "chao": 930,
+      "escala": 1.2,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "chocolate",
+      "t": "@chocolate,",
+      "x": 1350,
+      "chao": 930,
+      "escala": 1.3,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "presente",
+      "t": "@lembrancinha.",
+      "x": 1640,
+      "chao": 930,
+      "escala": 1.0,
+      "cor": "#2a9d8f",
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "levanta": [
+       [
+        "@levanta",
+        "@presente.+0.8"
+       ]
+      ],
+      "nervoso": []
+     }
+    },
+    "movs": [
+     {
+      "t": "@levanta",
+      "dur": 1.0,
+      "cx": 1100,
+      "zoom": 1.42
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E repete. Bate, canta, levanta o cobertor. Bate, canta, levanta o cobertor.",
+   "fala_voz": "E repete. Bate, canta, levanta o cobertor. Bate, canta, levanta o cobertor.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1180,
+      "chao": 930,
+      "escala": 1.3,
+      "olha": -1,
+      "levanta": [
+       [
+        "@levanta",
+        "@cobertor.+0.5"
+       ],
+       [
+        "@levanta#2",
+        "@cobertor.#2+0.6"
+       ]
+      ],
+      "acoes": []
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 790,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "bastao",
+      "acoes": [
+       {
+        "t": "@Bate,",
+        "acao": "bater",
+        "ate": "@canta,",
+        "alvo": "tio"
+       },
+       {
+        "t": "@canta,",
+        "acao": "cantar",
+        "ate": "@levanta"
+       },
+       {
+        "t": "@levanta",
+        "acao": "comemorar",
+        "ate": "@Bate,#2"
+       },
+       {
+        "t": "@Bate,#2",
+        "acao": "bater",
+        "ate": "@canta,#2",
+        "alvo": "tio"
+       },
+       {
+        "t": "@canta,#2",
+        "acao": "cantar",
+        "ate": "@levanta#2"
+       },
+       {
+        "t": "@levanta#2",
+        "acao": "comemorar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "doce",
+      "t": "@cobertor.",
+      "x": 1450,
+      "chao": 930,
+      "escala": 1.3,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "presente",
+      "t": "@cobertor.#2",
+      "x": 1560,
+      "chao": 930,
+      "escala": 1.0,
+      "cor": "#e9c46a",
+      "laco": "#e63946",
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [
+     {
+      "t": "@canta,",
+      "ate": "@levanta",
+      "de": "menina"
+     },
+     {
+      "t": "@canta,#2",
+      "ate": "@levanta#2",
+      "de": "menina"
+     }
+    ],
+    "camera": {
+     "zoom": 1.55,
+     "zoom_fim": 1.6,
+     "cx": 1110,
+     "cy": 720
+    }
+   }
+  },
+  {
+   "fala": "Até que, no fim, sai um arenque salgado e fedido. É o sinal de que acabou. O Tió tá vazio.",
+   "fala_voz": "Até que, no fim, sai um arenque salgado e fedido. É o sinal de que acabou. O Tió tá vazio.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@fedido.",
+       "acao": "nariz",
+       "ate": "@acabou.+0.4"
+      },
+      {
+       "t": "@acabou.+0.4",
+       "acao": "ombros"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "arenque",
+      "t": "@arenque",
+      "x": 1470,
+      "chao": 930,
+      "escala": 1.5,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@vazio.",
+      "x": 1180,
+      "chao": 620,
+      "texto": "VAZIO",
+      "alvo": [
+       1180,
+       780
+      ],
+      "escala": 1.5
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "levanta": [
+       [
+        "@sai",
+        "@arenque+1.0"
+       ]
+      ],
+      "vazio_t": "@vazio."
+     }
+    },
+    "movs": [
+     {
+      "t": "@arenque",
+      "dur": 0.9,
+      "cx": 1250,
+      "zoom": 1.7
+     },
+     {
+      "t": "@acabou.",
+      "dur": 1.0,
+      "cx": 1100,
+      "zoom": 1.55
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E se a criança aprontou o ano inteiro? Aí dizem que o Tió faz cocô de carvão.",
+   "fala_voz": "E se a criança aprontou o ano inteiro? Aí dizem que o Tió faz cocô de carvão.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1250,
+      "chao": 930,
+      "escala": 1.2,
+      "olha": -1,
+      "acoes": []
+     },
+     {
+      "id": "menino",
+      "tipo": "pessoa",
+      "x": 260,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "gorro",
+      "cor": "#2a9d8f",
+      "escala": 0.84,
+      "segura": "balde",
+      "acoes": [
+       {
+        "t": 0.1,
+        "acao": "furtivo",
+        "ate": "@inteiro?",
+        "x1": 700
+       },
+       {
+        "t": "@inteiro?",
+        "acao": "assobiar",
+        "ate": "@carvao."
+       },
+       {
+        "t": "@carvao.+0.25",
+        "acao": "chorar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "gota",
+      "t": "@aprontou",
+      "x": 640,
+      "chao": 930,
+      "escala": 1.4,
+      "ate": "@carvao."
+     },
+     {
+      "tipo": "gota",
+      "t": "@aprontou+0.3",
+      "x": 560,
+      "chao": 930,
+      "escala": 1.1,
+      "ate": "@carvao."
+     },
+     {
+      "tipo": "carvao",
+      "t": "@carvao.",
+      "x": 1530,
+      "chao": 930,
+      "escala": 1.6,
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 1000,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Ah, e o presentão mesmo vem depois, no dia 6 de janeiro, com os Reis Magos. O Tió é só o aperitivo.",
+   "fala_voz": "Ah, e o presentão mesmo vem depois, no dia seis de janeiro, com os Reis Magos. O Tió é só o aperitivo.",
+   "anim": {
+    "fundo": "rua",
+    "atores": [
+     {
+      "id": "rei1",
+      "tipo": "pessoa",
+      "x": 1900,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#6a4c93",
+      "cor2": "#9d7fc7",
+      "segura": "presente",
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "carregar",
+        "ate": "@Magos.+0.9",
+        "x1": 1060
+       }
+      ]
+     },
+     {
+      "id": "rei2",
+      "tipo": "pessoa",
+      "x": 2050,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#2a9d8f",
+      "cor2": "#74c69d",
+      "segura": "presente",
+      "acoes": [
+       {
+        "t": "@Reis+0.25",
+        "acao": "carregar",
+        "ate": "@Magos.+1.1",
+        "x1": 1260
+       }
+      ]
+     },
+     {
+      "id": "rei3",
+      "tipo": "pessoa",
+      "x": 2200,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#bc6c25",
+      "cor2": "#dda15e",
+      "segura": "presente",
+      "acoes": [
+       {
+        "t": "@Reis+0.5",
+        "acao": "carregar",
+        "ate": "@Magos.+1.3",
+        "x1": 1460
+       }
+      ]
+     },
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 500,
+      "chao": 930,
+      "escala": 0.75,
+      "olha": 1,
+      "acoes": []
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "presente",
+      "t": "@presentao",
+      "x": 760,
+      "chao": 930,
+      "escala": 2.4,
+      "cor": "#e63946",
+      "laco": "#ffd166",
+      "ate": "@Tio"
+     },
+     {
+      "tipo": "calendario",
+      "t": "@6",
+      "x": 1250,
+      "chao": 760,
+      "escala": 1.2,
+      "linha1": "6",
+      "linha2": "JAN",
+      "ate": "@Reis+0.3"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@aperitivo.",
+      "x": 500,
+      "chao": 700,
+      "texto": "APERITIVO",
+      "alvo": [
+       500,
+       830
+      ],
+      "escala": 1.5
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 1000,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Mas, afinal, de onde alguém tirou a ideia de bater num tronco até ele fazer cocô?",
+   "fala_voz": "Mas, afinal, de onde alguém tirou a ideia de bater num tronco até ele fazer cocô?",
+   "secao": "origem",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "estud",
+      "tipo": "pessoa",
+      "x": 720,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "oculos",
+       "bigode"
+      ],
+      "cor": "#6c757d",
+      "escala": 1.0,
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "pensar"
+       }
+      ]
+     },
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1260,
+      "chao": 930,
+      "escala": 1.2,
+      "olha": -1,
+      "nervoso": [
+       [
+        "@bater",
+        30
+       ]
+      ],
+      "acoes": []
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "interrogacao",
+      "t": "@onde",
+      "x": 820,
+      "chao": 540,
+      "escala": 1.0
+     },
+     {
+      "tipo": "interrogacao",
+      "t": "@ideia",
+      "x": 900,
+      "chao": 470,
+      "escala": 1.3
+     },
+     {
+      "tipo": "interrogacao",
+      "t": "@coco?",
+      "x": 1000,
+      "chao": 530,
+      "escala": 1.7
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.4,
+     "zoom_fim": 1.48,
+     "cx": 980,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "A explicação mais aceita vem de muito antes do Natal: dos rituais pagãos do solstício de inverno, a época das noites mais longas do ano.",
+   "fala_voz": "A explicação mais aceita vem de muito antes do Natal: dos rituais pagãos do solstício de inverno, a época das noites mais longas do ano.",
+   "anim": {
+    "fundo": "antigo",
+    "atores": [
+     {
+      "id": "a1",
+      "tipo": "pessoa",
+      "x": 640,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#a1887f",
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "aquecer"
+       }
+      ]
+     },
+     {
+      "id": "a2",
+      "tipo": "pessoa",
+      "x": 1290,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#6d4c41",
+      "cor2": "#a1887f",
+      "acessorio": "capuz",
+      "acoes": [
+       {
+        "t": 0.3,
+        "acao": "cantar"
+       }
+      ]
+     },
+     {
+      "id": "a3",
+      "tipo": "pessoa",
+      "x": 450,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#5c4033",
+      "cor2": "#8d6e63",
+      "acessorio": "capuz",
+      "acoes": [
+       {
+        "t": "@rituais",
+        "acao": "comemorar",
+        "ate": "@noites"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "fogueira",
+      "t": 0,
+      "x": 960,
+      "chao": 930,
+      "escala": 1.6
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 960,
+     "cy": 580,
+     "movs": [
+      {
+       "t": "@noites",
+       "dur": 1.6,
+       "cx": 1080,
+       "cy": 560
+      }
+     ]
+    }
+   },
+   "destaque": {
+    "texto": "SOLSTÍCIO DE INVERNO",
+    "cor": "#4361ee",
+    "palavra": "solsticio"
+   }
+  },
+  {
+   "fala": "Naquela época, um tronco grande ia pra lareira e queimava devagar, dando luz e calor no pior do inverno. Ou seja: o primeiro presente do tronco era não deixar ninguém congelar.",
+   "fala_voz": "Naquela época, um tronco grande ia pra lareira e queimava devagar, dando luz e calor no pior do inverno. Ou seja: o primeiro presente do tronco era não deixar ninguém congelar.",
+   "anim": {
+    "fundo": "rustico",
+    "atores": [
+     {
+      "id": "a1",
+      "tipo": "pessoa",
+      "x": 420,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#a1887f",
+      "acoes": [
+       {
+        "t": "@calor",
+        "acao": "aquecer"
+       }
+      ]
+     },
+     {
+      "id": "a2",
+      "tipo": "pessoa",
+      "x": 1510,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#6d4c41",
+      "cor2": "#a1887f",
+      "acessorio": "capuz",
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "tremer"
+       },
+       {
+        "t": "@calor+0.4",
+        "acao": "aquecer"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "tronco",
+      "t": "@tronco",
+      "x": 300,
+      "chao": 930,
+      "escala": 1.5,
+      "x1": 960,
+      "chao1": 905,
+      "dur": 1.3,
+      "ate": "@queimava"
+     },
+     {
+      "tipo": "tronco",
+      "t": "@queimava",
+      "x": 960,
+      "chao": 905,
+      "escala": 1.5,
+      "fogo": true
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@presente",
+      "x": 960,
+      "chao": 470,
+      "texto": "PRESENTE Nº 1",
+      "alvo": [
+       960,
+       600
+      ],
+      "escala": 1.6
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.38,
+     "cx": 960,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "E as cinzas eram espalhadas pelo campo, pra proteger a casa e garantir boa colheita. O tronco devolvia pra terra o que a terra deu.",
+   "fala_voz": "E as cinzas eram espalhadas pelo campo, pra proteger a casa e garantir boa colheita. O tronco devolvia pra terra o que a terra deu.",
+   "anim": {
+    "fundo": "campo",
+    "atores": [
+     {
+      "id": "lavrador",
+      "tipo": "pessoa",
+      "x": 320,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#a1887f",
+      "acessorio": "capuz",
+      "segura": "balde",
+      "acoes": [
+       {
+        "t": "@espalhadas",
+        "acao": "espalhar",
+        "ate": "@colheita.",
+        "x1": 980
+       },
+       {
+        "t": "@deu.",
+        "acao": "comemorar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "cinzas",
+      "t": "@espalhadas+0.2",
+      "x": 560,
+      "chao": 930,
+      "escala": 1.2
+     },
+     {
+      "tipo": "cinzas",
+      "t": "@campo,",
+      "x": 780,
+      "chao": 930,
+      "escala": 1.2
+     },
+     {
+      "tipo": "cinzas",
+      "t": "@proteger",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.2
+     },
+     {
+      "tipo": "broto",
+      "t": "@colheita.",
+      "x": 480,
+      "chao": 940,
+      "escala": 1.5,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@colheita.",
+      "x": 640,
+      "chao": 940,
+      "escala": 1.5,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@colheita.",
+      "x": 800,
+      "chao": 940,
+      "escala": 1.5,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@colheita.",
+      "x": 1180,
+      "chao": 940,
+      "escala": 1.5,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@colheita.",
+      "x": 1340,
+      "chao": 940,
+      "escala": 1.5,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@terra#2",
+      "x": 1500,
+      "chao": 940,
+      "escala": 1.8,
+      "cresce": 0.9
+     },
+     {
+      "tipo": "broto",
+      "t": "@terra#2",
+      "x": 400,
+      "chao": 940,
+      "escala": 1.8,
+      "cresce": 0.9
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.38,
+     "cx": 900,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Com o tempo, o tronco que dava calor virou o tronco que dava doce. E, tradicionalmente, depois que o arenque anunciava o fim, o Tió ainda ia parar no fogo.",
+   "fala_voz": "Com o tempo, o tronco que dava calor virou o tronco que dava doce. E, tradicionalmente, depois que o arenque anunciava o fim, o Tió ainda ia parar no fogo.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "papel",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 960,
+        "chao": 930,
+        "escala": 1.4,
+        "olha": -1,
+        "entra_t": "@virou",
+        "acoes": []
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "tronco",
+        "t": -1,
+        "x": 960,
+        "chao": 930,
+        "escala": 2.0,
+        "fogo": true,
+        "ate": "@virou"
+       },
+       {
+        "tipo": "rotulo",
+        "t": "@calor",
+        "x": 960,
+        "chao": 560,
+        "texto": "CALOR",
+        "alvo": [
+         960,
+         760
+        ],
+        "escala": 1.6,
+        "ate": "@virou"
+       },
+       {
+        "tipo": "puf",
+        "t": "@virou",
+        "x": 960,
+        "chao": 930,
+        "escala": 1.8
+       },
+       {
+        "tipo": "doce",
+        "t": "@doce.",
+        "x": 1300,
+        "chao": 930,
+        "escala": 1.4,
+        "sai_de": "tio"
+       },
+       {
+        "tipo": "rotulo",
+        "t": "@doce.",
+        "x": 1300,
+        "chao": 650,
+        "texto": "DOCE",
+        "alvo": [
+         1300,
+         860
+        ],
+        "escala": 1.6
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.4,
+       "zoom_fim": 1.46,
+       "cx": 1060,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "rustico",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 960,
+        "chao": 905,
+        "escala": 0.9,
+        "olha": -1,
+        "nervoso": [
+         [
+          "@fim,",
+          30
+         ]
+        ],
+        "fogo_t": "@fogo.",
+        "acoes": []
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 420,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "acoes": [
+         {
+          "t": "@fogo.+0.3",
+          "acao": "acenar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "arenque",
+        "t": "@arenque",
+        "x": 420,
+        "chao": 600,
+        "escala": 1.5,
+        "ate": "@fogo."
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.35,
+       "zoom_fim": 1.45,
+       "cx": 860,
+       "cy": 700
+      },
+      "t": "@tradicionalmente,"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Tradições parecidas existem em Aragão, no sul da França e até na Inglaterra, com o famoso Yule log. Só que nenhuma delas resolveu que o tronco faz cocô. Isso é coisa de catalão.",
+   "fala_voz": "Tradições parecidas existem em Aragão, no sul da França e até na Inglaterra, com o famoso iúl lóg. Só que nenhuma delas resolveu que o tronco faz cocô. Isso é coisa de catalão.",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "tio0",
+      "tipo": "tio",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.15,
+      "olha": -1,
+      "sai_t": "@Aragao,+-0.2",
+      "acoes": []
+     },
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.25,
+      "olha": -1,
+      "entra_t": "@Isso+0.1",
+      "acoes": []
+     },
+     {
+      "id": "catalao",
+      "tipo": "pessoa",
+      "x": 1430,
+      "chao": 930,
+      "olha": -1,
+      "acessorio": "barretina",
+      "cor": "#e63946",
+      "escala": 1.05,
+      "entra_t": "@coisa",
+      "acoes": [
+       {
+        "t": "@coisa",
+        "acao": "comemorar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "tronco",
+      "t": "@Aragao,",
+      "x": 500,
+      "chao": 800,
+      "escala": 1.1,
+      "texto": "ARAGÃO",
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "tronco",
+      "t": "@Franca",
+      "x": 960,
+      "chao": 800,
+      "escala": 1.1,
+      "texto": "SUL DA FRANÇA",
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "tronco",
+      "t": "@Inglaterra,",
+      "x": 1420,
+      "chao": 800,
+      "escala": 1.1,
+      "texto": "INGLATERRA",
+      "ate": "@Yule"
+     },
+     {
+      "tipo": "tronco",
+      "t": "@Yule",
+      "x": 1420,
+      "chao": 800,
+      "escala": 1.1,
+      "texto": "YULE LOG",
+      "fogo": true,
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "check",
+      "t": "@coco.",
+      "x": 500,
+      "chao": 580,
+      "escala": 1.3,
+      "ok": false,
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "check",
+      "t": "@coco.+0.15",
+      "x": 960,
+      "chao": 580,
+      "escala": 1.3,
+      "ok": false,
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "check",
+      "t": "@coco.+0.3",
+      "x": 1420,
+      "chao": 580,
+      "escala": 1.3,
+      "ok": false,
+      "ate": "@Isso"
+     },
+     {
+      "tipo": "coco",
+      "t": "@catalao.",
+      "x": 680,
+      "chao": 930,
+      "escala": 1.5,
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 960,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "E aqui entra o segundo protagonista: o Caganer.",
+   "fala_voz": "E aqui entra o segundo protagonista: o Caganér.",
+   "secao": "caganer",
+   "anim": {
+    "fundo": "palco",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.4,
+      "olha": 1,
+      "entra_t": "@Caganer."
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "holofote",
+      "t": 0.1,
+      "x": 960,
+      "chao": 930
+     },
+     {
+      "tipo": "interrogacao",
+      "t": 0.3,
+      "x": 960,
+      "chao": 680,
+      "escala": 1.4,
+      "ate": "@Caganer."
+     },
+     {
+      "tipo": "puf",
+      "t": "@Caganer.",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.6
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.4,
+     "cx": 960,
+     "cy": 700
+    }
+   },
+   "destaque": {
+    "texto": "O CAGANER",
+    "cor": "#bc6c25",
+    "palavra": "Caganer."
+   }
+  },
+  {
+   "fala": "Na Catalunha, o presépio não é só a manjedoura. É uma cidade inteira em miniatura, com pastor, ovelha, rio, ponte e os Reis Magos chegando.",
+   "fala_voz": "Na Catalunha, o presépio não é só a manjedoura. É uma cidade inteira em miniatura, com pastor, ovelha, rio, ponte e os Reis Magos chegando.",
+   "anim": {
+    "fundo": "cidade_presepio",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 600,
+      "chao": 925,
+      "escala": 0.6,
+      "olha": 1
+     },
+     {
+      "id": "jose",
+      "tipo": "pessoa",
+      "x": 1140,
+      "chao": 795,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#6d4c41",
+      "cor2": "#a1887f",
+      "escala": 0.5,
+      "acoes": []
+     },
+     {
+      "id": "maria",
+      "tipo": "pessoa",
+      "x": 1265,
+      "chao": 795,
+      "olha": -1,
+      "acessorios": [
+       "tunica"
+      ],
+      "acessorio": "capuz",
+      "cor": "#457b9d",
+      "cor2": "#a8dadc",
+      "escala": 0.48,
+      "acoes": []
+     },
+     {
+      "id": "pastor",
+      "tipo": "pessoa",
+      "x": 660,
+      "chao": 800,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#bc8a5f",
+      "segura": "cajado",
+      "escala": 0.62,
+      "entra_t": "@pastor,",
+      "acoes": []
+     },
+     {
+      "id": "rei1",
+      "tipo": "pessoa",
+      "x": 1950,
+      "chao": 800,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#6a4c93",
+      "cor2": "#9d7fc7",
+      "escala": 0.55,
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "andar",
+        "ate": "@chegando.+1.5",
+        "x1": 1460
+       }
+      ]
+     },
+     {
+      "id": "rei2",
+      "tipo": "pessoa",
+      "x": 2050,
+      "chao": 800,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#2a9d8f",
+      "cor2": "#74c69d",
+      "escala": 0.55,
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "andar",
+        "ate": "@chegando.+1.6",
+        "x1": 1560
+       }
+      ]
+     },
+     {
+      "id": "rei3",
+      "tipo": "pessoa",
+      "x": 2150,
+      "chao": 800,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#bc6c25",
+      "cor2": "#dda15e",
+      "escala": 0.55,
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "andar",
+        "ate": "@chegando.+1.7",
+        "x1": 1660
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "brilho",
+      "t": 0.2,
+      "x": 1202,
+      "chao": 700,
+      "escala": 1.2
+     },
+     {
+      "tipo": "ovelha",
+      "t": "@ovelha,",
+      "x": 800,
+      "chao": 800,
+      "escala": 0.6,
+      "olha": -1
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@rio,",
+      "x": 700,
+      "chao": 975,
+      "texto": "RIO",
+      "alvo": [
+       720,
+       880
+      ],
+      "escala": 1.0,
+      "ate": "@Reis+1.0"
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@ponte",
+      "x": 1090,
+      "chao": 720,
+      "texto": "PONTE",
+      "alvo": [
+       1080,
+       820
+      ],
+      "escala": 1.0,
+      "ate": "@Reis+1.0"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 2.1,
+     "zoom_fim": 2.15,
+     "cx": 1200,
+     "cy": 665,
+     "movs": [
+      {
+       "t": "@cidade",
+       "dur": 1.6,
+       "cx": 1000,
+       "cy": 650,
+       "zoom": 1.05
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fala": "E, escondido num cantinho, longe da manjedoura, um boneco agachado, de calça arriada, fazendo cocô. Esse é o Caganer. E achar ele no presépio é brincadeira de criança por lá.",
+   "fala_voz": "E, escondido num cantinho, longe da manjedoura, um boneco agachado, de calça arriada, fazendo cocô. Esse é o Caganér. E achar ele no presépio é brincadeira de criança por lá.",
+   "anim": {
+    "continua": true,
+    "acoes": {},
+    "objetos": [
+     {
+      "tipo": "rotulo",
+      "t": "@Caganer.",
+      "x": 490,
+      "chao": 700,
+      "texto": "CAGANER",
+      "alvo": [
+       580,
+       830
+      ],
+      "escala": 0.8
+     }
+    ],
+    "baloes": [
+     {
+      "t": "@brincadeira",
+      "de": "menina",
+      "texto": "ACHEI!",
+      "ate": "@la.+1.0"
+     }
+    ],
+    "notas": [],
+    "novos_atores": [
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 840,
+      "chao": 925,
+      "olha": -1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.55,
+      "segura": "lupa",
+      "entra_t": "@achar",
+      "acoes": [
+       {
+        "t": "@achar",
+        "acao": "procurar"
+       }
+      ]
+     }
+    ],
+    "estado": {},
+    "movs": [
+     {
+      "t": "@escondido",
+      "dur": 1.4,
+      "cx": 640,
+      "cy": 790,
+      "zoom": 2.1
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Ele entrou no presépio lá pelo fim do século dezessete, começo do dezoito. E antes disso já aparecia em azulejos que mostravam as profissões.",
+   "fala_voz": "Ele entrou no presépio lá pelo fim do século dezessete, começo do dezoito. E antes disso já aparecia em azulejos que mostravam as profissões.",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 640,
+      "chao": 930,
+      "escala": 1.1,
+      "olha": 1,
+      "sai_t": "@azulejos"
+     },
+     {
+      "id": "estud",
+      "tipo": "pessoa",
+      "x": 300,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "oculos",
+       "bigode"
+      ],
+      "cor": "#6c757d",
+      "escala": 1.0,
+      "entra_t": "@azulejos",
+      "segura": "lupa",
+      "acoes": [
+       {
+        "t": "@azulejos",
+        "acao": "procurar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "presepio_mini",
+      "t": 0,
+      "x": 1000,
+      "chao": 930,
+      "escala": 1.0,
+      "ate": "@azulejos"
+     },
+     {
+      "tipo": "texto_grande",
+      "t": "@seculo",
+      "x": 1330,
+      "chao": 470,
+      "texto": "SÉC. XVII",
+      "tam": 110,
+      "ate": "@azulejos"
+     },
+     {
+      "tipo": "texto_grande",
+      "t": "@dezoito.",
+      "x": 1330,
+      "chao": 610,
+      "texto": "E XVIII",
+      "tam": 90,
+      "cor": "#ffffff",
+      "ate": "@azulejos"
+     },
+     {
+      "tipo": "azulejos",
+      "t": "@azulejos+0.1",
+      "x": 1090,
+      "chao": 640,
+      "escala": 1.15
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.38,
+     "cx": 900,
+     "cy": 680
+    }
+   }
+  },
+  {
+   "fala": "Por que ele tá ali? Ninguém sabe ao certo. A teoria preferida é que ele aduba a terra do presépio, e isso garante fertilidade e um bom ano.",
+   "fala_voz": "Por que ele tá ali? Ninguém sabe ao certo. A teoria preferida é que ele aduba a terra do presépio, e isso garante fertilidade e um bom ano.",
+   "anim": {
+    "fundo": "campo",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 760,
+      "chao": 930,
+      "escala": 1.2,
+      "olha": 1
+     },
+     {
+      "id": "estud",
+      "tipo": "pessoa",
+      "x": 1360,
+      "chao": 930,
+      "olha": -1,
+      "acessorios": [
+       "oculos",
+       "bigode"
+      ],
+      "cor": "#6c757d",
+      "escala": 1.0,
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "pensar"
+       },
+       {
+        "t": "@Ninguem",
+        "acao": "ombros",
+        "ate": "@teoria"
+       },
+       {
+        "t": "@teoria",
+        "acao": "apontar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "interrogacao",
+      "t": "@Por",
+      "x": 1360,
+      "chao": 470,
+      "escala": 1.2,
+      "ate": "@teoria"
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba+0.2",
+      "x": 560,
+      "chao": 940,
+      "escala": 1.6,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba+0.2",
+      "x": 640,
+      "chao": 940,
+      "escala": 1.6,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba+0.2",
+      "x": 960,
+      "chao": 940,
+      "escala": 1.6,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba+0.2",
+      "x": 1040,
+      "chao": 940,
+      "escala": 1.6,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "trevo",
+      "t": "@fertilidade",
+      "x": 1090,
+      "chao": 600,
+      "escala": 2.0
+     },
+     {
+      "tipo": "check",
+      "t": "@bom",
+      "x": 540,
+      "chao": 560,
+      "escala": 1.8,
+      "ok": true
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 980,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "Tem também quem diga que ele serve pra lembrar que até os poderosos são gente como a gente. Rei, pastor ou Caganer: todo mundo vai ao banheiro.",
+   "fala_voz": "Tem também quem diga que ele serve pra lembrar que até os poderosos são gente como a gente. Rei, pastor ou Caganér: todo mundo vai ao banheiro.",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "rei",
+      "tipo": "pessoa",
+      "x": 520,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#6a4c93",
+      "cor2": "#9d7fc7",
+      "entra_t": "@poderosos",
+      "acoes": [
+       {
+        "t": "@poderosos",
+        "acao": "parado"
+       },
+       {
+        "t": "@gente#2",
+        "acao": "ombros",
+        "ate": "@Rei,"
+       },
+       {
+        "t": "@banheiro.+0.3",
+        "acao": "piscar"
+       }
+      ]
+     },
+     {
+      "id": "pastor",
+      "tipo": "pessoa",
+      "x": 960,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#bc8a5f",
+      "segura": "cajado",
+      "entra_t": "@pastor",
+      "acoes": []
+     },
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 1400,
+      "chao": 930,
+      "escala": 1.0,
+      "olha": 1
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "brilho",
+      "t": "@Rei,",
+      "x": 520,
+      "chao": 520,
+      "escala": 1.4
+     },
+     {
+      "tipo": "brilho",
+      "t": "@Caganer:",
+      "x": 1400,
+      "chao": 560,
+      "escala": 1.4
+     },
+     {
+      "tipo": "interrogacao",
+      "t": "@diga",
+      "x": 1400,
+      "chao": 520,
+      "escala": 1.1,
+      "ate": "@poderosos"
+     },
+     {
+      "tipo": "papel_hig",
+      "t": "@banheiro.+0.00",
+      "x": 660,
+      "chao": 930,
+      "escala": 1.6
+     },
+     {
+      "tipo": "papel_hig",
+      "t": "@banheiro.+0.15",
+      "x": 1100,
+      "chao": 930,
+      "escala": 1.6
+     },
+     {
+      "tipo": "papel_hig",
+      "t": "@banheiro.+0.30",
+      "x": 1560,
+      "chao": 930,
+      "escala": 1.6
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 1000,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "E tem superstição: dizem que colocar o Caganer dá sorte, e que montar o presépio sem ele dá azar.",
+   "fala_voz": "E tem superstição: dizem que colocar o Caganér dá sorte, e que montar o presépio sem ele dá azar.",
+   "anim": {
+    "fundo": "papel",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 760,
+      "chao": 930,
+      "escala": 0.6,
+      "olha": 1,
+      "entra_t": "@colocar"
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "presepio_mini",
+      "t": 0,
+      "x": 560,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "check",
+      "t": "@sorte,",
+      "x": 520,
+      "chao": 440,
+      "escala": 1.5,
+      "ok": true
+     },
+     {
+      "tipo": "trevo",
+      "t": "@sorte,+0.2",
+      "x": 820,
+      "chao": 560,
+      "escala": 1.6
+     },
+     {
+      "tipo": "presepio_mini",
+      "t": "@montar",
+      "x": 1360,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "check",
+      "t": "@sem+0.2",
+      "x": 1360,
+      "chao": 440,
+      "escala": 1.5,
+      "ok": false
+     },
+     {
+      "tipo": "nuvem",
+      "t": "@sem+0.4",
+      "x": 1560,
+      "chao": 420,
+      "escala": 1.5
+     },
+     {
+      "tipo": "gato",
+      "t": "@azar.",
+      "x": 1600,
+      "chao": 930,
+      "escala": 1.4
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.2,
+     "zoom_fim": 1.25,
+     "cx": 960,
+     "cy": 640
+    }
+   }
+  },
+  {
+   "fala": "Hoje tem Caganer de tudo que é tipo: jogador de futebol, político, rei... e até Papai Noel. Virar Caganer é quase um prêmio de fama.",
+   "fala_voz": "Hoje tem Caganér de tudo que é tipo: jogador de futebol, político, rei... e até Papai Noel. Virar Caganér é quase um prêmio de fama.",
+   "anim": {
+    "fundo": "palco",
+    "atores": [
+     {
+      "id": "c1",
+      "tipo": "caganer",
+      "x": 470,
+      "chao": 930,
+      "escala": 1.0,
+      "olha": 1,
+      "entra_t": "@futebol,",
+      "acessorio": "",
+      "acessorios": [
+       "camisa"
+      ],
+      "cor": "#1d3557",
+      "cor2": "#e63946"
+     },
+     {
+      "id": "c2",
+      "tipo": "caganer",
+      "x": 820,
+      "chao": 930,
+      "escala": 1.0,
+      "olha": 1,
+      "entra_t": "@politico,",
+      "acessorio": "cabelo",
+      "acessorios": [
+       "gravata"
+      ],
+      "cor": "#343a40"
+     },
+     {
+      "id": "c3",
+      "tipo": "caganer",
+      "x": 1170,
+      "chao": 930,
+      "escala": 1.0,
+      "olha": 1,
+      "entra_t": "@rei...",
+      "acessorio": "",
+      "acessorios": [
+       "coroa"
+      ],
+      "cor": "#6a4c93"
+     },
+     {
+      "id": "c4",
+      "tipo": "caganer",
+      "x": 1520,
+      "chao": 930,
+      "escala": 1.0,
+      "olha": 1,
+      "entra_t": "@Noel.",
+      "acessorio": "gorro",
+      "acessorios": [
+       "barba"
+      ],
+      "cor": "#d62828"
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "holofote",
+      "t": 0.3,
+      "x": 470,
+      "chao": 930,
+      "escala": 0.7
+     },
+     {
+      "tipo": "holofote",
+      "t": 0.6,
+      "x": 820,
+      "chao": 930,
+      "escala": 0.7
+     },
+     {
+      "tipo": "holofote",
+      "t": 0.9,
+      "x": 1170,
+      "chao": 930,
+      "escala": 0.7
+     },
+     {
+      "tipo": "holofote",
+      "t": 1.2,
+      "x": 1520,
+      "chao": 930,
+      "escala": 0.7
+     },
+     {
+      "tipo": "interrogacao",
+      "t": 0.35,
+      "x": 990,
+      "chao": 560,
+      "escala": 1.3,
+      "ate": "@futebol,"
+     },
+     {
+      "tipo": "trofeu",
+      "t": "@premio",
+      "x": 980,
+      "chao": 560,
+      "escala": 1.6
+     },
+     {
+      "tipo": "brilho",
+      "t": "@premio+0.1",
+      "x": 860,
+      "chao": 420,
+      "escala": 1.3
+     },
+     {
+      "tipo": "brilho",
+      "t": "@fama.",
+      "x": 1100,
+      "chao": 400,
+      "escala": 1.2
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 980,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "E não mexe com o Caganer. Em 2005, a prefeitura de Barcelona montou o presépio oficial da cidade... sem ele.",
+   "fala_voz": "E não mexe com o Caganér. Em dois mil e cinco, a prefeitura de Barcelona montou o presépio oficial da cidade... sem ele.",
+   "secao": "2005",
+   "anim": {
+    "fundo": "praca",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 1180,
+      "chao": 930,
+      "escala": 0.75,
+      "olha": 1,
+      "sai_t": "@sem"
+     },
+     {
+      "id": "pref",
+      "tipo": "pessoa",
+      "x": 300,
+      "chao": 930,
+      "olha": 1,
+      "acessorios": [
+       "gravata",
+       "bigode"
+      ],
+      "cor": "#343a40",
+      "escala": 1.08,
+      "entra_t": "@prefeitura",
+      "acoes": [
+       {
+        "t": "@prefeitura",
+        "acao": "andar",
+        "ate": "@Barcelona+0.6",
+        "x1": 560
+       },
+       {
+        "t": "@sem",
+        "acao": "apontar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "exclamacao",
+      "t": "@mexe",
+      "x": 1180,
+      "chao": 560,
+      "escala": 1.2,
+      "ate": "@2005,"
+     },
+     {
+      "tipo": "presepio_mini",
+      "t": "@montou",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "puf",
+      "t": "@sem",
+      "x": 1180,
+      "chao": 930,
+      "escala": 1.3
+     },
+     {
+      "tipo": "vaga",
+      "t": "@sem+0.2",
+      "x": 1180,
+      "chao": 930,
+      "escala": 0.9
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 940,
+     "cy": 700
+    }
+   },
+   "ano": "2005",
+   "destaque": {
+    "texto": "SEM O CAGANER",
+    "cor": "#e63946",
+    "palavra": "sem"
+   }
+  },
+  {
+   "fala": "A justificativa? Uma lei de civilidade tinha proibido fazer xixi e cocô na rua. O Caganer estaria dando mau exemplo.",
+   "fala_voz": "A justificativa? Uma lei de civilidade tinha proibido fazer xixi e cocô na rua. O Caganér estaria dando mau exemplo.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "pref": [
+      {
+       "t": "@justificativa?",
+       "acao": "falar",
+       "ate": "@lei"
+      },
+      {
+       "t": "@proibido",
+       "acao": "apontar",
+       "olha": 1
+      },
+      {
+       "t": "@exemplo.",
+       "acao": "falar"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "proibido",
+      "t": "@proibido",
+      "x": 1480,
+      "chao": 930,
+      "escala": 1.15,
+      "texto": "XIXI E COCÔ NA RUA"
+     }
+    ],
+    "baloes": [
+     {
+      "t": "@mau",
+      "de": "pref",
+      "texto": "MAU EXEMPLO!",
+      "ate": "@exemplo.+1.6"
+     }
+    ],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {},
+    "movs": [
+     {
+      "t": "@proibido",
+      "dur": 1.0,
+      "cx": 1100
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Resultado: revolta. Teve até campanha: Salvem o Caganer!",
+   "fala_voz": "[laughs] Resultado: revolta. Teve até campanha: Salvem o Caganér!",
+   "anim": {
+    "fundo": "praca",
+    "atores": [
+     {
+      "id": "m0",
+      "tipo": "pessoa",
+      "x": 480,
+      "chao": 930,
+      "olha": 1,
+      "cor": "#e63946",
+      "acessorio": "barretina",
+      "segura": "placa",
+      "placa_texto": "SALVEM!",
+      "entra_t": 0.15,
+      "acoes": [
+       {
+        "t": "@revolta.",
+        "acao": "protesto"
+       }
+      ]
+     },
+     {
+      "id": "m1",
+      "tipo": "pessoa",
+      "x": 720,
+      "chao": 930,
+      "olha": 1,
+      "cor": "#2a9d8f",
+      "acessorio": "gorro",
+      "segura": "placa",
+      "placa_texto": "CAGANER SIM!",
+      "entra_t": 0.27,
+      "acoes": [
+       {
+        "t": "@revolta.",
+        "acao": "protesto"
+       }
+      ]
+     },
+     {
+      "id": "m2",
+      "tipo": "pessoa",
+      "x": 1200,
+      "chao": 930,
+      "olha": -1,
+      "cor": "#e9c46a",
+      "acessorio": "laco",
+      "segura": "placa",
+      "placa_texto": "CAGANER SIM!",
+      "entra_t": 0.39,
+      "acoes": [
+       {
+        "t": "@revolta.",
+        "acao": "protesto"
+       }
+      ]
+     },
+     {
+      "id": "m3",
+      "tipo": "pessoa",
+      "x": 1440,
+      "chao": 930,
+      "olha": -1,
+      "cor": "#457b9d",
+      "acessorio": "cachecol",
+      "segura": "placa",
+      "placa_texto": "SALVEM!",
+      "entra_t": 0.51,
+      "acoes": [
+       {
+        "t": "@revolta.",
+        "acao": "protesto"
+       }
+      ]
+     },
+     {
+      "id": "lider",
+      "tipo": "pessoa",
+      "x": 960,
+      "chao": 930,
+      "olha": 1,
+      "cor": "#264653",
+      "acessorios": [
+       "bigode"
+      ],
+      "segura": "megafone",
+      "entra_t": "@campanha:",
+      "acoes": [
+       {
+        "t": "@campanha:",
+        "acao": "falar"
+       }
+      ]
+     }
+    ],
+    "objetos": [],
+    "baloes": [
+     {
+      "t": "@Salvem",
+      "de": "lider",
+      "texto": "SALVEM O CAGANER!",
+      "ate": "@Caganer!+1.8"
+     }
+    ],
+    "notas": [],
+    "camera": {
+     "zoom": 1.3,
+     "zoom_fim": 1.36,
+     "cx": 960,
+     "cy": 700
+    }
+   }
+  },
+  {
+   "fala": "No ano seguinte, ele voltou pro presépio oficial. E tem gente que entra escondida de madrugada na praça só pra mudar o Caganer de lugar.",
+   "fala_voz": "No ano seguinte, ele voltou pro presépio oficial. E tem gente que entra escondida de madrugada na praça só pra mudar o Caganér de lugar.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "praca",
+      "atores": [
+       {
+        "id": "cag",
+        "tipo": "caganer",
+        "x": 1180,
+        "chao": 930,
+        "escala": 0.75,
+        "olha": 1,
+        "entra_t": "@voltou"
+       },
+       {
+        "id": "m1",
+        "tipo": "pessoa",
+        "x": 520,
+        "chao": 930,
+        "olha": 1,
+        "cor": "#e63946",
+        "acessorio": "barretina",
+        "acoes": [
+         {
+          "t": "@oficial.",
+          "acao": "comemorar"
+         }
+        ]
+       },
+       {
+        "id": "m2",
+        "tipo": "pessoa",
+        "x": 1460,
+        "chao": 930,
+        "olha": -1,
+        "cor": "#e9c46a",
+        "acessorio": "laco",
+        "acoes": [
+         {
+          "t": "@oficial.+0.1",
+          "acao": "comemorar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "presepio_mini",
+        "t": -1,
+        "x": 960,
+        "chao": 930,
+        "escala": 1.0
+       },
+       {
+        "tipo": "puf",
+        "t": "@voltou",
+        "x": 1180,
+        "chao": 930,
+        "escala": 1.2
+       },
+       {
+        "tipo": "check",
+        "t": "@oficial.",
+        "x": 1180,
+        "chao": 640,
+        "escala": 1.6,
+        "ok": true
+       },
+       {
+        "tipo": "texto_grande",
+        "t": "@seguinte,",
+        "x": 960,
+        "chao": 470,
+        "texto": "2006",
+        "tam": 110,
+        "ate": "@madrugada"
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.36,
+       "cx": 980,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "praca",
+      "atores": [
+       {
+        "id": "cag",
+        "tipo": "caganer",
+        "x": 1180,
+        "chao": 930,
+        "escala": 0.75,
+        "olha": 1,
+        "sai_t": "@mudar+0.2"
+       },
+       {
+        "id": "cag2",
+        "tipo": "caganer",
+        "x": 1440,
+        "chao": 930,
+        "escala": 0.75,
+        "olha": 1,
+        "entra_t": "@lugar."
+       },
+       {
+        "id": "arteiro",
+        "tipo": "pessoa",
+        "x": 260,
+        "chao": 930,
+        "olha": 1,
+        "cor": "#343a40",
+        "acessorio": "capuz",
+        "segura": "lanterna",
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "furtivo",
+          "ate": "@mudar",
+          "x1": 980
+         },
+         {
+          "t": "@lugar.+0.3",
+          "acao": "piscar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "presepio_mini",
+        "t": -1,
+        "x": 960,
+        "chao": 930,
+        "escala": 1.0
+       },
+       {
+        "tipo": "puf",
+        "t": "@mudar+0.2",
+        "x": 1180,
+        "chao": 930,
+        "escala": 1.2
+       },
+       {
+        "tipo": "puf",
+        "t": "@lugar.",
+        "x": 1440,
+        "chao": 930,
+        "escala": 1.2
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.3,
+       "zoom_fim": 1.36,
+       "cx": 980,
+       "cy": 700
+      },
+      "noite": true,
+      "t": "@madrugada"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Se você quiser levar um pra casa, o lugar é a Fira de Santa Llúcia, em frente à catedral de Barcelona. É a feira de Natal mais antiga da cidade, que acontece pelo menos desde 1786.",
+   "fala_voz": "Se você quiser levar um pra casa, o lugar é a Fira de Santa Lhúcia, em frente à catedral de Barcelona. É a feira de Natal mais antiga da cidade, que acontece pelo menos desde mil setecentos e oitenta e seis.",
+   "secao": "feira",
+   "anim": {
+    "fundo": "feira",
+    "atores": [
+     {
+      "id": "compradora",
+      "tipo": "pessoa",
+      "x": 330,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "cabelo",
+      "cor": "#9b5de5",
+      "escala": 1.0,
+      "acoes": [
+       {
+        "t": "@levar",
+        "acao": "andar",
+        "ate": "@casa,+1.0",
+        "x1": 640
+       },
+       {
+        "t": "@catedral",
+        "acao": "apontar",
+        "ate": "@Barcelona.+0.5"
+       },
+       {
+        "t": "@1786.",
+        "acao": "comemorar",
+        "ate": "@1786.+1.6"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "barraca",
+      "t": 0.15,
+      "x": 360,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "barraca",
+      "t": 0.3,
+      "x": 1560,
+      "chao": 930,
+      "escala": 1.0,
+      "cores": [
+       "#2a9d8f",
+       "#ffffff"
+      ]
+     },
+     {
+      "tipo": "rotulo",
+      "t": "@catedral",
+      "x": 960,
+      "chao": 420,
+      "texto": "CATEDRAL",
+      "alvo": [
+       960,
+       520
+      ],
+      "escala": 1.3,
+      "ate": "@feira"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.25,
+     "zoom_fim": 1.32,
+     "cx": 960,
+     "cy": 660
+    }
+   },
+   "destaque": {
+    "texto": "DESDE 1786",
+    "cor": "#bc6c25",
+    "palavra": "1786."
+   }
+  },
+  {
+   "fala": "São centenas de barracas vendendo musgo, árvore, figurinha de presépio... e pilhas de Tiós e de Caganers. Tudo muito normal.",
+   "fala_voz": "[sarcastic] São centenas de barracas vendendo musgo, árvore, figurinha de presépio... e pilhas de Tiós e de Caganérs. Tudo muito normal.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "compradora": [
+      {
+       "t": "@e",
+       "acao": "andar",
+       "ate": "@pilhas+1.2",
+       "x1": 1180
+      },
+      {
+       "t": "@normal.",
+       "acao": "piscar",
+       "olha": 1
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "barraca",
+      "t": "@centenas",
+      "x": -40,
+      "chao": 930,
+      "escala": 0.9,
+      "cores": [
+       "#e9c46a",
+       "#ffffff"
+      ]
+     },
+     {
+      "tipo": "barraca",
+      "t": "@centenas+0.2",
+      "x": 1960,
+      "chao": 930,
+      "escala": 0.9,
+      "cores": [
+       "#e63946",
+       "#ffffff"
+      ]
+     },
+     {
+      "tipo": "musgo",
+      "t": "@musgo,",
+      "x": 280,
+      "chao": 800,
+      "escala": 1.4
+     },
+     {
+      "tipo": "arvore_mini",
+      "t": "@arvore,",
+      "x": 430,
+      "chao": 800,
+      "escala": 0.9
+     },
+     {
+      "tipo": "ovelha",
+      "t": "@figurinha",
+      "x": 330,
+      "chao": 735,
+      "escala": 0.45
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [
+     {
+      "id": "tp0",
+      "tipo": "tio",
+      "x": 1450,
+      "chao": 800,
+      "escala": 0.3,
+      "olha": -1,
+      "entra_t": "@Tios+0.00",
+      "acoes": []
+     },
+     {
+      "id": "tp1",
+      "tipo": "tio",
+      "x": 1560,
+      "chao": 800,
+      "escala": 0.3,
+      "olha": -1,
+      "entra_t": "@Tios+0.12",
+      "acoes": []
+     },
+     {
+      "id": "tp2",
+      "tipo": "tio",
+      "x": 1505,
+      "chao": 762,
+      "escala": 0.3,
+      "olha": -1,
+      "entra_t": "@Tios+0.24",
+      "acoes": []
+     },
+     {
+      "id": "cp0",
+      "tipo": "caganer",
+      "x": 1650,
+      "chao": 800,
+      "escala": 0.32,
+      "olha": 1,
+      "entra_t": "@Caganers.+0.00"
+     },
+     {
+      "id": "cp1",
+      "tipo": "caganer",
+      "x": 1710,
+      "chao": 800,
+      "escala": 0.32,
+      "olha": 1,
+      "entra_t": "@Caganers.+0.12"
+     }
+    ],
+    "estado": {},
+    "movs": [
+     {
+      "t": "@centenas",
+      "dur": 1.2,
+      "zoom": 1.05,
+      "cx": 960,
+      "cy": 620
+     },
+     {
+      "t": "@pilhas",
+      "dur": 1.2,
+      "zoom": 1.7,
+      "cx": 1460,
+      "cy": 720
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Então, recapitulando: na Catalunha, o Natal tem um tronco que você alimenta, cobre, espanca e que faz cocô de doce. E um presépio com um cara fazendo cocô no cantinho.",
+   "fala_voz": "Então, recapitulando: na Catalunha, o Natal tem um tronco que você alimenta, cobre, espanca e que faz cocô de doce. E um presépio com um cara fazendo cocô no cantinho.",
+   "secao": "final",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1060,
+      "chao": 930,
+      "escala": 1.05,
+      "olha": -1,
+      "cobertor_t": "@cobre,",
+      "acoes": []
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 620,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "pao",
+      "acoes": [
+       {
+        "t": "@alimenta,",
+        "acao": "alimentar",
+        "ate": "@cobre,"
+       },
+       {
+        "t": "@cobre,",
+        "acao": "espalhar",
+        "ate": "@espanca"
+       },
+       {
+        "t": "@espanca",
+        "acao": "bater",
+        "ate": "@doce.+0.6",
+        "alvo": "tio",
+        "segura": "bastao"
+       },
+       {
+        "t": "@doce.+0.6",
+        "acao": "comemorar",
+        "ate": "@presepio"
+       },
+       {
+        "t": "@presepio",
+        "acao": "apontar",
+        "olha": 1
+       }
+      ]
+     },
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 1760,
+      "chao": 930,
+      "escala": 0.42,
+      "olha": 1,
+      "entra_t": "@cara"
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "doce",
+      "t": "@doce.",
+      "x": 1330,
+      "chao": 930,
+      "escala": 1.4,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "presepio_mini",
+      "t": "@presepio",
+      "x": 1600,
+      "chao": 930,
+      "escala": 0.7
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 960,
+     "cy": 700,
+     "movs": [
+      {
+       "t": "@presepio",
+       "dur": 1.2,
+       "cx": 1580,
+       "cy": 760,
+       "zoom": 1.9
+      }
+     ]
+    }
+   }
+  },
+  {
+   "fala": "E o mais impressionante? Pra eles, isso é a coisa mais normal do mundo. Estranho mesmo é um velhinho invadindo a sua casa pela chaminé.",
+   "fala_voz": "E o mais impressionante? Pra eles, isso é a coisa mais normal do mundo. Estranho mesmo é um velhinho invadindo a sua casa pela chaminé.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1150,
+        "chao": 930,
+        "escala": 1.05,
+        "olha": -1,
+        "acoes": []
+       },
+       {
+        "id": "pai",
+        "tipo": "pessoa",
+        "x": 520,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "barretina",
+        "cor": "#e63946",
+        "escala": 1.05,
+        "acoes": [
+         {
+          "t": "@normal",
+          "acao": "ombros"
+         }
+        ]
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 760,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "acoes": [
+         {
+          "t": "@normal+0.15",
+          "acao": "ombros"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "check",
+        "t": "@normal",
+        "x": 640,
+        "chao": 520,
+        "escala": 1.8,
+        "ok": true
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.35,
+       "zoom_fim": 1.4,
+       "cx": 960,
+       "cy": 700
+      },
+      "t": 0
+     },
+     {
+      "fundo": "telhado",
+      "atores": [
+       {
+        "id": "noel",
+        "tipo": "pessoa",
+        "x": 1205,
+        "chao": 430,
+        "olha": 1,
+        "acessorio": "gorro",
+        "acessorios": [
+         "barba"
+        ],
+        "cor": "#d62828",
+        "escala": 0.85,
+        "corte_y": 282,
+        "acoes": [
+         {
+          "t": 0,
+          "acao": "susto",
+          "ate": "@chamine.+0.2"
+         },
+         {
+          "t": "@chamine.+0.2",
+          "acao": "acenar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "exclamacao",
+        "t": "@invadindo",
+        "x": 1340,
+        "chao": 160,
+        "escala": 1.0
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.55,
+       "zoom_fim": 1.62,
+       "cx": 1100,
+       "cy": 430
+      },
+      "t": "@Estranho"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "E aí: você teria coragem de levar um Tió pra casa? Comenta aqui. E se inscreve, porque a próxima tradição é ainda mais esquisita.",
+   "fala_voz": "E aí: você teria coragem de levar um Tió pra casa? Comenta aqui. E se inscreve, porque a próxima tradição é ainda mais esquisita.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1200,
+      "chao": 930,
+      "escala": 1.15,
+      "olha": -1,
+      "acoes": [
+       {
+        "t": "@coragem",
+        "acao": "piscar",
+        "ate": "@coragem+1.0"
+       }
+      ]
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 700,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "acoes": [
+       {
+        "t": 0,
+        "acao": "acenar",
+        "ate": "@Comenta"
+       },
+       {
+        "t": "@Comenta",
+        "acao": "apontar",
+        "ate": "@inscreve,"
+       },
+       {
+        "t": "@inscreve,",
+        "acao": "comemorar",
+        "ate": "@esquisita."
+       },
+       {
+        "t": "@esquisita.",
+        "acao": "acenar"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "botao",
+      "t": "@inscreve,",
+      "x": 1010,
+      "chao": 450,
+      "escala": 1.7
+     },
+     {
+      "tipo": "interrogacao",
+      "t": "@esquisita.",
+      "x": 1420,
+      "chao": 580,
+      "escala": 1.2
+     }
+    ],
+    "baloes": [
+     {
+      "t": "@Comenta",
+      "de": "menina",
+      "texto": "COMENTA AÍ!",
+      "ate": "@inscreve,"
+     }
+    ],
+    "notas": [],
+    "camera": {
+     "zoom": 1.35,
+     "zoom_fim": 1.42,
+     "cx": 960,
+     "cy": 700
+    }
+   }
+  }
+ ]
+}

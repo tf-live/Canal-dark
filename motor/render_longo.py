@@ -204,6 +204,96 @@ def gradiente_inferior(L):
 
 
 # ---------------------------------------------------------------- planejamento
+def montar_anim(spec, planos, t0, t1, quando):
+    """cena de bonecos palito do bloco. Tempos podem ser numeros (s desde o inicio da cena) ou "@palavra"
+    (a hora em que a palavra e falada). "continua": true = mesma cena do bloco anterior, sem corte:
+    as acoes, objetos e baloes deste bloco sao somados a ela."""
+    import copy
+
+    def conv(v, base_t):
+        if isinstance(v, str) and v.startswith("@"):
+            p = v[1:]
+            atraso = 0.0
+            if "+" in p:
+                p, d = p.split("+", 1)
+                atraso = float(d)
+            return round(quando(p) + atraso - base_t, 3)
+        return v
+
+    T_UNICO = ("cobertor_t", "vinho_t", "raiz_t", "vazio_t", "fogo_t", "entra_t", "sai_t")
+    T_FAIXA = ("levanta", "dormindo", "nervoso")
+
+    def conv_estado(ator, est, base_t, somar=False):
+        for k in T_UNICO:
+            if k in est:
+                ator[k] = conv(est[k], base_t)
+        for k in T_FAIXA:
+            if k in est:
+                faixas = [[conv(a, base_t), conv(b, base_t)] for a, b in est[k]]
+                ator[k] = (ator.get(k, []) if somar else []) + faixas
+        if "engorda" in est:
+            e = est["engorda"]
+            ator["engorda"] = [conv(e[0], base_t), conv(e[1], base_t), e[2], e[3]]
+
+    def conv_lista(itens, base_t):
+        out = []
+        for it in itens:
+            it = dict(it)
+            for k in ("t", "ate"):
+                if k in it:
+                    it[k] = conv(it[k], base_t)
+            out.append(it)
+        return out
+    if spec.get("fases"):
+        # varios "planos de camera" dentro do mesmo bloco: cada fase e uma cena propria com hora de inicio
+        fases = []
+        for fz in spec["fases"]:
+            ini = conv(fz.get("t", 0), t0) if not isinstance(fz.get("t", 0), (int, float)) else fz.get("t", 0)
+            sub = montar_anim(dict(fz, t=None), [], t0, t1, quando)
+            sub["_ini"] = t0 + (ini or 0.0)
+            fases.append(sub)
+        cena = fases[-1]
+        cena["_fases"] = fases
+        return cena
+    if spec.get("continua") and planos and planos[-1].get("anim"):
+        cena = planos[-1]["anim"]
+        b = cena["_t0"]
+        for mv in conv_lista(spec.get("movs", []), b):
+            cena.setdefault("camera", {}).setdefault("movs", []).append(mv)
+        for ator in cena["atores"]:
+            ator.setdefault("acoes", []).extend(conv_lista(spec.get("acoes", {}).get(ator["id"], []), b))
+            if ator["id"] in spec.get("estado", {}):
+                conv_estado(ator, spec["estado"][ator["id"]], b, somar=True)
+        for k in ("objetos", "baloes", "notas"):
+            cena.setdefault(k, []).extend(conv_lista(spec.get(k, []), b))
+        for oid, quando_sai in spec.get("fim_objetos", {}).items():
+            achou = False
+            for o in cena.get("objetos", []):
+                if o.get("id") == oid:
+                    o["ate"] = conv(quando_sai, b)
+                    achou = True
+            if not achou:
+                print(f"  aviso: objeto '{oid}' nao existe na cena")
+        for ator in spec.get("novos_atores", []):
+            a = copy.deepcopy(ator)
+            a["acoes"] = conv_lista(a.get("acoes", []), b)
+            conv_estado(a, dict(a), b)
+            cena["atores"].append(a)
+        cena["duracao"] = t1 - b + 0.5
+        return cena
+    cena = copy.deepcopy(spec)
+    cena["_t0"] = t0
+    for ator in cena.get("atores", []):
+        ator["acoes"] = conv_lista(ator.get("acoes", []), t0)
+        conv_estado(ator, dict(ator), t0)
+    for k in ("objetos", "baloes", "notas"):
+        cena[k] = conv_lista(cena.get(k, []), t0)
+    if cena.get("camera", {}).get("movs"):
+        cena["camera"]["movs"] = conv_lista(cena["camera"]["movs"], t0)
+    cena["duracao"] = t1 - t0 + 0.5
+    return cena
+
+
 def planejar(roteiro, tempos, mapa):
     pals = tempos["palavras"]
     cenas = roteiro["cenas"]
@@ -224,14 +314,20 @@ def planejar(roteiro, tempos, mapa):
         ps = por[i]
 
         def quando(palavra):
+            n = 1
+            if "#" in palavra:
+                palavra, nn = palavra.split("#", 1)
+                n = int(nn)
             alvo = base.norm(palavra)
             for p in ps:
                 if base.norm(p["w"]) == alvo:
-                    return p["ini"]
+                    n -= 1
+                    if n == 0:
+                        return p["ini"]
             print(f"  aviso: '{palavra}' nao achada no bloco {i + 1}")
             return t0 + 0.3
 
-        for fx in c["fotos"]:
+        for fx in c.get("fotos", []):
             t = t0 if not fx.get("p") else quando(fx["p"])
             arq = mapa.get(fx["f"], fx["f"])
             if linha_fotos and linha_fotos[-1][1] == arq:
@@ -267,8 +363,9 @@ def planejar(roteiro, tempos, mapa):
             d = c["destaque"]
             dest = dict(d, t=quando(d["palavra"]) if d.get("palavra") else t0)
         card = dict(c["card"], t=quando(c["card"]["palavra"])) if c.get("card") else None
+        anim = montar_anim(c.get("anim"), planos, t0, t1, quando) if c.get("anim") else None
         planos.append({"i": i, "c": c, "t0": t0, "t1": t1, "legendas": legendas, "extras": extras,
-                       "dest": dest, "card": card, "ano": c.get("ano"), "secao": c.get("secao")})
+                       "dest": dest, "card": card, "ano": c.get("ano"), "secao": c.get("secao"), "anim": anim})
     linha_fotos.sort(key=lambda x: x[0])
     if roteiro.get("fim_card"):
         planos[-1]["fim_card"] = dict(roteiro["fim_card"], t=por[-1][-1]["fim"] + 0.4)
@@ -284,7 +381,9 @@ class Motor:
         self.creditos = creditos
         self.cache_foto, self.cache_cred, self.cache_leg = {}, {}, {}
         self.cache_ano, self.cache_dest, self.cache_card, self.cache_emo = {}, {}, {}, {}
-        self.grad = gradiente_inferior(L)
+        self.anim = any(p.get("anim") for p in planos)
+        self.cache_cena = {}
+        self.grad = None if self.anim else gradiente_inferior(L)
         self.cor_secao = "#ff4d4d"
 
     def foto(self, k):
@@ -300,6 +399,8 @@ class Motor:
         return t0, t1
 
     def credito(self, k):
+        if k is None:
+            return None
         arq = self.linha[k][1]
         if arq not in self.cache_cred:
             c = self.creditos.get(arq)
@@ -313,7 +414,50 @@ class Motor:
                 self.cache_cred[arq] = None
         return self.cache_cred[arq]
 
+    def cena(self, p):
+        import palito
+        chave = id(p["anim"])
+        if chave not in self.cache_cena:
+            if len(self.cache_cena) > 3:
+                self.cache_cena.pop(next(iter(self.cache_cena)))
+            self.cache_cena[chave] = palito.Cena(p["anim"], self.L.W, self.L.H, self.L.vertical)
+        return self.cache_cena[chave]
+
+    def cena_da_fase(self, anim, t):
+        fases = anim.get("_fases")
+        if not fases:
+            return anim, None
+        atual = fases[0]
+        for fz in fases:
+            if fz["_ini"] <= t:
+                atual = fz
+        i = fases.index(atual)
+        return atual, (fases[i - 1] if i > 0 and t - atual["_ini"] < 0.3 else None)
+
+    def render_anim(self, anim, t, q):
+        fz, anterior = self.cena_da_fase(anim, t)
+        img = self.cena({"anim": fz}).quadro(t - fz["_t0"], q)
+        if anterior is not None:
+            a = (t - fz["_ini"]) / 0.3
+            img = cv2.addWeighted(self.cena({"anim": anterior}).quadro(t - anterior["_t0"], q), 1 - a, img, a, 0)
+        return img
+
+    def fundo_anim(self, t):
+        p = next((x for x in self.planos if x["t0"] <= t < x["t1"]), self.planos[-1])
+        q = int(round(t * FPS))
+        img = self.render_anim(p["anim"], t, q)
+        k = self.planos.index(p)
+        if k > 0 and t - p["t0"] < self.TRANS and self.planos[k - 1].get("anim") is not None \
+                and self.planos[k - 1]["anim"] is not p["anim"]:
+            pa = self.planos[k - 1]
+            ant = self.render_anim(pa["anim"], t, q)
+            a = (t - p["t0"]) / self.TRANS
+            img = cv2.addWeighted(ant, 1 - a, img, a, 0)
+        return img, None
+
     def fundo(self, t):
+        if self.anim:
+            return self.fundo_anim(t)
         L = self.L
         k = 0
         for j, (tj, _) in enumerate(self.linha):
@@ -361,15 +505,22 @@ class Motor:
             base.colar(img, base.transformar(spr, esc, -2), x, L.ano_xy[1] + spr.shape[0] / 2)
         # destaque
         d = p["dest"]
+        # na animacao o destaque entra, fica ~2,8 s e sai (nao briga com os baloes da cena)
+        dur_dest = d.get("dur", 2.8) if (d and self.anim) else None
+        if d and dur_dest is not None and t > d["t"] + dur_dest + 0.2:
+            d = None
         if d and t >= d["t"]:
             kk = (d["texto"], d["cor"])
             if kk not in self.cache_dest:
                 self.cache_dest[kk] = render_destaque(d["texto"], d["cor"], L.dest_larg, L.dest_tam)
             dt = t - d["t"]
             esc = base.pop(dt, 0.3) * (1 + 0.012 * math.sin(2 * math.pi * dt / 1.7))
-            ang = -2.5 - 10 * (1 - base.ease_out_cubic(dt / 0.3))
-            y_dest = L.dest_y + ((120 if L.vertical else 95) if p["ano"] else 0)  # nao encosta no ano do canto
-            base.colar(img, base.transformar(self.cache_dest[kk], esc, ang), L.W / 2, y_dest)
+            if dur_dest is not None and dt > dur_dest:
+                esc *= max(0.0, 1 - (dt - dur_dest) / 0.2)
+            if esc > 0.02:
+                ang = -2.5 - 10 * (1 - base.ease_out_cubic(dt / 0.3))
+                y_dest = L.dest_y + ((120 if L.vertical else 95) if p["ano"] else 0)  # nao encosta no ano do canto
+                base.colar(img, base.transformar(self.cache_dest[kk], esc, ang), L.W / 2, y_dest)
         # card
         cd = p["card"]
         if cd and t >= cd["t"]:
@@ -436,6 +587,25 @@ def trilha(planos, linha_fotos, duracao):
             ev.append((p["card"]["t"], SFX.notificacao(), 0.6))
         for j, e in enumerate(p["extras"]):
             ev.append((e["t"], SFX.pop(1.0 + 0.1 * (j % 3)), 0.5))
+    vistas = set()
+    for p in planos:
+        cena = p.get("anim")
+        if cena is None or id(cena) in vistas:
+            continue
+        vistas.add(id(cena))
+        import palito
+        fases = cena.get("_fases") or [cena]
+        for k, fz in enumerate(fases):
+          ini = fz["_ini"] if len(fases) > 1 else fz["_t0"]
+          fim = fases[k + 1]["_ini"] if k + 1 < len(fases) else 1e9
+          for t, tipo in palito.Cena(fz, 64, 36).eventos_som():
+            tt = fz["_t0"] + t
+            if tt < ini - 0.05 or tt >= fim:
+                continue
+            if tipo == "toc":
+                ev.append((tt, SFX.toc(seed=int(tt * 100) % 89), 0.75))
+            else:
+                ev.append((tt, SFX.pop(1.15), 0.45))
     return SFX.mixar(ev, duracao)
 
 
@@ -505,6 +675,8 @@ def main():
     ap.add_argument("--ate", type=float, default=None)
     ap.add_argument("--musica", type=float, default=0.10)
     ap.add_argument("--remux", action="store_true", help="refaz so o audio de um video ja renderizado")
+    ap.add_argument("--blocos", default=None, help="so renderiza estes blocos (ex.: 0,3,5) e sai; para rodar em paralelo")
+    ap.add_argument("--reusar", action="store_true", help="aproveita os arquivos de bloco que ja existem")
     a = ap.parse_args()
     L = Layout(a.vertical)
     roteiro = json.load(open(a.roteiro, encoding="utf-8"))
@@ -539,6 +711,7 @@ def main():
 
     de = a.de if a.de is not None else 0.0
     ate = a.ate if a.ate is not None else fim
+    so = {int(x) for x in a.blocos.split(",")} if a.blocos else None
     arquivos = []
     for p in planos:
         t0, t1 = max(p["t0"], de), min(p["t1"], ate)
@@ -548,6 +721,11 @@ def main():
         if f1 <= f0:
             continue
         arq = os.path.join(pasta, f"{nome}_b{p['i'] + 1:02d}.mp4")
+        if so is not None and p["i"] not in so:
+            continue
+        if a.reusar and os.path.exists(arq):
+            arquivos.append((arq, f1 - f0))
+            continue
         tmp = arq[:-4] + ".tmp.mp4"
         proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24",
                                  "-s", f"{L.W}x{L.H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
@@ -559,6 +737,9 @@ def main():
             sys.exit(f"falha no bloco {p['i'] + 1}")
         os.replace(tmp, arq)
         arquivos.append((arq, f1 - f0))
+        print(f"  bloco {p['i'] + 1} pronto ({(f1 - f0) / FPS:.1f}s)", flush=True)
+    if so is not None:
+        return
     lista = os.path.join(pasta, f"{nome}_lista.txt")
     with open(lista, "w") as fl:
         for arq, _ in arquivos:

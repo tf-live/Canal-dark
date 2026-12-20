@@ -148,3 +148,15 @@ def caixinha_de_musica(duracao, bpm=92):
     trilha[:fade] *= np.linspace(0, 1, fade)
     trilha[-2 * fade:] *= np.linspace(1, 0, 2 * fade)
     return trilha.astype(np.float32)
+
+
+def toc(seed=0):
+    """batida seca de madeira (bastao no tronco)"""
+    rng = np.random.default_rng(seed)
+    n = int(0.16 * SR)
+    t = np.arange(n) / SR
+    corpo = (np.sin(2 * np.pi * 520 * t) * 0.7 + np.sin(2 * np.pi * 1180 * t) * 0.35) * np.exp(-t * 38)
+    ruido = rng.standard_normal(n) * np.exp(-t * 120) * 0.5
+    ruido = np.convolve(ruido, np.ones(6) / 6, mode="same")
+    x = corpo + ruido
+    return (x / np.max(np.abs(x)) * 0.9).astype(np.float32)

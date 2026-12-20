@@ -1,0 +1,53 @@
+{
+ "nome": "VÍDEO 2: CAGA TIÓ (O TRONCO QUE FAZ COCÔ DE PRESENTE)",
+ "ordem": [
+  "Vídeo longo hoje: o Natal é dia 25, então quanto antes, melhor.",
+  "Short 1 no mesmo dia e Short 2 amanhã.",
+  "Nos dois Shorts, em \"Vídeo relacionado\", escolha o vídeo longo (vira um link direto pra ele)."
+ ],
+ "todos": [
+  "\"Conteúdo alterado ou sintético\": marque SIM (a voz é de IA; é mais seguro declarar).",
+  "Público: \"Não é conteúdo para crianças\".",
+  "Idioma do vídeo: Português (Brasil)."
+ ],
+ "videos": [
+  {
+   "rotulo": "VÍDEO LONGO",
+   "arquivo": "1 - Longo - Caga Tio.mp4",
+   "titulos": [
+    "O tronco que faz cocô de presente no Natal (é sério)",
+    "O Natal mais escatológico do mundo: Caga Tió e o Caganer",
+    "Eles espancam um tronco até ele fazer cocô, e é tradição de Natal"
+   ],
+   "thumbnail": "Thumbnail - Caga Tio - A.jpg (recomendada) ou Thumbnail - Caga Tio - B.jpg",
+   "tags": [
+    "curiosidades",
+    "caga tió",
+    "tió de nadal",
+    "caganer",
+    "catalunha",
+    "natal",
+    "curiosidades de natal",
+    "tradições de natal",
+    "barcelona"
+   ],
+   "descricao": "/home/claude/work/caga/textos/descricao_longo.txt"
+  },
+  {
+   "rotulo": "SHORT 1",
+   "arquivo": "2 - Short - O tronco que faz coco.mp4",
+   "titulos": [
+    "As crianças batem nesse tronco até ele fazer cocô de presente 🎁 #shorts"
+   ],
+   "descricao": "/home/claude/work/caga/textos/descricao_s1.txt"
+  },
+  {
+   "rotulo": "SHORT 2",
+   "arquivo": "3 - Short - O cara do presepio.mp4",
+   "titulos": [
+    "Tem um cara fazendo cocô nesse presépio (e é tradição) #shorts"
+   ],
+   "descricao": "/home/claude/work/caga/textos/descricao_s2.txt"
+  }
+ ]
+}

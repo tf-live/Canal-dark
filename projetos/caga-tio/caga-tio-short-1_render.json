@@ -1,0 +1,449 @@
+{
+ "titulo": "Short: o tronco que faz cocô de presente",
+ "estilo": "palito",
+ "cenas": [
+  {
+   "fala": "Na Catalunha, na Espanha, as crianças passam dezembro inteiro dando comida pra um tronco.",
+   "fala_voz": "Na Catalunha, na Espanha, as crianças passam dezembro inteiro dando comida pra um tronco.",
+   "secao": "inicio",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "papel",
+      "atores": [],
+      "objetos": [
+       {
+        "tipo": "mapa",
+        "t": 0,
+        "x": 900,
+        "chao": 620,
+        "escala": 0.72,
+        "destaca_em": 0.3
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.75,
+       "zoom_fim": 1.82,
+       "cx": 940,
+       "cy": 640,
+       "movs": [
+        {
+         "t": "@Espanha,",
+         "dur": 1.0,
+         "cx": 1050,
+         "cy": 560,
+         "zoom": 2.1
+        }
+       ],
+       "zoom_vertical": 1.55
+      },
+      "t": 0
+     },
+     {
+      "fundo": "sala",
+      "atores": [
+       {
+        "id": "tio",
+        "tipo": "tio",
+        "x": 1130,
+        "chao": 930,
+        "escala": 1.05,
+        "olha": -1,
+        "sem_cobertor": true,
+        "acoes": []
+       },
+       {
+        "id": "menina",
+        "tipo": "pessoa",
+        "x": 730,
+        "chao": 930,
+        "olha": 1,
+        "acessorio": "laco",
+        "cor": "#e63946",
+        "escala": 0.92,
+        "segura": "pao",
+        "acoes": [
+         {
+          "t": "@dezembro",
+          "acao": "alimentar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "calendario",
+        "t": "@dezembro",
+        "x": 1130,
+        "chao": 640,
+        "escala": 0.8,
+        "linha1": "DEZ",
+        "linha2": "MÊS TODO",
+        "ate": "@tronco.+0.6"
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.8,
+       "zoom_fim": 1.872,
+       "cx": 990,
+       "cy": 744,
+       "zoom_vertical": 1.55
+      },
+      "t": "@criancas"
+     }
+    ]
+   },
+   "destaque": {
+    "texto": "CATALUNHA",
+    "cor": "#e63946",
+    "palavra": "Catalunha,"
+   }
+  },
+  {
+   "fala": "Casca de laranja, pão duro, um copinho de água. E toda noite, um cobertorzinho, pra ele não passar frio.",
+   "fala_voz": "Casca de laranja, pão duro, um copinho de água. E toda noite, um cobertorzinho, pra ele não passar frio.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@toda",
+       "acao": "espalhar",
+       "ate": "@frio."
+      },
+      {
+       "t": "@frio.",
+       "acao": "piscar",
+       "ate": "@frio.+1.0"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "laranja",
+      "t": "@laranja,",
+      "x": 830,
+      "chao": 930,
+      "escala": 1.3
+     },
+     {
+      "tipo": "pao",
+      "t": "@pao",
+      "x": 890,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "copo",
+      "t": "@copinho",
+      "x": 950,
+      "chao": 930,
+      "escala": 1.0
+     },
+     {
+      "tipo": "zzz",
+      "t": "@frio.",
+      "x": 980,
+      "chao": 770,
+      "escala": 1.3
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "cobertor_t": "@cobertorzinho,",
+      "dormindo": [
+       [
+        "@frio.",
+        "@frio.+2.0"
+       ]
+      ]
+     }
+    },
+    "movs": []
+   }
+  },
+  {
+   "fala": "Aí, na véspera de Natal, elas pegam um bastão e descem a lenha nele, cantando: Caga tió!",
+   "fala_voz": "[excited] Aí, na véspera de Natal, elas pegam um bastão e descem a lenha nele, cantando: Caga tió!",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1150,
+      "chao": 930,
+      "escala": 1.05,
+      "olha": -1,
+      "nervoso": [
+       [
+        "@lenha",
+        99
+       ]
+      ],
+      "acoes": []
+     },
+     {
+      "id": "menino",
+      "tipo": "pessoa",
+      "x": 720,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "gorro",
+      "cor": "#2a9d8f",
+      "escala": 0.84,
+      "segura": "bastao",
+      "acoes": [
+       {
+        "t": "@pegam",
+        "acao": "levantar",
+        "ate": "@cantando:"
+       },
+       {
+        "t": "@cantando:",
+        "acao": "cantar"
+       }
+      ]
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 830,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "segura": "bastao",
+      "acoes": [
+       {
+        "t": "@pegam+0.2",
+        "acao": "levantar",
+        "ate": "@lenha"
+       },
+       {
+        "t": "@lenha",
+        "acao": "bater",
+        "alvo": "tio"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "calendario",
+      "t": "@vespera",
+      "x": 1150,
+      "chao": 640,
+      "escala": 0.8,
+      "linha1": "24",
+      "linha2": "DEZ",
+      "ate": "@lenha"
+     }
+    ],
+    "baloes": [
+     {
+      "t": "@Caga",
+      "de": "menina",
+      "texto": "CAGA TIÓ!",
+      "ate": "@tio!+1.2"
+     }
+    ],
+    "notas": [
+     {
+      "t": "@cantando:",
+      "ate": "@tio!+1.5",
+      "de": "menino"
+     }
+    ],
+    "camera": {
+     "zoom": 1.8,
+     "zoom_fim": 1.872,
+     "cx": 980,
+     "cy": 744,
+     "zoom_vertical": 1.55
+    }
+   }
+  },
+  {
+   "fala": "Quando levantam o cobertor... tem doce, torrone, presente. O tronco fez cocô de presente.",
+   "fala_voz": "Quando levantam o cobertor... tem doce, torrone, presente. O tronco fez cocô de presente.",
+   "anim": {
+    "continua": true,
+    "acoes": {
+     "menina": [
+      {
+       "t": "@levantam",
+       "acao": "parado"
+      },
+      {
+       "t": "@doce,",
+       "acao": "comemorar"
+      }
+     ],
+     "menino": [
+      {
+       "t": "@levantam",
+       "acao": "pular",
+       "ate": "@presente.#2"
+      },
+      {
+       "t": "@presente.#2",
+       "acao": "comemorar"
+      }
+     ]
+    },
+    "objetos": [
+     {
+      "tipo": "doce",
+      "t": "@doce,",
+      "x": 1250,
+      "chao": 930,
+      "escala": 1.1,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "torrone",
+      "t": "@torrone,",
+      "x": 1330,
+      "chao": 930,
+      "escala": 0.9,
+      "sai_de": "tio"
+     },
+     {
+      "tipo": "presente",
+      "t": "@presente.",
+      "x": 1290,
+      "chao": 930,
+      "escala": 0.85,
+      "cor": "#e63946",
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "novos_atores": [],
+    "estado": {
+     "tio": {
+      "levanta": [
+       [
+        "@levantam",
+        "@presente.#2+0.6"
+       ]
+      ],
+      "nervoso": []
+     }
+    },
+    "movs": [
+     {
+      "t": "@levantam",
+      "dur": 0.9,
+      "cx": 1110
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Até que sai um arenque fedido: é o sinal de que acabou. O nome dele? Caga Tió. E sim, é literal. Vídeo completo no canal.",
+   "fala_voz": "Até que sai um arenque fedido: é o sinal de que acabou. O nome dele? Caga Tió. E sim, é literal. Vídeo completo no canal.",
+   "anim": {
+    "fundo": "sala",
+    "atores": [
+     {
+      "id": "tio",
+      "tipo": "tio",
+      "x": 1130,
+      "chao": 930,
+      "escala": 1.05,
+      "olha": -1,
+      "levanta": [
+       [
+        "@sai",
+        "@arenque+0.9"
+       ]
+      ],
+      "vazio_t": "@acabou.",
+      "acoes": [
+       {
+        "t": "@literal.",
+        "acao": "piscar",
+        "ate": "@literal.+1.0"
+       }
+      ]
+     },
+     {
+      "id": "menina",
+      "tipo": "pessoa",
+      "x": 770,
+      "chao": 930,
+      "olha": 1,
+      "acessorio": "laco",
+      "cor": "#e63946",
+      "escala": 0.92,
+      "acoes": [
+       {
+        "t": "@fedido:",
+        "acao": "nariz",
+        "ate": "@nome"
+       },
+       {
+        "t": "@nome",
+        "acao": "ombros",
+        "ate": "@literal."
+       },
+       {
+        "t": "@literal.+0.3",
+        "acao": "nariz"
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "arenque",
+      "t": "@arenque",
+      "x": 1270,
+      "chao": 930,
+      "escala": 1.2,
+      "sai_de": "tio",
+      "ate": "@nome"
+     },
+     {
+      "tipo": "coco",
+      "t": "@literal.",
+      "x": 1270,
+      "chao": 930,
+      "escala": 1.3,
+      "sai_de": "tio"
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.8,
+     "zoom_fim": 1.872,
+     "cx": 1010,
+     "cy": 744,
+     "zoom_vertical": 1.55
+    }
+   },
+   "destaque": {
+    "texto": "CAGA TIÓ",
+    "cor": "#e63946",
+    "palavra": "Caga"
+   }
+  }
+ ],
+ "fim_card": {
+  "texto": "VÍDEO COMPLETO NO CANAL",
+  "cor": "#ff3b3b",
+  "duracao": 2.2
+ }
+}

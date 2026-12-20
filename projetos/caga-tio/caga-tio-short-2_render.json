@@ -1,0 +1,521 @@
+{
+ "titulo": "Short: o cara fazendo cocô no presépio",
+ "estilo": "palito",
+ "cenas": [
+  {
+   "fala": "Repara nesse presépio. Pastor, ovelha, os Reis Magos chegando... e ali no cantinho, um sujeito agachado, de calça arriada, fazendo cocô.",
+   "fala_voz": "Repara nesse presépio. Pastor, ovelha, os Reis Magos chegando... e ali no cantinho, um sujeito agachado, de calça arriada, fazendo cocô.",
+   "secao": "inicio",
+   "anim": {
+    "fundo": "cidade_presepio",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 600,
+      "chao": 925,
+      "escala": 0.6,
+      "olha": 1
+     },
+     {
+      "id": "pastor",
+      "tipo": "pessoa",
+      "x": 1010,
+      "chao": 800,
+      "olha": 1,
+      "acessorios": [
+       "tunica"
+      ],
+      "cor": "#8d6e63",
+      "cor2": "#bc8a5f",
+      "segura": "cajado",
+      "escala": 0.62,
+      "entra_t": "@Pastor,",
+      "acoes": []
+     },
+     {
+      "id": "rei1",
+      "tipo": "pessoa",
+      "x": 1560,
+      "chao": 800,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#6a4c93",
+      "cor2": "#9d7fc7",
+      "escala": 0.55,
+      "entra_t": "@Reis",
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "andar",
+        "ate": "@chegando...+0.8",
+        "x1": 1300
+       }
+      ]
+     },
+     {
+      "id": "rei2",
+      "tipo": "pessoa",
+      "x": 1660,
+      "chao": 800,
+      "olha": -1,
+      "acessorios": [
+       "coroa",
+       "tunica"
+      ],
+      "cor": "#2a9d8f",
+      "cor2": "#74c69d",
+      "escala": 0.55,
+      "entra_t": "@Reis+0.15",
+      "acoes": [
+       {
+        "t": "@Reis",
+        "acao": "andar",
+        "ate": "@chegando...+0.9",
+        "x1": 1400
+       }
+      ]
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "ovelha",
+      "t": "@ovelha,",
+      "x": 1100,
+      "chao": 800,
+      "escala": 0.6,
+      "olha": -1
+     },
+     {
+      "tipo": "brilho",
+      "t": 0.3,
+      "x": 1200,
+      "chao": 760,
+      "escala": 1.2
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.6,
+     "zoom_fim": 1.664,
+     "cx": 1180,
+     "cy": 700,
+     "movs": [
+      {
+       "t": "@Reis",
+       "dur": 0.9,
+       "cx": 1260
+      },
+      {
+       "t": "@cantinho,",
+       "dur": 1.4,
+       "cx": 620,
+       "cy": 800,
+       "zoom": 2.4
+      }
+     ],
+     "zoom_vertical": 1.55
+    }
+   }
+  },
+  {
+   "fala": "Ele se chama Caganer, e na Catalunha ele é uma das figuras mais populares do presépio, desde o fim do século dezessete.",
+   "fala_voz": "Ele se chama Caganér, e na Catalunha ele é uma das figuras mais populares do presépio, desde o fim do século dezessete.",
+   "anim": {
+    "fundo": "palco",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.25,
+      "olha": 1
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "holofote",
+      "t": -1,
+      "x": 960,
+      "chao": 930
+     },
+     {
+      "tipo": "texto_grande",
+      "t": "@seculo",
+      "x": 960,
+      "chao": 520,
+      "texto": "SÉC. XVII",
+      "tam": 100
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.8,
+     "zoom_fim": 1.872,
+     "cx": 960,
+     "cy": 744,
+     "zoom_vertical": 1.55
+    }
+   },
+   "destaque": {
+    "texto": "CAGANER",
+    "cor": "#bc6c25",
+    "palavra": "Caganer,"
+   }
+  },
+  {
+   "fala": "Dizem que ele aduba a terra, que dá sorte, e que presépio sem Caganer dá azar.",
+   "fala_voz": "Dizem que ele aduba a terra, que dá sorte, e que presépio sem Caganér dá azar.",
+   "anim": {
+    "fundo": "campo",
+    "atores": [
+     {
+      "id": "cag",
+      "tipo": "caganer",
+      "x": 960,
+      "chao": 930,
+      "escala": 1.1,
+      "olha": 1
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "broto",
+      "t": "@aduba",
+      "x": 790,
+      "chao": 940,
+      "escala": 1.4,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba",
+      "x": 860,
+      "chao": 940,
+      "escala": 1.4,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba",
+      "x": 1100,
+      "chao": 940,
+      "escala": 1.4,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "broto",
+      "t": "@aduba",
+      "x": 1170,
+      "chao": 940,
+      "escala": 1.4,
+      "cresce": 0.8
+     },
+     {
+      "tipo": "trevo",
+      "t": "@sorte,",
+      "x": 800,
+      "chao": 600,
+      "escala": 1.7
+     },
+     {
+      "tipo": "check",
+      "t": "@sorte,+0.15",
+      "x": 1120,
+      "chao": 580,
+      "escala": 1.3,
+      "ok": true
+     },
+     {
+      "tipo": "nuvem",
+      "t": "@sem",
+      "x": 960,
+      "chao": 470,
+      "escala": 1.6
+     },
+     {
+      "tipo": "gato",
+      "t": "@azar.",
+      "x": 1210,
+      "chao": 930,
+      "escala": 1.0
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.8,
+     "zoom_fim": 1.872,
+     "cx": 980,
+     "cy": 744,
+     "zoom_vertical": 1.55
+    }
+   }
+  },
+  {
+   "fala": "Em 2005, a prefeitura de Barcelona montou o presépio oficial sem ele. Teve revolta, campanha Salvem o Caganer... e no ano seguinte, ele voltou.",
+   "fala_voz": "Em dois mil e cinco, a prefeitura de Barcelona montou o presépio oficial sem ele. Teve revolta, campanha Salvem o Caganér... e no ano seguinte, ele voltou.",
+   "anim": {
+    "fases": [
+     {
+      "fundo": "praca",
+      "atores": [
+       {
+        "id": "pref",
+        "tipo": "pessoa",
+        "x": 700,
+        "chao": 930,
+        "olha": 1,
+        "acessorios": [
+         "gravata",
+         "bigode"
+        ],
+        "cor": "#343a40",
+        "escala": 1.08,
+        "acoes": [
+         {
+          "t": "@sem",
+          "acao": "apontar"
+         }
+        ]
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "presepio_mini",
+        "t": "@montou",
+        "x": 1010,
+        "chao": 930,
+        "escala": 0.9
+       },
+       {
+        "tipo": "vaga",
+        "t": "@sem",
+        "x": 1210,
+        "chao": 930,
+        "escala": 0.8
+       },
+       {
+        "tipo": "texto_grande",
+        "t": "@2005,",
+        "x": 990,
+        "chao": 560,
+        "texto": "2005",
+        "tam": 110,
+        "ate": "@sem"
+       }
+      ],
+      "baloes": [],
+      "notas": [],
+      "camera": {
+       "zoom": 1.8,
+       "zoom_fim": 1.872,
+       "cx": 970,
+       "cy": 744,
+       "zoom_vertical": 1.55
+      },
+      "t": 0
+     },
+     {
+      "fundo": "praca",
+      "atores": [
+       {
+        "id": "m0",
+        "tipo": "pessoa",
+        "x": 720,
+        "chao": 930,
+        "olha": 1,
+        "cor": "#e63946",
+        "acessorio": "barretina",
+        "segura": "placa",
+        "placa_texto": "SALVEM!",
+        "entra_t": "@revolta,+0.00",
+        "acoes": [
+         {
+          "t": "@revolta,",
+          "acao": "protesto"
+         },
+         {
+          "t": "@voltou.",
+          "acao": "comemorar"
+         }
+        ]
+       },
+       {
+        "id": "m1",
+        "tipo": "pessoa",
+        "x": 1220,
+        "chao": 930,
+        "olha": -1,
+        "cor": "#2a9d8f",
+        "acessorio": "gorro",
+        "segura": "placa",
+        "placa_texto": "SALVEM!",
+        "entra_t": "@revolta,+0.12",
+        "acoes": [
+         {
+          "t": "@revolta,",
+          "acao": "protesto"
+         },
+         {
+          "t": "@voltou.",
+          "acao": "comemorar"
+         }
+        ]
+       },
+       {
+        "id": "cag",
+        "tipo": "caganer",
+        "x": 970,
+        "chao": 930,
+        "escala": 0.75,
+        "olha": 1,
+        "entra_t": "@voltou."
+       }
+      ],
+      "objetos": [
+       {
+        "tipo": "presepio_mini",
+        "t": -1,
+        "x": 970,
+        "chao": 930,
+        "escala": 0.9
+       },
+       {
+        "tipo": "texto_grande",
+        "t": "@seguinte,",
+        "x": 970,
+        "chao": 585,
+        "texto": "2006",
+        "tam": 100
+       }
+      ],
+      "baloes": [
+       {
+        "t": "@Salvem",
+        "de": "m0",
+        "texto": "SALVEM O CAGANER!",
+        "ate": "@seguinte,",
+        "escala": 0.82
+       }
+      ],
+      "notas": [],
+      "camera": {
+       "zoom": 1.8,
+       "zoom_fim": 1.872,
+       "cx": 970,
+       "cy": 744,
+       "zoom_vertical": 1.55
+      },
+      "t": "@revolta,"
+     }
+    ]
+   }
+  },
+  {
+   "fala": "Hoje tem Caganer de jogador, de político e até de Papai Noel. Agora me diz: você colocaria um no seu presépio?",
+   "fala_voz": "Hoje tem Caganér de jogador, de político e até de Papai Noel. Agora me diz: você colocaria um no seu presépio?",
+   "anim": {
+    "fundo": "palco",
+    "atores": [
+     {
+      "id": "c1",
+      "tipo": "caganer",
+      "x": 760,
+      "chao": 930,
+      "escala": 0.8,
+      "olha": 1,
+      "entra_t": "@jogador,",
+      "acessorio": "",
+      "acessorios": [
+       "camisa"
+      ],
+      "cor": "#1d3557",
+      "cor2": "#e63946"
+     },
+     {
+      "id": "c2",
+      "tipo": "caganer",
+      "x": 960,
+      "chao": 930,
+      "escala": 0.8,
+      "olha": 1,
+      "entra_t": "@politico",
+      "acessorio": "cabelo",
+      "acessorios": [
+       "gravata"
+      ],
+      "cor": "#343a40"
+     },
+     {
+      "id": "c3",
+      "tipo": "caganer",
+      "x": 1160,
+      "chao": 930,
+      "escala": 0.8,
+      "olha": 1,
+      "entra_t": "@Noel.",
+      "acessorio": "gorro",
+      "acessorios": [
+       "barba"
+      ],
+      "cor": "#d62828"
+     }
+    ],
+    "objetos": [
+     {
+      "tipo": "holofote",
+      "t": 0.2,
+      "x": 760,
+      "chao": 930,
+      "escala": 0.5
+     },
+     {
+      "tipo": "holofote",
+      "t": 0.4,
+      "x": 960,
+      "chao": 930,
+      "escala": 0.5
+     },
+     {
+      "tipo": "holofote",
+      "t": 0.6,
+      "x": 1160,
+      "chao": 930,
+      "escala": 0.5
+     },
+     {
+      "tipo": "interrogacao",
+      "t": 0.25,
+      "x": 960,
+      "chao": 640,
+      "escala": 1.3,
+      "ate": "@jogador,"
+     },
+     {
+      "tipo": "interrogacao",
+      "t": "@presepio?",
+      "x": 960,
+      "chao": 560,
+      "escala": 1.4
+     }
+    ],
+    "baloes": [],
+    "notas": [],
+    "camera": {
+     "zoom": 1.8,
+     "zoom_fim": 1.872,
+     "cx": 960,
+     "cy": 744,
+     "zoom_vertical": 1.55
+    }
+   }
+  }
+ ]
+}
