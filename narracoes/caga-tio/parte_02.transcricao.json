@@ -1,0 +1,2927 @@
+{
+ "texto": "E repete, bate, canta, levanta o cobertor. Bate, canta, levanta o cobertor. Até que no fim saem um arenque salgado e fedido. É o sinal de que acabou. O tio está vazio. E se a criança aprontou o ano inteiro? Aí dizem que o tio faz cocô de carvão. Ah, e o presentão mesmo vem depois, no dia 6 de janeiro, com os reis magos. O tio é só o aperitivo. Mas, afinal, de onde alguém tirou a ideia de bater num tronco até ele fazer cocô? A explicação mais aceita vem de muito antes do Natal, dos rituais pagãos do solstício de inverno, a época das noites mais longas do ano. Naquela época, um tronco grande ia para a lareira e queimava devagar, dando luz e calor no pior do inverno. Ou seja, o primeiro presente do tronco era não deixar ninguém congelar, e as cinzas eram espalhadas pelo campo para proteger a casa e garantir boa colheita. O tronco devolvia para a terra o que a terra deu. Com o tempo, o tronco que dava calor virou o tronco que dava doce. E, tradicionalmente, depois que o arenque anunciava o fim, o tio ainda ia parar no fogo. Tradições parecidas existem em Aragão, no sul da França, e até na Inglaterra, com o famoso Iulodge. Só que nenhuma delas resolveu que o tronco faz cocô. Isso é coisa de catalão. E aqui entra o segundo protagonista, o Caghaner. Na Cataluña, o presépio não é só a mangedora. É uma cidade inteira em miniatura, com pastor, ovelha, rio, ponte e os reis magos chegando. E, escondido num cantinho, longe da mangedora, um boneco agachado de calça riada fazendo cocô. Esse é o Caghaner. E achar ele no presépio é brincadeira de criança por lá. Ele entrou no presépio lá pelo fim do século 17, começo do 18. E, antes disso, já aparecia em Azulejos, que mostravam as profissões. Por que ele está ali? Ninguém sabe ao certo. A teoria preferida é que ele aduba a terra do presépio, e isso garante fertilidade e um bom ano. Tem também quem diga que ele serve para lembrar que até os poderosos são gente como a gente. Rei, pastor ou Caghaner. Todo mundo vai ao banheiro e tem superstição. Dizem que colocar o Caghaner dá sorte e que montar o presépio sem ele dá azar. Hoje tem Caghaner de tudo que é tipo. Jogador de futebol, político, rei e até papai noel. Virar Caghaner é quase um prêmio de fama. E não mexe com o Caghaner. Em 2005, a prefeitura de Barcelona montou o presépio oficial da cidade. Sem ele.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.78,
+   "texto": "E repete, bate, canta, levanta o cobertor.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.51
+    },
+    {
+     "w": "repete,",
+     "ini": 0.2,
+     "fim": 0.7,
+     "p": 0.77
+    },
+    {
+     "w": "bate,",
+     "ini": 1.12,
+     "fim": 1.56,
+     "p": 0.8
+    },
+    {
+     "w": "canta,",
+     "ini": 1.92,
+     "fim": 2.38,
+     "p": 0.99
+    },
+    {
+     "w": "levanta",
+     "ini": 2.72,
+     "fim": 3.24,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 3.24,
+     "fim": 3.3,
+     "p": 0.99
+    },
+    {
+     "w": "cobertor.",
+     "ini": 3.3,
+     "fim": 3.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.18,
+   "fim": 6.78,
+   "texto": "Bate, canta, levanta o cobertor.",
+   "palavras": [
+    {
+     "w": "Bate,",
+     "ini": 4.18,
+     "fim": 4.7,
+     "p": 0.63
+    },
+    {
+     "w": "canta,",
+     "ini": 5.12,
+     "fim": 5.44,
+     "p": 1.0
+    },
+    {
+     "w": "levanta",
+     "ini": 5.82,
+     "fim": 6.3,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 6.3,
+     "fim": 6.36,
+     "p": 0.99
+    },
+    {
+     "w": "cobertor.",
+     "ini": 6.36,
+     "fim": 6.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.2,
+   "fim": 10.72,
+   "texto": "Até que no fim saem um arenque salgado e fedido.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 7.2,
+     "fim": 7.52,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 7.52,
+     "fim": 7.66,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 7.66,
+     "fim": 7.78,
+     "p": 0.83
+    },
+    {
+     "w": "fim",
+     "ini": 7.78,
+     "fim": 8.1,
+     "p": 1.0
+    },
+    {
+     "w": "saem",
+     "ini": 8.1,
+     "fim": 8.62,
+     "p": 0.65
+    },
+    {
+     "w": "um",
+     "ini": 8.62,
+     "fim": 8.76,
+     "p": 0.93
+    },
+    {
+     "w": "arenque",
+     "ini": 8.76,
+     "fim": 9.14,
+     "p": 0.56
+    },
+    {
+     "w": "salgado",
+     "ini": 9.14,
+     "fim": 9.86,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 9.86,
+     "fim": 10.14,
+     "p": 1.0
+    },
+    {
+     "w": "fedido.",
+     "ini": 10.14,
+     "fim": 10.72,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 11.08,
+   "fim": 13.96,
+   "texto": "É o sinal de que acabou. O tio está vazio.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 11.08,
+     "fim": 11.22,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 11.22,
+     "fim": 11.34,
+     "p": 0.99
+    },
+    {
+     "w": "sinal",
+     "ini": 11.34,
+     "fim": 11.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 11.64,
+     "fim": 11.8,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 11.8,
+     "fim": 11.9,
+     "p": 1.0
+    },
+    {
+     "w": "acabou.",
+     "ini": 11.9,
+     "fim": 12.16,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 12.64,
+     "fim": 12.8,
+     "p": 0.98
+    },
+    {
+     "w": "tio",
+     "ini": 12.8,
+     "fim": 12.94,
+     "p": 0.45
+    },
+    {
+     "w": "está",
+     "ini": 12.94,
+     "fim": 13.34,
+     "p": 0.76
+    },
+    {
+     "w": "vazio.",
+     "ini": 13.34,
+     "fim": 13.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.34,
+   "fim": 16.32,
+   "texto": "E se a criança aprontou o ano inteiro?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 14.34,
+     "fim": 14.54,
+     "p": 0.9
+    },
+    {
+     "w": "se",
+     "ini": 14.54,
+     "fim": 14.6,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 14.6,
+     "fim": 14.68,
+     "p": 1.0
+    },
+    {
+     "w": "criança",
+     "ini": 14.68,
+     "fim": 15.0,
+     "p": 1.0
+    },
+    {
+     "w": "aprontou",
+     "ini": 15.0,
+     "fim": 15.54,
+     "p": 0.88
+    },
+    {
+     "w": "o",
+     "ini": 15.54,
+     "fim": 15.72,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 15.72,
+     "fim": 15.9,
+     "p": 0.99
+    },
+    {
+     "w": "inteiro?",
+     "ini": 15.9,
+     "fim": 16.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.8,
+   "fim": 19.36,
+   "texto": "Aí dizem que o tio faz cocô de carvão.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 16.8,
+     "fim": 17.04,
+     "p": 0.95
+    },
+    {
+     "w": "dizem",
+     "ini": 17.04,
+     "fim": 17.54,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 17.54,
+     "fim": 17.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 17.66,
+     "fim": 17.78,
+     "p": 0.99
+    },
+    {
+     "w": "tio",
+     "ini": 17.78,
+     "fim": 17.92,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 17.92,
+     "fim": 18.24,
+     "p": 0.95
+    },
+    {
+     "w": "cocô",
+     "ini": 18.24,
+     "fim": 18.8,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 18.8,
+     "fim": 18.92,
+     "p": 1.0
+    },
+    {
+     "w": "carvão.",
+     "ini": 18.92,
+     "fim": 19.36,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 19.8,
+   "fim": 24.96,
+   "texto": "Ah, e o presentão mesmo vem depois, no dia 6 de janeiro, com os reis magos.",
+   "palavras": [
+    {
+     "w": "Ah,",
+     "ini": 19.8,
+     "fim": 20.02,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 20.36,
+     "fim": 20.46,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 20.46,
+     "fim": 20.5,
+     "p": 1.0
+    },
+    {
+     "w": "presentão",
+     "ini": 20.5,
+     "fim": 21.1,
+     "p": 0.85
+    },
+    {
+     "w": "mesmo",
+     "ini": 21.1,
+     "fim": 21.42,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 21.42,
+     "fim": 21.74,
+     "p": 0.99
+    },
+    {
+     "w": "depois,",
+     "ini": 21.74,
+     "fim": 22.18,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 22.48,
+     "fim": 22.62,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 22.62,
+     "fim": 22.8,
+     "p": 1.0
+    },
+    {
+     "w": "6",
+     "ini": 22.8,
+     "fim": 23.22,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 23.22,
+     "fim": 23.42,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro,",
+     "ini": 23.42,
+     "fim": 23.92,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 24.04,
+     "fim": 24.22,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 24.22,
+     "fim": 24.34,
+     "p": 0.99
+    },
+    {
+     "w": "reis",
+     "ini": 24.34,
+     "fim": 24.56,
+     "p": 0.96
+    },
+    {
+     "w": "magos.",
+     "ini": 24.56,
+     "fim": 24.96,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 25.3,
+   "fim": 27.1,
+   "texto": "O tio é só o aperitivo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 25.3,
+     "fim": 25.48,
+     "p": 0.99
+    },
+    {
+     "w": "tio",
+     "ini": 25.48,
+     "fim": 25.66,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 25.66,
+     "fim": 26.04,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 26.04,
+     "fim": 26.36,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 26.36,
+     "fim": 26.46,
+     "p": 0.96
+    },
+    {
+     "w": "aperitivo.",
+     "ini": 26.46,
+     "fim": 27.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.1,
+   "fim": 33.12,
+   "texto": "Mas, afinal, de onde alguém tirou a ideia de bater num tronco até ele fazer cocô?",
+   "palavras": [
+    {
+     "w": "Mas,",
+     "ini": 27.1,
+     "fim": 27.72,
+     "p": 0.47
+    },
+    {
+     "w": "afinal,",
+     "ini": 28.06,
+     "fim": 28.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 28.9,
+     "fim": 29.1,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 29.1,
+     "fim": 29.32,
+     "p": 1.0
+    },
+    {
+     "w": "alguém",
+     "ini": 29.32,
+     "fim": 29.62,
+     "p": 1.0
+    },
+    {
+     "w": "tirou",
+     "ini": 29.62,
+     "fim": 30.0,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 30.0,
+     "fim": 30.1,
+     "p": 0.99
+    },
+    {
+     "w": "ideia",
+     "ini": 30.1,
+     "fim": 30.4,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 30.4,
+     "fim": 30.58,
+     "p": 1.0
+    },
+    {
+     "w": "bater",
+     "ini": 30.58,
+     "fim": 31.0,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 31.0,
+     "fim": 31.2,
+     "p": 0.95
+    },
+    {
+     "w": "tronco",
+     "ini": 31.2,
+     "fim": 31.7,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 31.7,
+     "fim": 32.2,
+     "p": 0.94
+    },
+    {
+     "w": "ele",
+     "ini": 32.2,
+     "fim": 32.36,
+     "p": 0.81
+    },
+    {
+     "w": "fazer",
+     "ini": 32.36,
+     "fim": 32.66,
+     "p": 1.0
+    },
+    {
+     "w": "cocô?",
+     "ini": 32.66,
+     "fim": 33.12,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 33.54,
+   "fim": 40.2,
+   "texto": "A explicação mais aceita vem de muito antes do Natal, dos rituais pagãos do solstício de inverno,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 33.54,
+     "fim": 33.66,
+     "p": 0.99
+    },
+    {
+     "w": "explicação",
+     "ini": 33.66,
+     "fim": 34.16,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 34.16,
+     "fim": 34.58,
+     "p": 0.99
+    },
+    {
+     "w": "aceita",
+     "ini": 34.58,
+     "fim": 35.1,
+     "p": 1.0
+    },
+    {
+     "w": "vem",
+     "ini": 35.1,
+     "fim": 35.4,
+     "p": 0.58
+    },
+    {
+     "w": "de",
+     "ini": 35.4,
+     "fim": 35.56,
+     "p": 0.98
+    },
+    {
+     "w": "muito",
+     "ini": 35.56,
+     "fim": 35.94,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 35.94,
+     "fim": 36.38,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 36.38,
+     "fim": 36.58,
+     "p": 1.0
+    },
+    {
+     "w": "Natal,",
+     "ini": 36.58,
+     "fim": 37.0,
+     "p": 0.82
+    },
+    {
+     "w": "dos",
+     "ini": 37.28,
+     "fim": 37.42,
+     "p": 1.0
+    },
+    {
+     "w": "rituais",
+     "ini": 37.42,
+     "fim": 37.88,
+     "p": 0.88
+    },
+    {
+     "w": "pagãos",
+     "ini": 37.88,
+     "fim": 38.54,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 38.54,
+     "fim": 38.78,
+     "p": 0.95
+    },
+    {
+     "w": "solstício",
+     "ini": 38.78,
+     "fim": 39.46,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 39.46,
+     "fim": 39.62,
+     "p": 1.0
+    },
+    {
+     "w": "inverno,",
+     "ini": 39.62,
+     "fim": 40.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 40.42,
+   "fim": 42.8,
+   "texto": "a época das noites mais longas do ano.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 40.42,
+     "fim": 40.52,
+     "p": 0.88
+    },
+    {
+     "w": "época",
+     "ini": 40.52,
+     "fim": 40.76,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 40.76,
+     "fim": 41.04,
+     "p": 1.0
+    },
+    {
+     "w": "noites",
+     "ini": 41.04,
+     "fim": 41.36,
+     "p": 0.97
+    },
+    {
+     "w": "mais",
+     "ini": 41.36,
+     "fim": 41.8,
+     "p": 1.0
+    },
+    {
+     "w": "longas",
+     "ini": 41.8,
+     "fim": 42.4,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 42.4,
+     "fim": 42.58,
+     "p": 1.0
+    },
+    {
+     "w": "ano.",
+     "ini": 42.58,
+     "fim": 42.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.14,
+   "fim": 47.44,
+   "texto": "Naquela época, um tronco grande ia para a lareira e queimava devagar,",
+   "palavras": [
+    {
+     "w": "Naquela",
+     "ini": 43.14,
+     "fim": 43.48,
+     "p": 0.98
+    },
+    {
+     "w": "época,",
+     "ini": 43.48,
+     "fim": 43.88,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 44.22,
+     "fim": 44.32,
+     "p": 1.0
+    },
+    {
+     "w": "tronco",
+     "ini": 44.32,
+     "fim": 44.66,
+     "p": 1.0
+    },
+    {
+     "w": "grande",
+     "ini": 44.66,
+     "fim": 45.18,
+     "p": 0.99
+    },
+    {
+     "w": "ia",
+     "ini": 45.18,
+     "fim": 45.48,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 45.48,
+     "fim": 45.66,
+     "p": 0.56
+    },
+    {
+     "w": "a",
+     "ini": 45.66,
+     "fim": 45.76,
+     "p": 0.87
+    },
+    {
+     "w": "lareira",
+     "ini": 45.76,
+     "fim": 46.2,
+     "p": 0.89
+    },
+    {
+     "w": "e",
+     "ini": 46.2,
+     "fim": 46.4,
+     "p": 0.97
+    },
+    {
+     "w": "queimava",
+     "ini": 46.4,
+     "fim": 46.82,
+     "p": 0.99
+    },
+    {
+     "w": "devagar,",
+     "ini": 46.82,
+     "fim": 47.44,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 47.74,
+   "fim": 50.52,
+   "texto": "dando luz e calor no pior do inverno.",
+   "palavras": [
+    {
+     "w": "dando",
+     "ini": 47.74,
+     "fim": 48.0,
+     "p": 1.0
+    },
+    {
+     "w": "luz",
+     "ini": 48.0,
+     "fim": 48.36,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 48.36,
+     "fim": 48.64,
+     "p": 1.0
+    },
+    {
+     "w": "calor",
+     "ini": 48.64,
+     "fim": 49.02,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 49.02,
+     "fim": 49.36,
+     "p": 0.96
+    },
+    {
+     "w": "pior",
+     "ini": 49.36,
+     "fim": 49.68,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 49.68,
+     "fim": 49.94,
+     "p": 1.0
+    },
+    {
+     "w": "inverno.",
+     "ini": 49.94,
+     "fim": 50.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 50.68,
+   "fim": 55.28,
+   "texto": "Ou seja, o primeiro presente do tronco era não deixar ninguém congelar,",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 50.68,
+     "fim": 50.88,
+     "p": 0.99
+    },
+    {
+     "w": "seja,",
+     "ini": 50.88,
+     "fim": 51.12,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 51.5,
+     "fim": 51.62,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 51.62,
+     "fim": 51.98,
+     "p": 1.0
+    },
+    {
+     "w": "presente",
+     "ini": 51.98,
+     "fim": 52.38,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 52.38,
+     "fim": 52.64,
+     "p": 1.0
+    },
+    {
+     "w": "tronco",
+     "ini": 52.64,
+     "fim": 53.06,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 53.06,
+     "fim": 53.4,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 53.4,
+     "fim": 53.7,
+     "p": 0.95
+    },
+    {
+     "w": "deixar",
+     "ini": 53.7,
+     "fim": 54.12,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 54.12,
+     "fim": 54.6,
+     "p": 1.0
+    },
+    {
+     "w": "congelar,",
+     "ini": 54.6,
+     "fim": 55.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 55.28,
+   "fim": 60.92,
+   "texto": "e as cinzas eram espalhadas pelo campo para proteger a casa e garantir boa colheita.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 55.28,
+     "fim": 55.68,
+     "p": 0.6
+    },
+    {
+     "w": "as",
+     "ini": 55.68,
+     "fim": 55.92,
+     "p": 0.92
+    },
+    {
+     "w": "cinzas",
+     "ini": 55.92,
+     "fim": 56.2,
+     "p": 0.99
+    },
+    {
+     "w": "eram",
+     "ini": 56.2,
+     "fim": 56.56,
+     "p": 0.99
+    },
+    {
+     "w": "espalhadas",
+     "ini": 56.56,
+     "fim": 57.16,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 57.16,
+     "fim": 57.42,
+     "p": 1.0
+    },
+    {
+     "w": "campo",
+     "ini": 57.42,
+     "fim": 57.84,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 57.84,
+     "fim": 58.18,
+     "p": 0.56
+    },
+    {
+     "w": "proteger",
+     "ini": 58.18,
+     "fim": 58.66,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 58.66,
+     "fim": 58.84,
+     "p": 1.0
+    },
+    {
+     "w": "casa",
+     "ini": 58.84,
+     "fim": 59.16,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 59.16,
+     "fim": 59.48,
+     "p": 0.99
+    },
+    {
+     "w": "garantir",
+     "ini": 59.48,
+     "fim": 59.94,
+     "p": 1.0
+    },
+    {
+     "w": "boa",
+     "ini": 59.94,
+     "fim": 60.36,
+     "p": 0.98
+    },
+    {
+     "w": "colheita.",
+     "ini": 60.36,
+     "fim": 60.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 61.3,
+   "fim": 64.26,
+   "texto": "O tronco devolvia para a terra o que a terra deu.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 61.3,
+     "fim": 61.44,
+     "p": 0.98
+    },
+    {
+     "w": "tronco",
+     "ini": 61.44,
+     "fim": 61.84,
+     "p": 0.99
+    },
+    {
+     "w": "devolvia",
+     "ini": 61.84,
+     "fim": 62.58,
+     "p": 0.93
+    },
+    {
+     "w": "para",
+     "ini": 62.58,
+     "fim": 62.78,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 62.78,
+     "fim": 62.9,
+     "p": 0.88
+    },
+    {
+     "w": "terra",
+     "ini": 62.9,
+     "fim": 63.2,
+     "p": 0.68
+    },
+    {
+     "w": "o",
+     "ini": 63.2,
+     "fim": 63.48,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 63.48,
+     "fim": 63.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 63.58,
+     "fim": 63.7,
+     "p": 1.0
+    },
+    {
+     "w": "terra",
+     "ini": 63.7,
+     "fim": 63.98,
+     "p": 0.95
+    },
+    {
+     "w": "deu.",
+     "ini": 63.98,
+     "fim": 64.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 64.68,
+   "fim": 68.86,
+   "texto": "Com o tempo, o tronco que dava calor virou o tronco que dava doce.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 64.68,
+     "fim": 64.86,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 64.86,
+     "fim": 65.0,
+     "p": 0.99
+    },
+    {
+     "w": "tempo,",
+     "ini": 65.0,
+     "fim": 65.26,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 65.58,
+     "fim": 65.66,
+     "p": 1.0
+    },
+    {
+     "w": "tronco",
+     "ini": 65.66,
+     "fim": 66.0,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 66.0,
+     "fim": 66.2,
+     "p": 0.94
+    },
+    {
+     "w": "dava",
+     "ini": 66.2,
+     "fim": 66.42,
+     "p": 1.0
+    },
+    {
+     "w": "calor",
+     "ini": 66.42,
+     "fim": 66.8,
+     "p": 1.0
+    },
+    {
+     "w": "virou",
+     "ini": 66.8,
+     "fim": 67.34,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 67.34,
+     "fim": 67.48,
+     "p": 0.99
+    },
+    {
+     "w": "tronco",
+     "ini": 67.48,
+     "fim": 67.88,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 67.88,
+     "fim": 68.08,
+     "p": 0.99
+    },
+    {
+     "w": "dava",
+     "ini": 68.08,
+     "fim": 68.34,
+     "p": 1.0
+    },
+    {
+     "w": "doce.",
+     "ini": 68.34,
+     "fim": 68.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 69.26,
+   "fim": 75.22,
+   "texto": "E, tradicionalmente, depois que o arenque anunciava o fim, o tio ainda ia parar no fogo.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 69.26,
+     "fim": 69.36,
+     "p": 0.96
+    },
+    {
+     "w": "tradicionalmente,",
+     "ini": 69.58,
+     "fim": 70.44,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 70.72,
+     "fim": 71.04,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 71.04,
+     "fim": 71.24,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 71.24,
+     "fim": 71.34,
+     "p": 1.0
+    },
+    {
+     "w": "arenque",
+     "ini": 71.34,
+     "fim": 71.68,
+     "p": 0.43
+    },
+    {
+     "w": "anunciava",
+     "ini": 71.68,
+     "fim": 72.18,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 72.18,
+     "fim": 72.36,
+     "p": 1.0
+    },
+    {
+     "w": "fim,",
+     "ini": 72.36,
+     "fim": 72.56,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 72.98,
+     "fim": 73.04,
+     "p": 0.99
+    },
+    {
+     "w": "tio",
+     "ini": 73.04,
+     "fim": 73.24,
+     "p": 0.37
+    },
+    {
+     "w": "ainda",
+     "ini": 73.24,
+     "fim": 73.88,
+     "p": 0.86
+    },
+    {
+     "w": "ia",
+     "ini": 73.88,
+     "fim": 74.3,
+     "p": 0.96
+    },
+    {
+     "w": "parar",
+     "ini": 74.3,
+     "fim": 74.6,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 74.6,
+     "fim": 74.82,
+     "p": 1.0
+    },
+    {
+     "w": "fogo.",
+     "ini": 74.82,
+     "fim": 75.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 75.54,
+   "fim": 82.32,
+   "texto": "Tradições parecidas existem em Aragão, no sul da França, e até na Inglaterra, com o famoso Iulodge.",
+   "palavras": [
+    {
+     "w": "Tradições",
+     "ini": 75.54,
+     "fim": 76.02,
+     "p": 0.78
+    },
+    {
+     "w": "parecidas",
+     "ini": 76.02,
+     "fim": 76.7,
+     "p": 1.0
+    },
+    {
+     "w": "existem",
+     "ini": 76.7,
+     "fim": 77.24,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 77.24,
+     "fim": 77.56,
+     "p": 1.0
+    },
+    {
+     "w": "Aragão,",
+     "ini": 77.56,
+     "fim": 78.1,
+     "p": 0.9
+    },
+    {
+     "w": "no",
+     "ini": 78.3,
+     "fim": 78.42,
+     "p": 0.99
+    },
+    {
+     "w": "sul",
+     "ini": 78.42,
+     "fim": 78.66,
+     "p": 0.78
+    },
+    {
+     "w": "da",
+     "ini": 78.66,
+     "fim": 78.8,
+     "p": 0.99
+    },
+    {
+     "w": "França,",
+     "ini": 78.8,
+     "fim": 79.28,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 79.48,
+     "fim": 79.56,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 79.56,
+     "fim": 79.8,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 79.8,
+     "fim": 79.92,
+     "p": 1.0
+    },
+    {
+     "w": "Inglaterra,",
+     "ini": 79.92,
+     "fim": 80.58,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 80.74,
+     "fim": 80.92,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 80.92,
+     "fim": 81.02,
+     "p": 0.98
+    },
+    {
+     "w": "famoso",
+     "ini": 81.02,
+     "fim": 81.44,
+     "p": 1.0
+    },
+    {
+     "w": "Iulodge.",
+     "ini": 81.44,
+     "fim": 82.32,
+     "p": 0.34
+    }
+   ]
+  },
+  {
+   "ini": 82.32,
+   "fim": 85.94,
+   "texto": "Só que nenhuma delas resolveu que o tronco faz cocô.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 82.32,
+     "fim": 82.92,
+     "p": 0.29
+    },
+    {
+     "w": "que",
+     "ini": 82.92,
+     "fim": 83.08,
+     "p": 1.0
+    },
+    {
+     "w": "nenhuma",
+     "ini": 83.08,
+     "fim": 83.44,
+     "p": 0.97
+    },
+    {
+     "w": "delas",
+     "ini": 83.44,
+     "fim": 84.02,
+     "p": 0.97
+    },
+    {
+     "w": "resolveu",
+     "ini": 84.02,
+     "fim": 84.62,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 84.62,
+     "fim": 84.74,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 84.74,
+     "fim": 84.84,
+     "p": 0.99
+    },
+    {
+     "w": "tronco",
+     "ini": 84.84,
+     "fim": 85.26,
+     "p": 0.98
+    },
+    {
+     "w": "faz",
+     "ini": 85.26,
+     "fim": 85.54,
+     "p": 1.0
+    },
+    {
+     "w": "cocô.",
+     "ini": 85.54,
+     "fim": 85.94,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 86.3,
+   "fim": 87.82,
+   "texto": "Isso é coisa de catalão.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 86.3,
+     "fim": 86.6,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 86.6,
+     "fim": 86.8,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 86.8,
+     "fim": 87.08,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 87.08,
+     "fim": 87.3,
+     "p": 1.0
+    },
+    {
+     "w": "catalão.",
+     "ini": 87.3,
+     "fim": 87.82,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 88.28,
+   "fim": 91.62,
+   "texto": "E aqui entra o segundo protagonista, o Caghaner.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 88.28,
+     "fim": 88.44,
+     "p": 0.97
+    },
+    {
+     "w": "aqui",
+     "ini": 88.44,
+     "fim": 88.76,
+     "p": 0.95
+    },
+    {
+     "w": "entra",
+     "ini": 88.76,
+     "fim": 89.12,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 89.12,
+     "fim": 89.28,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 89.28,
+     "fim": 89.72,
+     "p": 1.0
+    },
+    {
+     "w": "protagonista,",
+     "ini": 89.72,
+     "fim": 90.54,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 90.92,
+     "fim": 90.98,
+     "p": 0.99
+    },
+    {
+     "w": "Caghaner.",
+     "ini": 90.98,
+     "fim": 91.62,
+     "p": 0.43
+    }
+   ]
+  },
+  {
+   "ini": 92.06,
+   "fim": 95.06,
+   "texto": "Na Cataluña, o presépio não é só a mangedora.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 92.06,
+     "fim": 92.22,
+     "p": 0.98
+    },
+    {
+     "w": "Cataluña,",
+     "ini": 92.22,
+     "fim": 92.86,
+     "p": 0.62
+    },
+    {
+     "w": "o",
+     "ini": 93.1,
+     "fim": 93.14,
+     "p": 0.99
+    },
+    {
+     "w": "presépio",
+     "ini": 93.14,
+     "fim": 93.74,
+     "p": 0.64
+    },
+    {
+     "w": "não",
+     "ini": 93.74,
+     "fim": 93.94,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 93.94,
+     "fim": 94.16,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 94.16,
+     "fim": 94.42,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 94.42,
+     "fim": 94.56,
+     "p": 0.5
+    },
+    {
+     "w": "mangedora.",
+     "ini": 94.56,
+     "fim": 95.06,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 95.38,
+   "fim": 102.42,
+   "texto": "É uma cidade inteira em miniatura, com pastor, ovelha, rio, ponte e os reis magos chegando.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 95.38,
+     "fim": 95.5,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 95.5,
+     "fim": 95.66,
+     "p": 1.0
+    },
+    {
+     "w": "cidade",
+     "ini": 95.66,
+     "fim": 95.98,
+     "p": 1.0
+    },
+    {
+     "w": "inteira",
+     "ini": 95.98,
+     "fim": 96.84,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 96.84,
+     "fim": 97.02,
+     "p": 0.93
+    },
+    {
+     "w": "miniatura,",
+     "ini": 97.02,
+     "fim": 97.64,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 97.94,
+     "fim": 98.0,
+     "p": 0.85
+    },
+    {
+     "w": "pastor,",
+     "ini": 98.0,
+     "fim": 98.42,
+     "p": 0.83
+    },
+    {
+     "w": "ovelha,",
+     "ini": 98.9,
+     "fim": 99.48,
+     "p": 0.95
+    },
+    {
+     "w": "rio,",
+     "ini": 99.84,
+     "fim": 100.1,
+     "p": 0.98
+    },
+    {
+     "w": "ponte",
+     "ini": 100.42,
+     "fim": 100.68,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 100.68,
+     "fim": 101.12,
+     "p": 0.85
+    },
+    {
+     "w": "os",
+     "ini": 101.12,
+     "fim": 101.28,
+     "p": 0.99
+    },
+    {
+     "w": "reis",
+     "ini": 101.28,
+     "fim": 101.52,
+     "p": 0.98
+    },
+    {
+     "w": "magos",
+     "ini": 101.52,
+     "fim": 101.92,
+     "p": 0.95
+    },
+    {
+     "w": "chegando.",
+     "ini": 101.92,
+     "fim": 102.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 102.72,
+   "fim": 109.9,
+   "texto": "E, escondido num cantinho, longe da mangedora, um boneco agachado de calça riada fazendo cocô.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 102.72,
+     "fim": 103.0,
+     "p": 0.97
+    },
+    {
+     "w": "escondido",
+     "ini": 103.38,
+     "fim": 103.86,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 103.86,
+     "fim": 104.04,
+     "p": 0.85
+    },
+    {
+     "w": "cantinho,",
+     "ini": 104.04,
+     "fim": 104.58,
+     "p": 0.97
+    },
+    {
+     "w": "longe",
+     "ini": 104.94,
+     "fim": 105.22,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 105.22,
+     "fim": 105.42,
+     "p": 0.99
+    },
+    {
+     "w": "mangedora,",
+     "ini": 105.42,
+     "fim": 105.96,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 106.24,
+     "fim": 106.42,
+     "p": 0.99
+    },
+    {
+     "w": "boneco",
+     "ini": 106.42,
+     "fim": 106.82,
+     "p": 0.99
+    },
+    {
+     "w": "agachado",
+     "ini": 106.82,
+     "fim": 107.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 107.52,
+     "fim": 107.84,
+     "p": 0.71
+    },
+    {
+     "w": "calça",
+     "ini": 107.84,
+     "fim": 108.18,
+     "p": 0.99
+    },
+    {
+     "w": "riada",
+     "ini": 108.18,
+     "fim": 108.64,
+     "p": 0.73
+    },
+    {
+     "w": "fazendo",
+     "ini": 108.64,
+     "fim": 109.38,
+     "p": 0.83
+    },
+    {
+     "w": "cocô.",
+     "ini": 109.38,
+     "fim": 109.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 110.28,
+   "fim": 111.74,
+   "texto": "Esse é o Caghaner.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 110.28,
+     "fim": 110.66,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 110.66,
+     "fim": 110.96,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 110.96,
+     "fim": 111.06,
+     "p": 1.0
+    },
+    {
+     "w": "Caghaner.",
+     "ini": 111.06,
+     "fim": 111.74,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 111.74,
+   "fim": 115.56,
+   "texto": "E achar ele no presépio é brincadeira de criança por lá.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 111.74,
+     "fim": 112.2,
+     "p": 0.68
+    },
+    {
+     "w": "achar",
+     "ini": 112.2,
+     "fim": 112.62,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 112.62,
+     "fim": 112.78,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 112.78,
+     "fim": 112.92,
+     "p": 0.99
+    },
+    {
+     "w": "presépio",
+     "ini": 112.92,
+     "fim": 113.5,
+     "p": 0.65
+    },
+    {
+     "w": "é",
+     "ini": 113.5,
+     "fim": 113.74,
+     "p": 0.96
+    },
+    {
+     "w": "brincadeira",
+     "ini": 113.74,
+     "fim": 114.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 114.52,
+     "fim": 114.66,
+     "p": 1.0
+    },
+    {
+     "w": "criança",
+     "ini": 114.66,
+     "fim": 115.08,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 115.08,
+     "fim": 115.34,
+     "p": 0.93
+    },
+    {
+     "w": "lá.",
+     "ini": 115.34,
+     "fim": 115.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 115.88,
+   "fim": 120.26,
+   "texto": "Ele entrou no presépio lá pelo fim do século 17, começo do 18.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 115.88,
+     "fim": 116.06,
+     "p": 0.98
+    },
+    {
+     "w": "entrou",
+     "ini": 116.06,
+     "fim": 116.36,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 116.36,
+     "fim": 116.46,
+     "p": 1.0
+    },
+    {
+     "w": "presépio",
+     "ini": 116.46,
+     "fim": 117.08,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 117.08,
+     "fim": 117.32,
+     "p": 0.95
+    },
+    {
+     "w": "pelo",
+     "ini": 117.32,
+     "fim": 117.56,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 117.56,
+     "fim": 117.86,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 117.86,
+     "fim": 118.02,
+     "p": 1.0
+    },
+    {
+     "w": "século",
+     "ini": 118.02,
+     "fim": 118.38,
+     "p": 1.0
+    },
+    {
+     "w": "17,",
+     "ini": 118.38,
+     "fim": 118.96,
+     "p": 0.7
+    },
+    {
+     "w": "começo",
+     "ini": 119.38,
+     "fim": 119.68,
+     "p": 0.9
+    },
+    {
+     "w": "do",
+     "ini": 119.68,
+     "fim": 119.94,
+     "p": 0.99
+    },
+    {
+     "w": "18.",
+     "ini": 119.94,
+     "fim": 120.26,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 120.8,
+   "fim": 124.94,
+   "texto": "E, antes disso, já aparecia em Azulejos, que mostravam as profissões.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 120.8,
+     "fim": 121.0,
+     "p": 0.98
+    },
+    {
+     "w": "antes",
+     "ini": 121.06,
+     "fim": 121.22,
+     "p": 1.0
+    },
+    {
+     "w": "disso,",
+     "ini": 121.22,
+     "fim": 121.62,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 121.86,
+     "fim": 122.02,
+     "p": 1.0
+    },
+    {
+     "w": "aparecia",
+     "ini": 122.02,
+     "fim": 122.6,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 122.6,
+     "fim": 122.78,
+     "p": 0.99
+    },
+    {
+     "w": "Azulejos,",
+     "ini": 122.78,
+     "fim": 123.44,
+     "p": 0.84
+    },
+    {
+     "w": "que",
+     "ini": 123.5,
+     "fim": 123.64,
+     "p": 1.0
+    },
+    {
+     "w": "mostravam",
+     "ini": 123.64,
+     "fim": 124.24,
+     "p": 0.87
+    },
+    {
+     "w": "as",
+     "ini": 124.24,
+     "fim": 124.36,
+     "p": 0.98
+    },
+    {
+     "w": "profissões.",
+     "ini": 124.36,
+     "fim": 124.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 125.48,
+   "fim": 126.44,
+   "texto": "Por que ele está ali?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 125.48,
+     "fim": 125.62,
+     "p": 0.73
+    },
+    {
+     "w": "que",
+     "ini": 125.62,
+     "fim": 125.9,
+     "p": 0.95
+    },
+    {
+     "w": "ele",
+     "ini": 125.9,
+     "fim": 126.08,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 126.08,
+     "fim": 126.24,
+     "p": 0.59
+    },
+    {
+     "w": "ali?",
+     "ini": 126.24,
+     "fim": 126.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 126.84,
+   "fim": 127.94,
+   "texto": "Ninguém sabe ao certo.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 126.84,
+     "fim": 127.18,
+     "p": 0.98
+    },
+    {
+     "w": "sabe",
+     "ini": 127.18,
+     "fim": 127.5,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 127.5,
+     "fim": 127.64,
+     "p": 0.95
+    },
+    {
+     "w": "certo.",
+     "ini": 127.64,
+     "fim": 127.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 128.36,
+   "fim": 134.44,
+   "texto": "A teoria preferida é que ele aduba a terra do presépio, e isso garante fertilidade e um bom ano.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 128.36,
+     "fim": 128.5,
+     "p": 1.0
+    },
+    {
+     "w": "teoria",
+     "ini": 128.5,
+     "fim": 128.76,
+     "p": 1.0
+    },
+    {
+     "w": "preferida",
+     "ini": 128.76,
+     "fim": 129.48,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 129.48,
+     "fim": 129.72,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 129.72,
+     "fim": 129.86,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 129.86,
+     "fim": 129.98,
+     "p": 1.0
+    },
+    {
+     "w": "aduba",
+     "ini": 129.98,
+     "fim": 130.38,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 130.38,
+     "fim": 130.58,
+     "p": 0.97
+    },
+    {
+     "w": "terra",
+     "ini": 130.58,
+     "fim": 130.84,
+     "p": 0.56
+    },
+    {
+     "w": "do",
+     "ini": 130.84,
+     "fim": 131.0,
+     "p": 1.0
+    },
+    {
+     "w": "presépio,",
+     "ini": 131.0,
+     "fim": 131.64,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 131.84,
+     "fim": 131.96,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 131.96,
+     "fim": 132.2,
+     "p": 1.0
+    },
+    {
+     "w": "garante",
+     "ini": 132.2,
+     "fim": 132.62,
+     "p": 0.98
+    },
+    {
+     "w": "fertilidade",
+     "ini": 132.62,
+     "fim": 133.52,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 133.52,
+     "fim": 133.8,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 133.8,
+     "fim": 133.98,
+     "p": 1.0
+    },
+    {
+     "w": "bom",
+     "ini": 133.98,
+     "fim": 134.14,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 134.14,
+     "fim": 134.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 134.78,
+   "fim": 139.84,
+   "texto": "Tem também quem diga que ele serve para lembrar que até os poderosos são gente como a gente.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 134.78,
+     "fim": 134.94,
+     "p": 0.98
+    },
+    {
+     "w": "também",
+     "ini": 134.94,
+     "fim": 135.3,
+     "p": 0.97
+    },
+    {
+     "w": "quem",
+     "ini": 135.3,
+     "fim": 135.48,
+     "p": 0.96
+    },
+    {
+     "w": "diga",
+     "ini": 135.48,
+     "fim": 135.92,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 135.92,
+     "fim": 136.08,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 136.08,
+     "fim": 136.18,
+     "p": 0.98
+    },
+    {
+     "w": "serve",
+     "ini": 136.18,
+     "fim": 136.5,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 136.5,
+     "fim": 136.76,
+     "p": 0.74
+    },
+    {
+     "w": "lembrar",
+     "ini": 136.76,
+     "fim": 137.14,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 137.14,
+     "fim": 137.32,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 137.32,
+     "fim": 137.66,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 137.66,
+     "fim": 137.84,
+     "p": 0.99
+    },
+    {
+     "w": "poderosos",
+     "ini": 137.84,
+     "fim": 138.46,
+     "p": 1.0
+    },
+    {
+     "w": "são",
+     "ini": 138.46,
+     "fim": 138.84,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 138.84,
+     "fim": 139.2,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 139.2,
+     "fim": 139.46,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 139.46,
+     "fim": 139.58,
+     "p": 0.96
+    },
+    {
+     "w": "gente.",
+     "ini": 139.58,
+     "fim": 139.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 139.84,
+   "fim": 142.32,
+   "texto": "Rei, pastor ou Caghaner.",
+   "palavras": [
+    {
+     "w": "Rei,",
+     "ini": 139.84,
+     "fim": 140.56,
+     "p": 0.15
+    },
+    {
+     "w": "pastor",
+     "ini": 140.84,
+     "fim": 141.2,
+     "p": 0.86
+    },
+    {
+     "w": "ou",
+     "ini": 141.2,
+     "fim": 141.7,
+     "p": 0.97
+    },
+    {
+     "w": "Caghaner.",
+     "ini": 141.7,
+     "fim": 142.32,
+     "p": 0.37
+    }
+   ]
+  },
+  {
+   "ini": 142.68,
+   "fim": 145.8,
+   "texto": "Todo mundo vai ao banheiro e tem superstição.",
+   "palavras": [
+    {
+     "w": "Todo",
+     "ini": 142.68,
+     "fim": 142.92,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 142.92,
+     "fim": 143.36,
+     "p": 0.96
+    },
+    {
+     "w": "vai",
+     "ini": 143.36,
+     "fim": 143.72,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 143.72,
+     "fim": 143.88,
+     "p": 1.0
+    },
+    {
+     "w": "banheiro",
+     "ini": 143.88,
+     "fim": 144.28,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 144.28,
+     "fim": 144.76,
+     "p": 0.33
+    },
+    {
+     "w": "tem",
+     "ini": 144.76,
+     "fim": 145.02,
+     "p": 0.99
+    },
+    {
+     "w": "superstição.",
+     "ini": 145.02,
+     "fim": 145.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 146.14,
+   "fim": 151.66,
+   "texto": "Dizem que colocar o Caghaner dá sorte e que montar o presépio sem ele dá azar.",
+   "palavras": [
+    {
+     "w": "Dizem",
+     "ini": 146.14,
+     "fim": 146.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 146.64,
+     "fim": 146.78,
+     "p": 1.0
+    },
+    {
+     "w": "colocar",
+     "ini": 146.78,
+     "fim": 147.16,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 147.16,
+     "fim": 147.4,
+     "p": 1.0
+    },
+    {
+     "w": "Caghaner",
+     "ini": 147.4,
+     "fim": 147.94,
+     "p": 0.88
+    },
+    {
+     "w": "dá",
+     "ini": 147.94,
+     "fim": 148.14,
+     "p": 0.96
+    },
+    {
+     "w": "sorte",
+     "ini": 148.14,
+     "fim": 148.64,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 148.64,
+     "fim": 149.04,
+     "p": 0.76
+    },
+    {
+     "w": "que",
+     "ini": 149.04,
+     "fim": 149.14,
+     "p": 1.0
+    },
+    {
+     "w": "montar",
+     "ini": 149.14,
+     "fim": 149.6,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 149.6,
+     "fim": 149.72,
+     "p": 1.0
+    },
+    {
+     "w": "presépio",
+     "ini": 149.72,
+     "fim": 150.22,
+     "p": 0.64
+    },
+    {
+     "w": "sem",
+     "ini": 150.22,
+     "fim": 150.52,
+     "p": 0.97
+    },
+    {
+     "w": "ele",
+     "ini": 150.52,
+     "fim": 150.86,
+     "p": 0.99
+    },
+    {
+     "w": "dá",
+     "ini": 150.86,
+     "fim": 151.28,
+     "p": 0.99
+    },
+    {
+     "w": "azar.",
+     "ini": 151.28,
+     "fim": 151.66,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 152.14,
+   "fim": 154.3,
+   "texto": "Hoje tem Caghaner de tudo que é tipo.",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 152.14,
+     "fim": 152.38,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 152.38,
+     "fim": 152.62,
+     "p": 0.89
+    },
+    {
+     "w": "Caghaner",
+     "ini": 152.62,
+     "fim": 153.2,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 153.2,
+     "fim": 153.36,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 153.36,
+     "fim": 153.72,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 153.72,
+     "fim": 153.94,
+     "p": 0.61
+    },
+    {
+     "w": "é",
+     "ini": 153.94,
+     "fim": 154.04,
+     "p": 1.0
+    },
+    {
+     "w": "tipo.",
+     "ini": 154.04,
+     "fim": 154.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 154.7,
+   "fim": 158.86,
+   "texto": "Jogador de futebol, político, rei e até papai noel.",
+   "palavras": [
+    {
+     "w": "Jogador",
+     "ini": 154.7,
+     "fim": 155.02,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 155.02,
+     "fim": 155.2,
+     "p": 1.0
+    },
+    {
+     "w": "futebol,",
+     "ini": 155.2,
+     "fim": 155.74,
+     "p": 1.0
+    },
+    {
+     "w": "político,",
+     "ini": 156.0,
+     "fim": 156.48,
+     "p": 0.99
+    },
+    {
+     "w": "rei",
+     "ini": 156.92,
+     "fim": 157.3,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 157.3,
+     "fim": 157.62,
+     "p": 0.93
+    },
+    {
+     "w": "até",
+     "ini": 157.62,
+     "fim": 157.94,
+     "p": 0.98
+    },
+    {
+     "w": "papai",
+     "ini": 157.94,
+     "fim": 158.48,
+     "p": 0.96
+    },
+    {
+     "w": "noel.",
+     "ini": 158.48,
+     "fim": 158.86,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 159.34,
+   "fim": 162.0,
+   "texto": "Virar Caghaner é quase um prêmio de fama.",
+   "palavras": [
+    {
+     "w": "Virar",
+     "ini": 159.34,
+     "fim": 159.66,
+     "p": 0.98
+    },
+    {
+     "w": "Caghaner",
+     "ini": 159.66,
+     "fim": 160.24,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 160.24,
+     "fim": 160.5,
+     "p": 0.98
+    },
+    {
+     "w": "quase",
+     "ini": 160.5,
+     "fim": 160.9,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 160.9,
+     "fim": 161.04,
+     "p": 1.0
+    },
+    {
+     "w": "prêmio",
+     "ini": 161.04,
+     "fim": 161.46,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 161.46,
+     "fim": 161.56,
+     "p": 1.0
+    },
+    {
+     "w": "fama.",
+     "ini": 161.56,
+     "fim": 162.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 162.36,
+   "fim": 164.06,
+   "texto": "E não mexe com o Caghaner.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 162.36,
+     "fim": 162.46,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 162.46,
+     "fim": 162.72,
+     "p": 0.99
+    },
+    {
+     "w": "mexe",
+     "ini": 162.72,
+     "fim": 163.28,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 163.28,
+     "fim": 163.42,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 163.42,
+     "fim": 163.54,
+     "p": 0.98
+    },
+    {
+     "w": "Caghaner.",
+     "ini": 163.54,
+     "fim": 164.06,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 164.36,
+   "fim": 169.18,
+   "texto": "Em 2005, a prefeitura de Barcelona montou o presépio oficial da cidade.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 164.36,
+     "fim": 164.52,
+     "p": 0.99
+    },
+    {
+     "w": "2005,",
+     "ini": 164.52,
+     "fim": 165.26,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 165.62,
+     "fim": 165.68,
+     "p": 0.99
+    },
+    {
+     "w": "prefeitura",
+     "ini": 165.68,
+     "fim": 166.22,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 166.22,
+     "fim": 166.34,
+     "p": 1.0
+    },
+    {
+     "w": "Barcelona",
+     "ini": 166.34,
+     "fim": 166.78,
+     "p": 0.99
+    },
+    {
+     "w": "montou",
+     "ini": 166.78,
+     "fim": 167.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 167.38,
+     "fim": 167.5,
+     "p": 0.99
+    },
+    {
+     "w": "presépio",
+     "ini": 167.5,
+     "fim": 168.0,
+     "p": 0.96
+    },
+    {
+     "w": "oficial",
+     "ini": 168.0,
+     "fim": 168.58,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 168.58,
+     "fim": 168.78,
+     "p": 1.0
+    },
+    {
+     "w": "cidade.",
+     "ini": 168.78,
+     "fim": 169.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 169.18,
+   "fim": 170.36,
+   "texto": "Sem ele.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 169.18,
+     "fim": 170.06,
+     "p": 0.4
+    },
+    {
+     "w": "ele.",
+     "ini": 170.06,
+     "fim": 170.36,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

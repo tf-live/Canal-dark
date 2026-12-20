@@ -1,0 +1,19 @@
+{
+ "hash": "f05c7fabaa4516de",
+ "modelo": "eleven_v4",
+ "voz_id": "CstacWqMhJQlnfLPxRG4",
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "modo": "com-tempos",
+   "caracteres": 509
+  }
+ ]
+}

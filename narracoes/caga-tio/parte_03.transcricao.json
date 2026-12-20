@@ -1,0 +1,1328 @@
+{
+ "texto": "A justificativa? Uma lei de civilidade tinha proibido fazer xixi e cocô na rua. O caganére estaria dando mau exemplo. Resultado? Revolta! Teve até campanha! Salvem o caganére! No ano seguinte, ele voltou para o prezep oficial. E tem gente que entra escondida de madrugada na praça só para mudar o caganére de lugar. Se você quiser levar um pra casa, o lugar é a Fira de Santa Lúcia, em frente à Catedral de Barcelona. É a Fira de Natal mais antiga da cidade, que acontece pelo menos desde 1786. São centenas de barracas vendendo musgo, árvore, figurinha de prezépio e pilhas de tiós e de caganers. Tudo muito normal. Então, recapitulando. Na Cataluña, o natal tem um tronco que você alimenta, cobre, espanca e que faz cocô de doce. E um prezépio com um cara fazendo cocô no cantinho. E o mais impressionante? Para eles, isso é a coisa mais normal do mundo. Estranho mesmo é um velhinho invadindo a sua casa pela xaminer. E aí? Você teria coragem de levar um tió para casa? Comenta aqui. E se inscreve, porque a próxima tradição é ainda mais esquisita.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.84,
+   "texto": "A justificativa?",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.74
+    },
+    {
+     "w": "justificativa?",
+     "ini": 0.12,
+     "fim": 0.84,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 1.32,
+   "fim": 5.66,
+   "texto": "Uma lei de civilidade tinha proibido fazer xixi e cocô na rua.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 1.32,
+     "fim": 1.48,
+     "p": 0.77
+    },
+    {
+     "w": "lei",
+     "ini": 1.48,
+     "fim": 1.8,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 1.8,
+     "fim": 1.92,
+     "p": 1.0
+    },
+    {
+     "w": "civilidade",
+     "ini": 1.92,
+     "fim": 2.76,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 2.76,
+     "fim": 3.0,
+     "p": 0.97
+    },
+    {
+     "w": "proibido",
+     "ini": 3.0,
+     "fim": 3.76,
+     "p": 0.98
+    },
+    {
+     "w": "fazer",
+     "ini": 3.76,
+     "fim": 4.04,
+     "p": 1.0
+    },
+    {
+     "w": "xixi",
+     "ini": 4.04,
+     "fim": 4.64,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 4.64,
+     "fim": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "cocô",
+     "ini": 4.86,
+     "fim": 5.24,
+     "p": 0.72
+    },
+    {
+     "w": "na",
+     "ini": 5.24,
+     "fim": 5.36,
+     "p": 0.99
+    },
+    {
+     "w": "rua.",
+     "ini": 5.36,
+     "fim": 5.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.04,
+   "fim": 8.14,
+   "texto": "O caganére estaria dando mau exemplo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 6.04,
+     "fim": 6.18,
+     "p": 0.98
+    },
+    {
+     "w": "caganére",
+     "ini": 6.18,
+     "fim": 6.66,
+     "p": 0.65
+    },
+    {
+     "w": "estaria",
+     "ini": 6.66,
+     "fim": 7.0,
+     "p": 0.97
+    },
+    {
+     "w": "dando",
+     "ini": 7.0,
+     "fim": 7.26,
+     "p": 1.0
+    },
+    {
+     "w": "mau",
+     "ini": 7.26,
+     "fim": 7.66,
+     "p": 0.3
+    },
+    {
+     "w": "exemplo.",
+     "ini": 7.66,
+     "fim": 8.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.5,
+   "fim": 10.06,
+   "texto": "Resultado?",
+   "palavras": [
+    {
+     "w": "Resultado?",
+     "ini": 9.5,
+     "fim": 10.06,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 10.6,
+   "fim": 11.16,
+   "texto": "Revolta!",
+   "palavras": [
+    {
+     "w": "Revolta!",
+     "ini": 10.6,
+     "fim": 11.16,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 11.44,
+   "fim": 12.54,
+   "texto": "Teve até campanha!",
+   "palavras": [
+    {
+     "w": "Teve",
+     "ini": 11.44,
+     "fim": 11.68,
+     "p": 0.97
+    },
+    {
+     "w": "até",
+     "ini": 11.68,
+     "fim": 11.9,
+     "p": 1.0
+    },
+    {
+     "w": "campanha!",
+     "ini": 11.9,
+     "fim": 12.54,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 13.0,
+   "fim": 14.28,
+   "texto": "Salvem o caganére!",
+   "palavras": [
+    {
+     "w": "Salvem",
+     "ini": 13.0,
+     "fim": 13.44,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 13.44,
+     "fim": 13.6,
+     "p": 0.99
+    },
+    {
+     "w": "caganére!",
+     "ini": 13.6,
+     "fim": 14.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 14.64,
+   "fim": 17.44,
+   "texto": "No ano seguinte, ele voltou para o prezep oficial.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 14.64,
+     "fim": 14.82,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 14.82,
+     "fim": 14.94,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 14.94,
+     "fim": 15.24,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 15.72,
+     "fim": 15.82,
+     "p": 0.99
+    },
+    {
+     "w": "voltou",
+     "ini": 15.82,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 16.3,
+     "fim": 16.46,
+     "p": 0.55
+    },
+    {
+     "w": "o",
+     "ini": 16.46,
+     "fim": 16.5,
+     "p": 1.0
+    },
+    {
+     "w": "prezep",
+     "ini": 16.5,
+     "fim": 16.96,
+     "p": 0.5
+    },
+    {
+     "w": "oficial.",
+     "ini": 16.96,
+     "fim": 17.44,
+     "p": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 17.88,
+   "fim": 22.66,
+   "texto": "E tem gente que entra escondida de madrugada na praça só para mudar o caganére de",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 17.88,
+     "fim": 17.98,
+     "p": 0.95
+    },
+    {
+     "w": "tem",
+     "ini": 17.98,
+     "fim": 18.1,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 18.1,
+     "fim": 18.44,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.44,
+     "fim": 18.68,
+     "p": 0.99
+    },
+    {
+     "w": "entra",
+     "ini": 18.68,
+     "fim": 18.86,
+     "p": 0.9
+    },
+    {
+     "w": "escondida",
+     "ini": 18.86,
+     "fim": 19.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 19.52,
+     "fim": 19.68,
+     "p": 0.99
+    },
+    {
+     "w": "madrugada",
+     "ini": 19.68,
+     "fim": 20.3,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 20.3,
+     "fim": 20.54,
+     "p": 0.99
+    },
+    {
+     "w": "praça",
+     "ini": 20.54,
+     "fim": 20.96,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 20.96,
+     "fim": 21.48,
+     "p": 0.84
+    },
+    {
+     "w": "para",
+     "ini": 21.48,
+     "fim": 21.66,
+     "p": 0.54
+    },
+    {
+     "w": "mudar",
+     "ini": 21.66,
+     "fim": 21.96,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 21.96,
+     "fim": 22.14,
+     "p": 1.0
+    },
+    {
+     "w": "caganére",
+     "ini": 22.14,
+     "fim": 22.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 22.56,
+     "fim": 22.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.66,
+   "fim": 22.92,
+   "texto": "lugar.",
+   "palavras": [
+    {
+     "w": "lugar.",
+     "ini": 22.66,
+     "fim": 22.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.4,
+   "fim": 27.9,
+   "texto": "Se você quiser levar um pra casa, o lugar é a Fira de Santa Lúcia, em frente à",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 23.4,
+     "fim": 23.54,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 23.54,
+     "fim": 23.7,
+     "p": 0.99
+    },
+    {
+     "w": "quiser",
+     "ini": 23.7,
+     "fim": 23.98,
+     "p": 1.0
+    },
+    {
+     "w": "levar",
+     "ini": 23.98,
+     "fim": 24.24,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 24.24,
+     "fim": 24.4,
+     "p": 0.77
+    },
+    {
+     "w": "pra",
+     "ini": 24.4,
+     "fim": 24.52,
+     "p": 0.52
+    },
+    {
+     "w": "casa,",
+     "ini": 24.52,
+     "fim": 24.88,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 25.16,
+     "fim": 25.26,
+     "p": 0.99
+    },
+    {
+     "w": "lugar",
+     "ini": 25.26,
+     "fim": 25.54,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 25.54,
+     "fim": 25.7,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 25.7,
+     "fim": 25.82,
+     "p": 0.92
+    },
+    {
+     "w": "Fira",
+     "ini": 25.82,
+     "fim": 26.1,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 26.1,
+     "fim": 26.28,
+     "p": 0.99
+    },
+    {
+     "w": "Santa",
+     "ini": 26.28,
+     "fim": 26.54,
+     "p": 0.97
+    },
+    {
+     "w": "Lúcia,",
+     "ini": 26.54,
+     "fim": 27.1,
+     "p": 0.76
+    },
+    {
+     "w": "em",
+     "ini": 27.38,
+     "fim": 27.44,
+     "p": 0.97
+    },
+    {
+     "w": "frente",
+     "ini": 27.44,
+     "fim": 27.7,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 27.7,
+     "fim": 27.9,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 27.9,
+   "fim": 28.84,
+   "texto": "Catedral de Barcelona.",
+   "palavras": [
+    {
+     "w": "Catedral",
+     "ini": 27.9,
+     "fim": 28.32,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 28.32,
+     "fim": 28.46,
+     "p": 1.0
+    },
+    {
+     "w": "Barcelona.",
+     "ini": 28.46,
+     "fim": 28.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 28.84,
+   "fim": 35.92,
+   "texto": "É a Fira de Natal mais antiga da cidade, que acontece pelo menos desde 1786.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 28.84,
+     "fim": 29.46,
+     "p": 0.31
+    },
+    {
+     "w": "a",
+     "ini": 29.46,
+     "fim": 29.54,
+     "p": 0.99
+    },
+    {
+     "w": "Fira",
+     "ini": 29.54,
+     "fim": 29.82,
+     "p": 0.01
+    },
+    {
+     "w": "de",
+     "ini": 29.82,
+     "fim": 29.98,
+     "p": 0.99
+    },
+    {
+     "w": "Natal",
+     "ini": 29.98,
+     "fim": 30.34,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 30.34,
+     "fim": 30.76,
+     "p": 0.85
+    },
+    {
+     "w": "antiga",
+     "ini": 30.76,
+     "fim": 31.36,
+     "p": 0.86
+    },
+    {
+     "w": "da",
+     "ini": 31.36,
+     "fim": 31.5,
+     "p": 1.0
+    },
+    {
+     "w": "cidade,",
+     "ini": 31.5,
+     "fim": 31.96,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 32.2,
+     "fim": 32.34,
+     "p": 0.99
+    },
+    {
+     "w": "acontece",
+     "ini": 32.34,
+     "fim": 32.7,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 32.7,
+     "fim": 33.1,
+     "p": 0.93
+    },
+    {
+     "w": "menos",
+     "ini": 33.1,
+     "fim": 33.48,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 33.48,
+     "fim": 33.78,
+     "p": 0.97
+    },
+    {
+     "w": "1786.",
+     "ini": 33.78,
+     "fim": 35.92,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 36.5,
+   "fim": 42.58,
+   "texto": "São centenas de barracas vendendo musgo, árvore, figurinha de prezépio e pilhas de",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 36.5,
+     "fim": 36.72,
+     "p": 0.99
+    },
+    {
+     "w": "centenas",
+     "ini": 36.72,
+     "fim": 37.36,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 37.36,
+     "fim": 37.54,
+     "p": 1.0
+    },
+    {
+     "w": "barracas",
+     "ini": 37.54,
+     "fim": 38.14,
+     "p": 0.88
+    },
+    {
+     "w": "vendendo",
+     "ini": 38.14,
+     "fim": 38.52,
+     "p": 0.99
+    },
+    {
+     "w": "musgo,",
+     "ini": 38.52,
+     "fim": 39.26,
+     "p": 0.94
+    },
+    {
+     "w": "árvore,",
+     "ini": 39.46,
+     "fim": 40.04,
+     "p": 0.99
+    },
+    {
+     "w": "figurinha",
+     "ini": 40.22,
+     "fim": 40.6,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 40.6,
+     "fim": 40.74,
+     "p": 1.0
+    },
+    {
+     "w": "prezépio",
+     "ini": 40.74,
+     "fim": 41.54,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 41.54,
+     "fim": 41.92,
+     "p": 0.76
+    },
+    {
+     "w": "pilhas",
+     "ini": 41.92,
+     "fim": 42.4,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 42.4,
+     "fim": 42.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.58,
+   "fim": 43.78,
+   "texto": "tiós e de caganers.",
+   "palavras": [
+    {
+     "w": "tiós",
+     "ini": 42.58,
+     "fim": 43.1,
+     "p": 0.49
+    },
+    {
+     "w": "e",
+     "ini": 43.1,
+     "fim": 43.18,
+     "p": 0.75
+    },
+    {
+     "w": "de",
+     "ini": 43.18,
+     "fim": 43.28,
+     "p": 0.93
+    },
+    {
+     "w": "caganers.",
+     "ini": 43.28,
+     "fim": 43.78,
+     "p": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 44.18,
+   "fim": 45.32,
+   "texto": "Tudo muito normal.",
+   "palavras": [
+    {
+     "w": "Tudo",
+     "ini": 44.18,
+     "fim": 44.4,
+     "p": 0.99
+    },
+    {
+     "w": "muito",
+     "ini": 44.4,
+     "fim": 44.94,
+     "p": 1.0
+    },
+    {
+     "w": "normal.",
+     "ini": 44.94,
+     "fim": 45.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.92,
+   "fim": 47.1,
+   "texto": "Então, recapitulando.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 45.92,
+     "fim": 46.26,
+     "p": 0.99
+    },
+    {
+     "w": "recapitulando.",
+     "ini": 46.48,
+     "fim": 47.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 47.56,
+   "fim": 52.88,
+   "texto": "Na Cataluña, o natal tem um tronco que você alimenta, cobre, espanca e que faz",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 47.56,
+     "fim": 47.68,
+     "p": 0.99
+    },
+    {
+     "w": "Cataluña,",
+     "ini": 47.68,
+     "fim": 48.3,
+     "p": 0.71
+    },
+    {
+     "w": "o",
+     "ini": 48.52,
+     "fim": 48.6,
+     "p": 0.99
+    },
+    {
+     "w": "natal",
+     "ini": 48.6,
+     "fim": 48.94,
+     "p": 0.71
+    },
+    {
+     "w": "tem",
+     "ini": 48.94,
+     "fim": 49.14,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 49.14,
+     "fim": 49.34,
+     "p": 0.99
+    },
+    {
+     "w": "tronco",
+     "ini": 49.34,
+     "fim": 49.7,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 49.7,
+     "fim": 49.84,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 49.84,
+     "fim": 50.06,
+     "p": 1.0
+    },
+    {
+     "w": "alimenta,",
+     "ini": 50.06,
+     "fim": 50.76,
+     "p": 0.99
+    },
+    {
+     "w": "cobre,",
+     "ini": 51.1,
+     "fim": 51.4,
+     "p": 0.96
+    },
+    {
+     "w": "espanca",
+     "ini": 51.64,
+     "fim": 52.18,
+     "p": 0.9
+    },
+    {
+     "w": "e",
+     "ini": 52.18,
+     "fim": 52.54,
+     "p": 0.85
+    },
+    {
+     "w": "que",
+     "ini": 52.54,
+     "fim": 52.64,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 52.64,
+     "fim": 52.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.88,
+   "fim": 53.88,
+   "texto": "cocô de doce.",
+   "palavras": [
+    {
+     "w": "cocô",
+     "ini": 52.88,
+     "fim": 53.38,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 53.38,
+     "fim": 53.48,
+     "p": 1.0
+    },
+    {
+     "w": "doce.",
+     "ini": 53.48,
+     "fim": 53.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.18,
+   "fim": 57.0,
+   "texto": "E um prezépio com um cara fazendo cocô no cantinho.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 54.18,
+     "fim": 54.32,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 54.32,
+     "fim": 54.42,
+     "p": 0.99
+    },
+    {
+     "w": "prezépio",
+     "ini": 54.42,
+     "fim": 55.0,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 55.0,
+     "fim": 55.2,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 55.2,
+     "fim": 55.38,
+     "p": 0.86
+    },
+    {
+     "w": "cara",
+     "ini": 55.38,
+     "fim": 55.62,
+     "p": 1.0
+    },
+    {
+     "w": "fazendo",
+     "ini": 55.62,
+     "fim": 55.98,
+     "p": 1.0
+    },
+    {
+     "w": "cocô",
+     "ini": 55.98,
+     "fim": 56.42,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 56.42,
+     "fim": 56.52,
+     "p": 0.99
+    },
+    {
+     "w": "cantinho.",
+     "ini": 56.52,
+     "fim": 57.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 57.0,
+   "fim": 58.64,
+   "texto": "E o mais impressionante?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 57.0,
+     "fim": 57.52,
+     "p": 0.35
+    },
+    {
+     "w": "o",
+     "ini": 57.52,
+     "fim": 57.62,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 57.62,
+     "fim": 57.88,
+     "p": 1.0
+    },
+    {
+     "w": "impressionante?",
+     "ini": 57.88,
+     "fim": 58.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 59.08,
+   "fim": 62.04,
+   "texto": "Para eles, isso é a coisa mais normal do mundo.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 59.08,
+     "fim": 59.14,
+     "p": 0.5
+    },
+    {
+     "w": "eles,",
+     "ini": 59.14,
+     "fim": 59.46,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 59.74,
+     "fim": 59.96,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 59.96,
+     "fim": 60.08,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 60.08,
+     "fim": 60.1,
+     "p": 0.98
+    },
+    {
+     "w": "coisa",
+     "ini": 60.1,
+     "fim": 60.34,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 60.34,
+     "fim": 60.86,
+     "p": 0.99
+    },
+    {
+     "w": "normal",
+     "ini": 60.86,
+     "fim": 61.32,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 61.32,
+     "fim": 61.6,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 61.6,
+     "fim": 62.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.44,
+   "fim": 65.94,
+   "texto": "Estranho mesmo é um velhinho invadindo a sua casa pela xaminer.",
+   "palavras": [
+    {
+     "w": "Estranho",
+     "ini": 62.44,
+     "fim": 63.0,
+     "p": 0.95
+    },
+    {
+     "w": "mesmo",
+     "ini": 63.0,
+     "fim": 63.28,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 63.28,
+     "fim": 63.58,
+     "p": 0.87
+    },
+    {
+     "w": "um",
+     "ini": 63.58,
+     "fim": 63.7,
+     "p": 0.99
+    },
+    {
+     "w": "velhinho",
+     "ini": 63.7,
+     "fim": 64.22,
+     "p": 0.99
+    },
+    {
+     "w": "invadindo",
+     "ini": 64.22,
+     "fim": 64.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 64.78,
+     "fim": 64.9,
+     "p": 0.86
+    },
+    {
+     "w": "sua",
+     "ini": 64.9,
+     "fim": 64.98,
+     "p": 1.0
+    },
+    {
+     "w": "casa",
+     "ini": 64.98,
+     "fim": 65.32,
+     "p": 1.0
+    },
+    {
+     "w": "pela",
+     "ini": 65.32,
+     "fim": 65.56,
+     "p": 0.99
+    },
+    {
+     "w": "xaminer.",
+     "ini": 65.56,
+     "fim": 65.94,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 66.42,
+   "fim": 66.72,
+   "texto": "E aí?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 66.42,
+     "fim": 66.56,
+     "p": 0.97
+    },
+    {
+     "w": "aí?",
+     "ini": 66.56,
+     "fim": 66.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 67.1,
+   "fim": 69.48,
+   "texto": "Você teria coragem de levar um tió para casa?",
+   "palavras": [
+    {
+     "w": "Você",
+     "ini": 67.1,
+     "fim": 67.28,
+     "p": 0.97
+    },
+    {
+     "w": "teria",
+     "ini": 67.28,
+     "fim": 67.56,
+     "p": 1.0
+    },
+    {
+     "w": "coragem",
+     "ini": 67.56,
+     "fim": 68.16,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 68.16,
+     "fim": 68.32,
+     "p": 1.0
+    },
+    {
+     "w": "levar",
+     "ini": 68.32,
+     "fim": 68.54,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 68.54,
+     "fim": 68.7,
+     "p": 0.99
+    },
+    {
+     "w": "tió",
+     "ini": 68.7,
+     "fim": 69.08,
+     "p": 0.63
+    },
+    {
+     "w": "para",
+     "ini": 69.08,
+     "fim": 69.18,
+     "p": 0.88
+    },
+    {
+     "w": "casa?",
+     "ini": 69.18,
+     "fim": 69.48,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 69.86,
+   "fim": 70.48,
+   "texto": "Comenta aqui.",
+   "palavras": [
+    {
+     "w": "Comenta",
+     "ini": 69.86,
+     "fim": 70.22,
+     "p": 0.99
+    },
+    {
+     "w": "aqui.",
+     "ini": 70.22,
+     "fim": 70.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 70.92,
+   "fim": 75.0,
+   "texto": "E se inscreve, porque a próxima tradição é ainda mais esquisita.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 70.92,
+     "fim": 71.02,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 71.02,
+     "fim": 71.08,
+     "p": 1.0
+    },
+    {
+     "w": "inscreve,",
+     "ini": 71.08,
+     "fim": 71.66,
+     "p": 0.99
+    },
+    {
+     "w": "porque",
+     "ini": 71.86,
+     "fim": 72.02,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 72.02,
+     "fim": 72.14,
+     "p": 1.0
+    },
+    {
+     "w": "próxima",
+     "ini": 72.14,
+     "fim": 72.54,
+     "p": 1.0
+    },
+    {
+     "w": "tradição",
+     "ini": 72.54,
+     "fim": 73.18,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 73.18,
+     "fim": 73.48,
+     "p": 0.99
+    },
+    {
+     "w": "ainda",
+     "ini": 73.48,
+     "fim": 73.76,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 73.76,
+     "fim": 74.32,
+     "p": 1.0
+    },
+    {
+     "w": "esquisita.",
+     "ini": 74.32,
+     "fim": 75.0,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

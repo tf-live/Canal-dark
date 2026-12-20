@@ -1,0 +1,2773 @@
+{
+ "texto": "Imagina passar o mês de dezembro inteiro dando comida para um pedaço de pau, e cobrindo ele com um cobertorzinho para ele não passar frio. Aí, na véspera de Natal, você pega um bastão e desce a lenha nele, cantando até ele fazer cocô de presente. Parece pesadelo de Natal, mas é tradição e das mais queridas. E calma, que o cocô não para no tronco. No presépio, escondido num cantinho, tem um sujeito fazendo exatamente isso. Bem-vindo ao Natal mais escatológico do planeta. E fica até o final, porque essa história tem até briga com a prefeitura. A gente está na Cataluña, no Nordeste da Espanha, a região de Barcelona. Lá, quem chega primeiro com doce não é o Papai Noel. É ele, o tió de Natal, o tronco de Natal. Mas todo mundo chama pelo apelido. Caga tió. E sim, o nome é literal. O tió é um tronco de verdade, com duas perninhas na frente, uma carinha sorridente pintada na ponta e, na cabeça, uma barretina, o gorrinho vermelho típico dos catalães. A carinha e a barretina, aliás, são coisa recente. O tió raiz era só um tronco bruto, e ele não chega de qualquer jeito. Em muita casa, ele aparece do nada. Em alguns lugares, as famílias vão buscar o tió no bosque, como quem adota um bichinho. A temporada começa no dia 8 de dezembro, dia da imaculada conceição. A partir daí, toda noite, a criançada alimenta o tió. Casca de laranja, pão duro, castanha, fruta seca, um copinho de água. Antigamente, tinha até que endesse vinho, e toda noite, ele ganha o cobertor, para não passar frio. De manhã, a comida sumiu. Mistério. Ou pai com fome. Quanto mais a criança cuida, mais o tió engorda. E quanto mais ele engorda, você já entendeu onde isso vai parar. Aí chega a véspera de Natal. Antigamente, antes da pancadaria, as crianças iam para outro cômodo rezar pelos presentes. Hoje, elas costumam ir para a cozinha, esquentar o bastão no fogo. Enquanto isso, na sala, algum adulto muito suspeito fica sozinho com o tronco. Coincidência, claro. Aí, as crianças voltam, cada uma com o seu bastão, e começam a bater no tió, cantando a música mais sincera do Natal. Caga tió, tió de Nadal! Não faz arenque, que é salgado demais! Faz torrone, que é muito mais gostoso! Aí, alguém levanta o cobertor e... surpresa! Doce, torrone, chocolate, lembrancinha! O tió fez cocô de presente!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.3,
+   "texto": "Imagina passar o mês de dezembro inteiro dando comida para um pedaço de pau,",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.82
+    },
+    {
+     "w": "passar",
+     "ini": 0.44,
+     "fim": 0.72,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 0.72,
+     "fim": 0.88,
+     "p": 0.87
+    },
+    {
+     "w": "mês",
+     "ini": 0.88,
+     "fim": 1.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.04,
+     "fim": 1.18,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 1.18,
+     "fim": 1.64,
+     "p": 0.94
+    },
+    {
+     "w": "inteiro",
+     "ini": 1.64,
+     "fim": 2.24,
+     "p": 0.98
+    },
+    {
+     "w": "dando",
+     "ini": 2.24,
+     "fim": 2.56,
+     "p": 0.93
+    },
+    {
+     "w": "comida",
+     "ini": 2.56,
+     "fim": 3.02,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 3.02,
+     "fim": 3.24,
+     "p": 0.83
+    },
+    {
+     "w": "um",
+     "ini": 3.24,
+     "fim": 3.36,
+     "p": 1.0
+    },
+    {
+     "w": "pedaço",
+     "ini": 3.36,
+     "fim": 3.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 3.86,
+     "fim": 4.02,
+     "p": 1.0
+    },
+    {
+     "w": "pau,",
+     "ini": 4.02,
+     "fim": 4.3,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 4.58,
+   "fim": 7.7,
+   "texto": "e cobrindo ele com um cobertorzinho para ele não passar frio.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 4.58,
+     "fim": 4.86,
+     "p": 0.89
+    },
+    {
+     "w": "cobrindo",
+     "ini": 4.86,
+     "fim": 5.2,
+     "p": 0.87
+    },
+    {
+     "w": "ele",
+     "ini": 5.2,
+     "fim": 5.46,
+     "p": 0.76
+    },
+    {
+     "w": "com",
+     "ini": 5.46,
+     "fim": 5.66,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 5.66,
+     "fim": 5.78,
+     "p": 0.96
+    },
+    {
+     "w": "cobertorzinho",
+     "ini": 5.78,
+     "fim": 6.56,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 6.56,
+     "fim": 6.84,
+     "p": 0.64
+    },
+    {
+     "w": "ele",
+     "ini": 6.84,
+     "fim": 6.98,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 6.98,
+     "fim": 7.12,
+     "p": 0.99
+    },
+    {
+     "w": "passar",
+     "ini": 7.12,
+     "fim": 7.32,
+     "p": 0.99
+    },
+    {
+     "w": "frio.",
+     "ini": 7.32,
+     "fim": 7.7,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 8.18,
+   "fim": 13.36,
+   "texto": "Aí, na véspera de Natal, você pega um bastão e desce a lenha nele,",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 8.18,
+     "fim": 8.46,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 8.8,
+     "fim": 8.92,
+     "p": 1.0
+    },
+    {
+     "w": "véspera",
+     "ini": 8.92,
+     "fim": 9.58,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 9.58,
+     "fim": 9.7,
+     "p": 0.99
+    },
+    {
+     "w": "Natal,",
+     "ini": 9.7,
+     "fim": 10.1,
+     "p": 0.74
+    },
+    {
+     "w": "você",
+     "ini": 10.44,
+     "fim": 10.62,
+     "p": 0.99
+    },
+    {
+     "w": "pega",
+     "ini": 10.62,
+     "fim": 10.96,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 10.96,
+     "fim": 11.12,
+     "p": 0.98
+    },
+    {
+     "w": "bastão",
+     "ini": 11.12,
+     "fim": 11.52,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 11.52,
+     "fim": 12.06,
+     "p": 0.88
+    },
+    {
+     "w": "desce",
+     "ini": 12.06,
+     "fim": 12.62,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 12.62,
+     "fim": 12.72,
+     "p": 0.93
+    },
+    {
+     "w": "lenha",
+     "ini": 12.72,
+     "fim": 12.98,
+     "p": 0.98
+    },
+    {
+     "w": "nele,",
+     "ini": 12.98,
+     "fim": 13.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.58,
+   "fim": 16.76,
+   "texto": "cantando até ele fazer cocô de presente.",
+   "palavras": [
+    {
+     "w": "cantando",
+     "ini": 13.58,
+     "fim": 14.22,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 14.22,
+     "fim": 14.92,
+     "p": 0.82
+    },
+    {
+     "w": "ele",
+     "ini": 14.92,
+     "fim": 15.12,
+     "p": 0.99
+    },
+    {
+     "w": "fazer",
+     "ini": 15.12,
+     "fim": 15.42,
+     "p": 1.0
+    },
+    {
+     "w": "cocô",
+     "ini": 15.42,
+     "fim": 15.86,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 15.86,
+     "fim": 16.36,
+     "p": 0.43
+    },
+    {
+     "w": "presente.",
+     "ini": 16.36,
+     "fim": 16.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.34,
+   "fim": 22.42,
+   "texto": "Parece pesadelo de Natal, mas é tradição e das mais queridas.",
+   "palavras": [
+    {
+     "w": "Parece",
+     "ini": 17.34,
+     "fim": 17.78,
+     "p": 0.99
+    },
+    {
+     "w": "pesadelo",
+     "ini": 17.78,
+     "fim": 18.7,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 18.7,
+     "fim": 18.88,
+     "p": 0.99
+    },
+    {
+     "w": "Natal,",
+     "ini": 18.88,
+     "fim": 19.34,
+     "p": 0.94
+    },
+    {
+     "w": "mas",
+     "ini": 19.54,
+     "fim": 19.9,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 19.9,
+     "fim": 20.12,
+     "p": 1.0
+    },
+    {
+     "w": "tradição",
+     "ini": 20.12,
+     "fim": 20.86,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 20.86,
+     "fim": 21.4,
+     "p": 0.82
+    },
+    {
+     "w": "das",
+     "ini": 21.4,
+     "fim": 21.54,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 21.54,
+     "fim": 21.94,
+     "p": 1.0
+    },
+    {
+     "w": "queridas.",
+     "ini": 21.94,
+     "fim": 22.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.96,
+   "fim": 25.5,
+   "texto": "E calma, que o cocô não para no tronco.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.96,
+     "fim": 23.14,
+     "p": 0.98
+    },
+    {
+     "w": "calma,",
+     "ini": 23.14,
+     "fim": 23.48,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 23.7,
+     "fim": 23.8,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 23.8,
+     "fim": 23.88,
+     "p": 1.0
+    },
+    {
+     "w": "cocô",
+     "ini": 23.88,
+     "fim": 24.24,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 24.24,
+     "fim": 24.54,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 24.54,
+     "fim": 24.92,
+     "p": 0.95
+    },
+    {
+     "w": "no",
+     "ini": 24.92,
+     "fim": 25.1,
+     "p": 1.0
+    },
+    {
+     "w": "tronco.",
+     "ini": 25.1,
+     "fim": 25.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 25.5,
+   "fim": 30.94,
+   "texto": "No presépio, escondido num cantinho, tem um sujeito fazendo exatamente isso.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 25.5,
+     "fim": 26.0,
+     "p": 0.58
+    },
+    {
+     "w": "presépio,",
+     "ini": 26.0,
+     "fim": 26.66,
+     "p": 0.67
+    },
+    {
+     "w": "escondido",
+     "ini": 26.82,
+     "fim": 27.34,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 27.34,
+     "fim": 27.5,
+     "p": 0.85
+    },
+    {
+     "w": "cantinho,",
+     "ini": 27.5,
+     "fim": 28.02,
+     "p": 0.96
+    },
+    {
+     "w": "tem",
+     "ini": 28.28,
+     "fim": 28.44,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 28.44,
+     "fim": 28.6,
+     "p": 0.98
+    },
+    {
+     "w": "sujeito",
+     "ini": 28.6,
+     "fim": 29.04,
+     "p": 1.0
+    },
+    {
+     "w": "fazendo",
+     "ini": 29.04,
+     "fim": 29.44,
+     "p": 1.0
+    },
+    {
+     "w": "exatamente",
+     "ini": 29.44,
+     "fim": 30.16,
+     "p": 0.96
+    },
+    {
+     "w": "isso.",
+     "ini": 30.16,
+     "fim": 30.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.3,
+   "fim": 34.4,
+   "texto": "Bem-vindo ao Natal mais escatológico do planeta.",
+   "palavras": [
+    {
+     "w": "Bem",
+     "ini": 31.3,
+     "fim": 31.56,
+     "p": 0.97
+    },
+    {
+     "w": "-vindo",
+     "ini": 31.56,
+     "fim": 31.96,
+     "p": 0.96
+    },
+    {
+     "w": "ao",
+     "ini": 31.96,
+     "fim": 32.08,
+     "p": 1.0
+    },
+    {
+     "w": "Natal",
+     "ini": 32.08,
+     "fim": 32.52,
+     "p": 0.89
+    },
+    {
+     "w": "mais",
+     "ini": 32.52,
+     "fim": 33.0,
+     "p": 0.65
+    },
+    {
+     "w": "escatológico",
+     "ini": 33.0,
+     "fim": 33.98,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 33.98,
+     "fim": 34.1,
+     "p": 0.99
+    },
+    {
+     "w": "planeta.",
+     "ini": 34.1,
+     "fim": 34.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.96,
+   "fim": 39.1,
+   "texto": "E fica até o final, porque essa história tem até briga com a prefeitura.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 34.96,
+     "fim": 35.14,
+     "p": 0.97
+    },
+    {
+     "w": "fica",
+     "ini": 35.14,
+     "fim": 35.42,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 35.42,
+     "fim": 35.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 35.76,
+     "fim": 35.84,
+     "p": 0.99
+    },
+    {
+     "w": "final,",
+     "ini": 35.84,
+     "fim": 36.06,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 36.38,
+     "fim": 36.62,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 36.62,
+     "fim": 36.8,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 36.8,
+     "fim": 37.24,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 37.24,
+     "fim": 37.54,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 37.54,
+     "fim": 37.8,
+     "p": 0.97
+    },
+    {
+     "w": "briga",
+     "ini": 37.8,
+     "fim": 38.32,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 38.32,
+     "fim": 38.48,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 38.48,
+     "fim": 38.56,
+     "p": 1.0
+    },
+    {
+     "w": "prefeitura.",
+     "ini": 38.56,
+     "fim": 39.1,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 39.7,
+   "fim": 44.04,
+   "texto": "A gente está na Cataluña, no Nordeste da Espanha, a região de Barcelona.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 39.7,
+     "fim": 39.88,
+     "p": 0.98
+    },
+    {
+     "w": "gente",
+     "ini": 39.88,
+     "fim": 40.04,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 40.04,
+     "fim": 40.3,
+     "p": 0.75
+    },
+    {
+     "w": "na",
+     "ini": 40.3,
+     "fim": 40.42,
+     "p": 0.98
+    },
+    {
+     "w": "Cataluña,",
+     "ini": 40.42,
+     "fim": 41.14,
+     "p": 0.85
+    },
+    {
+     "w": "no",
+     "ini": 41.42,
+     "fim": 41.5,
+     "p": 0.99
+    },
+    {
+     "w": "Nordeste",
+     "ini": 41.5,
+     "fim": 41.98,
+     "p": 0.84
+    },
+    {
+     "w": "da",
+     "ini": 41.98,
+     "fim": 42.16,
+     "p": 0.99
+    },
+    {
+     "w": "Espanha,",
+     "ini": 42.16,
+     "fim": 42.64,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 42.94,
+     "fim": 43.02,
+     "p": 0.92
+    },
+    {
+     "w": "região",
+     "ini": 43.02,
+     "fim": 43.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 43.3,
+     "fim": 43.54,
+     "p": 1.0
+    },
+    {
+     "w": "Barcelona.",
+     "ini": 43.54,
+     "fim": 44.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 44.6,
+   "fim": 47.82,
+   "texto": "Lá, quem chega primeiro com doce não é o Papai Noel.",
+   "palavras": [
+    {
+     "w": "Lá,",
+     "ini": 44.6,
+     "fim": 44.86,
+     "p": 0.97
+    },
+    {
+     "w": "quem",
+     "ini": 45.16,
+     "fim": 45.24,
+     "p": 1.0
+    },
+    {
+     "w": "chega",
+     "ini": 45.24,
+     "fim": 45.54,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 45.54,
+     "fim": 46.0,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 46.0,
+     "fim": 46.22,
+     "p": 0.98
+    },
+    {
+     "w": "doce",
+     "ini": 46.22,
+     "fim": 46.66,
+     "p": 0.87
+    },
+    {
+     "w": "não",
+     "ini": 46.66,
+     "fim": 47.1,
+     "p": 0.67
+    },
+    {
+     "w": "é",
+     "ini": 47.1,
+     "fim": 47.34,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 47.34,
+     "fim": 47.42,
+     "p": 0.99
+    },
+    {
+     "w": "Papai",
+     "ini": 47.42,
+     "fim": 47.66,
+     "p": 0.86
+    },
+    {
+     "w": "Noel.",
+     "ini": 47.66,
+     "fim": 47.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 48.36,
+   "fim": 52.0,
+   "texto": "É ele, o tió de Natal, o tronco de Natal.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 48.36,
+     "fim": 48.56,
+     "p": 0.99
+    },
+    {
+     "w": "ele,",
+     "ini": 48.56,
+     "fim": 48.9,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 49.34,
+     "fim": 49.44,
+     "p": 0.99
+    },
+    {
+     "w": "tió",
+     "ini": 49.44,
+     "fim": 49.84,
+     "p": 0.55
+    },
+    {
+     "w": "de",
+     "ini": 49.84,
+     "fim": 50.04,
+     "p": 0.93
+    },
+    {
+     "w": "Natal,",
+     "ini": 50.04,
+     "fim": 50.48,
+     "p": 0.51
+    },
+    {
+     "w": "o",
+     "ini": 50.84,
+     "fim": 50.94,
+     "p": 0.99
+    },
+    {
+     "w": "tronco",
+     "ini": 50.94,
+     "fim": 51.38,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 51.38,
+     "fim": 51.56,
+     "p": 1.0
+    },
+    {
+     "w": "Natal.",
+     "ini": 51.56,
+     "fim": 52.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 52.26,
+   "fim": 54.36,
+   "texto": "Mas todo mundo chama pelo apelido.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 52.26,
+     "fim": 52.54,
+     "p": 0.99
+    },
+    {
+     "w": "todo",
+     "ini": 52.54,
+     "fim": 52.9,
+     "p": 0.98
+    },
+    {
+     "w": "mundo",
+     "ini": 52.9,
+     "fim": 53.3,
+     "p": 0.98
+    },
+    {
+     "w": "chama",
+     "ini": 53.3,
+     "fim": 53.64,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 53.64,
+     "fim": 53.92,
+     "p": 1.0
+    },
+    {
+     "w": "apelido.",
+     "ini": 53.92,
+     "fim": 54.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.36,
+   "fim": 55.48,
+   "texto": "Caga tió.",
+   "palavras": [
+    {
+     "w": "Caga",
+     "ini": 54.36,
+     "fim": 55.06,
+     "p": 0.55
+    },
+    {
+     "w": "tió.",
+     "ini": 55.06,
+     "fim": 55.48,
+     "p": 0.44
+    }
+   ]
+  },
+  {
+   "ini": 55.88,
+   "fim": 58.2,
+   "texto": "E sim, o nome é literal.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 55.88,
+     "fim": 56.14,
+     "p": 0.95
+    },
+    {
+     "w": "sim,",
+     "ini": 56.14,
+     "fim": 56.48,
+     "p": 0.92
+    },
+    {
+     "w": "o",
+     "ini": 56.86,
+     "fim": 57.02,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 57.02,
+     "fim": 57.38,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 57.38,
+     "fim": 57.66,
+     "p": 0.99
+    },
+    {
+     "w": "literal.",
+     "ini": 57.66,
+     "fim": 58.2,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 58.72,
+   "fim": 62.48,
+   "texto": "O tió é um tronco de verdade, com duas perninhas na frente,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 58.72,
+     "fim": 58.86,
+     "p": 0.96
+    },
+    {
+     "w": "tió",
+     "ini": 58.86,
+     "fim": 59.16,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 59.16,
+     "fim": 59.5,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 59.5,
+     "fim": 59.62,
+     "p": 0.99
+    },
+    {
+     "w": "tronco",
+     "ini": 59.62,
+     "fim": 60.04,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 60.04,
+     "fim": 60.22,
+     "p": 0.99
+    },
+    {
+     "w": "verdade,",
+     "ini": 60.22,
+     "fim": 60.66,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 61.04,
+     "fim": 61.22,
+     "p": 1.0
+    },
+    {
+     "w": "duas",
+     "ini": 61.22,
+     "fim": 61.54,
+     "p": 0.97
+    },
+    {
+     "w": "perninhas",
+     "ini": 61.54,
+     "fim": 61.98,
+     "p": 0.85
+    },
+    {
+     "w": "na",
+     "ini": 61.98,
+     "fim": 62.14,
+     "p": 0.99
+    },
+    {
+     "w": "frente,",
+     "ini": 62.14,
+     "fim": 62.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.86,
+   "fim": 67.36,
+   "texto": "uma carinha sorridente pintada na ponta e, na cabeça, uma barretina,",
+   "palavras": [
+    {
+     "w": "uma",
+     "ini": 62.86,
+     "fim": 63.0,
+     "p": 0.99
+    },
+    {
+     "w": "carinha",
+     "ini": 63.0,
+     "fim": 63.36,
+     "p": 0.98
+    },
+    {
+     "w": "sorridente",
+     "ini": 63.36,
+     "fim": 64.0,
+     "p": 0.97
+    },
+    {
+     "w": "pintada",
+     "ini": 64.0,
+     "fim": 64.56,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 64.56,
+     "fim": 64.74,
+     "p": 1.0
+    },
+    {
+     "w": "ponta",
+     "ini": 64.74,
+     "fim": 65.18,
+     "p": 1.0
+    },
+    {
+     "w": "e,",
+     "ini": 65.18,
+     "fim": 65.56,
+     "p": 0.64
+    },
+    {
+     "w": "na",
+     "ini": 65.6,
+     "fim": 65.66,
+     "p": 1.0
+    },
+    {
+     "w": "cabeça,",
+     "ini": 65.66,
+     "fim": 66.04,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 66.44,
+     "fim": 66.6,
+     "p": 1.0
+    },
+    {
+     "w": "barretina,",
+     "ini": 66.6,
+     "fim": 67.36,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 67.66,
+   "fim": 69.98,
+   "texto": "o gorrinho vermelho típico dos catalães.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 67.66,
+     "fim": 67.78,
+     "p": 0.96
+    },
+    {
+     "w": "gorrinho",
+     "ini": 67.78,
+     "fim": 68.06,
+     "p": 0.97
+    },
+    {
+     "w": "vermelho",
+     "ini": 68.06,
+     "fim": 68.62,
+     "p": 0.99
+    },
+    {
+     "w": "típico",
+     "ini": 68.62,
+     "fim": 69.16,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 69.16,
+     "fim": 69.32,
+     "p": 1.0
+    },
+    {
+     "w": "catalães.",
+     "ini": 69.32,
+     "fim": 69.98,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 70.36,
+   "fim": 73.34,
+   "texto": "A carinha e a barretina, aliás, são coisa recente.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 70.36,
+     "fim": 70.5,
+     "p": 1.0
+    },
+    {
+     "w": "carinha",
+     "ini": 70.5,
+     "fim": 70.98,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 70.98,
+     "fim": 71.12,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 71.12,
+     "fim": 71.22,
+     "p": 1.0
+    },
+    {
+     "w": "barretina,",
+     "ini": 71.22,
+     "fim": 71.76,
+     "p": 0.99
+    },
+    {
+     "w": "aliás,",
+     "ini": 71.82,
+     "fim": 72.22,
+     "p": 0.98
+    },
+    {
+     "w": "são",
+     "ini": 72.46,
+     "fim": 72.58,
+     "p": 1.0
+    },
+    {
+     "w": "coisa",
+     "ini": 72.58,
+     "fim": 72.84,
+     "p": 0.99
+    },
+    {
+     "w": "recente.",
+     "ini": 72.84,
+     "fim": 73.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 73.78,
+   "fim": 78.88,
+   "texto": "O tió raiz era só um tronco bruto, e ele não chega de qualquer jeito.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 73.78,
+     "fim": 73.94,
+     "p": 1.0
+    },
+    {
+     "w": "tió",
+     "ini": 73.94,
+     "fim": 74.18,
+     "p": 0.99
+    },
+    {
+     "w": "raiz",
+     "ini": 74.18,
+     "fim": 74.76,
+     "p": 0.92
+    },
+    {
+     "w": "era",
+     "ini": 74.76,
+     "fim": 75.14,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 75.14,
+     "fim": 75.52,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 75.52,
+     "fim": 75.68,
+     "p": 1.0
+    },
+    {
+     "w": "tronco",
+     "ini": 75.68,
+     "fim": 76.1,
+     "p": 0.99
+    },
+    {
+     "w": "bruto,",
+     "ini": 76.1,
+     "fim": 76.56,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 76.9,
+     "fim": 77.2,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 77.2,
+     "fim": 77.38,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 77.38,
+     "fim": 77.68,
+     "p": 1.0
+    },
+    {
+     "w": "chega",
+     "ini": 77.68,
+     "fim": 78.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 78.04,
+     "fim": 78.22,
+     "p": 1.0
+    },
+    {
+     "w": "qualquer",
+     "ini": 78.22,
+     "fim": 78.42,
+     "p": 1.0
+    },
+    {
+     "w": "jeito.",
+     "ini": 78.42,
+     "fim": 78.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 79.24,
+   "fim": 81.56,
+   "texto": "Em muita casa, ele aparece do nada.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 79.24,
+     "fim": 79.42,
+     "p": 0.99
+    },
+    {
+     "w": "muita",
+     "ini": 79.42,
+     "fim": 79.68,
+     "p": 0.99
+    },
+    {
+     "w": "casa,",
+     "ini": 79.68,
+     "fim": 80.16,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 80.32,
+     "fim": 80.5,
+     "p": 1.0
+    },
+    {
+     "w": "aparece",
+     "ini": 80.5,
+     "fim": 80.9,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 80.9,
+     "fim": 81.2,
+     "p": 0.97
+    },
+    {
+     "w": "nada.",
+     "ini": 81.2,
+     "fim": 81.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 81.56,
+   "fim": 86.94,
+   "texto": "Em alguns lugares, as famílias vão buscar o tió no bosque, como quem adota um bichinho.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 81.56,
+     "fim": 82.12,
+     "p": 0.69
+    },
+    {
+     "w": "alguns",
+     "ini": 82.12,
+     "fim": 82.4,
+     "p": 0.99
+    },
+    {
+     "w": "lugares,",
+     "ini": 82.4,
+     "fim": 82.78,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 83.24,
+     "fim": 83.34,
+     "p": 0.99
+    },
+    {
+     "w": "famílias",
+     "ini": 83.34,
+     "fim": 83.74,
+     "p": 1.0
+    },
+    {
+     "w": "vão",
+     "ini": 83.74,
+     "fim": 83.9,
+     "p": 1.0
+    },
+    {
+     "w": "buscar",
+     "ini": 83.9,
+     "fim": 84.26,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.26,
+     "fim": 84.5,
+     "p": 0.99
+    },
+    {
+     "w": "tió",
+     "ini": 84.5,
+     "fim": 84.66,
+     "p": 0.64
+    },
+    {
+     "w": "no",
+     "ini": 84.66,
+     "fim": 84.84,
+     "p": 0.97
+    },
+    {
+     "w": "bosque,",
+     "ini": 84.84,
+     "fim": 85.38,
+     "p": 0.97
+    },
+    {
+     "w": "como",
+     "ini": 85.54,
+     "fim": 85.8,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 85.8,
+     "fim": 86.0,
+     "p": 0.99
+    },
+    {
+     "w": "adota",
+     "ini": 86.0,
+     "fim": 86.34,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 86.34,
+     "fim": 86.5,
+     "p": 0.99
+    },
+    {
+     "w": "bichinho.",
+     "ini": 86.5,
+     "fim": 86.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 87.36,
+   "fim": 91.86,
+   "texto": "A temporada começa no dia 8 de dezembro, dia da imaculada conceição.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 87.36,
+     "fim": 87.5,
+     "p": 0.99
+    },
+    {
+     "w": "temporada",
+     "ini": 87.5,
+     "fim": 87.82,
+     "p": 0.99
+    },
+    {
+     "w": "começa",
+     "ini": 87.82,
+     "fim": 88.36,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 88.36,
+     "fim": 88.62,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 88.62,
+     "fim": 88.82,
+     "p": 1.0
+    },
+    {
+     "w": "8",
+     "ini": 88.82,
+     "fim": 89.16,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 89.16,
+     "fim": 89.36,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 89.36,
+     "fim": 89.9,
+     "p": 0.95
+    },
+    {
+     "w": "dia",
+     "ini": 90.1,
+     "fim": 90.4,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 90.4,
+     "fim": 90.56,
+     "p": 0.99
+    },
+    {
+     "w": "imaculada",
+     "ini": 90.56,
+     "fim": 91.22,
+     "p": 0.86
+    },
+    {
+     "w": "conceição.",
+     "ini": 91.22,
+     "fim": 91.86,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 92.28,
+   "fim": 95.96,
+   "texto": "A partir daí, toda noite, a criançada alimenta o tió.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 92.28,
+     "fim": 92.38,
+     "p": 0.97
+    },
+    {
+     "w": "partir",
+     "ini": 92.38,
+     "fim": 92.66,
+     "p": 1.0
+    },
+    {
+     "w": "daí,",
+     "ini": 92.66,
+     "fim": 93.0,
+     "p": 0.99
+    },
+    {
+     "w": "toda",
+     "ini": 93.42,
+     "fim": 93.58,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 93.58,
+     "fim": 94.02,
+     "p": 0.69
+    },
+    {
+     "w": "a",
+     "ini": 94.34,
+     "fim": 94.46,
+     "p": 1.0
+    },
+    {
+     "w": "criançada",
+     "ini": 94.46,
+     "fim": 94.98,
+     "p": 0.84
+    },
+    {
+     "w": "alimenta",
+     "ini": 94.98,
+     "fim": 95.62,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 95.62,
+     "fim": 95.74,
+     "p": 0.99
+    },
+    {
+     "w": "tió.",
+     "ini": 95.74,
+     "fim": 95.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 96.32,
+   "fim": 101.48,
+   "texto": "Casca de laranja, pão duro, castanha, fruta seca, um copinho de água.",
+   "palavras": [
+    {
+     "w": "Casca",
+     "ini": 96.32,
+     "fim": 96.64,
+     "p": 0.81
+    },
+    {
+     "w": "de",
+     "ini": 96.64,
+     "fim": 96.78,
+     "p": 1.0
+    },
+    {
+     "w": "laranja,",
+     "ini": 96.78,
+     "fim": 97.34,
+     "p": 0.99
+    },
+    {
+     "w": "pão",
+     "ini": 97.64,
+     "fim": 97.78,
+     "p": 0.97
+    },
+    {
+     "w": "duro,",
+     "ini": 97.78,
+     "fim": 98.3,
+     "p": 0.99
+    },
+    {
+     "w": "castanha,",
+     "ini": 98.52,
+     "fim": 99.2,
+     "p": 0.96
+    },
+    {
+     "w": "fruta",
+     "ini": 99.52,
+     "fim": 99.72,
+     "p": 0.94
+    },
+    {
+     "w": "seca,",
+     "ini": 99.72,
+     "fim": 100.28,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 100.58,
+     "fim": 100.7,
+     "p": 0.99
+    },
+    {
+     "w": "copinho",
+     "ini": 100.7,
+     "fim": 101.02,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 101.02,
+     "fim": 101.18,
+     "p": 1.0
+    },
+    {
+     "w": "água.",
+     "ini": 101.18,
+     "fim": 101.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 101.84,
+   "fim": 108.06,
+   "texto": "Antigamente, tinha até que endesse vinho, e toda noite, ele ganha o cobertor, para não passar frio.",
+   "palavras": [
+    {
+     "w": "Antigamente,",
+     "ini": 101.84,
+     "fim": 102.42,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 102.72,
+     "fim": 102.98,
+     "p": 0.98
+    },
+    {
+     "w": "até",
+     "ini": 102.98,
+     "fim": 103.28,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 103.28,
+     "fim": 103.38,
+     "p": 0.92
+    },
+    {
+     "w": "endesse",
+     "ini": 103.38,
+     "fim": 103.7,
+     "p": 0.63
+    },
+    {
+     "w": "vinho,",
+     "ini": 103.7,
+     "fim": 104.2,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 104.6,
+     "fim": 104.76,
+     "p": 0.99
+    },
+    {
+     "w": "toda",
+     "ini": 104.76,
+     "fim": 105.1,
+     "p": 0.99
+    },
+    {
+     "w": "noite,",
+     "ini": 105.1,
+     "fim": 105.62,
+     "p": 0.97
+    },
+    {
+     "w": "ele",
+     "ini": 105.84,
+     "fim": 106.04,
+     "p": 0.98
+    },
+    {
+     "w": "ganha",
+     "ini": 106.04,
+     "fim": 106.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 106.38,
+     "fim": 106.46,
+     "p": 0.98
+    },
+    {
+     "w": "cobertor,",
+     "ini": 106.46,
+     "fim": 107.04,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 107.14,
+     "fim": 107.38,
+     "p": 0.43
+    },
+    {
+     "w": "não",
+     "ini": 107.38,
+     "fim": 107.5,
+     "p": 1.0
+    },
+    {
+     "w": "passar",
+     "ini": 107.5,
+     "fim": 107.68,
+     "p": 0.99
+    },
+    {
+     "w": "frio.",
+     "ini": 107.68,
+     "fim": 108.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 108.06,
+   "fim": 111.48,
+   "texto": "De manhã, a comida sumiu. Mistério.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 108.06,
+     "fim": 108.6,
+     "p": 0.08
+    },
+    {
+     "w": "manhã,",
+     "ini": 108.6,
+     "fim": 109.0,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 109.3,
+     "fim": 109.44,
+     "p": 0.99
+    },
+    {
+     "w": "comida",
+     "ini": 109.44,
+     "fim": 109.7,
+     "p": 1.0
+    },
+    {
+     "w": "sumiu.",
+     "ini": 109.7,
+     "fim": 110.34,
+     "p": 0.99
+    },
+    {
+     "w": "Mistério.",
+     "ini": 110.84,
+     "fim": 111.48,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 111.92,
+   "fim": 113.02,
+   "texto": "Ou pai com fome.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 111.92,
+     "fim": 112.18,
+     "p": 0.9
+    },
+    {
+     "w": "pai",
+     "ini": 112.18,
+     "fim": 112.52,
+     "p": 0.88
+    },
+    {
+     "w": "com",
+     "ini": 112.52,
+     "fim": 112.68,
+     "p": 0.95
+    },
+    {
+     "w": "fome.",
+     "ini": 112.68,
+     "fim": 113.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 113.56,
+   "fim": 116.92,
+   "texto": "Quanto mais a criança cuida, mais o tió engorda.",
+   "palavras": [
+    {
+     "w": "Quanto",
+     "ini": 113.56,
+     "fim": 113.78,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 113.78,
+     "fim": 114.18,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 114.18,
+     "fim": 114.38,
+     "p": 1.0
+    },
+    {
+     "w": "criança",
+     "ini": 114.38,
+     "fim": 114.66,
+     "p": 1.0
+    },
+    {
+     "w": "cuida,",
+     "ini": 114.66,
+     "fim": 115.2,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 115.46,
+     "fim": 115.86,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 115.86,
+     "fim": 116.1,
+     "p": 1.0
+    },
+    {
+     "w": "tió",
+     "ini": 116.1,
+     "fim": 116.3,
+     "p": 0.46
+    },
+    {
+     "w": "engorda.",
+     "ini": 116.3,
+     "fim": 116.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 117.24,
+   "fim": 121.36,
+   "texto": "E quanto mais ele engorda, você já entendeu onde isso vai parar.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 117.24,
+     "fim": 117.34,
+     "p": 0.94
+    },
+    {
+     "w": "quanto",
+     "ini": 117.34,
+     "fim": 117.62,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 117.62,
+     "fim": 118.2,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 118.2,
+     "fim": 118.4,
+     "p": 0.99
+    },
+    {
+     "w": "engorda,",
+     "ini": 118.4,
+     "fim": 118.98,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 119.32,
+     "fim": 119.68,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 119.68,
+     "fim": 119.92,
+     "p": 0.99
+    },
+    {
+     "w": "entendeu",
+     "ini": 119.92,
+     "fim": 120.38,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 120.38,
+     "fim": 120.68,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 120.68,
+     "fim": 120.92,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 120.92,
+     "fim": 121.08,
+     "p": 0.99
+    },
+    {
+     "w": "parar.",
+     "ini": 121.08,
+     "fim": 121.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 121.9,
+   "fim": 123.86,
+   "texto": "Aí chega a véspera de Natal.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 121.9,
+     "fim": 122.18,
+     "p": 0.96
+    },
+    {
+     "w": "chega",
+     "ini": 122.18,
+     "fim": 122.58,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 122.58,
+     "fim": 122.84,
+     "p": 0.78
+    },
+    {
+     "w": "véspera",
+     "ini": 122.84,
+     "fim": 123.34,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 123.34,
+     "fim": 123.46,
+     "p": 0.99
+    },
+    {
+     "w": "Natal.",
+     "ini": 123.46,
+     "fim": 123.86,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 124.18,
+   "fim": 129.8,
+   "texto": "Antigamente, antes da pancadaria, as crianças iam para outro cômodo rezar pelos presentes.",
+   "palavras": [
+    {
+     "w": "Antigamente,",
+     "ini": 124.18,
+     "fim": 124.74,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 125.14,
+     "fim": 125.46,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 125.46,
+     "fim": 125.64,
+     "p": 0.99
+    },
+    {
+     "w": "pancadaria,",
+     "ini": 125.64,
+     "fim": 126.2,
+     "p": 0.95
+    },
+    {
+     "w": "as",
+     "ini": 126.6,
+     "fim": 126.72,
+     "p": 0.99
+    },
+    {
+     "w": "crianças",
+     "ini": 126.72,
+     "fim": 127.04,
+     "p": 1.0
+    },
+    {
+     "w": "iam",
+     "ini": 127.04,
+     "fim": 127.36,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 127.36,
+     "fim": 127.54,
+     "p": 0.76
+    },
+    {
+     "w": "outro",
+     "ini": 127.54,
+     "fim": 127.86,
+     "p": 0.98
+    },
+    {
+     "w": "cômodo",
+     "ini": 127.86,
+     "fim": 128.38,
+     "p": 0.98
+    },
+    {
+     "w": "rezar",
+     "ini": 128.38,
+     "fim": 128.82,
+     "p": 0.94
+    },
+    {
+     "w": "pelos",
+     "ini": 128.82,
+     "fim": 129.1,
+     "p": 1.0
+    },
+    {
+     "w": "presentes.",
+     "ini": 129.1,
+     "fim": 129.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 130.14,
+   "fim": 134.18,
+   "texto": "Hoje, elas costumam ir para a cozinha, esquentar o bastão no fogo.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 130.14,
+     "fim": 130.42,
+     "p": 1.0
+    },
+    {
+     "w": "elas",
+     "ini": 130.64,
+     "fim": 130.86,
+     "p": 1.0
+    },
+    {
+     "w": "costumam",
+     "ini": 130.86,
+     "fim": 131.34,
+     "p": 0.99
+    },
+    {
+     "w": "ir",
+     "ini": 131.34,
+     "fim": 131.52,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 131.52,
+     "fim": 131.68,
+     "p": 0.9
+    },
+    {
+     "w": "a",
+     "ini": 131.68,
+     "fim": 131.76,
+     "p": 0.91
+    },
+    {
+     "w": "cozinha,",
+     "ini": 131.76,
+     "fim": 132.22,
+     "p": 1.0
+    },
+    {
+     "w": "esquentar",
+     "ini": 132.56,
+     "fim": 133.12,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 133.12,
+     "fim": 133.24,
+     "p": 1.0
+    },
+    {
+     "w": "bastão",
+     "ini": 133.24,
+     "fim": 133.62,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 133.62,
+     "fim": 133.76,
+     "p": 0.99
+    },
+    {
+     "w": "fogo.",
+     "ini": 133.76,
+     "fim": 134.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 134.18,
+   "fim": 140.44,
+   "texto": "Enquanto isso, na sala, algum adulto muito suspeito fica sozinho com o tronco.",
+   "palavras": [
+    {
+     "w": "Enquanto",
+     "ini": 134.18,
+     "fim": 134.88,
+     "p": 0.96
+    },
+    {
+     "w": "isso,",
+     "ini": 134.88,
+     "fim": 135.3,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 135.56,
+     "fim": 135.68,
+     "p": 0.99
+    },
+    {
+     "w": "sala,",
+     "ini": 135.68,
+     "fim": 136.12,
+     "p": 1.0
+    },
+    {
+     "w": "algum",
+     "ini": 136.42,
+     "fim": 136.76,
+     "p": 0.99
+    },
+    {
+     "w": "adulto",
+     "ini": 136.76,
+     "fim": 137.34,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 137.34,
+     "fim": 137.82,
+     "p": 0.99
+    },
+    {
+     "w": "suspeito",
+     "ini": 137.82,
+     "fim": 138.62,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 138.62,
+     "fim": 139.02,
+     "p": 0.86
+    },
+    {
+     "w": "sozinho",
+     "ini": 139.02,
+     "fim": 139.7,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 139.7,
+     "fim": 139.94,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 139.94,
+     "fim": 140.06,
+     "p": 0.89
+    },
+    {
+     "w": "tronco.",
+     "ini": 140.06,
+     "fim": 140.44,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 140.94,
+   "fim": 141.82,
+   "texto": "Coincidência, claro.",
+   "palavras": [
+    {
+     "w": "Coincidência,",
+     "ini": 140.94,
+     "fim": 141.52,
+     "p": 0.97
+    },
+    {
+     "w": "claro.",
+     "ini": 141.6,
+     "fim": 141.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 142.34,
+   "fim": 147.44,
+   "texto": "Aí, as crianças voltam, cada uma com o seu bastão, e começam a bater no tió,",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 142.34,
+     "fim": 142.52,
+     "p": 0.94
+    },
+    {
+     "w": "as",
+     "ini": 142.68,
+     "fim": 142.76,
+     "p": 0.99
+    },
+    {
+     "w": "crianças",
+     "ini": 142.76,
+     "fim": 143.0,
+     "p": 1.0
+    },
+    {
+     "w": "voltam,",
+     "ini": 143.0,
+     "fim": 143.68,
+     "p": 0.99
+    },
+    {
+     "w": "cada",
+     "ini": 143.86,
+     "fim": 144.1,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 144.1,
+     "fim": 144.42,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 144.42,
+     "fim": 144.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 144.64,
+     "fim": 144.8,
+     "p": 0.83
+    },
+    {
+     "w": "seu",
+     "ini": 144.8,
+     "fim": 144.94,
+     "p": 1.0
+    },
+    {
+     "w": "bastão,",
+     "ini": 144.94,
+     "fim": 145.4,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 145.56,
+     "fim": 145.82,
+     "p": 0.97
+    },
+    {
+     "w": "começam",
+     "ini": 145.82,
+     "fim": 146.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 146.34,
+     "fim": 146.5,
+     "p": 1.0
+    },
+    {
+     "w": "bater",
+     "ini": 146.5,
+     "fim": 146.9,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 146.9,
+     "fim": 147.12,
+     "p": 0.99
+    },
+    {
+     "w": "tió,",
+     "ini": 147.12,
+     "fim": 147.44,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 147.7,
+   "fim": 150.52,
+   "texto": "cantando a música mais sincera do Natal.",
+   "palavras": [
+    {
+     "w": "cantando",
+     "ini": 147.7,
+     "fim": 148.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 148.16,
+     "fim": 148.26,
+     "p": 0.99
+    },
+    {
+     "w": "música",
+     "ini": 148.26,
+     "fim": 148.64,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 148.64,
+     "fim": 149.2,
+     "p": 0.99
+    },
+    {
+     "w": "sincera",
+     "ini": 149.2,
+     "fim": 149.88,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 149.88,
+     "fim": 150.06,
+     "p": 1.0
+    },
+    {
+     "w": "Natal.",
+     "ini": 150.06,
+     "fim": 150.52,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 150.84,
+   "fim": 152.66,
+   "texto": "Caga tió, tió de Nadal!",
+   "palavras": [
+    {
+     "w": "Caga",
+     "ini": 150.84,
+     "fim": 151.04,
+     "p": 0.57
+    },
+    {
+     "w": "tió,",
+     "ini": 151.04,
+     "fim": 151.5,
+     "p": 0.87
+    },
+    {
+     "w": "tió",
+     "ini": 151.56,
+     "fim": 152.0,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 152.0,
+     "fim": 152.14,
+     "p": 0.99
+    },
+    {
+     "w": "Nadal!",
+     "ini": 152.14,
+     "fim": 152.66,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 152.92,
+   "fim": 154.96,
+   "texto": "Não faz arenque, que é salgado demais!",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 152.92,
+     "fim": 153.06,
+     "p": 0.98
+    },
+    {
+     "w": "faz",
+     "ini": 153.06,
+     "fim": 153.3,
+     "p": 0.99
+    },
+    {
+     "w": "arenque,",
+     "ini": 153.3,
+     "fim": 153.82,
+     "p": 0.64
+    },
+    {
+     "w": "que",
+     "ini": 153.92,
+     "fim": 153.98,
+     "p": 0.9
+    },
+    {
+     "w": "é",
+     "ini": 153.98,
+     "fim": 154.08,
+     "p": 0.99
+    },
+    {
+     "w": "salgado",
+     "ini": 154.08,
+     "fim": 154.5,
+     "p": 0.98
+    },
+    {
+     "w": "demais!",
+     "ini": 154.5,
+     "fim": 154.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 155.5,
+   "fim": 157.96,
+   "texto": "Faz torrone, que é muito mais gostoso!",
+   "palavras": [
+    {
+     "w": "Faz",
+     "ini": 155.5,
+     "fim": 155.66,
+     "p": 0.99
+    },
+    {
+     "w": "torrone,",
+     "ini": 155.66,
+     "fim": 156.26,
+     "p": 0.55
+    },
+    {
+     "w": "que",
+     "ini": 156.42,
+     "fim": 156.5,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 156.5,
+     "fim": 156.6,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 156.6,
+     "fim": 157.0,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 157.0,
+     "fim": 157.28,
+     "p": 1.0
+    },
+    {
+     "w": "gostoso!",
+     "ini": 157.28,
+     "fim": 157.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 158.38,
+   "fim": 160.86,
+   "texto": "Aí, alguém levanta o cobertor e...",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 158.38,
+     "fim": 158.66,
+     "p": 0.93
+    },
+    {
+     "w": "alguém",
+     "ini": 158.76,
+     "fim": 159.02,
+     "p": 1.0
+    },
+    {
+     "w": "levanta",
+     "ini": 159.02,
+     "fim": 159.54,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 159.54,
+     "fim": 159.62,
+     "p": 0.99
+    },
+    {
+     "w": "cobertor",
+     "ini": 159.62,
+     "fim": 160.12,
+     "p": 0.99
+    },
+    {
+     "w": "e...",
+     "ini": 160.12,
+     "fim": 160.86,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 160.86,
+   "fim": 161.32,
+   "texto": "surpresa!",
+   "palavras": [
+    {
+     "w": "surpresa!",
+     "ini": 160.86,
+     "fim": 161.32,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 161.32,
+   "fim": 165.16,
+   "texto": "Doce, torrone, chocolate, lembrancinha!",
+   "palavras": [
+    {
+     "w": "Doce,",
+     "ini": 161.32,
+     "fim": 162.38,
+     "p": 0.59
+    },
+    {
+     "w": "torrone,",
+     "ini": 162.58,
+     "fim": 163.16,
+     "p": 0.84
+    },
+    {
+     "w": "chocolate,",
+     "ini": 163.34,
+     "fim": 163.88,
+     "p": 0.95
+    },
+    {
+     "w": "lembrancinha!",
+     "ini": 164.36,
+     "fim": 165.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 165.54,
+   "fim": 167.56,
+   "texto": "O tió fez cocô de presente!",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 165.54,
+     "fim": 165.66,
+     "p": 0.9
+    },
+    {
+     "w": "tió",
+     "ini": 165.66,
+     "fim": 166.04,
+     "p": 0.19
+    },
+    {
+     "w": "fez",
+     "ini": 166.04,
+     "fim": 166.32,
+     "p": 0.53
+    },
+    {
+     "w": "cocô",
+     "ini": 166.32,
+     "fim": 167.02,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 167.02,
+     "fim": 167.14,
+     "p": 0.99
+    },
+    {
+     "w": "presente!",
+     "ini": 167.14,
+     "fim": 167.56,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

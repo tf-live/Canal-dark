@@ -1,0 +1,678 @@
+{
+ "texto": "Repara nesse prezépio. Pastor, ovelha, os reis magos chegando e, ali no cantinho, um sujeito agachado de calça riada fazendo cocô. Ele se chama Kagané, e na Cataluña ele é uma das figuras mais populares do prezépio, desde o fim do século 17. Dizem que ele aduba a terra, que dá sorte, e que prezépio sem Kagané dá azar. Em 2005, a prefeitura de Barcelona montou o prezépio oficial sem ele. Teve revolta, campanha, salvem o Kagané! E no ano seguinte, ele voltou. Hoje tem Kagané de jogador, de político e até de papai noel. Agora me diz, você colocaria um no seu prezépio?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.12,
+   "texto": "Repara nesse prezépio. Pastor, ovelha, os reis magos chegando e, ali no cantinho, um sujeito",
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 0.0,
+     "fim": 0.42,
+     "p": 0.92
+    },
+    {
+     "w": "nesse",
+     "ini": 0.42,
+     "fim": 0.66,
+     "p": 0.91
+    },
+    {
+     "w": "prezépio.",
+     "ini": 0.66,
+     "fim": 1.28,
+     "p": 0.68
+    },
+    {
+     "w": "Pastor,",
+     "ini": 1.48,
+     "fim": 2.02,
+     "p": 0.58
+    },
+    {
+     "w": "ovelha,",
+     "ini": 2.62,
+     "fim": 3.28,
+     "p": 0.84
+    },
+    {
+     "w": "os",
+     "ini": 3.6,
+     "fim": 3.72,
+     "p": 0.98
+    },
+    {
+     "w": "reis",
+     "ini": 3.72,
+     "fim": 3.92,
+     "p": 0.95
+    },
+    {
+     "w": "magos",
+     "ini": 3.92,
+     "fim": 4.22,
+     "p": 0.95
+    },
+    {
+     "w": "chegando",
+     "ini": 4.22,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "e,",
+     "ini": 4.86,
+     "fim": 5.48,
+     "p": 0.33
+    },
+    {
+     "w": "ali",
+     "ini": 5.56,
+     "fim": 5.64,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 5.64,
+     "fim": 5.78,
+     "p": 0.98
+    },
+    {
+     "w": "cantinho,",
+     "ini": 5.78,
+     "fim": 6.3,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 6.6,
+     "fim": 6.74,
+     "p": 0.98
+    },
+    {
+     "w": "sujeito",
+     "ini": 6.74,
+     "fim": 7.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.12,
+   "fim": 14.06,
+   "texto": "agachado de calça riada fazendo cocô. Ele se chama Kagané, e na Cataluña ele é uma",
+   "palavras": [
+    {
+     "w": "agachado",
+     "ini": 7.12,
+     "fim": 7.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.9,
+     "fim": 8.28,
+     "p": 0.83
+    },
+    {
+     "w": "calça",
+     "ini": 8.28,
+     "fim": 8.58,
+     "p": 0.98
+    },
+    {
+     "w": "riada",
+     "ini": 8.58,
+     "fim": 9.1,
+     "p": 0.78
+    },
+    {
+     "w": "fazendo",
+     "ini": 9.1,
+     "fim": 9.96,
+     "p": 0.87
+    },
+    {
+     "w": "cocô.",
+     "ini": 9.96,
+     "fim": 10.62,
+     "p": 0.95
+    },
+    {
+     "w": "Ele",
+     "ini": 11.0,
+     "fim": 11.2,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 11.2,
+     "fim": 11.36,
+     "p": 1.0
+    },
+    {
+     "w": "chama",
+     "ini": 11.36,
+     "fim": 11.66,
+     "p": 1.0
+    },
+    {
+     "w": "Kagané,",
+     "ini": 11.66,
+     "fim": 12.38,
+     "p": 0.58
+    },
+    {
+     "w": "e",
+     "ini": 12.64,
+     "fim": 12.86,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 12.86,
+     "fim": 12.94,
+     "p": 0.91
+    },
+    {
+     "w": "Cataluña",
+     "ini": 12.94,
+     "fim": 13.56,
+     "p": 0.81
+    },
+    {
+     "w": "ele",
+     "ini": 13.56,
+     "fim": 13.84,
+     "p": 0.65
+    },
+    {
+     "w": "é",
+     "ini": 13.84,
+     "fim": 13.94,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 13.94,
+     "fim": 14.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.06,
+   "fim": 19.92,
+   "texto": "das figuras mais populares do prezépio, desde o fim do século 17. Dizem que ele",
+   "palavras": [
+    {
+     "w": "das",
+     "ini": 14.06,
+     "fim": 14.2,
+     "p": 1.0
+    },
+    {
+     "w": "figuras",
+     "ini": 14.2,
+     "fim": 14.6,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 14.6,
+     "fim": 15.1,
+     "p": 1.0
+    },
+    {
+     "w": "populares",
+     "ini": 15.1,
+     "fim": 15.82,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 15.82,
+     "fim": 15.96,
+     "p": 0.99
+    },
+    {
+     "w": "prezépio,",
+     "ini": 15.96,
+     "fim": 16.56,
+     "p": 0.97
+    },
+    {
+     "w": "desde",
+     "ini": 16.68,
+     "fim": 17.02,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 17.02,
+     "fim": 17.28,
+     "p": 1.0
+    },
+    {
+     "w": "fim",
+     "ini": 17.28,
+     "fim": 17.44,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 17.44,
+     "fim": 17.6,
+     "p": 1.0
+    },
+    {
+     "w": "século",
+     "ini": 17.6,
+     "fim": 17.98,
+     "p": 0.99
+    },
+    {
+     "w": "17.",
+     "ini": 17.98,
+     "fim": 18.6,
+     "p": 0.75
+    },
+    {
+     "w": "Dizem",
+     "ini": 19.26,
+     "fim": 19.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 19.64,
+     "fim": 19.8,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 19.8,
+     "fim": 19.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.92,
+   "fim": 26.9,
+   "texto": "aduba a terra, que dá sorte, e que prezépio sem Kagané dá azar. Em 2005, a prefeitura",
+   "palavras": [
+    {
+     "w": "aduba",
+     "ini": 19.92,
+     "fim": 20.3,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 20.3,
+     "fim": 20.48,
+     "p": 0.96
+    },
+    {
+     "w": "terra,",
+     "ini": 20.48,
+     "fim": 20.84,
+     "p": 0.64
+    },
+    {
+     "w": "que",
+     "ini": 21.1,
+     "fim": 21.24,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 21.24,
+     "fim": 21.34,
+     "p": 0.99
+    },
+    {
+     "w": "sorte,",
+     "ini": 21.34,
+     "fim": 21.84,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 22.18,
+     "fim": 22.26,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 22.26,
+     "fim": 22.36,
+     "p": 1.0
+    },
+    {
+     "w": "prezépio",
+     "ini": 22.36,
+     "fim": 23.04,
+     "p": 0.94
+    },
+    {
+     "w": "sem",
+     "ini": 23.04,
+     "fim": 23.22,
+     "p": 0.96
+    },
+    {
+     "w": "Kagané",
+     "ini": 23.22,
+     "fim": 23.88,
+     "p": 0.93
+    },
+    {
+     "w": "dá",
+     "ini": 23.88,
+     "fim": 24.34,
+     "p": 0.89
+    },
+    {
+     "w": "azar.",
+     "ini": 24.34,
+     "fim": 24.78,
+     "p": 0.88
+    },
+    {
+     "w": "Em",
+     "ini": 25.16,
+     "fim": 25.3,
+     "p": 0.99
+    },
+    {
+     "w": "2005,",
+     "ini": 25.3,
+     "fim": 25.98,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 26.38,
+     "fim": 26.44,
+     "p": 1.0
+    },
+    {
+     "w": "prefeitura",
+     "ini": 26.44,
+     "fim": 26.9,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 26.9,
+   "fim": 33.32,
+   "texto": "de Barcelona montou o prezépio oficial sem ele. Teve revolta, campanha, salvem o Kagané!",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 26.9,
+     "fim": 27.04,
+     "p": 0.77
+    },
+    {
+     "w": "Barcelona",
+     "ini": 27.04,
+     "fim": 27.5,
+     "p": 0.97
+    },
+    {
+     "w": "montou",
+     "ini": 27.5,
+     "fim": 28.02,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 28.02,
+     "fim": 28.12,
+     "p": 0.97
+    },
+    {
+     "w": "prezépio",
+     "ini": 28.12,
+     "fim": 28.6,
+     "p": 0.63
+    },
+    {
+     "w": "oficial",
+     "ini": 28.6,
+     "fim": 29.16,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 29.16,
+     "fim": 29.66,
+     "p": 0.96
+    },
+    {
+     "w": "ele.",
+     "ini": 29.66,
+     "fim": 30.0,
+     "p": 1.0
+    },
+    {
+     "w": "Teve",
+     "ini": 30.32,
+     "fim": 30.56,
+     "p": 0.98
+    },
+    {
+     "w": "revolta,",
+     "ini": 30.56,
+     "fim": 31.28,
+     "p": 0.73
+    },
+    {
+     "w": "campanha,",
+     "ini": 31.44,
+     "fim": 31.96,
+     "p": 0.98
+    },
+    {
+     "w": "salvem",
+     "ini": 32.24,
+     "fim": 32.66,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 32.66,
+     "fim": 32.78,
+     "p": 0.99
+    },
+    {
+     "w": "Kagané!",
+     "ini": 32.78,
+     "fim": 33.32,
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "ini": 33.72,
+   "fim": 40.16,
+   "texto": "E no ano seguinte, ele voltou. Hoje tem Kagané de jogador, de político e até de papai noel.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 33.72,
+     "fim": 33.84,
+     "p": 0.93
+    },
+    {
+     "w": "no",
+     "ini": 33.84,
+     "fim": 33.96,
+     "p": 0.62
+    },
+    {
+     "w": "ano",
+     "ini": 33.96,
+     "fim": 34.1,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 34.1,
+     "fim": 34.34,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 34.84,
+     "fim": 35.04,
+     "p": 0.99
+    },
+    {
+     "w": "voltou.",
+     "ini": 35.04,
+     "fim": 35.48,
+     "p": 1.0
+    },
+    {
+     "w": "Hoje",
+     "ini": 35.9,
+     "fim": 36.12,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 36.12,
+     "fim": 36.36,
+     "p": 0.92
+    },
+    {
+     "w": "Kagané",
+     "ini": 36.36,
+     "fim": 36.86,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 36.86,
+     "fim": 37.06,
+     "p": 0.96
+    },
+    {
+     "w": "jogador,",
+     "ini": 37.06,
+     "fim": 37.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 37.92,
+     "fim": 38.02,
+     "p": 0.99
+    },
+    {
+     "w": "político",
+     "ini": 38.02,
+     "fim": 38.52,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 38.52,
+     "fim": 38.98,
+     "p": 0.87
+    },
+    {
+     "w": "até",
+     "ini": 38.98,
+     "fim": 39.34,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 39.34,
+     "fim": 39.52,
+     "p": 0.99
+    },
+    {
+     "w": "papai",
+     "ini": 39.52,
+     "fim": 39.86,
+     "p": 0.93
+    },
+    {
+     "w": "noel.",
+     "ini": 39.86,
+     "fim": 40.16,
+     "p": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 40.56,
+   "fim": 43.5,
+   "texto": "Agora me diz, você colocaria um no seu prezépio?",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 40.56,
+     "fim": 40.76,
+     "p": 0.99
+    },
+    {
+     "w": "me",
+     "ini": 40.76,
+     "fim": 40.96,
+     "p": 0.84
+    },
+    {
+     "w": "diz,",
+     "ini": 40.96,
+     "fim": 41.2,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 41.56,
+     "fim": 41.8,
+     "p": 0.99
+    },
+    {
+     "w": "colocaria",
+     "ini": 41.8,
+     "fim": 42.36,
+     "p": 0.73
+    },
+    {
+     "w": "um",
+     "ini": 42.36,
+     "fim": 42.64,
+     "p": 0.68
+    },
+    {
+     "w": "no",
+     "ini": 42.64,
+     "fim": 42.8,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 42.8,
+     "fim": 42.92,
+     "p": 1.0
+    },
+    {
+     "w": "prezépio?",
+     "ini": 42.92,
+     "fim": 43.5,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

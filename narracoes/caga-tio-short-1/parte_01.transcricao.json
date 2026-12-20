@@ -1,0 +1,629 @@
+{
+ "texto": "Na Cataluña, na Espanha, as crianças passam o dezembro inteiro dando comida para um tronco. Casca de laranja, pão duro, um copinho de água. E toda noite, um cobertorzinho, para ele não passar frio. Aí, na véspera de Natal, elas pegam um bastão e descem a lenha nele, cantando, Caga Teó! Quando levantam um cobertor, tem doce, torrone, presente! O tronco fez cocô de presente, até que sai um arenque fedido. É o sinal de que acabou. O nome dele? Caga Teó! E sim, é literal! Vídeo completo no canal!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.38,
+   "texto": "Na Cataluña, na Espanha, as crianças passam o dezembro inteiro dando comida para um tronco.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.95
+    },
+    {
+     "w": "Cataluña,",
+     "ini": 0.16,
+     "fim": 0.84,
+     "p": 0.81
+    },
+    {
+     "w": "na",
+     "ini": 1.04,
+     "fim": 1.1,
+     "p": 0.99
+    },
+    {
+     "w": "Espanha,",
+     "ini": 1.1,
+     "fim": 1.56,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 1.88,
+     "fim": 2.0,
+     "p": 0.99
+    },
+    {
+     "w": "crianças",
+     "ini": 2.0,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "passam",
+     "ini": 2.26,
+     "fim": 2.74,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 2.74,
+     "fim": 2.86,
+     "p": 0.43
+    },
+    {
+     "w": "dezembro",
+     "ini": 2.86,
+     "fim": 3.32,
+     "p": 0.92
+    },
+    {
+     "w": "inteiro",
+     "ini": 3.32,
+     "fim": 3.94,
+     "p": 0.95
+    },
+    {
+     "w": "dando",
+     "ini": 3.94,
+     "fim": 4.26,
+     "p": 0.97
+    },
+    {
+     "w": "comida",
+     "ini": 4.26,
+     "fim": 4.66,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 4.66,
+     "fim": 4.88,
+     "p": 0.83
+    },
+    {
+     "w": "um",
+     "ini": 4.88,
+     "fim": 5.02,
+     "p": 0.97
+    },
+    {
+     "w": "tronco.",
+     "ini": 5.02,
+     "fim": 5.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.78,
+   "fim": 8.94,
+   "texto": "Casca de laranja, pão duro, um copinho de água.",
+   "palavras": [
+    {
+     "w": "Casca",
+     "ini": 5.78,
+     "fim": 6.1,
+     "p": 0.68
+    },
+    {
+     "w": "de",
+     "ini": 6.1,
+     "fim": 6.24,
+     "p": 1.0
+    },
+    {
+     "w": "laranja,",
+     "ini": 6.24,
+     "fim": 6.88,
+     "p": 0.98
+    },
+    {
+     "w": "pão",
+     "ini": 7.14,
+     "fim": 7.28,
+     "p": 0.98
+    },
+    {
+     "w": "duro,",
+     "ini": 7.28,
+     "fim": 7.84,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 8.12,
+     "fim": 8.22,
+     "p": 0.97
+    },
+    {
+     "w": "copinho",
+     "ini": 8.22,
+     "fim": 8.5,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 8.5,
+     "fim": 8.68,
+     "p": 1.0
+    },
+    {
+     "w": "água.",
+     "ini": 8.68,
+     "fim": 8.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.48,
+   "fim": 12.78,
+   "texto": "E toda noite, um cobertorzinho, para ele não passar frio.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 9.48,
+     "fim": 9.52,
+     "p": 0.98
+    },
+    {
+     "w": "toda",
+     "ini": 9.52,
+     "fim": 9.88,
+     "p": 0.97
+    },
+    {
+     "w": "noite,",
+     "ini": 9.88,
+     "fim": 10.32,
+     "p": 0.78
+    },
+    {
+     "w": "um",
+     "ini": 10.68,
+     "fim": 10.8,
+     "p": 0.99
+    },
+    {
+     "w": "cobertorzinho,",
+     "ini": 10.8,
+     "fim": 11.54,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 11.76,
+     "fim": 11.92,
+     "p": 0.6
+    },
+    {
+     "w": "ele",
+     "ini": 11.92,
+     "fim": 12.06,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 12.06,
+     "fim": 12.2,
+     "p": 1.0
+    },
+    {
+     "w": "passar",
+     "ini": 12.2,
+     "fim": 12.42,
+     "p": 0.99
+    },
+    {
+     "w": "frio.",
+     "ini": 12.42,
+     "fim": 12.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.18,
+   "fim": 18.58,
+   "texto": "Aí, na véspera de Natal, elas pegam um bastão e descem a lenha nele, cantando,",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 13.18,
+     "fim": 13.5,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 13.76,
+     "fim": 13.92,
+     "p": 1.0
+    },
+    {
+     "w": "véspera",
+     "ini": 13.92,
+     "fim": 14.46,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 14.46,
+     "fim": 14.66,
+     "p": 0.99
+    },
+    {
+     "w": "Natal,",
+     "ini": 14.66,
+     "fim": 15.06,
+     "p": 0.8
+    },
+    {
+     "w": "elas",
+     "ini": 15.32,
+     "fim": 15.42,
+     "p": 0.99
+    },
+    {
+     "w": "pegam",
+     "ini": 15.42,
+     "fim": 15.88,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 15.88,
+     "fim": 16.04,
+     "p": 0.82
+    },
+    {
+     "w": "bastão",
+     "ini": 16.04,
+     "fim": 16.44,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 16.44,
+     "fim": 16.76,
+     "p": 0.97
+    },
+    {
+     "w": "descem",
+     "ini": 16.76,
+     "fim": 17.28,
+     "p": 0.71
+    },
+    {
+     "w": "a",
+     "ini": 17.28,
+     "fim": 17.46,
+     "p": 0.92
+    },
+    {
+     "w": "lenha",
+     "ini": 17.46,
+     "fim": 17.7,
+     "p": 0.98
+    },
+    {
+     "w": "nele,",
+     "ini": 17.7,
+     "fim": 18.02,
+     "p": 0.99
+    },
+    {
+     "w": "cantando,",
+     "ini": 18.06,
+     "fim": 18.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.96,
+   "fim": 19.72,
+   "texto": "Caga Teó!",
+   "palavras": [
+    {
+     "w": "Caga",
+     "ini": 18.96,
+     "fim": 19.18,
+     "p": 0.11
+    },
+    {
+     "w": "Teó!",
+     "ini": 19.18,
+     "fim": 19.72,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 20.22,
+   "fim": 24.46,
+   "texto": "Quando levantam um cobertor, tem doce, torrone, presente!",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 20.22,
+     "fim": 20.46,
+     "p": 0.99
+    },
+    {
+     "w": "levantam",
+     "ini": 20.46,
+     "fim": 21.1,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 21.1,
+     "fim": 21.24,
+     "p": 0.59
+    },
+    {
+     "w": "cobertor,",
+     "ini": 21.24,
+     "fim": 21.7,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 22.04,
+     "fim": 22.26,
+     "p": 0.89
+    },
+    {
+     "w": "doce,",
+     "ini": 22.26,
+     "fim": 22.96,
+     "p": 0.99
+    },
+    {
+     "w": "torrone,",
+     "ini": 23.24,
+     "fim": 23.84,
+     "p": 0.85
+    },
+    {
+     "w": "presente!",
+     "ini": 24.12,
+     "fim": 24.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.46,
+   "fim": 29.76,
+   "texto": "O tronco fez cocô de presente, até que sai um arenque fedido.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 24.46,
+     "fim": 25.32,
+     "p": 0.4
+    },
+    {
+     "w": "tronco",
+     "ini": 25.32,
+     "fim": 25.78,
+     "p": 0.95
+    },
+    {
+     "w": "fez",
+     "ini": 25.78,
+     "fim": 26.0,
+     "p": 0.99
+    },
+    {
+     "w": "cocô",
+     "ini": 26.0,
+     "fim": 26.54,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 26.54,
+     "fim": 26.62,
+     "p": 1.0
+    },
+    {
+     "w": "presente,",
+     "ini": 26.62,
+     "fim": 27.08,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 27.5,
+     "fim": 27.9,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 27.9,
+     "fim": 28.08,
+     "p": 1.0
+    },
+    {
+     "w": "sai",
+     "ini": 28.08,
+     "fim": 28.38,
+     "p": 0.72
+    },
+    {
+     "w": "um",
+     "ini": 28.38,
+     "fim": 28.56,
+     "p": 0.98
+    },
+    {
+     "w": "arenque",
+     "ini": 28.56,
+     "fim": 28.96,
+     "p": 0.72
+    },
+    {
+     "w": "fedido.",
+     "ini": 28.96,
+     "fim": 29.76,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 30.18,
+   "fim": 31.12,
+   "texto": "É o sinal de que acabou.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 30.18,
+     "fim": 30.24,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 30.24,
+     "fim": 30.34,
+     "p": 0.99
+    },
+    {
+     "w": "sinal",
+     "ini": 30.34,
+     "fim": 30.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.64,
+     "fim": 30.76,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 30.76,
+     "fim": 30.84,
+     "p": 0.99
+    },
+    {
+     "w": "acabou.",
+     "ini": 30.84,
+     "fim": 31.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.66,
+   "fim": 32.22,
+   "texto": "O nome dele?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 31.66,
+     "fim": 31.78,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 31.78,
+     "fim": 31.94,
+     "p": 0.99
+    },
+    {
+     "w": "dele?",
+     "ini": 31.94,
+     "fim": 32.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.74,
+   "fim": 33.34,
+   "texto": "Caga Teó!",
+   "palavras": [
+    {
+     "w": "Caga",
+     "ini": 32.74,
+     "fim": 32.98,
+     "p": 0.58
+    },
+    {
+     "w": "Teó!",
+     "ini": 32.98,
+     "fim": 33.34,
+     "p": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 33.8,
+   "fim": 35.1,
+   "texto": "E sim, é literal!",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 33.8,
+     "fim": 33.96,
+     "p": 0.97
+    },
+    {
+     "w": "sim,",
+     "ini": 33.96,
+     "fim": 34.16,
+     "p": 0.94
+    },
+    {
+     "w": "é",
+     "ini": 34.52,
+     "fim": 34.6,
+     "p": 0.99
+    },
+    {
+     "w": "literal!",
+     "ini": 34.6,
+     "fim": 35.1,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 35.7,
+   "fim": 36.98,
+   "texto": "Vídeo completo no canal!",
+   "palavras": [
+    {
+     "w": "Vídeo",
+     "ini": 35.7,
+     "fim": 36.0,
+     "p": 0.92
+    },
+    {
+     "w": "completo",
+     "ini": 36.0,
+     "fim": 36.44,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 36.44,
+     "fim": 36.74,
+     "p": 0.99
+    },
+    {
+     "w": "canal!",
+     "ini": 36.74,
+     "fim": 36.98,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

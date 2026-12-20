@@ -1,0 +1,74 @@
+{
+ "hash": "c874a8c97156873f",
+ "modelo": "eleven_v4",
+ "voz_id": "CstacWqMhJQlnfLPxRG4",
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "modo": "com-tempos",
+   "caracteres": 2334
+  },
+  {
+   "arquivo": "parte_02.mp3",
+   "cenas": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "modo": "com-tempos",
+   "caracteres": 2367
+  },
+  {
+   "arquivo": "parte_03.mp3",
+   "cenas": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "modo": "com-tempos",
+   "caracteres": 1105
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-transcrito: narracoes/bode-de-natal/parte_01.mp3
-transcrito: narracoes/bode-de-natal/parte_02.mp3
-transcrito: narracoes/bode-de-natal/parte_03.mp3
-transcrito: narracoes/polvo/parte_01.mp3
+transcrito: narracoes/caga-tio-short-1/parte_01.mp3
+transcrito: narracoes/caga-tio-short-2/parte_01.mp3
+transcrito: narracoes/caga-tio/parte_01.mp3
+transcrito: narracoes/caga-tio/parte_02.mp3
+transcrito: narracoes/caga-tio/parte_03.mp3
