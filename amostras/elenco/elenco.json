@@ -6,23 +6,20 @@
    {
     "voz_id": "GDzHdQOi6jjf8zaXhCYD",
     "nome": "Raquel - Expressive and Energetic",
-    "origem": "biblioteca",
-    "detalhe": "female young brazilian casual conversational",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"c21e860d9b6dde6739fc2d4adeeebc9b\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"05edfd344ff54e0e531ef7a4a24ece57\"}}"
    },
    {
     "voz_id": "RGymW84CSmfVugnA5tvA",
     "nome": "Roberta - Smooth and Confident",
-    "origem": "biblioteca",
-    "detalhe": "female young brazilian casual conversational",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"c27313f2b25a229a2873531fa5556eb9\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"9912f02c459a87c60021900f89a2e6fe\"}}"
    },
    {
     "voz_id": "ohZOfA9iwlZ5nOsoY7LB",
     "nome": "Roberta - Casual, Engaging and Clear",
-    "origem": "biblioteca",
-    "detalhe": "female young brazilian casual social_media",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"f3618854741f06e19deecccd48e533a9\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"e65a16f62f09bf54a4a56793ce2673af\"}}"
    }
   ]
  },
@@ -33,16 +30,14 @@
    {
     "voz_id": "tafm7ExcoJRarAhYvRDv",
     "nome": "Ester - Natural & engaging",
-    "origem": "biblioteca",
-    "detalhe": "female old brazilian professional narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"a664d735deb125485352765b8484bc3f\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"c088fbce868433c00e2b2d7f7ec9d0f8\"}}"
    },
    {
     "voz_id": "woJb39z6DzSDNXoKKEnJ",
     "nome": "Sara - Didactic & Reliable",
-    "origem": "biblioteca",
-    "detalhe": "female old brazilian professional conversational",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"30a7c192a90fc064efa78b220182f169\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"319fb49b791b4421bc8ae39bc8575f0e\"}}"
    }
   ]
  },
@@ -53,16 +48,14 @@
    {
     "voz_id": "rnJZLKxtlBZt77uIED10",
     "nome": "Sergio - Deep, Resonant and Clear",
-    "origem": "biblioteca",
-    "detalhe": "male old brazilian deep narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"cf7afd89f9bbacfedca983893009509e\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"1b4f0b563c152f8c09fb6337accb971c\"}}"
    },
    {
     "voz_id": "X3j2R63Qu4Gdv6dsU2hB",
     "nome": "Moutella - Brazilian Mentor",
-    "origem": "biblioteca",
-    "detalhe": "male old brazilian calm narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"da7083c6ee4b47a56da11ac9f1e5c17e\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"f67a451b2b36a910cd060268be040d90\"}}"
    }
   ]
  },
@@ -73,16 +66,14 @@
    {
     "voz_id": "hwnuNyWkl9DjdTFykrN6",
     "nome": "Adriano - Deep, Gravelly and Rugged",
-    "origem": "biblioteca",
-    "detalhe": "male middle_aged brazilian calm narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"16bc9339997577555c8d5355fc1bff2c\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"54507cb540ebc1d858e0be0a2936a019\"}}"
    },
    {
     "voz_id": "7i7dgyCkKt4c16dLtwT3",
     "nome": "David - Deep, Gravelly and Resonnat",
-    "origem": "biblioteca",
-    "detalhe": "male middle_aged brazilian deep narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"8e2c64de4e30a6c1aa272795af3d8041\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"be77ade9314ffaa743832f2790619c50\"}}"
    }
   ]
  },
@@ -93,9 +84,8 @@
    {
     "voz_id": "zJ72ys7tsUtDi2rbhNPg",
     "nome": "Begonsi",
-    "origem": "biblioteca",
-    "detalhe": "male old brazilian calm narrative_story",
-    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"00bf109153e8c65b29a6502a17d2f6b5\"}}"
+    "origem": "sua conta",
+    "erro": "HTTP 401: {\"detail\":{\"type\":\"payment_required\",\"code\":\"payment_issue\",\"message\":\"Your subscription has a failed or incomplete payment. Complete the latest invoice to continue usage.\",\"status\":\"payment_issue\",\"request_id\":\"625ba43d7c6457323b41282ec21c022c\"}}"
    }
   ]
  }
