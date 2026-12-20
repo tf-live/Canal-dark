@@ -7,6 +7,8 @@ on:
       - "roteiros/**"
       - "pedidos/**"
       - "config.json"
+      - "scripts/**"
+      - ".github/workflows/**"
   workflow_dispatch:
 
 permissions:
@@ -25,6 +27,10 @@ jobs:
         with:
           fetch-depth: 0
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
       - name: Amostras de voz (quando pedido)
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
@@ -33,7 +39,7 @@ jobs:
           ALT_ELEVENLABS: ${{ secrets.ELEVENLABS }}
           ALT_API_KEY: ${{ secrets.API_KEY }}
           VAR_ELEVENLABS_API_KEY: ${{ vars.ELEVENLABS_API_KEY }}
-        run: python3 scripts/amostras_vozes.py
+        run: python scripts/amostras_vozes.py
 
       - name: Narracoes dos roteiros
         env:
@@ -43,10 +49,10 @@ jobs:
           ALT_ELEVENLABS: ${{ secrets.ELEVENLABS }}
           ALT_API_KEY: ${{ secrets.API_KEY }}
           VAR_ELEVENLABS_API_KEY: ${{ vars.ELEVENLABS_API_KEY }}
-        run: python3 scripts/gerar_narracoes.py
+        run: python scripts/gerar_narracoes.py
 
       - name: Fotos reais (Wikimedia Commons)
-        run: python3 scripts/imagens.py
+        run: python scripts/imagens.py
 
       - name: Cache do modelo de transcricao
         uses: actions/cache@v4
@@ -55,6 +61,7 @@ jobs:
           key: whisper-small-v1
 
       - name: Transcrever narracoes novas (curadoria da fala)
+        continue-on-error: true
         run: |
           precisa=0
           for f in narracoes/*/parte_*.mp3; do
@@ -62,13 +69,14 @@ jobs:
             [ -f "${f%.mp3}.transcricao.json" ] || precisa=1
           done
           if [ "$precisa" = "1" ]; then
-            pip install -q faster-whisper
-            python3 scripts/transcrever.py
+            python -m pip install -q faster-whisper
+            python scripts/transcrever.py
           else
             echo "Nada pra transcrever."
           fi
 
       - name: Salvar resultados no repositorio
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
