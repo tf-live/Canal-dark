@@ -1,5 +1,5 @@
 {
- "hash": "38130fd595983198",
+ "hash": "63b994501d41579d",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -444,7 +444,7 @@
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
    "caracteres": 273,
-   "marca": "2b951d173b87c5f6"
+   "marca": "c5180dc5307d867a"
   },
   {
    "arquivo": "parte_36.mp3",
@@ -667,7 +667,7 @@
    "voz_id": "YNOujSUmHtgN6anjqXPf",
    "modo": "com-tempos",
    "caracteres": 135,
-   "marca": "f13e818cea66dcf6"
+   "marca": "615f2ee6125faddf"
   },
   {
    "arquivo": "parte_54.mp3",
