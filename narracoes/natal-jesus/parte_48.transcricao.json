@@ -1,0 +1,388 @@
+{
+ "texto": "Imagina chegar no palácio do homem mais desconfiado do mundo e perguntar onde está o novo rei. Mateus diz que Herodes ficou perturbado e Jerusalém inteira com ele. Quando Herodes ficava nervoso, todo mundo tinha motivo para ficar também. Ele reuniu os sacerdotes e os escribas e perguntou onde o Messias deveria nascer. A resposta veio na hora.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.56,
+   "texto": "Imagina chegar no palácio do homem mais desconfiado do mundo e perguntar onde está o novo rei.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 0.0,
+     "fim": 0.74,
+     "p": 0.92
+    },
+    {
+     "w": "chegar",
+     "ini": 0.74,
+     "fim": 0.96,
+     "p": 0.96
+    },
+    {
+     "w": "no",
+     "ini": 0.96,
+     "fim": 1.18,
+     "p": 0.98
+    },
+    {
+     "w": "palácio",
+     "ini": 1.18,
+     "fim": 1.64,
+     "p": 0.87
+    },
+    {
+     "w": "do",
+     "ini": 1.64,
+     "fim": 1.8,
+     "p": 0.99
+    },
+    {
+     "w": "homem",
+     "ini": 1.8,
+     "fim": 1.98,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 1.98,
+     "fim": 2.48,
+     "p": 1.0
+    },
+    {
+     "w": "desconfiado",
+     "ini": 2.48,
+     "fim": 3.38,
+     "p": 0.89
+    },
+    {
+     "w": "do",
+     "ini": 3.38,
+     "fim": 3.56,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 3.56,
+     "fim": 4.0,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 4.0,
+     "fim": 4.6,
+     "p": 0.93
+    },
+    {
+     "w": "perguntar",
+     "ini": 4.6,
+     "fim": 5.14,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 5.14,
+     "fim": 5.32,
+     "p": 0.98
+    },
+    {
+     "w": "está",
+     "ini": 5.32,
+     "fim": 5.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 5.62,
+     "fim": 5.74,
+     "p": 0.99
+    },
+    {
+     "w": "novo",
+     "ini": 5.74,
+     "fim": 5.94,
+     "p": 0.98
+    },
+    {
+     "w": "rei.",
+     "ini": 5.94,
+     "fim": 6.56,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 6.8,
+   "fim": 11.68,
+   "texto": "Mateus diz que Herodes ficou perturbado e Jerusalém inteira com ele.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 6.8,
+     "fim": 7.28,
+     "p": 0.81
+    },
+    {
+     "w": "diz",
+     "ini": 7.28,
+     "fim": 7.52,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 7.52,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "Herodes",
+     "ini": 7.76,
+     "fim": 8.08,
+     "p": 0.82
+    },
+    {
+     "w": "ficou",
+     "ini": 8.08,
+     "fim": 8.48,
+     "p": 1.0
+    },
+    {
+     "w": "perturbado",
+     "ini": 8.48,
+     "fim": 9.54,
+     "p": 0.94
+    },
+    {
+     "w": "e",
+     "ini": 9.54,
+     "fim": 9.92,
+     "p": 0.68
+    },
+    {
+     "w": "Jerusalém",
+     "ini": 9.92,
+     "fim": 10.48,
+     "p": 0.93
+    },
+    {
+     "w": "inteira",
+     "ini": 10.48,
+     "fim": 11.2,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 11.2,
+     "fim": 11.4,
+     "p": 1.0
+    },
+    {
+     "w": "ele.",
+     "ini": 11.4,
+     "fim": 11.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 12.12,
+   "fim": 16.08,
+   "texto": "Quando Herodes ficava nervoso, todo mundo tinha motivo para ficar também.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 12.12,
+     "fim": 12.26,
+     "p": 1.0
+    },
+    {
+     "w": "Herodes",
+     "ini": 12.26,
+     "fim": 12.6,
+     "p": 0.98
+    },
+    {
+     "w": "ficava",
+     "ini": 12.6,
+     "fim": 13.04,
+     "p": 1.0
+    },
+    {
+     "w": "nervoso,",
+     "ini": 13.04,
+     "fim": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 13.86,
+     "fim": 14.08,
+     "p": 1.0
+    },
+    {
+     "w": "mundo",
+     "ini": 14.08,
+     "fim": 14.52,
+     "p": 0.94
+    },
+    {
+     "w": "tinha",
+     "ini": 14.52,
+     "fim": 14.82,
+     "p": 0.99
+    },
+    {
+     "w": "motivo",
+     "ini": 14.82,
+     "fim": 15.22,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 15.22,
+     "fim": 15.4,
+     "p": 0.78
+    },
+    {
+     "w": "ficar",
+     "ini": 15.4,
+     "fim": 15.68,
+     "p": 1.0
+    },
+    {
+     "w": "também.",
+     "ini": 15.68,
+     "fim": 16.08,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 16.58,
+   "fim": 21.58,
+   "texto": "Ele reuniu os sacerdotes e os escribas e perguntou onde o Messias deveria nascer.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 16.58,
+     "fim": 16.72,
+     "p": 1.0
+    },
+    {
+     "w": "reuniu",
+     "ini": 16.72,
+     "fim": 17.18,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 17.18,
+     "fim": 17.32,
+     "p": 0.46
+    },
+    {
+     "w": "sacerdotes",
+     "ini": 17.32,
+     "fim": 17.98,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 17.98,
+     "fim": 18.16,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 18.16,
+     "fim": 18.26,
+     "p": 0.92
+    },
+    {
+     "w": "escribas",
+     "ini": 18.26,
+     "fim": 18.8,
+     "p": 0.74
+    },
+    {
+     "w": "e",
+     "ini": 18.8,
+     "fim": 19.14,
+     "p": 0.93
+    },
+    {
+     "w": "perguntou",
+     "ini": 19.14,
+     "fim": 19.66,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 19.66,
+     "fim": 20.06,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 20.06,
+     "fim": 20.16,
+     "p": 0.98
+    },
+    {
+     "w": "Messias",
+     "ini": 20.16,
+     "fim": 20.62,
+     "p": 0.87
+    },
+    {
+     "w": "deveria",
+     "ini": 20.62,
+     "fim": 21.14,
+     "p": 1.0
+    },
+    {
+     "w": "nascer.",
+     "ini": 21.14,
+     "fim": 21.58,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 22.0,
+   "fim": 23.62,
+   "texto": "A resposta veio na hora.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 22.0,
+     "fim": 22.1,
+     "p": 1.0
+    },
+    {
+     "w": "resposta",
+     "ini": 22.1,
+     "fim": 22.5,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 22.5,
+     "fim": 23.06,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 23.06,
+     "fim": 23.32,
+     "p": 0.99
+    },
+    {
+     "w": "hora.",
+     "ini": 23.32,
+     "fim": 23.62,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

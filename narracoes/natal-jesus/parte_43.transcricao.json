@@ -1,0 +1,175 @@
+{
+ "texto": "Agora, Senhor, já podes deixar o Teu servo partirem em paz como prometeste, porque os meus olhos viram a Tua salvação, luz para iluminar as nações.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.5,
+   "texto": "Agora, Senhor, já podes deixar o Teu servo partirem em paz como prometeste,",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.94
+    },
+    {
+     "w": "Senhor,",
+     "ini": 0.58,
+     "fim": 0.8,
+     "p": 0.84
+    },
+    {
+     "w": "já",
+     "ini": 1.5,
+     "fim": 1.7,
+     "p": 0.91
+    },
+    {
+     "w": "podes",
+     "ini": 1.7,
+     "fim": 2.1,
+     "p": 0.82
+    },
+    {
+     "w": "deixar",
+     "ini": 2.1,
+     "fim": 2.52,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 2.52,
+     "fim": 2.68,
+     "p": 0.98
+    },
+    {
+     "w": "Teu",
+     "ini": 2.68,
+     "fim": 2.88,
+     "p": 0.71
+    },
+    {
+     "w": "servo",
+     "ini": 2.88,
+     "fim": 3.28,
+     "p": 0.94
+    },
+    {
+     "w": "partirem",
+     "ini": 3.28,
+     "fim": 3.82,
+     "p": 0.67
+    },
+    {
+     "w": "em",
+     "ini": 3.82,
+     "fim": 3.92,
+     "p": 0.8
+    },
+    {
+     "w": "paz",
+     "ini": 3.92,
+     "fim": 4.26,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 4.26,
+     "fim": 4.64,
+     "p": 0.78
+    },
+    {
+     "w": "prometeste,",
+     "ini": 4.64,
+     "fim": 5.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.1,
+   "fim": 11.72,
+   "texto": "porque os meus olhos viram a Tua salvação, luz para iluminar as nações.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 6.1,
+     "fim": 6.44,
+     "p": 0.95
+    },
+    {
+     "w": "os",
+     "ini": 6.44,
+     "fim": 6.62,
+     "p": 0.99
+    },
+    {
+     "w": "meus",
+     "ini": 6.62,
+     "fim": 6.78,
+     "p": 0.99
+    },
+    {
+     "w": "olhos",
+     "ini": 6.78,
+     "fim": 7.2,
+     "p": 0.99
+    },
+    {
+     "w": "viram",
+     "ini": 7.2,
+     "fim": 7.92,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 7.92,
+     "fim": 8.02,
+     "p": 0.77
+    },
+    {
+     "w": "Tua",
+     "ini": 8.02,
+     "fim": 8.4,
+     "p": 0.78
+    },
+    {
+     "w": "salvação,",
+     "ini": 8.4,
+     "fim": 9.16,
+     "p": 0.95
+    },
+    {
+     "w": "luz",
+     "ini": 9.72,
+     "fim": 10.08,
+     "p": 0.76
+    },
+    {
+     "w": "para",
+     "ini": 10.08,
+     "fim": 10.52,
+     "p": 0.99
+    },
+    {
+     "w": "iluminar",
+     "ini": 10.52,
+     "fim": 11.14,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 11.14,
+     "fim": 11.32,
+     "p": 0.98
+    },
+    {
+     "w": "nações.",
+     "ini": 11.32,
+     "fim": 11.72,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1003 @@
+{
+ "texto": "Spoiler! Ele não queria adorar ninguém. Os magos partiram, e a estrela foi à frente deles até parar sobre o lugar onde estava o menino. Mateus diz que, ao verem a estrela, eles se encheram de alegria. E repara, Mateus fala de uma casa e chama Jesus de menino, não de recém-nascido. Por isso, muitos estudiosos acham que os magos chegaram meses depois, talvez mais de um ano depois. Eles se ajoelharam, adoraram o menino e abriram os seus tesouros. Ouro, incenso e Mirra. Desde os primeiros séculos, os cristãos viram um sentido em cada presente. Ouro para um rei. Incenso que se queimava no culto a Deus. E Mirra usada para perfumar os mortos. Um anúncio de que aquele menino ia sofrer. Avisados em sonho para não voltar até Herodes, os magos voltaram para sua terra por outro caminho. Logo que os magos partiram, José teve outro sonho.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.38,
+   "texto": "Spoiler! Ele não queria adorar ninguém.",
+   "palavras": [
+    {
+     "w": "Spoiler!",
+     "ini": 0.0,
+     "fim": 0.64,
+     "p": 0.95
+    },
+    {
+     "w": "Ele",
+     "ini": 1.0,
+     "fim": 1.18,
+     "p": 0.93
+    },
+    {
+     "w": "não",
+     "ini": 1.18,
+     "fim": 1.34,
+     "p": 1.0
+    },
+    {
+     "w": "queria",
+     "ini": 1.34,
+     "fim": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "adorar",
+     "ini": 1.62,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém.",
+     "ini": 1.94,
+     "fim": 2.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.24,
+   "fim": 9.1,
+   "texto": "Os magos partiram, e a estrela foi à frente deles até parar sobre o lugar onde estava o menino.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 3.24,
+     "fim": 3.42,
+     "p": 0.97
+    },
+    {
+     "w": "magos",
+     "ini": 3.42,
+     "fim": 3.78,
+     "p": 0.94
+    },
+    {
+     "w": "partiram,",
+     "ini": 3.78,
+     "fim": 4.42,
+     "p": 0.72
+    },
+    {
+     "w": "e",
+     "ini": 4.64,
+     "fim": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.86,
+     "fim": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "estrela",
+     "ini": 4.92,
+     "fim": 5.36,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 5.36,
+     "fim": 5.58,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 5.58,
+     "fim": 5.76,
+     "p": 0.67
+    },
+    {
+     "w": "frente",
+     "ini": 5.76,
+     "fim": 5.96,
+     "p": 1.0
+    },
+    {
+     "w": "deles",
+     "ini": 5.96,
+     "fim": 6.36,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 6.36,
+     "fim": 6.86,
+     "p": 0.9
+    },
+    {
+     "w": "parar",
+     "ini": 6.86,
+     "fim": 7.22,
+     "p": 0.99
+    },
+    {
+     "w": "sobre",
+     "ini": 7.22,
+     "fim": 7.54,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 7.54,
+     "fim": 7.68,
+     "p": 1.0
+    },
+    {
+     "w": "lugar",
+     "ini": 7.68,
+     "fim": 7.98,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 7.98,
+     "fim": 8.22,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 8.22,
+     "fim": 8.58,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 8.58,
+     "fim": 8.76,
+     "p": 1.0
+    },
+    {
+     "w": "menino.",
+     "ini": 8.76,
+     "fim": 9.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.48,
+   "fim": 13.5,
+   "texto": "Mateus diz que, ao verem a estrela, eles se encheram de alegria.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 9.48,
+     "fim": 9.9,
+     "p": 0.78
+    },
+    {
+     "w": "diz",
+     "ini": 9.9,
+     "fim": 10.2,
+     "p": 0.98
+    },
+    {
+     "w": "que,",
+     "ini": 10.2,
+     "fim": 10.48,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 10.68,
+     "fim": 10.78,
+     "p": 1.0
+    },
+    {
+     "w": "verem",
+     "ini": 10.78,
+     "fim": 11.08,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 11.08,
+     "fim": 11.24,
+     "p": 0.99
+    },
+    {
+     "w": "estrela,",
+     "ini": 11.24,
+     "fim": 11.66,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 12.0,
+     "fim": 12.1,
+     "p": 0.96
+    },
+    {
+     "w": "se",
+     "ini": 12.1,
+     "fim": 12.32,
+     "p": 0.99
+    },
+    {
+     "w": "encheram",
+     "ini": 12.32,
+     "fim": 12.92,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 12.92,
+     "fim": 13.04,
+     "p": 1.0
+    },
+    {
+     "w": "alegria.",
+     "ini": 13.04,
+     "fim": 13.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.92,
+   "fim": 19.68,
+   "texto": "E repara, Mateus fala de uma casa e chama Jesus de menino, não de recém-nascido.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 13.92,
+     "fim": 14.08,
+     "p": 0.99
+    },
+    {
+     "w": "repara,",
+     "ini": 14.08,
+     "fim": 14.46,
+     "p": 0.95
+    },
+    {
+     "w": "Mateus",
+     "ini": 14.86,
+     "fim": 15.32,
+     "p": 0.98
+    },
+    {
+     "w": "fala",
+     "ini": 15.32,
+     "fim": 15.58,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 15.58,
+     "fim": 15.78,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 15.78,
+     "fim": 15.92,
+     "p": 0.99
+    },
+    {
+     "w": "casa",
+     "ini": 15.92,
+     "fim": 16.42,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 16.42,
+     "fim": 17.0,
+     "p": 0.45
+    },
+    {
+     "w": "chama",
+     "ini": 17.0,
+     "fim": 17.18,
+     "p": 1.0
+    },
+    {
+     "w": "Jesus",
+     "ini": 17.18,
+     "fim": 17.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 17.52,
+     "fim": 17.78,
+     "p": 0.99
+    },
+    {
+     "w": "menino,",
+     "ini": 17.78,
+     "fim": 18.28,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 18.56,
+     "fim": 18.78,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 18.78,
+     "fim": 18.96,
+     "p": 1.0
+    },
+    {
+     "w": "recém",
+     "ini": 18.96,
+     "fim": 19.22,
+     "p": 0.99
+    },
+    {
+     "w": "-nascido.",
+     "ini": 19.22,
+     "fim": 19.68,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 20.02,
+   "fim": 26.18,
+   "texto": "Por isso, muitos estudiosos acham que os magos chegaram meses depois, talvez mais de um ano depois.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 20.02,
+     "fim": 20.22,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 20.22,
+     "fim": 20.44,
+     "p": 1.0
+    },
+    {
+     "w": "muitos",
+     "ini": 20.54,
+     "fim": 20.84,
+     "p": 0.99
+    },
+    {
+     "w": "estudiosos",
+     "ini": 20.84,
+     "fim": 21.72,
+     "p": 0.99
+    },
+    {
+     "w": "acham",
+     "ini": 21.72,
+     "fim": 22.04,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 22.04,
+     "fim": 22.16,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 22.16,
+     "fim": 22.32,
+     "p": 0.99
+    },
+    {
+     "w": "magos",
+     "ini": 22.32,
+     "fim": 22.68,
+     "p": 0.99
+    },
+    {
+     "w": "chegaram",
+     "ini": 22.68,
+     "fim": 23.16,
+     "p": 1.0
+    },
+    {
+     "w": "meses",
+     "ini": 23.16,
+     "fim": 23.58,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 23.58,
+     "fim": 23.94,
+     "p": 1.0
+    },
+    {
+     "w": "talvez",
+     "ini": 24.4,
+     "fim": 24.76,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 24.76,
+     "fim": 25.2,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 25.2,
+     "fim": 25.42,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 25.42,
+     "fim": 25.58,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 25.58,
+     "fim": 25.82,
+     "p": 1.0
+    },
+    {
+     "w": "depois.",
+     "ini": 25.82,
+     "fim": 26.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.18,
+   "fim": 31.2,
+   "texto": "Eles se ajoelharam, adoraram o menino e abriram os seus tesouros.",
+   "palavras": [
+    {
+     "w": "Eles",
+     "ini": 26.18,
+     "fim": 27.04,
+     "p": 0.28
+    },
+    {
+     "w": "se",
+     "ini": 27.04,
+     "fim": 27.24,
+     "p": 1.0
+    },
+    {
+     "w": "ajoelharam,",
+     "ini": 27.24,
+     "fim": 27.84,
+     "p": 0.91
+    },
+    {
+     "w": "adoraram",
+     "ini": 28.16,
+     "fim": 28.8,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 28.8,
+     "fim": 29.0,
+     "p": 0.88
+    },
+    {
+     "w": "menino",
+     "ini": 29.0,
+     "fim": 29.38,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 29.38,
+     "fim": 29.72,
+     "p": 0.93
+    },
+    {
+     "w": "abriram",
+     "ini": 29.72,
+     "fim": 30.24,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 30.24,
+     "fim": 30.42,
+     "p": 0.73
+    },
+    {
+     "w": "seus",
+     "ini": 30.42,
+     "fim": 30.54,
+     "p": 1.0
+    },
+    {
+     "w": "tesouros.",
+     "ini": 30.54,
+     "fim": 31.2,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 31.68,
+   "fim": 33.56,
+   "texto": "Ouro, incenso e Mirra.",
+   "palavras": [
+    {
+     "w": "Ouro,",
+     "ini": 31.68,
+     "fim": 31.98,
+     "p": 0.88
+    },
+    {
+     "w": "incenso",
+     "ini": 32.3,
+     "fim": 32.86,
+     "p": 0.87
+    },
+    {
+     "w": "e",
+     "ini": 32.86,
+     "fim": 33.2,
+     "p": 0.96
+    },
+    {
+     "w": "Mirra.",
+     "ini": 33.2,
+     "fim": 33.56,
+     "p": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 33.96,
+   "fim": 38.14,
+   "texto": "Desde os primeiros séculos, os cristãos viram um sentido em cada presente.",
+   "palavras": [
+    {
+     "w": "Desde",
+     "ini": 33.96,
+     "fim": 34.2,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 34.2,
+     "fim": 34.48,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 34.48,
+     "fim": 34.9,
+     "p": 0.97
+    },
+    {
+     "w": "séculos,",
+     "ini": 34.9,
+     "fim": 35.38,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 35.76,
+     "fim": 35.84,
+     "p": 0.99
+    },
+    {
+     "w": "cristãos",
+     "ini": 35.84,
+     "fim": 36.24,
+     "p": 0.99
+    },
+    {
+     "w": "viram",
+     "ini": 36.24,
+     "fim": 36.62,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 36.62,
+     "fim": 36.76,
+     "p": 0.97
+    },
+    {
+     "w": "sentido",
+     "ini": 36.76,
+     "fim": 37.24,
+     "p": 0.93
+    },
+    {
+     "w": "em",
+     "ini": 37.24,
+     "fim": 37.46,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 37.46,
+     "fim": 37.74,
+     "p": 1.0
+    },
+    {
+     "w": "presente.",
+     "ini": 37.74,
+     "fim": 38.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 38.74,
+   "fim": 39.92,
+   "texto": "Ouro para um rei.",
+   "palavras": [
+    {
+     "w": "Ouro",
+     "ini": 38.74,
+     "fim": 39.12,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 39.12,
+     "fim": 39.5,
+     "p": 0.96
+    },
+    {
+     "w": "um",
+     "ini": 39.5,
+     "fim": 39.64,
+     "p": 0.97
+    },
+    {
+     "w": "rei.",
+     "ini": 39.64,
+     "fim": 39.92,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 40.28,
+   "fim": 42.68,
+   "texto": "Incenso que se queimava no culto a Deus.",
+   "palavras": [
+    {
+     "w": "Incenso",
+     "ini": 40.28,
+     "fim": 40.9,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 40.9,
+     "fim": 41.2,
+     "p": 0.77
+    },
+    {
+     "w": "se",
+     "ini": 41.2,
+     "fim": 41.36,
+     "p": 1.0
+    },
+    {
+     "w": "queimava",
+     "ini": 41.36,
+     "fim": 41.82,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 41.82,
+     "fim": 41.98,
+     "p": 1.0
+    },
+    {
+     "w": "culto",
+     "ini": 41.98,
+     "fim": 42.42,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 42.42,
+     "fim": 42.5,
+     "p": 0.86
+    },
+    {
+     "w": "Deus.",
+     "ini": 42.5,
+     "fim": 42.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 43.16,
+   "fim": 45.88,
+   "texto": "E Mirra usada para perfumar os mortos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 43.16,
+     "fim": 43.4,
+     "p": 0.94
+    },
+    {
+     "w": "Mirra",
+     "ini": 43.4,
+     "fim": 43.74,
+     "p": 0.99
+    },
+    {
+     "w": "usada",
+     "ini": 43.74,
+     "fim": 44.36,
+     "p": 0.91
+    },
+    {
+     "w": "para",
+     "ini": 44.36,
+     "fim": 44.62,
+     "p": 1.0
+    },
+    {
+     "w": "perfumar",
+     "ini": 44.62,
+     "fim": 45.3,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 45.3,
+     "fim": 45.42,
+     "p": 1.0
+    },
+    {
+     "w": "mortos.",
+     "ini": 45.42,
+     "fim": 45.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.36,
+   "fim": 49.04,
+   "texto": "Um anúncio de que aquele menino ia sofrer.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 46.36,
+     "fim": 46.54,
+     "p": 0.97
+    },
+    {
+     "w": "anúncio",
+     "ini": 46.54,
+     "fim": 47.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 47.0,
+     "fim": 47.18,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 47.18,
+     "fim": 47.3,
+     "p": 1.0
+    },
+    {
+     "w": "aquele",
+     "ini": 47.3,
+     "fim": 47.7,
+     "p": 1.0
+    },
+    {
+     "w": "menino",
+     "ini": 47.7,
+     "fim": 48.18,
+     "p": 1.0
+    },
+    {
+     "w": "ia",
+     "ini": 48.18,
+     "fim": 48.54,
+     "p": 0.98
+    },
+    {
+     "w": "sofrer.",
+     "ini": 48.54,
+     "fim": 49.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.04,
+   "fim": 55.78,
+   "texto": "Avisados em sonho para não voltar até Herodes, os magos voltaram para sua terra por outro caminho.",
+   "palavras": [
+    {
+     "w": "Avisados",
+     "ini": 49.04,
+     "fim": 50.1,
+     "p": 0.49
+    },
+    {
+     "w": "em",
+     "ini": 50.1,
+     "fim": 50.3,
+     "p": 1.0
+    },
+    {
+     "w": "sonho",
+     "ini": 50.3,
+     "fim": 50.78,
+     "p": 0.81
+    },
+    {
+     "w": "para",
+     "ini": 50.78,
+     "fim": 50.96,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 50.96,
+     "fim": 51.26,
+     "p": 0.99
+    },
+    {
+     "w": "voltar",
+     "ini": 51.26,
+     "fim": 51.68,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 51.68,
+     "fim": 51.94,
+     "p": 0.99
+    },
+    {
+     "w": "Herodes,",
+     "ini": 51.94,
+     "fim": 52.38,
+     "p": 0.78
+    },
+    {
+     "w": "os",
+     "ini": 52.84,
+     "fim": 52.9,
+     "p": 0.99
+    },
+    {
+     "w": "magos",
+     "ini": 52.9,
+     "fim": 53.26,
+     "p": 0.93
+    },
+    {
+     "w": "voltaram",
+     "ini": 53.26,
+     "fim": 53.8,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 53.8,
+     "fim": 54.0,
+     "p": 0.99
+    },
+    {
+     "w": "sua",
+     "ini": 54.0,
+     "fim": 54.22,
+     "p": 0.61
+    },
+    {
+     "w": "terra",
+     "ini": 54.22,
+     "fim": 54.62,
+     "p": 0.85
+    },
+    {
+     "w": "por",
+     "ini": 54.62,
+     "fim": 55.24,
+     "p": 0.94
+    },
+    {
+     "w": "outro",
+     "ini": 55.24,
+     "fim": 55.48,
+     "p": 1.0
+    },
+    {
+     "w": "caminho.",
+     "ini": 55.48,
+     "fim": 55.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 56.36,
+   "fim": 59.74,
+   "texto": "Logo que os magos partiram, José teve outro sonho.",
+   "palavras": [
+    {
+     "w": "Logo",
+     "ini": 56.36,
+     "fim": 56.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 56.76,
+     "fim": 56.88,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 56.88,
+     "fim": 57.0,
+     "p": 0.99
+    },
+    {
+     "w": "magos",
+     "ini": 57.0,
+     "fim": 57.32,
+     "p": 0.99
+    },
+    {
+     "w": "partiram,",
+     "ini": 57.32,
+     "fim": 57.94,
+     "p": 0.85
+    },
+    {
+     "w": "José",
+     "ini": 58.28,
+     "fim": 58.48,
+     "p": 0.89
+    },
+    {
+     "w": "teve",
+     "ini": 58.48,
+     "fim": 58.8,
+     "p": 1.0
+    },
+    {
+     "w": "outro",
+     "ini": 58.8,
+     "fim": 59.22,
+     "p": 0.99
+    },
+    {
+     "w": "sonho.",
+     "ini": 59.22,
+     "fim": 59.74,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "texto": "As ovelhas se viram!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.12,
+   "texto": "As ovelhas se viram!",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 0.0,
+     "fim": 0.94,
+     "p": 0.64
+    },
+    {
+     "w": "ovelhas",
+     "ini": 0.94,
+     "fim": 1.46,
+     "p": 0.96
+    },
+    {
+     "w": "se",
+     "ini": 1.46,
+     "fim": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "viram!",
+     "ini": 1.62,
+     "fim": 2.12,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

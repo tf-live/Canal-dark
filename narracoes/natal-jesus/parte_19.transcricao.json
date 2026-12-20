@@ -1,0 +1,236 @@
+{
+ "texto": "A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador, porque Ele olhou para a pequenês da Sua serva. Ele derrubou dos tronos os poderosos e levantou os humildes.\"",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.36
+    },
+    {
+     "w": "minha",
+     "ini": 0.12,
+     "fim": 0.34,
+     "p": 0.98
+    },
+    {
+     "w": "alma",
+     "ini": 0.34,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "engrandece",
+     "ini": 0.82,
+     "fim": 1.74,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 1.74,
+     "fim": 1.86,
+     "p": 0.96
+    },
+    {
+     "w": "Senhor,",
+     "ini": 1.86,
+     "fim": 2.14,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.7,
+     "fim": 2.78,
+     "p": 0.67
+    },
+    {
+     "w": "o",
+     "ini": 2.78,
+     "fim": 2.84,
+     "p": 0.91
+    },
+    {
+     "w": "meu",
+     "ini": 2.84,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "espírito",
+     "ini": 2.94,
+     "fim": 3.58,
+     "p": 0.77
+    },
+    {
+     "w": "se",
+     "ini": 3.58,
+     "fim": 3.8,
+     "p": 1.0
+    },
+    {
+     "w": "alegra",
+     "ini": 3.8,
+     "fim": 4.28,
+     "p": 0.76
+    },
+    {
+     "w": "em",
+     "ini": 4.28,
+     "fim": 4.4,
+     "p": 0.99
+    },
+    {
+     "w": "Deus,",
+     "ini": 4.4,
+     "fim": 4.72,
+     "p": 0.99
+    },
+    {
+     "w": "meu",
+     "ini": 5.08,
+     "fim": 5.22,
+     "p": 0.88
+    },
+    {
+     "w": "Salvador,",
+     "ini": 5.22,
+     "fim": 5.8,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 6.42,
+   "fim": 8.94,
+   "texto": "porque Ele olhou para a pequenês da Sua serva.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 6.42,
+     "fim": 6.66,
+     "p": 0.96
+    },
+    {
+     "w": "Ele",
+     "ini": 6.66,
+     "fim": 6.8,
+     "p": 0.8
+    },
+    {
+     "w": "olhou",
+     "ini": 6.8,
+     "fim": 7.16,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 7.16,
+     "fim": 7.4,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 7.4,
+     "fim": 7.52,
+     "p": 0.9
+    },
+    {
+     "w": "pequenês",
+     "ini": 7.52,
+     "fim": 8.06,
+     "p": 0.59
+    },
+    {
+     "w": "da",
+     "ini": 8.06,
+     "fim": 8.18,
+     "p": 0.98
+    },
+    {
+     "w": "Sua",
+     "ini": 8.18,
+     "fim": 8.44,
+     "p": 0.91
+    },
+    {
+     "w": "serva.",
+     "ini": 8.44,
+     "fim": 8.94,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 9.38,
+   "fim": 13.74,
+   "texto": "Ele derrubou dos tronos os poderosos e levantou os humildes.\"",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 9.38,
+     "fim": 9.5,
+     "p": 0.98
+    },
+    {
+     "w": "derrubou",
+     "ini": 9.5,
+     "fim": 10.0,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 10.0,
+     "fim": 10.18,
+     "p": 0.96
+    },
+    {
+     "w": "tronos",
+     "ini": 10.18,
+     "fim": 10.66,
+     "p": 0.76
+    },
+    {
+     "w": "os",
+     "ini": 10.66,
+     "fim": 10.86,
+     "p": 0.94
+    },
+    {
+     "w": "poderosos",
+     "ini": 10.86,
+     "fim": 11.56,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 11.56,
+     "fim": 12.2,
+     "p": 0.77
+    },
+    {
+     "w": "levantou",
+     "ini": 12.2,
+     "fim": 12.78,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 12.78,
+     "fim": 12.96,
+     "p": 0.97
+    },
+    {
+     "w": "humildes.\"",
+     "ini": 12.96,
+     "fim": 13.74,
+     "p": 0.82
+    }
+   ]
+  }
+ ]
+}

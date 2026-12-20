@@ -1,0 +1,90 @@
+{
+ "texto": "Aqui está a serva do Senhor, que aconteça comigo conforme a Sua palavra.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.88,
+   "texto": "Aqui está a serva do Senhor, que aconteça comigo conforme a Sua palavra.",
+   "palavras": [
+    {
+     "w": "Aqui",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.71
+    },
+    {
+     "w": "está",
+     "ini": 0.32,
+     "fim": 0.72,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 0.72,
+     "fim": 0.82,
+     "p": 0.94
+    },
+    {
+     "w": "serva",
+     "ini": 0.82,
+     "fim": 1.32,
+     "p": 0.76
+    },
+    {
+     "w": "do",
+     "ini": 1.32,
+     "fim": 1.4,
+     "p": 0.99
+    },
+    {
+     "w": "Senhor,",
+     "ini": 1.4,
+     "fim": 1.74,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 2.36,
+     "fim": 2.4,
+     "p": 0.96
+    },
+    {
+     "w": "aconteça",
+     "ini": 2.4,
+     "fim": 2.94,
+     "p": 0.85
+    },
+    {
+     "w": "comigo",
+     "ini": 2.94,
+     "fim": 3.32,
+     "p": 1.0
+    },
+    {
+     "w": "conforme",
+     "ini": 3.32,
+     "fim": 4.16,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.16,
+     "fim": 4.16,
+     "p": 0.86
+    },
+    {
+     "w": "Sua",
+     "ini": 4.16,
+     "fim": 4.48,
+     "p": 0.97
+    },
+    {
+     "w": "palavra.",
+     "ini": 4.48,
+     "fim": 4.88,
+     "p": 0.82
+    }
+   ]
+  }
+ ]
+}

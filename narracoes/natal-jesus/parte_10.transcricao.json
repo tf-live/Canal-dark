@@ -1,0 +1,60 @@
+{
+ "texto": "Como isso vai acontecer se eu sou virgem?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "Como isso vai acontecer se eu sou virgem?",
+   "palavras": [
+    {
+     "w": "Como",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.75
+    },
+    {
+     "w": "isso",
+     "ini": 0.24,
+     "fim": 0.48,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 0.48,
+     "fim": 0.7,
+     "p": 0.98
+    },
+    {
+     "w": "acontecer",
+     "ini": 0.7,
+     "fim": 1.3,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 1.3,
+     "fim": 1.78,
+     "p": 0.71
+    },
+    {
+     "w": "eu",
+     "ini": 1.78,
+     "fim": 1.88,
+     "p": 0.99
+    },
+    {
+     "w": "sou",
+     "ini": 1.88,
+     "fim": 2.0,
+     "p": 0.97
+    },
+    {
+     "w": "virgem?",
+     "ini": 2.0,
+     "fim": 2.5,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

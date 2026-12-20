@@ -1,0 +1,2746 @@
+{
+ "texto": "Quando quer falar de uma hospedaria de verdade, como na parábola do Bonsa Maritano, Lucas usa outra palavra. Por isso, estudiosos como Kenneth Bailey, que viveu décadas no Oriente Médio, propõem outra cena. José chega à terra dos seus antepassados e é recebido por parentes, como mandava a hospitalidade. Mas o cômodo de hóspedes já estava cheio, provavelmente de gente que chegou antes para o mesmo recenciamento. Nas casas simples da região, os animais passavam à noite em um canto mais baixo dentro da própria casa, e as mangedoras, os coxos onde eles comiam, ficavam ali. Já no século 2, outra tradição falava de uma gruta, que hoje fica debaixo da basílica da natividade. Numa casa cheia ou numa gruta, o essencial é o mesmo, e Lucas conta o momento mais importante da história humana numa única frase. E ela deu à luz o seu filho primogênito, envolveu o impanos e o deitou numa mangedora, porque não havia lugar para eles no cômodo de hóspedes. Nenhum anjo nessa frase, nenhuma trombeta, uma jovem mãe, um pai cansado e um recém nascido enrolado em panos, como toda mãe cuidadosa fazia com o seu bebê. Imagina o primeiro choro. Maria exausta, segurando o filho pela primeira vez. José ali do lado, sem saber direito o que fazer, mas sem sair de perto. Uma cena que se repete todos os dias no mundo inteiro. Só que, desta vez, era Deus quem chorava no colo da mãe. O criador do universo, deitado no coxo onde os animais comiam. Na cidade, cujo nome quer dizer Casa do Pão. Desde os primeiros séculos, muitos cristãos viram aí um sinal. Aquele menino ia dizer, um dia, eu sou o pão da vida. O apóstolo João resumiu esse mistério assim. O verbo se fez carne e habitou entre nós. E Paulo diria que ele esvaziou a si mesmo e assumiu a forma de servo. Deus não mandou um recado. Ele veio. Naquela mesma noite, nos campos perto de Belém, um grupo de pastores vigiava os rebanhos. Pastor era gente simples, que passava à noite ao relento. Tempos depois, textos de rabinos chegariam a colocar a profissão numa lista de ofícios de má fama. Alguns estudiosos lembram que os campos de Belém criavam ovelhas que iam para os sacrifícios no templo, ali perto. Se for isso, os pastores que cuidavam dos cordeiros do templo foram os primeiros a ver aquele que João Batista chamaria de Cordeiro de Deus.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.24,
+   "texto": "Quando quer falar de uma hospedaria de verdade, como na parábola do Bonsa Maritano, Lucas",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.78
+    },
+    {
+     "w": "quer",
+     "ini": 0.14,
+     "fim": 0.36,
+     "p": 0.98
+    },
+    {
+     "w": "falar",
+     "ini": 0.36,
+     "fim": 0.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 0.66,
+     "fim": 0.92,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 0.92,
+     "fim": 1.02,
+     "p": 0.98
+    },
+    {
+     "w": "hospedaria",
+     "ini": 1.02,
+     "fim": 1.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.54,
+     "fim": 1.82,
+     "p": 0.99
+    },
+    {
+     "w": "verdade,",
+     "ini": 1.82,
+     "fim": 2.28,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 2.66,
+     "fim": 2.86,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 2.86,
+     "fim": 3.0,
+     "p": 0.99
+    },
+    {
+     "w": "parábola",
+     "ini": 3.0,
+     "fim": 3.48,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 3.48,
+     "fim": 3.66,
+     "p": 0.99
+    },
+    {
+     "w": "Bonsa",
+     "ini": 3.66,
+     "fim": 4.02,
+     "p": 0.62
+    },
+    {
+     "w": "Maritano,",
+     "ini": 4.02,
+     "fim": 4.5,
+     "p": 0.93
+    },
+    {
+     "w": "Lucas",
+     "ini": 4.92,
+     "fim": 5.24,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 5.24,
+   "fim": 6.52,
+   "texto": "usa outra palavra.",
+   "palavras": [
+    {
+     "w": "usa",
+     "ini": 5.24,
+     "fim": 5.58,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 5.58,
+     "fim": 6.06,
+     "p": 1.0
+    },
+    {
+     "w": "palavra.",
+     "ini": 6.06,
+     "fim": 6.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.02,
+   "fim": 12.18,
+   "texto": "Por isso, estudiosos como Kenneth Bailey, que viveu décadas no Oriente Médio, propõem",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 7.02,
+     "fim": 7.18,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 7.18,
+     "fim": 7.42,
+     "p": 1.0
+    },
+    {
+     "w": "estudiosos",
+     "ini": 7.5,
+     "fim": 8.24,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 8.24,
+     "fim": 8.44,
+     "p": 0.96
+    },
+    {
+     "w": "Kenneth",
+     "ini": 8.44,
+     "fim": 8.82,
+     "p": 0.97
+    },
+    {
+     "w": "Bailey,",
+     "ini": 8.82,
+     "fim": 9.22,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 9.54,
+     "fim": 9.58,
+     "p": 1.0
+    },
+    {
+     "w": "viveu",
+     "ini": 9.58,
+     "fim": 9.88,
+     "p": 1.0
+    },
+    {
+     "w": "décadas",
+     "ini": 9.88,
+     "fim": 10.44,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 10.44,
+     "fim": 10.72,
+     "p": 0.99
+    },
+    {
+     "w": "Oriente",
+     "ini": 10.72,
+     "fim": 11.04,
+     "p": 0.95
+    },
+    {
+     "w": "Médio,",
+     "ini": 11.04,
+     "fim": 11.44,
+     "p": 0.98
+    },
+    {
+     "w": "propõem",
+     "ini": 11.78,
+     "fim": 12.18,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 12.18,
+   "fim": 12.92,
+   "texto": "outra cena.",
+   "palavras": [
+    {
+     "w": "outra",
+     "ini": 12.18,
+     "fim": 12.52,
+     "p": 1.0
+    },
+    {
+     "w": "cena.",
+     "ini": 12.52,
+     "fim": 12.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.38,
+   "fim": 18.56,
+   "texto": "José chega à terra dos seus antepassados e é recebido por parentes, como mandava",
+   "palavras": [
+    {
+     "w": "José",
+     "ini": 13.38,
+     "fim": 13.78,
+     "p": 0.96
+    },
+    {
+     "w": "chega",
+     "ini": 13.78,
+     "fim": 14.16,
+     "p": 0.99
+    },
+    {
+     "w": "à",
+     "ini": 14.16,
+     "fim": 14.44,
+     "p": 0.89
+    },
+    {
+     "w": "terra",
+     "ini": 14.44,
+     "fim": 14.64,
+     "p": 0.67
+    },
+    {
+     "w": "dos",
+     "ini": 14.64,
+     "fim": 14.86,
+     "p": 0.97
+    },
+    {
+     "w": "seus",
+     "ini": 14.86,
+     "fim": 14.98,
+     "p": 1.0
+    },
+    {
+     "w": "antepassados",
+     "ini": 14.98,
+     "fim": 15.78,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 15.78,
+     "fim": 16.18,
+     "p": 0.87
+    },
+    {
+     "w": "é",
+     "ini": 16.18,
+     "fim": 16.26,
+     "p": 1.0
+    },
+    {
+     "w": "recebido",
+     "ini": 16.26,
+     "fim": 16.72,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 16.72,
+     "fim": 16.96,
+     "p": 1.0
+    },
+    {
+     "w": "parentes,",
+     "ini": 16.96,
+     "fim": 17.64,
+     "p": 0.96
+    },
+    {
+     "w": "como",
+     "ini": 17.84,
+     "fim": 18.04,
+     "p": 1.0
+    },
+    {
+     "w": "mandava",
+     "ini": 18.04,
+     "fim": 18.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.56,
+   "fim": 19.44,
+   "texto": "a hospitalidade.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 18.56,
+     "fim": 18.7,
+     "p": 0.91
+    },
+    {
+     "w": "hospitalidade.",
+     "ini": 18.7,
+     "fim": 19.44,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 19.88,
+   "fim": 25.02,
+   "texto": "Mas o cômodo de hóspedes já estava cheio, provavelmente de gente que chegou antes",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 19.88,
+     "fim": 20.14,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 20.14,
+     "fim": 20.32,
+     "p": 0.97
+    },
+    {
+     "w": "cômodo",
+     "ini": 20.32,
+     "fim": 20.76,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 20.76,
+     "fim": 20.88,
+     "p": 0.99
+    },
+    {
+     "w": "hóspedes",
+     "ini": 20.88,
+     "fim": 21.48,
+     "p": 0.8
+    },
+    {
+     "w": "já",
+     "ini": 21.48,
+     "fim": 21.7,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 21.7,
+     "fim": 21.98,
+     "p": 0.99
+    },
+    {
+     "w": "cheio,",
+     "ini": 21.98,
+     "fim": 22.5,
+     "p": 1.0
+    },
+    {
+     "w": "provavelmente",
+     "ini": 22.8,
+     "fim": 23.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.54,
+     "fim": 23.74,
+     "p": 0.94
+    },
+    {
+     "w": "gente",
+     "ini": 23.74,
+     "fim": 24.0,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 24.0,
+     "fim": 24.22,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 24.22,
+     "fim": 24.44,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 24.44,
+     "fim": 25.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.02,
+   "fim": 26.52,
+   "texto": "para o mesmo recenciamento.",
+   "palavras": [
+    {
+     "w": "para",
+     "ini": 25.02,
+     "fim": 25.3,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 25.3,
+     "fim": 25.44,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 25.44,
+     "fim": 25.68,
+     "p": 1.0
+    },
+    {
+     "w": "recenciamento.",
+     "ini": 25.68,
+     "fim": 26.52,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 26.52,
+   "fim": 32.26,
+   "texto": "Nas casas simples da região, os animais passavam à noite em um canto mais baixo dentro da",
+   "palavras": [
+    {
+     "w": "Nas",
+     "ini": 26.52,
+     "fim": 27.18,
+     "p": 0.11
+    },
+    {
+     "w": "casas",
+     "ini": 27.18,
+     "fim": 27.54,
+     "p": 0.91
+    },
+    {
+     "w": "simples",
+     "ini": 27.54,
+     "fim": 27.92,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 27.92,
+     "fim": 28.12,
+     "p": 0.99
+    },
+    {
+     "w": "região,",
+     "ini": 28.12,
+     "fim": 28.48,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 28.86,
+     "fim": 28.98,
+     "p": 1.0
+    },
+    {
+     "w": "animais",
+     "ini": 28.98,
+     "fim": 29.36,
+     "p": 0.99
+    },
+    {
+     "w": "passavam",
+     "ini": 29.36,
+     "fim": 29.88,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 29.88,
+     "fim": 30.06,
+     "p": 0.64
+    },
+    {
+     "w": "noite",
+     "ini": 30.06,
+     "fim": 30.28,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 30.28,
+     "fim": 30.46,
+     "p": 0.45
+    },
+    {
+     "w": "um",
+     "ini": 30.46,
+     "fim": 30.56,
+     "p": 1.0
+    },
+    {
+     "w": "canto",
+     "ini": 30.56,
+     "fim": 30.88,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 30.88,
+     "fim": 31.08,
+     "p": 1.0
+    },
+    {
+     "w": "baixo",
+     "ini": 31.08,
+     "fim": 31.52,
+     "p": 0.98
+    },
+    {
+     "w": "dentro",
+     "ini": 31.52,
+     "fim": 31.98,
+     "p": 0.57
+    },
+    {
+     "w": "da",
+     "ini": 31.98,
+     "fim": 32.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.26,
+   "fim": 37.1,
+   "texto": "própria casa, e as mangedoras, os coxos onde eles comiam, ficavam ali.",
+   "palavras": [
+    {
+     "w": "própria",
+     "ini": 32.26,
+     "fim": 32.64,
+     "p": 1.0
+    },
+    {
+     "w": "casa,",
+     "ini": 32.64,
+     "fim": 33.06,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 33.38,
+     "fim": 33.56,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 33.56,
+     "fim": 33.7,
+     "p": 0.98
+    },
+    {
+     "w": "mangedoras,",
+     "ini": 33.7,
+     "fim": 34.3,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 34.64,
+     "fim": 34.88,
+     "p": 0.99
+    },
+    {
+     "w": "coxos",
+     "ini": 34.88,
+     "fim": 35.26,
+     "p": 0.95
+    },
+    {
+     "w": "onde",
+     "ini": 35.26,
+     "fim": 35.52,
+     "p": 0.94
+    },
+    {
+     "w": "eles",
+     "ini": 35.52,
+     "fim": 35.74,
+     "p": 0.98
+    },
+    {
+     "w": "comiam,",
+     "ini": 35.74,
+     "fim": 36.12,
+     "p": 0.98
+    },
+    {
+     "w": "ficavam",
+     "ini": 36.44,
+     "fim": 36.84,
+     "p": 0.99
+    },
+    {
+     "w": "ali.",
+     "ini": 36.84,
+     "fim": 37.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 37.5,
+   "fim": 43.24,
+   "texto": "Já no século 2, outra tradição falava de uma gruta, que hoje fica debaixo da basílica",
+   "palavras": [
+    {
+     "w": "Já",
+     "ini": 37.5,
+     "fim": 37.74,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 37.74,
+     "fim": 37.88,
+     "p": 0.99
+    },
+    {
+     "w": "século",
+     "ini": 37.88,
+     "fim": 38.18,
+     "p": 0.99
+    },
+    {
+     "w": "2,",
+     "ini": 38.18,
+     "fim": 38.52,
+     "p": 0.78
+    },
+    {
+     "w": "outra",
+     "ini": 38.98,
+     "fim": 39.3,
+     "p": 1.0
+    },
+    {
+     "w": "tradição",
+     "ini": 39.3,
+     "fim": 39.86,
+     "p": 0.99
+    },
+    {
+     "w": "falava",
+     "ini": 39.86,
+     "fim": 40.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 40.3,
+     "fim": 40.46,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 40.46,
+     "fim": 40.58,
+     "p": 0.99
+    },
+    {
+     "w": "gruta,",
+     "ini": 40.58,
+     "fim": 41.06,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 41.4,
+     "fim": 41.54,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 41.54,
+     "fim": 41.76,
+     "p": 0.99
+    },
+    {
+     "w": "fica",
+     "ini": 41.76,
+     "fim": 42.06,
+     "p": 1.0
+    },
+    {
+     "w": "debaixo",
+     "ini": 42.06,
+     "fim": 42.6,
+     "p": 0.93
+    },
+    {
+     "w": "da",
+     "ini": 42.6,
+     "fim": 42.74,
+     "p": 0.99
+    },
+    {
+     "w": "basílica",
+     "ini": 42.74,
+     "fim": 43.24,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 43.24,
+   "fim": 44.04,
+   "texto": "da natividade.",
+   "palavras": [
+    {
+     "w": "da",
+     "ini": 43.24,
+     "fim": 43.42,
+     "p": 0.98
+    },
+    {
+     "w": "natividade.",
+     "ini": 43.42,
+     "fim": 44.04,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 44.52,
+   "fim": 50.72,
+   "texto": "Numa casa cheia ou numa gruta, o essencial é o mesmo, e Lucas conta o momento mais",
+   "palavras": [
+    {
+     "w": "Numa",
+     "ini": 44.52,
+     "fim": 44.72,
+     "p": 0.95
+    },
+    {
+     "w": "casa",
+     "ini": 44.72,
+     "fim": 44.98,
+     "p": 1.0
+    },
+    {
+     "w": "cheia",
+     "ini": 44.98,
+     "fim": 45.6,
+     "p": 1.0
+    },
+    {
+     "w": "ou",
+     "ini": 45.6,
+     "fim": 45.88,
+     "p": 0.79
+    },
+    {
+     "w": "numa",
+     "ini": 45.88,
+     "fim": 46.04,
+     "p": 0.97
+    },
+    {
+     "w": "gruta,",
+     "ini": 46.04,
+     "fim": 46.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 46.76,
+     "fim": 46.88,
+     "p": 1.0
+    },
+    {
+     "w": "essencial",
+     "ini": 46.88,
+     "fim": 47.44,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 47.44,
+     "fim": 47.74,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 47.74,
+     "fim": 47.86,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo,",
+     "ini": 47.86,
+     "fim": 48.14,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 48.6,
+     "fim": 48.78,
+     "p": 0.99
+    },
+    {
+     "w": "Lucas",
+     "ini": 48.78,
+     "fim": 49.1,
+     "p": 0.83
+    },
+    {
+     "w": "conta",
+     "ini": 49.1,
+     "fim": 49.76,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 49.76,
+     "fim": 49.88,
+     "p": 0.87
+    },
+    {
+     "w": "momento",
+     "ini": 49.88,
+     "fim": 50.22,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 50.22,
+     "fim": 50.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 50.72,
+   "fim": 54.34,
+   "texto": "importante da história humana numa única frase.",
+   "palavras": [
+    {
+     "w": "importante",
+     "ini": 50.72,
+     "fim": 51.36,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 51.36,
+     "fim": 51.64,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 51.64,
+     "fim": 52.04,
+     "p": 0.99
+    },
+    {
+     "w": "humana",
+     "ini": 52.04,
+     "fim": 52.92,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 52.92,
+     "fim": 53.2,
+     "p": 0.62
+    },
+    {
+     "w": "única",
+     "ini": 53.2,
+     "fim": 53.84,
+     "p": 1.0
+    },
+    {
+     "w": "frase.",
+     "ini": 53.84,
+     "fim": 54.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.94,
+   "fim": 61.12,
+   "texto": "E ela deu à luz o seu filho primogênito, envolveu o impanos e o deitou numa mangedora,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 54.76,
+     "fim": 55.14,
+     "p": 0.46
+    },
+    {
+     "w": "ela",
+     "ini": 55.14,
+     "fim": 55.38,
+     "p": 0.92
+    },
+    {
+     "w": "deu",
+     "ini": 55.38,
+     "fim": 55.64,
+     "p": 0.97
+    },
+    {
+     "w": "à",
+     "ini": 55.64,
+     "fim": 55.84,
+     "p": 0.52
+    },
+    {
+     "w": "luz",
+     "ini": 55.84,
+     "fim": 56.04,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 56.04,
+     "fim": 56.22,
+     "p": 0.98
+    },
+    {
+     "w": "seu",
+     "ini": 56.22,
+     "fim": 56.32,
+     "p": 1.0
+    },
+    {
+     "w": "filho",
+     "ini": 56.32,
+     "fim": 56.68,
+     "p": 0.99
+    },
+    {
+     "w": "primogênito,",
+     "ini": 56.68,
+     "fim": 57.48,
+     "p": 0.97
+    },
+    {
+     "w": "envolveu",
+     "ini": 57.86,
+     "fim": 58.54,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 58.54,
+     "fim": 58.64,
+     "p": 0.6
+    },
+    {
+     "w": "impanos",
+     "ini": 58.64,
+     "fim": 59.26,
+     "p": 0.48
+    },
+    {
+     "w": "e",
+     "ini": 59.26,
+     "fim": 59.72,
+     "p": 0.79
+    },
+    {
+     "w": "o",
+     "ini": 59.72,
+     "fim": 59.8,
+     "p": 0.99
+    },
+    {
+     "w": "deitou",
+     "ini": 59.8,
+     "fim": 60.18,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 60.18,
+     "fim": 60.38,
+     "p": 0.89
+    },
+    {
+     "w": "mangedora,",
+     "ini": 60.38,
+     "fim": 61.12,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 61.42,
+   "fim": 65.0,
+   "texto": "porque não havia lugar para eles no cômodo de hóspedes.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 61.42,
+     "fim": 61.72,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 61.72,
+     "fim": 61.92,
+     "p": 1.0
+    },
+    {
+     "w": "havia",
+     "ini": 61.92,
+     "fim": 62.22,
+     "p": 1.0
+    },
+    {
+     "w": "lugar",
+     "ini": 62.22,
+     "fim": 62.66,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 62.66,
+     "fim": 62.98,
+     "p": 0.99
+    },
+    {
+     "w": "eles",
+     "ini": 62.98,
+     "fim": 63.34,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 63.34,
+     "fim": 63.8,
+     "p": 0.95
+    },
+    {
+     "w": "cômodo",
+     "ini": 63.8,
+     "fim": 64.26,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 64.26,
+     "fim": 64.38,
+     "p": 0.94
+    },
+    {
+     "w": "hóspedes.",
+     "ini": 64.38,
+     "fim": 65.0,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 65.62,
+   "fim": 72.66,
+   "texto": "Nenhum anjo nessa frase, nenhuma trombeta, uma jovem mãe, um pai cansado e um recém",
+   "palavras": [
+    {
+     "w": "Nenhum",
+     "ini": 65.62,
+     "fim": 66.2,
+     "p": 0.83
+    },
+    {
+     "w": "anjo",
+     "ini": 66.2,
+     "fim": 66.64,
+     "p": 0.99
+    },
+    {
+     "w": "nessa",
+     "ini": 66.64,
+     "fim": 66.88,
+     "p": 0.92
+    },
+    {
+     "w": "frase,",
+     "ini": 66.88,
+     "fim": 67.3,
+     "p": 0.99
+    },
+    {
+     "w": "nenhuma",
+     "ini": 67.86,
+     "fim": 68.14,
+     "p": 0.99
+    },
+    {
+     "w": "trombeta,",
+     "ini": 68.14,
+     "fim": 68.84,
+     "p": 0.96
+    },
+    {
+     "w": "uma",
+     "ini": 69.4,
+     "fim": 69.56,
+     "p": 1.0
+    },
+    {
+     "w": "jovem",
+     "ini": 69.56,
+     "fim": 70.02,
+     "p": 1.0
+    },
+    {
+     "w": "mãe,",
+     "ini": 70.02,
+     "fim": 70.28,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 70.8,
+     "fim": 70.92,
+     "p": 1.0
+    },
+    {
+     "w": "pai",
+     "ini": 70.92,
+     "fim": 71.12,
+     "p": 1.0
+    },
+    {
+     "w": "cansado",
+     "ini": 71.12,
+     "fim": 71.78,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 71.78,
+     "fim": 72.18,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 72.18,
+     "fim": 72.28,
+     "p": 0.99
+    },
+    {
+     "w": "recém",
+     "ini": 72.28,
+     "fim": 72.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 72.66,
+   "fim": 77.56,
+   "texto": "nascido enrolado em panos, como toda mãe cuidadosa fazia com o seu bebê.",
+   "palavras": [
+    {
+     "w": "nascido",
+     "ini": 72.66,
+     "fim": 73.18,
+     "p": 0.75
+    },
+    {
+     "w": "enrolado",
+     "ini": 73.18,
+     "fim": 73.66,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 73.66,
+     "fim": 73.8,
+     "p": 0.97
+    },
+    {
+     "w": "panos,",
+     "ini": 73.8,
+     "fim": 74.34,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 74.56,
+     "fim": 74.82,
+     "p": 1.0
+    },
+    {
+     "w": "toda",
+     "ini": 74.82,
+     "fim": 75.2,
+     "p": 1.0
+    },
+    {
+     "w": "mãe",
+     "ini": 75.2,
+     "fim": 75.6,
+     "p": 0.8
+    },
+    {
+     "w": "cuidadosa",
+     "ini": 75.6,
+     "fim": 76.36,
+     "p": 0.97
+    },
+    {
+     "w": "fazia",
+     "ini": 76.36,
+     "fim": 76.8,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 76.8,
+     "fim": 77.0,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 77.0,
+     "fim": 77.1,
+     "p": 0.66
+    },
+    {
+     "w": "seu",
+     "ini": 77.1,
+     "fim": 77.2,
+     "p": 0.99
+    },
+    {
+     "w": "bebê.",
+     "ini": 77.2,
+     "fim": 77.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 78.06,
+   "fim": 79.72,
+   "texto": "Imagina o primeiro choro.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 78.06,
+     "fim": 78.68,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 78.68,
+     "fim": 78.8,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 78.8,
+     "fim": 79.18,
+     "p": 0.99
+    },
+    {
+     "w": "choro.",
+     "ini": 79.18,
+     "fim": 79.72,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 79.72,
+   "fim": 83.6,
+   "texto": "Maria exausta, segurando o filho pela primeira vez.",
+   "palavras": [
+    {
+     "w": "Maria",
+     "ini": 79.72,
+     "fim": 80.46,
+     "p": 0.76
+    },
+    {
+     "w": "exausta,",
+     "ini": 80.46,
+     "fim": 81.26,
+     "p": 0.87
+    },
+    {
+     "w": "segurando",
+     "ini": 81.46,
+     "fim": 81.98,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 81.98,
+     "fim": 82.2,
+     "p": 0.97
+    },
+    {
+     "w": "filho",
+     "ini": 82.2,
+     "fim": 82.4,
+     "p": 0.98
+    },
+    {
+     "w": "pela",
+     "ini": 82.4,
+     "fim": 82.64,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 82.64,
+     "fim": 83.14,
+     "p": 1.0
+    },
+    {
+     "w": "vez.",
+     "ini": 83.14,
+     "fim": 83.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 84.14,
+   "fim": 88.82,
+   "texto": "José ali do lado, sem saber direito o que fazer, mas sem sair de perto.",
+   "palavras": [
+    {
+     "w": "José",
+     "ini": 84.14,
+     "fim": 84.58,
+     "p": 0.95
+    },
+    {
+     "w": "ali",
+     "ini": 84.58,
+     "fim": 84.82,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 84.82,
+     "fim": 84.98,
+     "p": 0.99
+    },
+    {
+     "w": "lado,",
+     "ini": 84.98,
+     "fim": 85.32,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 85.58,
+     "fim": 85.76,
+     "p": 0.99
+    },
+    {
+     "w": "saber",
+     "ini": 85.76,
+     "fim": 86.04,
+     "p": 1.0
+    },
+    {
+     "w": "direito",
+     "ini": 86.04,
+     "fim": 86.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 86.38,
+     "fim": 86.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 86.64,
+     "fim": 86.66,
+     "p": 1.0
+    },
+    {
+     "w": "fazer,",
+     "ini": 86.66,
+     "fim": 87.08,
+     "p": 1.0
+    },
+    {
+     "w": "mas",
+     "ini": 87.5,
+     "fim": 87.68,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 87.68,
+     "fim": 87.98,
+     "p": 0.99
+    },
+    {
+     "w": "sair",
+     "ini": 87.98,
+     "fim": 88.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 88.32,
+     "fim": 88.5,
+     "p": 1.0
+    },
+    {
+     "w": "perto.",
+     "ini": 88.5,
+     "fim": 88.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 89.38,
+   "fim": 92.94,
+   "texto": "Uma cena que se repete todos os dias no mundo inteiro.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 89.38,
+     "fim": 89.6,
+     "p": 0.99
+    },
+    {
+     "w": "cena",
+     "ini": 89.6,
+     "fim": 89.94,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 89.94,
+     "fim": 90.16,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 90.16,
+     "fim": 90.28,
+     "p": 1.0
+    },
+    {
+     "w": "repete",
+     "ini": 90.28,
+     "fim": 90.74,
+     "p": 0.97
+    },
+    {
+     "w": "todos",
+     "ini": 90.74,
+     "fim": 91.14,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 91.14,
+     "fim": 91.52,
+     "p": 1.0
+    },
+    {
+     "w": "dias",
+     "ini": 91.52,
+     "fim": 91.84,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 91.84,
+     "fim": 92.08,
+     "p": 0.92
+    },
+    {
+     "w": "mundo",
+     "ini": 92.08,
+     "fim": 92.46,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro.",
+     "ini": 92.46,
+     "fim": 92.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 93.4,
+   "fim": 97.56,
+   "texto": "Só que, desta vez, era Deus quem chorava no colo da mãe.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 93.4,
+     "fim": 93.68,
+     "p": 0.99
+    },
+    {
+     "w": "que,",
+     "ini": 93.68,
+     "fim": 93.9,
+     "p": 1.0
+    },
+    {
+     "w": "desta",
+     "ini": 94.14,
+     "fim": 94.38,
+     "p": 0.97
+    },
+    {
+     "w": "vez,",
+     "ini": 94.38,
+     "fim": 94.78,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 95.32,
+     "fim": 95.5,
+     "p": 1.0
+    },
+    {
+     "w": "Deus",
+     "ini": 95.5,
+     "fim": 95.92,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 95.92,
+     "fim": 96.2,
+     "p": 0.96
+    },
+    {
+     "w": "chorava",
+     "ini": 96.2,
+     "fim": 96.7,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 96.7,
+     "fim": 96.86,
+     "p": 0.99
+    },
+    {
+     "w": "colo",
+     "ini": 96.86,
+     "fim": 97.2,
+     "p": 0.91
+    },
+    {
+     "w": "da",
+     "ini": 97.2,
+     "fim": 97.3,
+     "p": 1.0
+    },
+    {
+     "w": "mãe.",
+     "ini": 97.3,
+     "fim": 97.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 98.14,
+   "fim": 102.9,
+   "texto": "O criador do universo, deitado no coxo onde os animais comiam.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 98.14,
+     "fim": 98.22,
+     "p": 0.96
+    },
+    {
+     "w": "criador",
+     "ini": 98.22,
+     "fim": 98.74,
+     "p": 0.83
+    },
+    {
+     "w": "do",
+     "ini": 98.74,
+     "fim": 99.02,
+     "p": 1.0
+    },
+    {
+     "w": "universo,",
+     "ini": 99.02,
+     "fim": 99.5,
+     "p": 0.93
+    },
+    {
+     "w": "deitado",
+     "ini": 100.26,
+     "fim": 100.76,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 100.76,
+     "fim": 100.94,
+     "p": 0.99
+    },
+    {
+     "w": "coxo",
+     "ini": 100.94,
+     "fim": 101.44,
+     "p": 0.94
+    },
+    {
+     "w": "onde",
+     "ini": 101.44,
+     "fim": 101.86,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 101.86,
+     "fim": 102.02,
+     "p": 1.0
+    },
+    {
+     "w": "animais",
+     "ini": 102.02,
+     "fim": 102.42,
+     "p": 1.0
+    },
+    {
+     "w": "comiam.",
+     "ini": 102.42,
+     "fim": 102.9,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 103.38,
+   "fim": 106.82,
+   "texto": "Na cidade, cujo nome quer dizer Casa do Pão.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 103.38,
+     "fim": 103.54,
+     "p": 0.98
+    },
+    {
+     "w": "cidade,",
+     "ini": 103.54,
+     "fim": 103.92,
+     "p": 1.0
+    },
+    {
+     "w": "cujo",
+     "ini": 104.32,
+     "fim": 104.6,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 104.6,
+     "fim": 104.88,
+     "p": 1.0
+    },
+    {
+     "w": "quer",
+     "ini": 104.88,
+     "fim": 105.1,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 105.1,
+     "fim": 105.54,
+     "p": 1.0
+    },
+    {
+     "w": "Casa",
+     "ini": 105.54,
+     "fim": 106.22,
+     "p": 0.46
+    },
+    {
+     "w": "do",
+     "ini": 106.22,
+     "fim": 106.52,
+     "p": 0.94
+    },
+    {
+     "w": "Pão.",
+     "ini": 106.52,
+     "fim": 106.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 107.34,
+   "fim": 111.26,
+   "texto": "Desde os primeiros séculos, muitos cristãos viram aí um sinal.",
+   "palavras": [
+    {
+     "w": "Desde",
+     "ini": 107.2,
+     "fim": 107.56,
+     "p": 0.47
+    },
+    {
+     "w": "os",
+     "ini": 107.56,
+     "fim": 107.84,
+     "p": 0.99
+    },
+    {
+     "w": "primeiros",
+     "ini": 107.84,
+     "fim": 108.28,
+     "p": 0.97
+    },
+    {
+     "w": "séculos,",
+     "ini": 108.28,
+     "fim": 108.78,
+     "p": 0.99
+    },
+    {
+     "w": "muitos",
+     "ini": 109.14,
+     "fim": 109.54,
+     "p": 0.99
+    },
+    {
+     "w": "cristãos",
+     "ini": 109.54,
+     "fim": 110.1,
+     "p": 0.98
+    },
+    {
+     "w": "viram",
+     "ini": 110.1,
+     "fim": 110.46,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 110.46,
+     "fim": 110.72,
+     "p": 0.89
+    },
+    {
+     "w": "um",
+     "ini": 110.72,
+     "fim": 110.86,
+     "p": 0.99
+    },
+    {
+     "w": "sinal.",
+     "ini": 110.86,
+     "fim": 111.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 111.82,
+   "fim": 116.06,
+   "texto": "Aquele menino ia dizer, um dia, eu sou o pão da vida.",
+   "palavras": [
+    {
+     "w": "Aquele",
+     "ini": 111.82,
+     "fim": 112.14,
+     "p": 0.96
+    },
+    {
+     "w": "menino",
+     "ini": 112.14,
+     "fim": 112.6,
+     "p": 1.0
+    },
+    {
+     "w": "ia",
+     "ini": 112.6,
+     "fim": 112.8,
+     "p": 0.98
+    },
+    {
+     "w": "dizer,",
+     "ini": 112.8,
+     "fim": 113.16,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 113.58,
+     "fim": 113.7,
+     "p": 0.17
+    },
+    {
+     "w": "dia,",
+     "ini": 113.7,
+     "fim": 114.02,
+     "p": 1.0
+    },
+    {
+     "w": "eu",
+     "ini": 114.58,
+     "fim": 114.78,
+     "p": 0.51
+    },
+    {
+     "w": "sou",
+     "ini": 114.78,
+     "fim": 115.08,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 115.08,
+     "fim": 115.42,
+     "p": 0.87
+    },
+    {
+     "w": "pão",
+     "ini": 115.42,
+     "fim": 115.56,
+     "p": 0.94
+    },
+    {
+     "w": "da",
+     "ini": 115.56,
+     "fim": 115.72,
+     "p": 0.99
+    },
+    {
+     "w": "vida.",
+     "ini": 115.72,
+     "fim": 116.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 116.64,
+   "fim": 119.0,
+   "texto": "O apóstolo João resumiu esse mistério assim.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 116.64,
+     "fim": 116.72,
+     "p": 0.93
+    },
+    {
+     "w": "apóstolo",
+     "ini": 116.72,
+     "fim": 117.14,
+     "p": 0.87
+    },
+    {
+     "w": "João",
+     "ini": 117.14,
+     "fim": 117.48,
+     "p": 0.98
+    },
+    {
+     "w": "resumiu",
+     "ini": 117.48,
+     "fim": 118.04,
+     "p": 0.93
+    },
+    {
+     "w": "esse",
+     "ini": 118.04,
+     "fim": 118.22,
+     "p": 0.96
+    },
+    {
+     "w": "mistério",
+     "ini": 118.22,
+     "fim": 118.68,
+     "p": 1.0
+    },
+    {
+     "w": "assim.",
+     "ini": 118.68,
+     "fim": 119.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 119.56,
+   "fim": 122.58,
+   "texto": "O verbo se fez carne e habitou entre nós.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 119.56,
+     "fim": 119.68,
+     "p": 0.69
+    },
+    {
+     "w": "verbo",
+     "ini": 119.68,
+     "fim": 120.14,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 120.14,
+     "fim": 120.34,
+     "p": 0.97
+    },
+    {
+     "w": "fez",
+     "ini": 120.34,
+     "fim": 120.58,
+     "p": 1.0
+    },
+    {
+     "w": "carne",
+     "ini": 120.58,
+     "fim": 121.06,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 121.06,
+     "fim": 121.54,
+     "p": 0.81
+    },
+    {
+     "w": "habitou",
+     "ini": 121.54,
+     "fim": 122.04,
+     "p": 0.9
+    },
+    {
+     "w": "entre",
+     "ini": 122.04,
+     "fim": 122.28,
+     "p": 0.99
+    },
+    {
+     "w": "nós.",
+     "ini": 122.28,
+     "fim": 122.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 123.18,
+   "fim": 128.0,
+   "texto": "E Paulo diria que ele esvaziou a si mesmo e assumiu a forma de servo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 123.18,
+     "fim": 123.3,
+     "p": 0.98
+    },
+    {
+     "w": "Paulo",
+     "ini": 123.3,
+     "fim": 123.58,
+     "p": 0.98
+    },
+    {
+     "w": "diria",
+     "ini": 123.58,
+     "fim": 124.1,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 124.1,
+     "fim": 124.46,
+     "p": 0.89
+    },
+    {
+     "w": "ele",
+     "ini": 124.46,
+     "fim": 124.64,
+     "p": 0.91
+    },
+    {
+     "w": "esvaziou",
+     "ini": 124.64,
+     "fim": 125.26,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 125.26,
+     "fim": 125.4,
+     "p": 0.95
+    },
+    {
+     "w": "si",
+     "ini": 125.4,
+     "fim": 125.6,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 125.6,
+     "fim": 125.98,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 125.98,
+     "fim": 126.36,
+     "p": 0.97
+    },
+    {
+     "w": "assumiu",
+     "ini": 126.36,
+     "fim": 126.86,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 126.86,
+     "fim": 126.98,
+     "p": 1.0
+    },
+    {
+     "w": "forma",
+     "ini": 126.98,
+     "fim": 127.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 127.34,
+     "fim": 127.52,
+     "p": 1.0
+    },
+    {
+     "w": "servo.",
+     "ini": 127.52,
+     "fim": 128.0,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 128.42,
+   "fim": 130.08,
+   "texto": "Deus não mandou um recado.",
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 128.42,
+     "fim": 128.72,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 128.72,
+     "fim": 128.96,
+     "p": 1.0
+    },
+    {
+     "w": "mandou",
+     "ini": 128.96,
+     "fim": 129.44,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 129.44,
+     "fim": 129.6,
+     "p": 0.99
+    },
+    {
+     "w": "recado.",
+     "ini": 129.6,
+     "fim": 130.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 130.58,
+   "fim": 131.2,
+   "texto": "Ele veio.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 130.58,
+     "fim": 130.82,
+     "p": 0.99
+    },
+    {
+     "w": "veio.",
+     "ini": 130.82,
+     "fim": 131.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 131.84,
+   "fim": 134.7,
+   "texto": "Naquela mesma noite, nos campos perto de Belém,",
+   "palavras": [
+    {
+     "w": "Naquela",
+     "ini": 131.84,
+     "fim": 132.18,
+     "p": 0.98
+    },
+    {
+     "w": "mesma",
+     "ini": 132.18,
+     "fim": 132.6,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 132.6,
+     "fim": 133.04,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 133.3,
+     "fim": 133.44,
+     "p": 0.99
+    },
+    {
+     "w": "campos",
+     "ini": 133.44,
+     "fim": 133.92,
+     "p": 0.95
+    },
+    {
+     "w": "perto",
+     "ini": 133.92,
+     "fim": 134.16,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 134.16,
+     "fim": 134.38,
+     "p": 0.99
+    },
+    {
+     "w": "Belém,",
+     "ini": 134.38,
+     "fim": 134.7,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 134.7,
+   "fim": 137.34,
+   "texto": "um grupo de pastores vigiava os rebanhos.",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 134.7,
+     "fim": 135.18,
+     "p": 0.69
+    },
+    {
+     "w": "grupo",
+     "ini": 135.18,
+     "fim": 135.44,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 135.44,
+     "fim": 135.62,
+     "p": 1.0
+    },
+    {
+     "w": "pastores",
+     "ini": 135.62,
+     "fim": 136.1,
+     "p": 0.99
+    },
+    {
+     "w": "vigiava",
+     "ini": 136.1,
+     "fim": 136.78,
+     "p": 0.95
+    },
+    {
+     "w": "os",
+     "ini": 136.78,
+     "fim": 136.9,
+     "p": 0.98
+    },
+    {
+     "w": "rebanhos.",
+     "ini": 136.9,
+     "fim": 137.34,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 137.76,
+   "fim": 141.14,
+   "texto": "Pastor era gente simples, que passava à noite ao relento.",
+   "palavras": [
+    {
+     "w": "Pastor",
+     "ini": 137.76,
+     "fim": 138.18,
+     "p": 0.72
+    },
+    {
+     "w": "era",
+     "ini": 138.18,
+     "fim": 138.58,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 138.58,
+     "fim": 138.86,
+     "p": 0.97
+    },
+    {
+     "w": "simples,",
+     "ini": 138.86,
+     "fim": 139.36,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 139.68,
+     "fim": 139.78,
+     "p": 1.0
+    },
+    {
+     "w": "passava",
+     "ini": 139.78,
+     "fim": 140.22,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 140.22,
+     "fim": 140.4,
+     "p": 0.47
+    },
+    {
+     "w": "noite",
+     "ini": 140.4,
+     "fim": 140.58,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 140.58,
+     "fim": 140.76,
+     "p": 0.93
+    },
+    {
+     "w": "relento.",
+     "ini": 140.76,
+     "fim": 141.14,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 141.56,
+   "fim": 145.56,
+   "texto": "Tempos depois, textos de rabinos chegariam a colocar a profissão",
+   "palavras": [
+    {
+     "w": "Tempos",
+     "ini": 141.56,
+     "fim": 141.88,
+     "p": 0.72
+    },
+    {
+     "w": "depois,",
+     "ini": 141.88,
+     "fim": 142.2,
+     "p": 0.99
+    },
+    {
+     "w": "textos",
+     "ini": 142.72,
+     "fim": 143.1,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 143.1,
+     "fim": 143.24,
+     "p": 1.0
+    },
+    {
+     "w": "rabinos",
+     "ini": 143.24,
+     "fim": 143.7,
+     "p": 0.84
+    },
+    {
+     "w": "chegariam",
+     "ini": 143.7,
+     "fim": 144.34,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 144.34,
+     "fim": 144.48,
+     "p": 0.99
+    },
+    {
+     "w": "colocar",
+     "ini": 144.48,
+     "fim": 144.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 144.82,
+     "fim": 145.0,
+     "p": 1.0
+    },
+    {
+     "w": "profissão",
+     "ini": 145.0,
+     "fim": 145.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 145.56,
+   "fim": 147.84,
+   "texto": "numa lista de ofícios de má fama.",
+   "palavras": [
+    {
+     "w": "numa",
+     "ini": 145.56,
+     "fim": 145.78,
+     "p": 0.83
+    },
+    {
+     "w": "lista",
+     "ini": 145.78,
+     "fim": 146.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 146.18,
+     "fim": 146.38,
+     "p": 1.0
+    },
+    {
+     "w": "ofícios",
+     "ini": 146.38,
+     "fim": 146.82,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 146.82,
+     "fim": 147.1,
+     "p": 0.99
+    },
+    {
+     "w": "má",
+     "ini": 147.1,
+     "fim": 147.36,
+     "p": 0.19
+    },
+    {
+     "w": "fama.",
+     "ini": 147.36,
+     "fim": 147.84,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 148.18,
+   "fim": 150.82,
+   "texto": "Alguns estudiosos lembram que os campos de Belém",
+   "palavras": [
+    {
+     "w": "Alguns",
+     "ini": 148.18,
+     "fim": 148.6,
+     "p": 0.99
+    },
+    {
+     "w": "estudiosos",
+     "ini": 148.6,
+     "fim": 149.34,
+     "p": 0.99
+    },
+    {
+     "w": "lembram",
+     "ini": 149.34,
+     "fim": 149.7,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 149.7,
+     "fim": 149.86,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 149.86,
+     "fim": 150.04,
+     "p": 0.99
+    },
+    {
+     "w": "campos",
+     "ini": 150.04,
+     "fim": 150.4,
+     "p": 0.75
+    },
+    {
+     "w": "de",
+     "ini": 150.4,
+     "fim": 150.5,
+     "p": 1.0
+    },
+    {
+     "w": "Belém",
+     "ini": 150.5,
+     "fim": 150.82,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 150.82,
+   "fim": 154.58,
+   "texto": "criavam ovelhas que iam para os sacrifícios no templo, ali perto.",
+   "palavras": [
+    {
+     "w": "criavam",
+     "ini": 150.82,
+     "fim": 151.32,
+     "p": 0.99
+    },
+    {
+     "w": "ovelhas",
+     "ini": 151.32,
+     "fim": 151.9,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 151.9,
+     "fim": 152.14,
+     "p": 0.99
+    },
+    {
+     "w": "iam",
+     "ini": 152.14,
+     "fim": 152.36,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 152.36,
+     "fim": 152.54,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 152.54,
+     "fim": 152.66,
+     "p": 0.87
+    },
+    {
+     "w": "sacrifícios",
+     "ini": 152.66,
+     "fim": 153.28,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 153.28,
+     "fim": 153.5,
+     "p": 0.98
+    },
+    {
+     "w": "templo,",
+     "ini": 153.5,
+     "fim": 154.02,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 154.1,
+     "fim": 154.28,
+     "p": 1.0
+    },
+    {
+     "w": "perto.",
+     "ini": 154.28,
+     "fim": 154.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 155.08,
+   "fim": 158.78,
+   "texto": "Se for isso, os pastores que cuidavam dos cordeiros do templo",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 155.08,
+     "fim": 155.22,
+     "p": 1.0
+    },
+    {
+     "w": "for",
+     "ini": 155.22,
+     "fim": 155.44,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 155.44,
+     "fim": 155.7,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 156.06,
+     "fim": 156.16,
+     "p": 0.99
+    },
+    {
+     "w": "pastores",
+     "ini": 156.16,
+     "fim": 156.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 156.64,
+     "fim": 156.86,
+     "p": 0.99
+    },
+    {
+     "w": "cuidavam",
+     "ini": 156.86,
+     "fim": 157.36,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 157.36,
+     "fim": 157.56,
+     "p": 1.0
+    },
+    {
+     "w": "cordeiros",
+     "ini": 157.56,
+     "fim": 158.08,
+     "p": 0.78
+    },
+    {
+     "w": "do",
+     "ini": 158.08,
+     "fim": 158.28,
+     "p": 1.0
+    },
+    {
+     "w": "templo",
+     "ini": 158.28,
+     "fim": 158.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 158.78,
+   "fim": 164.1,
+   "texto": "foram os primeiros a ver aquele que João Batista chamaria de Cordeiro de Deus.",
+   "palavras": [
+    {
+     "w": "foram",
+     "ini": 158.78,
+     "fim": 159.14,
+     "p": 0.86
+    },
+    {
+     "w": "os",
+     "ini": 159.14,
+     "fim": 159.38,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 159.38,
+     "fim": 160.0,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 160.0,
+     "fim": 160.22,
+     "p": 0.99
+    },
+    {
+     "w": "ver",
+     "ini": 160.22,
+     "fim": 160.44,
+     "p": 0.99
+    },
+    {
+     "w": "aquele",
+     "ini": 160.44,
+     "fim": 160.82,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 160.82,
+     "fim": 161.04,
+     "p": 1.0
+    },
+    {
+     "w": "João",
+     "ini": 161.04,
+     "fim": 161.34,
+     "p": 0.92
+    },
+    {
+     "w": "Batista",
+     "ini": 161.34,
+     "fim": 161.94,
+     "p": 0.96
+    },
+    {
+     "w": "chamaria",
+     "ini": 161.94,
+     "fim": 162.72,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 162.72,
+     "fim": 162.96,
+     "p": 0.98
+    },
+    {
+     "w": "Cordeiro",
+     "ini": 162.96,
+     "fim": 163.68,
+     "p": 0.75
+    },
+    {
+     "w": "de",
+     "ini": 163.68,
+     "fim": 163.84,
+     "p": 0.99
+    },
+    {
+     "w": "Deus.",
+     "ini": 163.84,
+     "fim": 164.1,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

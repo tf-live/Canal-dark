@@ -1,0 +1,258 @@
+{
+ "texto": "Lembra da inscrição de Augusto? Salvador. Boa notícia! As mesmas palavras! Para muitos estudiosos, Lucas faz esse contraste de propósito. O verdadeiro Salvador não está num trono em Roma. Está num coxo em Belém.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.56,
+   "texto": "Lembra da inscrição de Augusto?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 0.34,
+     "fim": 0.46,
+     "p": 0.99
+    },
+    {
+     "w": "inscrição",
+     "ini": 0.46,
+     "fim": 0.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 0.98,
+     "fim": 1.06,
+     "p": 0.99
+    },
+    {
+     "w": "Augusto?",
+     "ini": 1.06,
+     "fim": 1.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.0,
+   "fim": 2.32,
+   "texto": "Salvador.",
+   "palavras": [
+    {
+     "w": "Salvador.",
+     "ini": 2.0,
+     "fim": 2.32,
+     "p": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 3.04,
+   "fim": 3.88,
+   "texto": "Boa notícia!",
+   "palavras": [
+    {
+     "w": "Boa",
+     "ini": 3.04,
+     "fim": 3.4,
+     "p": 0.97
+    },
+    {
+     "w": "notícia!",
+     "ini": 3.4,
+     "fim": 3.88,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 4.28,
+   "fim": 5.44,
+   "texto": "As mesmas palavras!",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 4.28,
+     "fim": 4.46,
+     "p": 0.95
+    },
+    {
+     "w": "mesmas",
+     "ini": 4.46,
+     "fim": 5.04,
+     "p": 0.99
+    },
+    {
+     "w": "palavras!",
+     "ini": 5.04,
+     "fim": 5.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.06,
+   "fim": 10.28,
+   "texto": "Para muitos estudiosos, Lucas faz esse contraste de propósito.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 6.06,
+     "fim": 6.28,
+     "p": 0.99
+    },
+    {
+     "w": "muitos",
+     "ini": 6.28,
+     "fim": 6.62,
+     "p": 0.99
+    },
+    {
+     "w": "estudiosos,",
+     "ini": 6.62,
+     "fim": 7.54,
+     "p": 0.97
+    },
+    {
+     "w": "Lucas",
+     "ini": 7.76,
+     "fim": 8.08,
+     "p": 0.95
+    },
+    {
+     "w": "faz",
+     "ini": 8.08,
+     "fim": 8.46,
+     "p": 0.98
+    },
+    {
+     "w": "esse",
+     "ini": 8.46,
+     "fim": 8.66,
+     "p": 0.95
+    },
+    {
+     "w": "contraste",
+     "ini": 8.66,
+     "fim": 9.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 9.4,
+     "fim": 9.48,
+     "p": 0.99
+    },
+    {
+     "w": "propósito.",
+     "ini": 9.48,
+     "fim": 10.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.7,
+   "fim": 13.84,
+   "texto": "O verdadeiro Salvador não está num trono em Roma.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 10.7,
+     "fim": 10.78,
+     "p": 0.95
+    },
+    {
+     "w": "verdadeiro",
+     "ini": 10.78,
+     "fim": 11.4,
+     "p": 0.99
+    },
+    {
+     "w": "Salvador",
+     "ini": 11.4,
+     "fim": 11.92,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 11.92,
+     "fim": 12.38,
+     "p": 0.98
+    },
+    {
+     "w": "está",
+     "ini": 12.38,
+     "fim": 12.76,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 12.76,
+     "fim": 12.92,
+     "p": 0.86
+    },
+    {
+     "w": "trono",
+     "ini": 12.92,
+     "fim": 13.44,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 13.44,
+     "fim": 13.56,
+     "p": 0.99
+    },
+    {
+     "w": "Roma.",
+     "ini": 13.56,
+     "fim": 13.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.36,
+   "fim": 15.94,
+   "texto": "Está num coxo em Belém.",
+   "palavras": [
+    {
+     "w": "Está",
+     "ini": 14.36,
+     "fim": 14.62,
+     "p": 0.96
+    },
+    {
+     "w": "num",
+     "ini": 14.62,
+     "fim": 14.8,
+     "p": 0.99
+    },
+    {
+     "w": "coxo",
+     "ini": 14.8,
+     "fim": 15.4,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 15.4,
+     "fim": 15.56,
+     "p": 0.98
+    },
+    {
+     "w": "Belém.",
+     "ini": 15.56,
+     "fim": 15.94,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

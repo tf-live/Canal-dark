@@ -1,0 +1,1223 @@
+{
+ "texto": "A Bíblia não diz quem ficou com as ovelhas, mas diz que eles foram de pressa e encontraram tudo exatamente como o anjo tinha dito. Maria, José e o bebê deitado na mangedora. Depois, saíram contando para todo mundo o que tinham visto e ouvido. Os primeiros a espalhar a notícia do Natal foram pastores com cheiro de ovelha, e Lucas fecha a cena com um detalhe delicado. Maria guardava todas essas coisas e pensava nelas nos seus corações. Oito dias depois, o menino foi circuncidado e recebeu o nome que o anjo tinha dado, Jesus. E, passados os dias da purificação, José e Maria levaram Jesus ao templo de Jerusalém para apresentá-lo a Deus como mandava a lei de Moisés. A oferta deles diz muito, um par de rolinhas ou dois pombinhos. A lei permitia essa oferta para quem não tinha condições de oferecer um cordeiro. Era a oferta dos pobres. No templo, um homem idoso chamado Simeão esperava. Deus tinha prometido que ele não morreria antes de ver o Messias. Quando viu aquele casal simples com o bebê, Simeão tomou o menino nos braços e disse...",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.08,
+   "texto": "A Bíblia não diz quem ficou com as ovelhas, mas diz que eles foram de pressa e encontraram",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.65
+    },
+    {
+     "w": "Bíblia",
+     "ini": 0.14,
+     "fim": 0.46,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 0.46,
+     "fim": 0.66,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 0.66,
+     "fim": 1.0,
+     "p": 0.93
+    },
+    {
+     "w": "quem",
+     "ini": 1.0,
+     "fim": 1.4,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 1.4,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 1.8,
+     "fim": 2.0,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 2.0,
+     "fim": 2.2,
+     "p": 1.0
+    },
+    {
+     "w": "ovelhas,",
+     "ini": 2.2,
+     "fim": 2.64,
+     "p": 0.99
+    },
+    {
+     "w": "mas",
+     "ini": 3.06,
+     "fim": 3.3,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 3.3,
+     "fim": 3.62,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 3.62,
+     "fim": 3.82,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 3.82,
+     "fim": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "foram",
+     "ini": 3.98,
+     "fim": 4.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.24,
+     "fim": 4.46,
+     "p": 0.91
+    },
+    {
+     "w": "pressa",
+     "ini": 4.46,
+     "fim": 5.06,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 5.06,
+     "fim": 5.44,
+     "p": 0.64
+    },
+    {
+     "w": "encontraram",
+     "ini": 5.44,
+     "fim": 6.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.08,
+   "fim": 12.46,
+   "texto": "tudo exatamente como o anjo tinha dito. Maria, José e o bebê deitado na mangedora.",
+   "palavras": [
+    {
+     "w": "tudo",
+     "ini": 6.08,
+     "fim": 6.36,
+     "p": 1.0
+    },
+    {
+     "w": "exatamente",
+     "ini": 6.36,
+     "fim": 7.08,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 7.08,
+     "fim": 7.78,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.78,
+     "fim": 7.94,
+     "p": 0.98
+    },
+    {
+     "w": "anjo",
+     "ini": 7.94,
+     "fim": 8.14,
+     "p": 0.81
+    },
+    {
+     "w": "tinha",
+     "ini": 8.14,
+     "fim": 8.38,
+     "p": 0.99
+    },
+    {
+     "w": "dito.",
+     "ini": 8.38,
+     "fim": 8.74,
+     "p": 1.0
+    },
+    {
+     "w": "Maria,",
+     "ini": 9.16,
+     "fim": 9.46,
+     "p": 0.92
+    },
+    {
+     "w": "José",
+     "ini": 9.94,
+     "fim": 10.32,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 10.32,
+     "fim": 10.68,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 10.68,
+     "fim": 10.78,
+     "p": 0.99
+    },
+    {
+     "w": "bebê",
+     "ini": 10.78,
+     "fim": 11.14,
+     "p": 0.95
+    },
+    {
+     "w": "deitado",
+     "ini": 11.14,
+     "fim": 11.76,
+     "p": 0.92
+    },
+    {
+     "w": "na",
+     "ini": 11.76,
+     "fim": 11.92,
+     "p": 1.0
+    },
+    {
+     "w": "mangedora.",
+     "ini": 11.92,
+     "fim": 12.46,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 12.86,
+   "fim": 18.44,
+   "texto": "Depois, saíram contando para todo mundo o que tinham visto e ouvido. Os primeiros a",
+   "palavras": [
+    {
+     "w": "Depois,",
+     "ini": 12.86,
+     "fim": 13.28,
+     "p": 0.99
+    },
+    {
+     "w": "saíram",
+     "ini": 13.6,
+     "fim": 14.02,
+     "p": 0.98
+    },
+    {
+     "w": "contando",
+     "ini": 14.02,
+     "fim": 14.5,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 14.5,
+     "fim": 14.7,
+     "p": 0.54
+    },
+    {
+     "w": "todo",
+     "ini": 14.7,
+     "fim": 15.06,
+     "p": 1.0
+    },
+    {
+     "w": "mundo",
+     "ini": 15.06,
+     "fim": 15.48,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 15.48,
+     "fim": 15.68,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 15.68,
+     "fim": 15.76,
+     "p": 1.0
+    },
+    {
+     "w": "tinham",
+     "ini": 15.76,
+     "fim": 16.0,
+     "p": 0.99
+    },
+    {
+     "w": "visto",
+     "ini": 16.0,
+     "fim": 16.44,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 16.44,
+     "fim": 16.84,
+     "p": 0.99
+    },
+    {
+     "w": "ouvido.",
+     "ini": 16.84,
+     "fim": 17.26,
+     "p": 0.99
+    },
+    {
+     "w": "Os",
+     "ini": 17.66,
+     "fim": 17.84,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 17.84,
+     "fim": 18.26,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 18.26,
+     "fim": 18.44,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 18.44,
+   "fim": 23.7,
+   "texto": "espalhar a notícia do Natal foram pastores com cheiro de ovelha, e Lucas fecha a",
+   "palavras": [
+    {
+     "w": "espalhar",
+     "ini": 18.44,
+     "fim": 18.84,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.84,
+     "fim": 18.98,
+     "p": 0.99
+    },
+    {
+     "w": "notícia",
+     "ini": 18.98,
+     "fim": 19.4,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 19.4,
+     "fim": 19.56,
+     "p": 0.99
+    },
+    {
+     "w": "Natal",
+     "ini": 19.56,
+     "fim": 19.98,
+     "p": 0.87
+    },
+    {
+     "w": "foram",
+     "ini": 19.98,
+     "fim": 20.32,
+     "p": 0.93
+    },
+    {
+     "w": "pastores",
+     "ini": 20.32,
+     "fim": 21.0,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 21.0,
+     "fim": 21.26,
+     "p": 0.99
+    },
+    {
+     "w": "cheiro",
+     "ini": 21.26,
+     "fim": 21.7,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 21.7,
+     "fim": 21.82,
+     "p": 1.0
+    },
+    {
+     "w": "ovelha,",
+     "ini": 21.82,
+     "fim": 22.26,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 22.5,
+     "fim": 22.7,
+     "p": 0.99
+    },
+    {
+     "w": "Lucas",
+     "ini": 22.7,
+     "fim": 22.98,
+     "p": 0.87
+    },
+    {
+     "w": "fecha",
+     "ini": 22.98,
+     "fim": 23.52,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 23.52,
+     "fim": 23.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.7,
+   "fim": 29.94,
+   "texto": "cena com um detalhe delicado. Maria guardava todas essas coisas e pensava nelas nos",
+   "palavras": [
+    {
+     "w": "cena",
+     "ini": 23.7,
+     "fim": 23.96,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 23.96,
+     "fim": 24.2,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 24.2,
+     "fim": 24.32,
+     "p": 0.99
+    },
+    {
+     "w": "detalhe",
+     "ini": 24.32,
+     "fim": 24.72,
+     "p": 1.0
+    },
+    {
+     "w": "delicado.",
+     "ini": 24.72,
+     "fim": 25.44,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 25.82,
+     "fim": 26.22,
+     "p": 0.99
+    },
+    {
+     "w": "guardava",
+     "ini": 26.22,
+     "fim": 26.84,
+     "p": 0.9
+    },
+    {
+     "w": "todas",
+     "ini": 26.84,
+     "fim": 27.34,
+     "p": 1.0
+    },
+    {
+     "w": "essas",
+     "ini": 27.34,
+     "fim": 27.7,
+     "p": 0.99
+    },
+    {
+     "w": "coisas",
+     "ini": 27.7,
+     "fim": 28.22,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 28.22,
+     "fim": 28.72,
+     "p": 0.61
+    },
+    {
+     "w": "pensava",
+     "ini": 28.72,
+     "fim": 29.22,
+     "p": 0.99
+    },
+    {
+     "w": "nelas",
+     "ini": 29.22,
+     "fim": 29.68,
+     "p": 0.67
+    },
+    {
+     "w": "nos",
+     "ini": 29.68,
+     "fim": 29.94,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 29.94,
+   "fim": 36.14,
+   "texto": "seus corações. Oito dias depois, o menino foi circuncidado e recebeu o nome que o anjo",
+   "palavras": [
+    {
+     "w": "seus",
+     "ini": 29.94,
+     "fim": 30.16,
+     "p": 0.01
+    },
+    {
+     "w": "corações.",
+     "ini": 30.16,
+     "fim": 30.64,
+     "p": 0.78
+    },
+    {
+     "w": "Oito",
+     "ini": 31.32,
+     "fim": 31.7,
+     "p": 0.84
+    },
+    {
+     "w": "dias",
+     "ini": 31.7,
+     "fim": 31.96,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 31.96,
+     "fim": 32.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 32.84,
+     "fim": 32.96,
+     "p": 0.97
+    },
+    {
+     "w": "menino",
+     "ini": 32.96,
+     "fim": 33.24,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 33.24,
+     "fim": 33.48,
+     "p": 0.99
+    },
+    {
+     "w": "circuncidado",
+     "ini": 33.48,
+     "fim": 34.4,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 34.4,
+     "fim": 34.72,
+     "p": 0.96
+    },
+    {
+     "w": "recebeu",
+     "ini": 34.72,
+     "fim": 35.18,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 35.18,
+     "fim": 35.28,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 35.28,
+     "fim": 35.5,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 35.5,
+     "fim": 35.72,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 35.72,
+     "fim": 35.9,
+     "p": 0.99
+    },
+    {
+     "w": "anjo",
+     "ini": 35.9,
+     "fim": 36.14,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 36.14,
+   "fim": 43.94,
+   "texto": "tinha dado, Jesus. E, passados os dias da purificação, José e Maria levaram Jesus ao templo de",
+   "palavras": [
+    {
+     "w": "tinha",
+     "ini": 36.14,
+     "fim": 36.42,
+     "p": 0.98
+    },
+    {
+     "w": "dado,",
+     "ini": 36.42,
+     "fim": 36.72,
+     "p": 1.0
+    },
+    {
+     "w": "Jesus.",
+     "ini": 37.2,
+     "fim": 37.6,
+     "p": 0.88
+    },
+    {
+     "w": "E,",
+     "ini": 38.38,
+     "fim": 38.6,
+     "p": 0.93
+    },
+    {
+     "w": "passados",
+     "ini": 38.92,
+     "fim": 39.38,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 39.38,
+     "fim": 39.6,
+     "p": 1.0
+    },
+    {
+     "w": "dias",
+     "ini": 39.6,
+     "fim": 39.88,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 39.88,
+     "fim": 40.06,
+     "p": 0.99
+    },
+    {
+     "w": "purificação,",
+     "ini": 40.06,
+     "fim": 40.8,
+     "p": 0.99
+    },
+    {
+     "w": "José",
+     "ini": 41.28,
+     "fim": 41.6,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 41.6,
+     "fim": 41.8,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 41.8,
+     "fim": 42.06,
+     "p": 0.96
+    },
+    {
+     "w": "levaram",
+     "ini": 42.06,
+     "fim": 42.74,
+     "p": 0.97
+    },
+    {
+     "w": "Jesus",
+     "ini": 42.74,
+     "fim": 43.04,
+     "p": 0.97
+    },
+    {
+     "w": "ao",
+     "ini": 43.04,
+     "fim": 43.34,
+     "p": 0.99
+    },
+    {
+     "w": "templo",
+     "ini": 43.34,
+     "fim": 43.82,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 43.82,
+     "fim": 43.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.94,
+   "fim": 50.16,
+   "texto": "Jerusalém para apresentá-lo a Deus como mandava a lei de Moisés. A oferta deles diz muito,",
+   "palavras": [
+    {
+     "w": "Jerusalém",
+     "ini": 43.94,
+     "fim": 44.52,
+     "p": 0.95
+    },
+    {
+     "w": "para",
+     "ini": 44.52,
+     "fim": 44.8,
+     "p": 0.93
+    },
+    {
+     "w": "apresentá",
+     "ini": 44.8,
+     "fim": 45.44,
+     "p": 0.99
+    },
+    {
+     "w": "-lo",
+     "ini": 45.44,
+     "fim": 45.52,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 45.52,
+     "fim": 45.66,
+     "p": 0.98
+    },
+    {
+     "w": "Deus",
+     "ini": 45.66,
+     "fim": 45.86,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 45.86,
+     "fim": 46.38,
+     "p": 0.24
+    },
+    {
+     "w": "mandava",
+     "ini": 46.38,
+     "fim": 46.96,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 46.96,
+     "fim": 47.14,
+     "p": 0.99
+    },
+    {
+     "w": "lei",
+     "ini": 47.14,
+     "fim": 47.24,
+     "p": 0.8
+    },
+    {
+     "w": "de",
+     "ini": 47.24,
+     "fim": 47.4,
+     "p": 0.99
+    },
+    {
+     "w": "Moisés.",
+     "ini": 47.4,
+     "fim": 47.7,
+     "p": 0.96
+    },
+    {
+     "w": "A",
+     "ini": 48.34,
+     "fim": 48.58,
+     "p": 0.99
+    },
+    {
+     "w": "oferta",
+     "ini": 48.58,
+     "fim": 48.98,
+     "p": 1.0
+    },
+    {
+     "w": "deles",
+     "ini": 48.98,
+     "fim": 49.4,
+     "p": 0.98
+    },
+    {
+     "w": "diz",
+     "ini": 49.4,
+     "fim": 49.76,
+     "p": 0.92
+    },
+    {
+     "w": "muito,",
+     "ini": 49.76,
+     "fim": 50.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 50.62,
+   "fim": 56.36,
+   "texto": "um par de rolinhas ou dois pombinhos. A lei permitia essa oferta para quem não tinha",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 50.62,
+     "fim": 50.84,
+     "p": 0.96
+    },
+    {
+     "w": "par",
+     "ini": 50.84,
+     "fim": 51.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 51.04,
+     "fim": 51.2,
+     "p": 1.0
+    },
+    {
+     "w": "rolinhas",
+     "ini": 51.2,
+     "fim": 51.62,
+     "p": 0.8
+    },
+    {
+     "w": "ou",
+     "ini": 51.62,
+     "fim": 52.14,
+     "p": 0.89
+    },
+    {
+     "w": "dois",
+     "ini": 52.14,
+     "fim": 52.52,
+     "p": 0.99
+    },
+    {
+     "w": "pombinhos.",
+     "ini": 52.52,
+     "fim": 53.02,
+     "p": 0.85
+    },
+    {
+     "w": "A",
+     "ini": 53.56,
+     "fim": 53.74,
+     "p": 0.99
+    },
+    {
+     "w": "lei",
+     "ini": 53.74,
+     "fim": 53.94,
+     "p": 0.99
+    },
+    {
+     "w": "permitia",
+     "ini": 53.94,
+     "fim": 54.68,
+     "p": 0.98
+    },
+    {
+     "w": "essa",
+     "ini": 54.68,
+     "fim": 54.9,
+     "p": 0.98
+    },
+    {
+     "w": "oferta",
+     "ini": 54.9,
+     "fim": 55.36,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 55.36,
+     "fim": 55.62,
+     "p": 0.95
+    },
+    {
+     "w": "quem",
+     "ini": 55.62,
+     "fim": 55.78,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 55.78,
+     "fim": 56.0,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 56.0,
+     "fim": 56.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 56.36,
+   "fim": 62.34,
+   "texto": "condições de oferecer um cordeiro. Era a oferta dos pobres. No templo, um homem idoso",
+   "palavras": [
+    {
+     "w": "condições",
+     "ini": 56.36,
+     "fim": 56.96,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 56.96,
+     "fim": 57.14,
+     "p": 1.0
+    },
+    {
+     "w": "oferecer",
+     "ini": 57.14,
+     "fim": 57.6,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 57.6,
+     "fim": 57.72,
+     "p": 0.99
+    },
+    {
+     "w": "cordeiro.",
+     "ini": 57.72,
+     "fim": 58.22,
+     "p": 0.91
+    },
+    {
+     "w": "Era",
+     "ini": 58.5,
+     "fim": 58.74,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 58.74,
+     "fim": 58.82,
+     "p": 0.97
+    },
+    {
+     "w": "oferta",
+     "ini": 58.82,
+     "fim": 59.28,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 59.28,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "pobres.",
+     "ini": 59.48,
+     "fim": 60.0,
+     "p": 1.0
+    },
+    {
+     "w": "No",
+     "ini": 60.64,
+     "fim": 60.82,
+     "p": 0.98
+    },
+    {
+     "w": "templo,",
+     "ini": 60.82,
+     "fim": 61.36,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 61.46,
+     "fim": 61.64,
+     "p": 1.0
+    },
+    {
+     "w": "homem",
+     "ini": 61.64,
+     "fim": 61.84,
+     "p": 0.99
+    },
+    {
+     "w": "idoso",
+     "ini": 61.84,
+     "fim": 62.34,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 62.34,
+   "fim": 68.64,
+   "texto": "chamado Simeão esperava. Deus tinha prometido que ele não morreria antes de ver o Messias.",
+   "palavras": [
+    {
+     "w": "chamado",
+     "ini": 62.34,
+     "fim": 62.68,
+     "p": 0.97
+    },
+    {
+     "w": "Simeão",
+     "ini": 62.68,
+     "fim": 63.46,
+     "p": 0.86
+    },
+    {
+     "w": "esperava.",
+     "ini": 63.46,
+     "fim": 64.22,
+     "p": 0.99
+    },
+    {
+     "w": "Deus",
+     "ini": 64.72,
+     "fim": 64.94,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 64.94,
+     "fim": 65.22,
+     "p": 1.0
+    },
+    {
+     "w": "prometido",
+     "ini": 65.22,
+     "fim": 66.0,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 66.0,
+     "fim": 66.2,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 66.2,
+     "fim": 66.32,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 66.32,
+     "fim": 66.6,
+     "p": 1.0
+    },
+    {
+     "w": "morreria",
+     "ini": 66.6,
+     "fim": 67.22,
+     "p": 0.97
+    },
+    {
+     "w": "antes",
+     "ini": 67.22,
+     "fim": 67.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 67.64,
+     "fim": 67.9,
+     "p": 1.0
+    },
+    {
+     "w": "ver",
+     "ini": 67.9,
+     "fim": 68.08,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 68.08,
+     "fim": 68.16,
+     "p": 0.98
+    },
+    {
+     "w": "Messias.",
+     "ini": 68.16,
+     "fim": 68.64,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 69.16,
+   "fim": 75.1,
+   "texto": "Quando viu aquele casal simples com o bebê, Simeão tomou o menino nos braços e disse...",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 69.16,
+     "fim": 69.36,
+     "p": 1.0
+    },
+    {
+     "w": "viu",
+     "ini": 69.36,
+     "fim": 69.68,
+     "p": 1.0
+    },
+    {
+     "w": "aquele",
+     "ini": 69.68,
+     "fim": 69.94,
+     "p": 1.0
+    },
+    {
+     "w": "casal",
+     "ini": 69.94,
+     "fim": 70.38,
+     "p": 0.99
+    },
+    {
+     "w": "simples",
+     "ini": 70.38,
+     "fim": 70.92,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 70.92,
+     "fim": 71.24,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 71.24,
+     "fim": 71.36,
+     "p": 0.99
+    },
+    {
+     "w": "bebê,",
+     "ini": 71.36,
+     "fim": 71.7,
+     "p": 0.98
+    },
+    {
+     "w": "Simeão",
+     "ini": 72.0,
+     "fim": 72.52,
+     "p": 1.0
+    },
+    {
+     "w": "tomou",
+     "ini": 72.52,
+     "fim": 73.04,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 73.04,
+     "fim": 73.14,
+     "p": 0.86
+    },
+    {
+     "w": "menino",
+     "ini": 73.14,
+     "fim": 73.48,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 73.48,
+     "fim": 73.64,
+     "p": 0.99
+    },
+    {
+     "w": "braços",
+     "ini": 73.64,
+     "fim": 74.16,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 74.16,
+     "fim": 74.54,
+     "p": 0.97
+    },
+    {
+     "w": "disse...",
+     "ini": 74.54,
+     "fim": 75.1,
+     "p": 0.87
+    }
+   ]
+  }
+ ]
+}

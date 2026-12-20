@@ -1,0 +1,2722 @@
+{
+ "texto": "Existe uma noite que dividiu a história em duas. Literalmente, até o calendário que você usa hoje conta os anos a partir dela. Só que, entre prezépios, filmes e peças de escola, muita coisa foi sendo acrescentada. E muita coisa importante foi ficando de fora. Hoje a gente vai contar essa história do jeito que a Bíblia conta, com a ajuda de estudiosos que passaram a vida inteira investigando esses textos. E um dos primeiros investigadores foi o próprio Lucas. Logo no começo do seu evangelho, ele avisa que pesquisou tudo com cuidado, desde o princípio, ouvindo quem viu de perto. Muitos estudiosos acham que uma dessas testemunhas foi a própria Maria. Duas vezes, Lucas faz questão de contar que ela guardava tudo no coração. E tem outra coisa que pouca gente percebe. Só dois evangelhos contam o nascimento de Jesus. Mateus e Lucas. E cada um conta de um ângulo. Lucas segue Maria, o anjo, os pastores, o templo. Mateus segue José. Os sonhos, os magos, a fuga para o Egito. Não são versões que brigam. São duas câmeras filmando a mesma história. E hoje a gente vai juntar as duas. Então, pega um café ou um pedaço de panetone e vem com a gente. Essa é a história real do Natal. Para entender essa noite, a gente precisa voltar uns dois mil anos e olhar o mapa. O mundo era de Roma. E Roma tinha um dono, o imperador César Augusto. Augusto tinha acabado com décadas de guerra civil, e o Império o tratava quase como um Deus. Numa inscrição de pedra do ano 9 a.C. achada na cidade de Prieini, ele é chamado de Salvador, e o dia do seu nascimento de boa notícia para o mundo. Guarda essas duas palavras, Salvador e Boa Notícia. Elas vão voltar. Na judéia, quem mandava em nome de Roma era o rei Herodes, o Grande. Um construtor genial que reformou o templo de Jerusalém e ergueu palácios e fortalezas. E um homem tão desconfiado que mandou matar a própria esposa e três dos próprios filhos. Conta-se que até o imperador fez piada com isso. Melhor ser porco de Herodes do que filho dele. Como os judeus não comem carne de porco, o porco, pelo menos, estava a salvo. Imagina o clima. Soldados romanos nas estradas, impostos pesados para Roma e para o rei, e um governante que não confiava nem na própria família.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.88,
+   "texto": "Existe uma noite que dividiu a história em duas.",
+   "palavras": [
+    {
+     "w": "Existe",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.8
+    },
+    {
+     "w": "uma",
+     "ini": 0.44,
+     "fim": 0.62,
+     "p": 1.0
+    },
+    {
+     "w": "noite",
+     "ini": 0.62,
+     "fim": 1.04,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.04,
+     "fim": 1.3,
+     "p": 0.96
+    },
+    {
+     "w": "dividiu",
+     "ini": 1.3,
+     "fim": 1.82,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 1.82,
+     "fim": 1.92,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 1.92,
+     "fim": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 2.34,
+     "fim": 2.58,
+     "p": 1.0
+    },
+    {
+     "w": "duas.",
+     "ini": 2.58,
+     "fim": 2.88,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 3.6,
+   "fim": 8.34,
+   "texto": "Literalmente, até o calendário que você usa hoje conta os anos a partir dela.",
+   "palavras": [
+    {
+     "w": "Literalmente,",
+     "ini": 3.6,
+     "fim": 4.2,
+     "p": 0.98
+    },
+    {
+     "w": "até",
+     "ini": 4.46,
+     "fim": 4.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 4.8,
+     "fim": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 4.92,
+     "fim": 5.46,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 5.46,
+     "fim": 5.62,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 5.62,
+     "fim": 5.88,
+     "p": 0.99
+    },
+    {
+     "w": "usa",
+     "ini": 5.88,
+     "fim": 6.14,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 6.14,
+     "fim": 6.56,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 6.56,
+     "fim": 7.0,
+     "p": 0.74
+    },
+    {
+     "w": "os",
+     "ini": 7.0,
+     "fim": 7.28,
+     "p": 0.98
+    },
+    {
+     "w": "anos",
+     "ini": 7.28,
+     "fim": 7.48,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 7.48,
+     "fim": 7.68,
+     "p": 0.98
+    },
+    {
+     "w": "partir",
+     "ini": 7.68,
+     "fim": 7.94,
+     "p": 1.0
+    },
+    {
+     "w": "dela.",
+     "ini": 7.94,
+     "fim": 8.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.64,
+   "fim": 14.78,
+   "texto": "Só que, entre prezépios, filmes e peças de escola, muita coisa foi sendo acrescentada.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 8.64,
+     "fim": 9.02,
+     "p": 0.98
+    },
+    {
+     "w": "que,",
+     "ini": 9.02,
+     "fim": 9.22,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 9.58,
+     "fim": 9.78,
+     "p": 1.0
+    },
+    {
+     "w": "prezépios,",
+     "ini": 9.78,
+     "fim": 10.6,
+     "p": 0.65
+    },
+    {
+     "w": "filmes",
+     "ini": 10.82,
+     "fim": 11.32,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 11.32,
+     "fim": 11.44,
+     "p": 0.98
+    },
+    {
+     "w": "peças",
+     "ini": 11.44,
+     "fim": 11.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 11.8,
+     "fim": 11.96,
+     "p": 0.99
+    },
+    {
+     "w": "escola,",
+     "ini": 11.96,
+     "fim": 12.3,
+     "p": 0.98
+    },
+    {
+     "w": "muita",
+     "ini": 12.86,
+     "fim": 13.08,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 13.08,
+     "fim": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 13.6,
+     "fim": 13.82,
+     "p": 1.0
+    },
+    {
+     "w": "sendo",
+     "ini": 13.82,
+     "fim": 14.08,
+     "p": 1.0
+    },
+    {
+     "w": "acrescentada.",
+     "ini": 14.08,
+     "fim": 14.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 15.24,
+   "fim": 18.14,
+   "texto": "E muita coisa importante foi ficando de fora.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 15.24,
+     "fim": 15.4,
+     "p": 0.98
+    },
+    {
+     "w": "muita",
+     "ini": 15.4,
+     "fim": 15.78,
+     "p": 0.97
+    },
+    {
+     "w": "coisa",
+     "ini": 15.78,
+     "fim": 16.12,
+     "p": 1.0
+    },
+    {
+     "w": "importante",
+     "ini": 16.12,
+     "fim": 16.84,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 16.84,
+     "fim": 17.3,
+     "p": 0.97
+    },
+    {
+     "w": "ficando",
+     "ini": 17.3,
+     "fim": 17.68,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 17.68,
+     "fim": 17.84,
+     "p": 1.0
+    },
+    {
+     "w": "fora.",
+     "ini": 17.84,
+     "fim": 18.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.76,
+   "fim": 22.2,
+   "texto": "Hoje a gente vai contar essa história do jeito que a Bíblia conta,",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 18.76,
+     "fim": 19.02,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 19.02,
+     "fim": 19.14,
+     "p": 0.82
+    },
+    {
+     "w": "gente",
+     "ini": 19.14,
+     "fim": 19.24,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 19.24,
+     "fim": 19.44,
+     "p": 1.0
+    },
+    {
+     "w": "contar",
+     "ini": 19.44,
+     "fim": 19.76,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 19.76,
+     "fim": 20.06,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 20.06,
+     "fim": 20.54,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 20.54,
+     "fim": 20.74,
+     "p": 0.98
+    },
+    {
+     "w": "jeito",
+     "ini": 20.74,
+     "fim": 21.06,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 21.06,
+     "fim": 21.32,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.32,
+     "fim": 21.42,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia",
+     "ini": 21.42,
+     "fim": 21.82,
+     "p": 0.96
+    },
+    {
+     "w": "conta,",
+     "ini": 21.82,
+     "fim": 22.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.5,
+   "fim": 26.92,
+   "texto": "com a ajuda de estudiosos que passaram a vida inteira investigando esses textos.",
+   "palavras": [
+    {
+     "w": "com",
+     "ini": 22.5,
+     "fim": 22.64,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 22.64,
+     "fim": 22.76,
+     "p": 0.92
+    },
+    {
+     "w": "ajuda",
+     "ini": 22.76,
+     "fim": 23.0,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.0,
+     "fim": 23.22,
+     "p": 0.97
+    },
+    {
+     "w": "estudiosos",
+     "ini": 23.22,
+     "fim": 23.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 23.94,
+     "fim": 24.12,
+     "p": 0.97
+    },
+    {
+     "w": "passaram",
+     "ini": 24.12,
+     "fim": 24.52,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 24.52,
+     "fim": 24.66,
+     "p": 0.98
+    },
+    {
+     "w": "vida",
+     "ini": 24.66,
+     "fim": 24.98,
+     "p": 0.99
+    },
+    {
+     "w": "inteira",
+     "ini": 24.98,
+     "fim": 25.54,
+     "p": 0.99
+    },
+    {
+     "w": "investigando",
+     "ini": 25.54,
+     "fim": 26.2,
+     "p": 0.99
+    },
+    {
+     "w": "esses",
+     "ini": 26.2,
+     "fim": 26.4,
+     "p": 0.97
+    },
+    {
+     "w": "textos.",
+     "ini": 26.4,
+     "fim": 26.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.92,
+   "fim": 30.44,
+   "texto": "E um dos primeiros investigadores foi o próprio Lucas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 26.92,
+     "fim": 27.48,
+     "p": 0.63
+    },
+    {
+     "w": "um",
+     "ini": 27.48,
+     "fim": 27.6,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 27.6,
+     "fim": 27.74,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 27.74,
+     "fim": 28.26,
+     "p": 0.99
+    },
+    {
+     "w": "investigadores",
+     "ini": 28.26,
+     "fim": 29.08,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 29.08,
+     "fim": 29.56,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 29.56,
+     "fim": 29.72,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 29.72,
+     "fim": 30.08,
+     "p": 1.0
+    },
+    {
+     "w": "Lucas.",
+     "ini": 30.08,
+     "fim": 30.44,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 30.98,
+   "fim": 35.4,
+   "texto": "Logo no começo do seu evangelho, ele avisa que pesquisou tudo com cuidado,",
+   "palavras": [
+    {
+     "w": "Logo",
+     "ini": 30.98,
+     "fim": 31.34,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 31.34,
+     "fim": 31.44,
+     "p": 0.99
+    },
+    {
+     "w": "começo",
+     "ini": 31.44,
+     "fim": 31.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 31.84,
+     "fim": 32.04,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 32.04,
+     "fim": 32.18,
+     "p": 0.99
+    },
+    {
+     "w": "evangelho,",
+     "ini": 32.18,
+     "fim": 32.86,
+     "p": 0.87
+    },
+    {
+     "w": "ele",
+     "ini": 32.94,
+     "fim": 33.2,
+     "p": 0.98
+    },
+    {
+     "w": "avisa",
+     "ini": 33.2,
+     "fim": 33.54,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 33.54,
+     "fim": 33.72,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisou",
+     "ini": 33.72,
+     "fim": 34.22,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 34.22,
+     "fim": 34.64,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 34.64,
+     "fim": 34.92,
+     "p": 1.0
+    },
+    {
+     "w": "cuidado,",
+     "ini": 34.92,
+     "fim": 35.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 35.62,
+   "fim": 38.78,
+   "texto": "desde o princípio, ouvindo quem viu de perto.",
+   "palavras": [
+    {
+     "w": "desde",
+     "ini": 35.62,
+     "fim": 36.0,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 36.0,
+     "fim": 36.24,
+     "p": 1.0
+    },
+    {
+     "w": "princípio,",
+     "ini": 36.24,
+     "fim": 36.8,
+     "p": 0.99
+    },
+    {
+     "w": "ouvindo",
+     "ini": 37.04,
+     "fim": 37.6,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 37.6,
+     "fim": 37.9,
+     "p": 0.97
+    },
+    {
+     "w": "viu",
+     "ini": 37.9,
+     "fim": 38.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 38.28,
+     "fim": 38.46,
+     "p": 1.0
+    },
+    {
+     "w": "perto.",
+     "ini": 38.46,
+     "fim": 38.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.34,
+   "fim": 43.52,
+   "texto": "Muitos estudiosos acham que uma dessas testemunhas foi a própria Maria.",
+   "palavras": [
+    {
+     "w": "Muitos",
+     "ini": 39.34,
+     "fim": 39.74,
+     "p": 0.98
+    },
+    {
+     "w": "estudiosos",
+     "ini": 39.74,
+     "fim": 40.5,
+     "p": 0.99
+    },
+    {
+     "w": "acham",
+     "ini": 40.5,
+     "fim": 40.82,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 40.82,
+     "fim": 40.98,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 40.98,
+     "fim": 41.16,
+     "p": 0.99
+    },
+    {
+     "w": "dessas",
+     "ini": 41.16,
+     "fim": 41.4,
+     "p": 0.98
+    },
+    {
+     "w": "testemunhas",
+     "ini": 41.4,
+     "fim": 42.14,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 42.14,
+     "fim": 42.5,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 42.5,
+     "fim": 42.66,
+     "p": 1.0
+    },
+    {
+     "w": "própria",
+     "ini": 42.66,
+     "fim": 43.06,
+     "p": 1.0
+    },
+    {
+     "w": "Maria.",
+     "ini": 43.06,
+     "fim": 43.52,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 43.92,
+   "fim": 48.78,
+   "texto": "Duas vezes, Lucas faz questão de contar que ela guardava tudo no coração.",
+   "palavras": [
+    {
+     "w": "Duas",
+     "ini": 43.92,
+     "fim": 44.34,
+     "p": 0.98
+    },
+    {
+     "w": "vezes,",
+     "ini": 44.34,
+     "fim": 44.74,
+     "p": 1.0
+    },
+    {
+     "w": "Lucas",
+     "ini": 45.14,
+     "fim": 45.28,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 45.28,
+     "fim": 45.54,
+     "p": 1.0
+    },
+    {
+     "w": "questão",
+     "ini": 45.54,
+     "fim": 46.14,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 46.14,
+     "fim": 46.32,
+     "p": 1.0
+    },
+    {
+     "w": "contar",
+     "ini": 46.32,
+     "fim": 46.7,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 46.7,
+     "fim": 46.96,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 46.96,
+     "fim": 47.08,
+     "p": 1.0
+    },
+    {
+     "w": "guardava",
+     "ini": 47.08,
+     "fim": 47.62,
+     "p": 0.86
+    },
+    {
+     "w": "tudo",
+     "ini": 47.62,
+     "fim": 48.08,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 48.08,
+     "fim": 48.34,
+     "p": 0.99
+    },
+    {
+     "w": "coração.",
+     "ini": 48.34,
+     "fim": 48.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.3,
+   "fim": 51.7,
+   "texto": "E tem outra coisa que pouca gente percebe.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 49.3,
+     "fim": 49.46,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 49.46,
+     "fim": 49.58,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 49.58,
+     "fim": 49.84,
+     "p": 1.0
+    },
+    {
+     "w": "coisa",
+     "ini": 49.84,
+     "fim": 50.22,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 50.22,
+     "fim": 50.42,
+     "p": 0.99
+    },
+    {
+     "w": "pouca",
+     "ini": 50.42,
+     "fim": 50.86,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 50.86,
+     "fim": 51.1,
+     "p": 0.98
+    },
+    {
+     "w": "percebe.",
+     "ini": 51.1,
+     "fim": 51.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.1,
+   "fim": 54.94,
+   "texto": "Só dois evangelhos contam o nascimento de Jesus.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 52.1,
+     "fim": 52.32,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 52.32,
+     "fim": 52.68,
+     "p": 0.97
+    },
+    {
+     "w": "evangelhos",
+     "ini": 52.68,
+     "fim": 53.4,
+     "p": 0.95
+    },
+    {
+     "w": "contam",
+     "ini": 53.4,
+     "fim": 53.82,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 53.82,
+     "fim": 54.04,
+     "p": 1.0
+    },
+    {
+     "w": "nascimento",
+     "ini": 54.04,
+     "fim": 54.46,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 54.46,
+     "fim": 54.68,
+     "p": 0.99
+    },
+    {
+     "w": "Jesus.",
+     "ini": 54.68,
+     "fim": 54.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.94,
+   "fim": 56.68,
+   "texto": "Mateus e Lucas.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 54.94,
+     "fim": 56.04,
+     "p": 0.52
+    },
+    {
+     "w": "e",
+     "ini": 56.04,
+     "fim": 56.38,
+     "p": 0.93
+    },
+    {
+     "w": "Lucas.",
+     "ini": 56.38,
+     "fim": 56.68,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 57.14,
+   "fim": 59.0,
+   "texto": "E cada um conta de um ângulo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 57.14,
+     "fim": 57.34,
+     "p": 0.86
+    },
+    {
+     "w": "cada",
+     "ini": 57.34,
+     "fim": 57.66,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 57.66,
+     "fim": 57.98,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 57.98,
+     "fim": 58.4,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 58.4,
+     "fim": 58.58,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 58.58,
+     "fim": 58.7,
+     "p": 1.0
+    },
+    {
+     "w": "ângulo.",
+     "ini": 58.7,
+     "fim": 59.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 59.46,
+   "fim": 63.56,
+   "texto": "Lucas segue Maria, o anjo, os pastores, o templo.",
+   "palavras": [
+    {
+     "w": "Lucas",
+     "ini": 59.46,
+     "fim": 59.82,
+     "p": 0.92
+    },
+    {
+     "w": "segue",
+     "ini": 59.82,
+     "fim": 60.32,
+     "p": 0.95
+    },
+    {
+     "w": "Maria,",
+     "ini": 60.32,
+     "fim": 60.66,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 61.14,
+     "fim": 61.32,
+     "p": 0.93
+    },
+    {
+     "w": "anjo,",
+     "ini": 61.32,
+     "fim": 61.7,
+     "p": 0.73
+    },
+    {
+     "w": "os",
+     "ini": 61.94,
+     "fim": 62.06,
+     "p": 0.99
+    },
+    {
+     "w": "pastores,",
+     "ini": 62.06,
+     "fim": 62.62,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 63.02,
+     "fim": 63.1,
+     "p": 0.99
+    },
+    {
+     "w": "templo.",
+     "ini": 63.1,
+     "fim": 63.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 63.9,
+   "fim": 65.28,
+   "texto": "Mateus segue José.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 63.9,
+     "fim": 64.5,
+     "p": 0.99
+    },
+    {
+     "w": "segue",
+     "ini": 64.5,
+     "fim": 64.94,
+     "p": 0.99
+    },
+    {
+     "w": "José.",
+     "ini": 64.94,
+     "fim": 65.28,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 65.8,
+   "fim": 68.82,
+   "texto": "Os sonhos, os magos, a fuga para o Egito.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 65.8,
+     "fim": 65.94,
+     "p": 0.98
+    },
+    {
+     "w": "sonhos,",
+     "ini": 65.94,
+     "fim": 66.42,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 66.84,
+     "fim": 66.92,
+     "p": 0.99
+    },
+    {
+     "w": "magos,",
+     "ini": 66.92,
+     "fim": 67.44,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 67.66,
+     "fim": 67.8,
+     "p": 0.71
+    },
+    {
+     "w": "fuga",
+     "ini": 67.8,
+     "fim": 68.16,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 68.16,
+     "fim": 68.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 68.38,
+     "fim": 68.46,
+     "p": 1.0
+    },
+    {
+     "w": "Egito.",
+     "ini": 68.46,
+     "fim": 68.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 69.24,
+   "fim": 70.72,
+   "texto": "Não são versões que brigam.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 69.24,
+     "fim": 69.44,
+     "p": 0.99
+    },
+    {
+     "w": "são",
+     "ini": 69.44,
+     "fim": 69.7,
+     "p": 1.0
+    },
+    {
+     "w": "versões",
+     "ini": 69.7,
+     "fim": 70.08,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 70.08,
+     "fim": 70.26,
+     "p": 1.0
+    },
+    {
+     "w": "brigam.",
+     "ini": 70.26,
+     "fim": 70.72,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 71.04,
+   "fim": 73.74,
+   "texto": "São duas câmeras filmando a mesma história.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 71.04,
+     "fim": 71.24,
+     "p": 0.99
+    },
+    {
+     "w": "duas",
+     "ini": 71.24,
+     "fim": 71.64,
+     "p": 0.98
+    },
+    {
+     "w": "câmeras",
+     "ini": 71.64,
+     "fim": 72.3,
+     "p": 0.99
+    },
+    {
+     "w": "filmando",
+     "ini": 72.3,
+     "fim": 72.76,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 72.76,
+     "fim": 72.9,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 72.9,
+     "fim": 73.26,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 73.26,
+     "fim": 73.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 74.2,
+   "fim": 76.46,
+   "texto": "E hoje a gente vai juntar as duas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 74.2,
+     "fim": 74.42,
+     "p": 0.97
+    },
+    {
+     "w": "hoje",
+     "ini": 74.42,
+     "fim": 74.64,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 74.64,
+     "fim": 75.06,
+     "p": 0.52
+    },
+    {
+     "w": "gente",
+     "ini": 75.06,
+     "fim": 75.24,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 75.24,
+     "fim": 75.56,
+     "p": 1.0
+    },
+    {
+     "w": "juntar",
+     "ini": 75.56,
+     "fim": 76.04,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 76.04,
+     "fim": 76.22,
+     "p": 0.98
+    },
+    {
+     "w": "duas.",
+     "ini": 76.22,
+     "fim": 76.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 76.98,
+   "fim": 81.02,
+   "texto": "Então, pega um café ou um pedaço de panetone e vem com a gente.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 76.98,
+     "fim": 77.42,
+     "p": 0.98
+    },
+    {
+     "w": "pega",
+     "ini": 77.66,
+     "fim": 77.76,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 77.76,
+     "fim": 77.94,
+     "p": 1.0
+    },
+    {
+     "w": "café",
+     "ini": 77.94,
+     "fim": 78.3,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 78.3,
+     "fim": 78.74,
+     "p": 0.71
+    },
+    {
+     "w": "um",
+     "ini": 78.74,
+     "fim": 78.92,
+     "p": 0.99
+    },
+    {
+     "w": "pedaço",
+     "ini": 78.92,
+     "fim": 79.28,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 79.28,
+     "fim": 79.4,
+     "p": 0.99
+    },
+    {
+     "w": "panetone",
+     "ini": 79.4,
+     "fim": 79.92,
+     "p": 0.91
+    },
+    {
+     "w": "e",
+     "ini": 79.92,
+     "fim": 80.32,
+     "p": 0.59
+    },
+    {
+     "w": "vem",
+     "ini": 80.32,
+     "fim": 80.54,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 80.54,
+     "fim": 80.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 80.68,
+     "fim": 80.76,
+     "p": 0.99
+    },
+    {
+     "w": "gente.",
+     "ini": 80.76,
+     "fim": 81.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 81.44,
+   "fim": 83.94,
+   "texto": "Essa é a história real do Natal.",
+   "palavras": [
+    {
+     "w": "Essa",
+     "ini": 81.44,
+     "fim": 81.82,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 81.82,
+     "fim": 82.16,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 82.16,
+     "fim": 82.26,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 82.26,
+     "fim": 82.66,
+     "p": 0.97
+    },
+    {
+     "w": "real",
+     "ini": 82.66,
+     "fim": 83.22,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 83.22,
+     "fim": 83.48,
+     "p": 1.0
+    },
+    {
+     "w": "Natal.",
+     "ini": 83.48,
+     "fim": 83.94,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 84.58,
+   "fim": 89.24,
+   "texto": "Para entender essa noite, a gente precisa voltar uns dois mil anos e olhar o mapa.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 84.42,
+     "fim": 84.72,
+     "p": 0.6
+    },
+    {
+     "w": "entender",
+     "ini": 84.72,
+     "fim": 85.12,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 85.12,
+     "fim": 85.42,
+     "p": 0.73
+    },
+    {
+     "w": "noite,",
+     "ini": 85.42,
+     "fim": 85.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 86.06,
+     "fim": 86.1,
+     "p": 0.97
+    },
+    {
+     "w": "gente",
+     "ini": 86.1,
+     "fim": 86.24,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 86.24,
+     "fim": 86.6,
+     "p": 1.0
+    },
+    {
+     "w": "voltar",
+     "ini": 86.6,
+     "fim": 86.98,
+     "p": 0.99
+    },
+    {
+     "w": "uns",
+     "ini": 86.98,
+     "fim": 87.26,
+     "p": 0.96
+    },
+    {
+     "w": "dois",
+     "ini": 87.26,
+     "fim": 87.6,
+     "p": 0.5
+    },
+    {
+     "w": "mil",
+     "ini": 87.6,
+     "fim": 87.88,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 87.88,
+     "fim": 88.24,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 88.24,
+     "fim": 88.66,
+     "p": 0.95
+    },
+    {
+     "w": "olhar",
+     "ini": 88.66,
+     "fim": 88.9,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 88.9,
+     "fim": 89.06,
+     "p": 0.99
+    },
+    {
+     "w": "mapa.",
+     "ini": 89.06,
+     "fim": 89.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.82,
+   "fim": 91.3,
+   "texto": "O mundo era de Roma.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 89.82,
+     "fim": 89.98,
+     "p": 0.98
+    },
+    {
+     "w": "mundo",
+     "ini": 89.98,
+     "fim": 90.28,
+     "p": 0.93
+    },
+    {
+     "w": "era",
+     "ini": 90.28,
+     "fim": 90.72,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 90.72,
+     "fim": 90.9,
+     "p": 1.0
+    },
+    {
+     "w": "Roma.",
+     "ini": 90.9,
+     "fim": 91.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 91.74,
+   "fim": 95.52,
+   "texto": "E Roma tinha um dono, o imperador César Augusto.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 91.74,
+     "fim": 91.9,
+     "p": 0.95
+    },
+    {
+     "w": "Roma",
+     "ini": 91.9,
+     "fim": 92.18,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 92.18,
+     "fim": 92.64,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 92.64,
+     "fim": 92.94,
+     "p": 0.99
+    },
+    {
+     "w": "dono,",
+     "ini": 92.94,
+     "fim": 93.3,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 93.58,
+     "fim": 93.66,
+     "p": 0.98
+    },
+    {
+     "w": "imperador",
+     "ini": 93.66,
+     "fim": 94.24,
+     "p": 0.7
+    },
+    {
+     "w": "César",
+     "ini": 94.24,
+     "fim": 94.88,
+     "p": 0.97
+    },
+    {
+     "w": "Augusto.",
+     "ini": 94.88,
+     "fim": 95.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 95.88,
+   "fim": 98.8,
+   "texto": "Augusto tinha acabado com décadas de guerra civil,",
+   "palavras": [
+    {
+     "w": "Augusto",
+     "ini": 95.88,
+     "fim": 96.44,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 96.44,
+     "fim": 96.66,
+     "p": 0.99
+    },
+    {
+     "w": "acabado",
+     "ini": 96.66,
+     "fim": 97.24,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 97.24,
+     "fim": 97.42,
+     "p": 1.0
+    },
+    {
+     "w": "décadas",
+     "ini": 97.42,
+     "fim": 98.04,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 98.04,
+     "fim": 98.26,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 98.26,
+     "fim": 98.48,
+     "p": 0.9
+    },
+    {
+     "w": "civil,",
+     "ini": 98.48,
+     "fim": 98.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 99.22,
+   "fim": 101.78,
+   "texto": "e o Império o tratava quase como um Deus.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 99.22,
+     "fim": 99.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 99.34,
+     "fim": 99.42,
+     "p": 1.0
+    },
+    {
+     "w": "Império",
+     "ini": 99.42,
+     "fim": 99.84,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 99.84,
+     "fim": 100.18,
+     "p": 0.96
+    },
+    {
+     "w": "tratava",
+     "ini": 100.18,
+     "fim": 100.58,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 100.58,
+     "fim": 101.06,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 101.06,
+     "fim": 101.34,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 101.34,
+     "fim": 101.56,
+     "p": 0.99
+    },
+    {
+     "w": "Deus.",
+     "ini": 101.56,
+     "fim": 101.78,
+     "p": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 102.4,
+   "fim": 107.2,
+   "texto": "Numa inscrição de pedra do ano 9 a.C. achada na cidade de Prieini,",
+   "palavras": [
+    {
+     "w": "Numa",
+     "ini": 102.4,
+     "fim": 102.6,
+     "p": 0.97
+    },
+    {
+     "w": "inscrição",
+     "ini": 102.6,
+     "fim": 103.08,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 103.08,
+     "fim": 103.22,
+     "p": 0.99
+    },
+    {
+     "w": "pedra",
+     "ini": 103.22,
+     "fim": 103.66,
+     "p": 0.81
+    },
+    {
+     "w": "do",
+     "ini": 103.66,
+     "fim": 103.84,
+     "p": 0.95
+    },
+    {
+     "w": "ano",
+     "ini": 103.84,
+     "fim": 103.98,
+     "p": 0.97
+    },
+    {
+     "w": "9",
+     "ini": 103.98,
+     "fim": 104.44,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 104.44,
+     "fim": 104.72,
+     "p": 0.44
+    },
+    {
+     "w": ".C.",
+     "ini": 104.72,
+     "fim": 105.1,
+     "p": 0.91
+    },
+    {
+     "w": "achada",
+     "ini": 105.42,
+     "fim": 106.0,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 106.0,
+     "fim": 106.14,
+     "p": 0.99
+    },
+    {
+     "w": "cidade",
+     "ini": 106.14,
+     "fim": 106.44,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 106.44,
+     "fim": 106.68,
+     "p": 1.0
+    },
+    {
+     "w": "Prieini,",
+     "ini": 106.68,
+     "fim": 107.2,
+     "p": 0.27
+    }
+   ]
+  },
+  {
+   "ini": 107.54,
+   "fim": 113.0,
+   "texto": "ele é chamado de Salvador, e o dia do seu nascimento de boa notícia para o mundo.",
+   "palavras": [
+    {
+     "w": "ele",
+     "ini": 107.54,
+     "fim": 107.64,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 107.64,
+     "fim": 107.72,
+     "p": 1.0
+    },
+    {
+     "w": "chamado",
+     "ini": 107.72,
+     "fim": 108.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 108.12,
+     "fim": 108.38,
+     "p": 0.99
+    },
+    {
+     "w": "Salvador,",
+     "ini": 108.38,
+     "fim": 109.06,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 109.5,
+     "fim": 109.74,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 109.74,
+     "fim": 109.84,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 109.84,
+     "fim": 110.08,
+     "p": 0.81
+    },
+    {
+     "w": "do",
+     "ini": 110.08,
+     "fim": 110.24,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 110.24,
+     "fim": 110.36,
+     "p": 0.99
+    },
+    {
+     "w": "nascimento",
+     "ini": 110.36,
+     "fim": 110.88,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 110.88,
+     "fim": 111.4,
+     "p": 0.59
+    },
+    {
+     "w": "boa",
+     "ini": 111.4,
+     "fim": 111.78,
+     "p": 0.74
+    },
+    {
+     "w": "notícia",
+     "ini": 111.78,
+     "fim": 112.4,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 112.4,
+     "fim": 112.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 112.64,
+     "fim": 112.72,
+     "p": 1.0
+    },
+    {
+     "w": "mundo.",
+     "ini": 112.72,
+     "fim": 113.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 113.0,
+   "fim": 117.28,
+   "texto": "Guarda essas duas palavras, Salvador e Boa Notícia.",
+   "palavras": [
+    {
+     "w": "Guarda",
+     "ini": 113.0,
+     "fim": 113.88,
+     "p": 0.7
+    },
+    {
+     "w": "essas",
+     "ini": 113.88,
+     "fim": 114.04,
+     "p": 0.93
+    },
+    {
+     "w": "duas",
+     "ini": 114.04,
+     "fim": 114.36,
+     "p": 0.99
+    },
+    {
+     "w": "palavras,",
+     "ini": 114.36,
+     "fim": 114.88,
+     "p": 0.99
+    },
+    {
+     "w": "Salvador",
+     "ini": 115.26,
+     "fim": 115.8,
+     "p": 0.79
+    },
+    {
+     "w": "e",
+     "ini": 115.8,
+     "fim": 116.38,
+     "p": 0.9
+    },
+    {
+     "w": "Boa",
+     "ini": 116.38,
+     "fim": 116.76,
+     "p": 0.78
+    },
+    {
+     "w": "Notícia.",
+     "ini": 116.76,
+     "fim": 117.28,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 117.62,
+   "fim": 118.38,
+   "texto": "Elas vão voltar.",
+   "palavras": [
+    {
+     "w": "Elas",
+     "ini": 117.62,
+     "fim": 117.9,
+     "p": 0.97
+    },
+    {
+     "w": "vão",
+     "ini": 117.9,
+     "fim": 118.04,
+     "p": 1.0
+    },
+    {
+     "w": "voltar.",
+     "ini": 118.04,
+     "fim": 118.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 118.98,
+   "fim": 123.44,
+   "texto": "Na judéia, quem mandava em nome de Roma era o rei Herodes, o Grande.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 118.98,
+     "fim": 119.14,
+     "p": 0.85
+    },
+    {
+     "w": "judéia,",
+     "ini": 119.14,
+     "fim": 119.7,
+     "p": 0.79
+    },
+    {
+     "w": "quem",
+     "ini": 119.88,
+     "fim": 119.96,
+     "p": 0.99
+    },
+    {
+     "w": "mandava",
+     "ini": 119.96,
+     "fim": 120.52,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 120.52,
+     "fim": 120.66,
+     "p": 0.89
+    },
+    {
+     "w": "nome",
+     "ini": 120.66,
+     "fim": 120.84,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 120.84,
+     "fim": 121.0,
+     "p": 0.99
+    },
+    {
+     "w": "Roma",
+     "ini": 121.0,
+     "fim": 121.32,
+     "p": 0.98
+    },
+    {
+     "w": "era",
+     "ini": 121.32,
+     "fim": 121.68,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 121.68,
+     "fim": 121.8,
+     "p": 0.99
+    },
+    {
+     "w": "rei",
+     "ini": 121.8,
+     "fim": 122.1,
+     "p": 0.89
+    },
+    {
+     "w": "Herodes,",
+     "ini": 122.1,
+     "fim": 122.62,
+     "p": 0.85
+    },
+    {
+     "w": "o",
+     "ini": 123.02,
+     "fim": 123.08,
+     "p": 0.97
+    },
+    {
+     "w": "Grande.",
+     "ini": 123.08,
+     "fim": 123.44,
+     "p": 0.47
+    }
+   ]
+  },
+  {
+   "ini": 123.94,
+   "fim": 129.66,
+   "texto": "Um construtor genial que reformou o templo de Jerusalém e ergueu palácios e fortalezas.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 123.94,
+     "fim": 124.12,
+     "p": 0.99
+    },
+    {
+     "w": "construtor",
+     "ini": 124.12,
+     "fim": 124.68,
+     "p": 0.97
+    },
+    {
+     "w": "genial",
+     "ini": 124.68,
+     "fim": 125.34,
+     "p": 0.88
+    },
+    {
+     "w": "que",
+     "ini": 125.34,
+     "fim": 125.74,
+     "p": 0.62
+    },
+    {
+     "w": "reformou",
+     "ini": 125.74,
+     "fim": 126.3,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 126.3,
+     "fim": 126.48,
+     "p": 0.99
+    },
+    {
+     "w": "templo",
+     "ini": 126.48,
+     "fim": 126.82,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 126.82,
+     "fim": 126.92,
+     "p": 1.0
+    },
+    {
+     "w": "Jerusalém",
+     "ini": 126.92,
+     "fim": 127.52,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 127.52,
+     "fim": 127.86,
+     "p": 0.95
+    },
+    {
+     "w": "ergueu",
+     "ini": 127.86,
+     "fim": 128.22,
+     "p": 0.94
+    },
+    {
+     "w": "palácios",
+     "ini": 128.22,
+     "fim": 128.86,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 128.86,
+     "fim": 129.06,
+     "p": 1.0
+    },
+    {
+     "w": "fortalezas.",
+     "ini": 129.06,
+     "fim": 129.66,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 130.14,
+   "fim": 136.04,
+   "texto": "E um homem tão desconfiado que mandou matar a própria esposa e três dos próprios filhos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 130.14,
+     "fim": 130.34,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 130.34,
+     "fim": 130.48,
+     "p": 0.99
+    },
+    {
+     "w": "homem",
+     "ini": 130.48,
+     "fim": 130.72,
+     "p": 1.0
+    },
+    {
+     "w": "tão",
+     "ini": 130.72,
+     "fim": 131.06,
+     "p": 1.0
+    },
+    {
+     "w": "desconfiado",
+     "ini": 131.06,
+     "fim": 131.86,
+     "p": 0.91
+    },
+    {
+     "w": "que",
+     "ini": 131.86,
+     "fim": 132.24,
+     "p": 0.87
+    },
+    {
+     "w": "mandou",
+     "ini": 132.24,
+     "fim": 132.54,
+     "p": 1.0
+    },
+    {
+     "w": "matar",
+     "ini": 132.54,
+     "fim": 132.88,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 132.88,
+     "fim": 133.12,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 133.12,
+     "fim": 133.44,
+     "p": 0.99
+    },
+    {
+     "w": "esposa",
+     "ini": 133.44,
+     "fim": 134.06,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 134.06,
+     "fim": 134.4,
+     "p": 0.98
+    },
+    {
+     "w": "três",
+     "ini": 134.4,
+     "fim": 134.88,
+     "p": 0.93
+    },
+    {
+     "w": "dos",
+     "ini": 134.88,
+     "fim": 135.04,
+     "p": 0.99
+    },
+    {
+     "w": "próprios",
+     "ini": 135.04,
+     "fim": 135.56,
+     "p": 1.0
+    },
+    {
+     "w": "filhos.",
+     "ini": 135.56,
+     "fim": 136.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 136.5,
+   "fim": 139.22,
+   "texto": "Conta-se que até o imperador fez piada com isso.",
+   "palavras": [
+    {
+     "w": "Conta",
+     "ini": 136.5,
+     "fim": 136.9,
+     "p": 0.98
+    },
+    {
+     "w": "-se",
+     "ini": 136.9,
+     "fim": 137.02,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 137.02,
+     "fim": 137.16,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 137.16,
+     "fim": 137.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 137.38,
+     "fim": 137.48,
+     "p": 0.98
+    },
+    {
+     "w": "imperador",
+     "ini": 137.48,
+     "fim": 138.08,
+     "p": 0.65
+    },
+    {
+     "w": "fez",
+     "ini": 138.08,
+     "fim": 138.34,
+     "p": 1.0
+    },
+    {
+     "w": "piada",
+     "ini": 138.34,
+     "fim": 138.74,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 138.74,
+     "fim": 138.94,
+     "p": 1.0
+    },
+    {
+     "w": "isso.",
+     "ini": 138.94,
+     "fim": 139.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 139.66,
+   "fim": 142.18,
+   "texto": "Melhor ser porco de Herodes do que filho dele.",
+   "palavras": [
+    {
+     "w": "Melhor",
+     "ini": 139.66,
+     "fim": 140.0,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 140.0,
+     "fim": 140.2,
+     "p": 0.99
+    },
+    {
+     "w": "porco",
+     "ini": 140.2,
+     "fim": 140.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 140.66,
+     "fim": 140.8,
+     "p": 0.99
+    },
+    {
+     "w": "Herodes",
+     "ini": 140.8,
+     "fim": 141.18,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 141.18,
+     "fim": 141.42,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 141.42,
+     "fim": 141.54,
+     "p": 1.0
+    },
+    {
+     "w": "filho",
+     "ini": 141.54,
+     "fim": 141.88,
+     "p": 0.86
+    },
+    {
+     "w": "dele.",
+     "ini": 141.88,
+     "fim": 142.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 142.18,
+   "fim": 147.78,
+   "texto": "Como os judeus não comem carne de porco, o porco, pelo menos, estava a salvo.",
+   "palavras": [
+    {
+     "w": "Como",
+     "ini": 142.18,
+     "fim": 142.96,
+     "p": 0.29
+    },
+    {
+     "w": "os",
+     "ini": 142.96,
+     "fim": 143.14,
+     "p": 0.99
+    },
+    {
+     "w": "judeus",
+     "ini": 143.14,
+     "fim": 143.54,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 143.54,
+     "fim": 143.74,
+     "p": 1.0
+    },
+    {
+     "w": "comem",
+     "ini": 143.74,
+     "fim": 144.22,
+     "p": 0.86
+    },
+    {
+     "w": "carne",
+     "ini": 144.22,
+     "fim": 144.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 144.5,
+     "fim": 144.7,
+     "p": 0.99
+    },
+    {
+     "w": "porco,",
+     "ini": 144.7,
+     "fim": 145.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 145.52,
+     "fim": 145.62,
+     "p": 1.0
+    },
+    {
+     "w": "porco,",
+     "ini": 145.62,
+     "fim": 146.02,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 146.12,
+     "fim": 146.28,
+     "p": 1.0
+    },
+    {
+     "w": "menos,",
+     "ini": 146.28,
+     "fim": 146.68,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 146.98,
+     "fim": 147.24,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 147.24,
+     "fim": 147.42,
+     "p": 0.74
+    },
+    {
+     "w": "salvo.",
+     "ini": 147.42,
+     "fim": 147.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 148.14,
+   "fim": 149.22,
+   "texto": "Imagina o clima.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 148.14,
+     "fim": 148.76,
+     "p": 0.84
+    },
+    {
+     "w": "o",
+     "ini": 148.76,
+     "fim": 148.86,
+     "p": 1.0
+    },
+    {
+     "w": "clima.",
+     "ini": 148.86,
+     "fim": 149.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.72,
+   "fim": 154.6,
+   "texto": "Soldados romanos nas estradas, impostos pesados para Roma e para o rei,",
+   "palavras": [
+    {
+     "w": "Soldados",
+     "ini": 149.72,
+     "fim": 150.16,
+     "p": 0.97
+    },
+    {
+     "w": "romanos",
+     "ini": 150.16,
+     "fim": 150.74,
+     "p": 0.93
+    },
+    {
+     "w": "nas",
+     "ini": 150.74,
+     "fim": 150.86,
+     "p": 0.99
+    },
+    {
+     "w": "estradas,",
+     "ini": 150.86,
+     "fim": 151.44,
+     "p": 0.99
+    },
+    {
+     "w": "impostos",
+     "ini": 151.76,
+     "fim": 152.32,
+     "p": 0.96
+    },
+    {
+     "w": "pesados",
+     "ini": 152.32,
+     "fim": 152.96,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 152.96,
+     "fim": 153.24,
+     "p": 0.99
+    },
+    {
+     "w": "Roma",
+     "ini": 153.24,
+     "fim": 153.64,
+     "p": 0.39
+    },
+    {
+     "w": "e",
+     "ini": 153.64,
+     "fim": 153.84,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 153.84,
+     "fim": 153.98,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 153.98,
+     "fim": 154.08,
+     "p": 0.99
+    },
+    {
+     "w": "rei,",
+     "ini": 154.08,
+     "fim": 154.6,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 154.64,
+   "fim": 157.64,
+   "texto": "e um governante que não confiava nem na própria família.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 154.64,
+     "fim": 154.72,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 154.72,
+     "fim": 154.82,
+     "p": 0.99
+    },
+    {
+     "w": "governante",
+     "ini": 154.82,
+     "fim": 155.4,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 155.4,
+     "fim": 155.54,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 155.54,
+     "fim": 155.66,
+     "p": 1.0
+    },
+    {
+     "w": "confiava",
+     "ini": 155.66,
+     "fim": 156.3,
+     "p": 0.98
+    },
+    {
+     "w": "nem",
+     "ini": 156.3,
+     "fim": 156.58,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 156.58,
+     "fim": 156.76,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 156.76,
+     "fim": 157.1,
+     "p": 0.99
+    },
+    {
+     "w": "família.",
+     "ini": 157.1,
+     "fim": 157.64,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "texto": "Luz? Que luz? Ainda é madrugada homem.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.08,
+   "texto": "Luz? Que luz? Ainda é madrugada homem.",
+   "palavras": [
+    {
+     "w": "Luz?",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.81
+    },
+    {
+     "w": "Que",
+     "ini": 0.78,
+     "fim": 0.94,
+     "p": 0.96
+    },
+    {
+     "w": "luz?",
+     "ini": 0.94,
+     "fim": 1.24,
+     "p": 0.98
+    },
+    {
+     "w": "Ainda",
+     "ini": 1.76,
+     "fim": 2.04,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 2.04,
+     "fim": 2.12,
+     "p": 0.92
+    },
+    {
+     "w": "madrugada",
+     "ini": 2.12,
+     "fim": 2.78,
+     "p": 1.0
+    },
+    {
+     "w": "homem.",
+     "ini": 2.78,
+     "fim": 3.08,
+     "p": 0.44
+    }
+   ]
+  }
+ ]
+}

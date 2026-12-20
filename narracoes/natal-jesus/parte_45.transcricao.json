@@ -1,0 +1,66 @@
+{
+ "texto": "E uma espada vai atravessar a sua própria alma.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.44,
+   "texto": "E uma espada vai atravessar a sua própria alma.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.52
+    },
+    {
+     "w": "uma",
+     "ini": 0.4,
+     "fim": 0.54,
+     "p": 0.99
+    },
+    {
+     "w": "espada",
+     "ini": 0.54,
+     "fim": 1.18,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 1.18,
+     "fim": 1.44,
+     "p": 0.98
+    },
+    {
+     "w": "atravessar",
+     "ini": 1.44,
+     "fim": 2.18,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 2.18,
+     "fim": 2.26,
+     "p": 0.94
+    },
+    {
+     "w": "sua",
+     "ini": 2.26,
+     "fim": 2.46,
+     "p": 0.97
+    },
+    {
+     "w": "própria",
+     "ini": 2.46,
+     "fim": 2.92,
+     "p": 1.0
+    },
+    {
+     "w": "alma.",
+     "ini": 2.92,
+     "fim": 3.44,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "texto": "E depois de tantos meses calado, pode ter certeza, ele tinha muita coisa para falar. Alguns meses depois, chegou uma ordem de Roma. César Augusto decretou um recenseamento e cada um devia se alistar na cidade dos seus antepassados.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.82,
+   "texto": "E depois de tantos meses calado, pode ter certeza, ele tinha muita coisa para falar.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.9,
+     "p": 0.66
+    },
+    {
+     "w": "depois",
+     "ini": 0.9,
+     "fim": 1.22,
+     "p": 0.78
+    },
+    {
+     "w": "de",
+     "ini": 1.22,
+     "fim": 1.46,
+     "p": 1.0
+    },
+    {
+     "w": "tantos",
+     "ini": 1.46,
+     "fim": 2.04,
+     "p": 1.0
+    },
+    {
+     "w": "meses",
+     "ini": 2.04,
+     "fim": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "calado,",
+     "ini": 2.34,
+     "fim": 3.06,
+     "p": 0.86
+    },
+    {
+     "w": "pode",
+     "ini": 3.4,
+     "fim": 3.68,
+     "p": 0.99
+    },
+    {
+     "w": "ter",
+     "ini": 3.68,
+     "fim": 3.9,
+     "p": 1.0
+    },
+    {
+     "w": "certeza,",
+     "ini": 3.9,
+     "fim": 4.38,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 4.86,
+     "fim": 4.96,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 4.96,
+     "fim": 5.24,
+     "p": 1.0
+    },
+    {
+     "w": "muita",
+     "ini": 5.24,
+     "fim": 5.8,
+     "p": 0.93
+    },
+    {
+     "w": "coisa",
+     "ini": 5.8,
+     "fim": 6.28,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 6.28,
+     "fim": 6.48,
+     "p": 0.71
+    },
+    {
+     "w": "falar.",
+     "ini": 6.48,
+     "fim": 6.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.42,
+   "fim": 10.42,
+   "texto": "Alguns meses depois, chegou uma ordem de Roma.",
+   "palavras": [
+    {
+     "w": "Alguns",
+     "ini": 7.42,
+     "fim": 7.88,
+     "p": 0.95
+    },
+    {
+     "w": "meses",
+     "ini": 7.88,
+     "fim": 8.08,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 8.08,
+     "fim": 8.6,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 8.94,
+     "fim": 9.24,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 9.24,
+     "fim": 9.54,
+     "p": 1.0
+    },
+    {
+     "w": "ordem",
+     "ini": 9.54,
+     "fim": 9.94,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 9.94,
+     "fim": 10.08,
+     "p": 1.0
+    },
+    {
+     "w": "Roma.",
+     "ini": 10.08,
+     "fim": 10.42,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 10.92,
+   "fim": 17.32,
+   "texto": "César Augusto decretou um recenseamento e cada um devia se alistar na cidade dos seus antepassados.",
+   "palavras": [
+    {
+     "w": "César",
+     "ini": 10.92,
+     "fim": 11.26,
+     "p": 0.98
+    },
+    {
+     "w": "Augusto",
+     "ini": 11.26,
+     "fim": 11.86,
+     "p": 0.99
+    },
+    {
+     "w": "decretou",
+     "ini": 11.86,
+     "fim": 12.36,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 12.36,
+     "fim": 12.5,
+     "p": 0.91
+    },
+    {
+     "w": "recenseamento",
+     "ini": 12.5,
+     "fim": 13.46,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 13.46,
+     "fim": 13.88,
+     "p": 0.64
+    },
+    {
+     "w": "cada",
+     "ini": 13.88,
+     "fim": 14.18,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 14.18,
+     "fim": 14.46,
+     "p": 1.0
+    },
+    {
+     "w": "devia",
+     "ini": 14.46,
+     "fim": 14.9,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 14.9,
+     "fim": 15.02,
+     "p": 0.98
+    },
+    {
+     "w": "alistar",
+     "ini": 15.02,
+     "fim": 15.54,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 15.54,
+     "fim": 15.64,
+     "p": 0.99
+    },
+    {
+     "w": "cidade",
+     "ini": 15.64,
+     "fim": 15.98,
+     "p": 0.97
+    },
+    {
+     "w": "dos",
+     "ini": 15.98,
+     "fim": 16.34,
+     "p": 0.97
+    },
+    {
+     "w": "seus",
+     "ini": 16.34,
+     "fim": 16.54,
+     "p": 1.0
+    },
+    {
+     "w": "antepassados.",
+     "ini": 16.54,
+     "fim": 17.32,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

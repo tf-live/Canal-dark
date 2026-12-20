@@ -1,0 +1,187 @@
+{
+ "texto": "Levante-se. Pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Heróides vai procurar o menino para matá-lo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.24,
+   "texto": "Levante-se. Pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar,",
+   "palavras": [
+    {
+     "w": "Levante",
+     "ini": 0.0,
+     "fim": 0.54,
+     "p": 0.92
+    },
+    {
+     "w": "-se.",
+     "ini": 0.54,
+     "fim": 0.76,
+     "p": 1.0
+    },
+    {
+     "w": "Pegue",
+     "ini": 1.16,
+     "fim": 1.46,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 1.46,
+     "fim": 1.54,
+     "p": 0.99
+    },
+    {
+     "w": "menino",
+     "ini": 1.54,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 1.94,
+     "fim": 2.04,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 2.04,
+     "fim": 2.12,
+     "p": 0.99
+    },
+    {
+     "w": "mãe",
+     "ini": 2.12,
+     "fim": 2.3,
+     "p": 0.99
+    },
+    {
+     "w": "dele",
+     "ini": 2.3,
+     "fim": 2.62,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.62,
+     "fim": 2.9,
+     "p": 0.9
+    },
+    {
+     "w": "fuja",
+     "ini": 2.9,
+     "fim": 3.36,
+     "p": 0.9
+    },
+    {
+     "w": "para",
+     "ini": 3.36,
+     "fim": 3.58,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 3.58,
+     "fim": 3.66,
+     "p": 1.0
+    },
+    {
+     "w": "Egito.",
+     "ini": 3.66,
+     "fim": 4.06,
+     "p": 0.98
+    },
+    {
+     "w": "Fique",
+     "ini": 4.54,
+     "fim": 4.86,
+     "p": 0.95
+    },
+    {
+     "w": "lá",
+     "ini": 4.86,
+     "fim": 5.1,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 5.1,
+     "fim": 5.5,
+     "p": 0.98
+    },
+    {
+     "w": "eu",
+     "ini": 5.5,
+     "fim": 5.7,
+     "p": 1.0
+    },
+    {
+     "w": "avisar,",
+     "ini": 5.7,
+     "fim": 6.24,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.54,
+   "fim": 9.12,
+   "texto": "porque Heróides vai procurar o menino para matá-lo.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 6.54,
+     "fim": 6.76,
+     "p": 0.99
+    },
+    {
+     "w": "Heróides",
+     "ini": 6.76,
+     "fim": 7.18,
+     "p": 0.57
+    },
+    {
+     "w": "vai",
+     "ini": 7.18,
+     "fim": 7.38,
+     "p": 1.0
+    },
+    {
+     "w": "procurar",
+     "ini": 7.38,
+     "fim": 7.86,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 7.86,
+     "fim": 7.98,
+     "p": 0.98
+    },
+    {
+     "w": "menino",
+     "ini": 7.98,
+     "fim": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 8.4,
+     "fim": 8.6,
+     "p": 0.99
+    },
+    {
+     "w": "matá",
+     "ini": 8.6,
+     "fim": 9.02,
+     "p": 0.98
+    },
+    {
+     "w": "-lo.",
+     "ini": 9.02,
+     "fim": 9.12,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

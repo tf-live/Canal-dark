@@ -1,0 +1,782 @@
+{
+ "texto": "Jesus, em hebraico e éxua, quer dizer Deus-Salva. E Mateus lembra uma profecia de Isaías. A virgem ficará grávida e terá um filho, e ele será chamado Emmanuel, que quer dizer Deus-Conosco. Quando acordou, José fez exatamente o que o anjo mandou e recebeu Maria em casa. Curiosidade, a Bíblia não registra uma única palavra dita por José, mas o que ele faz fala por ele. Enquanto isso, Maria foi às pressas visitar Isabel numa cidade nas montanhas da Judéia. A tradição aponta para Encarem, perto de Jerusalém, uns 150 quilômetros de viagem. Assim que ouviu a saldação de Maria, o bebê de Isabel deu um pulo dentro da barriga, e Isabel, cheia do Espírito Santo, exclamou.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.44,
+   "texto": "Jesus, em hebraico e éxua, quer dizer Deus-Salva.",
+   "palavras": [
+    {
+     "w": "Jesus,",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.86
+    },
+    {
+     "w": "em",
+     "ini": 0.72,
+     "fim": 0.98,
+     "p": 1.0
+    },
+    {
+     "w": "hebraico",
+     "ini": 0.98,
+     "fim": 1.52,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 1.52,
+     "fim": 1.84,
+     "p": 0.27
+    },
+    {
+     "w": "éxua,",
+     "ini": 1.84,
+     "fim": 2.24,
+     "p": 0.52
+    },
+    {
+     "w": "quer",
+     "ini": 2.62,
+     "fim": 2.7,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 2.7,
+     "fim": 3.12,
+     "p": 1.0
+    },
+    {
+     "w": "Deus",
+     "ini": 3.12,
+     "fim": 3.76,
+     "p": 0.56
+    },
+    {
+     "w": "-Salva.",
+     "ini": 3.76,
+     "fim": 4.44,
+     "p": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 4.9,
+   "fim": 7.26,
+   "texto": "E Mateus lembra uma profecia de Isaías.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 4.9,
+     "fim": 5.02,
+     "p": 0.95
+    },
+    {
+     "w": "Mateus",
+     "ini": 5.02,
+     "fim": 5.4,
+     "p": 0.79
+    },
+    {
+     "w": "lembra",
+     "ini": 5.4,
+     "fim": 5.84,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 5.84,
+     "fim": 6.0,
+     "p": 0.99
+    },
+    {
+     "w": "profecia",
+     "ini": 6.0,
+     "fim": 6.54,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 6.54,
+     "fim": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "Isaías.",
+     "ini": 6.74,
+     "fim": 7.26,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 7.84,
+   "fim": 15.34,
+   "texto": "A virgem ficará grávida e terá um filho, e ele será chamado Emmanuel, que quer dizer Deus-Conosco.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 7.84,
+     "fim": 7.98,
+     "p": 0.69
+    },
+    {
+     "w": "virgem",
+     "ini": 7.98,
+     "fim": 8.42,
+     "p": 0.84
+    },
+    {
+     "w": "ficará",
+     "ini": 8.42,
+     "fim": 8.88,
+     "p": 0.99
+    },
+    {
+     "w": "grávida",
+     "ini": 8.88,
+     "fim": 9.36,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 9.36,
+     "fim": 9.7,
+     "p": 0.97
+    },
+    {
+     "w": "terá",
+     "ini": 9.7,
+     "fim": 9.92,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 9.92,
+     "fim": 10.06,
+     "p": 0.99
+    },
+    {
+     "w": "filho,",
+     "ini": 10.06,
+     "fim": 10.46,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 10.72,
+     "fim": 11.0,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 11.0,
+     "fim": 11.2,
+     "p": 0.88
+    },
+    {
+     "w": "será",
+     "ini": 11.2,
+     "fim": 11.44,
+     "p": 0.99
+    },
+    {
+     "w": "chamado",
+     "ini": 11.44,
+     "fim": 12.0,
+     "p": 1.0
+    },
+    {
+     "w": "Emmanuel,",
+     "ini": 12.0,
+     "fim": 12.68,
+     "p": 0.68
+    },
+    {
+     "w": "que",
+     "ini": 13.2,
+     "fim": 13.42,
+     "p": 0.99
+    },
+    {
+     "w": "quer",
+     "ini": 13.42,
+     "fim": 13.58,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 13.58,
+     "fim": 14.06,
+     "p": 1.0
+    },
+    {
+     "w": "Deus",
+     "ini": 14.06,
+     "fim": 14.64,
+     "p": 0.97
+    },
+    {
+     "w": "-Conosco.",
+     "ini": 14.64,
+     "fim": 15.34,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 15.92,
+   "fim": 21.1,
+   "texto": "Quando acordou, José fez exatamente o que o anjo mandou e recebeu Maria em casa.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 15.92,
+     "fim": 16.14,
+     "p": 0.99
+    },
+    {
+     "w": "acordou,",
+     "ini": 16.14,
+     "fim": 16.66,
+     "p": 1.0
+    },
+    {
+     "w": "José",
+     "ini": 17.04,
+     "fim": 17.18,
+     "p": 0.96
+    },
+    {
+     "w": "fez",
+     "ini": 17.18,
+     "fim": 17.56,
+     "p": 1.0
+    },
+    {
+     "w": "exatamente",
+     "ini": 17.56,
+     "fim": 18.12,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.12,
+     "fim": 18.6,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.6,
+     "fim": 18.68,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.68,
+     "fim": 18.8,
+     "p": 1.0
+    },
+    {
+     "w": "anjo",
+     "ini": 18.8,
+     "fim": 19.0,
+     "p": 0.86
+    },
+    {
+     "w": "mandou",
+     "ini": 19.0,
+     "fim": 19.4,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 19.4,
+     "fim": 19.8,
+     "p": 0.94
+    },
+    {
+     "w": "recebeu",
+     "ini": 19.8,
+     "fim": 20.28,
+     "p": 0.99
+    },
+    {
+     "w": "Maria",
+     "ini": 20.28,
+     "fim": 20.58,
+     "p": 0.9
+    },
+    {
+     "w": "em",
+     "ini": 20.58,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "casa.",
+     "ini": 20.76,
+     "fim": 21.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.68,
+   "fim": 29.1,
+   "texto": "Curiosidade, a Bíblia não registra uma única palavra dita por José, mas o que ele faz fala por ele.",
+   "palavras": [
+    {
+     "w": "Curiosidade,",
+     "ini": 21.68,
+     "fim": 22.36,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 22.8,
+     "fim": 22.96,
+     "p": 0.99
+    },
+    {
+     "w": "Bíblia",
+     "ini": 22.96,
+     "fim": 23.36,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 23.36,
+     "fim": 23.6,
+     "p": 1.0
+    },
+    {
+     "w": "registra",
+     "ini": 23.6,
+     "fim": 24.18,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 24.18,
+     "fim": 24.38,
+     "p": 0.99
+    },
+    {
+     "w": "única",
+     "ini": 24.38,
+     "fim": 24.86,
+     "p": 1.0
+    },
+    {
+     "w": "palavra",
+     "ini": 24.86,
+     "fim": 25.4,
+     "p": 0.99
+    },
+    {
+     "w": "dita",
+     "ini": 25.4,
+     "fim": 25.86,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 25.86,
+     "fim": 26.08,
+     "p": 1.0
+    },
+    {
+     "w": "José,",
+     "ini": 26.08,
+     "fim": 26.44,
+     "p": 1.0
+    },
+    {
+     "w": "mas",
+     "ini": 26.82,
+     "fim": 27.06,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 27.06,
+     "fim": 27.24,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 27.24,
+     "fim": 27.42,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 27.42,
+     "fim": 27.54,
+     "p": 0.72
+    },
+    {
+     "w": "faz",
+     "ini": 27.54,
+     "fim": 27.92,
+     "p": 0.99
+    },
+    {
+     "w": "fala",
+     "ini": 27.92,
+     "fim": 28.62,
+     "p": 0.82
+    },
+    {
+     "w": "por",
+     "ini": 28.62,
+     "fim": 28.88,
+     "p": 1.0
+    },
+    {
+     "w": "ele.",
+     "ini": 28.88,
+     "fim": 29.1,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 29.1,
+   "fim": 35.12,
+   "texto": "Enquanto isso, Maria foi às pressas visitar Isabel numa cidade nas montanhas da Judéia.",
+   "palavras": [
+    {
+     "w": "Enquanto",
+     "ini": 29.1,
+     "fim": 30.0,
+     "p": 0.87
+    },
+    {
+     "w": "isso,",
+     "ini": 30.0,
+     "fim": 30.32,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 30.66,
+     "fim": 30.86,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 30.86,
+     "fim": 31.12,
+     "p": 1.0
+    },
+    {
+     "w": "às",
+     "ini": 31.12,
+     "fim": 31.34,
+     "p": 0.77
+    },
+    {
+     "w": "pressas",
+     "ini": 31.34,
+     "fim": 31.86,
+     "p": 0.96
+    },
+    {
+     "w": "visitar",
+     "ini": 31.86,
+     "fim": 32.38,
+     "p": 0.99
+    },
+    {
+     "w": "Isabel",
+     "ini": 32.38,
+     "fim": 32.78,
+     "p": 0.92
+    },
+    {
+     "w": "numa",
+     "ini": 32.78,
+     "fim": 33.18,
+     "p": 0.89
+    },
+    {
+     "w": "cidade",
+     "ini": 33.18,
+     "fim": 33.52,
+     "p": 1.0
+    },
+    {
+     "w": "nas",
+     "ini": 33.52,
+     "fim": 33.86,
+     "p": 0.99
+    },
+    {
+     "w": "montanhas",
+     "ini": 33.86,
+     "fim": 34.48,
+     "p": 0.87
+    },
+    {
+     "w": "da",
+     "ini": 34.48,
+     "fim": 34.62,
+     "p": 0.99
+    },
+    {
+     "w": "Judéia.",
+     "ini": 34.62,
+     "fim": 35.12,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 35.52,
+   "fim": 41.34,
+   "texto": "A tradição aponta para Encarem, perto de Jerusalém, uns 150 quilômetros de viagem.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 35.52,
+     "fim": 35.62,
+     "p": 1.0
+    },
+    {
+     "w": "tradição",
+     "ini": 35.62,
+     "fim": 36.14,
+     "p": 0.99
+    },
+    {
+     "w": "aponta",
+     "ini": 36.14,
+     "fim": 36.58,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 36.58,
+     "fim": 36.86,
+     "p": 0.99
+    },
+    {
+     "w": "Encarem,",
+     "ini": 36.86,
+     "fim": 37.6,
+     "p": 0.72
+    },
+    {
+     "w": "perto",
+     "ini": 37.82,
+     "fim": 38.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 38.04,
+     "fim": 38.28,
+     "p": 1.0
+    },
+    {
+     "w": "Jerusalém,",
+     "ini": 38.28,
+     "fim": 38.84,
+     "p": 0.92
+    },
+    {
+     "w": "uns",
+     "ini": 39.16,
+     "fim": 39.36,
+     "p": 0.93
+    },
+    {
+     "w": "150",
+     "ini": 39.36,
+     "fim": 40.0,
+     "p": 0.99
+    },
+    {
+     "w": "quilômetros",
+     "ini": 40.0,
+     "fim": 40.76,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 40.76,
+     "fim": 40.92,
+     "p": 1.0
+    },
+    {
+     "w": "viagem.",
+     "ini": 40.92,
+     "fim": 41.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.84,
+   "fim": 47.2,
+   "texto": "Assim que ouviu a saldação de Maria, o bebê de Isabel deu um pulo dentro da barriga,",
+   "palavras": [
+    {
+     "w": "Assim",
+     "ini": 41.84,
+     "fim": 42.26,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 42.26,
+     "fim": 42.44,
+     "p": 1.0
+    },
+    {
+     "w": "ouviu",
+     "ini": 42.44,
+     "fim": 42.82,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 42.82,
+     "fim": 42.9,
+     "p": 1.0
+    },
+    {
+     "w": "saldação",
+     "ini": 42.9,
+     "fim": 43.46,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 43.46,
+     "fim": 43.56,
+     "p": 1.0
+    },
+    {
+     "w": "Maria,",
+     "ini": 43.56,
+     "fim": 43.82,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 44.32,
+     "fim": 44.4,
+     "p": 0.99
+    },
+    {
+     "w": "bebê",
+     "ini": 44.4,
+     "fim": 44.76,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 44.76,
+     "fim": 44.84,
+     "p": 1.0
+    },
+    {
+     "w": "Isabel",
+     "ini": 44.84,
+     "fim": 45.24,
+     "p": 0.99
+    },
+    {
+     "w": "deu",
+     "ini": 45.24,
+     "fim": 45.48,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 45.48,
+     "fim": 45.62,
+     "p": 1.0
+    },
+    {
+     "w": "pulo",
+     "ini": 45.62,
+     "fim": 46.14,
+     "p": 0.99
+    },
+    {
+     "w": "dentro",
+     "ini": 46.14,
+     "fim": 46.44,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 46.44,
+     "fim": 46.68,
+     "p": 1.0
+    },
+    {
+     "w": "barriga,",
+     "ini": 46.68,
+     "fim": 47.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 47.6,
+   "fim": 50.68,
+   "texto": "e Isabel, cheia do Espírito Santo, exclamou.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 47.6,
+     "fim": 47.68,
+     "p": 0.99
+    },
+    {
+     "w": "Isabel,",
+     "ini": 47.68,
+     "fim": 48.12,
+     "p": 0.99
+    },
+    {
+     "w": "cheia",
+     "ini": 48.58,
+     "fim": 48.86,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 48.86,
+     "fim": 48.98,
+     "p": 1.0
+    },
+    {
+     "w": "Espírito",
+     "ini": 48.98,
+     "fim": 49.42,
+     "p": 0.98
+    },
+    {
+     "w": "Santo,",
+     "ini": 49.42,
+     "fim": 49.88,
+     "p": 1.0
+    },
+    {
+     "w": "exclamou.",
+     "ini": 50.16,
+     "fim": 50.68,
+     "p": 0.8
+    }
+   ]
+  }
+ ]
+}

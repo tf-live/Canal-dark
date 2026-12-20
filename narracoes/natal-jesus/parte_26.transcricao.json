@@ -1,0 +1,2836 @@
+{
+ "texto": "Lucas diz que esse foi o primeiro recenciamento, quando Kirino governava a Síria. E aqui mora um dos debates mais famosos entre os estudiosos. Segundo o historiador Flávio Joséfo, Kirino fez um senso no ano 6 d.C., uns 10 anos depois da morte de Herodes. Há quem veja aí um erro de data. Outros lembram que a frase em grego também pode ser traduzida como um senso anterior ao de Kirino. O debate continua. O que é certo é o resultado. José e Maria precisavam ir para Belém. Eram uns 150 quilômetros de Nazaré até Belém, vários dias de caminhada, provavelmente junto com outras famílias, descendo pelo Vale do Rio Jordão e depois subindo as montanhas da Judéia. De dia, sol forte e poeira. De noite, frio. E nas estradas, o risco de assaltantes que Jesus usaria anos depois numa das suas parábolas mais famosas. Para uma mulher grávida, não era nenhum passeio. E sim, a gente colocou um burrinho na história. Mas ele não está na Bíblia. Ele apareceu num livro do século 2, o Proto-Evangelho de Tiago, e nunca mais saiu do presépio. O boi também não está em Lucas nem em Mateus. Ele veio de um vesículo de Isaías. O boi conhece o seu dono e o jumento, a mangedoura do seu Senhor. Mas por que Belém? Porque Belém era a cidade do rei Davi. Foi ali que Davi, ainda menino, cuidava das ovelhas do pai, antes de virar rei. E uns 700 anos antes, o profeta Micéias tinha escrito, e você, Belém, pequena entre as cidades de Judá. De você sairá aquele que vai governar o meu povo. Ah, e um detalhe. Belém, em hebraico, quer dizer Casa do Pão. Guarda isso também. E chegamos à parte que todo mundo conhece. Ou acha que conhece. Na versão das peças de escola, José e Maria chegam de noite, batem de porta em porta e um dono de hospedaria mal humorado responde. Não tem vaga! Ahahah, pois é. Esse dono de hospedaria não aparece na Bíblia. Foi mal a todo mundo que fez esse papel na escola. Lucas não diz que eles chegaram naquela noite. Ele diz, enquanto estavam lá, chegou o tempo de Maria dar a luz. Ou seja, eles podem ter passado dias em Belém. E a palavra que muitas bíblias traduzem como hospedaria é, em grego, cataluma. O mesmo Lucas usa essa palavra para a sala onde Jesus fez a última ceia, um cômodo de hóspedes, numa casa de família.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.16,
+   "texto": "Lucas diz que esse foi o primeiro recenciamento, quando Kirino governava a Síria.",
+   "palavras": [
+    {
+     "w": "Lucas",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.91
+    },
+    {
+     "w": "diz",
+     "ini": 0.32,
+     "fim": 0.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 0.64,
+     "fim": 0.96,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 0.96,
+     "fim": 1.22,
+     "p": 0.91
+    },
+    {
+     "w": "foi",
+     "ini": 1.22,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 1.42,
+     "fim": 1.56,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 1.56,
+     "fim": 2.0,
+     "p": 1.0
+    },
+    {
+     "w": "recenciamento,",
+     "ini": 2.0,
+     "fim": 2.92,
+     "p": 0.75
+    },
+    {
+     "w": "quando",
+     "ini": 3.1,
+     "fim": 3.42,
+     "p": 1.0
+    },
+    {
+     "w": "Kirino",
+     "ini": 3.42,
+     "fim": 3.9,
+     "p": 0.79
+    },
+    {
+     "w": "governava",
+     "ini": 3.9,
+     "fim": 4.62,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 4.62,
+     "fim": 4.9,
+     "p": 0.83
+    },
+    {
+     "w": "Síria.",
+     "ini": 4.9,
+     "fim": 5.16,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 5.64,
+   "fim": 9.48,
+   "texto": "E aqui mora um dos debates mais famosos entre os estudiosos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 5.64,
+     "fim": 5.76,
+     "p": 0.95
+    },
+    {
+     "w": "aqui",
+     "ini": 5.76,
+     "fim": 6.02,
+     "p": 0.92
+    },
+    {
+     "w": "mora",
+     "ini": 6.02,
+     "fim": 6.44,
+     "p": 0.87
+    },
+    {
+     "w": "um",
+     "ini": 6.44,
+     "fim": 6.56,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 6.56,
+     "fim": 6.7,
+     "p": 1.0
+    },
+    {
+     "w": "debates",
+     "ini": 6.7,
+     "fim": 7.04,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 7.04,
+     "fim": 7.6,
+     "p": 1.0
+    },
+    {
+     "w": "famosos",
+     "ini": 7.6,
+     "fim": 8.26,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 8.26,
+     "fim": 8.62,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 8.62,
+     "fim": 8.78,
+     "p": 0.99
+    },
+    {
+     "w": "estudiosos.",
+     "ini": 8.78,
+     "fim": 9.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.98,
+   "fim": 17.14,
+   "texto": "Segundo o historiador Flávio Joséfo, Kirino fez um senso no ano 6 d.C., uns 10 anos depois",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 9.98,
+     "fim": 10.4,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 10.4,
+     "fim": 10.56,
+     "p": 0.99
+    },
+    {
+     "w": "historiador",
+     "ini": 10.56,
+     "fim": 11.04,
+     "p": 1.0
+    },
+    {
+     "w": "Flávio",
+     "ini": 11.04,
+     "fim": 11.58,
+     "p": 0.98
+    },
+    {
+     "w": "Joséfo,",
+     "ini": 11.58,
+     "fim": 12.22,
+     "p": 0.57
+    },
+    {
+     "w": "Kirino",
+     "ini": 12.58,
+     "fim": 12.88,
+     "p": 0.99
+    },
+    {
+     "w": "fez",
+     "ini": 12.88,
+     "fim": 13.12,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 13.12,
+     "fim": 13.3,
+     "p": 0.99
+    },
+    {
+     "w": "senso",
+     "ini": 13.3,
+     "fim": 13.72,
+     "p": 0.93
+    },
+    {
+     "w": "no",
+     "ini": 13.72,
+     "fim": 13.9,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 13.9,
+     "fim": 14.04,
+     "p": 0.99
+    },
+    {
+     "w": "6",
+     "ini": 14.04,
+     "fim": 14.46,
+     "p": 0.8
+    },
+    {
+     "w": "d",
+     "ini": 14.46,
+     "fim": 14.64,
+     "p": 0.38
+    },
+    {
+     "w": ".C.,",
+     "ini": 14.64,
+     "fim": 15.76,
+     "p": 0.86
+    },
+    {
+     "w": "uns",
+     "ini": 15.76,
+     "fim": 16.04,
+     "p": 0.97
+    },
+    {
+     "w": "10",
+     "ini": 16.04,
+     "fim": 16.38,
+     "p": 0.65
+    },
+    {
+     "w": "anos",
+     "ini": 16.38,
+     "fim": 16.74,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 16.74,
+     "fim": 17.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.14,
+   "fim": 18.28,
+   "texto": "da morte de Herodes.",
+   "palavras": [
+    {
+     "w": "da",
+     "ini": 17.14,
+     "fim": 17.44,
+     "p": 1.0
+    },
+    {
+     "w": "morte",
+     "ini": 17.44,
+     "fim": 17.74,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 17.74,
+     "fim": 17.94,
+     "p": 1.0
+    },
+    {
+     "w": "Herodes.",
+     "ini": 17.94,
+     "fim": 18.28,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 18.86,
+   "fim": 20.84,
+   "texto": "Há quem veja aí um erro de data.",
+   "palavras": [
+    {
+     "w": "Há",
+     "ini": 18.86,
+     "fim": 19.0,
+     "p": 0.95
+    },
+    {
+     "w": "quem",
+     "ini": 19.0,
+     "fim": 19.18,
+     "p": 0.9
+    },
+    {
+     "w": "veja",
+     "ini": 19.18,
+     "fim": 19.54,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 19.54,
+     "fim": 19.8,
+     "p": 0.89
+    },
+    {
+     "w": "um",
+     "ini": 19.8,
+     "fim": 20.14,
+     "p": 0.95
+    },
+    {
+     "w": "erro",
+     "ini": 20.14,
+     "fim": 20.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 20.38,
+     "fim": 20.56,
+     "p": 0.99
+    },
+    {
+     "w": "data.",
+     "ini": 20.56,
+     "fim": 20.84,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 21.34,
+   "fim": 27.26,
+   "texto": "Outros lembram que a frase em grego também pode ser traduzida como um senso anterior",
+   "palavras": [
+    {
+     "w": "Outros",
+     "ini": 21.34,
+     "fim": 21.68,
+     "p": 0.99
+    },
+    {
+     "w": "lembram",
+     "ini": 21.68,
+     "fim": 22.36,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 22.36,
+     "fim": 22.52,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 22.52,
+     "fim": 22.64,
+     "p": 0.99
+    },
+    {
+     "w": "frase",
+     "ini": 22.64,
+     "fim": 22.94,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 22.94,
+     "fim": 23.2,
+     "p": 0.99
+    },
+    {
+     "w": "grego",
+     "ini": 23.2,
+     "fim": 23.5,
+     "p": 0.9
+    },
+    {
+     "w": "também",
+     "ini": 23.5,
+     "fim": 23.96,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 23.96,
+     "fim": 24.34,
+     "p": 1.0
+    },
+    {
+     "w": "ser",
+     "ini": 24.34,
+     "fim": 24.6,
+     "p": 1.0
+    },
+    {
+     "w": "traduzida",
+     "ini": 24.6,
+     "fim": 25.26,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 25.26,
+     "fim": 25.74,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 25.74,
+     "fim": 26.06,
+     "p": 0.69
+    },
+    {
+     "w": "senso",
+     "ini": 26.06,
+     "fim": 26.62,
+     "p": 0.97
+    },
+    {
+     "w": "anterior",
+     "ini": 26.62,
+     "fim": 27.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.26,
+   "fim": 28.26,
+   "texto": "ao de Kirino.",
+   "palavras": [
+    {
+     "w": "ao",
+     "ini": 27.26,
+     "fim": 27.7,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 27.7,
+     "fim": 27.84,
+     "p": 0.97
+    },
+    {
+     "w": "Kirino.",
+     "ini": 27.84,
+     "fim": 28.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.26,
+   "fim": 29.68,
+   "texto": "O debate continua.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 28.26,
+     "fim": 28.76,
+     "p": 0.42
+    },
+    {
+     "w": "debate",
+     "ini": 28.76,
+     "fim": 29.0,
+     "p": 0.95
+    },
+    {
+     "w": "continua.",
+     "ini": 29.0,
+     "fim": 29.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 30.08,
+   "fim": 31.86,
+   "texto": "O que é certo é o resultado.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 30.08,
+     "fim": 30.3,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 30.3,
+     "fim": 30.4,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 30.4,
+     "fim": 30.54,
+     "p": 1.0
+    },
+    {
+     "w": "certo",
+     "ini": 30.54,
+     "fim": 30.9,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 30.9,
+     "fim": 31.26,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 31.26,
+     "fim": 31.34,
+     "p": 1.0
+    },
+    {
+     "w": "resultado.",
+     "ini": 31.34,
+     "fim": 31.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.4,
+   "fim": 35.24,
+   "texto": "José e Maria precisavam ir para Belém.",
+   "palavras": [
+    {
+     "w": "José",
+     "ini": 32.4,
+     "fim": 32.78,
+     "p": 0.9
+    },
+    {
+     "w": "e",
+     "ini": 32.78,
+     "fim": 33.02,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 33.02,
+     "fim": 33.32,
+     "p": 0.98
+    },
+    {
+     "w": "precisavam",
+     "ini": 33.32,
+     "fim": 34.38,
+     "p": 1.0
+    },
+    {
+     "w": "ir",
+     "ini": 34.38,
+     "fim": 34.66,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 34.66,
+     "fim": 34.86,
+     "p": 1.0
+    },
+    {
+     "w": "Belém.",
+     "ini": 34.86,
+     "fim": 35.24,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 35.66,
+   "fim": 42.54,
+   "texto": "Eram uns 150 quilômetros de Nazaré até Belém, vários dias de caminhada, provavelmente junto",
+   "palavras": [
+    {
+     "w": "Eram",
+     "ini": 35.66,
+     "fim": 35.94,
+     "p": 0.72
+    },
+    {
+     "w": "uns",
+     "ini": 35.94,
+     "fim": 36.26,
+     "p": 0.97
+    },
+    {
+     "w": "150",
+     "ini": 36.26,
+     "fim": 36.84,
+     "p": 0.99
+    },
+    {
+     "w": "quilômetros",
+     "ini": 36.84,
+     "fim": 37.7,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 37.7,
+     "fim": 37.9,
+     "p": 0.99
+    },
+    {
+     "w": "Nazaré",
+     "ini": 37.9,
+     "fim": 38.4,
+     "p": 0.96
+    },
+    {
+     "w": "até",
+     "ini": 38.4,
+     "fim": 38.78,
+     "p": 0.99
+    },
+    {
+     "w": "Belém,",
+     "ini": 38.78,
+     "fim": 39.2,
+     "p": 1.0
+    },
+    {
+     "w": "vários",
+     "ini": 39.48,
+     "fim": 40.04,
+     "p": 0.92
+    },
+    {
+     "w": "dias",
+     "ini": 40.04,
+     "fim": 40.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 40.42,
+     "fim": 40.62,
+     "p": 1.0
+    },
+    {
+     "w": "caminhada,",
+     "ini": 40.62,
+     "fim": 41.18,
+     "p": 0.99
+    },
+    {
+     "w": "provavelmente",
+     "ini": 41.48,
+     "fim": 42.18,
+     "p": 0.99
+    },
+    {
+     "w": "junto",
+     "ini": 42.18,
+     "fim": 42.54,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 42.54,
+   "fim": 48.3,
+   "texto": "com outras famílias, descendo pelo Vale do Rio Jordão e depois subindo as montanhas",
+   "palavras": [
+    {
+     "w": "com",
+     "ini": 42.54,
+     "fim": 42.84,
+     "p": 1.0
+    },
+    {
+     "w": "outras",
+     "ini": 42.84,
+     "fim": 43.16,
+     "p": 1.0
+    },
+    {
+     "w": "famílias,",
+     "ini": 43.16,
+     "fim": 43.82,
+     "p": 0.99
+    },
+    {
+     "w": "descendo",
+     "ini": 44.14,
+     "fim": 44.64,
+     "p": 0.98
+    },
+    {
+     "w": "pelo",
+     "ini": 44.64,
+     "fim": 44.86,
+     "p": 0.99
+    },
+    {
+     "w": "Vale",
+     "ini": 44.86,
+     "fim": 45.22,
+     "p": 0.61
+    },
+    {
+     "w": "do",
+     "ini": 45.22,
+     "fim": 45.4,
+     "p": 0.99
+    },
+    {
+     "w": "Rio",
+     "ini": 45.4,
+     "fim": 45.58,
+     "p": 0.92
+    },
+    {
+     "w": "Jordão",
+     "ini": 45.58,
+     "fim": 46.04,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 46.04,
+     "fim": 46.46,
+     "p": 0.82
+    },
+    {
+     "w": "depois",
+     "ini": 46.46,
+     "fim": 46.8,
+     "p": 0.98
+    },
+    {
+     "w": "subindo",
+     "ini": 46.8,
+     "fim": 47.6,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 47.6,
+     "fim": 47.76,
+     "p": 0.84
+    },
+    {
+     "w": "montanhas",
+     "ini": 47.76,
+     "fim": 48.3,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 48.3,
+   "fim": 49.0,
+   "texto": "da Judéia.",
+   "palavras": [
+    {
+     "w": "da",
+     "ini": 48.3,
+     "fim": 48.46,
+     "p": 0.99
+    },
+    {
+     "w": "Judéia.",
+     "ini": 48.46,
+     "fim": 49.0,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 49.3,
+   "fim": 51.88,
+   "texto": "De dia, sol forte e poeira.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 49.3,
+     "fim": 49.5,
+     "p": 0.92
+    },
+    {
+     "w": "dia,",
+     "ini": 49.5,
+     "fim": 49.82,
+     "p": 0.98
+    },
+    {
+     "w": "sol",
+     "ini": 50.16,
+     "fim": 50.5,
+     "p": 0.85
+    },
+    {
+     "w": "forte",
+     "ini": 50.5,
+     "fim": 51.0,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 51.0,
+     "fim": 51.4,
+     "p": 0.94
+    },
+    {
+     "w": "poeira.",
+     "ini": 51.4,
+     "fim": 51.88,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 52.28,
+   "fim": 53.68,
+   "texto": "De noite, frio.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 52.28,
+     "fim": 52.48,
+     "p": 0.99
+    },
+    {
+     "w": "noite,",
+     "ini": 52.48,
+     "fim": 52.74,
+     "p": 1.0
+    },
+    {
+     "w": "frio.",
+     "ini": 53.28,
+     "fim": 53.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 53.68,
+   "fim": 60.04,
+   "texto": "E nas estradas, o risco de assaltantes que Jesus usaria anos depois numa das suas parábolas",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 53.68,
+     "fim": 54.2,
+     "p": 0.67
+    },
+    {
+     "w": "nas",
+     "ini": 54.2,
+     "fim": 54.32,
+     "p": 0.9
+    },
+    {
+     "w": "estradas,",
+     "ini": 54.32,
+     "fim": 54.84,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 55.2,
+     "fim": 55.34,
+     "p": 0.99
+    },
+    {
+     "w": "risco",
+     "ini": 55.34,
+     "fim": 55.68,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 55.68,
+     "fim": 55.8,
+     "p": 1.0
+    },
+    {
+     "w": "assaltantes",
+     "ini": 55.8,
+     "fim": 56.42,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 56.42,
+     "fim": 56.86,
+     "p": 0.4
+    },
+    {
+     "w": "Jesus",
+     "ini": 56.86,
+     "fim": 57.16,
+     "p": 1.0
+    },
+    {
+     "w": "usaria",
+     "ini": 57.16,
+     "fim": 57.68,
+     "p": 0.96
+    },
+    {
+     "w": "anos",
+     "ini": 57.68,
+     "fim": 58.16,
+     "p": 0.98
+    },
+    {
+     "w": "depois",
+     "ini": 58.16,
+     "fim": 58.58,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 58.58,
+     "fim": 59.12,
+     "p": 0.65
+    },
+    {
+     "w": "das",
+     "ini": 59.12,
+     "fim": 59.28,
+     "p": 0.97
+    },
+    {
+     "w": "suas",
+     "ini": 59.28,
+     "fim": 59.5,
+     "p": 0.99
+    },
+    {
+     "w": "parábolas",
+     "ini": 59.5,
+     "fim": 60.04,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 60.04,
+   "fim": 61.18,
+   "texto": "mais famosas.",
+   "palavras": [
+    {
+     "w": "mais",
+     "ini": 60.04,
+     "fim": 60.56,
+     "p": 1.0
+    },
+    {
+     "w": "famosas.",
+     "ini": 60.56,
+     "fim": 61.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 61.6,
+   "fim": 64.8,
+   "texto": "Para uma mulher grávida, não era nenhum passeio.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 61.6,
+     "fim": 61.86,
+     "p": 0.92
+    },
+    {
+     "w": "uma",
+     "ini": 61.86,
+     "fim": 62.02,
+     "p": 1.0
+    },
+    {
+     "w": "mulher",
+     "ini": 62.02,
+     "fim": 62.3,
+     "p": 1.0
+    },
+    {
+     "w": "grávida,",
+     "ini": 62.3,
+     "fim": 62.8,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 63.14,
+     "fim": 63.32,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 63.32,
+     "fim": 63.56,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 63.56,
+     "fim": 64.12,
+     "p": 0.99
+    },
+    {
+     "w": "passeio.",
+     "ini": 64.12,
+     "fim": 64.8,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 65.54,
+   "fim": 68.72,
+   "texto": "E sim, a gente colocou um burrinho na história.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 65.54,
+     "fim": 66.22,
+     "p": 0.63
+    },
+    {
+     "w": "sim,",
+     "ini": 66.22,
+     "fim": 66.46,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 66.86,
+     "fim": 66.94,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 66.94,
+     "fim": 67.08,
+     "p": 1.0
+    },
+    {
+     "w": "colocou",
+     "ini": 67.08,
+     "fim": 67.54,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 67.54,
+     "fim": 67.68,
+     "p": 0.98
+    },
+    {
+     "w": "burrinho",
+     "ini": 67.68,
+     "fim": 68.14,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 68.14,
+     "fim": 68.32,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 68.32,
+     "fim": 68.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 69.06,
+   "fim": 70.68,
+   "texto": "Mas ele não está na Bíblia.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 69.06,
+     "fim": 69.28,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 69.28,
+     "fim": 69.46,
+     "p": 0.93
+    },
+    {
+     "w": "não",
+     "ini": 69.46,
+     "fim": 69.78,
+     "p": 0.98
+    },
+    {
+     "w": "está",
+     "ini": 69.78,
+     "fim": 70.12,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 70.12,
+     "fim": 70.26,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia.",
+     "ini": 70.26,
+     "fim": 70.68,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 70.96,
+   "fim": 77.66,
+   "texto": "Ele apareceu num livro do século 2, o Proto-Evangelho de Tiago, e nunca mais saiu do presépio.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 70.96,
+     "fim": 71.12,
+     "p": 0.99
+    },
+    {
+     "w": "apareceu",
+     "ini": 71.12,
+     "fim": 71.58,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 71.58,
+     "fim": 71.76,
+     "p": 0.83
+    },
+    {
+     "w": "livro",
+     "ini": 71.76,
+     "fim": 72.08,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 72.08,
+     "fim": 72.3,
+     "p": 0.99
+    },
+    {
+     "w": "século",
+     "ini": 72.3,
+     "fim": 72.66,
+     "p": 0.99
+    },
+    {
+     "w": "2,",
+     "ini": 72.66,
+     "fim": 73.06,
+     "p": 0.65
+    },
+    {
+     "w": "o",
+     "ini": 73.54,
+     "fim": 73.66,
+     "p": 0.9
+    },
+    {
+     "w": "Proto",
+     "ini": 73.66,
+     "fim": 74.06,
+     "p": 0.78
+    },
+    {
+     "w": "-Evangelho",
+     "ini": 74.06,
+     "fim": 74.74,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 74.74,
+     "fim": 74.88,
+     "p": 0.99
+    },
+    {
+     "w": "Tiago,",
+     "ini": 74.88,
+     "fim": 75.36,
+     "p": 0.88
+    },
+    {
+     "w": "e",
+     "ini": 75.7,
+     "fim": 75.88,
+     "p": 0.95
+    },
+    {
+     "w": "nunca",
+     "ini": 75.88,
+     "fim": 76.24,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 76.24,
+     "fim": 76.66,
+     "p": 1.0
+    },
+    {
+     "w": "saiu",
+     "ini": 76.66,
+     "fim": 76.98,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 76.98,
+     "fim": 77.1,
+     "p": 1.0
+    },
+    {
+     "w": "presépio.",
+     "ini": 77.1,
+     "fim": 77.66,
+     "p": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 78.04,
+   "fim": 81.1,
+   "texto": "O boi também não está em Lucas nem em Mateus.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 78.04,
+     "fim": 78.2,
+     "p": 0.99
+    },
+    {
+     "w": "boi",
+     "ini": 78.2,
+     "fim": 78.54,
+     "p": 0.63
+    },
+    {
+     "w": "também",
+     "ini": 78.54,
+     "fim": 78.8,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 78.8,
+     "fim": 79.1,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 79.1,
+     "fim": 79.4,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 79.4,
+     "fim": 79.56,
+     "p": 1.0
+    },
+    {
+     "w": "Lucas",
+     "ini": 79.56,
+     "fim": 79.94,
+     "p": 0.9
+    },
+    {
+     "w": "nem",
+     "ini": 79.94,
+     "fim": 80.44,
+     "p": 0.85
+    },
+    {
+     "w": "em",
+     "ini": 80.44,
+     "fim": 80.66,
+     "p": 0.93
+    },
+    {
+     "w": "Mateus.",
+     "ini": 80.66,
+     "fim": 81.1,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 81.1,
+   "fim": 83.54,
+   "texto": "Ele veio de um vesículo de Isaías.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 81.1,
+     "fim": 81.64,
+     "p": 0.38
+    },
+    {
+     "w": "veio",
+     "ini": 81.64,
+     "fim": 81.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 81.92,
+     "fim": 82.08,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 82.08,
+     "fim": 82.2,
+     "p": 1.0
+    },
+    {
+     "w": "vesículo",
+     "ini": 82.2,
+     "fim": 82.72,
+     "p": 0.61
+    },
+    {
+     "w": "de",
+     "ini": 82.72,
+     "fim": 82.98,
+     "p": 0.99
+    },
+    {
+     "w": "Isaías.",
+     "ini": 82.98,
+     "fim": 83.54,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 84.1,
+   "fim": 88.44,
+   "texto": "O boi conhece o seu dono e o jumento, a mangedoura do seu Senhor.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 84.1,
+     "fim": 84.2,
+     "p": 0.95
+    },
+    {
+     "w": "boi",
+     "ini": 84.2,
+     "fim": 84.56,
+     "p": 0.8
+    },
+    {
+     "w": "conhece",
+     "ini": 84.56,
+     "fim": 85.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 85.14,
+     "fim": 85.24,
+     "p": 0.91
+    },
+    {
+     "w": "seu",
+     "ini": 85.24,
+     "fim": 85.36,
+     "p": 0.99
+    },
+    {
+     "w": "dono",
+     "ini": 85.36,
+     "fim": 85.86,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 85.86,
+     "fim": 86.18,
+     "p": 0.55
+    },
+    {
+     "w": "o",
+     "ini": 86.18,
+     "fim": 86.28,
+     "p": 0.98
+    },
+    {
+     "w": "jumento,",
+     "ini": 86.28,
+     "fim": 86.82,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 87.0,
+     "fim": 87.1,
+     "p": 0.95
+    },
+    {
+     "w": "mangedoura",
+     "ini": 87.1,
+     "fim": 87.84,
+     "p": 0.91
+    },
+    {
+     "w": "do",
+     "ini": 87.84,
+     "fim": 87.96,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 87.96,
+     "fim": 88.14,
+     "p": 0.99
+    },
+    {
+     "w": "Senhor.",
+     "ini": 88.14,
+     "fim": 88.44,
+     "p": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 89.02,
+   "fim": 90.38,
+   "texto": "Mas por que Belém?",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 89.02,
+     "fim": 89.24,
+     "p": 0.88
+    },
+    {
+     "w": "por",
+     "ini": 89.24,
+     "fim": 89.66,
+     "p": 0.67
+    },
+    {
+     "w": "que",
+     "ini": 89.66,
+     "fim": 89.96,
+     "p": 0.95
+    },
+    {
+     "w": "Belém?",
+     "ini": 89.96,
+     "fim": 90.38,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 90.86,
+   "fim": 93.4,
+   "texto": "Porque Belém era a cidade do rei Davi.",
+   "palavras": [
+    {
+     "w": "Porque",
+     "ini": 90.86,
+     "fim": 91.08,
+     "p": 0.91
+    },
+    {
+     "w": "Belém",
+     "ini": 91.08,
+     "fim": 91.52,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 91.52,
+     "fim": 91.88,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 91.88,
+     "fim": 92.06,
+     "p": 0.98
+    },
+    {
+     "w": "cidade",
+     "ini": 92.06,
+     "fim": 92.36,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 92.36,
+     "fim": 92.7,
+     "p": 1.0
+    },
+    {
+     "w": "rei",
+     "ini": 92.7,
+     "fim": 93.0,
+     "p": 0.89
+    },
+    {
+     "w": "Davi.",
+     "ini": 93.0,
+     "fim": 93.4,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 93.8,
+   "fim": 99.14,
+   "texto": "Foi ali que Davi, ainda menino, cuidava das ovelhas do pai, antes de virar rei.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 93.8,
+     "fim": 93.96,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 93.96,
+     "fim": 94.24,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 94.24,
+     "fim": 94.5,
+     "p": 0.96
+    },
+    {
+     "w": "Davi,",
+     "ini": 94.5,
+     "fim": 94.98,
+     "p": 0.99
+    },
+    {
+     "w": "ainda",
+     "ini": 95.18,
+     "fim": 95.46,
+     "p": 0.99
+    },
+    {
+     "w": "menino,",
+     "ini": 95.46,
+     "fim": 95.92,
+     "p": 0.99
+    },
+    {
+     "w": "cuidava",
+     "ini": 96.2,
+     "fim": 96.66,
+     "p": 0.98
+    },
+    {
+     "w": "das",
+     "ini": 96.66,
+     "fim": 96.88,
+     "p": 0.99
+    },
+    {
+     "w": "ovelhas",
+     "ini": 96.88,
+     "fim": 97.28,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 97.28,
+     "fim": 97.46,
+     "p": 0.99
+    },
+    {
+     "w": "pai,",
+     "ini": 97.46,
+     "fim": 97.72,
+     "p": 0.92
+    },
+    {
+     "w": "antes",
+     "ini": 97.96,
+     "fim": 98.3,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 98.3,
+     "fim": 98.48,
+     "p": 1.0
+    },
+    {
+     "w": "virar",
+     "ini": 98.48,
+     "fim": 98.8,
+     "p": 1.0
+    },
+    {
+     "w": "rei.",
+     "ini": 98.8,
+     "fim": 99.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 99.42,
+   "fim": 106.0,
+   "texto": "E uns 700 anos antes, o profeta Micéias tinha escrito, e você, Belém, pequena",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 99.42,
+     "fim": 99.56,
+     "p": 0.83
+    },
+    {
+     "w": "uns",
+     "ini": 99.56,
+     "fim": 99.7,
+     "p": 0.89
+    },
+    {
+     "w": "700",
+     "ini": 99.7,
+     "fim": 100.3,
+     "p": 0.9
+    },
+    {
+     "w": "anos",
+     "ini": 100.3,
+     "fim": 100.8,
+     "p": 1.0
+    },
+    {
+     "w": "antes,",
+     "ini": 100.8,
+     "fim": 101.24,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 101.58,
+     "fim": 101.68,
+     "p": 1.0
+    },
+    {
+     "w": "profeta",
+     "ini": 101.68,
+     "fim": 102.1,
+     "p": 0.93
+    },
+    {
+     "w": "Micéias",
+     "ini": 102.1,
+     "fim": 102.68,
+     "p": 0.45
+    },
+    {
+     "w": "tinha",
+     "ini": 102.68,
+     "fim": 102.9,
+     "p": 0.99
+    },
+    {
+     "w": "escrito,",
+     "ini": 102.9,
+     "fim": 103.34,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 103.9,
+     "fim": 103.98,
+     "p": 0.06
+    },
+    {
+     "w": "você,",
+     "ini": 103.98,
+     "fim": 104.34,
+     "p": 0.94
+    },
+    {
+     "w": "Belém,",
+     "ini": 104.68,
+     "fim": 105.02,
+     "p": 1.0
+    },
+    {
+     "w": "pequena",
+     "ini": 105.42,
+     "fim": 106.0,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 106.0,
+   "fim": 107.5,
+   "texto": "entre as cidades de Judá.",
+   "palavras": [
+    {
+     "w": "entre",
+     "ini": 106.0,
+     "fim": 106.24,
+     "p": 0.16
+    },
+    {
+     "w": "as",
+     "ini": 106.24,
+     "fim": 106.44,
+     "p": 0.98
+    },
+    {
+     "w": "cidades",
+     "ini": 106.44,
+     "fim": 106.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 106.86,
+     "fim": 107.08,
+     "p": 0.99
+    },
+    {
+     "w": "Judá.",
+     "ini": 107.08,
+     "fim": 107.5,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 107.76,
+   "fim": 111.16,
+   "texto": "De você sairá aquele que vai governar o meu povo.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 107.76,
+     "fim": 107.96,
+     "p": 0.98
+    },
+    {
+     "w": "você",
+     "ini": 107.96,
+     "fim": 108.4,
+     "p": 0.97
+    },
+    {
+     "w": "sairá",
+     "ini": 108.4,
+     "fim": 108.98,
+     "p": 0.89
+    },
+    {
+     "w": "aquele",
+     "ini": 108.98,
+     "fim": 109.36,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 109.36,
+     "fim": 109.64,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 109.64,
+     "fim": 109.92,
+     "p": 0.98
+    },
+    {
+     "w": "governar",
+     "ini": 109.92,
+     "fim": 110.56,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 110.56,
+     "fim": 110.66,
+     "p": 0.98
+    },
+    {
+     "w": "meu",
+     "ini": 110.66,
+     "fim": 110.76,
+     "p": 0.99
+    },
+    {
+     "w": "povo.",
+     "ini": 110.76,
+     "fim": 111.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 111.66,
+   "fim": 112.88,
+   "texto": "Ah, e um detalhe.",
+   "palavras": [
+    {
+     "w": "Ah,",
+     "ini": 111.66,
+     "fim": 111.9,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 112.12,
+     "fim": 112.24,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 112.24,
+     "fim": 112.38,
+     "p": 0.99
+    },
+    {
+     "w": "detalhe.",
+     "ini": 112.38,
+     "fim": 112.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 113.16,
+   "fim": 116.18,
+   "texto": "Belém, em hebraico, quer dizer Casa do Pão.",
+   "palavras": [
+    {
+     "w": "Belém,",
+     "ini": 113.16,
+     "fim": 113.66,
+     "p": 0.9
+    },
+    {
+     "w": "em",
+     "ini": 113.86,
+     "fim": 113.96,
+     "p": 0.99
+    },
+    {
+     "w": "hebraico,",
+     "ini": 113.96,
+     "fim": 114.46,
+     "p": 0.89
+    },
+    {
+     "w": "quer",
+     "ini": 114.68,
+     "fim": 114.78,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 114.78,
+     "fim": 115.14,
+     "p": 1.0
+    },
+    {
+     "w": "Casa",
+     "ini": 115.14,
+     "fim": 115.66,
+     "p": 0.61
+    },
+    {
+     "w": "do",
+     "ini": 115.66,
+     "fim": 115.9,
+     "p": 0.89
+    },
+    {
+     "w": "Pão.",
+     "ini": 115.9,
+     "fim": 116.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 116.6,
+   "fim": 117.46,
+   "texto": "Guarda isso também.",
+   "palavras": [
+    {
+     "w": "Guarda",
+     "ini": 116.6,
+     "fim": 116.92,
+     "p": 0.97
+    },
+    {
+     "w": "isso",
+     "ini": 116.92,
+     "fim": 117.12,
+     "p": 0.99
+    },
+    {
+     "w": "também.",
+     "ini": 117.12,
+     "fim": 117.46,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 118.06,
+   "fim": 120.76,
+   "texto": "E chegamos à parte que todo mundo conhece.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 118.06,
+     "fim": 118.18,
+     "p": 0.97
+    },
+    {
+     "w": "chegamos",
+     "ini": 118.18,
+     "fim": 118.6,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 118.6,
+     "fim": 118.82,
+     "p": 0.8
+    },
+    {
+     "w": "parte",
+     "ini": 118.82,
+     "fim": 119.08,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 119.08,
+     "fim": 119.34,
+     "p": 0.97
+    },
+    {
+     "w": "todo",
+     "ini": 119.34,
+     "fim": 119.72,
+     "p": 0.96
+    },
+    {
+     "w": "mundo",
+     "ini": 119.72,
+     "fim": 120.12,
+     "p": 0.98
+    },
+    {
+     "w": "conhece.",
+     "ini": 120.12,
+     "fim": 120.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.1,
+   "fim": 122.58,
+   "texto": "Ou acha que conhece.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 121.1,
+     "fim": 121.4,
+     "p": 0.98
+    },
+    {
+     "w": "acha",
+     "ini": 121.4,
+     "fim": 121.84,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 121.84,
+     "fim": 122.04,
+     "p": 1.0
+    },
+    {
+     "w": "conhece.",
+     "ini": 122.04,
+     "fim": 122.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 122.9,
+   "fim": 128.24,
+   "texto": "Na versão das peças de escola, José e Maria chegam de noite, batem de porta em porta",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 122.9,
+     "fim": 123.04,
+     "p": 0.99
+    },
+    {
+     "w": "versão",
+     "ini": 123.04,
+     "fim": 123.32,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 123.32,
+     "fim": 123.56,
+     "p": 0.99
+    },
+    {
+     "w": "peças",
+     "ini": 123.56,
+     "fim": 123.92,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 123.92,
+     "fim": 124.12,
+     "p": 0.98
+    },
+    {
+     "w": "escola,",
+     "ini": 124.12,
+     "fim": 124.48,
+     "p": 0.98
+    },
+    {
+     "w": "José",
+     "ini": 124.88,
+     "fim": 125.08,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 125.08,
+     "fim": 125.28,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 125.28,
+     "fim": 125.52,
+     "p": 0.98
+    },
+    {
+     "w": "chegam",
+     "ini": 125.52,
+     "fim": 126.0,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 126.0,
+     "fim": 126.16,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 126.16,
+     "fim": 126.5,
+     "p": 1.0
+    },
+    {
+     "w": "batem",
+     "ini": 126.9,
+     "fim": 127.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 127.28,
+     "fim": 127.44,
+     "p": 0.99
+    },
+    {
+     "w": "porta",
+     "ini": 127.44,
+     "fim": 127.72,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 127.72,
+     "fim": 127.9,
+     "p": 0.93
+    },
+    {
+     "w": "porta",
+     "ini": 127.9,
+     "fim": 128.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 128.24,
+   "fim": 131.36,
+   "texto": "e um dono de hospedaria mal humorado responde.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 128.24,
+     "fim": 128.68,
+     "p": 0.65
+    },
+    {
+     "w": "um",
+     "ini": 128.68,
+     "fim": 128.84,
+     "p": 0.99
+    },
+    {
+     "w": "dono",
+     "ini": 128.84,
+     "fim": 129.14,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 129.14,
+     "fim": 129.24,
+     "p": 1.0
+    },
+    {
+     "w": "hospedaria",
+     "ini": 129.24,
+     "fim": 129.76,
+     "p": 0.94
+    },
+    {
+     "w": "mal",
+     "ini": 129.76,
+     "fim": 130.18,
+     "p": 0.69
+    },
+    {
+     "w": "humorado",
+     "ini": 130.18,
+     "fim": 130.7,
+     "p": 0.86
+    },
+    {
+     "w": "responde.",
+     "ini": 130.7,
+     "fim": 131.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 131.64,
+   "fim": 132.34,
+   "texto": "Não tem vaga!",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 131.64,
+     "fim": 131.8,
+     "p": 0.5
+    },
+    {
+     "w": "tem",
+     "ini": 131.8,
+     "fim": 131.98,
+     "p": 0.99
+    },
+    {
+     "w": "vaga!",
+     "ini": 131.98,
+     "fim": 132.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 132.34,
+   "fim": 134.18,
+   "texto": "Ahahah, pois é.",
+   "palavras": [
+    {
+     "w": "Ahahah,",
+     "ini": 132.34,
+     "fim": 133.3,
+     "p": 0.22
+    },
+    {
+     "w": "pois",
+     "ini": 133.62,
+     "fim": 133.9,
+     "p": 0.98
+    },
+    {
+     "w": "é.",
+     "ini": 133.9,
+     "fim": 134.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 134.52,
+   "fim": 137.54,
+   "texto": "Esse dono de hospedaria não aparece na Bíblia.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 134.52,
+     "fim": 134.82,
+     "p": 0.95
+    },
+    {
+     "w": "dono",
+     "ini": 134.82,
+     "fim": 135.24,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 135.24,
+     "fim": 135.34,
+     "p": 1.0
+    },
+    {
+     "w": "hospedaria",
+     "ini": 135.34,
+     "fim": 135.88,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 135.88,
+     "fim": 136.36,
+     "p": 0.97
+    },
+    {
+     "w": "aparece",
+     "ini": 136.36,
+     "fim": 136.88,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 136.88,
+     "fim": 137.16,
+     "p": 0.99
+    },
+    {
+     "w": "Bíblia.",
+     "ini": 137.16,
+     "fim": 137.54,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 137.86,
+   "fim": 140.72,
+   "texto": "Foi mal a todo mundo que fez esse papel na escola.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 137.86,
+     "fim": 138.08,
+     "p": 0.98
+    },
+    {
+     "w": "mal",
+     "ini": 138.08,
+     "fim": 138.32,
+     "p": 0.83
+    },
+    {
+     "w": "a",
+     "ini": 138.32,
+     "fim": 138.7,
+     "p": 0.92
+    },
+    {
+     "w": "todo",
+     "ini": 138.7,
+     "fim": 139.0,
+     "p": 0.98
+    },
+    {
+     "w": "mundo",
+     "ini": 139.0,
+     "fim": 139.36,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 139.36,
+     "fim": 139.58,
+     "p": 0.99
+    },
+    {
+     "w": "fez",
+     "ini": 139.58,
+     "fim": 139.8,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 139.8,
+     "fim": 139.98,
+     "p": 0.98
+    },
+    {
+     "w": "papel",
+     "ini": 139.98,
+     "fim": 140.28,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 140.28,
+     "fim": 140.46,
+     "p": 0.99
+    },
+    {
+     "w": "escola.",
+     "ini": 140.46,
+     "fim": 140.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 141.2,
+   "fim": 143.78,
+   "texto": "Lucas não diz que eles chegaram naquela noite.",
+   "palavras": [
+    {
+     "w": "Lucas",
+     "ini": 141.2,
+     "fim": 141.54,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 141.54,
+     "fim": 141.84,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 141.84,
+     "fim": 142.16,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 142.16,
+     "fim": 142.36,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 142.36,
+     "fim": 142.48,
+     "p": 1.0
+    },
+    {
+     "w": "chegaram",
+     "ini": 142.48,
+     "fim": 142.96,
+     "p": 1.0
+    },
+    {
+     "w": "naquela",
+     "ini": 142.96,
+     "fim": 143.38,
+     "p": 0.97
+    },
+    {
+     "w": "noite.",
+     "ini": 143.38,
+     "fim": 143.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 144.18,
+   "fim": 148.74,
+   "texto": "Ele diz, enquanto estavam lá, chegou o tempo de Maria dar a luz.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 144.18,
+     "fim": 144.36,
+     "p": 0.99
+    },
+    {
+     "w": "diz,",
+     "ini": 144.36,
+     "fim": 144.72,
+     "p": 0.98
+    },
+    {
+     "w": "enquanto",
+     "ini": 145.1,
+     "fim": 145.48,
+     "p": 0.46
+    },
+    {
+     "w": "estavam",
+     "ini": 145.48,
+     "fim": 146.1,
+     "p": 0.99
+    },
+    {
+     "w": "lá,",
+     "ini": 146.1,
+     "fim": 146.4,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 146.74,
+     "fim": 147.04,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 147.04,
+     "fim": 147.22,
+     "p": 0.98
+    },
+    {
+     "w": "tempo",
+     "ini": 147.22,
+     "fim": 147.5,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 147.5,
+     "fim": 147.72,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 147.72,
+     "fim": 148.1,
+     "p": 0.97
+    },
+    {
+     "w": "dar",
+     "ini": 148.1,
+     "fim": 148.36,
+     "p": 0.12
+    },
+    {
+     "w": "a",
+     "ini": 148.36,
+     "fim": 148.48,
+     "p": 0.59
+    },
+    {
+     "w": "luz.",
+     "ini": 148.48,
+     "fim": 148.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.18,
+   "fim": 152.28,
+   "texto": "Ou seja, eles podem ter passado dias em Belém.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 149.18,
+     "fim": 149.36,
+     "p": 1.0
+    },
+    {
+     "w": "seja,",
+     "ini": 149.36,
+     "fim": 149.68,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 150.06,
+     "fim": 150.18,
+     "p": 1.0
+    },
+    {
+     "w": "podem",
+     "ini": 150.18,
+     "fim": 150.44,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 150.44,
+     "fim": 150.7,
+     "p": 1.0
+    },
+    {
+     "w": "passado",
+     "ini": 150.7,
+     "fim": 151.06,
+     "p": 0.97
+    },
+    {
+     "w": "dias",
+     "ini": 151.06,
+     "fim": 151.7,
+     "p": 0.89
+    },
+    {
+     "w": "em",
+     "ini": 151.7,
+     "fim": 151.98,
+     "p": 0.99
+    },
+    {
+     "w": "Belém.",
+     "ini": 151.98,
+     "fim": 152.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 152.62,
+   "fim": 158.32,
+   "texto": "E a palavra que muitas bíblias traduzem como hospedaria é, em grego, cataluma.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 152.62,
+     "fim": 152.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 152.78,
+     "fim": 152.86,
+     "p": 0.99
+    },
+    {
+     "w": "palavra",
+     "ini": 152.86,
+     "fim": 153.16,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 153.16,
+     "fim": 153.44,
+     "p": 0.99
+    },
+    {
+     "w": "muitas",
+     "ini": 153.44,
+     "fim": 153.82,
+     "p": 1.0
+    },
+    {
+     "w": "bíblias",
+     "ini": 153.82,
+     "fim": 154.36,
+     "p": 0.82
+    },
+    {
+     "w": "traduzem",
+     "ini": 154.36,
+     "fim": 154.98,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 154.98,
+     "fim": 155.22,
+     "p": 0.99
+    },
+    {
+     "w": "hospedaria",
+     "ini": 155.22,
+     "fim": 156.08,
+     "p": 0.77
+    },
+    {
+     "w": "é,",
+     "ini": 156.08,
+     "fim": 156.64,
+     "p": 0.66
+    },
+    {
+     "w": "em",
+     "ini": 156.74,
+     "fim": 156.98,
+     "p": 1.0
+    },
+    {
+     "w": "grego,",
+     "ini": 156.98,
+     "fim": 157.38,
+     "p": 0.92
+    },
+    {
+     "w": "cataluma.",
+     "ini": 157.68,
+     "fim": 158.32,
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "ini": 158.32,
+   "fim": 164.56,
+   "texto": "O mesmo Lucas usa essa palavra para a sala onde Jesus fez a última ceia, um cômodo de",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 158.32,
+     "fim": 158.88,
+     "p": 0.72
+    },
+    {
+     "w": "mesmo",
+     "ini": 158.88,
+     "fim": 159.16,
+     "p": 0.99
+    },
+    {
+     "w": "Lucas",
+     "ini": 159.16,
+     "fim": 159.64,
+     "p": 0.91
+    },
+    {
+     "w": "usa",
+     "ini": 159.64,
+     "fim": 159.96,
+     "p": 0.97
+    },
+    {
+     "w": "essa",
+     "ini": 159.96,
+     "fim": 160.22,
+     "p": 0.92
+    },
+    {
+     "w": "palavra",
+     "ini": 160.22,
+     "fim": 160.7,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 160.7,
+     "fim": 161.0,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 161.0,
+     "fim": 161.12,
+     "p": 0.94
+    },
+    {
+     "w": "sala",
+     "ini": 161.12,
+     "fim": 161.46,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 161.46,
+     "fim": 161.72,
+     "p": 0.96
+    },
+    {
+     "w": "Jesus",
+     "ini": 161.72,
+     "fim": 162.14,
+     "p": 1.0
+    },
+    {
+     "w": "fez",
+     "ini": 162.14,
+     "fim": 162.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 162.46,
+     "fim": 162.66,
+     "p": 1.0
+    },
+    {
+     "w": "última",
+     "ini": 162.66,
+     "fim": 162.92,
+     "p": 0.97
+    },
+    {
+     "w": "ceia,",
+     "ini": 162.92,
+     "fim": 163.48,
+     "p": 0.78
+    },
+    {
+     "w": "um",
+     "ini": 163.84,
+     "fim": 163.94,
+     "p": 0.98
+    },
+    {
+     "w": "cômodo",
+     "ini": 163.94,
+     "fim": 164.46,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 164.46,
+     "fim": 164.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 164.56,
+   "fim": 166.48,
+   "texto": "hóspedes, numa casa de família.",
+   "palavras": [
+    {
+     "w": "hóspedes,",
+     "ini": 164.56,
+     "fim": 165.22,
+     "p": 0.79
+    },
+    {
+     "w": "numa",
+     "ini": 165.38,
+     "fim": 165.54,
+     "p": 0.91
+    },
+    {
+     "w": "casa",
+     "ini": 165.54,
+     "fim": 165.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 165.94,
+     "fim": 166.1,
+     "p": 1.0
+    },
+    {
+     "w": "família.",
+     "ini": 166.1,
+     "fim": 166.48,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

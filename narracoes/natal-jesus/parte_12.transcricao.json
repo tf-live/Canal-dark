@@ -1,0 +1,237 @@
+{
+ "texto": "Repara na diferença. Zacharias perguntou como ia ter certeza e pediu uma prova. Maria perguntou como ia acontecer e só quis entender. E a resposta dela é uma das frases mais corajosas da Bíblia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.96,
+   "texto": "Repara na diferença.",
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.92
+    },
+    {
+     "w": "na",
+     "ini": 0.46,
+     "fim": 0.58,
+     "p": 0.98
+    },
+    {
+     "w": "diferença.",
+     "ini": 0.58,
+     "fim": 0.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.66,
+   "fim": 5.8,
+   "texto": "Zacharias perguntou como ia ter certeza e pediu uma prova.",
+   "palavras": [
+    {
+     "w": "Zacharias",
+     "ini": 1.66,
+     "fim": 2.14,
+     "p": 0.68
+    },
+    {
+     "w": "perguntou",
+     "ini": 2.14,
+     "fim": 2.8,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 2.8,
+     "fim": 3.28,
+     "p": 0.96
+    },
+    {
+     "w": "ia",
+     "ini": 3.28,
+     "fim": 3.58,
+     "p": 0.96
+    },
+    {
+     "w": "ter",
+     "ini": 3.58,
+     "fim": 3.8,
+     "p": 1.0
+    },
+    {
+     "w": "certeza",
+     "ini": 3.8,
+     "fim": 4.38,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 4.38,
+     "fim": 4.86,
+     "p": 0.86
+    },
+    {
+     "w": "pediu",
+     "ini": 4.86,
+     "fim": 5.28,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 5.28,
+     "fim": 5.44,
+     "p": 1.0
+    },
+    {
+     "w": "prova.",
+     "ini": 5.44,
+     "fim": 5.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.3,
+   "fim": 10.22,
+   "texto": "Maria perguntou como ia acontecer e só quis entender.",
+   "palavras": [
+    {
+     "w": "Maria",
+     "ini": 6.3,
+     "fim": 6.64,
+     "p": 0.96
+    },
+    {
+     "w": "perguntou",
+     "ini": 6.64,
+     "fim": 7.32,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 7.32,
+     "fim": 7.78,
+     "p": 0.99
+    },
+    {
+     "w": "ia",
+     "ini": 7.78,
+     "fim": 8.1,
+     "p": 1.0
+    },
+    {
+     "w": "acontecer",
+     "ini": 8.1,
+     "fim": 8.64,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 8.64,
+     "fim": 9.26,
+     "p": 0.84
+    },
+    {
+     "w": "só",
+     "ini": 9.26,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "quis",
+     "ini": 9.42,
+     "fim": 9.68,
+     "p": 0.99
+    },
+    {
+     "w": "entender.",
+     "ini": 9.68,
+     "fim": 10.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.7,
+   "fim": 14.68,
+   "texto": "E a resposta dela é uma das frases mais corajosas da Bíblia.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.7,
+     "fim": 10.8,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 10.8,
+     "fim": 10.86,
+     "p": 1.0
+    },
+    {
+     "w": "resposta",
+     "ini": 10.86,
+     "fim": 11.18,
+     "p": 1.0
+    },
+    {
+     "w": "dela",
+     "ini": 11.18,
+     "fim": 11.68,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 11.68,
+     "fim": 11.98,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 11.98,
+     "fim": 12.1,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 12.1,
+     "fim": 12.22,
+     "p": 1.0
+    },
+    {
+     "w": "frases",
+     "ini": 12.22,
+     "fim": 12.66,
+     "p": 0.97
+    },
+    {
+     "w": "mais",
+     "ini": 12.66,
+     "fim": 13.18,
+     "p": 1.0
+    },
+    {
+     "w": "corajosas",
+     "ini": 13.18,
+     "fim": 14.06,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 14.06,
+     "fim": 14.26,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia.",
+     "ini": 14.26,
+     "fim": 14.68,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

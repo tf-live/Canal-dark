@@ -1,0 +1,908 @@
+{
+ "texto": "E o povo judeu, debaixo de tudo isso, esperava. Havia séculos, os profetas falavam de um rei da família de Davi, um Nessias, que viria a salvar o seu povo. A pergunta era, quando? A resposta começa em um lugar inesperado, no templo de Jerusalém com um sacerdote idoso chamado Zacarias. Ele e a esposa, Isabel, eram justos diante de Deus, mas carregavam uma tristeza. Nunca tiveram filhos, e os dois já eram de idade avançada. Naquele dia, Zacarias foi sorteado para entrar no santuário e queimar incenso diante de Deus. Com tantos sacerdotes, muitos faziam isso uma única vez na vida. Lá fora, uma multidão orava, esperando o sacerdote sair. E foi ali dentro, sozinho, no meio da fumaça do incenso, que Zacarias viu um anjo em pé, ao lado do altar.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.56,
+   "texto": "E o povo judeu, debaixo de tudo isso, esperava.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.73
+    },
+    {
+     "w": "o",
+     "ini": 0.12,
+     "fim": 0.24,
+     "p": 0.98
+    },
+    {
+     "w": "povo",
+     "ini": 0.24,
+     "fim": 0.44,
+     "p": 0.98
+    },
+    {
+     "w": "judeu,",
+     "ini": 0.44,
+     "fim": 1.06,
+     "p": 0.94
+    },
+    {
+     "w": "debaixo",
+     "ini": 1.2,
+     "fim": 1.7,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 1.7,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 1.9,
+     "fim": 2.18,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 2.18,
+     "fim": 2.58,
+     "p": 0.99
+    },
+    {
+     "w": "esperava.",
+     "ini": 2.9,
+     "fim": 3.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.06,
+   "fim": 8.38,
+   "texto": "Havia séculos, os profetas falavam de um rei da família de Davi,",
+   "palavras": [
+    {
+     "w": "Havia",
+     "ini": 4.06,
+     "fim": 4.4,
+     "p": 0.98
+    },
+    {
+     "w": "séculos,",
+     "ini": 4.4,
+     "fim": 5.12,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 5.5,
+     "fim": 5.64,
+     "p": 0.99
+    },
+    {
+     "w": "profetas",
+     "ini": 5.64,
+     "fim": 6.06,
+     "p": 0.94
+    },
+    {
+     "w": "falavam",
+     "ini": 6.06,
+     "fim": 6.6,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 6.6,
+     "fim": 6.8,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.8,
+     "fim": 6.92,
+     "p": 0.99
+    },
+    {
+     "w": "rei",
+     "ini": 6.92,
+     "fim": 7.32,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 7.32,
+     "fim": 7.4,
+     "p": 0.99
+    },
+    {
+     "w": "família",
+     "ini": 7.4,
+     "fim": 7.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.8,
+     "fim": 8.0,
+     "p": 0.99
+    },
+    {
+     "w": "Davi,",
+     "ini": 8.0,
+     "fim": 8.38,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 8.8,
+   "fim": 11.5,
+   "texto": "um Nessias, que viria a salvar o seu povo.",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 8.8,
+     "fim": 8.94,
+     "p": 0.16
+    },
+    {
+     "w": "Nessias,",
+     "ini": 8.94,
+     "fim": 9.48,
+     "p": 0.73
+    },
+    {
+     "w": "que",
+     "ini": 9.88,
+     "fim": 9.98,
+     "p": 1.0
+    },
+    {
+     "w": "viria",
+     "ini": 9.98,
+     "fim": 10.3,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 10.3,
+     "fim": 10.4,
+     "p": 0.66
+    },
+    {
+     "w": "salvar",
+     "ini": 10.4,
+     "fim": 10.82,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 10.82,
+     "fim": 11.02,
+     "p": 0.96
+    },
+    {
+     "w": "seu",
+     "ini": 11.02,
+     "fim": 11.12,
+     "p": 0.99
+    },
+    {
+     "w": "povo.",
+     "ini": 11.12,
+     "fim": 11.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.06,
+   "fim": 13.62,
+   "texto": "A pergunta era, quando?",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 12.06,
+     "fim": 12.16,
+     "p": 0.99
+    },
+    {
+     "w": "pergunta",
+     "ini": 12.16,
+     "fim": 12.46,
+     "p": 1.0
+    },
+    {
+     "w": "era,",
+     "ini": 12.46,
+     "fim": 12.9,
+     "p": 1.0
+    },
+    {
+     "w": "quando?",
+     "ini": 13.38,
+     "fim": 13.62,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 14.36,
+   "fim": 16.88,
+   "texto": "A resposta começa em um lugar inesperado,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 14.36,
+     "fim": 14.5,
+     "p": 0.99
+    },
+    {
+     "w": "resposta",
+     "ini": 14.5,
+     "fim": 14.86,
+     "p": 1.0
+    },
+    {
+     "w": "começa",
+     "ini": 14.86,
+     "fim": 15.46,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 15.46,
+     "fim": 15.64,
+     "p": 0.48
+    },
+    {
+     "w": "um",
+     "ini": 15.64,
+     "fim": 15.74,
+     "p": 1.0
+    },
+    {
+     "w": "lugar",
+     "ini": 15.74,
+     "fim": 16.02,
+     "p": 1.0
+    },
+    {
+     "w": "inesperado,",
+     "ini": 16.02,
+     "fim": 16.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.22,
+   "fim": 21.6,
+   "texto": "no templo de Jerusalém com um sacerdote idoso chamado Zacarias.",
+   "palavras": [
+    {
+     "w": "no",
+     "ini": 17.22,
+     "fim": 17.38,
+     "p": 0.98
+    },
+    {
+     "w": "templo",
+     "ini": 17.38,
+     "fim": 17.92,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 17.92,
+     "fim": 18.04,
+     "p": 0.99
+    },
+    {
+     "w": "Jerusalém",
+     "ini": 18.04,
+     "fim": 18.62,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 18.62,
+     "fim": 19.06,
+     "p": 0.5
+    },
+    {
+     "w": "um",
+     "ini": 19.06,
+     "fim": 19.22,
+     "p": 0.94
+    },
+    {
+     "w": "sacerdote",
+     "ini": 19.22,
+     "fim": 19.74,
+     "p": 1.0
+    },
+    {
+     "w": "idoso",
+     "ini": 19.74,
+     "fim": 20.32,
+     "p": 0.99
+    },
+    {
+     "w": "chamado",
+     "ini": 20.32,
+     "fim": 20.8,
+     "p": 0.97
+    },
+    {
+     "w": "Zacarias.",
+     "ini": 20.8,
+     "fim": 21.6,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 22.28,
+   "fim": 26.06,
+   "texto": "Ele e a esposa, Isabel, eram justos diante de Deus,",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 22.28,
+     "fim": 22.62,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 22.62,
+     "fim": 22.86,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 22.86,
+     "fim": 22.94,
+     "p": 0.99
+    },
+    {
+     "w": "esposa,",
+     "ini": 22.94,
+     "fim": 23.38,
+     "p": 0.99
+    },
+    {
+     "w": "Isabel,",
+     "ini": 23.62,
+     "fim": 23.94,
+     "p": 0.88
+    },
+    {
+     "w": "eram",
+     "ini": 24.38,
+     "fim": 24.54,
+     "p": 0.99
+    },
+    {
+     "w": "justos",
+     "ini": 24.54,
+     "fim": 25.2,
+     "p": 0.99
+    },
+    {
+     "w": "diante",
+     "ini": 25.2,
+     "fim": 25.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 25.56,
+     "fim": 25.76,
+     "p": 1.0
+    },
+    {
+     "w": "Deus,",
+     "ini": 25.76,
+     "fim": 26.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.62,
+   "fim": 28.42,
+   "texto": "mas carregavam uma tristeza.",
+   "palavras": [
+    {
+     "w": "mas",
+     "ini": 26.62,
+     "fim": 26.9,
+     "p": 1.0
+    },
+    {
+     "w": "carregavam",
+     "ini": 26.9,
+     "fim": 27.56,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 27.56,
+     "fim": 27.78,
+     "p": 0.98
+    },
+    {
+     "w": "tristeza.",
+     "ini": 27.78,
+     "fim": 28.42,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 28.42,
+   "fim": 33.06,
+   "texto": "Nunca tiveram filhos, e os dois já eram de idade avançada.",
+   "palavras": [
+    {
+     "w": "Nunca",
+     "ini": 28.42,
+     "fim": 29.36,
+     "p": 0.69
+    },
+    {
+     "w": "tiveram",
+     "ini": 29.36,
+     "fim": 29.84,
+     "p": 1.0
+    },
+    {
+     "w": "filhos,",
+     "ini": 29.84,
+     "fim": 30.28,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 30.7,
+     "fim": 30.88,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 30.88,
+     "fim": 31.02,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 31.02,
+     "fim": 31.22,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 31.22,
+     "fim": 31.74,
+     "p": 1.0
+    },
+    {
+     "w": "eram",
+     "ini": 31.74,
+     "fim": 32.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 32.04,
+     "fim": 32.2,
+     "p": 0.99
+    },
+    {
+     "w": "idade",
+     "ini": 32.2,
+     "fim": 32.48,
+     "p": 0.99
+    },
+    {
+     "w": "avançada.",
+     "ini": 32.48,
+     "fim": 33.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 33.56,
+   "fim": 37.18,
+   "texto": "Naquele dia, Zacarias foi sorteado para entrar no santuário",
+   "palavras": [
+    {
+     "w": "Naquele",
+     "ini": 33.56,
+     "fim": 33.92,
+     "p": 0.99
+    },
+    {
+     "w": "dia,",
+     "ini": 33.92,
+     "fim": 34.28,
+     "p": 1.0
+    },
+    {
+     "w": "Zacarias",
+     "ini": 34.68,
+     "fim": 34.98,
+     "p": 0.77
+    },
+    {
+     "w": "foi",
+     "ini": 34.98,
+     "fim": 35.24,
+     "p": 1.0
+    },
+    {
+     "w": "sorteado",
+     "ini": 35.24,
+     "fim": 35.8,
+     "p": 0.83
+    },
+    {
+     "w": "para",
+     "ini": 35.8,
+     "fim": 36.04,
+     "p": 0.99
+    },
+    {
+     "w": "entrar",
+     "ini": 36.04,
+     "fim": 36.4,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 36.4,
+     "fim": 36.6,
+     "p": 1.0
+    },
+    {
+     "w": "santuário",
+     "ini": 36.6,
+     "fim": 37.18,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 37.18,
+   "fim": 39.34,
+   "texto": "e queimar incenso diante de Deus.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 37.18,
+     "fim": 37.5,
+     "p": 0.99
+    },
+    {
+     "w": "queimar",
+     "ini": 37.5,
+     "fim": 37.78,
+     "p": 0.98
+    },
+    {
+     "w": "incenso",
+     "ini": 37.78,
+     "fim": 38.5,
+     "p": 0.86
+    },
+    {
+     "w": "diante",
+     "ini": 38.5,
+     "fim": 38.88,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 38.88,
+     "fim": 39.12,
+     "p": 1.0
+    },
+    {
+     "w": "Deus.",
+     "ini": 39.12,
+     "fim": 39.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.88,
+   "fim": 44.34,
+   "texto": "Com tantos sacerdotes, muitos faziam isso uma única vez na vida.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 39.88,
+     "fim": 40.1,
+     "p": 0.84
+    },
+    {
+     "w": "tantos",
+     "ini": 40.1,
+     "fim": 40.56,
+     "p": 0.75
+    },
+    {
+     "w": "sacerdotes,",
+     "ini": 40.56,
+     "fim": 41.18,
+     "p": 1.0
+    },
+    {
+     "w": "muitos",
+     "ini": 41.72,
+     "fim": 42.04,
+     "p": 1.0
+    },
+    {
+     "w": "faziam",
+     "ini": 42.04,
+     "fim": 42.44,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 42.44,
+     "fim": 42.78,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 42.78,
+     "fim": 43.08,
+     "p": 0.99
+    },
+    {
+     "w": "única",
+     "ini": 43.08,
+     "fim": 43.56,
+     "p": 1.0
+    },
+    {
+     "w": "vez",
+     "ini": 43.56,
+     "fim": 43.88,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 43.88,
+     "fim": 44.04,
+     "p": 1.0
+    },
+    {
+     "w": "vida.",
+     "ini": 44.04,
+     "fim": 44.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.88,
+   "fim": 48.94,
+   "texto": "Lá fora, uma multidão orava, esperando o sacerdote sair.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 44.88,
+     "fim": 45.06,
+     "p": 0.94
+    },
+    {
+     "w": "fora,",
+     "ini": 45.06,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 45.64,
+     "fim": 45.82,
+     "p": 1.0
+    },
+    {
+     "w": "multidão",
+     "ini": 45.82,
+     "fim": 46.46,
+     "p": 1.0
+    },
+    {
+     "w": "orava,",
+     "ini": 46.46,
+     "fim": 47.02,
+     "p": 0.99
+    },
+    {
+     "w": "esperando",
+     "ini": 47.3,
+     "fim": 47.8,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 47.8,
+     "fim": 48.06,
+     "p": 0.94
+    },
+    {
+     "w": "sacerdote",
+     "ini": 48.06,
+     "fim": 48.5,
+     "p": 1.0
+    },
+    {
+     "w": "sair.",
+     "ini": 48.5,
+     "fim": 48.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.56,
+   "fim": 53.6,
+   "texto": "E foi ali dentro, sozinho, no meio da fumaça do incenso,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 49.56,
+     "fim": 49.68,
+     "p": 0.94
+    },
+    {
+     "w": "foi",
+     "ini": 49.68,
+     "fim": 49.88,
+     "p": 1.0
+    },
+    {
+     "w": "ali",
+     "ini": 49.88,
+     "fim": 50.18,
+     "p": 1.0
+    },
+    {
+     "w": "dentro,",
+     "ini": 50.18,
+     "fim": 50.66,
+     "p": 0.97
+    },
+    {
+     "w": "sozinho,",
+     "ini": 51.06,
+     "fim": 51.64,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 51.78,
+     "fim": 51.86,
+     "p": 1.0
+    },
+    {
+     "w": "meio",
+     "ini": 51.86,
+     "fim": 52.2,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 52.2,
+     "fim": 52.42,
+     "p": 1.0
+    },
+    {
+     "w": "fumaça",
+     "ini": 52.42,
+     "fim": 52.94,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 52.94,
+     "fim": 53.06,
+     "p": 1.0
+    },
+    {
+     "w": "incenso,",
+     "ini": 53.06,
+     "fim": 53.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.98,
+   "fim": 57.5,
+   "texto": "que Zacarias viu um anjo em pé, ao lado do altar.",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 53.98,
+     "fim": 54.06,
+     "p": 0.99
+    },
+    {
+     "w": "Zacarias",
+     "ini": 54.06,
+     "fim": 54.54,
+     "p": 0.96
+    },
+    {
+     "w": "viu",
+     "ini": 54.54,
+     "fim": 54.88,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 54.88,
+     "fim": 55.14,
+     "p": 0.98
+    },
+    {
+     "w": "anjo",
+     "ini": 55.14,
+     "fim": 55.54,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 55.54,
+     "fim": 55.94,
+     "p": 0.73
+    },
+    {
+     "w": "pé,",
+     "ini": 55.94,
+     "fim": 56.26,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 56.54,
+     "fim": 56.74,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 56.74,
+     "fim": 57.06,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 57.06,
+     "fim": 57.26,
+     "p": 1.0
+    },
+    {
+     "w": "altar.",
+     "ini": 57.26,
+     "fim": 57.5,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

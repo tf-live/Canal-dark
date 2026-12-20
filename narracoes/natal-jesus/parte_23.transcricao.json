@@ -1,0 +1,108 @@
+{
+ "texto": "Bendito seja o Senhor, o Deus de Israel, porque visitou o Seu povo e o libertou!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.56,
+   "texto": "Bendito seja o Senhor, o Deus de Israel, porque visitou o Seu povo e o libertou!",
+   "palavras": [
+    {
+     "w": "Bendito",
+     "ini": 0.0,
+     "fim": 0.64,
+     "p": 0.56
+    },
+    {
+     "w": "seja",
+     "ini": 0.64,
+     "fim": 0.86,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 0.86,
+     "fim": 1.04,
+     "p": 0.97
+    },
+    {
+     "w": "Senhor,",
+     "ini": 1.04,
+     "fim": 1.38,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 1.74,
+     "fim": 1.82,
+     "p": 0.91
+    },
+    {
+     "w": "Deus",
+     "ini": 1.82,
+     "fim": 2.18,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 2.18,
+     "fim": 2.42,
+     "p": 0.96
+    },
+    {
+     "w": "Israel,",
+     "ini": 2.42,
+     "fim": 2.82,
+     "p": 0.99
+    },
+    {
+     "w": "porque",
+     "ini": 3.14,
+     "fim": 3.46,
+     "p": 0.93
+    },
+    {
+     "w": "visitou",
+     "ini": 3.46,
+     "fim": 4.06,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 4.06,
+     "fim": 4.16,
+     "p": 0.57
+    },
+    {
+     "w": "Seu",
+     "ini": 4.16,
+     "fim": 4.44,
+     "p": 0.82
+    },
+    {
+     "w": "povo",
+     "ini": 4.44,
+     "fim": 4.64,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 4.64,
+     "fim": 4.86,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 4.86,
+     "fim": 4.92,
+     "p": 0.84
+    },
+    {
+     "w": "libertou!",
+     "ini": 4.92,
+     "fim": 5.56,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

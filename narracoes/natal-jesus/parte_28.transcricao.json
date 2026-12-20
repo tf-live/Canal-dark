@@ -1,0 +1,235 @@
+{
+ "texto": "e foi justamente para eles, e não para Herodes, nem para César, que o céu resolveu anunciar a notícia. A Bíblia não registra a conversa deles, mas a gente imagina que foi mais ou menos assim.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.48,
+   "texto": "e foi justamente para eles, e não para Herodes, nem para César, que o céu resolveu anunciar a notícia.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.73
+    },
+    {
+     "w": "foi",
+     "ini": 0.12,
+     "fim": 0.28,
+     "p": 1.0
+    },
+    {
+     "w": "justamente",
+     "ini": 0.28,
+     "fim": 0.82,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 0.82,
+     "fim": 1.24,
+     "p": 0.89
+    },
+    {
+     "w": "eles,",
+     "ini": 1.24,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 1.94,
+     "fim": 2.14,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 2.14,
+     "fim": 2.3,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 2.3,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "Herodes,",
+     "ini": 2.48,
+     "fim": 2.94,
+     "p": 0.84
+    },
+    {
+     "w": "nem",
+     "ini": 3.12,
+     "fim": 3.32,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 3.32,
+     "fim": 3.52,
+     "p": 0.97
+    },
+    {
+     "w": "César,",
+     "ini": 3.52,
+     "fim": 4.08,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 4.34,
+     "fim": 4.44,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 4.44,
+     "fim": 4.54,
+     "p": 0.98
+    },
+    {
+     "w": "céu",
+     "ini": 4.54,
+     "fim": 4.82,
+     "p": 0.98
+    },
+    {
+     "w": "resolveu",
+     "ini": 4.82,
+     "fim": 5.4,
+     "p": 1.0
+    },
+    {
+     "w": "anunciar",
+     "ini": 5.4,
+     "fim": 5.9,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 5.9,
+     "fim": 5.94,
+     "p": 1.0
+    },
+    {
+     "w": "notícia.",
+     "ini": 5.94,
+     "fim": 6.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.02,
+   "fim": 13.14,
+   "texto": "A Bíblia não registra a conversa deles, mas a gente imagina que foi mais ou menos assim.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 7.02,
+     "fim": 7.16,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia",
+     "ini": 7.16,
+     "fim": 7.54,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 7.54,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "registra",
+     "ini": 7.76,
+     "fim": 8.46,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 8.46,
+     "fim": 8.5,
+     "p": 0.96
+    },
+    {
+     "w": "conversa",
+     "ini": 8.5,
+     "fim": 8.98,
+     "p": 1.0
+    },
+    {
+     "w": "deles,",
+     "ini": 8.98,
+     "fim": 9.26,
+     "p": 1.0
+    },
+    {
+     "w": "mas",
+     "ini": 9.78,
+     "fim": 10.24,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 10.24,
+     "fim": 10.52,
+     "p": 0.95
+    },
+    {
+     "w": "gente",
+     "ini": 10.52,
+     "fim": 10.68,
+     "p": 1.0
+    },
+    {
+     "w": "imagina",
+     "ini": 10.68,
+     "fim": 11.3,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 11.3,
+     "fim": 11.46,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 11.46,
+     "fim": 11.78,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 11.78,
+     "fim": 12.24,
+     "p": 0.86
+    },
+    {
+     "w": "ou",
+     "ini": 12.24,
+     "fim": 12.48,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 12.48,
+     "fim": 12.76,
+     "p": 1.0
+    },
+    {
+     "w": "assim.",
+     "ini": 12.76,
+     "fim": 13.14,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

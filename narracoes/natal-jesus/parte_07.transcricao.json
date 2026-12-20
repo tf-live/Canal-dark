@@ -1,0 +1,91 @@
+{
+ "texto": "Alegre-se, cheia da graça de Deus. O Senhor está com você.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.74,
+   "texto": "Alegre-se, cheia da graça de Deus.",
+   "palavras": [
+    {
+     "w": "Alegre",
+     "ini": 0.0,
+     "fim": 0.68,
+     "p": 0.89
+    },
+    {
+     "w": "-se,",
+     "ini": 0.68,
+     "fim": 0.84,
+     "p": 1.0
+    },
+    {
+     "w": "cheia",
+     "ini": 1.14,
+     "fim": 1.76,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 1.76,
+     "fim": 1.88,
+     "p": 1.0
+    },
+    {
+     "w": "graça",
+     "ini": 1.88,
+     "fim": 2.34,
+     "p": 0.75
+    },
+    {
+     "w": "de",
+     "ini": 2.34,
+     "fim": 2.48,
+     "p": 1.0
+    },
+    {
+     "w": "Deus.",
+     "ini": 2.48,
+     "fim": 2.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.3,
+   "fim": 4.8,
+   "texto": "O Senhor está com você.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 3.3,
+     "fim": 3.44,
+     "p": 0.99
+    },
+    {
+     "w": "Senhor",
+     "ini": 3.44,
+     "fim": 3.78,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 3.78,
+     "fim": 4.24,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 4.24,
+     "fim": 4.48,
+     "p": 1.0
+    },
+    {
+     "w": "você.",
+     "ini": 4.48,
+     "fim": 4.8,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

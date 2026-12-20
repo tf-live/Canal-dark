@@ -1,0 +1,127 @@
+{
+ "texto": "Como vou ter certeza disso? Eu já sou velho e a minha mulher também já tem bastante idade.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.84,
+   "texto": "Como vou ter certeza disso?",
+   "palavras": [
+    {
+     "w": "Como",
+     "ini": 0.0,
+     "fim": 0.58,
+     "p": 0.7
+    },
+    {
+     "w": "vou",
+     "ini": 0.58,
+     "fim": 0.76,
+     "p": 0.84
+    },
+    {
+     "w": "ter",
+     "ini": 0.76,
+     "fim": 0.92,
+     "p": 1.0
+    },
+    {
+     "w": "certeza",
+     "ini": 0.92,
+     "fim": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": "disso?",
+     "ini": 1.38,
+     "fim": 1.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.46,
+   "fim": 5.94,
+   "texto": "Eu já sou velho e a minha mulher também já tem bastante idade.",
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 2.46,
+     "fim": 2.58,
+     "p": 0.95
+    },
+    {
+     "w": "já",
+     "ini": 2.58,
+     "fim": 2.7,
+     "p": 0.99
+    },
+    {
+     "w": "sou",
+     "ini": 2.7,
+     "fim": 2.84,
+     "p": 1.0
+    },
+    {
+     "w": "velho",
+     "ini": 2.84,
+     "fim": 3.46,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 3.46,
+     "fim": 3.84,
+     "p": 0.44
+    },
+    {
+     "w": "a",
+     "ini": 3.84,
+     "fim": 3.92,
+     "p": 0.75
+    },
+    {
+     "w": "minha",
+     "ini": 3.92,
+     "fim": 4.06,
+     "p": 0.99
+    },
+    {
+     "w": "mulher",
+     "ini": 4.06,
+     "fim": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 4.34,
+     "fim": 4.7,
+     "p": 0.95
+    },
+    {
+     "w": "já",
+     "ini": 4.7,
+     "fim": 4.94,
+     "p": 0.97
+    },
+    {
+     "w": "tem",
+     "ini": 4.94,
+     "fim": 5.1,
+     "p": 0.99
+    },
+    {
+     "w": "bastante",
+     "ini": 5.1,
+     "fim": 5.42,
+     "p": 0.97
+    },
+    {
+     "w": "idade.",
+     "ini": 5.42,
+     "fim": 5.94,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

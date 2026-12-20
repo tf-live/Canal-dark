@@ -1,0 +1,1332 @@
+{
+ "texto": "Lá fora, o povo estranhava a demora. Quando Zacarias finalmente saiu, não conseguia dizer uma palavra, só fazia sinais. Imagina explicar uma visita de anjo por mímica. Pouco tempo depois, Isabel ficou grávida e escondeu a gravidez por cinco meses, dizendo que Deus tinha olhado por ela. No sexto mês da gravidez de Isabel, o mesmo anjo Gabriel foi enviado a outro lugar. Nazaré, uma vilazinha da Galiléia que não aparece em nenhuma profecia do antigo testamento. Os arqueólogos estimam que viviam ali só algumas centenas de pessoas. Casas de pedra, um poço, oliveiras, gente simples. Era o tipo de lugar de onde, como alguém diria mais tarde, não podia sair nada de bom. Lá morava uma jovem chamada Maria. Ela estava prometida em casamento a um homem chamado José, descendente do rei Davi. Naquela época, o noivado judaico já era um compromisso tão sério quanto o casamento. Só podia ser desfeito com um divórcio. Mas os noivos ainda moravam separados. A Bíblia não diz onde Maria estava. Uma tradição antiga conta que foi perto do poço da vila, e até hoje há duas igrejas em Nazaré lembrando esse momento. O que Lucas registra são as palavras do anjo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.44,
+   "texto": "Lá fora, o povo estranhava a demora.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.63
+    },
+    {
+     "w": "fora,",
+     "ini": 0.24,
+     "fim": 0.58,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 0.94,
+     "fim": 1.02,
+     "p": 1.0
+    },
+    {
+     "w": "povo",
+     "ini": 1.02,
+     "fim": 1.24,
+     "p": 1.0
+    },
+    {
+     "w": "estranhava",
+     "ini": 1.24,
+     "fim": 1.98,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 1.98,
+     "fim": 2.1,
+     "p": 0.81
+    },
+    {
+     "w": "demora.",
+     "ini": 2.1,
+     "fim": 2.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.96,
+   "fim": 8.88,
+   "texto": "Quando Zacarias finalmente saiu, não conseguia dizer uma palavra, só fazia sinais.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 2.96,
+     "fim": 3.14,
+     "p": 0.99
+    },
+    {
+     "w": "Zacarias",
+     "ini": 3.14,
+     "fim": 3.62,
+     "p": 0.58
+    },
+    {
+     "w": "finalmente",
+     "ini": 3.62,
+     "fim": 4.44,
+     "p": 0.95
+    },
+    {
+     "w": "saiu,",
+     "ini": 4.44,
+     "fim": 5.04,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 5.3,
+     "fim": 5.44,
+     "p": 0.99
+    },
+    {
+     "w": "conseguia",
+     "ini": 5.44,
+     "fim": 6.0,
+     "p": 0.99
+    },
+    {
+     "w": "dizer",
+     "ini": 6.0,
+     "fim": 6.3,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 6.3,
+     "fim": 6.82,
+     "p": 0.94
+    },
+    {
+     "w": "palavra,",
+     "ini": 6.82,
+     "fim": 7.4,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 7.84,
+     "fim": 8.02,
+     "p": 1.0
+    },
+    {
+     "w": "fazia",
+     "ini": 8.02,
+     "fim": 8.34,
+     "p": 0.99
+    },
+    {
+     "w": "sinais.",
+     "ini": 8.34,
+     "fim": 8.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.28,
+   "fim": 12.68,
+   "texto": "Imagina explicar uma visita de anjo por mímica.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 9.28,
+     "fim": 9.92,
+     "p": 0.89
+    },
+    {
+     "w": "explicar",
+     "ini": 9.92,
+     "fim": 10.26,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 10.26,
+     "fim": 10.5,
+     "p": 0.99
+    },
+    {
+     "w": "visita",
+     "ini": 10.5,
+     "fim": 11.02,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 11.02,
+     "fim": 11.24,
+     "p": 1.0
+    },
+    {
+     "w": "anjo",
+     "ini": 11.24,
+     "fim": 11.56,
+     "p": 0.8
+    },
+    {
+     "w": "por",
+     "ini": 11.56,
+     "fim": 12.1,
+     "p": 0.86
+    },
+    {
+     "w": "mímica.",
+     "ini": 12.1,
+     "fim": 12.68,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 13.24,
+   "fim": 18.86,
+   "texto": "Pouco tempo depois, Isabel ficou grávida e escondeu a gravidez por cinco meses,",
+   "palavras": [
+    {
+     "w": "Pouco",
+     "ini": 13.24,
+     "fim": 13.52,
+     "p": 0.98
+    },
+    {
+     "w": "tempo",
+     "ini": 13.52,
+     "fim": 13.76,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 13.76,
+     "fim": 14.2,
+     "p": 1.0
+    },
+    {
+     "w": "Isabel",
+     "ini": 14.64,
+     "fim": 14.98,
+     "p": 0.94
+    },
+    {
+     "w": "ficou",
+     "ini": 14.98,
+     "fim": 15.38,
+     "p": 1.0
+    },
+    {
+     "w": "grávida",
+     "ini": 15.38,
+     "fim": 15.94,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 15.94,
+     "fim": 16.48,
+     "p": 0.48
+    },
+    {
+     "w": "escondeu",
+     "ini": 16.48,
+     "fim": 17.06,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 17.06,
+     "fim": 17.14,
+     "p": 0.97
+    },
+    {
+     "w": "gravidez",
+     "ini": 17.14,
+     "fim": 17.54,
+     "p": 0.95
+    },
+    {
+     "w": "por",
+     "ini": 17.54,
+     "fim": 17.84,
+     "p": 1.0
+    },
+    {
+     "w": "cinco",
+     "ini": 17.84,
+     "fim": 18.34,
+     "p": 0.78
+    },
+    {
+     "w": "meses,",
+     "ini": 18.34,
+     "fim": 18.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.24,
+   "fim": 21.34,
+   "texto": "dizendo que Deus tinha olhado por ela.",
+   "palavras": [
+    {
+     "w": "dizendo",
+     "ini": 19.24,
+     "fim": 19.52,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 19.52,
+     "fim": 19.74,
+     "p": 0.99
+    },
+    {
+     "w": "Deus",
+     "ini": 19.74,
+     "fim": 20.12,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 20.12,
+     "fim": 20.46,
+     "p": 1.0
+    },
+    {
+     "w": "olhado",
+     "ini": 20.46,
+     "fim": 20.88,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 20.88,
+     "fim": 21.12,
+     "p": 1.0
+    },
+    {
+     "w": "ela.",
+     "ini": 21.12,
+     "fim": 21.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.86,
+   "fim": 27.22,
+   "texto": "No sexto mês da gravidez de Isabel, o mesmo anjo Gabriel foi enviado a outro lugar.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 21.86,
+     "fim": 22.02,
+     "p": 0.98
+    },
+    {
+     "w": "sexto",
+     "ini": 22.02,
+     "fim": 22.46,
+     "p": 0.81
+    },
+    {
+     "w": "mês",
+     "ini": 22.46,
+     "fim": 22.68,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 22.68,
+     "fim": 22.88,
+     "p": 0.98
+    },
+    {
+     "w": "gravidez",
+     "ini": 22.88,
+     "fim": 23.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.3,
+     "fim": 23.5,
+     "p": 1.0
+    },
+    {
+     "w": "Isabel,",
+     "ini": 23.5,
+     "fim": 23.86,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 24.22,
+     "fim": 24.34,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 24.34,
+     "fim": 24.7,
+     "p": 1.0
+    },
+    {
+     "w": "anjo",
+     "ini": 24.7,
+     "fim": 25.16,
+     "p": 0.88
+    },
+    {
+     "w": "Gabriel",
+     "ini": 25.16,
+     "fim": 25.48,
+     "p": 0.96
+    },
+    {
+     "w": "foi",
+     "ini": 25.48,
+     "fim": 25.86,
+     "p": 0.99
+    },
+    {
+     "w": "enviado",
+     "ini": 25.86,
+     "fim": 26.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.36,
+     "fim": 26.52,
+     "p": 0.98
+    },
+    {
+     "w": "outro",
+     "ini": 26.52,
+     "fim": 26.86,
+     "p": 1.0
+    },
+    {
+     "w": "lugar.",
+     "ini": 26.86,
+     "fim": 27.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.22,
+   "fim": 33.56,
+   "texto": "Nazaré, uma vilazinha da Galiléia que não aparece em nenhuma profecia do antigo testamento.",
+   "palavras": [
+    {
+     "w": "Nazaré,",
+     "ini": 27.22,
+     "fim": 28.34,
+     "p": 0.8
+    },
+    {
+     "w": "uma",
+     "ini": 28.7,
+     "fim": 28.9,
+     "p": 0.99
+    },
+    {
+     "w": "vilazinha",
+     "ini": 28.9,
+     "fim": 29.5,
+     "p": 0.94
+    },
+    {
+     "w": "da",
+     "ini": 29.5,
+     "fim": 29.66,
+     "p": 0.99
+    },
+    {
+     "w": "Galiléia",
+     "ini": 29.66,
+     "fim": 30.28,
+     "p": 0.74
+    },
+    {
+     "w": "que",
+     "ini": 30.28,
+     "fim": 30.42,
+     "p": 0.89
+    },
+    {
+     "w": "não",
+     "ini": 30.42,
+     "fim": 30.68,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 30.68,
+     "fim": 31.1,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 31.1,
+     "fim": 31.4,
+     "p": 0.99
+    },
+    {
+     "w": "nenhuma",
+     "ini": 31.4,
+     "fim": 31.84,
+     "p": 1.0
+    },
+    {
+     "w": "profecia",
+     "ini": 31.84,
+     "fim": 32.5,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 32.5,
+     "fim": 32.68,
+     "p": 0.99
+    },
+    {
+     "w": "antigo",
+     "ini": 32.68,
+     "fim": 32.98,
+     "p": 0.89
+    },
+    {
+     "w": "testamento.",
+     "ini": 32.98,
+     "fim": 33.56,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 33.92,
+   "fim": 38.04,
+   "texto": "Os arqueólogos estimam que viviam ali só algumas centenas de pessoas.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 33.92,
+     "fim": 34.12,
+     "p": 0.99
+    },
+    {
+     "w": "arqueólogos",
+     "ini": 34.12,
+     "fim": 34.78,
+     "p": 0.93
+    },
+    {
+     "w": "estimam",
+     "ini": 34.78,
+     "fim": 35.24,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 35.24,
+     "fim": 35.42,
+     "p": 1.0
+    },
+    {
+     "w": "viviam",
+     "ini": 35.42,
+     "fim": 35.8,
+     "p": 1.0
+    },
+    {
+     "w": "ali",
+     "ini": 35.8,
+     "fim": 36.12,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 36.12,
+     "fim": 36.52,
+     "p": 0.98
+    },
+    {
+     "w": "algumas",
+     "ini": 36.52,
+     "fim": 36.9,
+     "p": 0.98
+    },
+    {
+     "w": "centenas",
+     "ini": 36.9,
+     "fim": 37.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 37.48,
+     "fim": 37.66,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas.",
+     "ini": 37.66,
+     "fim": 38.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 38.58,
+   "fim": 42.46,
+   "texto": "Casas de pedra, um poço, oliveiras, gente simples.",
+   "palavras": [
+    {
+     "w": "Casas",
+     "ini": 38.58,
+     "fim": 38.92,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 38.92,
+     "fim": 39.06,
+     "p": 1.0
+    },
+    {
+     "w": "pedra,",
+     "ini": 39.06,
+     "fim": 39.54,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 39.8,
+     "fim": 39.92,
+     "p": 0.99
+    },
+    {
+     "w": "poço,",
+     "ini": 39.92,
+     "fim": 40.38,
+     "p": 0.98
+    },
+    {
+     "w": "oliveiras,",
+     "ini": 40.7,
+     "fim": 41.3,
+     "p": 0.59
+    },
+    {
+     "w": "gente",
+     "ini": 41.7,
+     "fim": 41.98,
+     "p": 0.96
+    },
+    {
+     "w": "simples.",
+     "ini": 41.98,
+     "fim": 42.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.0,
+   "fim": 48.38,
+   "texto": "Era o tipo de lugar de onde, como alguém diria mais tarde, não podia sair nada de bom.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 43.0,
+     "fim": 43.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 43.14,
+     "fim": 43.28,
+     "p": 0.98
+    },
+    {
+     "w": "tipo",
+     "ini": 43.28,
+     "fim": 43.46,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 43.46,
+     "fim": 43.62,
+     "p": 1.0
+    },
+    {
+     "w": "lugar",
+     "ini": 43.62,
+     "fim": 43.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 43.94,
+     "fim": 44.18,
+     "p": 0.97
+    },
+    {
+     "w": "onde,",
+     "ini": 44.18,
+     "fim": 44.42,
+     "p": 0.95
+    },
+    {
+     "w": "como",
+     "ini": 44.68,
+     "fim": 44.96,
+     "p": 1.0
+    },
+    {
+     "w": "alguém",
+     "ini": 44.96,
+     "fim": 45.26,
+     "p": 1.0
+    },
+    {
+     "w": "diria",
+     "ini": 45.26,
+     "fim": 45.56,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 45.56,
+     "fim": 45.78,
+     "p": 0.97
+    },
+    {
+     "w": "tarde,",
+     "ini": 45.78,
+     "fim": 46.1,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 46.54,
+     "fim": 46.7,
+     "p": 0.98
+    },
+    {
+     "w": "podia",
+     "ini": 46.7,
+     "fim": 47.08,
+     "p": 1.0
+    },
+    {
+     "w": "sair",
+     "ini": 47.08,
+     "fim": 47.4,
+     "p": 0.99
+    },
+    {
+     "w": "nada",
+     "ini": 47.4,
+     "fim": 47.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 47.92,
+     "fim": 48.18,
+     "p": 1.0
+    },
+    {
+     "w": "bom.",
+     "ini": 48.18,
+     "fim": 48.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.94,
+   "fim": 51.18,
+   "texto": "Lá morava uma jovem chamada Maria.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 48.94,
+     "fim": 49.22,
+     "p": 0.93
+    },
+    {
+     "w": "morava",
+     "ini": 49.22,
+     "fim": 49.58,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 49.58,
+     "fim": 49.78,
+     "p": 1.0
+    },
+    {
+     "w": "jovem",
+     "ini": 49.78,
+     "fim": 50.26,
+     "p": 1.0
+    },
+    {
+     "w": "chamada",
+     "ini": 50.26,
+     "fim": 50.78,
+     "p": 1.0
+    },
+    {
+     "w": "Maria.",
+     "ini": 50.78,
+     "fim": 51.18,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 51.64,
+   "fim": 56.6,
+   "texto": "Ela estava prometida em casamento a um homem chamado José, descendente do rei Davi.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 51.64,
+     "fim": 51.82,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 51.82,
+     "fim": 52.08,
+     "p": 1.0
+    },
+    {
+     "w": "prometida",
+     "ini": 52.08,
+     "fim": 52.72,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 52.72,
+     "fim": 52.86,
+     "p": 0.99
+    },
+    {
+     "w": "casamento",
+     "ini": 52.86,
+     "fim": 53.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 53.36,
+     "fim": 53.58,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 53.58,
+     "fim": 53.68,
+     "p": 1.0
+    },
+    {
+     "w": "homem",
+     "ini": 53.68,
+     "fim": 53.88,
+     "p": 0.99
+    },
+    {
+     "w": "chamado",
+     "ini": 53.88,
+     "fim": 54.22,
+     "p": 0.99
+    },
+    {
+     "w": "José,",
+     "ini": 54.22,
+     "fim": 54.84,
+     "p": 0.97
+    },
+    {
+     "w": "descendente",
+     "ini": 55.24,
+     "fim": 55.8,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 55.8,
+     "fim": 56.02,
+     "p": 1.0
+    },
+    {
+     "w": "rei",
+     "ini": 56.02,
+     "fim": 56.26,
+     "p": 0.86
+    },
+    {
+     "w": "Davi.",
+     "ini": 56.26,
+     "fim": 56.6,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 56.6,
+   "fim": 61.88,
+   "texto": "Naquela época, o noivado judaico já era um compromisso tão sério quanto o casamento.",
+   "palavras": [
+    {
+     "w": "Naquela",
+     "ini": 56.6,
+     "fim": 57.3,
+     "p": 0.96
+    },
+    {
+     "w": "época,",
+     "ini": 57.3,
+     "fim": 57.68,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 58.06,
+     "fim": 58.12,
+     "p": 0.99
+    },
+    {
+     "w": "noivado",
+     "ini": 58.12,
+     "fim": 58.54,
+     "p": 0.84
+    },
+    {
+     "w": "judaico",
+     "ini": 58.54,
+     "fim": 59.1,
+     "p": 0.98
+    },
+    {
+     "w": "já",
+     "ini": 59.1,
+     "fim": 59.34,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 59.34,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 59.48,
+     "fim": 59.56,
+     "p": 1.0
+    },
+    {
+     "w": "compromisso",
+     "ini": 59.56,
+     "fim": 60.1,
+     "p": 1.0
+    },
+    {
+     "w": "tão",
+     "ini": 60.1,
+     "fim": 60.5,
+     "p": 0.99
+    },
+    {
+     "w": "sério",
+     "ini": 60.5,
+     "fim": 61.04,
+     "p": 0.99
+    },
+    {
+     "w": "quanto",
+     "ini": 61.04,
+     "fim": 61.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 61.28,
+     "fim": 61.44,
+     "p": 0.77
+    },
+    {
+     "w": "casamento.",
+     "ini": 61.44,
+     "fim": 61.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.32,
+   "fim": 64.78,
+   "texto": "Só podia ser desfeito com um divórcio.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 62.32,
+     "fim": 62.52,
+     "p": 1.0
+    },
+    {
+     "w": "podia",
+     "ini": 62.52,
+     "fim": 62.92,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 62.92,
+     "fim": 63.16,
+     "p": 1.0
+    },
+    {
+     "w": "desfeito",
+     "ini": 63.16,
+     "fim": 63.62,
+     "p": 0.87
+    },
+    {
+     "w": "com",
+     "ini": 63.62,
+     "fim": 64.1,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 64.1,
+     "fim": 64.24,
+     "p": 0.97
+    },
+    {
+     "w": "divórcio.",
+     "ini": 64.24,
+     "fim": 64.78,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 65.18,
+   "fim": 67.74,
+   "texto": "Mas os noivos ainda moravam separados.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 65.18,
+     "fim": 65.42,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 65.42,
+     "fim": 65.6,
+     "p": 0.98
+    },
+    {
+     "w": "noivos",
+     "ini": 65.6,
+     "fim": 65.98,
+     "p": 0.96
+    },
+    {
+     "w": "ainda",
+     "ini": 65.98,
+     "fim": 66.52,
+     "p": 1.0
+    },
+    {
+     "w": "moravam",
+     "ini": 66.52,
+     "fim": 67.12,
+     "p": 1.0
+    },
+    {
+     "w": "separados.",
+     "ini": 67.12,
+     "fim": 67.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.28,
+   "fim": 70.18,
+   "texto": "A Bíblia não diz onde Maria estava.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 68.28,
+     "fim": 68.4,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia",
+     "ini": 68.4,
+     "fim": 68.74,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 68.74,
+     "fim": 68.94,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 68.94,
+     "fim": 69.24,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 69.24,
+     "fim": 69.48,
+     "p": 0.99
+    },
+    {
+     "w": "Maria",
+     "ini": 69.48,
+     "fim": 69.8,
+     "p": 0.98
+    },
+    {
+     "w": "estava.",
+     "ini": 69.8,
+     "fim": 70.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 70.68,
+   "fim": 74.02,
+   "texto": "Uma tradição antiga conta que foi perto do poço da vila,",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 70.68,
+     "fim": 70.84,
+     "p": 0.99
+    },
+    {
+     "w": "tradição",
+     "ini": 70.84,
+     "fim": 71.3,
+     "p": 1.0
+    },
+    {
+     "w": "antiga",
+     "ini": 71.3,
+     "fim": 71.86,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 71.86,
+     "fim": 72.2,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 72.2,
+     "fim": 72.38,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 72.38,
+     "fim": 72.54,
+     "p": 1.0
+    },
+    {
+     "w": "perto",
+     "ini": 72.54,
+     "fim": 72.9,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 72.9,
+     "fim": 73.14,
+     "p": 1.0
+    },
+    {
+     "w": "poço",
+     "ini": 73.14,
+     "fim": 73.52,
+     "p": 0.88
+    },
+    {
+     "w": "da",
+     "ini": 73.52,
+     "fim": 73.68,
+     "p": 1.0
+    },
+    {
+     "w": "vila,",
+     "ini": 73.68,
+     "fim": 74.02,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 74.34,
+   "fim": 78.1,
+   "texto": "e até hoje há duas igrejas em Nazaré lembrando esse momento.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 74.34,
+     "fim": 74.42,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 74.42,
+     "fim": 74.66,
+     "p": 0.95
+    },
+    {
+     "w": "hoje",
+     "ini": 74.66,
+     "fim": 75.02,
+     "p": 1.0
+    },
+    {
+     "w": "há",
+     "ini": 75.02,
+     "fim": 75.34,
+     "p": 0.89
+    },
+    {
+     "w": "duas",
+     "ini": 75.34,
+     "fim": 75.7,
+     "p": 0.98
+    },
+    {
+     "w": "igrejas",
+     "ini": 75.7,
+     "fim": 76.26,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 76.26,
+     "fim": 76.44,
+     "p": 0.99
+    },
+    {
+     "w": "Nazaré",
+     "ini": 76.44,
+     "fim": 76.86,
+     "p": 0.97
+    },
+    {
+     "w": "lembrando",
+     "ini": 76.86,
+     "fim": 77.54,
+     "p": 0.96
+    },
+    {
+     "w": "esse",
+     "ini": 77.54,
+     "fim": 77.74,
+     "p": 0.91
+    },
+    {
+     "w": "momento.",
+     "ini": 77.74,
+     "fim": 78.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.62,
+   "fim": 81.5,
+   "texto": "O que Lucas registra são as palavras do anjo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 78.62,
+     "fim": 78.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 78.76,
+     "fim": 78.88,
+     "p": 0.99
+    },
+    {
+     "w": "Lucas",
+     "ini": 78.88,
+     "fim": 79.22,
+     "p": 0.75
+    },
+    {
+     "w": "registra",
+     "ini": 79.22,
+     "fim": 79.9,
+     "p": 0.99
+    },
+    {
+     "w": "são",
+     "ini": 79.9,
+     "fim": 80.26,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 80.26,
+     "fim": 80.42,
+     "p": 1.0
+    },
+    {
+     "w": "palavras",
+     "ini": 80.42,
+     "fim": 80.88,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 80.88,
+     "fim": 81.18,
+     "p": 0.99
+    },
+    {
+     "w": "anjo.",
+     "ini": 81.18,
+     "fim": 81.5,
+     "p": 0.75
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "texto": "Bendita é você entre as mulheres e bendita é o fruto do seu ventre. Quem sou eu para que a mãe do meu Senhor venha me visitar? Quando ouvi a sua voz, o bebê pulou de alegria dentro de mim.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.5,
+   "texto": "Bendita é você entre as mulheres e bendita é o fruto do seu ventre.",
+   "palavras": [
+    {
+     "w": "Bendita",
+     "ini": 0.0,
+     "fim": 0.72,
+     "p": 0.55
+    },
+    {
+     "w": "é",
+     "ini": 0.72,
+     "fim": 0.82,
+     "p": 0.98
+    },
+    {
+     "w": "você",
+     "ini": 0.82,
+     "fim": 1.16,
+     "p": 0.98
+    },
+    {
+     "w": "entre",
+     "ini": 1.16,
+     "fim": 1.44,
+     "p": 0.92
+    },
+    {
+     "w": "as",
+     "ini": 1.44,
+     "fim": 1.58,
+     "p": 0.97
+    },
+    {
+     "w": "mulheres",
+     "ini": 1.58,
+     "fim": 2.0,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 2.0,
+     "fim": 2.52,
+     "p": 0.44
+    },
+    {
+     "w": "bendita",
+     "ini": 2.52,
+     "fim": 3.04,
+     "p": 0.88
+    },
+    {
+     "w": "é",
+     "ini": 3.04,
+     "fim": 3.16,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 3.16,
+     "fim": 3.2,
+     "p": 0.98
+    },
+    {
+     "w": "fruto",
+     "ini": 3.2,
+     "fim": 3.6,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 3.6,
+     "fim": 3.72,
+     "p": 0.97
+    },
+    {
+     "w": "seu",
+     "ini": 3.72,
+     "fim": 3.88,
+     "p": 0.94
+    },
+    {
+     "w": "ventre.",
+     "ini": 3.88,
+     "fim": 4.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.9,
+   "fim": 8.08,
+   "texto": "Quem sou eu para que a mãe do meu Senhor venha me visitar?",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 4.9,
+     "fim": 5.12,
+     "p": 0.96
+    },
+    {
+     "w": "sou",
+     "ini": 5.12,
+     "fim": 5.38,
+     "p": 1.0
+    },
+    {
+     "w": "eu",
+     "ini": 5.38,
+     "fim": 5.66,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 5.66,
+     "fim": 5.88,
+     "p": 0.85
+    },
+    {
+     "w": "que",
+     "ini": 5.88,
+     "fim": 6.06,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 6.06,
+     "fim": 6.12,
+     "p": 0.99
+    },
+    {
+     "w": "mãe",
+     "ini": 6.12,
+     "fim": 6.34,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 6.34,
+     "fim": 6.46,
+     "p": 0.99
+    },
+    {
+     "w": "meu",
+     "ini": 6.46,
+     "fim": 6.58,
+     "p": 0.96
+    },
+    {
+     "w": "Senhor",
+     "ini": 6.58,
+     "fim": 6.9,
+     "p": 0.74
+    },
+    {
+     "w": "venha",
+     "ini": 6.9,
+     "fim": 7.32,
+     "p": 0.91
+    },
+    {
+     "w": "me",
+     "ini": 7.32,
+     "fim": 7.42,
+     "p": 0.98
+    },
+    {
+     "w": "visitar?",
+     "ini": 7.42,
+     "fim": 8.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.48,
+   "fim": 11.86,
+   "texto": "Quando ouvi a sua voz, o bebê pulou de alegria dentro de mim.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 8.48,
+     "fim": 8.66,
+     "p": 0.99
+    },
+    {
+     "w": "ouvi",
+     "ini": 8.66,
+     "fim": 9.0,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 9.0,
+     "fim": 9.08,
+     "p": 0.86
+    },
+    {
+     "w": "sua",
+     "ini": 9.08,
+     "fim": 9.24,
+     "p": 0.95
+    },
+    {
+     "w": "voz,",
+     "ini": 9.24,
+     "fim": 9.56,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 9.78,
+     "fim": 9.88,
+     "p": 0.99
+    },
+    {
+     "w": "bebê",
+     "ini": 9.88,
+     "fim": 10.2,
+     "p": 0.97
+    },
+    {
+     "w": "pulou",
+     "ini": 10.2,
+     "fim": 10.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 10.62,
+     "fim": 10.76,
+     "p": 0.98
+    },
+    {
+     "w": "alegria",
+     "ini": 10.76,
+     "fim": 11.24,
+     "p": 0.99
+    },
+    {
+     "w": "dentro",
+     "ini": 11.24,
+     "fim": 11.46,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 11.46,
+     "fim": 11.72,
+     "p": 1.0
+    },
+    {
+     "w": "mim.",
+     "ini": 11.72,
+     "fim": 11.86,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

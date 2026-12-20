@@ -1,0 +1,297 @@
+{
+ "texto": "José, filho de Davi, não tenha medo de receber Maria como sua esposa. O que foi gerado nela vem do Espírito Santo. Ela vai ter um filho, e você vai chamá-lo de Jesus, porque Ele vai salvar o seu povo dos seus pecados.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.72,
+   "texto": "José, filho de Davi, não tenha medo de receber Maria como sua esposa.",
+   "palavras": [
+    {
+     "w": "José,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.91
+    },
+    {
+     "w": "filho",
+     "ini": 0.74,
+     "fim": 1.02,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 1.02,
+     "fim": 1.18,
+     "p": 0.99
+    },
+    {
+     "w": "Davi,",
+     "ini": 1.18,
+     "fim": 1.62,
+     "p": 0.9
+    },
+    {
+     "w": "não",
+     "ini": 1.94,
+     "fim": 2.1,
+     "p": 0.99
+    },
+    {
+     "w": "tenha",
+     "ini": 2.1,
+     "fim": 2.38,
+     "p": 0.94
+    },
+    {
+     "w": "medo",
+     "ini": 2.38,
+     "fim": 2.74,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.74,
+     "fim": 2.94,
+     "p": 1.0
+    },
+    {
+     "w": "receber",
+     "ini": 2.94,
+     "fim": 3.28,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 3.28,
+     "fim": 3.76,
+     "p": 0.94
+    },
+    {
+     "w": "como",
+     "ini": 3.76,
+     "fim": 4.02,
+     "p": 0.99
+    },
+    {
+     "w": "sua",
+     "ini": 4.02,
+     "fim": 4.24,
+     "p": 0.99
+    },
+    {
+     "w": "esposa.",
+     "ini": 4.24,
+     "fim": 4.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.3,
+   "fim": 8.0,
+   "texto": "O que foi gerado nela vem do Espírito Santo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 5.3,
+     "fim": 5.42,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 5.42,
+     "fim": 5.54,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 5.54,
+     "fim": 5.7,
+     "p": 1.0
+    },
+    {
+     "w": "gerado",
+     "ini": 5.7,
+     "fim": 6.1,
+     "p": 1.0
+    },
+    {
+     "w": "nela",
+     "ini": 6.1,
+     "fim": 6.52,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 6.52,
+     "fim": 6.92,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 6.92,
+     "fim": 7.06,
+     "p": 1.0
+    },
+    {
+     "w": "Espírito",
+     "ini": 7.06,
+     "fim": 7.6,
+     "p": 0.99
+    },
+    {
+     "w": "Santo.",
+     "ini": 7.6,
+     "fim": 8.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.7,
+   "fim": 14.52,
+   "texto": "Ela vai ter um filho, e você vai chamá-lo de Jesus, porque Ele vai salvar o seu povo",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 8.7,
+     "fim": 8.9,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 8.9,
+     "fim": 9.06,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 9.06,
+     "fim": 9.24,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 9.24,
+     "fim": 9.36,
+     "p": 1.0
+    },
+    {
+     "w": "filho,",
+     "ini": 9.36,
+     "fim": 9.76,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 10.1,
+     "fim": 10.26,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 10.26,
+     "fim": 10.58,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 10.58,
+     "fim": 10.78,
+     "p": 1.0
+    },
+    {
+     "w": "chamá",
+     "ini": 10.78,
+     "fim": 11.22,
+     "p": 0.99
+    },
+    {
+     "w": "-lo",
+     "ini": 11.22,
+     "fim": 11.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 11.28,
+     "fim": 11.44,
+     "p": 0.99
+    },
+    {
+     "w": "Jesus,",
+     "ini": 11.44,
+     "fim": 11.84,
+     "p": 0.98
+    },
+    {
+     "w": "porque",
+     "ini": 12.34,
+     "fim": 12.68,
+     "p": 0.98
+    },
+    {
+     "w": "Ele",
+     "ini": 12.68,
+     "fim": 13.1,
+     "p": 0.84
+    },
+    {
+     "w": "vai",
+     "ini": 13.1,
+     "fim": 13.32,
+     "p": 1.0
+    },
+    {
+     "w": "salvar",
+     "ini": 13.32,
+     "fim": 13.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 13.76,
+     "fim": 14.02,
+     "p": 0.97
+    },
+    {
+     "w": "seu",
+     "ini": 14.02,
+     "fim": 14.14,
+     "p": 0.81
+    },
+    {
+     "w": "povo",
+     "ini": 14.14,
+     "fim": 14.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.52,
+   "fim": 15.48,
+   "texto": "dos seus pecados.",
+   "palavras": [
+    {
+     "w": "dos",
+     "ini": 14.52,
+     "fim": 14.72,
+     "p": 0.98
+    },
+    {
+     "w": "seus",
+     "ini": 14.72,
+     "fim": 14.88,
+     "p": 0.97
+    },
+    {
+     "w": "pecados.",
+     "ini": 14.88,
+     "fim": 15.48,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

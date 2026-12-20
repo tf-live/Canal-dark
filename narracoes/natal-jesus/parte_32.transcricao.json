@@ -1,0 +1,230 @@
+{
+ "texto": "Não tenham medo, eu trago uma boa notícia que vai ser de grande alegria para todo o povo. Hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.94,
+   "texto": "Não tenham medo, eu trago uma boa notícia que vai ser de grande alegria para todo o",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.84
+    },
+    {
+     "w": "tenham",
+     "ini": 0.22,
+     "fim": 0.7,
+     "p": 0.87
+    },
+    {
+     "w": "medo,",
+     "ini": 0.7,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "eu",
+     "ini": 1.64,
+     "fim": 1.76,
+     "p": 0.98
+    },
+    {
+     "w": "trago",
+     "ini": 1.76,
+     "fim": 2.12,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 2.12,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "boa",
+     "ini": 2.26,
+     "fim": 2.58,
+     "p": 1.0
+    },
+    {
+     "w": "notícia",
+     "ini": 2.58,
+     "fim": 3.18,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 3.18,
+     "fim": 3.6,
+     "p": 0.54
+    },
+    {
+     "w": "vai",
+     "ini": 3.6,
+     "fim": 3.74,
+     "p": 1.0
+    },
+    {
+     "w": "ser",
+     "ini": 3.74,
+     "fim": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.98,
+     "fim": 4.12,
+     "p": 0.99
+    },
+    {
+     "w": "grande",
+     "ini": 4.12,
+     "fim": 4.5,
+     "p": 1.0
+    },
+    {
+     "w": "alegria",
+     "ini": 4.5,
+     "fim": 5.06,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 5.06,
+     "fim": 5.28,
+     "p": 0.99
+    },
+    {
+     "w": "todo",
+     "ini": 5.28,
+     "fim": 5.68,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 5.68,
+     "fim": 5.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.94,
+   "fim": 6.24,
+   "texto": "povo.",
+   "palavras": [
+    {
+     "w": "povo.",
+     "ini": 5.94,
+     "fim": 6.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.94,
+   "fim": 13.14,
+   "texto": "Hoje, na cidade de Davi, nasceu para vocês um Salvador, que é o Cristo, o Senhor.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 6.94,
+     "fim": 7.26,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 7.68,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "cidade",
+     "ini": 7.76,
+     "fim": 8.16,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 8.16,
+     "fim": 8.36,
+     "p": 1.0
+    },
+    {
+     "w": "Davi,",
+     "ini": 8.36,
+     "fim": 8.82,
+     "p": 0.9
+    },
+    {
+     "w": "nasceu",
+     "ini": 9.24,
+     "fim": 9.6,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 9.6,
+     "fim": 9.8,
+     "p": 0.99
+    },
+    {
+     "w": "vocês",
+     "ini": 9.8,
+     "fim": 10.2,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 10.2,
+     "fim": 10.46,
+     "p": 1.0
+    },
+    {
+     "w": "Salvador,",
+     "ini": 10.46,
+     "fim": 11.04,
+     "p": 0.8
+    },
+    {
+     "w": "que",
+     "ini": 11.58,
+     "fim": 11.68,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 11.68,
+     "fim": 11.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 11.76,
+     "fim": 11.86,
+     "p": 0.99
+    },
+    {
+     "w": "Cristo,",
+     "ini": 11.86,
+     "fim": 12.32,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 12.74,
+     "fim": 12.88,
+     "p": 0.95
+    },
+    {
+     "w": "Senhor.",
+     "ini": 12.88,
+     "fim": 13.14,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

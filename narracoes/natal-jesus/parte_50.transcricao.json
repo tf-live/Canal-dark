@@ -1,0 +1,138 @@
+{
+ "texto": "Herodes chamou os magos em segredo, descobriu quando a estrela tinha aparecido e fez a sua melhor cara de bom moço.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.36,
+   "texto": "Herodes chamou os magos em segredo, descobriu quando a estrela tinha aparecido e fez a sua melhor cara de bom moço.",
+   "palavras": [
+    {
+     "w": "Herodes",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.81
+    },
+    {
+     "w": "chamou",
+     "ini": 0.4,
+     "fim": 0.9,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 0.9,
+     "fim": 1.06,
+     "p": 0.98
+    },
+    {
+     "w": "magos",
+     "ini": 1.06,
+     "fim": 1.48,
+     "p": 0.86
+    },
+    {
+     "w": "em",
+     "ini": 1.48,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "segredo,",
+     "ini": 1.6,
+     "fim": 2.26,
+     "p": 0.99
+    },
+    {
+     "w": "descobriu",
+     "ini": 2.56,
+     "fim": 3.24,
+     "p": 0.98
+    },
+    {
+     "w": "quando",
+     "ini": 3.24,
+     "fim": 3.52,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 3.52,
+     "fim": 3.72,
+     "p": 1.0
+    },
+    {
+     "w": "estrela",
+     "ini": 3.72,
+     "fim": 4.16,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 4.16,
+     "fim": 4.38,
+     "p": 0.99
+    },
+    {
+     "w": "aparecido",
+     "ini": 4.38,
+     "fim": 5.08,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 5.08,
+     "fim": 5.72,
+     "p": 0.54
+    },
+    {
+     "w": "fez",
+     "ini": 5.72,
+     "fim": 6.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 6.02,
+     "fim": 6.2,
+     "p": 0.88
+    },
+    {
+     "w": "sua",
+     "ini": 6.2,
+     "fim": 6.36,
+     "p": 1.0
+    },
+    {
+     "w": "melhor",
+     "ini": 6.36,
+     "fim": 6.9,
+     "p": 0.99
+    },
+    {
+     "w": "cara",
+     "ini": 6.9,
+     "fim": 7.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.4,
+     "fim": 7.6,
+     "p": 1.0
+    },
+    {
+     "w": "bom",
+     "ini": 7.6,
+     "fim": 7.88,
+     "p": 0.98
+    },
+    {
+     "w": "moço.",
+     "ini": 7.88,
+     "fim": 8.36,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

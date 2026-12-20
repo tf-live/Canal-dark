@@ -1,0 +1,226 @@
+{
+ "texto": "Ninguém da família tinha esse nome. Então perguntaram ao pai por sinais. Zacarias pediu uma tabuinha e escreveu. O nome dele é João. Na mesma hora, a sua boca se abriu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.96,
+   "texto": "Ninguém da família tinha esse nome.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 0.0,
+     "fim": 0.42,
+     "p": 0.89
+    },
+    {
+     "w": "da",
+     "ini": 0.42,
+     "fim": 0.64,
+     "p": 0.99
+    },
+    {
+     "w": "família",
+     "ini": 0.64,
+     "fim": 1.08,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 1.08,
+     "fim": 1.42,
+     "p": 0.99
+    },
+    {
+     "w": "esse",
+     "ini": 1.42,
+     "fim": 1.68,
+     "p": 0.96
+    },
+    {
+     "w": "nome.",
+     "ini": 1.68,
+     "fim": 1.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.42,
+   "fim": 4.84,
+   "texto": "Então perguntaram ao pai por sinais.",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 2.42,
+     "fim": 2.7,
+     "p": 0.98
+    },
+    {
+     "w": "perguntaram",
+     "ini": 2.7,
+     "fim": 3.38,
+     "p": 0.83
+    },
+    {
+     "w": "ao",
+     "ini": 3.38,
+     "fim": 3.54,
+     "p": 1.0
+    },
+    {
+     "w": "pai",
+     "ini": 3.54,
+     "fim": 3.86,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 3.86,
+     "fim": 4.28,
+     "p": 0.55
+    },
+    {
+     "w": "sinais.",
+     "ini": 4.28,
+     "fim": 4.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.16,
+   "fim": 7.84,
+   "texto": "Zacarias pediu uma tabuinha e escreveu.",
+   "palavras": [
+    {
+     "w": "Zacarias",
+     "ini": 5.16,
+     "fim": 5.76,
+     "p": 0.63
+    },
+    {
+     "w": "pediu",
+     "ini": 5.76,
+     "fim": 6.26,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 6.26,
+     "fim": 6.42,
+     "p": 0.98
+    },
+    {
+     "w": "tabuinha",
+     "ini": 6.42,
+     "fim": 6.98,
+     "p": 0.85
+    },
+    {
+     "w": "e",
+     "ini": 6.98,
+     "fim": 7.24,
+     "p": 0.97
+    },
+    {
+     "w": "escreveu.",
+     "ini": 7.24,
+     "fim": 7.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.16,
+   "fim": 9.7,
+   "texto": "O nome dele é João.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 8.16,
+     "fim": 8.32,
+     "p": 0.8
+    },
+    {
+     "w": "nome",
+     "ini": 8.32,
+     "fim": 8.6,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 8.6,
+     "fim": 9.0,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 9.0,
+     "fim": 9.36,
+     "p": 0.99
+    },
+    {
+     "w": "João.",
+     "ini": 9.36,
+     "fim": 9.7,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 10.32,
+   "fim": 12.98,
+   "texto": "Na mesma hora, a sua boca se abriu.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 10.32,
+     "fim": 10.54,
+     "p": 0.99
+    },
+    {
+     "w": "mesma",
+     "ini": 10.54,
+     "fim": 10.96,
+     "p": 1.0
+    },
+    {
+     "w": "hora,",
+     "ini": 10.96,
+     "fim": 11.42,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 11.72,
+     "fim": 11.78,
+     "p": 0.93
+    },
+    {
+     "w": "sua",
+     "ini": 11.78,
+     "fim": 11.96,
+     "p": 1.0
+    },
+    {
+     "w": "boca",
+     "ini": 11.96,
+     "fim": 12.36,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 12.36,
+     "fim": 12.58,
+     "p": 1.0
+    },
+    {
+     "w": "abriu.",
+     "ini": 12.58,
+     "fim": 12.98,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

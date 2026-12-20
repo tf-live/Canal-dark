@@ -1,0 +1,2755 @@
+{
+ "texto": "E, de novo, José não diz nada. Levanta no meio da noite, pega a família e vai. O Egito tinha grandes comunidades judaicas, onde uma família estrangeira podia recomeçar. Mateus vê ali o eco de uma profecia de ozeias. Do Egito, chamei o meu filho. E a Igreja do Egito guarda até hoje a tradição de vários lugares por onde a família teria passado. O filho de Deus começou a vida como refugiado. Quando percebeu que os magos não voltariam, Herodes ficou furioso e deu uma ordem cruel. Matar todos os meninos de dois anos para baixo, em Belém e arredores. Belém era uma vila pequena de algumas centenas de habitantes. Por isso, estudiosos estimam que foram poucas crianças, provavelmente menos de vinte. Pequeno demais para os historiadores de Roma, mas não para as mães de Belém. Mateus lembra a profecia de geremias. Raquel chora pelos seus filhos e não quer ser consolada. Pouco tempo depois, Herodes morreu. A maioria dos historiadores coloca a morte dele no ano quatro antes de Cristo. Ou seja, Jesus nasceu alguns anos antes disso, entre sete e quatro antes de Cristo. Então, o anjo voltou a falar com José em sonho. Os que queriam matar o menino já tinham morrido. E a família voltou para Nazaré. Ali Jesus cresceu e ficou conhecido como Jesus de Nazaré. Espera aí, Jesus nasceu antes de Cristo? Pois é. No ano 525, um monge chamado Dionísio, o Exígo, calculou o ano do nascimento de Jesus para montar o calendário que usamos até hoje e errou por alguns anos. O dia 25 de dezembro também não está na Bíblia. Ele aparece num calendário de Roma do século 4. Uns dizem que a data substituiu uma festa pagando sol. Outros, como o historiador Andrew McGowan, mostram que cristãos antigos calcularam a data a partir da páscoa. Mas nada disso muda o principal. O Natal nunca foi sobre a data exata. É sobre o que aconteceu. Um deus que podia ter vindo num palácio, escolheu uma casa cheia, numa vila pequena, nos braços de uma família pobre, que foi anunciado primeiro a pastores, adorado por estrangeiros e que virou refugiado antes de aprender a andar. Reparem quem recebeu Jesus naquele primeiro Natal, uma moça de uma vila sem importância, um artesão que não disse uma palavra, pastores com cheiro de ovelha, estrangeiros que estudavam estrelas e dois idosos que esperaram a vida inteira. Os poderosos ficaram de fora.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.72,
+   "texto": "E, de novo, José não diz nada.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.62
+    },
+    {
+     "w": "de",
+     "ini": 0.4,
+     "fim": 0.46,
+     "p": 0.99
+    },
+    {
+     "w": "novo,",
+     "ini": 0.46,
+     "fim": 0.84,
+     "p": 1.0
+    },
+    {
+     "w": "José",
+     "ini": 1.3,
+     "fim": 1.66,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 1.66,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 1.94,
+     "fim": 2.16,
+     "p": 1.0
+    },
+    {
+     "w": "nada.",
+     "ini": 2.16,
+     "fim": 2.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.28,
+   "fim": 6.42,
+   "texto": "Levanta no meio da noite, pega a família e vai.",
+   "palavras": [
+    {
+     "w": "Levanta",
+     "ini": 3.28,
+     "fim": 3.78,
+     "p": 0.83
+    },
+    {
+     "w": "no",
+     "ini": 3.78,
+     "fim": 3.9,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 3.9,
+     "fim": 4.14,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 4.14,
+     "fim": 4.3,
+     "p": 0.99
+    },
+    {
+     "w": "noite,",
+     "ini": 4.3,
+     "fim": 4.58,
+     "p": 1.0
+    },
+    {
+     "w": "pega",
+     "ini": 5.02,
+     "fim": 5.18,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 5.18,
+     "fim": 5.38,
+     "p": 0.97
+    },
+    {
+     "w": "família",
+     "ini": 5.38,
+     "fim": 5.66,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 5.66,
+     "fim": 6.18,
+     "p": 0.89
+    },
+    {
+     "w": "vai.",
+     "ini": 6.18,
+     "fim": 6.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.94,
+   "fim": 12.26,
+   "texto": "O Egito tinha grandes comunidades judaicas, onde uma família estrangeira podia recomeçar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 6.94,
+     "fim": 7.06,
+     "p": 0.97
+    },
+    {
+     "w": "Egito",
+     "ini": 7.06,
+     "fim": 7.38,
+     "p": 0.98
+    },
+    {
+     "w": "tinha",
+     "ini": 7.38,
+     "fim": 7.7,
+     "p": 0.99
+    },
+    {
+     "w": "grandes",
+     "ini": 7.7,
+     "fim": 8.26,
+     "p": 1.0
+    },
+    {
+     "w": "comunidades",
+     "ini": 8.26,
+     "fim": 8.92,
+     "p": 1.0
+    },
+    {
+     "w": "judaicas,",
+     "ini": 8.92,
+     "fim": 9.52,
+     "p": 0.98
+    },
+    {
+     "w": "onde",
+     "ini": 9.8,
+     "fim": 10.06,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 10.06,
+     "fim": 10.24,
+     "p": 1.0
+    },
+    {
+     "w": "família",
+     "ini": 10.24,
+     "fim": 10.54,
+     "p": 0.99
+    },
+    {
+     "w": "estrangeira",
+     "ini": 10.54,
+     "fim": 11.18,
+     "p": 0.99
+    },
+    {
+     "w": "podia",
+     "ini": 11.18,
+     "fim": 11.64,
+     "p": 0.98
+    },
+    {
+     "w": "recomeçar.",
+     "ini": 11.64,
+     "fim": 12.26,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 12.64,
+   "fim": 15.64,
+   "texto": "Mateus vê ali o eco de uma profecia de ozeias.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 12.64,
+     "fim": 13.12,
+     "p": 0.78
+    },
+    {
+     "w": "vê",
+     "ini": 13.12,
+     "fim": 13.34,
+     "p": 0.81
+    },
+    {
+     "w": "ali",
+     "ini": 13.34,
+     "fim": 13.6,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 13.6,
+     "fim": 13.82,
+     "p": 0.95
+    },
+    {
+     "w": "eco",
+     "ini": 13.82,
+     "fim": 14.08,
+     "p": 0.58
+    },
+    {
+     "w": "de",
+     "ini": 14.08,
+     "fim": 14.24,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 14.24,
+     "fim": 14.38,
+     "p": 1.0
+    },
+    {
+     "w": "profecia",
+     "ini": 14.38,
+     "fim": 14.92,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 14.92,
+     "fim": 15.1,
+     "p": 1.0
+    },
+    {
+     "w": "ozeias.",
+     "ini": 15.1,
+     "fim": 15.64,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 16.02,
+   "fim": 18.0,
+   "texto": "Do Egito, chamei o meu filho.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 16.02,
+     "fim": 16.26,
+     "p": 0.74
+    },
+    {
+     "w": "Egito,",
+     "ini": 16.26,
+     "fim": 16.78,
+     "p": 1.0
+    },
+    {
+     "w": "chamei",
+     "ini": 17.04,
+     "fim": 17.44,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 17.44,
+     "fim": 17.54,
+     "p": 0.98
+    },
+    {
+     "w": "meu",
+     "ini": 17.54,
+     "fim": 17.64,
+     "p": 0.99
+    },
+    {
+     "w": "filho.",
+     "ini": 17.64,
+     "fim": 18.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.58,
+   "fim": 24.66,
+   "texto": "E a Igreja do Egito guarda até hoje a tradição de vários lugares por onde a família teria passado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 18.58,
+     "fim": 18.68,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 18.68,
+     "fim": 18.76,
+     "p": 0.99
+    },
+    {
+     "w": "Igreja",
+     "ini": 18.76,
+     "fim": 19.14,
+     "p": 0.89
+    },
+    {
+     "w": "do",
+     "ini": 19.14,
+     "fim": 19.3,
+     "p": 0.99
+    },
+    {
+     "w": "Egito",
+     "ini": 19.3,
+     "fim": 19.68,
+     "p": 1.0
+    },
+    {
+     "w": "guarda",
+     "ini": 19.68,
+     "fim": 20.26,
+     "p": 0.93
+    },
+    {
+     "w": "até",
+     "ini": 20.26,
+     "fim": 20.66,
+     "p": 0.64
+    },
+    {
+     "w": "hoje",
+     "ini": 20.66,
+     "fim": 21.04,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 21.04,
+     "fim": 21.42,
+     "p": 0.93
+    },
+    {
+     "w": "tradição",
+     "ini": 21.42,
+     "fim": 21.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 21.86,
+     "fim": 22.04,
+     "p": 1.0
+    },
+    {
+     "w": "vários",
+     "ini": 22.04,
+     "fim": 22.46,
+     "p": 0.99
+    },
+    {
+     "w": "lugares",
+     "ini": 22.46,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 22.92,
+     "fim": 23.26,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 23.26,
+     "fim": 23.42,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 23.42,
+     "fim": 23.54,
+     "p": 1.0
+    },
+    {
+     "w": "família",
+     "ini": 23.54,
+     "fim": 23.92,
+     "p": 1.0
+    },
+    {
+     "w": "teria",
+     "ini": 23.92,
+     "fim": 24.18,
+     "p": 1.0
+    },
+    {
+     "w": "passado.",
+     "ini": 24.18,
+     "fim": 24.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 25.16,
+   "fim": 28.58,
+   "texto": "O filho de Deus começou a vida como refugiado.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 25.16,
+     "fim": 25.34,
+     "p": 0.99
+    },
+    {
+     "w": "filho",
+     "ini": 25.34,
+     "fim": 25.58,
+     "p": 0.76
+    },
+    {
+     "w": "de",
+     "ini": 25.58,
+     "fim": 25.8,
+     "p": 1.0
+    },
+    {
+     "w": "Deus",
+     "ini": 25.8,
+     "fim": 26.06,
+     "p": 0.99
+    },
+    {
+     "w": "começou",
+     "ini": 26.06,
+     "fim": 26.64,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 26.64,
+     "fim": 27.08,
+     "p": 0.97
+    },
+    {
+     "w": "vida",
+     "ini": 27.08,
+     "fim": 27.4,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 27.4,
+     "fim": 27.76,
+     "p": 1.0
+    },
+    {
+     "w": "refugiado.",
+     "ini": 27.76,
+     "fim": 28.58,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 29.1,
+   "fim": 35.16,
+   "texto": "Quando percebeu que os magos não voltariam, Herodes ficou furioso e deu uma ordem cruel.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 28.98,
+     "fim": 29.32,
+     "p": 0.91
+    },
+    {
+     "w": "percebeu",
+     "ini": 29.32,
+     "fim": 29.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 29.94,
+     "fim": 30.04,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 30.04,
+     "fim": 30.22,
+     "p": 0.98
+    },
+    {
+     "w": "magos",
+     "ini": 30.22,
+     "fim": 30.58,
+     "p": 0.91
+    },
+    {
+     "w": "não",
+     "ini": 30.58,
+     "fim": 30.86,
+     "p": 1.0
+    },
+    {
+     "w": "voltariam,",
+     "ini": 30.86,
+     "fim": 31.48,
+     "p": 0.9
+    },
+    {
+     "w": "Herodes",
+     "ini": 31.76,
+     "fim": 32.16,
+     "p": 0.93
+    },
+    {
+     "w": "ficou",
+     "ini": 32.16,
+     "fim": 32.64,
+     "p": 1.0
+    },
+    {
+     "w": "furioso",
+     "ini": 32.64,
+     "fim": 33.34,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 33.34,
+     "fim": 33.94,
+     "p": 0.68
+    },
+    {
+     "w": "deu",
+     "ini": 33.94,
+     "fim": 34.14,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 34.14,
+     "fim": 34.36,
+     "p": 0.99
+    },
+    {
+     "w": "ordem",
+     "ini": 34.36,
+     "fim": 34.66,
+     "p": 0.98
+    },
+    {
+     "w": "cruel.",
+     "ini": 34.66,
+     "fim": 35.16,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 35.66,
+   "fim": 40.46,
+   "texto": "Matar todos os meninos de dois anos para baixo, em Belém e arredores.",
+   "palavras": [
+    {
+     "w": "Matar",
+     "ini": 35.66,
+     "fim": 36.16,
+     "p": 0.95
+    },
+    {
+     "w": "todos",
+     "ini": 36.16,
+     "fim": 36.6,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 36.6,
+     "fim": 36.9,
+     "p": 0.99
+    },
+    {
+     "w": "meninos",
+     "ini": 36.9,
+     "fim": 37.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 37.32,
+     "fim": 37.48,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 37.48,
+     "fim": 37.82,
+     "p": 0.87
+    },
+    {
+     "w": "anos",
+     "ini": 37.82,
+     "fim": 38.16,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 38.16,
+     "fim": 38.42,
+     "p": 0.99
+    },
+    {
+     "w": "baixo,",
+     "ini": 38.42,
+     "fim": 38.84,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 39.04,
+     "fim": 39.22,
+     "p": 1.0
+    },
+    {
+     "w": "Belém",
+     "ini": 39.22,
+     "fim": 39.62,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 39.62,
+     "fim": 39.96,
+     "p": 0.96
+    },
+    {
+     "w": "arredores.",
+     "ini": 39.96,
+     "fim": 40.46,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 41.04,
+   "fim": 44.46,
+   "texto": "Belém era uma vila pequena de algumas centenas de habitantes.",
+   "palavras": [
+    {
+     "w": "Belém",
+     "ini": 41.04,
+     "fim": 41.44,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 41.44,
+     "fim": 41.64,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 41.64,
+     "fim": 41.82,
+     "p": 1.0
+    },
+    {
+     "w": "vila",
+     "ini": 41.82,
+     "fim": 42.08,
+     "p": 0.99
+    },
+    {
+     "w": "pequena",
+     "ini": 42.08,
+     "fim": 42.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 42.66,
+     "fim": 42.92,
+     "p": 0.53
+    },
+    {
+     "w": "algumas",
+     "ini": 42.92,
+     "fim": 43.16,
+     "p": 0.98
+    },
+    {
+     "w": "centenas",
+     "ini": 43.16,
+     "fim": 43.8,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 43.8,
+     "fim": 43.96,
+     "p": 1.0
+    },
+    {
+     "w": "habitantes.",
+     "ini": 43.96,
+     "fim": 44.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.86,
+   "fim": 49.98,
+   "texto": "Por isso, estudiosos estimam que foram poucas crianças, provavelmente menos de vinte.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 44.86,
+     "fim": 45.04,
+     "p": 1.0
+    },
+    {
+     "w": "isso,",
+     "ini": 45.04,
+     "fim": 45.26,
+     "p": 1.0
+    },
+    {
+     "w": "estudiosos",
+     "ini": 45.44,
+     "fim": 45.96,
+     "p": 0.96
+    },
+    {
+     "w": "estimam",
+     "ini": 45.96,
+     "fim": 46.48,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 46.48,
+     "fim": 46.62,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 46.62,
+     "fim": 46.88,
+     "p": 1.0
+    },
+    {
+     "w": "poucas",
+     "ini": 46.88,
+     "fim": 47.44,
+     "p": 1.0
+    },
+    {
+     "w": "crianças,",
+     "ini": 47.44,
+     "fim": 47.98,
+     "p": 0.99
+    },
+    {
+     "w": "provavelmente",
+     "ini": 48.32,
+     "fim": 49.0,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 49.0,
+     "fim": 49.38,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 49.38,
+     "fim": 49.62,
+     "p": 1.0
+    },
+    {
+     "w": "vinte.",
+     "ini": 49.62,
+     "fim": 49.98,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 50.42,
+   "fim": 55.1,
+   "texto": "Pequeno demais para os historiadores de Roma, mas não para as mães de Belém.",
+   "palavras": [
+    {
+     "w": "Pequeno",
+     "ini": 50.42,
+     "fim": 50.86,
+     "p": 0.79
+    },
+    {
+     "w": "demais",
+     "ini": 50.86,
+     "fim": 51.28,
+     "p": 0.95
+    },
+    {
+     "w": "para",
+     "ini": 51.28,
+     "fim": 51.6,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 51.6,
+     "fim": 51.72,
+     "p": 0.98
+    },
+    {
+     "w": "historiadores",
+     "ini": 51.72,
+     "fim": 52.24,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 52.24,
+     "fim": 52.54,
+     "p": 0.99
+    },
+    {
+     "w": "Roma,",
+     "ini": 52.54,
+     "fim": 52.84,
+     "p": 0.99
+    },
+    {
+     "w": "mas",
+     "ini": 53.22,
+     "fim": 53.52,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 53.52,
+     "fim": 53.86,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 53.86,
+     "fim": 54.16,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 54.16,
+     "fim": 54.32,
+     "p": 0.99
+    },
+    {
+     "w": "mães",
+     "ini": 54.32,
+     "fim": 54.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 54.66,
+     "fim": 54.76,
+     "p": 1.0
+    },
+    {
+     "w": "Belém.",
+     "ini": 54.76,
+     "fim": 55.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 55.5,
+   "fim": 57.9,
+   "texto": "Mateus lembra a profecia de geremias.",
+   "palavras": [
+    {
+     "w": "Mateus",
+     "ini": 55.5,
+     "fim": 56.02,
+     "p": 0.86
+    },
+    {
+     "w": "lembra",
+     "ini": 56.02,
+     "fim": 56.5,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 56.5,
+     "fim": 56.64,
+     "p": 0.98
+    },
+    {
+     "w": "profecia",
+     "ini": 56.64,
+     "fim": 57.14,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 57.14,
+     "fim": 57.34,
+     "p": 1.0
+    },
+    {
+     "w": "geremias.",
+     "ini": 57.34,
+     "fim": 57.9,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 57.9,
+   "fim": 62.14,
+   "texto": "Raquel chora pelos seus filhos e não quer ser consolada.",
+   "palavras": [
+    {
+     "w": "Raquel",
+     "ini": 57.9,
+     "fim": 58.86,
+     "p": 0.9
+    },
+    {
+     "w": "chora",
+     "ini": 58.86,
+     "fim": 59.4,
+     "p": 0.97
+    },
+    {
+     "w": "pelos",
+     "ini": 59.4,
+     "fim": 59.64,
+     "p": 0.97
+    },
+    {
+     "w": "seus",
+     "ini": 59.64,
+     "fim": 59.86,
+     "p": 1.0
+    },
+    {
+     "w": "filhos",
+     "ini": 59.86,
+     "fim": 60.3,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 60.3,
+     "fim": 60.74,
+     "p": 0.81
+    },
+    {
+     "w": "não",
+     "ini": 60.74,
+     "fim": 60.92,
+     "p": 1.0
+    },
+    {
+     "w": "quer",
+     "ini": 60.92,
+     "fim": 61.26,
+     "p": 1.0
+    },
+    {
+     "w": "ser",
+     "ini": 61.26,
+     "fim": 61.48,
+     "p": 1.0
+    },
+    {
+     "w": "consolada.",
+     "ini": 61.48,
+     "fim": 62.14,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 62.6,
+   "fim": 64.86,
+   "texto": "Pouco tempo depois, Herodes morreu.",
+   "palavras": [
+    {
+     "w": "Pouco",
+     "ini": 62.6,
+     "fim": 62.96,
+     "p": 0.97
+    },
+    {
+     "w": "tempo",
+     "ini": 62.96,
+     "fim": 63.18,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 63.18,
+     "fim": 63.62,
+     "p": 1.0
+    },
+    {
+     "w": "Herodes",
+     "ini": 64.02,
+     "fim": 64.34,
+     "p": 0.89
+    },
+    {
+     "w": "morreu.",
+     "ini": 64.34,
+     "fim": 64.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 65.22,
+   "fim": 69.9,
+   "texto": "A maioria dos historiadores coloca a morte dele no ano quatro antes de Cristo.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 65.22,
+     "fim": 65.34,
+     "p": 0.99
+    },
+    {
+     "w": "maioria",
+     "ini": 65.34,
+     "fim": 65.6,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 65.6,
+     "fim": 65.9,
+     "p": 1.0
+    },
+    {
+     "w": "historiadores",
+     "ini": 65.9,
+     "fim": 66.5,
+     "p": 0.99
+    },
+    {
+     "w": "coloca",
+     "ini": 66.5,
+     "fim": 66.96,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 66.96,
+     "fim": 67.26,
+     "p": 0.99
+    },
+    {
+     "w": "morte",
+     "ini": 67.26,
+     "fim": 67.52,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 67.52,
+     "fim": 67.86,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 67.86,
+     "fim": 68.08,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 68.08,
+     "fim": 68.24,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 68.24,
+     "fim": 68.74,
+     "p": 0.23
+    },
+    {
+     "w": "antes",
+     "ini": 68.74,
+     "fim": 69.28,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 69.28,
+     "fim": 69.52,
+     "p": 1.0
+    },
+    {
+     "w": "Cristo.",
+     "ini": 69.52,
+     "fim": 69.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 70.26,
+   "fim": 76.24,
+   "texto": "Ou seja, Jesus nasceu alguns anos antes disso, entre sete e quatro antes de Cristo.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 70.26,
+     "fim": 70.38,
+     "p": 0.97
+    },
+    {
+     "w": "seja,",
+     "ini": 70.38,
+     "fim": 70.72,
+     "p": 1.0
+    },
+    {
+     "w": "Jesus",
+     "ini": 71.1,
+     "fim": 71.4,
+     "p": 1.0
+    },
+    {
+     "w": "nasceu",
+     "ini": 71.4,
+     "fim": 71.88,
+     "p": 0.99
+    },
+    {
+     "w": "alguns",
+     "ini": 71.88,
+     "fim": 72.36,
+     "p": 0.85
+    },
+    {
+     "w": "anos",
+     "ini": 72.36,
+     "fim": 72.74,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 72.74,
+     "fim": 73.18,
+     "p": 1.0
+    },
+    {
+     "w": "disso,",
+     "ini": 73.18,
+     "fim": 73.64,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 73.9,
+     "fim": 74.16,
+     "p": 1.0
+    },
+    {
+     "w": "sete",
+     "ini": 74.16,
+     "fim": 74.82,
+     "p": 0.6
+    },
+    {
+     "w": "e",
+     "ini": 74.82,
+     "fim": 74.96,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 74.96,
+     "fim": 75.38,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 75.38,
+     "fim": 75.7,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 75.7,
+     "fim": 75.92,
+     "p": 1.0
+    },
+    {
+     "w": "Cristo.",
+     "ini": 75.92,
+     "fim": 76.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 76.64,
+   "fim": 79.6,
+   "texto": "Então, o anjo voltou a falar com José em sonho.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 76.64,
+     "fim": 76.96,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 77.08,
+     "fim": 77.24,
+     "p": 0.99
+    },
+    {
+     "w": "anjo",
+     "ini": 77.24,
+     "fim": 77.46,
+     "p": 0.88
+    },
+    {
+     "w": "voltou",
+     "ini": 77.46,
+     "fim": 78.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 78.02,
+     "fim": 78.16,
+     "p": 1.0
+    },
+    {
+     "w": "falar",
+     "ini": 78.16,
+     "fim": 78.38,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 78.38,
+     "fim": 78.62,
+     "p": 1.0
+    },
+    {
+     "w": "José",
+     "ini": 78.62,
+     "fim": 78.96,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 78.96,
+     "fim": 79.14,
+     "p": 0.95
+    },
+    {
+     "w": "sonho.",
+     "ini": 79.14,
+     "fim": 79.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 79.96,
+   "fim": 82.84,
+   "texto": "Os que queriam matar o menino já tinham morrido.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 79.96,
+     "fim": 80.12,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 80.12,
+     "fim": 80.24,
+     "p": 1.0
+    },
+    {
+     "w": "queriam",
+     "ini": 80.24,
+     "fim": 80.64,
+     "p": 0.99
+    },
+    {
+     "w": "matar",
+     "ini": 80.64,
+     "fim": 80.88,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 80.88,
+     "fim": 81.08,
+     "p": 0.98
+    },
+    {
+     "w": "menino",
+     "ini": 81.08,
+     "fim": 81.44,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 81.44,
+     "fim": 81.9,
+     "p": 0.84
+    },
+    {
+     "w": "tinham",
+     "ini": 81.9,
+     "fim": 82.3,
+     "p": 1.0
+    },
+    {
+     "w": "morrido.",
+     "ini": 82.3,
+     "fim": 82.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 83.16,
+   "fim": 85.1,
+   "texto": "E a família voltou para Nazaré.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 83.16,
+     "fim": 83.3,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 83.3,
+     "fim": 83.4,
+     "p": 0.99
+    },
+    {
+     "w": "família",
+     "ini": 83.4,
+     "fim": 83.72,
+     "p": 1.0
+    },
+    {
+     "w": "voltou",
+     "ini": 83.72,
+     "fim": 84.42,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 84.42,
+     "fim": 84.62,
+     "p": 1.0
+    },
+    {
+     "w": "Nazaré.",
+     "ini": 84.62,
+     "fim": 85.1,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 85.1,
+   "fim": 89.74,
+   "texto": "Ali Jesus cresceu e ficou conhecido como Jesus de Nazaré.",
+   "palavras": [
+    {
+     "w": "Ali",
+     "ini": 85.1,
+     "fim": 85.82,
+     "p": 0.27
+    },
+    {
+     "w": "Jesus",
+     "ini": 85.82,
+     "fim": 86.2,
+     "p": 0.63
+    },
+    {
+     "w": "cresceu",
+     "ini": 86.2,
+     "fim": 86.84,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 86.84,
+     "fim": 87.24,
+     "p": 0.72
+    },
+    {
+     "w": "ficou",
+     "ini": 87.24,
+     "fim": 87.48,
+     "p": 1.0
+    },
+    {
+     "w": "conhecido",
+     "ini": 87.48,
+     "fim": 88.12,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 88.12,
+     "fim": 88.54,
+     "p": 0.99
+    },
+    {
+     "w": "Jesus",
+     "ini": 88.54,
+     "fim": 89.02,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 89.02,
+     "fim": 89.32,
+     "p": 0.99
+    },
+    {
+     "w": "Nazaré.",
+     "ini": 89.32,
+     "fim": 89.74,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 90.26,
+   "fim": 94.14,
+   "texto": "Espera aí, Jesus nasceu antes de Cristo? Pois é.",
+   "palavras": [
+    {
+     "w": "Espera",
+     "ini": 90.26,
+     "fim": 90.66,
+     "p": 0.93
+    },
+    {
+     "w": "aí,",
+     "ini": 90.66,
+     "fim": 90.82,
+     "p": 0.95
+    },
+    {
+     "w": "Jesus",
+     "ini": 91.22,
+     "fim": 91.58,
+     "p": 1.0
+    },
+    {
+     "w": "nasceu",
+     "ini": 91.58,
+     "fim": 92.1,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 92.1,
+     "fim": 92.64,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 92.64,
+     "fim": 92.88,
+     "p": 1.0
+    },
+    {
+     "w": "Cristo?",
+     "ini": 92.88,
+     "fim": 93.3,
+     "p": 1.0
+    },
+    {
+     "w": "Pois",
+     "ini": 93.72,
+     "fim": 93.98,
+     "p": 1.0
+    },
+    {
+     "w": "é.",
+     "ini": 93.98,
+     "fim": 94.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.56,
+   "fim": 98.92,
+   "texto": "No ano 525, um monge chamado Dionísio, o Exígo,",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 94.56,
+     "fim": 94.68,
+     "p": 0.95
+    },
+    {
+     "w": "ano",
+     "ini": 94.68,
+     "fim": 94.84,
+     "p": 0.99
+    },
+    {
+     "w": "525,",
+     "ini": 94.84,
+     "fim": 95.98,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 96.38,
+     "fim": 96.58,
+     "p": 0.99
+    },
+    {
+     "w": "monge",
+     "ini": 96.58,
+     "fim": 96.9,
+     "p": 0.96
+    },
+    {
+     "w": "chamado",
+     "ini": 96.9,
+     "fim": 97.24,
+     "p": 1.0
+    },
+    {
+     "w": "Dionísio,",
+     "ini": 97.24,
+     "fim": 98.2,
+     "p": 0.77
+    },
+    {
+     "w": "o",
+     "ini": 98.38,
+     "fim": 98.44,
+     "p": 0.95
+    },
+    {
+     "w": "Exígo,",
+     "ini": 98.44,
+     "fim": 98.92,
+     "p": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 99.2,
+   "fim": 104.16,
+   "texto": "calculou o ano do nascimento de Jesus para montar o calendário que usamos até hoje",
+   "palavras": [
+    {
+     "w": "calculou",
+     "ini": 99.2,
+     "fim": 99.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 99.76,
+     "fim": 99.94,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 99.94,
+     "fim": 100.1,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 100.1,
+     "fim": 100.26,
+     "p": 1.0
+    },
+    {
+     "w": "nascimento",
+     "ini": 100.26,
+     "fim": 100.74,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 100.74,
+     "fim": 100.96,
+     "p": 0.99
+    },
+    {
+     "w": "Jesus",
+     "ini": 100.96,
+     "fim": 101.26,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 101.26,
+     "fim": 101.72,
+     "p": 0.96
+    },
+    {
+     "w": "montar",
+     "ini": 101.72,
+     "fim": 102.18,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 102.18,
+     "fim": 102.28,
+     "p": 0.98
+    },
+    {
+     "w": "calendário",
+     "ini": 102.28,
+     "fim": 102.8,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 102.8,
+     "fim": 102.98,
+     "p": 1.0
+    },
+    {
+     "w": "usamos",
+     "ini": 102.98,
+     "fim": 103.36,
+     "p": 0.97
+    },
+    {
+     "w": "até",
+     "ini": 103.36,
+     "fim": 103.76,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 103.76,
+     "fim": 104.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 104.16,
+   "fim": 106.08,
+   "texto": "e errou por alguns anos.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 104.16,
+     "fim": 104.72,
+     "p": 0.62
+    },
+    {
+     "w": "errou",
+     "ini": 104.72,
+     "fim": 105.14,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 105.14,
+     "fim": 105.38,
+     "p": 0.99
+    },
+    {
+     "w": "alguns",
+     "ini": 105.38,
+     "fim": 105.72,
+     "p": 1.0
+    },
+    {
+     "w": "anos.",
+     "ini": 105.72,
+     "fim": 106.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 106.58,
+   "fim": 109.9,
+   "texto": "O dia 25 de dezembro também não está na Bíblia.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 106.58,
+     "fim": 106.76,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 106.76,
+     "fim": 106.92,
+     "p": 1.0
+    },
+    {
+     "w": "25",
+     "ini": 106.92,
+     "fim": 107.58,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 107.58,
+     "fim": 107.86,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 107.86,
+     "fim": 108.38,
+     "p": 0.93
+    },
+    {
+     "w": "também",
+     "ini": 108.38,
+     "fim": 108.88,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 108.88,
+     "fim": 109.12,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 109.12,
+     "fim": 109.38,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 109.38,
+     "fim": 109.54,
+     "p": 1.0
+    },
+    {
+     "w": "Bíblia.",
+     "ini": 109.54,
+     "fim": 109.9,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 110.14,
+   "fim": 112.9,
+   "texto": "Ele aparece num calendário de Roma do século 4.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 110.14,
+     "fim": 110.32,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 110.32,
+     "fim": 110.66,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 110.66,
+     "fim": 110.92,
+     "p": 0.72
+    },
+    {
+     "w": "calendário",
+     "ini": 110.92,
+     "fim": 111.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 111.42,
+     "fim": 111.6,
+     "p": 0.99
+    },
+    {
+     "w": "Roma",
+     "ini": 111.6,
+     "fim": 111.9,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 111.9,
+     "fim": 112.1,
+     "p": 0.98
+    },
+    {
+     "w": "século",
+     "ini": 112.1,
+     "fim": 112.44,
+     "p": 0.98
+    },
+    {
+     "w": "4.",
+     "ini": 112.44,
+     "fim": 112.9,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 112.9,
+   "fim": 116.74,
+   "texto": "Uns dizem que a data substituiu uma festa pagando sol.",
+   "palavras": [
+    {
+     "w": "Uns",
+     "ini": 112.9,
+     "fim": 113.56,
+     "p": 0.34
+    },
+    {
+     "w": "dizem",
+     "ini": 113.56,
+     "fim": 114.0,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 114.0,
+     "fim": 114.14,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 114.14,
+     "fim": 114.26,
+     "p": 0.99
+    },
+    {
+     "w": "data",
+     "ini": 114.26,
+     "fim": 114.48,
+     "p": 0.98
+    },
+    {
+     "w": "substituiu",
+     "ini": 114.48,
+     "fim": 115.24,
+     "p": 0.91
+    },
+    {
+     "w": "uma",
+     "ini": 115.24,
+     "fim": 115.44,
+     "p": 0.99
+    },
+    {
+     "w": "festa",
+     "ini": 115.44,
+     "fim": 115.74,
+     "p": 1.0
+    },
+    {
+     "w": "pagando",
+     "ini": 115.74,
+     "fim": 116.38,
+     "p": 0.99
+    },
+    {
+     "w": "sol.",
+     "ini": 116.38,
+     "fim": 116.74,
+     "p": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 117.12,
+   "fim": 119.66,
+   "texto": "Outros, como o historiador Andrew McGowan,",
+   "palavras": [
+    {
+     "w": "Outros,",
+     "ini": 117.12,
+     "fim": 117.52,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 117.74,
+     "fim": 117.92,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 117.92,
+     "fim": 118.02,
+     "p": 0.81
+    },
+    {
+     "w": "historiador",
+     "ini": 118.02,
+     "fim": 118.48,
+     "p": 1.0
+    },
+    {
+     "w": "Andrew",
+     "ini": 118.48,
+     "fim": 118.98,
+     "p": 0.96
+    },
+    {
+     "w": "McGowan,",
+     "ini": 118.98,
+     "fim": 119.66,
+     "p": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 120.02,
+   "fim": 124.16,
+   "texto": "mostram que cristãos antigos calcularam a data a partir da páscoa.",
+   "palavras": [
+    {
+     "w": "mostram",
+     "ini": 120.02,
+     "fim": 120.38,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 120.38,
+     "fim": 120.56,
+     "p": 1.0
+    },
+    {
+     "w": "cristãos",
+     "ini": 120.56,
+     "fim": 121.02,
+     "p": 0.99
+    },
+    {
+     "w": "antigos",
+     "ini": 121.02,
+     "fim": 121.56,
+     "p": 0.98
+    },
+    {
+     "w": "calcularam",
+     "ini": 121.56,
+     "fim": 122.34,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 122.34,
+     "fim": 122.44,
+     "p": 0.99
+    },
+    {
+     "w": "data",
+     "ini": 122.44,
+     "fim": 122.76,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 122.76,
+     "fim": 123.02,
+     "p": 0.98
+    },
+    {
+     "w": "partir",
+     "ini": 123.02,
+     "fim": 123.38,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 123.38,
+     "fim": 123.6,
+     "p": 1.0
+    },
+    {
+     "w": "páscoa.",
+     "ini": 123.6,
+     "fim": 124.16,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 124.34,
+   "fim": 126.48,
+   "texto": "Mas nada disso muda o principal.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 124.34,
+     "fim": 124.68,
+     "p": 0.99
+    },
+    {
+     "w": "nada",
+     "ini": 124.68,
+     "fim": 125.06,
+     "p": 0.93
+    },
+    {
+     "w": "disso",
+     "ini": 125.06,
+     "fim": 125.5,
+     "p": 1.0
+    },
+    {
+     "w": "muda",
+     "ini": 125.5,
+     "fim": 125.98,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 125.98,
+     "fim": 126.08,
+     "p": 0.92
+    },
+    {
+     "w": "principal.",
+     "ini": 126.08,
+     "fim": 126.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 127.04,
+   "fim": 129.78,
+   "texto": "O Natal nunca foi sobre a data exata.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 127.04,
+     "fim": 127.14,
+     "p": 0.99
+    },
+    {
+     "w": "Natal",
+     "ini": 127.14,
+     "fim": 127.56,
+     "p": 0.77
+    },
+    {
+     "w": "nunca",
+     "ini": 127.56,
+     "fim": 128.02,
+     "p": 0.96
+    },
+    {
+     "w": "foi",
+     "ini": 128.02,
+     "fim": 128.56,
+     "p": 1.0
+    },
+    {
+     "w": "sobre",
+     "ini": 128.56,
+     "fim": 128.84,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 128.84,
+     "fim": 128.98,
+     "p": 0.99
+    },
+    {
+     "w": "data",
+     "ini": 128.98,
+     "fim": 129.26,
+     "p": 0.99
+    },
+    {
+     "w": "exata.",
+     "ini": 129.26,
+     "fim": 129.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 130.16,
+   "fim": 131.68,
+   "texto": "É sobre o que aconteceu.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 130.16,
+     "fim": 130.3,
+     "p": 0.99
+    },
+    {
+     "w": "sobre",
+     "ini": 130.3,
+     "fim": 130.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 130.62,
+     "fim": 130.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 130.76,
+     "fim": 131.02,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu.",
+     "ini": 131.02,
+     "fim": 131.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 132.22,
+   "fim": 134.62,
+   "texto": "Um deus que podia ter vindo num palácio,",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 132.22,
+     "fim": 132.4,
+     "p": 0.98
+    },
+    {
+     "w": "deus",
+     "ini": 132.4,
+     "fim": 132.78,
+     "p": 0.86
+    },
+    {
+     "w": "que",
+     "ini": 132.78,
+     "fim": 132.94,
+     "p": 0.86
+    },
+    {
+     "w": "podia",
+     "ini": 132.94,
+     "fim": 133.22,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 133.22,
+     "fim": 133.44,
+     "p": 1.0
+    },
+    {
+     "w": "vindo",
+     "ini": 133.44,
+     "fim": 133.74,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 133.74,
+     "fim": 133.9,
+     "p": 0.87
+    },
+    {
+     "w": "palácio,",
+     "ini": 133.9,
+     "fim": 134.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 134.92,
+   "fim": 140.12,
+   "texto": "escolheu uma casa cheia, numa vila pequena, nos braços de uma família pobre,",
+   "palavras": [
+    {
+     "w": "escolheu",
+     "ini": 134.92,
+     "fim": 135.44,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 135.44,
+     "fim": 135.6,
+     "p": 1.0
+    },
+    {
+     "w": "casa",
+     "ini": 135.6,
+     "fim": 135.88,
+     "p": 1.0
+    },
+    {
+     "w": "cheia,",
+     "ini": 135.88,
+     "fim": 136.56,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 136.76,
+     "fim": 136.94,
+     "p": 0.96
+    },
+    {
+     "w": "vila",
+     "ini": 136.94,
+     "fim": 137.24,
+     "p": 0.99
+    },
+    {
+     "w": "pequena,",
+     "ini": 137.24,
+     "fim": 137.88,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 138.16,
+     "fim": 138.36,
+     "p": 0.99
+    },
+    {
+     "w": "braços",
+     "ini": 138.36,
+     "fim": 138.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 138.86,
+     "fim": 139.08,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 139.08,
+     "fim": 139.2,
+     "p": 1.0
+    },
+    {
+     "w": "família",
+     "ini": 139.2,
+     "fim": 139.64,
+     "p": 1.0
+    },
+    {
+     "w": "pobre,",
+     "ini": 139.64,
+     "fim": 140.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 140.12,
+   "fim": 142.62,
+   "texto": "que foi anunciado primeiro a pastores,",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 140.12,
+     "fim": 140.66,
+     "p": 0.79
+    },
+    {
+     "w": "foi",
+     "ini": 140.66,
+     "fim": 140.84,
+     "p": 1.0
+    },
+    {
+     "w": "anunciado",
+     "ini": 140.84,
+     "fim": 141.44,
+     "p": 0.97
+    },
+    {
+     "w": "primeiro",
+     "ini": 141.44,
+     "fim": 141.86,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 141.86,
+     "fim": 142.06,
+     "p": 0.92
+    },
+    {
+     "w": "pastores,",
+     "ini": 142.06,
+     "fim": 142.62,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 143.04,
+   "fim": 147.88,
+   "texto": "adorado por estrangeiros e que virou refugiado antes de aprender a andar.",
+   "palavras": [
+    {
+     "w": "adorado",
+     "ini": 143.04,
+     "fim": 143.56,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 143.56,
+     "fim": 143.76,
+     "p": 1.0
+    },
+    {
+     "w": "estrangeiros",
+     "ini": 143.76,
+     "fim": 144.5,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 144.5,
+     "fim": 144.98,
+     "p": 0.5
+    },
+    {
+     "w": "que",
+     "ini": 144.98,
+     "fim": 145.1,
+     "p": 1.0
+    },
+    {
+     "w": "virou",
+     "ini": 145.1,
+     "fim": 145.4,
+     "p": 0.99
+    },
+    {
+     "w": "refugiado",
+     "ini": 145.4,
+     "fim": 146.22,
+     "p": 0.97
+    },
+    {
+     "w": "antes",
+     "ini": 146.22,
+     "fim": 146.82,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 146.82,
+     "fim": 147.02,
+     "p": 1.0
+    },
+    {
+     "w": "aprender",
+     "ini": 147.02,
+     "fim": 147.42,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 147.42,
+     "fim": 147.62,
+     "p": 1.0
+    },
+    {
+     "w": "andar.",
+     "ini": 147.62,
+     "fim": 147.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 148.42,
+   "fim": 151.54,
+   "texto": "Reparem quem recebeu Jesus naquele primeiro Natal,",
+   "palavras": [
+    {
+     "w": "Reparem",
+     "ini": 148.42,
+     "fim": 148.86,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 148.86,
+     "fim": 149.2,
+     "p": 0.99
+    },
+    {
+     "w": "recebeu",
+     "ini": 149.2,
+     "fim": 149.76,
+     "p": 1.0
+    },
+    {
+     "w": "Jesus",
+     "ini": 149.76,
+     "fim": 150.08,
+     "p": 0.99
+    },
+    {
+     "w": "naquele",
+     "ini": 150.08,
+     "fim": 150.52,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 150.52,
+     "fim": 151.04,
+     "p": 0.9
+    },
+    {
+     "w": "Natal,",
+     "ini": 151.04,
+     "fim": 151.54,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 151.9,
+   "fim": 154.22,
+   "texto": "uma moça de uma vila sem importância,",
+   "palavras": [
+    {
+     "w": "uma",
+     "ini": 151.9,
+     "fim": 152.08,
+     "p": 1.0
+    },
+    {
+     "w": "moça",
+     "ini": 152.08,
+     "fim": 152.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 152.54,
+     "fim": 152.68,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 152.68,
+     "fim": 152.82,
+     "p": 1.0
+    },
+    {
+     "w": "vila",
+     "ini": 152.82,
+     "fim": 153.14,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 153.14,
+     "fim": 153.48,
+     "p": 1.0
+    },
+    {
+     "w": "importância,",
+     "ini": 153.48,
+     "fim": 154.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 154.54,
+   "fim": 156.84,
+   "texto": "um artesão que não disse uma palavra,",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 154.54,
+     "fim": 154.66,
+     "p": 0.97
+    },
+    {
+     "w": "artesão",
+     "ini": 154.66,
+     "fim": 155.22,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 155.22,
+     "fim": 155.38,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 155.38,
+     "fim": 155.52,
+     "p": 0.99
+    },
+    {
+     "w": "disse",
+     "ini": 155.52,
+     "fim": 155.82,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 155.82,
+     "fim": 156.3,
+     "p": 0.96
+    },
+    {
+     "w": "palavra,",
+     "ini": 156.3,
+     "fim": 156.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 157.22,
+   "fim": 159.14,
+   "texto": "pastores com cheiro de ovelha,",
+   "palavras": [
+    {
+     "w": "pastores",
+     "ini": 157.22,
+     "fim": 157.8,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 157.8,
+     "fim": 158.04,
+     "p": 0.99
+    },
+    {
+     "w": "cheiro",
+     "ini": 158.04,
+     "fim": 158.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 158.5,
+     "fim": 158.64,
+     "p": 1.0
+    },
+    {
+     "w": "ovelha,",
+     "ini": 158.64,
+     "fim": 159.14,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 159.44,
+   "fim": 161.82,
+   "texto": "estrangeiros que estudavam estrelas",
+   "palavras": [
+    {
+     "w": "estrangeiros",
+     "ini": 159.44,
+     "fim": 160.24,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 160.24,
+     "fim": 160.44,
+     "p": 1.0
+    },
+    {
+     "w": "estudavam",
+     "ini": 160.44,
+     "fim": 160.96,
+     "p": 0.96
+    },
+    {
+     "w": "estrelas",
+     "ini": 160.96,
+     "fim": 161.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 161.82,
+   "fim": 165.2,
+   "texto": "e dois idosos que esperaram a vida inteira.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 161.82,
+     "fim": 162.22,
+     "p": 0.91
+    },
+    {
+     "w": "dois",
+     "ini": 162.22,
+     "fim": 162.52,
+     "p": 0.97
+    },
+    {
+     "w": "idosos",
+     "ini": 162.52,
+     "fim": 163.02,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 163.02,
+     "fim": 163.46,
+     "p": 0.99
+    },
+    {
+     "w": "esperaram",
+     "ini": 163.46,
+     "fim": 164.04,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 164.04,
+     "fim": 164.18,
+     "p": 0.99
+    },
+    {
+     "w": "vida",
+     "ini": 164.18,
+     "fim": 164.58,
+     "p": 1.0
+    },
+    {
+     "w": "inteira.",
+     "ini": 164.58,
+     "fim": 165.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 165.6,
+   "fim": 167.92,
+   "texto": "Os poderosos ficaram de fora.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 165.6,
+     "fim": 165.76,
+     "p": 0.99
+    },
+    {
+     "w": "poderosos",
+     "ini": 165.76,
+     "fim": 166.42,
+     "p": 1.0
+    },
+    {
+     "w": "ficaram",
+     "ini": 166.42,
+     "fim": 167.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 167.5,
+     "fim": 167.62,
+     "p": 1.0
+    },
+    {
+     "w": "fora.",
+     "ini": 167.62,
+     "fim": 167.92,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

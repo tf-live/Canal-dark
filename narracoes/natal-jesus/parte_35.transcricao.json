@@ -1,0 +1,339 @@
+{
+ "texto": "E o sinal era perfeito para eles, um reino, um palácio. Pastor Menjou ia poder visitar, mas um bebê numa mangedora, numa casa simples como a deles, ali eles iam se sentir em casa. E de repente, junto com o anjo, apareceu uma multidão do exército do céu, louvando a Deus.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.98,
+   "texto": "E o sinal era perfeito para eles, um reino, um palácio.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.49
+    },
+    {
+     "w": "o",
+     "ini": 0.14,
+     "fim": 0.22,
+     "p": 0.99
+    },
+    {
+     "w": "sinal",
+     "ini": 0.22,
+     "fim": 0.56,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 0.56,
+     "fim": 0.76,
+     "p": 1.0
+    },
+    {
+     "w": "perfeito",
+     "ini": 0.76,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 1.54,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "eles,",
+     "ini": 1.8,
+     "fim": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 2.6,
+     "fim": 2.78,
+     "p": 0.99
+    },
+    {
+     "w": "reino,",
+     "ini": 2.78,
+     "fim": 3.16,
+     "p": 0.87
+    },
+    {
+     "w": "um",
+     "ini": 3.28,
+     "fim": 3.28,
+     "p": 0.99
+    },
+    {
+     "w": "palácio.",
+     "ini": 3.28,
+     "fim": 3.98,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.32,
+   "fim": 10.7,
+   "texto": "Pastor Menjou ia poder visitar, mas um bebê numa mangedora, numa casa simples como a deles,",
+   "palavras": [
+    {
+     "w": "Pastor",
+     "ini": 4.32,
+     "fim": 4.64,
+     "p": 0.8
+    },
+    {
+     "w": "Menjou",
+     "ini": 4.64,
+     "fim": 5.14,
+     "p": 0.34
+    },
+    {
+     "w": "ia",
+     "ini": 5.14,
+     "fim": 5.32,
+     "p": 0.9
+    },
+    {
+     "w": "poder",
+     "ini": 5.32,
+     "fim": 5.6,
+     "p": 0.99
+    },
+    {
+     "w": "visitar,",
+     "ini": 5.6,
+     "fim": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "mas",
+     "ini": 6.68,
+     "fim": 6.98,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 6.98,
+     "fim": 7.28,
+     "p": 0.98
+    },
+    {
+     "w": "bebê",
+     "ini": 7.28,
+     "fim": 7.74,
+     "p": 0.93
+    },
+    {
+     "w": "numa",
+     "ini": 7.74,
+     "fim": 7.86,
+     "p": 0.91
+    },
+    {
+     "w": "mangedora,",
+     "ini": 7.86,
+     "fim": 8.72,
+     "p": 0.93
+    },
+    {
+     "w": "numa",
+     "ini": 8.94,
+     "fim": 9.14,
+     "p": 0.91
+    },
+    {
+     "w": "casa",
+     "ini": 9.14,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "simples",
+     "ini": 9.42,
+     "fim": 10.02,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 10.02,
+     "fim": 10.3,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 10.3,
+     "fim": 10.44,
+     "p": 0.95
+    },
+    {
+     "w": "deles,",
+     "ini": 10.44,
+     "fim": 10.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.4,
+   "fim": 13.54,
+   "texto": "ali eles iam se sentir em casa.",
+   "palavras": [
+    {
+     "w": "ali",
+     "ini": 11.4,
+     "fim": 11.78,
+     "p": 0.99
+    },
+    {
+     "w": "eles",
+     "ini": 11.78,
+     "fim": 12.28,
+     "p": 0.77
+    },
+    {
+     "w": "iam",
+     "ini": 12.28,
+     "fim": 12.56,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 12.56,
+     "fim": 12.7,
+     "p": 0.99
+    },
+    {
+     "w": "sentir",
+     "ini": 12.7,
+     "fim": 13.02,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 13.02,
+     "fim": 13.18,
+     "p": 1.0
+    },
+    {
+     "w": "casa.",
+     "ini": 13.18,
+     "fim": 13.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.16,
+   "fim": 20.68,
+   "texto": "E de repente, junto com o anjo, apareceu uma multidão do exército do céu, louvando a Deus.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 14.16,
+     "fim": 14.22,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 14.22,
+     "fim": 14.32,
+     "p": 0.72
+    },
+    {
+     "w": "repente,",
+     "ini": 14.32,
+     "fim": 14.76,
+     "p": 1.0
+    },
+    {
+     "w": "junto",
+     "ini": 15.08,
+     "fim": 15.42,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 15.42,
+     "fim": 15.68,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 15.68,
+     "fim": 15.86,
+     "p": 0.84
+    },
+    {
+     "w": "anjo,",
+     "ini": 15.86,
+     "fim": 16.16,
+     "p": 0.92
+    },
+    {
+     "w": "apareceu",
+     "ini": 16.4,
+     "fim": 16.96,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 16.96,
+     "fim": 17.18,
+     "p": 1.0
+    },
+    {
+     "w": "multidão",
+     "ini": 17.18,
+     "fim": 18.14,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 18.14,
+     "fim": 18.3,
+     "p": 1.0
+    },
+    {
+     "w": "exército",
+     "ini": 18.3,
+     "fim": 18.92,
+     "p": 0.82
+    },
+    {
+     "w": "do",
+     "ini": 18.92,
+     "fim": 19.12,
+     "p": 0.99
+    },
+    {
+     "w": "céu,",
+     "ini": 19.12,
+     "fim": 19.44,
+     "p": 0.99
+    },
+    {
+     "w": "louvando",
+     "ini": 19.76,
+     "fim": 20.34,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 20.34,
+     "fim": 20.46,
+     "p": 0.98
+    },
+    {
+     "w": "Deus.",
+     "ini": 20.46,
+     "fim": 20.68,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

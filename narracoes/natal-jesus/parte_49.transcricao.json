@@ -1,0 +1,66 @@
+{
+ "texto": "Em Belém da Judéia, porque assim escreveu o profeta.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.44,
+   "texto": "Em Belém da Judéia, porque assim escreveu o profeta.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.66
+    },
+    {
+     "w": "Belém",
+     "ini": 0.16,
+     "fim": 0.6,
+     "p": 0.96
+    },
+    {
+     "w": "da",
+     "ini": 0.6,
+     "fim": 0.7,
+     "p": 0.98
+    },
+    {
+     "w": "Judéia,",
+     "ini": 0.7,
+     "fim": 1.36,
+     "p": 0.81
+    },
+    {
+     "w": "porque",
+     "ini": 1.6,
+     "fim": 1.82,
+     "p": 0.91
+    },
+    {
+     "w": "assim",
+     "ini": 1.82,
+     "fim": 2.22,
+     "p": 0.98
+    },
+    {
+     "w": "escreveu",
+     "ini": 2.22,
+     "fim": 2.88,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 2.88,
+     "fim": 2.94,
+     "p": 0.94
+    },
+    {
+     "w": "profeta.",
+     "ini": 2.94,
+     "fim": 3.44,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

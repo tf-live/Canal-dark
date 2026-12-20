@@ -1,0 +1,102 @@
+{
+ "texto": "e Maria respondeu com um cântico que a igreja canta até hoje, conhecido como Magnificat.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.06,
+   "texto": "e Maria respondeu com um cântico que a igreja canta até hoje, conhecido como Magnificat.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.61
+    },
+    {
+     "w": "Maria",
+     "ini": 0.18,
+     "fim": 0.44,
+     "p": 0.94
+    },
+    {
+     "w": "respondeu",
+     "ini": 0.44,
+     "fim": 1.18,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 1.18,
+     "fim": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 1.38,
+     "fim": 1.52,
+     "p": 0.98
+    },
+    {
+     "w": "cântico",
+     "ini": 1.52,
+     "fim": 2.08,
+     "p": 0.78
+    },
+    {
+     "w": "que",
+     "ini": 2.08,
+     "fim": 2.24,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 2.24,
+     "fim": 2.32,
+     "p": 1.0
+    },
+    {
+     "w": "igreja",
+     "ini": 2.32,
+     "fim": 2.68,
+     "p": 0.88
+    },
+    {
+     "w": "canta",
+     "ini": 2.68,
+     "fim": 3.04,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 3.04,
+     "fim": 3.34,
+     "p": 1.0
+    },
+    {
+     "w": "hoje,",
+     "ini": 3.34,
+     "fim": 3.74,
+     "p": 1.0
+    },
+    {
+     "w": "conhecido",
+     "ini": 4.12,
+     "fim": 4.64,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 4.64,
+     "fim": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "Magnificat.",
+     "ini": 4.92,
+     "fim": 6.06,
+     "p": 0.88
+    }
+   ]
+  }
+ ]
+}

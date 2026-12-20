@@ -1,0 +1,332 @@
+{
+ "texto": "Não tenha medo, Zacarias. A sua oração foi ouvida. Isabel, sua mulher, vai lhe dar um filho e você vai chamá-lo de João. Ele vai ser motivo de alegria para muita gente. Vai ter o espírito e o poder do profeta Elias e vai preparar o povo para o Senhor.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.58,
+   "texto": "Não tenha medo, Zacarias. A sua oração foi ouvida. Isabel, sua mulher, vai lhe dar um",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.81
+    },
+    {
+     "w": "tenha",
+     "ini": 0.16,
+     "fim": 0.46,
+     "p": 1.0
+    },
+    {
+     "w": "medo,",
+     "ini": 0.46,
+     "fim": 0.82,
+     "p": 0.83
+    },
+    {
+     "w": "Zacarias.",
+     "ini": 0.92,
+     "fim": 1.36,
+     "p": 0.63
+    },
+    {
+     "w": "A",
+     "ini": 2.04,
+     "fim": 2.14,
+     "p": 0.98
+    },
+    {
+     "w": "sua",
+     "ini": 2.14,
+     "fim": 2.4,
+     "p": 0.87
+    },
+    {
+     "w": "oração",
+     "ini": 2.4,
+     "fim": 2.92,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 2.92,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "ouvida.",
+     "ini": 3.2,
+     "fim": 3.7,
+     "p": 0.92
+    },
+    {
+     "w": "Isabel,",
+     "ini": 4.32,
+     "fim": 4.78,
+     "p": 0.86
+    },
+    {
+     "w": "sua",
+     "ini": 5.02,
+     "fim": 5.28,
+     "p": 0.98
+    },
+    {
+     "w": "mulher,",
+     "ini": 5.28,
+     "fim": 5.6,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 6.1,
+     "fim": 6.2,
+     "p": 1.0
+    },
+    {
+     "w": "lhe",
+     "ini": 6.2,
+     "fim": 6.32,
+     "p": 0.97
+    },
+    {
+     "w": "dar",
+     "ini": 6.32,
+     "fim": 6.48,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.48,
+     "fim": 6.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 13.16,
+   "texto": "filho e você vai chamá-lo de João. Ele vai ser motivo de alegria para muita gente. Vai",
+   "palavras": [
+    {
+     "w": "filho",
+     "ini": 6.58,
+     "fim": 6.96,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 6.96,
+     "fim": 7.5,
+     "p": 0.39
+    },
+    {
+     "w": "você",
+     "ini": 7.5,
+     "fim": 7.78,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 7.78,
+     "fim": 8.0,
+     "p": 0.98
+    },
+    {
+     "w": "chamá",
+     "ini": 8.0,
+     "fim": 8.44,
+     "p": 0.99
+    },
+    {
+     "w": "-lo",
+     "ini": 8.44,
+     "fim": 8.5,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 8.5,
+     "fim": 8.64,
+     "p": 1.0
+    },
+    {
+     "w": "João.",
+     "ini": 8.64,
+     "fim": 8.92,
+     "p": 0.82
+    },
+    {
+     "w": "Ele",
+     "ini": 9.7,
+     "fim": 9.86,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 9.86,
+     "fim": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 10.0,
+     "fim": 10.2,
+     "p": 1.0
+    },
+    {
+     "w": "motivo",
+     "ini": 10.2,
+     "fim": 10.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 10.62,
+     "fim": 10.82,
+     "p": 1.0
+    },
+    {
+     "w": "alegria",
+     "ini": 10.82,
+     "fim": 11.34,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 11.34,
+     "fim": 11.54,
+     "p": 0.99
+    },
+    {
+     "w": "muita",
+     "ini": 11.54,
+     "fim": 11.94,
+     "p": 1.0
+    },
+    {
+     "w": "gente.",
+     "ini": 11.94,
+     "fim": 12.42,
+     "p": 1.0
+    },
+    {
+     "w": "Vai",
+     "ini": 12.98,
+     "fim": 13.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.16,
+   "fim": 18.2,
+   "texto": "ter o espírito e o poder do profeta Elias e vai preparar o povo para o Senhor.",
+   "palavras": [
+    {
+     "w": "ter",
+     "ini": 13.16,
+     "fim": 13.34,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 13.34,
+     "fim": 13.46,
+     "p": 1.0
+    },
+    {
+     "w": "espírito",
+     "ini": 13.46,
+     "fim": 14.1,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 14.1,
+     "fim": 14.36,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 14.36,
+     "fim": 14.44,
+     "p": 0.99
+    },
+    {
+     "w": "poder",
+     "ini": 14.44,
+     "fim": 14.78,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 14.78,
+     "fim": 15.0,
+     "p": 0.99
+    },
+    {
+     "w": "profeta",
+     "ini": 15.0,
+     "fim": 15.48,
+     "p": 0.94
+    },
+    {
+     "w": "Elias",
+     "ini": 15.48,
+     "fim": 16.06,
+     "p": 0.89
+    },
+    {
+     "w": "e",
+     "ini": 16.06,
+     "fim": 16.44,
+     "p": 0.74
+    },
+    {
+     "w": "vai",
+     "ini": 16.44,
+     "fim": 16.58,
+     "p": 1.0
+    },
+    {
+     "w": "preparar",
+     "ini": 16.58,
+     "fim": 17.2,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 17.2,
+     "fim": 17.28,
+     "p": 1.0
+    },
+    {
+     "w": "povo",
+     "ini": 17.28,
+     "fim": 17.64,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 17.64,
+     "fim": 17.88,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 17.88,
+     "fim": 18.0,
+     "p": 0.99
+    },
+    {
+     "w": "Senhor.",
+     "ini": 18.0,
+     "fim": 18.2,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

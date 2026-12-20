@@ -1,0 +1,145 @@
+{
+ "texto": "Onde está o rei dos judeus que acaba de nascer? Nós vimos a estrela dele no oriente e viemos adorá-lo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.78,
+   "texto": "Onde está o rei dos judeus que acaba de nascer?",
+   "palavras": [
+    {
+     "w": "Onde",
+     "ini": 0.0,
+     "fim": 0.3,
+     "p": 0.8
+    },
+    {
+     "w": "está",
+     "ini": 0.3,
+     "fim": 0.54,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 0.54,
+     "fim": 0.7,
+     "p": 0.99
+    },
+    {
+     "w": "rei",
+     "ini": 0.7,
+     "fim": 1.0,
+     "p": 0.81
+    },
+    {
+     "w": "dos",
+     "ini": 1.0,
+     "fim": 1.1,
+     "p": 0.99
+    },
+    {
+     "w": "judeus",
+     "ini": 1.1,
+     "fim": 1.66,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 1.66,
+     "fim": 1.8,
+     "p": 0.68
+    },
+    {
+     "w": "acaba",
+     "ini": 1.8,
+     "fim": 2.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.12,
+     "fim": 2.32,
+     "p": 1.0
+    },
+    {
+     "w": "nascer?",
+     "ini": 2.32,
+     "fim": 2.78,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 3.42,
+   "fim": 7.02,
+   "texto": "Nós vimos a estrela dele no oriente e viemos adorá-lo.",
+   "palavras": [
+    {
+     "w": "Nós",
+     "ini": 3.42,
+     "fim": 3.56,
+     "p": 0.98
+    },
+    {
+     "w": "vimos",
+     "ini": 3.56,
+     "fim": 3.84,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 3.84,
+     "fim": 4.06,
+     "p": 0.99
+    },
+    {
+     "w": "estrela",
+     "ini": 4.06,
+     "fim": 4.5,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 4.5,
+     "fim": 4.86,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 4.86,
+     "fim": 5.06,
+     "p": 0.98
+    },
+    {
+     "w": "oriente",
+     "ini": 5.06,
+     "fim": 5.56,
+     "p": 0.9
+    },
+    {
+     "w": "e",
+     "ini": 5.56,
+     "fim": 5.96,
+     "p": 0.7
+    },
+    {
+     "w": "viemos",
+     "ini": 5.96,
+     "fim": 6.42,
+     "p": 0.95
+    },
+    {
+     "w": "adorá",
+     "ini": 6.42,
+     "fim": 6.92,
+     "p": 0.94
+    },
+    {
+     "w": "-lo.",
+     "ini": 6.92,
+     "fim": 7.02,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "texto": "Não, ele vai se chamar João.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.14,
+   "texto": "Não, ele vai se chamar João.",
+   "palavras": [
+    {
+     "w": "Não,",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.79
+    },
+    {
+     "w": "ele",
+     "ini": 0.82,
+     "fim": 0.98,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 0.98,
+     "fim": 1.14,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 1.14,
+     "fim": 1.28,
+     "p": 0.94
+    },
+    {
+     "w": "chamar",
+     "ini": 1.28,
+     "fim": 1.76,
+     "p": 0.99
+    },
+    {
+     "w": "João.",
+     "ini": 1.76,
+     "fim": 2.14,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}

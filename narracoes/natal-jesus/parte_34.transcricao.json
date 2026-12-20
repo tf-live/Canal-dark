@@ -1,0 +1,133 @@
+{
+ "texto": "E este será o sinal para vocês. Vão encontrar um bebê em volta em panos e deitado numa mangedoura.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.8,
+   "texto": "E este será o sinal para vocês.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.7
+    },
+    {
+     "w": "este",
+     "ini": 0.16,
+     "fim": 0.44,
+     "p": 0.99
+    },
+    {
+     "w": "será",
+     "ini": 0.44,
+     "fim": 0.74,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 0.74,
+     "fim": 0.88,
+     "p": 1.0
+    },
+    {
+     "w": "sinal",
+     "ini": 0.88,
+     "fim": 1.22,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 1.22,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "vocês.",
+     "ini": 1.42,
+     "fim": 1.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 2.54,
+   "fim": 6.6,
+   "texto": "Vão encontrar um bebê em volta em panos e deitado numa mangedoura.",
+   "palavras": [
+    {
+     "w": "Vão",
+     "ini": 2.54,
+     "fim": 2.8,
+     "p": 0.95
+    },
+    {
+     "w": "encontrar",
+     "ini": 2.8,
+     "fim": 3.22,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 3.22,
+     "fim": 3.42,
+     "p": 1.0
+    },
+    {
+     "w": "bebê",
+     "ini": 3.42,
+     "fim": 3.84,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 3.84,
+     "fim": 3.96,
+     "p": 0.94
+    },
+    {
+     "w": "volta",
+     "ini": 3.96,
+     "fim": 4.26,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 4.26,
+     "fim": 4.48,
+     "p": 0.96
+    },
+    {
+     "w": "panos",
+     "ini": 4.48,
+     "fim": 4.98,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 4.98,
+     "fim": 5.18,
+     "p": 0.96
+    },
+    {
+     "w": "deitado",
+     "ini": 5.18,
+     "fim": 5.7,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 5.7,
+     "fim": 5.86,
+     "p": 0.92
+    },
+    {
+     "w": "mangedoura.",
+     "ini": 5.86,
+     "fim": 6.6,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "texto": "Vi! E eu vi! Vamos pra Belém agora!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.06,
+   "texto": "Vi! E eu vi!",
+   "palavras": [
+    {
+     "w": "Vi!",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.89
+    },
+    {
+     "w": "E",
+     "ini": 0.66,
+     "fim": 0.74,
+     "p": 0.84
+    },
+    {
+     "w": "eu",
+     "ini": 0.74,
+     "fim": 0.86,
+     "p": 0.96
+    },
+    {
+     "w": "vi!",
+     "ini": 0.86,
+     "fim": 1.06,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 1.4,
+   "fim": 2.46,
+   "texto": "Vamos pra Belém agora!",
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 1.4,
+     "fim": 1.58,
+     "p": 0.82
+    },
+    {
+     "w": "pra",
+     "ini": 1.58,
+     "fim": 1.78,
+     "p": 0.63
+    },
+    {
+     "w": "Belém",
+     "ini": 1.78,
+     "fim": 2.1,
+     "p": 0.85
+    },
+    {
+     "w": "agora!",
+     "ini": 2.1,
+     "fim": 2.46,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

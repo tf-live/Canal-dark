@@ -1,0 +1,114 @@
+{
+ "texto": "Lucas diz que Maria ficou muito perturbada com essas palavras, pensando no que aquela saudação queria dizer.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.64,
+   "texto": "Lucas diz que Maria ficou muito perturbada com essas palavras, pensando no que aquela saudação queria dizer.",
+   "palavras": [
+    {
+     "w": "Lucas",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.9
+    },
+    {
+     "w": "diz",
+     "ini": 0.28,
+     "fim": 0.62,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 0.62,
+     "fim": 0.86,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 0.86,
+     "fim": 1.08,
+     "p": 0.95
+    },
+    {
+     "w": "ficou",
+     "ini": 1.08,
+     "fim": 1.4,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 1.4,
+     "fim": 2.0,
+     "p": 0.93
+    },
+    {
+     "w": "perturbada",
+     "ini": 2.0,
+     "fim": 2.9,
+     "p": 0.94
+    },
+    {
+     "w": "com",
+     "ini": 2.9,
+     "fim": 3.04,
+     "p": 1.0
+    },
+    {
+     "w": "essas",
+     "ini": 3.04,
+     "fim": 3.2,
+     "p": 0.99
+    },
+    {
+     "w": "palavras,",
+     "ini": 3.2,
+     "fim": 3.74,
+     "p": 1.0
+    },
+    {
+     "w": "pensando",
+     "ini": 4.1,
+     "fim": 4.62,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 4.62,
+     "fim": 4.84,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 4.84,
+     "fim": 4.98,
+     "p": 1.0
+    },
+    {
+     "w": "aquela",
+     "ini": 4.98,
+     "fim": 5.26,
+     "p": 0.98
+    },
+    {
+     "w": "saudação",
+     "ini": 5.26,
+     "fim": 5.96,
+     "p": 0.77
+    },
+    {
+     "w": "queria",
+     "ini": 5.96,
+     "fim": 6.26,
+     "p": 0.97
+    },
+    {
+     "w": "dizer.",
+     "ini": 6.26,
+     "fim": 6.64,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

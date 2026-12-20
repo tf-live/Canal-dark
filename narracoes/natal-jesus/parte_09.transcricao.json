@@ -1,0 +1,274 @@
+{
+ "texto": "Não tenha medo, Maria. Deus olhou para você com bondade. Você vai ficar grávida e terá um filho, e vai chamá-lo de Jesus. Ele será grande, será chamado Filho do Altíssimo. E o seu reino não terá fim.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.14,
+   "texto": "Não tenha medo, Maria.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.81
+    },
+    {
+     "w": "tenha",
+     "ini": 0.16,
+     "fim": 0.44,
+     "p": 1.0
+    },
+    {
+     "w": "medo,",
+     "ini": 0.44,
+     "fim": 0.82,
+     "p": 1.0
+    },
+    {
+     "w": "Maria.",
+     "ini": 0.9,
+     "fim": 1.14,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 1.8,
+   "fim": 3.9,
+   "texto": "Deus olhou para você com bondade.",
+   "palavras": [
+    {
+     "w": "Deus",
+     "ini": 1.8,
+     "fim": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "olhou",
+     "ini": 2.1,
+     "fim": 2.5,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 2.5,
+     "fim": 2.7,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 2.7,
+     "fim": 3.06,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 3.06,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "bondade.",
+     "ini": 3.2,
+     "fim": 3.9,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 4.42,
+   "fim": 8.44,
+   "texto": "Você vai ficar grávida e terá um filho, e vai chamá-lo de Jesus.",
+   "palavras": [
+    {
+     "w": "Você",
+     "ini": 4.42,
+     "fim": 4.62,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 4.62,
+     "fim": 4.78,
+     "p": 0.99
+    },
+    {
+     "w": "ficar",
+     "ini": 4.78,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "grávida",
+     "ini": 5.06,
+     "fim": 5.66,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 5.66,
+     "fim": 5.98,
+     "p": 0.98
+    },
+    {
+     "w": "terá",
+     "ini": 5.98,
+     "fim": 6.22,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.22,
+     "fim": 6.3,
+     "p": 0.99
+    },
+    {
+     "w": "filho,",
+     "ini": 6.3,
+     "fim": 6.66,
+     "p": 0.91
+    },
+    {
+     "w": "e",
+     "ini": 7.16,
+     "fim": 7.26,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 7.26,
+     "fim": 7.4,
+     "p": 0.98
+    },
+    {
+     "w": "chamá",
+     "ini": 7.4,
+     "fim": 7.86,
+     "p": 0.99
+    },
+    {
+     "w": "-lo",
+     "ini": 7.86,
+     "fim": 7.94,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.94,
+     "fim": 8.12,
+     "p": 0.99
+    },
+    {
+     "w": "Jesus.",
+     "ini": 8.12,
+     "fim": 8.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.28,
+   "fim": 12.74,
+   "texto": "Ele será grande, será chamado Filho do Altíssimo.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 9.28,
+     "fim": 9.44,
+     "p": 0.99
+    },
+    {
+     "w": "será",
+     "ini": 9.44,
+     "fim": 9.68,
+     "p": 0.99
+    },
+    {
+     "w": "grande,",
+     "ini": 9.68,
+     "fim": 10.18,
+     "p": 0.98
+    },
+    {
+     "w": "será",
+     "ini": 10.58,
+     "fim": 10.82,
+     "p": 0.97
+    },
+    {
+     "w": "chamado",
+     "ini": 10.82,
+     "fim": 11.34,
+     "p": 1.0
+    },
+    {
+     "w": "Filho",
+     "ini": 11.34,
+     "fim": 11.9,
+     "p": 0.68
+    },
+    {
+     "w": "do",
+     "ini": 11.9,
+     "fim": 12.0,
+     "p": 0.99
+    },
+    {
+     "w": "Altíssimo.",
+     "ini": 12.0,
+     "fim": 12.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.3,
+   "fim": 15.04,
+   "texto": "E o seu reino não terá fim.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 13.3,
+     "fim": 13.4,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 13.4,
+     "fim": 13.5,
+     "p": 0.96
+    },
+    {
+     "w": "seu",
+     "ini": 13.5,
+     "fim": 13.64,
+     "p": 0.71
+    },
+    {
+     "w": "reino",
+     "ini": 13.64,
+     "fim": 14.1,
+     "p": 0.85
+    },
+    {
+     "w": "não",
+     "ini": 14.1,
+     "fim": 14.44,
+     "p": 0.99
+    },
+    {
+     "w": "terá",
+     "ini": 14.44,
+     "fim": 14.84,
+     "p": 1.0
+    },
+    {
+     "w": "fim.",
+     "ini": 14.84,
+     "fim": 15.04,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

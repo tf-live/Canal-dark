@@ -1,0 +1,30 @@
+{
+ "texto": "e as ovelhas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.86,
+   "texto": "e as ovelhas.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.74
+    },
+    {
+     "w": "as",
+     "ini": 0.22,
+     "fim": 0.34,
+     "p": 0.99
+    },
+    {
+     "w": "ovelhas.",
+     "ini": 0.34,
+     "fim": 0.86,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

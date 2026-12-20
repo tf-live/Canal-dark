@@ -1,0 +1,96 @@
+{
+ "texto": "Glória a Deus nas alturas e paz na terra as pessoas que ele ama!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.96,
+   "texto": "Glória a Deus nas alturas e paz na terra as pessoas que ele ama!",
+   "palavras": [
+    {
+     "w": "Glória",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.85
+    },
+    {
+     "w": "a",
+     "ini": 0.44,
+     "fim": 0.58,
+     "p": 0.98
+    },
+    {
+     "w": "Deus",
+     "ini": 0.58,
+     "fim": 0.74,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 0.74,
+     "fim": 0.92,
+     "p": 0.97
+    },
+    {
+     "w": "alturas",
+     "ini": 0.92,
+     "fim": 1.64,
+     "p": 0.91
+    },
+    {
+     "w": "e",
+     "ini": 1.64,
+     "fim": 2.02,
+     "p": 0.81
+    },
+    {
+     "w": "paz",
+     "ini": 2.02,
+     "fim": 2.36,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 2.36,
+     "fim": 2.54,
+     "p": 0.8
+    },
+    {
+     "w": "terra",
+     "ini": 2.54,
+     "fim": 2.86,
+     "p": 0.8
+    },
+    {
+     "w": "as",
+     "ini": 2.86,
+     "fim": 3.0,
+     "p": 0.93
+    },
+    {
+     "w": "pessoas",
+     "ini": 3.0,
+     "fim": 3.32,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 3.32,
+     "fim": 3.52,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 3.52,
+     "fim": 3.62,
+     "p": 0.85
+    },
+    {
+     "w": "ama!",
+     "ini": 3.62,
+     "fim": 3.96,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

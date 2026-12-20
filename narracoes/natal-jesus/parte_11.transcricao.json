@@ -1,0 +1,290 @@
+{
+ "texto": "O Espírito Santo virá sobre você, e o poder do Altíssimo vai cobrê-la com a sua sombra. Por isso, o menino será chamado Santo, Filho de Deus. Até Isabel, sua parente, vai ter um filho na velhice, porque para Deus nada é impossível.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.9,
+   "texto": "O Espírito Santo virá sobre você, e o poder do Altíssimo vai cobrê-la com a sua sombra.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.58
+    },
+    {
+     "w": "Espírito",
+     "ini": 0.12,
+     "fim": 0.58,
+     "p": 0.99
+    },
+    {
+     "w": "Santo",
+     "ini": 0.58,
+     "fim": 0.98,
+     "p": 0.98
+    },
+    {
+     "w": "virá",
+     "ini": 0.98,
+     "fim": 1.48,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 1.48,
+     "fim": 1.74,
+     "p": 1.0
+    },
+    {
+     "w": "você,",
+     "ini": 1.74,
+     "fim": 2.18,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.6,
+     "fim": 2.84,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 2.84,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "poder",
+     "ini": 2.94,
+     "fim": 3.28,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 3.28,
+     "fim": 3.44,
+     "p": 0.97
+    },
+    {
+     "w": "Altíssimo",
+     "ini": 3.44,
+     "fim": 4.14,
+     "p": 0.93
+    },
+    {
+     "w": "vai",
+     "ini": 4.14,
+     "fim": 4.3,
+     "p": 1.0
+    },
+    {
+     "w": "cobrê",
+     "ini": 4.3,
+     "fim": 4.84,
+     "p": 0.8
+    },
+    {
+     "w": "-la",
+     "ini": 4.84,
+     "fim": 4.92,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 4.92,
+     "fim": 5.1,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 5.1,
+     "fim": 5.2,
+     "p": 0.92
+    },
+    {
+     "w": "sua",
+     "ini": 5.2,
+     "fim": 5.36,
+     "p": 0.81
+    },
+    {
+     "w": "sombra.",
+     "ini": 5.36,
+     "fim": 5.9,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 6.54,
+   "fim": 10.18,
+   "texto": "Por isso, o menino será chamado Santo, Filho de Deus.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 6.54,
+     "fim": 6.72,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 6.72,
+     "fim": 7.0,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 7.26,
+     "fim": 7.34,
+     "p": 0.98
+    },
+    {
+     "w": "menino",
+     "ini": 7.34,
+     "fim": 7.68,
+     "p": 0.86
+    },
+    {
+     "w": "será",
+     "ini": 7.68,
+     "fim": 7.92,
+     "p": 0.99
+    },
+    {
+     "w": "chamado",
+     "ini": 7.92,
+     "fim": 8.34,
+     "p": 1.0
+    },
+    {
+     "w": "Santo,",
+     "ini": 8.34,
+     "fim": 8.92,
+     "p": 0.94
+    },
+    {
+     "w": "Filho",
+     "ini": 9.54,
+     "fim": 9.8,
+     "p": 0.72
+    },
+    {
+     "w": "de",
+     "ini": 9.8,
+     "fim": 9.94,
+     "p": 1.0
+    },
+    {
+     "w": "Deus.",
+     "ini": 9.94,
+     "fim": 10.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.0,
+   "fim": 17.54,
+   "texto": "Até Isabel, sua parente, vai ter um filho na velhice, porque para Deus nada é impossível.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 11.0,
+     "fim": 11.24,
+     "p": 0.99
+    },
+    {
+     "w": "Isabel,",
+     "ini": 11.24,
+     "fim": 11.74,
+     "p": 0.86
+    },
+    {
+     "w": "sua",
+     "ini": 11.9,
+     "fim": 12.08,
+     "p": 0.57
+    },
+    {
+     "w": "parente,",
+     "ini": 12.08,
+     "fim": 12.7,
+     "p": 0.92
+    },
+    {
+     "w": "vai",
+     "ini": 13.0,
+     "fim": 13.08,
+     "p": 0.99
+    },
+    {
+     "w": "ter",
+     "ini": 13.08,
+     "fim": 13.24,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 13.24,
+     "fim": 13.38,
+     "p": 0.99
+    },
+    {
+     "w": "filho",
+     "ini": 13.38,
+     "fim": 13.7,
+     "p": 0.71
+    },
+    {
+     "w": "na",
+     "ini": 13.7,
+     "fim": 13.86,
+     "p": 0.99
+    },
+    {
+     "w": "velhice,",
+     "ini": 13.86,
+     "fim": 14.4,
+     "p": 0.95
+    },
+    {
+     "w": "porque",
+     "ini": 14.98,
+     "fim": 15.26,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 15.26,
+     "fim": 15.5,
+     "p": 0.93
+    },
+    {
+     "w": "Deus",
+     "ini": 15.5,
+     "fim": 15.82,
+     "p": 0.99
+    },
+    {
+     "w": "nada",
+     "ini": 15.82,
+     "fim": 16.66,
+     "p": 0.83
+    },
+    {
+     "w": "é",
+     "ini": 16.66,
+     "fim": 16.92,
+     "p": 0.95
+    },
+    {
+     "w": "impossível.",
+     "ini": 16.92,
+     "fim": 17.54,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

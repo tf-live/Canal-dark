@@ -1,0 +1,223 @@
+{
+ "texto": "Eu sou Gabriel. Eu fico na presença de Deus e fui enviado para lhe trazer esta boa notícia. E, como você não acreditou, vai ficar mudo até o dia em que tudo isso acontecer.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.16,
+   "texto": "Eu sou Gabriel. Eu fico na presença de Deus e fui enviado para lhe trazer esta boa notícia.",
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.88
+    },
+    {
+     "w": "sou",
+     "ini": 0.16,
+     "fim": 0.4,
+     "p": 0.99
+    },
+    {
+     "w": "Gabriel.",
+     "ini": 0.4,
+     "fim": 0.72,
+     "p": 0.57
+    },
+    {
+     "w": "Eu",
+     "ini": 1.52,
+     "fim": 1.58,
+     "p": 0.98
+    },
+    {
+     "w": "fico",
+     "ini": 1.58,
+     "fim": 1.84,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 1.84,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "presença",
+     "ini": 1.96,
+     "fim": 2.5,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 2.5,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "Deus",
+     "ini": 2.64,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.94,
+     "fim": 3.52,
+     "p": 0.76
+    },
+    {
+     "w": "fui",
+     "ini": 3.52,
+     "fim": 3.68,
+     "p": 1.0
+    },
+    {
+     "w": "enviado",
+     "ini": 3.68,
+     "fim": 4.26,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 4.26,
+     "fim": 4.48,
+     "p": 0.99
+    },
+    {
+     "w": "lhe",
+     "ini": 4.48,
+     "fim": 4.68,
+     "p": 0.96
+    },
+    {
+     "w": "trazer",
+     "ini": 4.68,
+     "fim": 4.96,
+     "p": 1.0
+    },
+    {
+     "w": "esta",
+     "ini": 4.96,
+     "fim": 5.26,
+     "p": 0.98
+    },
+    {
+     "w": "boa",
+     "ini": 5.26,
+     "fim": 5.6,
+     "p": 0.99
+    },
+    {
+     "w": "notícia.",
+     "ini": 5.6,
+     "fim": 6.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.68,
+   "fim": 12.08,
+   "texto": "E, como você não acreditou, vai ficar mudo até o dia em que tudo isso acontecer.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 6.68,
+     "fim": 6.92,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 7.16,
+     "fim": 7.28,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 7.28,
+     "fim": 7.6,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 7.6,
+     "fim": 7.86,
+     "p": 1.0
+    },
+    {
+     "w": "acreditou,",
+     "ini": 7.86,
+     "fim": 8.48,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 8.9,
+     "fim": 9.06,
+     "p": 1.0
+    },
+    {
+     "w": "ficar",
+     "ini": 9.06,
+     "fim": 9.34,
+     "p": 1.0
+    },
+    {
+     "w": "mudo",
+     "ini": 9.34,
+     "fim": 9.88,
+     "p": 0.96
+    },
+    {
+     "w": "até",
+     "ini": 9.88,
+     "fim": 10.22,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 10.22,
+     "fim": 10.42,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 10.42,
+     "fim": 10.7,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 10.7,
+     "fim": 10.86,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 10.86,
+     "fim": 10.98,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 10.98,
+     "fim": 11.32,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 11.32,
+     "fim": 11.64,
+     "p": 0.99
+    },
+    {
+     "w": "acontecer.",
+     "ini": 11.64,
+     "fim": 12.08,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

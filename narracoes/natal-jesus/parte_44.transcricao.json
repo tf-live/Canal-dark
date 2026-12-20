@@ -1,0 +1,206 @@
+{
+ "texto": "José e Maria ficaram admirados com o que se dizia do menino. Mas, antes de devolvê-lo, Simeão olhou para Maria e disse uma coisa que ela nunca ia esquecer.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.84,
+   "texto": "José e Maria ficaram admirados com o que se dizia do menino.",
+   "palavras": [
+    {
+     "w": "José",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 0.4,
+     "fim": 0.52,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 0.52,
+     "fim": 0.9,
+     "p": 0.98
+    },
+    {
+     "w": "ficaram",
+     "ini": 0.9,
+     "fim": 1.4,
+     "p": 0.97
+    },
+    {
+     "w": "admirados",
+     "ini": 1.4,
+     "fim": 2.32,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 2.32,
+     "fim": 2.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 2.56,
+     "fim": 2.66,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 2.66,
+     "fim": 2.72,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 2.72,
+     "fim": 2.88,
+     "p": 0.99
+    },
+    {
+     "w": "dizia",
+     "ini": 2.88,
+     "fim": 3.32,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 3.32,
+     "fim": 3.4,
+     "p": 0.99
+    },
+    {
+     "w": "menino.",
+     "ini": 3.4,
+     "fim": 3.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.3,
+   "fim": 6.1,
+   "texto": "Mas, antes de devolvê-lo,",
+   "palavras": [
+    {
+     "w": "Mas,",
+     "ini": 4.3,
+     "fim": 4.68,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 5.08,
+     "fim": 5.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 5.24,
+     "fim": 5.44,
+     "p": 1.0
+    },
+    {
+     "w": "devolvê",
+     "ini": 5.44,
+     "fim": 6.0,
+     "p": 0.93
+    },
+    {
+     "w": "-lo,",
+     "ini": 6.0,
+     "fim": 6.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.56,
+   "fim": 11.0,
+   "texto": "Simeão olhou para Maria e disse uma coisa que ela nunca ia esquecer.",
+   "palavras": [
+    {
+     "w": "Simeão",
+     "ini": 6.56,
+     "fim": 6.94,
+     "p": 0.8
+    },
+    {
+     "w": "olhou",
+     "ini": 6.94,
+     "fim": 7.32,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 7.32,
+     "fim": 7.52,
+     "p": 1.0
+    },
+    {
+     "w": "Maria",
+     "ini": 7.52,
+     "fim": 7.9,
+     "p": 0.81
+    },
+    {
+     "w": "e",
+     "ini": 7.9,
+     "fim": 8.36,
+     "p": 0.97
+    },
+    {
+     "w": "disse",
+     "ini": 8.36,
+     "fim": 8.58,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 8.58,
+     "fim": 8.8,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 8.8,
+     "fim": 9.16,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 9.16,
+     "fim": 9.4,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 9.4,
+     "fim": 9.54,
+     "p": 1.0
+    },
+    {
+     "w": "nunca",
+     "ini": 9.54,
+     "fim": 10.06,
+     "p": 1.0
+    },
+    {
+     "w": "ia",
+     "ini": 10.06,
+     "fim": 10.46,
+     "p": 0.98
+    },
+    {
+     "w": "esquecer.",
+     "ini": 10.46,
+     "fim": 11.0,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
