@@ -3,6 +3,7 @@ Saida em narracoes/<nome>/: parte_01.mp3, parte_01.json (tempos por caractere), 
 import glob
 import hashlib
 import json
+import time
 import os
 import sys
 
@@ -87,5 +88,23 @@ def main():
         json.dump(info, open(info_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def relatorio_creditos():
+    """anota quanto credito da ElevenLabs ja foi usado no mes (sem mostrar a chave)"""
+    try:
+        sub = eleven.req("GET", "/v1/user/subscription", timeout=30)
+        usado, limite = sub.get("character_count"), sub.get("character_limit")
+        reset = sub.get("next_character_count_reset_unix")
+        quando = time.strftime("%d/%m/%Y", time.gmtime(reset)) if reset else "?"
+        txt = f"plano: {sub.get('tier')}\nusado: {usado} de {limite} caracteres\nrenova em: {quando}\n"
+        if usado is not None and limite:
+            txt += f"sobram: {limite - usado} ({100 * (limite - usado) / limite:.0f}%)\n"
+    except Exception as e:
+        txt = f"nao deu pra ler os creditos: {e}\n"
+    os.makedirs("logs", exist_ok=True)
+    open("logs/creditos.txt", "w", encoding="utf-8").write(txt)
+    print(txt)
+
+
 if __name__ == "__main__":
     main()
+    relatorio_creditos()

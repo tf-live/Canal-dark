@@ -1,0 +1,27 @@
+{
+ "titulo": "Short: o cara fazendo cocô no presépio",
+ "estilo": "palito",
+ "cenas": [
+  {
+   "fala": "Repara nesse presépio. Pastor, ovelha, os Reis Magos chegando... e ali no cantinho, um sujeito agachado, de calça arriada, fazendo cocô.",
+   "fala_voz": "Repara nesse presépio. Pastor, ovelha, os Reis Magos chegando... e ali no cantinho, um sujeito agachado, de calça arriada, fazendo cocô.",
+   "secao": "inicio"
+  },
+  {
+   "fala": "Ele se chama Caganer, e na Catalunha ele é uma das figuras mais populares do presépio, desde o fim do século dezessete.",
+   "fala_voz": "Ele se chama Caganér, e na Catalunha ele é uma das figuras mais populares do presépio, desde o fim do século dezessete."
+  },
+  {
+   "fala": "Dizem que ele aduba a terra, que dá sorte, e que presépio sem Caganer dá azar.",
+   "fala_voz": "Dizem que ele aduba a terra, que dá sorte, e que presépio sem Caganér dá azar."
+  },
+  {
+   "fala": "Em 2005, a prefeitura de Barcelona montou o presépio oficial sem ele. Teve revolta, campanha Salvem o Caganer... e no ano seguinte, ele voltou.",
+   "fala_voz": "Em dois mil e cinco, a prefeitura de Barcelona montou o presépio oficial sem ele. Teve revolta, campanha Salvem o Caganér... e no ano seguinte, ele voltou."
+  },
+  {
+   "fala": "Hoje tem Caganer de jogador, de político e até de Papai Noel. Agora me diz: você colocaria um no seu presépio?",
+   "fala_voz": "Hoje tem Caganér de jogador, de político e até de Papai Noel. Agora me diz: você colocaria um no seu presépio?"
+  }
+ ]
+}
