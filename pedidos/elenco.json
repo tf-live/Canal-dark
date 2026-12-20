@@ -1,5 +1,5 @@
 {
- "rodada": 2,
+ "rodada": 3,
  "evitar": [
   "33B4UnXyTNbgLmdEDh5P",
   "6EW6z8IiJRtePnNUNPKW",
@@ -18,49 +18,42 @@
  "papeis": [
   {
    "papel": "maria",
-   "buscar": {
-    "gender": "female",
-    "age": "young"
-   },
-   "quantos": 3,
+   "ids": [
+    "GDzHdQOi6jjf8zaXhCYD",
+    "RGymW84CSmfVugnA5tvA",
+    "ohZOfA9iwlZ5nOsoY7LB"
+   ],
    "texto": "Aqui está a serva do Senhor. Que aconteça comigo conforme a sua palavra. A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador."
   },
   {
    "papel": "isabel",
-   "buscar": {
-    "gender": "female",
-    "age": "old"
-   },
-   "quantos": 2,
+   "ids": [
+    "tafm7ExcoJRarAhYvRDv",
+    "woJb39z6DzSDNXoKKEnJ"
+   ],
    "texto": "[excited] Bendita é você entre as mulheres! Quem sou eu, para que a mãe do meu Senhor venha me visitar? O bebê pulou de alegria dentro de mim!"
   },
   {
    "papel": "zacarias",
-   "buscar": {
-    "gender": "male",
-    "age": "old"
-   },
-   "quantos": 2,
+   "ids": [
+    "rnJZLKxtlBZt77uIED10",
+    "X3j2R63Qu4Gdv6dsU2hB"
+   ],
    "texto": "[nervous] Como vou ter certeza disso? Eu já sou velho... e a minha mulher também já tem bastante idade."
   },
   {
    "papel": "herodes",
-   "buscar": {
-    "gender": "male",
-    "age": "middle_aged",
-    "search": "grave"
-   },
-   "quantos": 2,
+   "ids": [
+    "hwnuNyWkl9DjdTFykrN6",
+    "7i7dgyCkKt4c16dLtwT3"
+   ],
    "texto": "Vão e procurem com cuidado esse menino. Quando o encontrarem, me avisem... para que eu também vá adorá-lo."
   },
   {
    "papel": "simeao",
-   "buscar": {
-    "gender": "male",
-    "age": "old",
-    "search": "calma"
-   },
-   "quantos": 1,
+   "ids": [
+    "zJ72ys7tsUtDi2rbhNPg"
+   ],
    "texto": "Agora, Senhor, já podes deixar o teu servo partir em paz, como prometeste. Porque os meus olhos viram a tua salvação."
   }
  ]
