@@ -2,3 +2,4 @@ plano: starter
 usado: 6562 de 40000 caracteres
 renova em: 20/01/2027
 sobram: 33438 (84%)
+situacao: past_due
