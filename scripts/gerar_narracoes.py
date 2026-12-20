@@ -40,14 +40,28 @@ def main():
     for caminho in sorted(glob.glob("roteiros/*.json")):
         nome = os.path.splitext(os.path.basename(caminho))[0]
         bruto = open(caminho, "rb").read()
-        h = hashlib.sha256(bruto + assinatura_cfg.encode()).hexdigest()[:16]
+        # a narracao so e refeita quando o TEXTO FALADO muda (ajuste visual nao gasta credito)
+        try:
+            so_voz = "\n\n".join(texto_voz(c) for c in json.loads(bruto)["cenas"])
+        except Exception:
+            so_voz = bruto.decode("utf-8", "replace")
+        h = hashlib.sha256(so_voz.encode() + assinatura_cfg.encode()).hexdigest()[:16]
+        h_antigo = hashlib.sha256(bruto + assinatura_cfg.encode()).hexdigest()[:16]
         pasta = f"narracoes/{nome}"
         info_p = f"{pasta}/info.json"
         if os.path.exists(info_p):
             try:
                 ant = json.load(open(info_p, encoding="utf-8"))
-                if ant.get("hash") == h and not ant.get("erro"):
-                    continue
+                if not ant.get("erro"):
+                    # video ja finalizado/editado: nunca refaz a voz
+                    if json.loads(bruto).get("narracao_travada"):
+                        continue
+                    if ant.get("hash") == h:
+                        continue
+                    if ant.get("hash") == h_antigo:  # info.json do jeito antigo: so atualiza a marca
+                        ant["hash"] = h
+                        json.dump(ant, open(info_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                        continue
             except Exception:
                 pass
         os.makedirs(pasta, exist_ok=True)

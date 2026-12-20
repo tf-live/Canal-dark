@@ -344,6 +344,10 @@
    "fotos": [
     {
      "f": "BODE_ANTIGO"
+    },
+    {
+     "f": "QUARTEL",
+     "p": "bombeiros"
     }
    ],
    "ano": null,
@@ -642,7 +646,7 @@
    "destaque": null,
    "extras": [],
    "card": {
-    "texto": "me sentindo bem 😌",
+    "texto": "me sentindo bem",
     "hora": "23:46",
     "palavra": "postou:"
    },
@@ -948,8 +952,8 @@
    "secao": null
   },
   {
-   "fala": "Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
-   "fala_voz": "Em 2015, um rapaz de 26 anos foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
+   "fala": "Em 2015, um rapaz foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
+   "fala_voz": "Em 2015, um rapaz foi pego fugindo com o rosto chamuscado, cheirando a gasolina e com um isqueiro na mão. Ele confessou e chamou o que fez de, abre aspas, uma ideia extremamente ruim. Pelo menos foi sincero.",
    "fotos": [
     {
      "f": "CHAMAS"
@@ -994,7 +998,7 @@
      "f": "BODE_2016"
     },
     {
-     "f": "JULBOCK2",
+     "f": "BODE_DOIS",
      "p": "Colocaram"
     }
    ],
@@ -1005,15 +1009,15 @@
      "emoji": "Birthday cake",
      "palavra": "aniversário",
      "x": 280,
-     "y": 380,
+     "y": 330,
      "tam": 210,
      "atraso": 0.0
     },
     {
      "emoji": "Fire",
      "palavra": "queimou",
-     "x": 1640,
-     "y": 380,
+     "x": 280,
+     "y": 640,
      "tam": 210,
      "atraso": 0.0
     },
@@ -1021,7 +1025,7 @@
      "emoji": "Automobile",
      "palavra": "atropelado.",
      "x": 1640,
-     "y": 620,
+     "y": 640,
      "tam": 210,
      "atraso": 0.0
     }
@@ -1292,6 +1296,10 @@
      "f": "BODE_RECENTE"
     },
     {
+     "f": "ESTRUTURA",
+     "p": "estrutura"
+    },
+    {
      "f": "PALHA",
      "p": "palha"
     }
@@ -1333,7 +1341,7 @@
    ],
    "ano": null,
    "destaque": {
-    "texto": "● AO VIVO",
+    "texto": "AO VIVO",
     "palavra": "vivo,",
     "cor": "#ff3b3b"
    },
@@ -1435,5 +1443,7 @@
    "card": null,
    "secao": "final"
   }
- ]
+ ],
+ "narracao_travada": true,
+ "obs": "Video finalizado em 20/12/2026. Narracao editada (corte de \"de 26 anos\" na cena 33); nao regerar a voz."
 }

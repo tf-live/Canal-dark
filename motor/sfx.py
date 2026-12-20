@@ -83,3 +83,68 @@ def mixar(eventos, duracao):
         trilha[i:j] += ganho * amostra[: j - i]
     trilha = np.tanh(trilha * 1.1) / 1.1
     return trilha[: int(duracao * SR)]
+
+
+def notificacao():
+    n = int(0.07 * SR)
+    t = np.arange(n) / SR
+    env = np.minimum(1, t / 0.004) * np.exp(-t * 30)
+    a = np.sin(2 * np.pi * 880 * t) * env
+    b = np.sin(2 * np.pi * 1320 * t) * env
+    gap = np.zeros(int(0.03 * SR))
+    return (0.45 * np.concatenate([a, gap, b])).astype(np.float32)
+
+
+_NOTAS = {"G2": 98.0, "A2": 110.0, "C3": 130.81, "F2": 87.31, "G4": 392.0, "A4": 440.0, "B4": 493.88,
+          "C5": 523.25, "D5": 587.33, "E5": 659.25, "F5": 698.46, "G5": 783.99, "A5": 880.0}
+
+
+def _sino(f, dur=1.5):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    y = (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 4)
+         + 0.2 * np.sin(2 * np.pi * 3.01 * f * t) * np.exp(-t * 6) + 0.07 * np.sin(2 * np.pi * 4.2 * f * t) * np.exp(-t * 9))
+    return (y * np.exp(-t * 3.2) * np.minimum(1, t / 0.004)).astype(np.float32)
+
+
+def _pad(f, dur):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    env = np.minimum(1, t / 0.4) * np.minimum(1, (dur - t) / 0.4)
+    y = np.sin(2 * np.pi * f * t) + 0.5 * np.sin(2 * np.pi * 1.5 * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t)
+    return (0.25 * y * env).astype(np.float32)
+
+
+def caixinha_de_musica(duracao, bpm=92):
+    """Trilha original (melodia propria, sem direitos de terceiros): caixinha de musica + base suave."""
+    mel = ["E5", "G5", "C5", "G5", "D5", "G5", "B4", "G5", "C5", "E5", "A4", "E5", "B4", "E5", "G4", "B4",
+           "F5", "A5", "C5", "A5", "E5", "G5", "C5", "G5", "D5", "F5", "B4", "D5", "G4", "B4", "D5", "G5"]
+    baixo = ["C3", "A2", "F2", "G2"]
+    colcheia = 60 / bpm / 2
+    ciclo = len(mel) * colcheia
+    n = int((duracao + 2) * SR)
+    trilha = np.zeros(n, np.float32)
+    t0 = 0.0
+    while t0 < duracao + 1:
+        for k, nota in enumerate(mel):
+            i = int((t0 + k * colcheia) * SR)
+            if i >= n:
+                break
+            s = _sino(_NOTAS[nota]) * (0.55 if k % 2 else 0.75)
+            j = min(n, i + len(s))
+            trilha[i:j] += s[: j - i]
+        for b, nota in enumerate(baixo):
+            i = int((t0 + b * 8 * colcheia) * SR)
+            if i >= n:
+                break
+            s = _pad(_NOTAS[nota], 8 * colcheia)
+            j = min(n, i + len(s))
+            trilha[i:j] += s[: j - i]
+        t0 += ciclo
+    trilha = trilha[: int(duracao * SR)]
+    m = np.max(np.abs(trilha)) + 1e-9
+    trilha = trilha / m * 0.5
+    fade = int(1.5 * SR)
+    trilha[:fade] *= np.linspace(0, 1, fade)
+    trilha[-2 * fade:] *= np.linspace(1, 0, 2 * fade)
+    return trilha.astype(np.float32)

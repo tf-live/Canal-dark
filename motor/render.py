@@ -30,7 +30,10 @@ FONTE_LEGENDA_ALT = "/usr/share/fonts/truetype/google-fonts/ofl/archivoblack/Arc
 FONTE_DESTAQUE = "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf"
 AMARELO = (255, 225, 77)
 PALAVRAS_LIGACAO = {"o", "a", "os", "as", "um", "uma", "de", "da", "do", "das", "dos", "e", "que", "em", "no",
-                    "na", "nos", "nas", "pra", "pro", "por", "com", "ao", "num", "numa", "se", "tao", "mais"}
+                    "na", "nos", "nas", "pra", "pro", "por", "com", "ao", "num", "numa", "se", "tao", "mais",
+                    "aos", "pelo", "pela", "pelos", "pelas", "pras", "pros", "sem", "como", "quando", "ou", "nem",
+                    "mas", "sobre", "entre", "ate", "seu", "sua", "seus", "suas", "meu", "minha", "nosso", "nossa",
+                    "esse", "essa", "este", "esta", "aquele", "aquela"}
 
 EMOJI_CENTRO = (540, 860)
 EMOJI_TAM = 520
@@ -185,6 +188,10 @@ def render_legenda(palavras, destaque_idx, tam=82, largura_max=900):
             cur += esp
         linhas[-1].append(i)
         cur += wl
+    # nao termina linha com artigo/preposicao ("EM / CHAMAS" vira "/ EM CHAMAS")
+    for k in range(len(linhas) - 1):
+        while len(linhas[k]) > 1 and norm(palavras[linhas[k][-1]]) in PALAVRAS_LIGACAO:
+            linhas[k + 1].insert(0, linhas[k].pop())
     asc, desc = f.getmetrics()
     lh = int((asc + desc) * 1.02)
     borda = 9
@@ -221,8 +228,7 @@ def _ret_arredondado(ctx, x, y, w, h, r):
     ctx.close_path()
 
 
-def render_destaque(texto, cor_hex, largura_max=960):
-    tam = 136
+def render_destaque(texto, cor_hex, largura_max=960, tam=136):
     f = ImageFont.truetype(FONTE_DESTAQUE, tam)
     while f.getlength(texto) > largura_max - 110 and tam > 70:
         tam -= 6
@@ -341,7 +347,8 @@ def planejar(roteiro, tempos):
             if atual and (pontuado or len(atual) >= 3 or letras + len(txt) > 16):
                 # nao deixa artigo/preposicao pendurado no fim do bloco ("POR ISSO O")
                 levar = []
-                while not pontuado and len(atual) > 1 and norm(atual[-1]["w"]) in PALAVRAS_LIGACAO:
+                while not pontuado and len(atual) > 1 and (norm(atual[-1]["w"]) in PALAVRAS_LIGACAO
+                                                            or re.fullmatch(r"\d+[º°]?", atual[-1]["w"])):
                     levar.insert(0, atual.pop())
                 blocos.append(atual)
                 atual = levar

@@ -37,7 +37,7 @@ class Layout:
             self.leg_y, self.leg_tam, self.leg_larg = 1310, 80, 920
             self.dest_y, self.dest_larg, self.dest_tam = 380, 960, 120
             self.card_xy = (540, 820)
-            self.ano_xy = (70, 250)
+            self.ano_xy = (60, 165)
             self.grad_h = 0
         else:
             self.W, self.H = 1920, 1080
@@ -65,7 +65,7 @@ class Foto:
         h, w = img.shape[:2]
         W2, H2 = int(L.W * self.FOLGA), int(L.H * self.FOLGA)
         ar, alvo = w / h, L.W / L.H
-        if 0.8 * alvo <= ar <= 1.6 * alvo:
+        if 1.25 <= ar <= 1.6 * alvo:  # paisagem (4:3, 3:2, 16:9): recorta e preenche a tela
             s = max(W2 / w, H2 / h)
             img = cv2.resize(img, (int(w * s + 0.5), int(h * s + 0.5)), interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
             y0, x0 = (img.shape[0] - H2) // 2, (img.shape[1] - W2) // 2
@@ -79,10 +79,12 @@ class Foto:
             peq = cv2.GaussianBlur(peq, (0, 0), 6)
             fundo = cv2.resize(peq, (W2, H2), interpolation=cv2.INTER_LINEAR)
             fundo = cv2.convertScaleAbs(fundo, alpha=0.55, beta=0)
-            s2 = min(W2 * 0.92 / w, H2 * 0.92 / h)
+            # no vertical, a foto deitada ocupa mais tela (corta um pouco das laterais)
+            s2 = min(W2 * (1.25 if L.vertical else 0.92) / w, H2 * 0.92 / h)
             fg = cv2.resize(img, (int(w * s2), int(h * s2)), interpolation=cv2.INTER_AREA if s2 < 1 else cv2.INTER_CUBIC)
             fy, fx = (H2 - fg.shape[0]) // 2, (W2 - fg.shape[1]) // 2
-            fundo[fy:fy + fg.shape[0], fx:fx + fg.shape[1]] = fg
+            ya, xa = max(0, fy), max(0, fx)
+            fundo[ya:ya + min(H2, fg.shape[0]), xa:xa + min(W2, fg.shape[1])] = fg[ya - fy:ya - fy + min(H2, fg.shape[0]), xa - fx:xa - fx + min(W2, fg.shape[1])]
             self.src = fundo
         rng = np.random.default_rng(seed)
         zoom_in = rng.random() < 0.6
@@ -98,9 +100,7 @@ class Foto:
         hs, ws = self.src.shape[:2]
         cx = ws / 2 + (self.c0[0] + (self.c1[0] - self.c0[0]) * e) * W
         cy = hs / 2 + (self.c0[1] + (self.c1[1] - self.c0[1]) * e) * H
-        s = z / self.FOLGA * (ws / W) ** 0 * (W / (ws / self.FOLGA)) / 1.0
-        s = z * W / (ws / self.FOLGA) / self.FOLGA * self.FOLGA / self.FOLGA
-        # escala: a janela de saida cobre (ws/FOLGA)/z pixels da fonte
+        # a fonte e FOLGA vezes maior que a saida; com z=1 mostra o miolo em escala 1:1
         s = z * self.FOLGA * W / ws
         M = np.array([[s, 0, W / 2 - s * cx], [0, s, H / 2 - s * cy]], np.float32)
         return cv2.warpAffine(self.src, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
@@ -115,9 +115,6 @@ def render_ano(texto, cor):
     sh = Image.new("RGBA", img.size, (0, 0, 0, 0))
     ImageDraw.Draw(sh).rounded_rectangle([12, 20, 12 + w, 20 + h], 18, fill=(0, 0, 0, 150))
     sh = sh.filter(ImageFilter.GaussianBlur(8))
-    d = ImageDraw.Draw(img)
-    # retangulo com cairo para borda lisa
-    caixa = base.render_destaque  # noqa (so para garantir import)
     img = Image.alpha_composite(sh, img)
     arr = cv2.cvtColor(np.array(img), cv2.COLOR_RGBA2BGRA)
     import cairocffi as cairo
@@ -139,27 +136,7 @@ def render_ano(texto, cor):
 
 
 def render_destaque(texto, cor, largura, tam):
-    f = ImageFont.truetype(base.FONTE_DESTAQUE, tam)
-    while f.getlength(texto) > largura - 110 and tam > 56:
-        tam -= 4
-        f = ImageFont.truetype(base.FONTE_DESTAQUE, tam)
-    old = base.FONTE_DESTAQUE
-    spr = base.render_destaque.__wrapped__(texto, cor, largura, tam) if hasattr(base.render_destaque, "__wrapped__") else None
-    if spr is not None:
-        return spr
-    # reaproveita o desenho do motor vertical, so trocando o tamanho da fonte
-    import types
-    codigo = base.render_destaque
-    orig = base.ImageFont.truetype
-
-    def truetype_fixo(path, size, *a, **k):
-        return orig(path, tam if path == old else size, *a, **k)
-
-    base.ImageFont.truetype = truetype_fixo
-    try:
-        return codigo(texto, cor, largura_max=largura)
-    finally:
-        base.ImageFont.truetype = orig
+    return base.render_destaque(texto, cor, largura_max=largura, tam=tam)
 
 
 def render_credito(texto):
@@ -201,6 +178,12 @@ def render_card(texto, hora, emojis):
     d.text((200, 62), "Gävlebocken", font=fn, fill=(20, 20, 20, 255))
     d.text((200, 112), "@Gavlebocken", font=fu, fill=(110, 110, 110, 255))
     d.text((60, 180), texto, font=ft, fill=(15, 15, 15, 255))
+    try:  # emoji desenhado (a fonte nao tem os simbolos de emoji)
+        rel = emojis.bgra("Relieved face", 70)
+        x_fim = 60 + ft.getlength(texto) + 18
+        pil.alpha_composite(Image.fromarray(cv2.cvtColor(rel, cv2.COLOR_BGRA2RGBA)), (int(x_fim), 186))
+    except FileNotFoundError:
+        pass
     d.text((W - 150, 70), hora, font=fu, fill=(110, 110, 110, 255))
     av = emojis.bgra("Goat", 120)
     av_rgba = Image.fromarray(cv2.cvtColor(av, cv2.COLOR_BGRA2RGBA))
@@ -232,6 +215,8 @@ def planejar(roteiro, tempos, mapa):
         else:
             ini.append(max(por[i - 1][-1]["fim"] + 0.02, ps[0]["ini"] - 0.12))
     fim_total = por[-1][-1]["fim"] + 1.6
+    if roteiro.get("fim_card"):
+        fim_total = por[-1][-1]["fim"] + 0.4 + roteiro["fim_card"].get("duracao", 2.4)
     planos, linha_fotos = [], []
     for i, c in enumerate(cenas):
         t0 = ini[i]
@@ -260,7 +245,8 @@ def planejar(roteiro, tempos, mapa):
             pontuado = bool(atual) and re.search(r"[.,!?;:…]$", atual[-1]["w"])
             if atual and (pontuado or len(atual) >= lim_pal or letras + len(txt) > lim_let):
                 levar = []
-                while not pontuado and len(atual) > 1 and base.norm(atual[-1]["w"]) in base.PALAVRAS_LIGACAO:
+                while not pontuado and len(atual) > 1 and (base.norm(atual[-1]["w"]) in base.PALAVRAS_LIGACAO
+                                                            or re.fullmatch(r"\d+[º°]?", atual[-1]["w"])):
                     levar.insert(0, atual.pop())
                 blocos.append(atual)
                 atual = levar
@@ -284,6 +270,8 @@ def planejar(roteiro, tempos, mapa):
         planos.append({"i": i, "c": c, "t0": t0, "t1": t1, "legendas": legendas, "extras": extras,
                        "dest": dest, "card": card, "ano": c.get("ano"), "secao": c.get("secao")})
     linha_fotos.sort(key=lambda x: x[0])
+    if roteiro.get("fim_card"):
+        planos[-1]["fim_card"] = dict(roteiro["fim_card"], t=por[-1][-1]["fim"] + 0.4)
     return planos, linha_fotos, fim_total
 
 
@@ -380,7 +368,8 @@ class Motor:
             dt = t - d["t"]
             esc = base.pop(dt, 0.3) * (1 + 0.012 * math.sin(2 * math.pi * dt / 1.7))
             ang = -2.5 - 10 * (1 - base.ease_out_cubic(dt / 0.3))
-            base.colar(img, base.transformar(self.cache_dest[kk], esc, ang), L.W / 2, L.dest_y)
+            y_dest = L.dest_y + ((120 if L.vertical else 95) if p["ano"] else 0)  # nao encosta no ano do canto
+            base.colar(img, base.transformar(self.cache_dest[kk], esc, ang), L.W / 2, y_dest)
         # card
         cd = p["card"]
         if cd and t >= cd["t"]:
@@ -402,6 +391,16 @@ class Motor:
             y += 7 * math.sin(2 * math.pi * dt / 1.8 + j)
             ang = 6 * math.sin(2 * math.pi * dt / 2.4 + j) - 16 * (1 - base.ease_out_cubic(dt / 0.3))
             base.colar(img, base.transformar(spr, esc, ang), x, y)
+        # cartao final (Shorts): escurece e chama pro video completo
+        fc = p.get("fim_card")
+        if fc and t >= fc["t"]:
+            dt = t - fc["t"]
+            img[:] = cv2.convertScaleAbs(img, alpha=max(0.35, 1 - dt * 2.5))
+            kk = ("fim", fc["texto"])
+            if kk not in self.cache_dest:
+                self.cache_dest[kk] = render_destaque(fc["texto"], fc.get("cor", "#ff3b3b"), L.dest_larg, L.dest_tam)
+            base.colar(img, base.transformar(self.cache_dest[kk], base.pop(dt, 0.35), -3), L.W / 2, L.H * 0.45)
+            return img
         # legenda
         for li, leg in enumerate(p["legendas"]):
             if leg["ini"] <= t < leg["fim"]:
@@ -515,10 +514,10 @@ def main():
     if a.voz:
         filtro = (f"[1:a]atrim=start={de}:duration={dur},asetpts=PTS-STARTPTS,aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[v];"
                   f"[2:a]volume=0.32[e];[3:a]volume={a.musica}[m];"
-                  "[v][e][m]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.95[a]")
+                  "[v][e][m]amix=inputs=3:normalize=0:duration=first,alimiter=limit=0.89:level=0,aresample=48000,pan=stereo|c0=c0|c1=c0[a]")
         entradas = ["-i", a.voz, "-i", ef, "-i", mus]
     else:
-        filtro = f"[1:a]volume=0.6[e];[2:a]volume={a.musica * 2}[m];[e][m]amix=inputs=2:normalize=0,loudnorm=I=-20:TP=-2[a]"
+        filtro = f"[1:a]volume=0.6[e];[2:a]volume={a.musica * 2}[m];[e][m]amix=inputs=2:normalize=0,loudnorm=I=-20:TP=-2,aresample=48000,pan=stereo|c0=c0|c1=c0[a]"
         entradas = ["-i", ef, "-i", mus]
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video] + entradas +
                    ["-filter_complex", filtro, "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k",
