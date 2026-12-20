@@ -1,4 +1,4 @@
 plano: starter
-usado: 6412 de 40000 caracteres
+usado: 6562 de 40000 caracteres
 renova em: 20/01/2027
-sobram: 33588 (84%)
+sobram: 33438 (84%)
