@@ -45,7 +45,8 @@ def main():
         info_p = f"{pasta}/info.json"
         if os.path.exists(info_p):
             try:
-                if json.load(open(info_p, encoding="utf-8")).get("hash") == h:
+                ant = json.load(open(info_p, encoding="utf-8"))
+                if ant.get("hash") == h and not ant.get("erro"):
                     continue
             except Exception:
                 pass

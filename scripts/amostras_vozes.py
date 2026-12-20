@@ -58,7 +58,8 @@ def main():
     bruto = open(PEDIDO, "rb").read()
     h = hashlib.sha256(bruto).hexdigest()[:16]
     marca = "amostras/pedido.sha"
-    if os.path.exists(marca) and open(marca).read().strip() == h:
+    # pula se ja atendeu este pedido, a menos que a ultima tentativa tenha dado erro
+    if os.path.exists(marca) and open(marca).read().strip() == h and not os.path.exists("amostras/erro.txt"):
         return
     os.makedirs("amostras", exist_ok=True)
     for f in glob.glob("amostras/*"):
