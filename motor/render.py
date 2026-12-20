@@ -539,7 +539,7 @@ def main():
     sf.write(efeitos, trilha_efeitos(planos, dur_video), SFX.SR)
     tmp = a.saida[:-4] + ".tmp.mp4"
     if a.voz:
-        filtro = ("[1:a]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11[v];[2:a]volume=0.35[e];"
+        filtro = ("[1:a]aresample=44100,loudnorm=I=-14:TP=-1.5:LRA=11,apad[v];[2:a]volume=0.35,apad[e];"
                   "[v][e]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.95[a]")
         entradas = ["-i", a.voz, "-i", efeitos]
     else:

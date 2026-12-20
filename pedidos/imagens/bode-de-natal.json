@@ -1,0 +1,25 @@
+{
+  "largura": 1920,
+  "itens": [
+    {"id": "bode", "categoria": "Gävlebocken", "n": 40},
+    {"id": "julbock", "busca": "julbock halm", "n": 5},
+    {"id": "yulegoat", "busca": "Yule goat straw", "n": 4},
+    {"id": "thor", "busca": "Thor goats chariot painting", "n": 4},
+    {"id": "nystrom", "busca": "Jenny Nyström julbock", "n": 5},
+    {"id": "gavle", "busca": "Gävle city centre", "n": 5},
+    {"id": "mapa", "busca": "Sweden location map Gävle", "n": 3, "min_lado": 300},
+    {"id": "volvo", "busca": "Volvo Amazon", "n": 3},
+    {"id": "cleveland", "busca": "Cleveland Ohio skyline", "n": 3},
+    {"id": "gengibre", "busca": "gingerbread man cookie", "n": 3},
+    {"id": "helicoptero", "busca": "helicopter flying Sweden", "n": 3},
+    {"id": "estocolmo", "busca": "Stockholm skyline", "n": 3},
+    {"id": "gralha", "busca": "Coloeus monedula", "n": 4},
+    {"id": "tempestade", "busca": "storm fallen trees Sweden", "n": 3},
+    {"id": "palha", "busca": "wheat straw bales", "n": 3},
+    {"id": "tribunal", "busca": "Svea hovrätt", "n": 2},
+    {"id": "chamas", "busca": "bonfire flames close up", "n": 3},
+    {"id": "inverno", "busca": "Gävle winter snow", "n": 3},
+    {"id": "joulupukki", "busca": "Joulupukki", "n": 3},
+    {"id": "energia", "busca": "Gävle kraftvärmeverk", "n": 2}
+  ]
+}

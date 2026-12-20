@@ -1,0 +1,21 @@
+"""Curadoria da fala: transcreve cada narracao nova (faster-whisper) pra comparar com o roteiro."""
+import glob
+import json
+import os
+
+pendentes = [p for p in sorted(glob.glob("narracoes/*/parte_*.mp3")) if not os.path.exists(p[:-4] + ".transcricao.json")]
+if not pendentes:
+    print("nada pra transcrever")
+else:
+    from faster_whisper import WhisperModel
+    modelo = WhisperModel("small", device="cpu", compute_type="int8")
+    for p in pendentes:
+        segs, _ = modelo.transcribe(p, language="pt", beam_size=1, word_timestamps=True)
+        out = []
+        for s in segs:
+            out.append({"ini": round(s.start, 2), "fim": round(s.end, 2), "texto": s.text.strip(),
+                        "palavras": [{"w": w.word.strip(), "ini": round(w.start, 2), "fim": round(w.end, 2),
+                                      "p": round(w.probability, 2)} for w in (s.words or [])]})
+        json.dump({"texto": " ".join(x["texto"] for x in out), "segmentos": out},
+                  open(p[:-4] + ".transcricao.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"transcrito: {p}")
