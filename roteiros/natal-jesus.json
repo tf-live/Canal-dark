@@ -511,8 +511,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "E o sinal era perfeito para eles. Um rei num palácio, pastor nenhum ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa.",
-   "fala_voz": "E o sinal era perfeito para eles. Um rei num palácio, pastor nenhum ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa."
+   "fala": "E o sinal era perfeito para eles. Um rei num palácio, nenhum pastor ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa.",
+   "fala_voz": "E o sinal era perfeito para eles. Um rei num palácio, nenhum pastor ia poder visitar. Mas um bebê numa manjedoura, numa casa simples como a deles... ali eles iam se sentir em casa."
   },
   {
    "voz": "narrador",
@@ -756,7 +756,7 @@
   {
    "voz": "anjo",
    "fala": "Levante-se, pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Herodes vai procurar o menino para matá-lo.",
-   "fala_voz": "Levante-se, pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Herodes vai procurar o menino para matá-lo.",
+   "fala_voz": "Levante-se, pegue o menino e a mãe dele e fuja para o Egito. Fique lá até eu avisar, porque Heródes vai procurar o menino para matá-lo.",
    "ref": "Mateus 2:13"
   },
   {
