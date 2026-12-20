@@ -20,11 +20,23 @@ UA = "CanalDarkFabrica/1.0 (https://github.com/tf-live/Canal-dark; video com cre
 LICENCAS_OK = re.compile(r"^(public domain|pd\b|pd-|cc0|cc by(-sa)? ?\d|cc-by(-sa)?-\d)", re.I)
 
 
-def get(params):
-    url = API + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2})
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())
+def get(params, tentativas=4):
+    url = API + "?" + urllib.parse.urlencode({**params, "format": "json", "formatversion": 2, "maxlag": 5})
+    ultimo = None
+    for n in range(tentativas):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                dados = json.loads(r.read())
+            if "error" in dados:
+                ultimo = f"API: {dados['error'].get('code')} {dados['error'].get('info', '')[:150]}"
+                time.sleep(4 * (n + 1))
+                continue
+            return dados
+        except Exception as e:
+            ultimo = f"{type(e).__name__}: {e}"
+            time.sleep(4 * (n + 1))
+    raise RuntimeError(ultimo)
 
 
 def baixar(url, destino):
@@ -59,6 +71,9 @@ def candidatos(item):
     return [m["title"] for m in r.get("query", {}).get("search", [])]
 
 
+RELATORIO = []
+
+
 def processar(pedido_path):
     video = os.path.splitext(os.path.basename(pedido_path))[0]
     bruto = open(pedido_path, "rb").read()
@@ -74,8 +89,12 @@ def processar(pedido_path):
     largura = pedido.get("largura", 2048)
     creditos, problemas = [], []
     for item in pedido["itens"]:
+        rel = {"id": item["id"], "pedido": item.get("busca") or item.get("categoria") or "arquivos",
+               "achados": 0, "aceitos": 0, "recusados_licenca": [], "recusados_tipo": 0, "recusados_tamanho": 0}
+        RELATORIO.append(rel)
         try:
             titulos = candidatos(item)
+            rel["achados"] = len(titulos)
             paginas = info_arquivos(titulos, largura) if titulos else []
             k = 0
             for p in paginas:
@@ -85,9 +104,15 @@ def processar(pedido_path):
                 meta = ii.get("extmetadata", {})
                 lic = limpar(meta.get("LicenseShortName", {}).get("value", ""))
                 mime = ii.get("mime", "")
-                if not LICENCAS_OK.match(lic) or mime not in ("image/jpeg", "image/png", "image/svg+xml", "image/tiff"):
+                if not LICENCAS_OK.match(lic):
+                    if len(rel["recusados_licenca"]) < 8:
+                        rel["recusados_licenca"].append(lic or "(sem licenca)")
+                    continue
+                if mime not in ("image/jpeg", "image/png", "image/svg+xml", "image/tiff"):
+                    rel["recusados_tipo"] += 1
                     continue
                 if mime != "image/svg+xml" and min(ii.get("width", 0), ii.get("height", 0)) < item.get("min_lado", 700):
+                    rel["recusados_tamanho"] += 1
                     continue
                 url = ii.get("thumburl") or ii.get("url")
                 k += 1
@@ -98,6 +123,7 @@ def processar(pedido_path):
                     problemas.append(f"{p.get('title')}: {e}")
                     k -= 1
                     continue
+                rel["aceitos"] += 1
                 creditos.append({
                     "arquivo": nome, "id": item["id"], "titulo": p.get("title"),
                     "pagina": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p.get("title", "").replace(" ", "_")),
@@ -109,8 +135,11 @@ def processar(pedido_path):
                 })
                 time.sleep(0.4)
         except Exception as e:
+            rel["erro"] = f"{type(e).__name__}: {e}"
             problemas.append(f"item {item.get('id')}: {type(e).__name__}: {e}")
     json.dump(creditos, open(f"{pasta}/creditos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(RELATORIO, open(f"{pasta}/relatorio.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    RELATORIO.clear()
     if problemas:
         open(f"{pasta}/problemas.txt", "w", encoding="utf-8").write("\n".join(problemas))
     open(marca, "w").write(h)

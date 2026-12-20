@@ -52,7 +52,9 @@ jobs:
         run: python scripts/gerar_narracoes.py
 
       - name: Fotos reais (Wikimedia Commons)
-        run: python scripts/imagens.py
+        run: |
+          mkdir -p logs
+          python scripts/imagens.py 2>&1 | tail -c 6000 > logs/imagens.txt || true
 
       - name: Cache do modelo de transcricao
         uses: actions/cache@v4
@@ -69,8 +71,9 @@ jobs:
             [ -f "${f%.mp3}.transcricao.json" ] || precisa=1
           done
           if [ "$precisa" = "1" ]; then
-            python -m pip install -q faster-whisper
-            python scripts/transcrever.py
+            mkdir -p logs
+            ( python -m pip install -q faster-whisper && python scripts/transcrever.py ) > logs/transcricao.txt 2>&1 || echo "falhou" >> logs/transcricao.txt
+            tail -c 6000 logs/transcricao.txt > logs/t.tmp && mv logs/t.tmp logs/transcricao.txt
           else
             echo "Nada pra transcrever."
           fi
@@ -80,7 +83,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for d in narracoes amostras midia; do
+          for d in narracoes amostras midia logs; do
             if [ -d "$d" ]; then git add -A "$d"; fi
           done
           if git diff --cached --quiet; then
