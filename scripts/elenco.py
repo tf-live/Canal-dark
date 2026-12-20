@@ -15,6 +15,12 @@ PEDIDO = "pedidos/elenco.json"
 SAIDA = "amostras/elenco"
 
 
+def sotaque_br(v):
+    """so vozes com sotaque brasileiro de verdade (nao basta 'falar' portugues como segunda lingua)"""
+    sot = str(v.get("accent") or "").lower()
+    return "brazil" in sot or "brasil" in sot
+
+
 def buscar(filtro):
     base = {"language": "pt", "page_size": 60, "sort": "usage_character_count_1y"}
     tentativas = []
@@ -34,7 +40,7 @@ def buscar(filtro):
         except eleven.ErroAPI as e:
             print(f"busca {p} falhou: {e}")
             continue
-        for v in sorted([v for v in vs if brasileira(v) and taxa_ok(v)], key=uso, reverse=True):
+        for v in sorted([v for v in vs if sotaque_br(v) and taxa_ok(v)], key=uso, reverse=True):
             if v["voice_id"] not in vistos:
                 vistos.add(v["voice_id"])
                 saida.append(v)

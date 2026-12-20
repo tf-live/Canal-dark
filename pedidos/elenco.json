@@ -1,36 +1,29 @@
 {
+ "rodada": 2,
  "evitar": [
+  "33B4UnXyTNbgLmdEDh5P",
+  "6EW6z8IiJRtePnNUNPKW",
   "CstacWqMhJQlnfLPxRG4",
-  "rpNe0HOx7heUulPiOEaG",
+  "Dps47AVoFamqqkDShRDS",
+  "NOpBlnGInO9m6vDvFkFC",
+  "OYTbf65OHHFELVut7v2H",
   "Qrdut83w0Cr152Yb4Xn3",
-  "33B4UnXyTNbgLmdEDh5P"
+  "RILOU7YmBhvwJGDGjNmP",
+  "U5UjeJMsOvyhYhXfZdvZ",
+  "YNOujSUmHtgN6anjqXPf",
+  "kiaJRdXJzloFWi6AtFBf",
+  "rpNe0HOx7heUulPiOEaG",
+  "tS45q0QcrDHqHoaWdCDR"
  ],
  "papeis": [
   {
    "papel": "maria",
    "buscar": {
     "gender": "female",
-    "age": "young",
-    "search": "calma"
+    "age": "young"
    },
-   "quantos": 2,
-   "ids": [
-    "33B4UnXyTNbgLmdEDh5P"
-   ],
+   "quantos": 3,
    "texto": "Aqui está a serva do Senhor. Que aconteça comigo conforme a sua palavra. A minha alma engrandece o Senhor, e o meu espírito se alegra em Deus, meu Salvador."
-  },
-  {
-   "papel": "anjo",
-   "buscar": {
-    "gender": "male",
-    "age": "middle_aged",
-    "search": "profunda"
-   },
-   "quantos": 1,
-   "ids": [
-    "rpNe0HOx7heUulPiOEaG"
-   ],
-   "texto": "Não tenham medo! Eu trago uma boa notícia, que vai ser de grande alegria para todo o povo: hoje, na cidade de Davi, nasceu para vocês um Salvador."
   },
   {
    "papel": "isabel",
@@ -38,7 +31,7 @@
     "gender": "female",
     "age": "old"
    },
-   "quantos": 1,
+   "quantos": 2,
    "texto": "[excited] Bendita é você entre as mulheres! Quem sou eu, para que a mãe do meu Senhor venha me visitar? O bebê pulou de alegria dentro de mim!"
   },
   {
@@ -47,17 +40,17 @@
     "gender": "male",
     "age": "old"
    },
-   "quantos": 1,
+   "quantos": 2,
    "texto": "[nervous] Como vou ter certeza disso? Eu já sou velho... e a minha mulher também já tem bastante idade."
   },
   {
    "papel": "herodes",
    "buscar": {
     "gender": "male",
-    "age": "old",
+    "age": "middle_aged",
     "search": "grave"
    },
-   "quantos": 1,
+   "quantos": 2,
    "texto": "Vão e procurem com cuidado esse menino. Quando o encontrarem, me avisem... para que eu também vá adorá-lo."
   },
   {
@@ -69,45 +62,6 @@
    },
    "quantos": 1,
    "texto": "Agora, Senhor, já podes deixar o teu servo partir em paz, como prometeste. Porque os meus olhos viram a tua salvação."
-  },
-  {
-   "papel": "pastor1",
-   "buscar": {
-    "gender": "male",
-    "age": "young"
-   },
-   "quantos": 1,
-   "ids": [
-    "rpNe0HOx7heUulPiOEaG"
-   ],
-   "texto": "[whispers] Ei... acorda. Acorda! Tem uma luz ali. [excited] Vi! E ouvi! Vamos pra Belém agora! [laughs] As ovelhas se viram!"
-  },
-  {
-   "papel": "mago",
-   "buscar": {
-    "gender": "male",
-    "age": "middle_aged",
-    "search": "sábio"
-   },
-   "quantos": 1,
-   "ids": [
-    "Qrdut83w0Cr152Yb4Xn3"
-   ],
-   "texto": "Onde está o rei dos judeus que acaba de nascer? Nós vimos a estrela dele no Oriente e viemos adorá-lo."
-  },
-  {
-   "papel": "pastor2",
-   "ids": [
-    "Qrdut83w0Cr152Yb4Xn3"
-   ],
-   "texto": "Luz? Que luz? Ainda é madrugada, homem... Você viu o que eu vi? E as ovelhas?"
-  },
-  {
-   "papel": "arauto",
-   "ids": [
-    "rpNe0HOx7heUulPiOEaG"
-   ],
-   "texto": "Por ordem de César Augusto, imperador de Roma: todos devem se alistar, cada um na sua cidade!"
   }
  ]
 }
