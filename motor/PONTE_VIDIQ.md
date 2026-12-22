@@ -1,0 +1,30 @@
+# Publicar no YouTube pelo vidIQ (ponte pelo GitHub)
+
+O canal **Infinito_X** (@oinfinito_x, `UCYn-JdW1C4QGpsS0UwY4u8g`) está ligado ao vidIQ (conta vmixtiago@gmail.com) e pode publicar.
+O espaço de trabalho do Claude não alcança o armazenamento do vidIQ, e releases do GitHub não podem ser criados por essa sessão.
+Por isso o arquivo passa pelo **ramo privado `envios`** e pelo workflow **"Enviar video ao vidIQ"** (`.github/workflows/enviar_vidiq.yml`), que roda no GitHub (com internet) e transfere para o vidIQ.
+Testado em 22/12/2026: vídeo e thumbnail chegaram na biblioteca do vidIQ.
+
+## Passo a passo (cada vídeo)
+
+1. **Curadoria completa** antes de tudo (regra do canal).
+2. **Vídeo → vidIQ**
+   - `vidiq_video_upload` com `localFile = {path: "/tmp/envio/<nome>.mp4", sizeBytes: <bytes exatos>, contentType: "video/mp4"}`.
+   - Salvar o `command` devolvido EXATAMENTE (decodificar o JSON) num arquivo, por exemplo `comando.sh`. Vale 1 hora.
+   - `python3 motor/enviar_vidiq.py --video <arquivo.mp4> --cmd comando.sh`
+   - `vidiq_video_upload` com o `uploadId` até `status: "ready"`.
+   - Nome do arquivo sem espaço (ex.: `ano-445-dias.mp4`). Arquivo até 4000 MB (vai em partes de 90 MB).
+3. **Thumbnail → vidIQ** (JPEG até 2 MB)
+   - `vidiq_upload_image` sem `image` → `uploadUrl` + `transferId` (vale 10 min, uso único).
+   - `python3 motor/enviar_vidiq.py --thumb thumb.jpg --img-url "<uploadUrl>"`
+   - `vidiq_upload_image` com o `transferId` → `imageId`.
+   - Dá pra mandar vídeo e thumbnail no mesmo comando (`--video --cmd --thumb --img-url`). `--seco` só prepara e confere, sem enviar.
+4. **Rascunho do post**: `vidiq_social_post_draft_create` com destino YOUTUBE, `platformAccountId: UCYn-JdW1C4QGpsS0UwY4u8g`, mídia `[{type: video, id: uploadId}]`, `title` (até 100 caracteres), `text` (descrição com capítulos), `tags` (até 30 e 500 caracteres no total), `categoryId: 27` (Educação), `containsSyntheticMedia: true` (vozes de IA), `thumbnailImageId`, `privacyStatus: "public"` + `publishAt` com fuso (agendado). O rascunho não publica.
+5. **Mostrar ao Tiago a versão exata** (título, descrição, tags, thumbnail, aviso de IA, data e hora) e **só publicar depois do "sim" dele**: `vidiq_social_post_publish` com `postId`, `revision` e `publicationIds`.
+6. Conferir com `vidiq_social_post_status` e mandar o link.
+
+## O que fica com o Tiago
+
+- Uma vez só: no YouTube Studio, Configurações > Canal > Configurações avançadas > "não destinado a crianças" (o vidIQ não tem essa opção).
+- Legenda .srt: o envio pelo vidIQ não inclui. Se quiser, ele sobe no Studio.
+- Thumbnail personalizada só entra com o canal verificado no YouTube.
