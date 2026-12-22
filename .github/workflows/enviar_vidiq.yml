@@ -1,4 +1,5 @@
-# Ponte de envio: pega um video anexado ao release "envios" deste repositorio
+# Ponte de envio: pega o video deixado no ramo privado "envios" deste repositorio
+# (em partes de ate 90 MB, por causa do limite de arquivo do GitHub), junta, confere
 # e transfere para a biblioteca do vidIQ, de onde ele e publicado no YouTube.
 # Disparado pelo Claude (workflow_dispatch). Nao publica nada sozinho.
 name: Enviar video ao vidIQ
@@ -6,12 +7,12 @@ name: Enviar video ao vidIQ
 on:
   workflow_dispatch:
     inputs:
-      tag:
-        description: "Tag do release onde esta o video"
+      ramo:
+        description: "Ramo onde esta o video"
         required: true
         default: "envios"
       arquivo:
-        description: "Nome do arquivo .mp4 no release"
+        description: "Nome do arquivo .mp4 (as partes ficam como NOME.part-aa, -ab...)"
         required: true
       cmd_b64:
         description: "Comando de envio do vidIQ (base64)"
@@ -30,14 +31,25 @@ jobs:
           CMD_B64: ${{ inputs.cmd_b64 }}
         run: echo "::add-mask::$CMD_B64"
 
-      - name: Baixar o video do release
+      - name: Baixar o ramo de envios
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+          path: ramo-envios
+
+      - name: Juntar as partes e conferir
         env:
-          GH_TOKEN: ${{ github.token }}
-          TAG: ${{ inputs.tag }}
           ARQUIVO: ${{ inputs.arquivo }}
         run: |
           mkdir -p /tmp/envio
-          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$ARQUIVO" -D /tmp/envio --clobber
+          cd ramo-envios
+          ls -l
+          cat "$ARQUIVO".part-* > "/tmp/envio/$ARQUIVO"
+          ESPERADO=$(python3 -c "import json,sys; m=json.load(open('manifesto.json')); print(m['sha256'] if m['arquivo']==sys.argv[1] else '')" "$ARQUIVO")
+          OBTIDO=$(sha256sum "/tmp/envio/$ARQUIVO" | cut -d' ' -f1)
+          echo "esperado: $ESPERADO"
+          echo "obtido:   $OBTIDO"
+          [ -n "$ESPERADO" ] && [ "$ESPERADO" = "$OBTIDO" ] || { echo "Arquivo diferente do manifesto"; exit 1; }
           ls -l /tmp/envio
 
       - name: Transferir para o vidIQ
