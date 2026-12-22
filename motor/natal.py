@@ -431,7 +431,7 @@ def desenhar_figura(ctx, ator, t, quadro, luz=None):
                                     ctx.restore()), TINTA_N + (1,), None)
             preencher(ctx, lambda: ctx.arc(px + f * 1.8 * s, ey - 2.2 * s, 1.9 * s, 0, 2 * math.pi), (1, 1, 1, 0.95), None)
     # sobrancelhas
-    triste = boca in ("triste",) or acao in ("chorar", "rezar")
+    triste = boca == "triste" or acao == "chorar"          # rezar e sereno, nao triste
     for dx in (-0.38 * r, 0.12 * r):
         px = ex + f * dx
         lev = -11 * s if surpreso else (-8 * s)
