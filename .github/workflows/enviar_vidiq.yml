@@ -1,0 +1,49 @@
+# Ponte de envio: pega um video anexado ao release "envios" deste repositorio
+# e transfere para a biblioteca do vidIQ, de onde ele e publicado no YouTube.
+# Disparado pelo Claude (workflow_dispatch). Nao publica nada sozinho.
+name: Enviar video ao vidIQ
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag do release onde esta o video"
+        required: true
+        default: "envios"
+      arquivo:
+        description: "Nome do arquivo .mp4 no release"
+        required: true
+      cmd_b64:
+        description: "Comando de envio do vidIQ (base64)"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Proteger o link assinado nos logs
+        env:
+          CMD_B64: ${{ inputs.cmd_b64 }}
+        run: echo "::add-mask::$CMD_B64"
+
+      - name: Baixar o video do release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          ARQUIVO: ${{ inputs.arquivo }}
+        run: |
+          mkdir -p /tmp/envio
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "$ARQUIVO" -D /tmp/envio --clobber
+          ls -l /tmp/envio
+
+      - name: Transferir para o vidIQ
+        env:
+          CMD_B64: ${{ inputs.cmd_b64 }}
+        run: |
+          printf '%s' "$CMD_B64" | base64 -d > /tmp/envio/comando.sh
+          sh /tmp/envio/comando.sh
+          rm -f /tmp/envio/comando.sh
