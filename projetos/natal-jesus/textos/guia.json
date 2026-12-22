@@ -1,0 +1,41 @@
+{
+ "nome": "VÍDEO 3: A HISTÓRIA REAL DO NATAL (DOCUMENTÁRIO)",
+ "ordem": [
+  "Suba hoje ou amanhã e agende para 24/12 (véspera de Natal), às 10h (horário de Brasília): assim ele fica no ar o dia todo, antes da ceia.",
+  "Em \"Legendas\", envie o arquivo Legendas - A historia real do Natal.srt (Português, Brasil). Ajuda na busca e na tradução automática.",
+  "Ao publicar, fixe um comentário: \"De onde você está assistindo? Feliz Natal! 🎄\"."
+ ],
+ "todos": [
+  "\"Conteúdo alterado ou sintético\": marque SIM (as vozes são de IA; é mais seguro declarar).",
+  "Público: \"Não é conteúdo para crianças\".",
+  "Idioma do vídeo: Português (Brasil). Categoria: Educação.",
+  "Os capítulos aparecem sozinhos, porque já estão na descrição."
+ ],
+ "videos": [
+  {
+   "rotulo": "DOCUMENTÁRIO (28 min)",
+   "arquivo": "A historia real do Natal.mp4",
+   "titulos": [
+    "A HISTÓRIA REAL DO NATAL (segundo a Bíblia) | Documentário",
+    "O Natal que ninguém te contou: a história real do nascimento de Jesus",
+    "Isso não está na Bíblia: a história real do Natal"
+   ],
+   "thumbnail": "Thumbnail - Historia real do Natal - A.jpg (recomendada) ou Thumbnail - Historia real do Natal - B.jpg",
+   "tags": [
+    "história do natal",
+    "nascimento de jesus",
+    "natal",
+    "bíblia",
+    "documentário",
+    "presépio",
+    "magos",
+    "estrela de belém",
+    "feliz natal",
+    "curiosidades de natal",
+    "lucas 2",
+    "mateus 2"
+   ],
+   "descricao": "textos/descricao.txt"
+  }
+ ]
+}

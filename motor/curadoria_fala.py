@@ -11,7 +11,7 @@ import sys
 import unicodedata
 
 TAGS = {"sarcastic", "laughs", "laugh", "excited", "curious", "cheerful", "mischievously", "deadpan", "whispers",
-        "sighs", "sarcástico", "risos"}
+        "sighs", "sarcástico", "risos", "nervous", "sad", "whisper"}
 NUM = {"0": "zero", "1": "um", "2": "dois", "3": "tres", "7": "sete", "13": "treze", "18": "dezoito", "24": "vinte e quatro",
        "29": "vinte e nove", "30": "trinta", "50": "cinquenta", "51": "cinquenta e um", "60": "sessenta", "100": "cem",
        "109": "cento e nove"}
