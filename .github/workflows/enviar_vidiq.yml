@@ -1,6 +1,7 @@
-# Ponte de envio: pega o video deixado no ramo privado "envios" deste repositorio
-# (em partes de ate 90 MB, por causa do limite de arquivo do GitHub), junta, confere
-# e transfere para a biblioteca do vidIQ, de onde ele e publicado no YouTube.
+# Ponte de envio: pega o que o Claude deixou no ramo privado "envios" deste repositorio
+# e transfere para a biblioteca do vidIQ, de onde e publicado no YouTube.
+# - Video: em partes de ate 90 MB (limite de arquivo do GitHub), juntado e conferido pelo manifesto.
+# - Thumbnail: enviada para o link de upload de imagem do vidIQ.
 # Disparado pelo Claude (workflow_dispatch). Nao publica nada sozinho.
 name: Enviar video ao vidIQ
 
@@ -8,15 +9,25 @@ on:
   workflow_dispatch:
     inputs:
       ramo:
-        description: "Ramo onde esta o video"
+        description: "Ramo onde estao os arquivos"
         required: true
         default: "envios"
       arquivo:
-        description: "Nome do arquivo .mp4 (as partes ficam como NOME.part-aa, -ab...)"
-        required: true
+        description: "Nome do video .mp4 (as partes ficam como NOME.part-00, -01...)"
+        required: false
+        default: ""
       cmd_b64:
-        description: "Comando de envio do vidIQ (base64)"
-        required: true
+        description: "Comando de envio do video do vidIQ (base64)"
+        required: false
+        default: ""
+      imagem:
+        description: "Nome da thumbnail no ramo (opcional)"
+        required: false
+        default: ""
+      img_url_b64:
+        description: "Link de upload de imagem do vidIQ (base64, opcional)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -26,10 +37,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - name: Proteger o link assinado nos logs
+      - name: Proteger os links assinados nos logs
         env:
           CMD_B64: ${{ inputs.cmd_b64 }}
-        run: echo "::add-mask::$CMD_B64"
+          IMG_B64: ${{ inputs.img_url_b64 }}
+        run: |
+          [ -n "$CMD_B64" ] && echo "::add-mask::$CMD_B64" || true
+          [ -n "$IMG_B64" ] && echo "::add-mask::$IMG_B64" || true
+          if [ -n "$IMG_B64" ]; then
+            URL=$(printf '%s' "$IMG_B64" | base64 -d)
+            echo "::add-mask::$URL"
+          fi
 
       - name: Baixar o ramo de envios
         uses: actions/checkout@v4
@@ -37,7 +55,20 @@ jobs:
           ref: ${{ inputs.ramo }}
           path: ramo-envios
 
-      - name: Juntar as partes e conferir
+      - name: Enviar a thumbnail
+        if: ${{ inputs.imagem != '' && inputs.img_url_b64 != '' }}
+        env:
+          IMAGEM: ${{ inputs.imagem }}
+          IMG_B64: ${{ inputs.img_url_b64 }}
+        run: |
+          URL=$(printf '%s' "$IMG_B64" | base64 -d)
+          ls -l "ramo-envios/$IMAGEM"
+          CODIGO=$(curl -sS -o /dev/null -w "%{http_code}" -X PUT --data-binary @"ramo-envios/$IMAGEM" "$URL")
+          echo "resposta: $CODIGO"
+          case "$CODIGO" in 2??) ;; *) exit 1 ;; esac
+
+      - name: Juntar as partes do video e conferir
+        if: ${{ inputs.arquivo != '' && inputs.cmd_b64 != '' }}
         env:
           ARQUIVO: ${{ inputs.arquivo }}
         run: |
@@ -52,7 +83,8 @@ jobs:
           [ -n "$ESPERADO" ] && [ "$ESPERADO" = "$OBTIDO" ] || { echo "Arquivo diferente do manifesto"; exit 1; }
           ls -l /tmp/envio
 
-      - name: Transferir para o vidIQ
+      - name: Transferir o video para o vidIQ
+        if: ${{ inputs.arquivo != '' && inputs.cmd_b64 != '' }}
         env:
           CMD_B64: ${{ inputs.cmd_b64 }}
         run: |
