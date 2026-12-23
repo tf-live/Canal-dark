@@ -99,6 +99,11 @@ def pluck(f, dur=0.5, vol=0.09):
     return (vol * x).astype(np.float32)
 
 
+def harpa(f, dur=1.6, vol=0.06):
+    """corda macia (harpa), sem o brilho metalico de sino"""
+    return dedilhado(f, dur, vol, brilho=0.35)
+
+
 def lead(f, dur, vol=0.08):
     """lead de abertura de anime: quadrada suave com vibrato que entra devagar"""
     n = int((dur + 0.18) * SR)
@@ -364,7 +369,7 @@ def groove(tr, t0, t1, prog, bpm, bat="pop", vol=1.0, sub=2, inst=pluck, pad_vol
 
 def misterio(tr, t0, t1, prog, dur_acorde=6.0, vol=1.0, escala=(2, 5, 7, 9, 12, 14, 17), sem=3):
     pads(tr, t0, t1, prog, dur_acorde, vol=0.06 * vol, brilho=0.25)
-    tr.melodia_escala(t0 + 0.4, t1 - 0.8, list(escala), 0.75, vol=0.045 * vol, oit=5, inst=sino, sem=sem)
+    tr.melodia_escala(t0 + 0.4, t1 - 0.8, list(escala), 0.75, vol=0.05 * vol, oit=4, inst=harpa, sem=sem)
 
 
 def escuro(tr, t0, t1):
@@ -393,7 +398,7 @@ def coral(tr, t0, t1, prog, dur_acorde=3.0, vol=1.0):
 
 def espaco(tr, t0, t1, vol=1.0, sem=21):
     pads(tr, t0, t1, ["Em", "C", "G", "D"], 5.0, vol=0.05 * vol, brilho=0.2)
-    tr.melodia_escala(t0 + 0.3, t1 - 0.6, [4, 7, 9, 11, 14, 16, 19], 0.6, vol=0.035 * vol, oit=5, inst=sino, sem=sem)
+    tr.melodia_escala(t0 + 0.3, t1 - 0.6, [4, 7, 9, 11, 14, 16, 19], 0.6, vol=0.04 * vol, oit=4, inst=harpa, sem=sem)
 
 
 def valsa(tr, t0, t1, prog, bpm=150, vol=1.0):
@@ -406,8 +411,6 @@ def valsa(tr, t0, t1, prog, bpm=150, vol=1.0):
             if t + j * b < t1:
                 for m in voz:
                     tr.por(t + j * b, pluck(hz(m), 0.3, 0.035 * vol))
-        if k % 2 == 0:
-            tr.por(t, sino(hz(voz[2] + 12), 1.4, 0.03 * vol))
         t += 3 * b
         k += 1
 
@@ -482,25 +485,16 @@ def main():
     # ---------------- abertura do canal (6,5 s)
     bpm_ab = 131
     b = 60 / bpm_ab
-    tr.por(A0, impacto(0.35))
-    tr.por(A0, crash(0.12))
-    arpejo(tr, A0, A0 + 2.75, ["D", "Bm"], bpm_ab, batidas_acorde=2, sub=4, vol=0.75, inst=pluck)
-    t = A0
-    while t < A0 + 2.7:
-        tr.por(t, kick(0.30))
-        tr.por(t + b / 2, hat(0.05))
-        t += b
-    tr.por(A0 + 0.2, riser(2.35, 0.13))
-    tr.por(A0 + 2.75, stab([50, 62, 66, 69, 74, 78], 0.2, 0.9))
-    tr.por(A0 + 2.75, crash(0.16))
-    tr.por(A0 + 2.75, impacto(0.32))
-    groove(tr, A0 + 2.75, A0 + 6.15, ["D", "Bm", "G", "A"], bpm_ab, bat="festa", vol=1.0, sub=4)
-    melodia(tr, A0 + 2.75, [(81, 0.5), (78, 0.5), (74, 0.5), (78, 0.5), (81, 1), (83, 1), (83, 0.5), (81, 0.5), (79, 0.5), (78, 0.5),
-                             (76, 1), (81, 1)], bpm_ab, vol=1.1, t_max=A0 + 6.15)
+    tr.por(A0 + 0.12, stab([50, 62, 66, 69, 74, 78], 0.2, 0.9))
+    tr.por(A0 + 0.12, crash(0.16))
+    tr.por(A0 + 0.12, impacto(0.32))
+    groove(tr, A0 + 0.12, A0 + 4.1, ["D", "Bm", "G", "A"], bpm_ab, bat="festa", vol=1.0, sub=4)
+    melodia(tr, A0 + 0.12, [(81, 0.5), (78, 0.5), (74, 0.5), (78, 0.5), (81, 1), (83, 1), (83, 0.5), (81, 0.5), (79, 0.5), (78, 0.5),
+                             (76, 1), (81, 1)], bpm_ab, vol=1.1, t_max=A0 + 4.1)
     for k in range(8):
-        tr.por(A0 + 5.65 + k * 0.0625, snare(0.06 + 0.012 * k))
-    tr.por(A0 + 6.2, stab([50, 62, 66, 69, 74, 81], 0.2, 1.2))
-    tr.por(A0 + 6.2, crash(0.15))
+        tr.por(A0 + 3.6 + k * 0.0625, snare(0.06 + 0.012 * k))
+    tr.por(A0 + 4.15, stab([50, 62, 66, 69, 74, 81], 0.2, 1.2))
+    tr.por(A0 + 4.15, crash(0.15))
     # ---------------- capitulo 1: Roma (bagunca comica)
     c2, c3, c4, c5, c6 = caps[2], caps[3], caps[4], caps[5], caps[6]
     t_pont, t_quedia = ini("c_pontifice_entra"), ini("c_que_dia")
@@ -521,7 +515,7 @@ def main():
     groove(tr, t_cic + 1.0, t_ass, ["D", "Bm", "G", "A"], 112, bat="leve", vol=0.75)
     escuro(tr, t_ass, t_jul)
     pads(tr, t_jul, c3, ["G", "Em", "C", "D"], 3.5, vol=0.045, brilho=0.3)
-    arpejo(tr, t_jul, c3, ["G", "Em", "C", "D"], 96, batidas_acorde=6, sub=2, vol=0.6, inst=lambda f, d, v: caixinha(f, 1.4, v * 1.2))
+    arpejo(tr, t_jul, c3, ["G", "Em", "C", "D"], 96, batidas_acorde=6, sub=2, vol=0.6, inst=lambda f, d, v: harpa(f, 1.4, v * 1.2))
     # ---------------- capitulo 3: por que o ano comeca em janeiro?
     t_reb, t_con, t_bur, t_jano = (ini(n) for n in ("c_rebeliao", "c_consul", "c_burocracia", "c_jano"))
     groove(tr, c3 + 0.3, t_reb, ["G", "D", "Em", "C"], 112, bat="leve", vol=0.8)
@@ -534,10 +528,6 @@ def main():
         ini(n) for n in ("c_equinocio", "c_papa_entra", "c_paises", "c_dorme", "c_acorda", "c_dorminhoca_fala", "c_semana", "c_teresa",
                          "c_regra400"))
     espaco(tr, c4, t_eq, vol=1.0)
-    t = ini("c_128")
-    while t < t_papa - 0.2:                                    # relogio andando
-        tr.por(t, toc(0.07))
-        t += 0.5
     pads(tr, t_eq, t_papa, ["Em", "C", "D", "B"], 2.4, vol=0.04, brilho=0.3)
     coral(tr, t_papa, t_pais, ["D", "G", "A", "D", "Bm", "G", "A", "D"], 2.6, vol=1.0)
     tr.por(ini("c_papa_fala") + 0.1, sino(hz(62), 4.0, 0.10))
@@ -546,7 +536,7 @@ def main():
     silencio_comico(tr, t_acorda + 0.7)
     groove(tr, t_dfala + 0.3, t_ter, ["G", "D", "Em", "C"], 112, bat="leve", vol=0.75)
     pads(tr, t_ter, t_reg, ["Em", "C", "G", "D"], 3.0, vol=0.05, brilho=0.2)
-    tr.melodia_escala(t_ter + 0.3, t_reg - 0.5, [4, 7, 11, 12, 16, 19], 0.9, vol=0.04, oit=5, inst=sino, sem=12)
+    tr.melodia_escala(t_ter + 0.3, t_reg - 0.5, [4, 7, 11, 12, 16, 19], 0.9, vol=0.045, oit=4, inst=harpa, sem=12)
     groove(tr, t_reg, c5, ["C", "G", "Am", "F"], 112, bat="pop", vol=0.7)
     # ---------------- capitulo 5: os paises que nao quiseram
     t_ing, t_prot, t_lenda, t_sue, t_cas, t_sfala, t_rus, t_out = (
@@ -559,8 +549,8 @@ def main():
     arpejo(tr, t_lenda, t_sue, ["Dm", "Bb", "F", "C"], 92, batidas_acorde=4, sub=2, vol=0.55, inst=dedilhado)
     valsa(tr, t_sue, t_cas, ["A", "E", "E", "A", "D", "A", "E", "A"], 150, vol=1.0)
     valsa(tr, t_cas, t_rus, ["A", "D", "E", "A"], 140, vol=0.9)
-    for k, nota in enumerate((81, 85, 88, 93)):
-        tr.por(t_cas + 0.4 + k * 0.18, sino(hz(nota), 2.5, 0.05))
+    for k, nota in enumerate((69, 73, 76, 81)):
+        tr.por(t_cas + 0.4 + k * 0.18, harpa(hz(nota), 2.5, 0.07))
     russo(tr, t_rus, t_out + 1.0, vol=1.0)
     pads(tr, t_out, c6, ["Dm", "A", "Dm"], 2.2, vol=0.05, brilho=0.5)
     # ---------------- capitulo 6: o calendario perfeito nao existe + final festivo
@@ -617,9 +607,8 @@ def main():
         ef.por(c["t"] - 0.08, W2)
         ef.por(c["t"] + 0.28, thump(0.22))
     # abertura do canal
-    ef.por(A0 + 2.5, W1, 1.1)
-    ef.por(A0 + 3.7, brilho_sfx(0.07))
-    ef.por(A0 + 5.55, riser(0.65, 0.12))
+    ef.por(A0 + 1.3, W1, 0.5)
+    ef.por(A0 + 3.45, riser(0.7, 0.12))
     for k, p in enumerate(planos):
         sp, t0, t1 = p["spec"], p["t0"], p["t1"]
         d = t1 - t0
@@ -637,13 +626,11 @@ def main():
                 ef.por(ts - 0.1, whoosh(0.5, 0.4, 7))
             else:
                 ef.por(ts, impacto(0.30, grave=1.0 + 0.3 * (len(impactos) % 2)))
-                ef.por(ts, pop(0.8, 0.12))
                 impactos.append(ts)
         for fl in sp.get("flash", []):
             ts = t0 + fl
             if fl <= d and all(abs(ts - u) > 0.35 for u in impactos):
                 ef.por(ts, impacto(0.22, 1.1))
-                ef.por(ts, brilho_sfx(0.04))
                 impactos.append(ts)
         for tm in sp.get("tremores", []):
             ts = t0 + tm["t"]
@@ -654,42 +641,40 @@ def main():
             if em["t"] > d:
                 continue
             tipo = em["tipo"]
-            som = {"!": ding(0.13), "?": boing(0.16), "suor": plip(0.16), "brilho": brilho_sfx(0.05), "raiva": grr(0.12),
-                   "coracao": sino(hz(88), 1.5, 0.06), "choque": impacto(0.15, 1.2)}.get(tipo)
+            som = {"!": impacto(0.13, 1.3), "?": boing(0.16), "suor": plip(0.12), "raiva": grr(0.12),
+                   "choque": impacto(0.15, 1.2)}.get(tipo)
             if som is not None:
                 ef.por(ts, som)
         for o in sp.get("objetos", []):
             tp = o.get("tipo")
             to = o.get("t")
             if tp == "rotulo" and to is not None and 0 <= to < d:
-                ef.por(t0 + to, pop(1.0 + 0.15 * (len(o["texto"]) % 3), 0.16))
+                ef.por(t0 + to - 0.04, whoosh(0.2, 0.10, len(o["texto"]) % 5))
             elif tp == "texto" and to is not None and 0.05 <= to < d:
                 ef.por(t0 + to, thump(0.16))
             elif tp == "calendario":
                 if to is not None and 0.05 <= to < d:
-                    ef.por(t0 + to, pop(0.8, 0.14))
+                    ef.por(t0 + to, thump(0.14))
                 if o.get("para") and o.get("t_vira") is not None and o["t_vira"] < d:
                     ef.por(t0 + o["t_vira"], virar_folha(0.32))
             elif tp == "contador":
                 ta, dd = o.get("t0", 0.0), o.get("dur", 1.0)
-                tt = ta
-                while tt < min(ta + dd, d):
-                    ef.por(t0 + tt, toc(0.09))
-                    tt += 0.055
+                if ta < d:
+                    ef.por(t0 + ta, riser(min(dd, d - ta) + 0.05, 0.07))
                 if ta + dd < d:
-                    ef.por(t0 + ta + dd, ding(0.10))
+                    ef.por(t0 + ta + dd, thump(0.18))
             elif tp == "barra_ano":
                 for te in o.get("extras_t", []):
                     if te < d:
-                        ef.por(t0 + te, pop(1.2, 0.15))
+                        ef.por(t0 + te, thump(0.14))
             elif tp == "linha_tempo":
                 for (_, _, tm) in o.get("marcos", []):
                     if 0 <= tm < d:
-                        ef.por(t0 + tm, pop(1.1, 0.12))
+                        ef.por(t0 + tm - 0.04, whoosh(0.18, 0.08, 3))
             elif tp == "bissexto":
                 for te in o.get("tempos", []):
                     if te < d:
-                        ef.por(t0 + te, pop(0.9, 0.15))
+                        ef.por(t0 + te, thump(0.14))
         if sp.get("fundo") == "reveillon":
             tt = t0 + RNG.uniform(0.2, 0.8)
             while tt < t1 - 0.3:

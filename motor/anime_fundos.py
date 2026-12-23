@@ -843,7 +843,9 @@ class CenaA:
         for em in self.spec.get("emotes", []):
             if em["t"] <= t <= em.get("ate", em["t"] + 1.6) and em["ator"] in cabecas:
                 xa, ya, e, f = cabecas[em["ator"]]
-                A.emote(ctx, em["tipo"], xa + f * em.get("dx", 70) * e, ya + em.get("dy", -110) * e, e * em.get("tam", 1.0), t, em["t"])
+                kq = A.EMOTE_K
+                A.emote(ctx, em["tipo"], xa + f * em.get("dx", 70) * e * kq, ya + em.get("dy", -110) * e * kq,
+                        e * em.get("tam", 1.0) * (1.15 if A.CHIBI else 1.0), t, em["t"])
         # efeitos em coordenadas de tela
         ctx.identity_matrix()
         for fo in self.spec.get("foco", []):

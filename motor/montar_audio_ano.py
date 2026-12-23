@@ -20,7 +20,7 @@ SR = 48000
 TAG = re.compile(r"\[[^\]]*\]")
 PAUSA_VOZ = 0.42          # entre falas de vozes diferentes
 PAUSA_CAPITULO = 1.9      # antes de um capitulo novo (entra o titulo do capitulo)
-ABERTURA = 6.5           # abertura do Infinito_X depois do gancho
+ABERTURA = 4.5           # abertura do Infinito_X (so o logo redondo) depois do gancho
 PAUSAS_EXTRA = {4: 0.45 + ABERTURA, 2: 0.25, 18: 0.25, 22: 0.2, 35: 0.25, 36: 0.3, 38: 0.3, 47: 0.15, 48: 0.25,
                 52: 0.3, 40: 0.35, 59: 0.4}
 

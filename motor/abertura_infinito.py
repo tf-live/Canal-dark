@@ -1,6 +1,6 @@
 """Abertura curta do canal Infinito_X (vai em todos os videos, logo depois da introducao).
-Usa as artes do canal (marca/banner.png e marca/logo.png): mergulho no espaco, banner passando,
-flash, logo entrando com raios de luz e brilho, e o logo 'vindo pra cima' da camera no fim. 6,5 s."""
+So o logo redondo (marca/logo.png): flash, mergulho no espaco, logo entrando com tranco, raios de luz,
+brilho passando e o logo 'vindo pra cima' da camera no fim. 4,5 s."""
 import math
 import os
 import random
@@ -10,7 +10,7 @@ import cv2
 import numpy as np
 
 W, H = 1920, 1080
-DUR = 6.5
+DUR = 4.5
 MARCA = os.environ.get("MARCA_DIR", "/home/claude/canal-dark/marca")
 _cache = {}
 
@@ -122,44 +122,22 @@ def _colar(base, img, mask, cx, cy, escala, alfa=1.0):
 
 
 def quadro(t):
-    if t < 2.75:
-        # banner passando sobre o espaco em dobra
-        base = _espaco(t, vel=1.6 - 0.8 * suave(t / 1.2))
-        ban = _img("banner.png")
-        bh, bw = ban.shape[:2]
-        k_in = suave((t - 0.15) / 0.5)
-        esc = H / bh * (1.10 - 0.06 * suave(t / 2.75))
-        px = W / 2 + (1 - suave(t / 2.75)) * 260 - 130
-        mask = np.full((bh, bw), 255, np.uint8)
-        base = _colar(base, ban, mask, px, H / 2, esc, alfa=k_in)
-        # faixa de luz atravessando
-        x_luz = -400 + (t / 2.75) * (W + 800)
-        luz = np.zeros((H, W), np.float32)
-        cv2.line(luz, (int(x_luz), -50), (int(x_luz - 300), H + 50), 1.0, 90, cv2.LINE_AA)
-        luz = cv2.GaussianBlur(luz, (0, 0), 30)
-        base = np.clip(base.astype(np.float32) + luz[:, :, None] * 70, 0, 255).astype(np.uint8)
-        if t < 0.2:
-            base = cv2.addWeighted(base, t / 0.2, np.full_like(base, 255), 1 - t / 0.2, 0)
-        if t > 2.55:                                      # chicote pro logo
-            k = (t - 2.55) / 0.2
-            base = cv2.blur(base, (int(1 + 120 * k), 1))
-            base = cv2.addWeighted(base, 1 - k * 0.8, np.full_like(base, 255), k * 0.8, 0)
-        return base
-    # logo com raios
-    tl = t - 2.75
-    base = _espaco(t, vel=0.35)
-    k_r = suave(tl / 0.5)
+    """so o logo redondo"""
+    base = _espaco(t, vel=1.4 - 1.0 * suave(t / 1.0))
+    k_r = suave((t - 0.10) / 0.5)
     base = _somar(base, _raios(t, W / 2, H / 2, alfa=k_r))
     img, mask = _logo_rgba()
     esc0 = 760 / img.shape[1]
-    esc = esc0 * (0.55 + 0.45 * ease_back(tl / 0.55, 1.9)) * (1 + 0.025 * math.sin(tl * 3))
-    if t > 5.7:                                           # vem pra cima da camera
-        k = suave((t - 5.7) / 0.8)
+    tl = t - 0.12
+    esc = esc0 * (0.35 + 0.65 * ease_back(tl / 0.55, 1.9)) * (1 + 0.025 * math.sin(t * 3))
+    if t > 3.55:                                          # vem pra cima da camera
+        k = suave((t - 3.55) / 0.8)
         esc *= 1 + 2.6 * k ** 2
-    base = _colar(base, img, mask, W / 2, H / 2, esc)
+    if tl > 0:
+        base = _colar(base, img, mask, W / 2, H / 2, esc)
     # brilho passando no logo
-    if 3.7 <= t <= 4.5:
-        k = (t - 3.7) / 0.8
+    if 1.35 <= t <= 2.15:
+        k = (t - 1.35) / 0.8
         luz = np.zeros((H, W), np.float32)
         x = W / 2 - 500 + 1000 * k
         cv2.line(luz, (int(x + 150), H // 2 - 420), (int(x - 150), H // 2 + 420), 1.0, 70, cv2.LINE_AA)
@@ -167,11 +145,11 @@ def quadro(t):
         circ = np.zeros((H, W), np.float32)
         cv2.circle(circ, (W // 2, H // 2), int(img.shape[1] * esc * 0.49), 1.0, -1, cv2.LINE_AA)
         base = np.clip(base.astype(np.float32) + (luz * circ)[:, :, None] * 120, 0, 255).astype(np.uint8)
-    if tl < 0.18:                                         # flash de entrada
-        k = 1 - tl / 0.18
-        base = cv2.addWeighted(base, 1 - k * 0.85, np.full_like(base, 255), k * 0.85, 0)
-    if t > 6.2:                                           # flash de saida
-        k = (t - 6.2) / 0.3
+    if t < 0.22:                                          # flash de entrada
+        k = 1 - t / 0.22
+        base = cv2.addWeighted(base, 1 - k * 0.9, np.full_like(base, 255), k * 0.9, 0)
+    if t > 4.15:                                          # flash de saida
+        k = min(1.0, (t - 4.15) / 0.3)
         base = cv2.addWeighted(base, 1 - k, np.full_like(base, 255), k, 0)
     return base
 

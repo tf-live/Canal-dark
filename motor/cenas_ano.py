@@ -33,12 +33,17 @@ def mov(t, dur=0.6, **kw):
     return d
 
 
+import anime as _AN
+
+
 def cab_y(escala, chao=CH):
-    return chao - 5.325 * 64 * escala
+    return _AN.cabeca_y(chao, 64 * escala)
 
 
 def close(x, escala=1.0, z=2.2, chao=CH, dy=0.0, z1=None):
-    return cam(z, z1 or z * 1.05, x, cab_y(escala, chao) + 150 / z + dy)
+    k = 0.80 if _AN.CHIBI else 0.86 if _AN.MEIO else 0.92 if _AN.SHONEN else 1.0   # cabeca maior: menos zoom no close
+    folga = 25 if _AN.CHIBI else 16 if _AN.MEIO else 10 if _AN.SHONEN else 0
+    return cam(z * k, (z1 or z * 1.05) * k, x, cab_y(escala, chao) + 150 / z + dy - folga * escala)
 
 
 def O(tipo, **kw):
@@ -218,7 +223,7 @@ def c_que_dia(T):
 def c_cesar_entra(T):
     return S("drama", T, fundo_p={"c1": "#1a0a2a", "c2": "#ffb703"}, entrada="chicote",
              atores=[P("cesar", "cesar", 960, 1.5, olha=1, acoes=[A(0, "decretar", exp="determinado")])],
-             camera=cam(1.35, 1.45, 960, cab_y(1.5) + 220), flash=[0.0],
+             camera=cam(1.15, 1.22, 960, cab_y(1.5) + 180), flash=[0.0],
              foco=[{"t": 0, "ate": T.dur, "cx": 960, "cy": 450, "alfa": 0.3}],
              objetos=[O("texto", texto="JÚLIO CÉSAR", x=450, y=480, t=T.p("julio", padrao=0.3), tam=100, cor="#ffd23a", frente=True)])
 
@@ -291,7 +296,7 @@ def c_total_445(T):
 def c_ultimo_ano(T):
     return S("senado", T, atores=[P("cesar", "cesar", 960, 1.5, olha=1, acoes=[A(0, "decretar", exp="determinado")])],
              camera=cam(1.16, 1.22, 960, cab_y(1.5) + 150),
-             objetos=[R("“O ÚLTIMO ANO DA CONFUSÃO”", 405, 300, 0.3, tam=46)])
+             objetos=[R("“O ÚLTIMO ANO DA CONFUSÃO”", 400, 520, 0.3, tam=46)])
 
 
 def c_povo_promete(T):
@@ -341,8 +346,8 @@ def c_1jan_45(T):
 def c_assassinado(T):
     return S("drama", T, fundo_p={"c1": "#050205", "c2": "#7a0a12"},
              atores=[P("cesar", "cesar", 960, 1.5, olha=1, acoes=[A(0, "triste", exp="triste")])],
-             camera=cam(1.25, 1.35, 960, cab_y(1.5) + 220), flash=[T.p("assass", padrao=0.6)],
-             objetos=[R("IDOS DE MARÇO, 44 a.C.", 1480, 260, T.p("assass", padrao=0.6), tam=48, cor="#ff4d6d", cor_txt="#ffffff")],
+             camera=cam(1.1, 1.18, 960, cab_y(1.5) + 170), flash=[T.p("assass", padrao=0.6)],
+             objetos=[R("IDOS DE MARÇO, 44 a.C.", 1520, 300, T.p("assass", padrao=0.6), tam=48, cor="#ff4d6d", cor_txt="#ffffff")],
              escurece=(T.dur - 0.6, T.dur, 0.5))
 
 
@@ -625,7 +630,7 @@ def c_casamento(T):
 
 
 def c_sueca_fala(T):
-    return S("suecia", T, camera=cam(1.6, 1.68, 1000, cab_y(1.3) + 200), atores=[
+    return S("suecia", T, camera=cam(1.35, 1.42, 1000, cab_y(1.3) + 150), atores=[
         P("sueca", "sueca", 1160, 1.3, olha=-1, acoes=[A(0, "parado", exp="preocupado")], falas=fala(T, "sueca")),
         P("sueco", "sueco", 760, 1.3, olha=1, acoes=[A(0, "pensar", exp="confuso")]),
     ], emotes=[{"t": 1.0, "ator": "sueco", "tipo": "?", "dx": 110, "dy": -30}])

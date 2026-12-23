@@ -20,16 +20,16 @@ def CAL(x, y, s, de, destaque=True):
 
 SPECS = {
     "A": {"fundo": "drama", "fundo_p": {"c1": "#2a0606", "c2": "#ff9a1a"}, "duracao": 10, "camera": cam(1.0, 1.0, 960, 540),
-          "atores": [P("cesar", "cesar", 560, 2.9, olha=1, chao=1480, acoes=[A(0, "apontar", exp="malicioso")])],
+          "atores": [P("cesar", "cesar", 540, 2.85, olha=1, chao=1440, acoes=[A(0, "apontar", exp="malicioso")])],
           "objetos": [CAL(1400, 600, 1.55, (445, "1 ano", "dias!")), TX("O ANO MAIS LONGO", 1370, 150, 88, cor="#ffffff"),
                       R("ACONTECEU!", 400, 130, tam=64, cor="#46c3ff", cor_txt="#06121f", ang=-0.06)],
-          "foco": [{"t": 0, "ate": 99, "cx": 560, "cy": 420, "alfa": 0.25}], "vinheta": 0.45},
+          "foco": [{"t": 0, "ate": 99, "cx": 560, "cy": 420, "alfa": 0.2, "r": 680}], "vinheta": 0.45},
     "B": {"fundo": "drama", "fundo_p": {"c1": "#081a3a", "c2": "#46c3ff"}, "duracao": 10, "camera": cam(1.0, 1.0, 960, 540),
-          "atores": [P("povo", "povo", 560, 3.0, olha=1, chao=1500, acoes=[A(0, "chocado")])],
+          "atores": [P("povo", "povo", 590, 2.85, olha=1, chao=1420, acoes=[A(0, "chocado")])],
           "emotes": [{"t": 0.9, "ator": "povo", "tipo": "!", "dx": 120, "dy": -90, "tam": 1.2}],
           "objetos": [TX("445", 1490, 420, 330, cor="#ffd23a", ang=-0.05), TX("DIAS?!", 1490, 690, 150, cor="#ffffff", ang=-0.05),
                       R("NUM ANO SÓ", 1490, 900, tam=70, cor="#ff4d6d", cor_txt="#ffffff", ang=-0.05)],
-          "foco": [{"t": 0, "ate": 99, "cx": 560, "cy": 420, "alfa": 0.3}], "vinheta": 0.45},
+          "foco": [{"t": 0, "ate": 99, "cx": 600, "cy": 420, "alfa": 0.22, "r": 680}], "vinheta": 0.45},
 }
 
 for nome, sp in SPECS.items():

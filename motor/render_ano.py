@@ -214,6 +214,12 @@ def montar_planos(rot, tempos):
             bl = [(por_i[i]["t0"] - a, por_i[i]["t1"] - a) for i in ids]
             T = C.Tempo(z - a, pal, bl, [por_i[i]["voz"] for i in ids])
             spec = fn(T, **kw)
+            for at in spec.get("atores", []):          # tempo global (boca pela voz) e palavras de cada personagem (gestos)
+                at["_t0"] = a
+                if at.get("falas"):
+                    fl = at["falas"]
+                    at["_pal"] = [(w, p0, p1) for w, p0, p1, kk, v in pal
+                                  if any(f0 - 0.05 <= (p0 + p1) / 2 <= f1 + 0.05 for f0, f1 in fl)]
             planos.append({"t0": a, "t1": z, "spec": spec, "ids": ids, "nome": fn.__name__,
                            "secao": por_i[ids[0]].get("secao") if k == 0 else None})
     # mesmo cenario no plano seguinte: corte seco (dissolver dois enquadramentos do mesmo lugar deixa "fantasma");
@@ -396,6 +402,13 @@ def main():
     rot = json.load(open(a.roteiro, encoding="utf-8"))
     tempos = json.load(open(a.tempos, encoding="utf-8"))
     os.makedirs(a.pasta, exist_ok=True)
+    env = os.path.join(os.path.dirname(os.path.abspath(a.tempos)), "envelope_voz.npy")
+    voz = os.path.join(os.path.dirname(os.path.abspath(a.tempos)), "voz.wav")
+    if not os.path.exists(env) and os.path.exists(voz):
+        import envelope_voz
+        np.save(env, envelope_voz.calcular(voz))
+    if os.path.exists(env):
+        AN.carregar_envelope(env)
     m = Motor(rot, tempos)
     print(f"{len(m.planos)} planos, {tempos['dur'] / 60:.1f} min")
     if a.stills:
