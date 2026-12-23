@@ -132,6 +132,28 @@ def buscar(pedido, relatorio):
     return falhas
 
 
+def enviar(pedido, relatorio):
+    """Manda uma imagem retocada (pasta entrada/) para a biblioteca do vidIQ, pelo link de uso único dela."""
+    falhas = 0
+    for e in pedido.get("enviar", []):
+        u = urllib.parse.urlsplit(str(e.get("url", "")))
+        if u.scheme != "https" or u.hostname != "mcp.vidiq.com" or not u.path.startswith("/mcp/uploads/"):
+            raise PedidoInvalido("envio só é permitido para a biblioteca do vidIQ")
+        arq = _arquivo("entrada/" + str(e.get("arquivo", "")))
+        try:
+            r = urllib.request.Request(e["url"], data=arq.read_bytes(), method="PUT",
+                                       headers={"Content-Type": MIME[arq.suffix.lower()]})
+            with urllib.request.urlopen(r, timeout=120) as resp:
+                ok = 200 <= resp.status < 300
+        except Exception as x:  # noqa: BLE001
+            ok, falhas = False, falhas + 1
+            print(f"  FALHA envio {arq.name}: {str(x)[:200]}", flush=True)
+        relatorio["itens"].append({"item": arq.name, "tipo": "envio", "ok": ok})
+        if ok:
+            print(f"  ok    envio {arq.name}", flush=True)
+    return falhas
+
+
 def custo(tipo, it):
     if tipo == "imagens":
         return PRECO_IMAGEM[it.get("tamanho", "1K")]
@@ -285,7 +307,7 @@ def main(caminho):
         salvar("pedido com erro", str(e))
         return 2
 
-    falhas = buscar(pedido, relatorio)
+    falhas = enviar(pedido, relatorio) + buscar(pedido, relatorio)
     fila, pronto = [], 0
     for tipo, it, n, destino in tarefas(pedido):
         marca = impressao(tipo, it, n)
