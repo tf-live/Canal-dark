@@ -1,16 +1,16 @@
 {
- "texto": "O calendário novo começou em 1º de janeiro de 45 a.C. E César aproveitou pouco. Pouco mais de um ano depois foi assassinado, mas ganhou uma homenagem eterna. O mês em que ele nasceu, Quintiles virou Július. Júlio. E anos depois, o imperador Augusto ganhou o mês seguinte. Cestiles virou Agosto. E aqui cai um mito famoso, o de que Augusto roubou um dia de fevereiro pro mês dele não ficar menor que o de César. É lenda, inventada na Idade Média. Mas por que o ano começa em janeiro? No começo nem começava. O ano romano começava em março. Por isso, setembro tem sete no nome. Outubro, oito. Novembro, nove. Dezembro, dez. Era o sétimo, o oitavo, o nono e o décimo mês. E por que mudou? Por causa de uma guerra. Em 153 a.C. estourou uma rebelião na Espanha, onde hoje fica a Espanha. Roma precisava mandar o novo consul pra lá rapidinho. Mas os consuls só tomavam posse em março. Então anteciparam a posse pra primeiro de janeiro. E o ano novo foi junto. Ou seja, o seu reveillon cai nesse dia por causa de uma burocracia de guerra de mais de dois mil anos atrás. O nome também combinou. Janeiro vem de Jano, o deus romano dos começos, que tinha duas caras. Uma olhando pro ano que passou, outra pro ano que vem. Pronto, calendário consertado. Quase. O ano do sol não tem 365 dias e um quarto. Tem uns 11 minutos a menos. 11 minutos por ano parece nada. Mas a cada 128 anos isso vira um dia inteiro. Em 1582, o calendário já estava 10 dias atrasado. O equinócio, que devia cair perto de 21 de março, caia no dia 11. E isso bagunçava a data da Páscoa. Aí entrou o Papa Gregório XIII. Com a ajuda de astrônomos, ele assinou um documento que literalmente mudou o tempo.",
+ "texto": "O calendário novo começou em 1º de janeiro de 45 a.C. E César aproveitou pouco. Pouco mais de 1 ano depois foi assassinado. Mas ganhou uma homenagem eterna. O mês em que ele nasceu, Quintiles, virou Július, o nosso mês de julho. E anos depois, o Imperador Augusto ganhou o mês seguinte, Cestiles virou Agosto. E aqui cai um mito famoso, O de que Augusto roubou um dia de fevereiro pro mês dele não ficar menor que o de César. É lenda, inventada na Idade Média. Mas por que o ano começa em janeiro? No começo nem começava. O ano romano começava em março. Por isso, setembro tem 7 no nome. Outubro, 8. Novembro, 9. Dezembro, 10. Era o sétimo, o oitavo, o nono e o décimo mês. E por que mudou? Por causa de uma guerra. Em 153 a.C. Estourou uma rebelião lá onde hoje é a Espanha. Roma precisava mandar o novo consul pra lá rapidinho. Mas os consulis só tomavam posse em março. Então, anteciparam a posse pra primeiro de janeiro. E o ano novo foi junto. Ou seja, o seu reveillon cai nesse dia por causa de uma burocracia de guerra de mais de 2.000 anos atrás. O nome também combinou. Janeiro vem de Jano, o deus romano dos começos, que tinha duas caras. Uma olhando pro ano que passou, outra pro ano que vem. Pronto, calendário consertado. Quase. O ano do sol não tem 365 dias e um quarto. Tem uns 11 minutos a menos. 11 minutos por ano parece nada. Mas a cada 128 anos, isso vira um dia em peiro. Em 1582, o calendário já estava 10 dias atrasado. O equinócio, que devia cair perto de 21 de março, caía no dia 11 e isso bagunçava a data da Páscoa. Aí entrou o Papa Gregório XIII. Com a ajuda de astrônomos, ele assinou um documento que literalmente mudou o tempo.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 4.74,
+   "fim": 4.64,
    "texto": "O calendário novo começou em 1º de janeiro de 45 a.C.",
    "palavras": [
     {
      "w": "O",
      "ini": 0.0,
      "fim": 0.14,
-     "p": 0.71
+     "p": 0.74
     },
     {
      "w": "calendário",
@@ -21,128 +21,128 @@
     {
      "w": "novo",
      "ini": 0.56,
-     "fim": 0.88,
-     "p": 0.99
-    },
-    {
-     "w": "começou",
-     "ini": 0.88,
-     "fim": 1.36,
+     "fim": 0.9,
      "p": 0.98
     },
     {
+     "w": "começou",
+     "ini": 0.9,
+     "fim": 1.4,
+     "p": 0.97
+    },
+    {
      "w": "em",
-     "ini": 1.36,
-     "fim": 1.58,
+     "ini": 1.4,
+     "fim": 1.6,
      "p": 0.99
     },
     {
      "w": "1º",
-     "ini": 1.58,
-     "fim": 2.2,
-     "p": 0.7
+     "ini": 1.6,
+     "fim": 2.18,
+     "p": 0.71
     },
     {
      "w": "de",
-     "ini": 2.2,
-     "fim": 2.28,
+     "ini": 2.18,
+     "fim": 2.26,
      "p": 1.0
     },
     {
      "w": "janeiro",
-     "ini": 2.28,
-     "fim": 2.76,
-     "p": 0.99
+     "ini": 2.26,
+     "fim": 2.7,
+     "p": 0.98
     },
     {
      "w": "de",
-     "ini": 2.76,
-     "fim": 2.92,
-     "p": 0.93
+     "ini": 2.7,
+     "fim": 2.86,
+     "p": 0.94
     },
     {
      "w": "45",
-     "ini": 2.92,
-     "fim": 3.72,
+     "ini": 2.86,
+     "fim": 3.62,
      "p": 0.99
     },
     {
      "w": "a",
-     "ini": 3.72,
-     "fim": 4.22,
-     "p": 0.67
+     "ini": 3.62,
+     "fim": 4.1,
+     "p": 0.59
     },
     {
      "w": ".C.",
-     "ini": 4.22,
-     "fim": 4.74,
-     "p": 0.92
+     "ini": 4.1,
+     "fim": 4.64,
+     "p": 0.93
     }
    ]
   },
   {
-   "ini": 5.34,
-   "fim": 6.92,
+   "ini": 5.32,
+   "fim": 6.9,
    "texto": "E César aproveitou pouco.",
    "palavras": [
     {
      "w": "E",
-     "ini": 5.34,
-     "fim": 5.48,
-     "p": 0.43
+     "ini": 5.32,
+     "fim": 5.44,
+     "p": 0.5
     },
     {
      "w": "César",
-     "ini": 5.48,
-     "fim": 5.98,
-     "p": 0.96
+     "ini": 5.44,
+     "fim": 5.94,
+     "p": 0.95
     },
     {
      "w": "aproveitou",
-     "ini": 5.98,
-     "fim": 6.52,
+     "ini": 5.94,
+     "fim": 6.5,
      "p": 1.0
     },
     {
      "w": "pouco.",
-     "ini": 6.52,
-     "fim": 6.92,
-     "p": 0.98
+     "ini": 6.5,
+     "fim": 6.9,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 7.32,
-   "fim": 12.82,
-   "texto": "Pouco mais de um ano depois foi assassinado, mas ganhou uma homenagem eterna.",
+   "ini": 7.3,
+   "fim": 10.2,
+   "texto": "Pouco mais de 1 ano depois foi assassinado.",
    "palavras": [
     {
      "w": "Pouco",
-     "ini": 7.32,
-     "fim": 7.62,
-     "p": 0.98
+     "ini": 7.3,
+     "fim": 7.58,
+     "p": 0.96
     },
     {
      "w": "mais",
-     "ini": 7.62,
-     "fim": 7.86,
+     "ini": 7.58,
+     "fim": 7.84,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 7.86,
+     "ini": 7.84,
      "fim": 8.04,
      "p": 1.0
     },
     {
-     "w": "um",
+     "w": "1",
      "ini": 8.04,
-     "fim": 8.2,
-     "p": 0.54
+     "fim": 8.24,
+     "p": 0.55
     },
     {
      "w": "ano",
-     "ini": 8.2,
+     "ini": 8.24,
      "fim": 8.42,
      "p": 1.0
     },
@@ -150,1397 +150,1445 @@
      "w": "depois",
      "ini": 8.42,
      "fim": 8.84,
-     "p": 1.0
+     "p": 0.99
     },
     {
      "w": "foi",
      "ini": 8.84,
-     "fim": 9.38,
-     "p": 0.56
+     "fim": 9.4,
+     "p": 0.61
     },
     {
-     "w": "assassinado,",
-     "ini": 9.38,
-     "fim": 10.24,
+     "w": "assassinado.",
+     "ini": 9.4,
+     "fim": 10.2,
      "p": 0.99
-    },
+    }
+   ]
+  },
+  {
+   "ini": 10.6,
+   "fim": 12.74,
+   "texto": "Mas ganhou uma homenagem eterna.",
+   "palavras": [
     {
-     "w": "mas",
-     "ini": 10.72,
-     "fim": 11.1,
-     "p": 0.98
+     "w": "Mas",
+     "ini": 10.6,
+     "fim": 10.92,
+     "p": 0.97
     },
     {
      "w": "ganhou",
-     "ini": 11.1,
-     "fim": 11.52,
-     "p": 0.99
+     "ini": 10.92,
+     "fim": 11.36,
+     "p": 0.98
     },
     {
      "w": "uma",
-     "ini": 11.52,
-     "fim": 11.66,
+     "ini": 11.36,
+     "fim": 11.52,
      "p": 1.0
     },
     {
      "w": "homenagem",
-     "ini": 11.66,
-     "fim": 12.16,
-     "p": 0.99
+     "ini": 11.52,
+     "fim": 12.08,
+     "p": 1.0
     },
     {
      "w": "eterna.",
-     "ini": 12.16,
-     "fim": 12.82,
-     "p": 0.97
+     "ini": 12.08,
+     "fim": 12.74,
+     "p": 0.96
     }
    ]
   },
   {
-   "ini": 13.28,
-   "fim": 16.76,
-   "texto": "O mês em que ele nasceu, Quintiles virou Július.",
+   "ini": 13.2,
+   "fim": 18.06,
+   "texto": "O mês em que ele nasceu, Quintiles, virou Július, o nosso mês de julho.",
    "palavras": [
     {
      "w": "O",
-     "ini": 13.28,
-     "fim": 13.36,
-     "p": 0.98
+     "ini": 13.2,
+     "fim": 13.3,
+     "p": 0.97
     },
     {
      "w": "mês",
-     "ini": 13.36,
-     "fim": 13.62,
+     "ini": 13.3,
+     "fim": 13.56,
      "p": 1.0
     },
     {
      "w": "em",
-     "ini": 13.62,
-     "fim": 13.82,
+     "ini": 13.56,
+     "fim": 13.74,
      "p": 0.99
     },
     {
      "w": "que",
-     "ini": 13.82,
-     "fim": 13.9,
+     "ini": 13.74,
+     "fim": 13.82,
      "p": 1.0
     },
     {
      "w": "ele",
-     "ini": 13.9,
-     "fim": 13.98,
+     "ini": 13.82,
+     "fim": 13.92,
      "p": 0.99
     },
     {
      "w": "nasceu,",
-     "ini": 13.98,
-     "fim": 14.4,
+     "ini": 13.92,
+     "fim": 14.34,
      "p": 1.0
     },
     {
-     "w": "Quintiles",
-     "ini": 14.8,
-     "fim": 15.24,
-     "p": 0.85
+     "w": "Quintiles,",
+     "ini": 14.68,
+     "fim": 15.16,
+     "p": 0.78
     },
     {
      "w": "virou",
-     "ini": 15.24,
-     "fim": 15.96,
-     "p": 0.95
+     "ini": 15.58,
+     "fim": 15.86,
+     "p": 0.99
     },
     {
-     "w": "Július.",
-     "ini": 15.96,
-     "fim": 16.76,
-     "p": 0.77
-    }
-   ]
-  },
-  {
-   "ini": 17.04,
-   "fim": 17.52,
-   "texto": "Júlio.",
-   "palavras": [
+     "w": "Július,",
+     "ini": 15.86,
+     "fim": 16.56,
+     "p": 0.75
+    },
     {
-     "w": "Júlio.",
-     "ini": 17.04,
-     "fim": 17.52,
-     "p": 0.95
+     "w": "o",
+     "ini": 16.82,
+     "fim": 16.96,
+     "p": 0.97
+    },
+    {
+     "w": "nosso",
+     "ini": 16.96,
+     "fim": 17.24,
+     "p": 0.98
+    },
+    {
+     "w": "mês",
+     "ini": 17.24,
+     "fim": 17.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 17.5,
+     "fim": 17.68,
+     "p": 1.0
+    },
+    {
+     "w": "julho.",
+     "ini": 17.68,
+     "fim": 18.06,
+     "p": 0.68
     }
    ]
   },
   {
-   "ini": 17.94,
-   "fim": 21.04,
-   "texto": "E anos depois, o imperador Augusto ganhou o mês seguinte.",
+   "ini": 18.46,
+   "fim": 21.48,
+   "texto": "E anos depois, o Imperador Augusto ganhou o mês seguinte,",
    "palavras": [
     {
      "w": "E",
-     "ini": 17.94,
-     "fim": 18.1,
+     "ini": 18.46,
+     "fim": 18.56,
      "p": 0.97
     },
     {
      "w": "anos",
-     "ini": 18.1,
-     "fim": 18.28,
-     "p": 0.66
+     "ini": 18.56,
+     "fim": 18.76,
+     "p": 0.79
     },
     {
      "w": "depois,",
-     "ini": 18.28,
-     "fim": 18.64,
+     "ini": 18.76,
+     "fim": 19.12,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 19.0,
-     "fim": 19.08,
-     "p": 0.96
+     "ini": 19.5,
+     "fim": 19.58,
+     "p": 0.97
     },
     {
-     "w": "imperador",
-     "ini": 19.08,
-     "fim": 19.5,
-     "p": 0.74
+     "w": "Imperador",
+     "ini": 19.58,
+     "fim": 19.98,
+     "p": 0.75
     },
     {
      "w": "Augusto",
-     "ini": 19.5,
-     "fim": 20.14,
+     "ini": 19.98,
+     "fim": 20.58,
      "p": 1.0
     },
     {
      "w": "ganhou",
-     "ini": 20.14,
-     "fim": 20.48,
-     "p": 0.99
+     "ini": 20.58,
+     "fim": 20.9,
+     "p": 0.98
     },
     {
      "w": "o",
-     "ini": 20.48,
-     "fim": 20.62,
-     "p": 0.82
+     "ini": 20.9,
+     "fim": 21.02,
+     "p": 0.92
     },
     {
      "w": "mês",
-     "ini": 20.62,
-     "fim": 20.72,
+     "ini": 21.02,
+     "fim": 21.2,
      "p": 1.0
     },
     {
-     "w": "seguinte.",
-     "ini": 20.72,
-     "fim": 21.04,
+     "w": "seguinte,",
+     "ini": 21.2,
+     "fim": 21.48,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 21.6,
-   "fim": 23.58,
+   "ini": 22.02,
+   "fim": 23.72,
    "texto": "Cestiles virou Agosto.",
    "palavras": [
     {
      "w": "Cestiles",
-     "ini": 21.6,
-     "fim": 22.2,
-     "p": 0.89
+     "ini": 22.02,
+     "fim": 22.64,
+     "p": 0.83
     },
     {
      "w": "virou",
-     "ini": 22.2,
-     "fim": 22.88,
-     "p": 0.99
+     "ini": 22.64,
+     "fim": 23.22,
+     "p": 0.94
     },
     {
      "w": "Agosto.",
-     "ini": 22.88,
-     "fim": 23.58,
-     "p": 0.79
+     "ini": 23.22,
+     "fim": 23.72,
+     "p": 0.75
     }
    ]
   },
   {
-   "ini": 24.02,
-   "fim": 28.84,
-   "texto": "E aqui cai um mito famoso, o de que Augusto roubou um dia de fevereiro",
+   "ini": 24.12,
+   "fim": 25.92,
+   "texto": "E aqui cai um mito famoso,",
    "palavras": [
     {
      "w": "E",
-     "ini": 24.02,
-     "fim": 24.2,
+     "ini": 24.12,
+     "fim": 24.28,
      "p": 0.99
     },
     {
      "w": "aqui",
-     "ini": 24.2,
-     "fim": 24.5,
-     "p": 0.93
+     "ini": 24.28,
+     "fim": 24.6,
+     "p": 0.95
     },
     {
      "w": "cai",
-     "ini": 24.5,
-     "fim": 24.82,
-     "p": 0.92
+     "ini": 24.6,
+     "fim": 24.88,
+     "p": 0.94
     },
     {
      "w": "um",
-     "ini": 24.82,
-     "fim": 25.02,
-     "p": 0.98
+     "ini": 24.88,
+     "fim": 25.08,
+     "p": 0.97
     },
     {
      "w": "mito",
-     "ini": 25.02,
-     "fim": 25.36,
+     "ini": 25.08,
+     "fim": 25.4,
      "p": 0.99
     },
     {
      "w": "famoso,",
-     "ini": 25.36,
-     "fim": 25.82,
+     "ini": 25.4,
+     "fim": 25.92,
      "p": 0.99
-    },
+    }
+   ]
+  },
+  {
+   "ini": 25.92,
+   "fim": 31.18,
+   "texto": "O de que Augusto roubou um dia de fevereiro pro mês dele não ficar menor que o de César.",
+   "palavras": [
     {
-     "w": "o",
-     "ini": 26.36,
-     "fim": 26.48,
-     "p": 0.91
+     "w": "O",
+     "ini": 25.92,
+     "fim": 26.44,
+     "p": 0.41
     },
     {
      "w": "de",
-     "ini": 26.48,
+     "ini": 26.44,
      "fim": 26.54,
-     "p": 0.98
+     "p": 0.89
     },
     {
      "w": "que",
      "ini": 26.54,
      "fim": 26.64,
-     "p": 0.99
+     "p": 0.9
     },
     {
      "w": "Augusto",
      "ini": 26.64,
-     "fim": 27.2,
-     "p": 0.99
+     "fim": 27.22,
+     "p": 0.96
     },
     {
      "w": "roubou",
-     "ini": 27.2,
-     "fim": 27.64,
-     "p": 0.99
+     "ini": 27.22,
+     "fim": 27.58,
+     "p": 1.0
     },
     {
      "w": "um",
-     "ini": 27.64,
-     "fim": 27.88,
-     "p": 0.99
+     "ini": 27.58,
+     "fim": 27.8,
+     "p": 0.98
     },
     {
      "w": "dia",
-     "ini": 27.88,
-     "fim": 28.12,
+     "ini": 27.8,
+     "fim": 28.0,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 28.12,
-     "fim": 28.26,
+     "ini": 28.0,
+     "fim": 28.14,
      "p": 1.0
     },
     {
      "w": "fevereiro",
-     "ini": 28.26,
-     "fim": 28.84,
-     "p": 0.93
-    }
-   ]
-  },
-  {
-   "ini": 28.84,
-   "fim": 31.38,
-   "texto": "pro mês dele não ficar menor que o de César.",
-   "palavras": [
+     "ini": 28.14,
+     "fim": 28.66,
+     "p": 0.97
+    },
     {
      "w": "pro",
-     "ini": 28.84,
-     "fim": 29.06,
-     "p": 0.36
+     "ini": 28.66,
+     "fim": 28.9,
+     "p": 0.64
     },
     {
      "w": "mês",
-     "ini": 29.06,
-     "fim": 29.32,
+     "ini": 28.9,
+     "fim": 29.14,
      "p": 0.99
     },
     {
      "w": "dele",
-     "ini": 29.32,
-     "fim": 29.58,
+     "ini": 29.14,
+     "fim": 29.38,
      "p": 0.99
     },
     {
      "w": "não",
-     "ini": 29.58,
-     "fim": 29.84,
-     "p": 0.96
+     "ini": 29.38,
+     "fim": 29.62,
+     "p": 0.98
     },
     {
      "w": "ficar",
-     "ini": 29.84,
-     "fim": 30.16,
+     "ini": 29.62,
+     "fim": 29.92,
      "p": 1.0
     },
     {
      "w": "menor",
-     "ini": 30.16,
-     "fim": 30.6,
+     "ini": 29.92,
+     "fim": 30.4,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 30.6,
-     "fim": 30.78,
-     "p": 0.97
+     "ini": 30.4,
+     "fim": 30.58,
+     "p": 0.98
     },
     {
      "w": "o",
-     "ini": 30.78,
-     "fim": 30.84,
-     "p": 1.0
+     "ini": 30.58,
+     "fim": 30.64,
+     "p": 0.99
     },
     {
      "w": "de",
-     "ini": 30.84,
-     "fim": 30.98,
+     "ini": 30.64,
+     "fim": 30.74,
      "p": 1.0
     },
     {
      "w": "César.",
-     "ini": 30.98,
-     "fim": 31.38,
-     "p": 0.98
+     "ini": 30.74,
+     "fim": 31.18,
+     "p": 0.95
     }
    ]
   },
   {
-   "ini": 31.68,
-   "fim": 34.02,
+   "ini": 31.38,
+   "fim": 33.78,
    "texto": "É lenda, inventada na Idade Média.",
    "palavras": [
     {
      "w": "É",
-     "ini": 31.68,
-     "fim": 31.88,
+     "ini": 31.38,
+     "fim": 31.62,
      "p": 0.98
     },
     {
      "w": "lenda,",
-     "ini": 31.88,
-     "fim": 32.34,
+     "ini": 31.62,
+     "fim": 32.04,
      "p": 0.99
     },
     {
      "w": "inventada",
-     "ini": 32.58,
-     "fim": 33.14,
+     "ini": 32.32,
+     "fim": 32.9,
      "p": 1.0
     },
     {
      "w": "na",
-     "ini": 33.14,
-     "fim": 33.3,
-     "p": 1.0
+     "ini": 32.9,
+     "fim": 33.06,
+     "p": 0.99
     },
     {
      "w": "Idade",
-     "ini": 33.3,
-     "fim": 33.58,
-     "p": 0.79
+     "ini": 33.06,
+     "fim": 33.34,
+     "p": 0.74
     },
     {
      "w": "Média.",
-     "ini": 33.58,
-     "fim": 34.02,
-     "p": 0.96
+     "ini": 33.34,
+     "fim": 33.78,
+     "p": 0.92
     }
    ]
   },
   {
-   "ini": 34.42,
-   "fim": 36.84,
+   "ini": 34.08,
+   "fim": 36.48,
    "texto": "Mas por que o ano começa em janeiro?",
    "palavras": [
     {
      "w": "Mas",
-     "ini": 34.42,
-     "fim": 34.68,
-     "p": 0.98
+     "ini": 34.08,
+     "fim": 34.46,
+     "p": 0.97
     },
     {
      "w": "por",
-     "ini": 34.68,
-     "fim": 35.12,
+     "ini": 34.46,
+     "fim": 34.88,
      "p": 0.49
     },
     {
      "w": "que",
-     "ini": 35.12,
-     "fim": 35.42,
-     "p": 0.93
+     "ini": 34.88,
+     "fim": 35.08,
+     "p": 0.97
     },
     {
      "w": "o",
-     "ini": 35.42,
-     "fim": 35.6,
+     "ini": 35.08,
+     "fim": 35.26,
      "p": 0.99
     },
     {
      "w": "ano",
-     "ini": 35.6,
-     "fim": 35.74,
+     "ini": 35.26,
+     "fim": 35.4,
      "p": 1.0
     },
     {
      "w": "começa",
-     "ini": 35.74,
-     "fim": 36.06,
-     "p": 0.88
+     "ini": 35.4,
+     "fim": 35.8,
+     "p": 0.93
     },
     {
      "w": "em",
-     "ini": 36.06,
-     "fim": 36.32,
+     "ini": 35.8,
+     "fim": 36.04,
      "p": 1.0
     },
     {
      "w": "janeiro?",
-     "ini": 36.32,
-     "fim": 36.84,
-     "p": 0.96
+     "ini": 36.04,
+     "fim": 36.48,
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 37.26,
-   "fim": 39.02,
+   "ini": 36.9,
+   "fim": 38.56,
    "texto": "No começo nem começava.",
    "palavras": [
     {
      "w": "No",
-     "ini": 37.26,
-     "fim": 37.38,
+     "ini": 36.9,
+     "fim": 37.04,
      "p": 0.97
     },
     {
      "w": "começo",
-     "ini": 37.38,
-     "fim": 37.82,
-     "p": 1.0
+     "ini": 37.04,
+     "fim": 37.52,
+     "p": 0.99
     },
     {
      "w": "nem",
-     "ini": 37.82,
-     "fim": 38.36,
-     "p": 0.71
+     "ini": 37.52,
+     "fim": 37.9,
+     "p": 0.81
     },
     {
      "w": "começava.",
-     "ini": 38.36,
-     "fim": 39.02,
+     "ini": 37.9,
+     "fim": 38.56,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 39.4,
-   "fim": 41.32,
+   "ini": 38.88,
+   "fim": 40.84,
    "texto": "O ano romano começava em março.",
    "palavras": [
     {
      "w": "O",
-     "ini": 39.4,
-     "fim": 39.52,
+     "ini": 38.88,
+     "fim": 39.04,
      "p": 0.98
     },
     {
      "w": "ano",
-     "ini": 39.52,
-     "fim": 39.66,
-     "p": 0.98
+     "ini": 39.04,
+     "fim": 39.2,
+     "p": 0.96
     },
     {
      "w": "romano",
-     "ini": 39.66,
-     "fim": 40.1,
-     "p": 0.95
+     "ini": 39.2,
+     "fim": 39.64,
+     "p": 0.97
     },
     {
      "w": "começava",
-     "ini": 40.1,
-     "fim": 40.64,
+     "ini": 39.64,
+     "fim": 40.18,
      "p": 0.99
     },
     {
      "w": "em",
-     "ini": 40.64,
-     "fim": 40.78,
+     "ini": 40.18,
+     "fim": 40.32,
      "p": 1.0
     },
     {
      "w": "março.",
-     "ini": 40.78,
-     "fim": 41.32,
-     "p": 0.96
+     "ini": 40.32,
+     "fim": 40.84,
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 41.68,
-   "fim": 43.76,
-   "texto": "Por isso, setembro tem sete no nome.",
+   "ini": 41.08,
+   "fim": 43.28,
+   "texto": "Por isso, setembro tem 7 no nome.",
    "palavras": [
     {
      "w": "Por",
-     "ini": 41.68,
-     "fim": 41.82,
+     "ini": 41.08,
+     "fim": 41.28,
      "p": 0.98
     },
     {
      "w": "isso,",
-     "ini": 41.82,
-     "fim": 42.04,
+     "ini": 41.28,
+     "fim": 41.5,
      "p": 1.0
     },
     {
      "w": "setembro",
-     "ini": 42.08,
-     "fim": 42.64,
-     "p": 0.84
+     "ini": 41.56,
+     "fim": 42.14,
+     "p": 0.88
     },
     {
      "w": "tem",
-     "ini": 42.64,
-     "fim": 42.86,
+     "ini": 42.14,
+     "fim": 42.34,
      "p": 0.99
     },
     {
-     "w": "sete",
-     "ini": 42.86,
-     "fim": 43.38,
-     "p": 0.75
+     "w": "7",
+     "ini": 42.34,
+     "fim": 42.82,
+     "p": 0.41
     },
     {
      "w": "no",
-     "ini": 43.38,
-     "fim": 43.48,
-     "p": 0.9
+     "ini": 42.82,
+     "fim": 43.0,
+     "p": 0.98
     },
     {
      "w": "nome.",
-     "ini": 43.48,
-     "fim": 43.76,
-     "p": 1.0
+     "ini": 43.0,
+     "fim": 43.28,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 44.1,
-   "fim": 45.12,
-   "texto": "Outubro, oito.",
+   "ini": 43.62,
+   "fim": 44.58,
+   "texto": "Outubro, 8.",
    "palavras": [
     {
      "w": "Outubro,",
-     "ini": 44.1,
-     "fim": 44.6,
+     "ini": 43.62,
+     "fim": 44.14,
      "p": 0.97
     },
     {
-     "w": "oito.",
-     "ini": 44.86,
-     "fim": 45.12,
-     "p": 0.95
+     "w": "8.",
+     "ini": 44.38,
+     "fim": 44.58,
+     "p": 0.67
     }
    ]
   },
   {
-   "ini": 45.48,
-   "fim": 46.46,
-   "texto": "Novembro, nove.",
+   "ini": 44.98,
+   "fim": 46.04,
+   "texto": "Novembro, 9.",
    "palavras": [
     {
      "w": "Novembro,",
-     "ini": 45.48,
-     "fim": 45.98,
-     "p": 0.87
+     "ini": 44.98,
+     "fim": 45.5,
+     "p": 0.82
     },
     {
-     "w": "nove.",
-     "ini": 46.24,
-     "fim": 46.46,
-     "p": 0.99
+     "w": "9.",
+     "ini": 45.76,
+     "fim": 46.04,
+     "p": 0.98
     }
    ]
   },
   {
-   "ini": 46.92,
-   "fim": 47.82,
-   "texto": "Dezembro, dez.",
+   "ini": 46.44,
+   "fim": 47.44,
+   "texto": "Dezembro, 10.",
    "palavras": [
     {
      "w": "Dezembro,",
-     "ini": 46.92,
-     "fim": 47.44,
-     "p": 0.93
+     "ini": 46.44,
+     "fim": 46.96,
+     "p": 0.95
     },
     {
-     "w": "dez.",
-     "ini": 47.66,
-     "fim": 47.82,
+     "w": "10.",
+     "ini": 47.2,
+     "fim": 47.44,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 48.38,
-   "fim": 52.04,
+   "ini": 47.9,
+   "fim": 51.42,
    "texto": "Era o sétimo, o oitavo, o nono e o décimo mês.",
    "palavras": [
     {
      "w": "Era",
-     "ini": 48.38,
-     "fim": 48.6,
-     "p": 0.46
+     "ini": 47.9,
+     "fim": 48.1,
+     "p": 0.86
     },
     {
      "w": "o",
-     "ini": 48.6,
-     "fim": 48.8,
-     "p": 0.9
+     "ini": 48.1,
+     "fim": 48.26,
+     "p": 0.69
     },
     {
      "w": "sétimo,",
-     "ini": 48.8,
-     "fim": 49.36,
+     "ini": 48.26,
+     "fim": 48.8,
      "p": 0.96
     },
     {
      "w": "o",
-     "ini": 49.68,
-     "fim": 49.72,
-     "p": 1.0
+     "ini": 49.06,
+     "fim": 49.12,
+     "p": 0.96
     },
     {
      "w": "oitavo,",
-     "ini": 49.72,
-     "fim": 50.22,
+     "ini": 49.12,
+     "fim": 49.58,
      "p": 0.99
     },
     {
      "w": "o",
-     "ini": 50.5,
-     "fim": 50.62,
-     "p": 0.99
+     "ini": 49.86,
+     "fim": 49.96,
+     "p": 0.98
     },
     {
      "w": "nono",
-     "ini": 50.62,
-     "fim": 51.02,
+     "ini": 49.96,
+     "fim": 50.4,
      "p": 0.94
     },
     {
      "w": "e",
-     "ini": 51.02,
-     "fim": 51.24,
-     "p": 0.86
+     "ini": 50.4,
+     "fim": 50.58,
+     "p": 0.79
     },
     {
      "w": "o",
-     "ini": 51.24,
-     "fim": 51.38,
+     "ini": 50.58,
+     "fim": 50.7,
      "p": 1.0
     },
     {
      "w": "décimo",
-     "ini": 51.38,
-     "fim": 51.8,
-     "p": 1.0
+     "ini": 50.7,
+     "fim": 51.16,
+     "p": 0.99
     },
     {
      "w": "mês.",
-     "ini": 51.8,
-     "fim": 52.04,
-     "p": 1.0
+     "ini": 51.16,
+     "fim": 51.42,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 52.64,
-   "fim": 53.72,
+   "ini": 51.98,
+   "fim": 53.0,
    "texto": "E por que mudou?",
    "palavras": [
     {
      "w": "E",
-     "ini": 52.64,
-     "fim": 52.88,
+     "ini": 51.98,
+     "fim": 52.24,
      "p": 0.97
     },
     {
      "w": "por",
-     "ini": 52.88,
-     "fim": 53.14,
-     "p": 0.96
-    },
-    {
-     "w": "que",
-     "ini": 53.14,
-     "fim": 53.38,
+     "ini": 52.24,
+     "fim": 52.5,
      "p": 0.94
     },
     {
+     "w": "que",
+     "ini": 52.5,
+     "fim": 52.68,
+     "p": 0.95
+    },
+    {
      "w": "mudou?",
-     "ini": 53.38,
-     "fim": 53.72,
+     "ini": 52.68,
+     "fim": 53.0,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 54.16,
-   "fim": 55.4,
+   "ini": 53.42,
+   "fim": 54.68,
    "texto": "Por causa de uma guerra.",
    "palavras": [
     {
      "w": "Por",
-     "ini": 54.16,
-     "fim": 54.32,
+     "ini": 53.42,
+     "fim": 53.58,
      "p": 0.97
     },
     {
      "w": "causa",
-     "ini": 54.32,
-     "fim": 54.6,
+     "ini": 53.58,
+     "fim": 53.86,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 54.6,
-     "fim": 54.82,
+     "ini": 53.86,
+     "fim": 54.1,
      "p": 1.0
     },
     {
      "w": "uma",
-     "ini": 54.82,
-     "fim": 54.96,
+     "ini": 54.1,
+     "fim": 54.24,
      "p": 1.0
     },
     {
      "w": "guerra.",
-     "ini": 54.96,
-     "fim": 55.4,
-     "p": 1.0
+     "ini": 54.24,
+     "fim": 54.68,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 55.4,
-   "fim": 57.76,
+   "ini": 54.68,
+   "fim": 57.08,
    "texto": "Em 153 a.C.",
    "palavras": [
     {
      "w": "Em",
-     "ini": 55.4,
-     "fim": 55.94,
-     "p": 0.35
+     "ini": 54.68,
+     "fim": 55.24,
+     "p": 0.67
     },
     {
      "w": "153",
-     "ini": 55.94,
-     "fim": 57.1,
+     "ini": 55.24,
+     "fim": 56.4,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 57.1,
-     "fim": 57.32,
-     "p": 0.8
+     "ini": 56.4,
+     "fim": 56.66,
+     "p": 0.78
     },
     {
      "w": ".C.",
-     "ini": 57.32,
-     "fim": 57.76,
-     "p": 0.95
+     "ini": 56.66,
+     "fim": 57.08,
+     "p": 0.96
     }
    ]
   },
   {
-   "ini": 58.24,
-   "fim": 61.62,
-   "texto": "estourou uma rebelião na Espanha, onde hoje fica a Espanha.",
+   "ini": 57.62,
+   "fim": 60.22,
+   "texto": "Estourou uma rebelião lá onde hoje é a Espanha.",
    "palavras": [
     {
-     "w": "estourou",
-     "ini": 58.24,
-     "fim": 58.64,
-     "p": 0.86
+     "w": "Estourou",
+     "ini": 57.62,
+     "fim": 58.02,
+     "p": 0.55
     },
     {
      "w": "uma",
-     "ini": 58.64,
-     "fim": 58.8,
+     "ini": 58.02,
+     "fim": 58.16,
      "p": 1.0
     },
     {
      "w": "rebelião",
-     "ini": 58.8,
-     "fim": 59.32,
+     "ini": 58.16,
+     "fim": 58.64,
      "p": 0.98
     },
     {
-     "w": "na",
-     "ini": 59.32,
-     "fim": 59.5,
-     "p": 0.99
-    },
-    {
-     "w": "Espanha,",
-     "ini": 59.5,
-     "fim": 60.04,
-     "p": 0.88
+     "w": "lá",
+     "ini": 58.64,
+     "fim": 58.96,
+     "p": 0.94
     },
     {
      "w": "onde",
-     "ini": 60.22,
-     "fim": 60.42,
-     "p": 0.99
+     "ini": 58.96,
+     "fim": 59.22,
+     "p": 0.96
     },
     {
      "w": "hoje",
-     "ini": 60.42,
-     "fim": 60.72,
-     "p": 0.98
-    },
-    {
-     "w": "fica",
-     "ini": 60.72,
-     "fim": 61.04,
-     "p": 1.0
-    },
-    {
-     "w": "a",
-     "ini": 61.04,
-     "fim": 61.18,
+     "ini": 59.22,
+     "fim": 59.52,
      "p": 0.97
     },
     {
-     "w": "Espanha.",
-     "ini": 61.18,
-     "fim": 61.62,
+     "w": "é",
+     "ini": 59.52,
+     "fim": 59.66,
      "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 59.66,
+     "fim": 59.72,
+     "p": 0.94
+    },
+    {
+     "w": "Espanha.",
+     "ini": 59.72,
+     "fim": 60.22,
+     "p": 0.98
     }
    ]
   },
   {
-   "ini": 61.92,
-   "fim": 65.16,
+   "ini": 60.5,
+   "fim": 63.76,
    "texto": "Roma precisava mandar o novo consul pra lá rapidinho.",
    "palavras": [
     {
      "w": "Roma",
-     "ini": 61.92,
-     "fim": 62.24,
+     "ini": 60.5,
+     "fim": 60.82,
      "p": 0.97
     },
     {
      "w": "precisava",
-     "ini": 62.24,
-     "fim": 62.78,
-     "p": 1.0
+     "ini": 60.82,
+     "fim": 61.38,
+     "p": 0.99
     },
     {
      "w": "mandar",
-     "ini": 62.78,
-     "fim": 63.1,
+     "ini": 61.38,
+     "fim": 61.7,
      "p": 0.99
     },
     {
      "w": "o",
-     "ini": 63.1,
-     "fim": 63.3,
-     "p": 0.63
+     "ini": 61.7,
+     "fim": 61.9,
+     "p": 0.52
     },
     {
      "w": "novo",
-     "ini": 63.3,
-     "fim": 63.54,
+     "ini": 61.9,
+     "fim": 62.12,
      "p": 0.98
     },
     {
      "w": "consul",
-     "ini": 63.54,
-     "fim": 64.04,
-     "p": 0.71
+     "ini": 62.12,
+     "fim": 62.6,
+     "p": 0.73
     },
     {
      "w": "pra",
-     "ini": 64.04,
-     "fim": 64.2,
-     "p": 0.36
+     "ini": 62.6,
+     "fim": 62.78,
+     "p": 0.5
     },
     {
      "w": "lá",
-     "ini": 64.2,
-     "fim": 64.38,
+     "ini": 62.78,
+     "fim": 62.94,
      "p": 0.99
     },
     {
      "w": "rapidinho.",
-     "ini": 64.38,
-     "fim": 65.16,
+     "ini": 62.94,
+     "fim": 63.76,
      "p": 0.98
     }
    ]
   },
   {
-   "ini": 65.44,
-   "fim": 68.2,
-   "texto": "Mas os consuls só tomavam posse em março.",
+   "ini": 63.98,
+   "fim": 66.52,
+   "texto": "Mas os consulis só tomavam posse em março.",
    "palavras": [
     {
      "w": "Mas",
-     "ini": 65.44,
-     "fim": 65.72,
+     "ini": 63.98,
+     "fim": 64.2,
      "p": 0.99
     },
     {
      "w": "os",
-     "ini": 65.72,
-     "fim": 65.94,
-     "p": 0.89
+     "ini": 64.2,
+     "fim": 64.36,
+     "p": 0.97
     },
     {
-     "w": "consuls",
-     "ini": 65.94,
-     "fim": 66.34,
-     "p": 0.65
+     "w": "consulis",
+     "ini": 64.36,
+     "fim": 64.92,
+     "p": 0.71
     },
     {
      "w": "só",
-     "ini": 66.34,
-     "fim": 66.7,
-     "p": 0.99
+     "ini": 64.92,
+     "fim": 65.1,
+     "p": 1.0
     },
     {
      "w": "tomavam",
-     "ini": 66.7,
-     "fim": 67.1,
-     "p": 0.99
+     "ini": 65.1,
+     "fim": 65.48,
+     "p": 0.98
     },
     {
      "w": "posse",
-     "ini": 67.1,
-     "fim": 67.58,
-     "p": 0.75
+     "ini": 65.48,
+     "fim": 65.96,
+     "p": 0.86
     },
     {
      "w": "em",
-     "ini": 67.58,
-     "fim": 67.68,
-     "p": 0.99
+     "ini": 65.96,
+     "fim": 66.06,
+     "p": 1.0
     },
     {
      "w": "março.",
-     "ini": 67.68,
-     "fim": 68.2,
-     "p": 0.87
+     "ini": 66.06,
+     "fim": 66.52,
+     "p": 0.88
     }
    ]
   },
   {
-   "ini": 68.5,
-   "fim": 71.7,
-   "texto": "Então anteciparam a posse pra primeiro de janeiro.",
+   "ini": 66.78,
+   "fim": 70.06,
+   "texto": "Então, anteciparam a posse pra primeiro de janeiro.",
    "palavras": [
     {
-     "w": "Então",
-     "ini": 68.5,
-     "fim": 68.86,
-     "p": 0.98
+     "w": "Então,",
+     "ini": 66.78,
+     "fim": 67.14,
+     "p": 0.99
     },
     {
      "w": "anteciparam",
-     "ini": 68.86,
-     "fim": 69.86,
-     "p": 0.81
+     "ini": 67.4,
+     "fim": 68.22,
+     "p": 0.94
     },
     {
      "w": "a",
-     "ini": 69.86,
-     "fim": 69.98,
+     "ini": 68.22,
+     "fim": 68.32,
      "p": 0.98
     },
     {
      "w": "posse",
-     "ini": 69.98,
-     "fim": 70.38,
+     "ini": 68.32,
+     "fim": 68.74,
      "p": 1.0
     },
     {
      "w": "pra",
-     "ini": 70.38,
-     "fim": 70.52,
-     "p": 0.74
+     "ini": 68.74,
+     "fim": 68.92,
+     "p": 0.67
     },
     {
      "w": "primeiro",
-     "ini": 70.52,
-     "fim": 71.04,
-     "p": 0.46
+     "ini": 68.92,
+     "fim": 69.38,
+     "p": 0.52
     },
     {
      "w": "de",
-     "ini": 71.04,
-     "fim": 71.26,
-     "p": 1.0
+     "ini": 69.38,
+     "fim": 69.62,
+     "p": 0.99
     },
     {
      "w": "janeiro.",
-     "ini": 71.26,
-     "fim": 71.7,
-     "p": 0.96
+     "ini": 69.62,
+     "fim": 70.06,
+     "p": 0.94
     }
    ]
   },
   {
-   "ini": 71.92,
-   "fim": 73.2,
+   "ini": 70.28,
+   "fim": 71.56,
    "texto": "E o ano novo foi junto.",
    "palavras": [
     {
      "w": "E",
-     "ini": 71.92,
-     "fim": 72.16,
-     "p": 0.95
+     "ini": 70.28,
+     "fim": 70.42,
+     "p": 0.96
     },
     {
      "w": "o",
-     "ini": 72.16,
-     "fim": 72.26,
+     "ini": 70.42,
+     "fim": 70.54,
      "p": 0.99
     },
     {
      "w": "ano",
-     "ini": 72.26,
-     "fim": 72.38,
-     "p": 0.97
+     "ini": 70.54,
+     "fim": 70.68,
+     "p": 0.96
     },
     {
      "w": "novo",
-     "ini": 72.38,
-     "fim": 72.66,
-     "p": 0.99
+     "ini": 70.68,
+     "fim": 70.98,
+     "p": 1.0
     },
     {
      "w": "foi",
-     "ini": 72.66,
-     "fim": 72.9,
+     "ini": 70.98,
+     "fim": 71.26,
      "p": 1.0
     },
     {
      "w": "junto.",
-     "ini": 72.9,
-     "fim": 73.2,
-     "p": 0.99
+     "ini": 71.26,
+     "fim": 71.56,
+     "p": 1.0
     }
    ]
   },
   {
-   "ini": 73.6,
-   "fim": 78.34,
-   "texto": "Ou seja, o seu reveillon cai nesse dia por causa de uma burocracia de guerra",
+   "ini": 72.0,
+   "fim": 74.54,
+   "texto": "Ou seja, o seu reveillon cai nesse dia",
    "palavras": [
     {
      "w": "Ou",
-     "ini": 73.6,
-     "fim": 73.8,
+     "ini": 72.0,
+     "fim": 72.22,
      "p": 0.99
     },
     {
      "w": "seja,",
-     "ini": 73.8,
-     "fim": 74.1,
+     "ini": 72.22,
+     "fim": 72.46,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 74.44,
-     "fim": 74.5,
-     "p": 0.93
+     "ini": 72.9,
+     "fim": 72.94,
+     "p": 0.89
     },
     {
      "w": "seu",
-     "ini": 74.5,
-     "fim": 74.74,
-     "p": 0.99
+     "ini": 72.94,
+     "fim": 73.08,
+     "p": 0.98
     },
     {
      "w": "reveillon",
-     "ini": 74.74,
-     "fim": 75.24,
+     "ini": 73.08,
+     "fim": 73.6,
      "p": 0.69
     },
     {
      "w": "cai",
-     "ini": 75.24,
-     "fim": 75.56,
-     "p": 0.99
-    },
-    {
-     "w": "nesse",
-     "ini": 75.56,
-     "fim": 75.82,
-     "p": 0.93
-    },
-    {
-     "w": "dia",
-     "ini": 75.82,
-     "fim": 76.2,
+     "ini": 73.6,
+     "fim": 73.9,
      "p": 1.0
     },
     {
+     "w": "nesse",
+     "ini": 73.9,
+     "fim": 74.18,
+     "p": 0.94
+    },
+    {
+     "w": "dia",
+     "ini": 74.18,
+     "fim": 74.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 74.54,
+   "fim": 78.92,
+   "texto": "por causa de uma burocracia de guerra de mais de 2.000 anos atrás.",
+   "palavras": [
+    {
      "w": "por",
-     "ini": 76.2,
-     "fim": 76.5,
-     "p": 0.89
+     "ini": 74.54,
+     "fim": 74.88,
+     "p": 0.85
     },
     {
      "w": "causa",
-     "ini": 76.5,
-     "fim": 76.72,
+     "ini": 74.88,
+     "fim": 75.1,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 76.72,
-     "fim": 76.9,
+     "ini": 75.1,
+     "fim": 75.26,
      "p": 0.99
     },
     {
      "w": "uma",
-     "ini": 76.9,
-     "fim": 77.04,
+     "ini": 75.26,
+     "fim": 75.38,
      "p": 1.0
     },
     {
      "w": "burocracia",
-     "ini": 77.04,
-     "fim": 77.7,
-     "p": 0.96
+     "ini": 75.38,
+     "fim": 76.1,
+     "p": 0.94
     },
     {
      "w": "de",
-     "ini": 77.7,
-     "fim": 77.92,
+     "ini": 76.1,
+     "fim": 76.34,
      "p": 0.99
     },
     {
      "w": "guerra",
-     "ini": 77.92,
-     "fim": 78.34,
+     "ini": 76.34,
+     "fim": 76.68,
      "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 78.34,
-   "fim": 80.48,
-   "texto": "de mais de dois mil anos atrás.",
-   "palavras": [
+    },
     {
      "w": "de",
-     "ini": 78.34,
-     "fim": 78.58,
-     "p": 0.97
+     "ini": 76.68,
+     "fim": 76.9,
+     "p": 0.96
     },
     {
      "w": "mais",
-     "ini": 78.58,
-     "fim": 78.8,
-     "p": 0.99
+     "ini": 76.9,
+     "fim": 77.14,
+     "p": 0.98
     },
     {
      "w": "de",
-     "ini": 78.8,
-     "fim": 78.98,
+     "ini": 77.14,
+     "fim": 77.34,
      "p": 1.0
     },
     {
-     "w": "dois",
-     "ini": 78.98,
-     "fim": 79.38,
-     "p": 0.27
+     "w": "2",
+     "ini": 77.34,
+     "fim": 77.74,
+     "p": 0.61
     },
     {
-     "w": "mil",
-     "ini": 79.38,
-     "fim": 79.76,
-     "p": 1.0
+     "w": ".000",
+     "ini": 77.74,
+     "fim": 78.14,
+     "p": 0.74
     },
     {
      "w": "anos",
-     "ini": 79.76,
-     "fim": 80.12,
+     "ini": 78.14,
+     "fim": 78.5,
      "p": 1.0
     },
     {
      "w": "atrás.",
-     "ini": 80.12,
-     "fim": 80.48,
-     "p": 0.98
+     "ini": 78.5,
+     "fim": 78.92,
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 81.04,
-   "fim": 82.36,
+   "ini": 79.46,
+   "fim": 80.74,
    "texto": "O nome também combinou.",
    "palavras": [
     {
      "w": "O",
-     "ini": 81.04,
-     "fim": 81.22,
+     "ini": 79.46,
+     "fim": 79.62,
      "p": 0.99
     },
     {
      "w": "nome",
-     "ini": 81.22,
-     "fim": 81.46,
+     "ini": 79.62,
+     "fim": 79.88,
      "p": 1.0
     },
     {
      "w": "também",
-     "ini": 81.46,
-     "fim": 81.78,
+     "ini": 79.88,
+     "fim": 80.22,
      "p": 0.99
     },
     {
      "w": "combinou.",
-     "ini": 81.78,
-     "fim": 82.36,
+     "ini": 80.22,
+     "fim": 80.74,
      "p": 0.98
     }
    ]
   },
   {
-   "ini": 82.36,
-   "fim": 87.54,
+   "ini": 80.74,
+   "fim": 85.92,
    "texto": "Janeiro vem de Jano, o deus romano dos começos, que tinha duas caras.",
    "palavras": [
     {
      "w": "Janeiro",
-     "ini": 82.36,
-     "fim": 83.28,
-     "p": 0.79
+     "ini": 80.74,
+     "fim": 81.66,
+     "p": 0.73
     },
     {
      "w": "vem",
-     "ini": 83.28,
-     "fim": 83.5,
-     "p": 0.87
+     "ini": 81.66,
+     "fim": 81.88,
+     "p": 0.92
     },
     {
      "w": "de",
-     "ini": 83.5,
-     "fim": 83.66,
-     "p": 0.98
+     "ini": 81.88,
+     "fim": 82.04,
+     "p": 0.99
     },
     {
      "w": "Jano,",
-     "ini": 83.66,
-     "fim": 84.14,
-     "p": 0.74
+     "ini": 82.04,
+     "fim": 82.52,
+     "p": 0.77
     },
     {
      "w": "o",
-     "ini": 84.42,
-     "fim": 84.48,
-     "p": 0.96
+     "ini": 82.8,
+     "fim": 82.9,
+     "p": 0.98
     },
     {
      "w": "deus",
-     "ini": 84.48,
-     "fim": 84.84,
-     "p": 0.8
+     "ini": 82.9,
+     "fim": 83.22,
+     "p": 0.79
     },
     {
      "w": "romano",
-     "ini": 84.84,
-     "fim": 85.26,
+     "ini": 83.22,
+     "fim": 83.62,
      "p": 0.98
     },
     {
      "w": "dos",
-     "ini": 85.26,
-     "fim": 85.44,
-     "p": 0.99
+     "ini": 83.62,
+     "fim": 83.82,
+     "p": 1.0
     },
     {
      "w": "começos,",
-     "ini": 85.44,
-     "fim": 85.96,
+     "ini": 83.82,
+     "fim": 84.34,
      "p": 0.74
     },
     {
      "w": "que",
-     "ini": 86.2,
-     "fim": 86.34,
+     "ini": 84.62,
+     "fim": 84.76,
      "p": 0.99
     },
     {
      "w": "tinha",
-     "ini": 86.34,
-     "fim": 86.6,
-     "p": 0.97
+     "ini": 84.76,
+     "fim": 85.0,
+     "p": 0.99
     },
     {
      "w": "duas",
-     "ini": 86.6,
-     "fim": 86.96,
-     "p": 0.93
+     "ini": 85.0,
+     "fim": 85.34,
+     "p": 0.95
     },
     {
      "w": "caras.",
-     "ini": 86.96,
-     "fim": 87.54,
-     "p": 1.0
+     "ini": 85.34,
+     "fim": 85.92,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 87.84,
-   "fim": 91.04,
+   "ini": 86.18,
+   "fim": 89.28,
    "texto": "Uma olhando pro ano que passou, outra pro ano que vem.",
    "palavras": [
     {
      "w": "Uma",
-     "ini": 87.84,
-     "fim": 88.1,
+     "ini": 86.18,
+     "fim": 86.42,
      "p": 0.96
     },
     {
      "w": "olhando",
-     "ini": 88.1,
-     "fim": 88.52,
-     "p": 0.97
+     "ini": 86.42,
+     "fim": 86.8,
+     "p": 0.99
     },
     {
      "w": "pro",
-     "ini": 88.52,
+     "ini": 86.8,
+     "fim": 87.04,
+     "p": 0.36
+    },
+    {
+     "w": "ano",
+     "ini": 87.04,
+     "fim": 87.26,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 87.26,
+     "fim": 87.4,
+     "p": 0.99
+    },
+    {
+     "w": "passou,",
+     "ini": 87.4,
+     "fim": 87.72,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 88.22,
+     "fim": 88.5,
+     "p": 0.99
+    },
+    {
+     "w": "pro",
+     "ini": 88.5,
      "fim": 88.76,
-     "p": 0.28
+     "p": 0.97
     },
     {
      "w": "ano",
@@ -1552,641 +1600,617 @@
      "w": "que",
      "ini": 88.96,
      "fim": 89.12,
-     "p": 0.99
-    },
-    {
-     "w": "passou,",
-     "ini": 89.12,
-     "fim": 89.44,
-     "p": 1.0
-    },
-    {
-     "w": "outra",
-     "ini": 89.82,
-     "fim": 90.22,
-     "p": 0.99
-    },
-    {
-     "w": "pro",
-     "ini": 90.22,
-     "fim": 90.52,
-     "p": 0.95
-    },
-    {
-     "w": "ano",
-     "ini": 90.52,
-     "fim": 90.72,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 90.72,
-     "fim": 90.86,
      "p": 1.0
     },
     {
      "w": "vem.",
-     "ini": 90.86,
-     "fim": 91.04,
+     "ini": 89.12,
+     "fim": 89.28,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 91.48,
-   "fim": 93.64,
+   "ini": 89.76,
+   "fim": 91.8,
    "texto": "Pronto, calendário consertado.",
    "palavras": [
     {
      "w": "Pronto,",
-     "ini": 91.48,
-     "fim": 91.78,
+     "ini": 89.76,
+     "fim": 90.02,
      "p": 0.99
     },
     {
      "w": "calendário",
-     "ini": 92.16,
-     "fim": 92.72,
+     "ini": 90.44,
+     "fim": 90.96,
      "p": 0.97
     },
     {
      "w": "consertado.",
-     "ini": 92.72,
-     "fim": 93.64,
+     "ini": 90.96,
+     "fim": 91.8,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 92.22,
+   "fim": 92.72,
+   "texto": "Quase.",
+   "palavras": [
+    {
+     "w": "Quase.",
+     "ini": 92.22,
+     "fim": 92.72,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 93.16,
+   "fim": 96.96,
+   "texto": "O ano do sol não tem 365 dias e um quarto.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 93.16,
+     "fim": 93.28,
+     "p": 0.97
+    },
+    {
+     "w": "ano",
+     "ini": 93.28,
+     "fim": 93.42,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 93.42,
+     "fim": 93.6,
+     "p": 0.99
+    },
+    {
+     "w": "sol",
+     "ini": 93.6,
+     "fim": 93.88,
+     "p": 0.76
+    },
+    {
+     "w": "não",
+     "ini": 93.88,
+     "fim": 94.16,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 94.16,
+     "fim": 94.48,
+     "p": 1.0
+    },
+    {
+     "w": "365",
+     "ini": 94.48,
+     "fim": 95.5,
+     "p": 0.98
+    },
+    {
+     "w": "dias",
+     "ini": 95.5,
+     "fim": 96.3,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 96.3,
+     "fim": 96.5,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 96.5,
+     "fim": 96.6,
+     "p": 0.69
+    },
+    {
+     "w": "quarto.",
+     "ini": 96.6,
+     "fim": 96.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 97.32,
+   "fim": 99.0,
+   "texto": "Tem uns 11 minutos a menos.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 97.32,
+     "fim": 97.5,
+     "p": 0.92
+    },
+    {
+     "w": "uns",
+     "ini": 97.5,
+     "fim": 97.8,
+     "p": 0.99
+    },
+    {
+     "w": "11",
+     "ini": 97.8,
+     "fim": 98.08,
+     "p": 0.98
+    },
+    {
+     "w": "minutos",
+     "ini": 98.08,
+     "fim": 98.54,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 98.54,
+     "fim": 98.78,
+     "p": 0.99
+    },
+    {
+     "w": "menos.",
+     "ini": 98.78,
+     "fim": 99.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.56,
+   "fim": 101.52,
+   "texto": "11 minutos por ano parece nada.",
+   "palavras": [
+    {
+     "w": "11",
+     "ini": 99.56,
+     "fim": 99.82,
+     "p": 0.94
+    },
+    {
+     "w": "minutos",
+     "ini": 99.82,
+     "fim": 100.14,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 100.14,
+     "fim": 100.48,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 100.48,
+     "fim": 100.72,
+     "p": 1.0
+    },
+    {
+     "w": "parece",
+     "ini": 100.72,
+     "fim": 101.06,
+     "p": 0.67
+    },
+    {
+     "w": "nada.",
+     "ini": 101.06,
+     "fim": 101.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 101.82,
+   "fim": 105.88,
+   "texto": "Mas a cada 128 anos, isso vira um dia em peiro.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 101.82,
+     "fim": 102.02,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 102.02,
+     "fim": 102.14,
+     "p": 0.93
+    },
+    {
+     "w": "cada",
+     "ini": 102.14,
+     "fim": 102.4,
+     "p": 1.0
+    },
+    {
+     "w": "128",
+     "ini": 102.4,
+     "fim": 103.24,
+     "p": 0.98
+    },
+    {
+     "w": "anos,",
+     "ini": 103.24,
+     "fim": 103.94,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 104.2,
+     "fim": 104.5,
+     "p": 0.99
+    },
+    {
+     "w": "vira",
+     "ini": 104.5,
+     "fim": 104.82,
+     "p": 0.94
+    },
+    {
+     "w": "um",
+     "ini": 104.82,
+     "fim": 104.94,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 104.94,
+     "fim": 105.24,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 105.24,
+     "fim": 105.42,
+     "p": 0.95
+    },
+    {
+     "w": "peiro.",
+     "ini": 105.42,
+     "fim": 105.88,
+     "p": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 105.88,
+   "fim": 110.88,
+   "texto": "Em 1582, o calendário já estava 10 dias atrasado.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 105.88,
+     "fim": 106.42,
+     "p": 0.41
+    },
+    {
+     "w": "1582,",
+     "ini": 106.42,
+     "fim": 107.88,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 108.28,
+     "fim": 108.36,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 108.36,
+     "fim": 108.84,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 108.84,
+     "fim": 108.98,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 108.98,
+     "fim": 109.34,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 109.34,
+     "fim": 109.8,
+     "p": 0.49
+    },
+    {
+     "w": "dias",
+     "ini": 109.8,
+     "fim": 110.2,
+     "p": 1.0
+    },
+    {
+     "w": "atrasado.",
+     "ini": 110.2,
+     "fim": 110.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 111.2,
+   "fim": 114.28,
+   "texto": "O equinócio, que devia cair perto de 21 de março,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 111.2,
+     "fim": 111.3,
+     "p": 0.99
+    },
+    {
+     "w": "equinócio,",
+     "ini": 111.3,
+     "fim": 111.92,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 112.02,
+     "fim": 112.12,
+     "p": 1.0
+    },
+    {
+     "w": "devia",
+     "ini": 112.12,
+     "fim": 112.42,
+     "p": 0.98
+    },
+    {
+     "w": "cair",
+     "ini": 112.42,
+     "fim": 112.68,
+     "p": 0.93
+    },
+    {
+     "w": "perto",
+     "ini": 112.68,
+     "fim": 113.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 113.0,
+     "fim": 113.22,
+     "p": 0.99
+    },
+    {
+     "w": "21",
+     "ini": 113.22,
+     "fim": 113.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 113.62,
+     "fim": 113.86,
+     "p": 0.99
+    },
+    {
+     "w": "março,",
+     "ini": 113.86,
+     "fim": 114.28,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 114.52,
+   "fim": 117.96,
+   "texto": "caía no dia 11 e isso bagunçava a data da Páscoa.",
+   "palavras": [
+    {
+     "w": "caía",
+     "ini": 114.52,
+     "fim": 114.78,
+     "p": 0.82
+    },
+    {
+     "w": "no",
+     "ini": 114.78,
+     "fim": 114.92,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 114.92,
+     "fim": 115.12,
+     "p": 1.0
+    },
+    {
+     "w": "11",
+     "ini": 115.12,
+     "fim": 115.52,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 115.52,
+     "fim": 116.02,
+     "p": 0.48
+    },
+    {
+     "w": "isso",
+     "ini": 116.02,
+     "fim": 116.26,
+     "p": 1.0
+    },
+    {
+     "w": "bagunçava",
+     "ini": 116.26,
+     "fim": 117.0,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 117.0,
+     "fim": 117.12,
+     "p": 0.98
+    },
+    {
+     "w": "data",
+     "ini": 117.12,
+     "fim": 117.34,
+     "p": 0.94
+    },
+    {
+     "w": "da",
+     "ini": 117.34,
+     "fim": 117.48,
+     "p": 1.0
+    },
+    {
+     "w": "Páscoa.",
+     "ini": 117.48,
+     "fim": 117.96,
      "p": 0.87
     }
    ]
   },
   {
-   "ini": 94.1,
-   "fim": 94.56,
-   "texto": "Quase.",
-   "palavras": [
-    {
-     "w": "Quase.",
-     "ini": 94.1,
-     "fim": 94.56,
-     "p": 0.97
-    }
-   ]
-  },
-  {
-   "ini": 95.02,
-   "fim": 98.88,
-   "texto": "O ano do sol não tem 365 dias e um quarto.",
-   "palavras": [
-    {
-     "w": "O",
-     "ini": 95.02,
-     "fim": 95.16,
-     "p": 0.97
-    },
-    {
-     "w": "ano",
-     "ini": 95.16,
-     "fim": 95.32,
-     "p": 0.94
-    },
-    {
-     "w": "do",
-     "ini": 95.32,
-     "fim": 95.46,
-     "p": 0.99
-    },
-    {
-     "w": "sol",
-     "ini": 95.46,
-     "fim": 95.78,
-     "p": 0.75
-    },
-    {
-     "w": "não",
-     "ini": 95.78,
-     "fim": 96.16,
-     "p": 0.98
-    },
-    {
-     "w": "tem",
-     "ini": 96.16,
-     "fim": 96.48,
-     "p": 1.0
-    },
-    {
-     "w": "365",
-     "ini": 96.48,
-     "fim": 97.48,
-     "p": 0.98
-    },
-    {
-     "w": "dias",
-     "ini": 97.48,
-     "fim": 98.26,
-     "p": 0.99
-    },
-    {
-     "w": "e",
-     "ini": 98.26,
-     "fim": 98.44,
-     "p": 0.99
-    },
-    {
-     "w": "um",
-     "ini": 98.44,
-     "fim": 98.52,
-     "p": 0.75
-    },
-    {
-     "w": "quarto.",
-     "ini": 98.52,
-     "fim": 98.88,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 99.2,
-   "fim": 101.0,
-   "texto": "Tem uns 11 minutos a menos.",
-   "palavras": [
-    {
-     "w": "Tem",
-     "ini": 99.2,
-     "fim": 99.46,
-     "p": 0.85
-    },
-    {
-     "w": "uns",
-     "ini": 99.46,
-     "fim": 99.76,
-     "p": 0.99
-    },
-    {
-     "w": "11",
-     "ini": 99.76,
-     "fim": 100.1,
-     "p": 0.96
-    },
-    {
-     "w": "minutos",
-     "ini": 100.1,
-     "fim": 100.56,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 100.56,
-     "fim": 100.78,
-     "p": 0.99
-    },
-    {
-     "w": "menos.",
-     "ini": 100.78,
-     "fim": 101.0,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 101.56,
-   "fim": 103.48,
-   "texto": "11 minutos por ano parece nada.",
-   "palavras": [
-    {
-     "w": "11",
-     "ini": 101.56,
-     "fim": 101.84,
-     "p": 0.95
-    },
-    {
-     "w": "minutos",
-     "ini": 101.84,
-     "fim": 102.16,
-     "p": 1.0
-    },
-    {
-     "w": "por",
-     "ini": 102.16,
-     "fim": 102.46,
-     "p": 0.99
-    },
-    {
-     "w": "ano",
-     "ini": 102.46,
-     "fim": 102.72,
-     "p": 1.0
-    },
-    {
-     "w": "parece",
-     "ini": 102.72,
-     "fim": 103.02,
-     "p": 0.78
-    },
-    {
-     "w": "nada.",
-     "ini": 103.02,
-     "fim": 103.48,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 103.88,
-   "fim": 107.78,
-   "texto": "Mas a cada 128 anos isso vira um dia inteiro.",
-   "palavras": [
-    {
-     "w": "Mas",
-     "ini": 103.88,
-     "fim": 104.08,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 104.08,
-     "fim": 104.18,
-     "p": 0.93
-    },
-    {
-     "w": "cada",
-     "ini": 104.18,
-     "fim": 104.4,
-     "p": 1.0
-    },
-    {
-     "w": "128",
-     "ini": 104.4,
-     "fim": 105.24,
-     "p": 0.98
-    },
-    {
-     "w": "anos",
-     "ini": 105.24,
-     "fim": 105.92,
-     "p": 1.0
-    },
-    {
-     "w": "isso",
-     "ini": 105.92,
-     "fim": 106.42,
-     "p": 0.54
-    },
-    {
-     "w": "vira",
-     "ini": 106.42,
-     "fim": 106.76,
-     "p": 0.98
-    },
-    {
-     "w": "um",
-     "ini": 106.76,
-     "fim": 106.9,
-     "p": 0.99
-    },
-    {
-     "w": "dia",
-     "ini": 106.9,
-     "fim": 107.24,
-     "p": 1.0
-    },
-    {
-     "w": "inteiro.",
-     "ini": 107.24,
-     "fim": 107.78,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 107.78,
-   "fim": 112.8,
-   "texto": "Em 1582, o calendário já estava 10 dias atrasado.",
-   "palavras": [
-    {
-     "w": "Em",
-     "ini": 107.78,
-     "fim": 108.42,
-     "p": 0.03
-    },
-    {
-     "w": "1582,",
-     "ini": 108.42,
-     "fim": 109.88,
-     "p": 0.95
-    },
-    {
-     "w": "o",
-     "ini": 110.26,
-     "fim": 110.34,
-     "p": 1.0
-    },
-    {
-     "w": "calendário",
-     "ini": 110.34,
-     "fim": 110.84,
-     "p": 0.99
-    },
-    {
-     "w": "já",
-     "ini": 110.84,
-     "fim": 110.98,
-     "p": 0.99
-    },
-    {
-     "w": "estava",
-     "ini": 110.98,
-     "fim": 111.3,
-     "p": 0.99
-    },
-    {
-     "w": "10",
-     "ini": 111.3,
-     "fim": 111.78,
-     "p": 0.53
-    },
-    {
-     "w": "dias",
-     "ini": 111.78,
-     "fim": 112.14,
-     "p": 1.0
-    },
-    {
-     "w": "atrasado.",
-     "ini": 112.14,
-     "fim": 112.8,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 113.14,
-   "fim": 117.48,
-   "texto": "O equinócio, que devia cair perto de 21 de março, caia no dia 11.",
-   "palavras": [
-    {
-     "w": "O",
-     "ini": 113.14,
-     "fim": 113.22,
-     "p": 0.98
-    },
-    {
-     "w": "equinócio,",
-     "ini": 113.22,
-     "fim": 113.82,
-     "p": 0.93
-    },
-    {
-     "w": "que",
-     "ini": 113.94,
-     "fim": 114.02,
-     "p": 1.0
-    },
-    {
-     "w": "devia",
-     "ini": 114.02,
-     "fim": 114.32,
-     "p": 0.98
-    },
-    {
-     "w": "cair",
-     "ini": 114.32,
-     "fim": 114.58,
-     "p": 0.94
-    },
-    {
-     "w": "perto",
-     "ini": 114.58,
-     "fim": 114.9,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 114.9,
-     "fim": 115.16,
-     "p": 0.99
-    },
-    {
-     "w": "21",
-     "ini": 115.16,
-     "fim": 115.62,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 115.62,
-     "fim": 115.84,
-     "p": 0.99
-    },
-    {
-     "w": "março,",
-     "ini": 115.84,
-     "fim": 116.24,
-     "p": 0.96
-    },
-    {
-     "w": "caia",
-     "ini": 116.44,
-     "fim": 116.7,
-     "p": 0.68
-    },
-    {
-     "w": "no",
-     "ini": 116.7,
-     "fim": 116.84,
-     "p": 0.99
-    },
-    {
-     "w": "dia",
-     "ini": 116.84,
-     "fim": 117.06,
-     "p": 1.0
-    },
-    {
-     "w": "11.",
-     "ini": 117.06,
-     "fim": 117.48,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 117.86,
-   "fim": 119.98,
-   "texto": "E isso bagunçava a data da Páscoa.",
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 117.86,
-     "fim": 118.02,
-     "p": 0.78
-    },
-    {
-     "w": "isso",
-     "ini": 118.02,
-     "fim": 118.28,
-     "p": 1.0
-    },
-    {
-     "w": "bagunçava",
-     "ini": 118.28,
-     "fim": 119.04,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 119.04,
-     "fim": 119.14,
-     "p": 0.98
-    },
-    {
-     "w": "data",
-     "ini": 119.14,
-     "fim": 119.32,
-     "p": 0.95
-    },
-    {
-     "w": "da",
-     "ini": 119.32,
-     "fim": 119.5,
-     "p": 0.99
-    },
-    {
-     "w": "Páscoa.",
-     "ini": 119.5,
-     "fim": 119.98,
-     "p": 0.89
-    }
-   ]
-  },
-  {
-   "ini": 120.3,
-   "fim": 122.52,
+   "ini": 118.3,
+   "fim": 120.46,
    "texto": "Aí entrou o Papa Gregório XIII.",
    "palavras": [
     {
      "w": "Aí",
-     "ini": 120.3,
-     "fim": 120.6,
+     "ini": 118.3,
+     "fim": 118.58,
      "p": 0.98
     },
     {
      "w": "entrou",
-     "ini": 120.6,
-     "fim": 121.04,
-     "p": 0.91
+     "ini": 118.58,
+     "fim": 119.04,
+     "p": 0.9
     },
     {
      "w": "o",
-     "ini": 121.04,
-     "fim": 121.18,
-     "p": 0.99
+     "ini": 119.04,
+     "fim": 119.18,
+     "p": 0.98
     },
     {
      "w": "Papa",
-     "ini": 121.18,
-     "fim": 121.4,
-     "p": 0.84
+     "ini": 119.18,
+     "fim": 119.38,
+     "p": 0.81
     },
     {
      "w": "Gregório",
-     "ini": 121.4,
-     "fim": 122.08,
-     "p": 0.91
+     "ini": 119.38,
+     "fim": 120.06,
+     "p": 0.93
     },
     {
      "w": "XIII.",
-     "ini": 122.08,
-     "fim": 122.52,
-     "p": 0.93
+     "ini": 120.06,
+     "fim": 120.46,
+     "p": 0.92
     }
    ]
   },
   {
-   "ini": 122.92,
-   "fim": 127.86,
+   "ini": 120.88,
+   "fim": 125.78,
    "texto": "Com a ajuda de astrônomos, ele assinou um documento que literalmente mudou o tempo.",
    "palavras": [
     {
      "w": "Com",
-     "ini": 122.92,
-     "fim": 123.06,
+     "ini": 120.88,
+     "fim": 121.04,
      "p": 0.99
     },
     {
      "w": "a",
-     "ini": 123.06,
-     "fim": 123.18,
-     "p": 0.98
+     "ini": 121.04,
+     "fim": 121.16,
+     "p": 0.97
     },
     {
      "w": "ajuda",
-     "ini": 123.18,
-     "fim": 123.46,
-     "p": 0.98
+     "ini": 121.16,
+     "fim": 121.42,
+     "p": 0.99
     },
     {
      "w": "de",
-     "ini": 123.46,
-     "fim": 123.64,
+     "ini": 121.42,
+     "fim": 121.6,
      "p": 1.0
     },
     {
      "w": "astrônomos,",
-     "ini": 123.64,
-     "fim": 124.32,
+     "ini": 121.6,
+     "fim": 122.28,
      "p": 0.96
     },
     {
      "w": "ele",
-     "ini": 124.5,
-     "fim": 124.62,
+     "ini": 122.5,
+     "fim": 122.58,
      "p": 0.99
     },
     {
      "w": "assinou",
-     "ini": 124.62,
-     "fim": 124.98,
+     "ini": 122.58,
+     "fim": 122.94,
      "p": 1.0
     },
     {
      "w": "um",
-     "ini": 124.98,
-     "fim": 125.06,
-     "p": 1.0
+     "ini": 122.94,
+     "fim": 123.02,
+     "p": 0.99
     },
     {
      "w": "documento",
-     "ini": 125.06,
-     "fim": 125.72,
+     "ini": 123.02,
+     "fim": 123.64,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 125.72,
-     "fim": 125.82,
+     "ini": 123.64,
+     "fim": 123.74,
      "p": 0.99
     },
     {
      "w": "literalmente",
-     "ini": 125.82,
-     "fim": 126.8,
-     "p": 0.93
+     "ini": 123.74,
+     "fim": 124.72,
+     "p": 0.94
     },
     {
      "w": "mudou",
-     "ini": 126.8,
-     "fim": 127.46,
+     "ini": 124.72,
+     "fim": 125.34,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 127.46,
-     "fim": 127.6,
+     "ini": 125.34,
+     "fim": 125.5,
      "p": 0.96
     },
     {
      "w": "tempo.",
-     "ini": 127.6,
-     "fim": 127.86,
+     "ini": 125.5,
+     "fim": 125.78,
      "p": 1.0
     }
    ]
