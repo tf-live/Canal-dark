@@ -1,0 +1,335 @@
+{
+ "titulo": "O ano que teve 445 dias",
+ "vozes_por_bloco": true,
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Imagina acordar e ouvir do governo: este ano vai ter 445 dias. Quinze meses. E não, ninguém vai ganhar salário a mais por isso.",
+   "fala_voz": "Imagina acordar e ouvir do governo: este ano vai ter quatrocentos e quarenta e cinco dias. Quinze meses. E não, ninguém vai ganhar salário a mais por isso.",
+   "secao": "abertura"
+  },
+  {
+   "voz": "povo",
+   "fala": "Quinze meses?! E o meu aluguel?",
+   "fala_voz": "[shocked] Quinze meses?! E o meu aluguel?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Isso aconteceu de verdade, em Roma. E não foi a única bagunça: já sumiram dez dias do calendário de uma vez, já existiu 30 de fevereiro... e o seu Ano-Novo só cai em 1º de janeiro por causa de uma guerra na Espanha.",
+   "fala_voz": "Isso aconteceu de verdade, em Roma. E não foi a única bagunça: já sumiram dez dias do calendário de uma vez, já existiu trinta de fevereiro... e o seu Ano-Novo só cai em primeiro de janeiro por causa de uma guerra na Espanha."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Hoje você vai descobrir a história maluca do calendário que você usa todo santo dia. Bora?",
+   "fala_voz": "Hoje você vai descobrir a história maluca do calendário que você usa todo santo dia. Bora?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Volta comigo uns dois mil anos. Roma, o centro do mundo. E o calendário deles era, digamos... criativo.",
+   "fala_voz": "Volta comigo uns dois mil anos. Roma, o centro do mundo. E o calendário deles era, digamos... criativo.",
+   "secao": "roma"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O ano romano tinha 355 dias, uns dez a menos que o ano do Sol. Pra compensar, de vez em quando eles enfiavam um mês extra depois de fevereiro: o Mercedônio.",
+   "fala_voz": "O ano romano tinha trezentos e cinquenta e cinco dias, uns dez a menos que o ano do Sol. Pra compensar, de vez em quando eles enfiavam um mês extra depois de fevereiro: o Mercedônio."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E quem decidia quando ia ter esse mês extra? Um sacerdote, o pontífice máximo. Que, por acaso, também era político.",
+   "fala_voz": "E quem decidia quando ia ter esse mês extra? Um sacerdote, o pontífice máximo. Que, por acaso, também era político."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aí você já imagina, né? Seu aliado está no cargo? Bota um mês a mais. Seu inimigo está no cargo? Corta o mês extra e manda ele embora mais cedo.",
+   "fala_voz": "Aí você já imagina, né? Seu aliado está no cargo? Bota um mês a mais. Seu inimigo está no cargo? Corta o mês extra e manda ele embora mais cedo."
+  },
+  {
+   "voz": "pontifice",
+   "fala": "Este ano... não teremos mês extra.",
+   "fala_voz": "[mischievously] Este ano... não teremos mês extra."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Resultado: quem morava longe de Roma muitas vezes nem sabia que dia era.",
+   "fala_voz": "Resultado: quem morava longe de Roma muitas vezes nem sabia que dia era."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aí entra um cara que você conhece: Júlio César. Ele virou pontífice máximo, ou seja, o dono do calendário.",
+   "fala_voz": "E aí entra um cara que você conhece: Júlio César. Ele virou pontífice máximo, ou seja, o dono do calendário."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que César passou anos fora, guerreando na Gália e depois numa guerra civil. E sem ele em Roma, ninguém colocava os meses extras.",
+   "fala_voz": "Só que César passou anos fora, guerreando na Gália e depois numa guerra civil. E sem ele em Roma, ninguém colocava os meses extras."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando ele voltou, o calendário estava uns três meses fora das estações. Festa da colheita caindo antes da colheita. Uma bagunça.",
+   "fala_voz": "Quando ele voltou, o calendário estava uns três meses fora das estações. Festa da colheita caindo antes da colheita. Uma bagunça."
+  },
+  {
+   "voz": "narrador",
+   "fala": "César chamou um astrônomo de Alexandria, no Egito: Sosígenes. E o diagnóstico foi direto.",
+   "fala_voz": "César chamou um astrônomo de Alexandria, no Egito: Sosígenes. E o diagnóstico foi direto.",
+   "secao": "445"
+  },
+  {
+   "voz": "sosigenes",
+   "fala": "Um mês extra não resolve. Vamos precisar de três.",
+   "fala_voz": "Um mês extra não resolve. Vamos precisar de três."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E assim foi. Em 46 antes de Cristo, Roma ganhou o Mercedônio, de 23 dias, e mais dois meses inventados na hora, de 33 e 34 dias, enfiados entre novembro e dezembro.",
+   "fala_voz": "E assim foi. Em quarenta e seis antes de Cristo, Roma ganhou o Mercedônio, de vinte e três dias, e mais dois meses inventados na hora, de trinta e três e trinta e quatro dias, enfiados entre novembro e dezembro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Total: 445 dias. O ano mais longo da história. César chamou de \"o último ano da confusão\".",
+   "fala_voz": "Total: quatrocentos e quarenta e cinco dias. O ano mais longo da história. César chamou de: o último ano da confusão."
+  },
+  {
+   "voz": "povo",
+   "fala": "Último mesmo? Promete?",
+   "fala_voz": "[skeptical] Último mesmo? Promete?"
+  },
+  {
+   "voz": "cesar",
+   "fala": "A partir de agora, o ano terá 365 dias. E a cada quatro anos, um dia a mais.",
+   "fala_voz": "A partir de agora, o ano terá trezentos e sessenta e cinco dias. E a cada quatro anos, um dia a mais."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nascia o ano bissexto. E sabe por que esse nome? Os romanos não criavam um dia 29. Eles repetiam um dia: o sexto antes do começo de março. Bis sexto: o sexto, duas vezes.",
+   "fala_voz": "Nascia o ano bissexto. E sabe por que esse nome? Os romanos não criavam um dia vinte e nove. Eles repetiam um dia: o sexto antes do começo de março. Bis sexto: o sexto, duas vezes."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nem todo mundo gostou. Quando alguém comentou que uma constelação ia aparecer no céu no dia seguinte, o orador Cícero soltou essa:",
+   "fala_voz": "Nem todo mundo gostou. Quando alguém comentou que uma constelação ia aparecer no céu no dia seguinte, o orador Cícero soltou essa:"
+  },
+  {
+   "voz": "cicero",
+   "fala": "Sim. Por decreto.",
+   "fala_voz": "[sarcastic] Sim. Por decreto."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O calendário novo começou em 1º de janeiro de 45 antes de Cristo. E César aproveitou pouco: pouco mais de um ano depois, foi assassinado.",
+   "fala_voz": "O calendário novo começou em primeiro de janeiro de quarenta e cinco antes de Cristo. E César aproveitou pouco: pouco mais de um ano depois, foi assassinado."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas ganhou uma homenagem eterna: o mês em que ele nasceu, Quintílis, virou Julius. Julho. E anos depois, o imperador Augusto ganhou o mês seguinte: Sextílis virou agosto.",
+   "fala_voz": "Mas ganhou uma homenagem eterna: o mês em que ele nasceu, Quintílis, virou Julius. Julho. E anos depois, o imperador Augusto ganhou o mês seguinte: Sextílis virou agosto."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aqui cai um mito famoso: o de que Augusto roubou um dia de fevereiro pro mês dele não ficar menor que o de César. É lenda, inventada na Idade Média.",
+   "fala_voz": "E aqui cai um mito famoso: o de que Augusto roubou um dia de fevereiro pro mês dele não ficar menor que o de César. É lenda, inventada na Idade Média."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas por que o ano começa em janeiro? No começo, nem começava. O ano romano começava em março.",
+   "fala_voz": "Mas por que o ano começa em janeiro? No começo, nem começava. O ano romano começava em março.",
+   "secao": "janeiro"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso setembro tem \"sete\" no nome. Outubro, oito. Novembro, nove. Dezembro, dez. Eram o sétimo, o oitavo, o nono e o décimo mês.",
+   "fala_voz": "Por isso setembro tem sete no nome. Outubro, oito. Novembro, nove. Dezembro, dez. Eram o sétimo, o oitavo, o nono e o décimo mês."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E por que mudou? Por causa de uma guerra. Em 153 antes de Cristo, estourou uma rebelião na Hispânia, onde hoje fica a Espanha.",
+   "fala_voz": "E por que mudou? Por causa de uma guerra. Em cento e cinquenta e três antes de Cristo, estourou uma rebelião na Hispânia, onde hoje fica a Espanha."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Roma precisava mandar o novo cônsul pra lá rapidinho, mas os cônsules só tomavam posse em março. Então anteciparam a posse pra 1º de janeiro.",
+   "fala_voz": "Roma precisava mandar o novo cônsul pra lá rapidinho, mas os cônsules só tomavam posse em março. Então anteciparam a posse pra primeiro de janeiro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o ano novo foi junto. Ou seja: o seu réveillon cai nesse dia por causa de uma burocracia de guerra de mais de dois mil anos atrás.",
+   "fala_voz": "E o ano novo foi junto. Ou seja: o seu réveillon cai nesse dia por causa de uma burocracia de guerra de mais de dois mil anos atrás."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O nome também combinou: janeiro vem de Jano, o deus romano dos começos, que tinha duas caras. Uma olhando pro ano que passou, outra pro ano que vem.",
+   "fala_voz": "O nome também combinou: janeiro vem de Jano, o deus romano dos começos, que tinha duas caras. Uma olhando pro ano que passou, outra pro ano que vem."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pronto, calendário consertado. Quase. O ano do Sol não tem 365 dias e um quarto. Tem uns onze minutos a menos.",
+   "fala_voz": "Pronto, calendário consertado. Quase. O ano do Sol não tem trezentos e sessenta e cinco dias e um quarto. Tem uns onze minutos a menos.",
+   "secao": "1582"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Onze minutos por ano parece nada. Mas a cada 128 anos, isso vira um dia inteiro.",
+   "fala_voz": "Onze minutos por ano parece nada. Mas a cada cento e vinte e oito anos, isso vira um dia inteiro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1582, o calendário já estava dez dias atrasado. O equinócio, que devia cair perto de 21 de março, caía no dia 11, e isso bagunçava a data da Páscoa.",
+   "fala_voz": "Em mil quinhentos e oitenta e dois, o calendário já estava dez dias atrasado. O equinócio, que devia cair perto de vinte e um de março, caía no dia onze, e isso bagunçava a data da Páscoa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aí entrou o papa Gregório Treze. Com a ajuda de astrônomos, ele assinou um documento que literalmente mudou o tempo.",
+   "fala_voz": "Aí entrou o papa Gregório Treze. Com a ajuda de astrônomos, ele assinou um documento que literalmente mudou o tempo."
+  },
+  {
+   "voz": "papa",
+   "fala": "Ao dia quatro de outubro, seguirá o dia quinze.",
+   "fala_voz": "Ao dia quatro de outubro, seguirá o dia quinze."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na Itália, na Espanha, em Portugal e na Polônia, as pessoas foram dormir numa quinta-feira, 4 de outubro de 1582... e acordaram na sexta, dia 15.",
+   "fala_voz": "Na Itália, na Espanha, em Portugal e na Polônia, as pessoas foram dormir numa quinta-feira, quatro de outubro de mil quinhentos e oitenta e dois... e acordaram na sexta, dia quinze."
+  },
+  {
+   "voz": "povo",
+   "fala": "Ué... eu dormi dez dias?",
+   "fala_voz": "[confused] Ué... eu dormi dez dias?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os dias da semana seguiram certinhos, só as datas pularam. E Portugal levou junto as colônias: o Brasil também entrou no calendário novo.",
+   "fala_voz": "Os dias da semana seguiram certinhos, só as datas pularam. E Portugal levou junto as colônias: o Brasil também entrou no calendário novo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Teve até uma coincidência histórica: Santa Teresa d'Ávila morreu justamente na noite da virada. Morreu no dia 4, e o dia seguinte já era 15. Por isso a festa dela é em 15 de outubro.",
+   "fala_voz": "Teve até uma coincidência histórica: Santa Teresa d'Ávila morreu justamente na noite da virada. Morreu no dia quatro, e o dia seguinte já era quinze. Por isso a festa dela é em quinze de outubro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E pra não errar de novo, veio uma regra nova: anos terminados em dois zeros só são bissextos se der pra dividir por 400. 1700, 1800 e 1900 não foram. 2000 foi.",
+   "fala_voz": "E pra não errar de novo, veio uma regra nova: anos terminados em dois zeros só são bissextos se der pra dividir por quatrocentos. Mil e setecentos, mil e oitocentos e mil e novecentos não foram. Dois mil foi."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, você acha que o mundo inteiro obedeceu ao papa? Claro que não.",
+   "fala_voz": "Agora, você acha que o mundo inteiro obedeceu ao papa? Claro que não.",
+   "secao": "rebeldes"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Inglaterra, que tinha rompido com a Igreja Católica, olhou pro calendário novo e torceu o nariz. Calendário do papa? Lá não.",
+   "fala_voz": "A Inglaterra, que tinha rompido com a Igreja Católica, olhou pro calendário novo e torceu o nariz. Calendário do papa? Lá não."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E ficou com o calendário antigo por mais 170 anos. Detalhe: lá, o ano oficial nem começava em janeiro. Começava em 25 de março.",
+   "fala_voz": "E ficou com o calendário antigo por mais cento e setenta anos. Detalhe: lá, o ano oficial nem começava em janeiro. Começava em vinte e cinco de março."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando finalmente cedeu, foi bagunça em dobro. Primeiro, o começo do ano passou pra janeiro, e por isso o ano de 1751 durou só 282 dias.",
+   "fala_voz": "Quando finalmente cedeu, foi bagunça em dobro. Primeiro, o começo do ano passou pra janeiro, e por isso o ano de mil setecentos e cinquenta e um durou só duzentos e oitenta e dois dias."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois, cortaram onze dias: o 2 de setembro de 1752 foi direto pro dia 14.",
+   "fala_voz": "Depois, cortaram onze dias: o dois de setembro de mil setecentos e cinquenta e dois foi direto pro dia quatorze."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Conta a lenda que o povo saiu às ruas gritando:",
+   "fala_voz": "Conta a lenda que o povo saiu às ruas gritando:"
+  },
+  {
+   "voz": "ingles",
+   "fala": "Devolvam nossos onze dias!",
+   "fala_voz": "[angry] Devolvam nossos onze dias!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas os historiadores desconfiam que esses protestos são só lenda, espalhada por um quadro satírico da época.",
+   "fala_voz": "Mas os historiadores desconfiam que esses protestos são só lenda, espalhada por um quadro satírico da época."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a Suécia teve uma ideia \"genial\": em vez de cortar onze dias de uma vez, ia pular os anos bissextos aos poucos. Pulou o primeiro... e esqueceu os seguintes. Ficou com um calendário só dela, que não batia com o de ninguém.",
+   "fala_voz": "E a Suécia teve uma ideia genial: em vez de cortar onze dias de uma vez, ia pular os anos bissextos aos poucos. Pulou o primeiro... e esqueceu os seguintes. Ficou com um calendário só dela, que não batia com o de ninguém."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A solução foi voltar pro calendário antigo. E pra isso, em 1712, fevereiro ganhou dois dias extras. A Suécia teve um 30 de fevereiro. E teve gente que casou nesse dia.",
+   "fala_voz": "A solução foi voltar pro calendário antigo. E pra isso, em mil setecentos e doze, fevereiro ganhou dois dias extras. A Suécia teve um trinta de fevereiro. E teve gente que casou nesse dia."
+  },
+  {
+   "voz": "sueca",
+   "fala": "Amor... e quando é que a gente comemora?",
+   "fala_voz": "[worried] Amor... e quando é que a gente comemora?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a Rússia esperou mais ainda: só mudou em 1918, depois da revolução. Lá, o dia 31 de janeiro foi seguido pelo dia 14 de fevereiro.",
+   "fala_voz": "E a Rússia esperou mais ainda: só mudou em mil novecentos e dezoito, depois da revolução. Lá, o dia trinta e um de janeiro foi seguido pelo dia quatorze de fevereiro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso a famosa Revolução de Outubro, pelo nosso calendário, aconteceu em novembro.",
+   "fala_voz": "Por isso a famosa Revolução de Outubro, pelo nosso calendário, aconteceu em novembro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o nosso calendário de hoje é perfeito? Quase. Ele ainda erra uns 26 segundos por ano.",
+   "fala_voz": "E o nosso calendário de hoje é perfeito? Quase. Ele ainda erra uns vinte e seis segundos por ano.",
+   "secao": "final"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá pelo ano 4900, isso vai virar um dia inteiro de diferença. Mas relaxa: esse problema fica pra muitas gerações depois da gente.",
+   "fala_voz": "Lá pelo ano quatro mil e novecentos, isso vai virar um dia inteiro de diferença. Mas relaxa: esse problema fica pra muitas gerações depois da gente."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, quando der meia-noite no dia 31, lembra: você vai comemorar uma data escolhida por causa de uma guerra na Espanha, consertada por um papa e que a Inglaterra levou 170 anos pra aceitar.",
+   "fala_voz": "Então, quando der meia-noite no dia trinta e um, lembra: você vai comemorar uma data escolhida por causa de uma guerra na Espanha, consertada por um papa e que a Inglaterra levou cento e setenta anos pra aceitar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem país que comemora o Ano-Novo duas vezes. Mas essa história fica pro próximo vídeo.",
+   "fala_voz": "E tem país que comemora o Ano-Novo duas vezes. Mas essa história fica pro próximo vídeo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se você curtiu, se inscreve no Infinito_X e conta aqui nos comentários: qual curiosidade mais te surpreendeu?",
+   "fala_voz": "Se você curtiu, se inscreve no Infinito Xis e conta aqui nos comentários: qual curiosidade mais te surpreendeu?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Feliz Ano-Novo! E que o seu tenha só 365 dias.",
+   "fala_voz": "Feliz Ano-Novo! E que o seu tenha só trezentos e sessenta e cinco dias."
+  }
+ ],
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "povo": "tS45q0QcrDHqHoaWdCDR",
+  "pontifice": "rpNe0HOx7heUulPiOEaG",
+  "sosigenes": "zJ72ys7tsUtDi2rbhNPg",
+  "cesar": "hwnuNyWkl9DjdTFykrN6",
+  "cicero": "X3j2R63Qu4Gdv6dsU2hB",
+  "papa": "Dps47AVoFamqqkDShRDS",
+  "ingles": "7i7dgyCkKt4c16dLtwT3",
+  "sueca": "tafm7ExcoJRarAhYvRDv"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "povo": "Lax",
+  "pontifice": "Diego",
+  "sosigenes": "Begonsi",
+  "cesar": "Adriano",
+  "cicero": "Moutella",
+  "papa": "Fabio Oliveira",
+  "ingles": "David",
+  "sueca": "Ester"
+ }
+}
