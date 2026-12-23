@@ -165,7 +165,7 @@ def p6():
     return Plano(lugar('vila'), ats, cam_, dur, extras=confete2(at=tj), dof=(1.8, 12., .75)), []
 def confete2(at, n=150, seed=4):
     """chuva de confete que comeca no pulo"""
-    r = np.random.RandomState(seed); cs = ['#e8307a', '#ffc72e', '#18b5a4', '#7b2fbf', '#ff7a2a', '#2f8bff']; mats = [m.material(-1, (*m.lin(c), 1), dupla=1, sombra=(.68, .58, .70), cont=0) for c in cs]; p0 = np.stack([r.uniform(-2.3, 2.3, n), r.uniform(2.1, 3.6, n), r.uniform(-.9, 1.5, n)], 1); vy = r.uniform(.55, .95, n); fa = r.uniform(0, 6.28, (n, 3)); w = r.uniform(2.5, 6, (n, 2)); e = r.uniform(.014, .026, n); q = np.array([[-1, -.7, 0], [1, -.7, 0], [1, .7, 0], [-1, .7, 0]])
+    r = np.random.RandomState(seed); cs = ['#e8307a', '#ffc72e', '#18b5a4', '#7b2fbf', '#ff7a2a', '#2f8bff']; mats = [m.material(-1, (*m.lin(c), 1), dupla=1, sombra=(.68, .58, .70), cont=0, projeta=0) for c in cs]; p0 = np.stack([r.uniform(-2.3, 2.3, n), r.uniform(2.1, 3.6, n), r.uniform(-.9, 1.5, n)], 1); vy = r.uniform(.55, .95, n); fa = r.uniform(0, 6.28, (n, 3)); w = r.uniform(2.5, 6, (n, 2)); e = r.uniform(.014, .026, n); q = np.array([[-1, -.7, 0], [1, -.7, 0], [1, .7, 0], [-1, .7, 0]])
     def fz(t, ats):
         u = t - at
         if u <= 0: return []

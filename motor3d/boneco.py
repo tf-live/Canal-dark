@@ -17,6 +17,7 @@ class Boneco:
         if ao: s._ao()
         s.op = np.empty_like(s.pos); s.on = np.empty_like(s.nor); s.morf = s.malhas['Face'].morfos if 'Face' in s.malhas else {}
         s.iface = (s.nv[nm.index('Face')], s.nv[nm.index('Face') + 1]) if 'Face' in nm else (0, 0)
+        s.outros = [(s.nv[i], s.nv[i + 1], s.malhas[k].morfos) for i, k in enumerate(nm) if k != 'Face' and s.malhas[k].morfos and any(np.abs(v).max() > 0 for v in s.malhas[k].morfos.values())]
     def _prof(s, i):
         d = 0
         while s.M.pai[i] >= 0: i = s.M.pai[i]; d += 1
@@ -132,5 +133,7 @@ class Boneco:
             p = s.pos.copy(); a, b = s.iface
             for k, w in morfos.items():
                 if w and k in s.morf: p[a:b] += s.morf[k] * w
+                for u, v, mf in s.outros:
+                    if w and k in mf: p[u:v] += mf[k] * w
         m.L.pele(len(p), m.P(p), m.P(s.nor), m.P(s.jt), m.P(s.ps), m.P(np.ascontiguousarray(K, np.float32)), m.P(s.op), m.P(s.on))
         return dict(p=s.op, n=s.on, uv=s.uv, ao=s.ao, tri=s.tri, tm=s.tm, mats=s.mats)

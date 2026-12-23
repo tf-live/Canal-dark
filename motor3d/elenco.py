@@ -1,7 +1,9 @@
 """Elenco do Infinito_X em 3D. Todos originais, sem armas. Bases de corpo/cabelo CC0 (VRoid beta), roupas e aderecos nossos."""
 import numpy as np, cv2, math, functools
 import figura as F, costura as K, pintura as Pt, motor as m, vrm
+from scipy.ndimage import gaussian_filter1d
 from pintura import Tela2D
+from rosto import ss as Rt_ss
 R = np.random.RandomState
 PELE = dict(clara=(1.03, .96, .93), morena=(.86, .72, .62), negra=(.56, .42, .35), idoso=(1.0, .92, .88), rosada=(1.04, .93, .90))
 MAO = lambda c: (c[:, 1] > .735) & (np.abs(c[:, 0]) < .2) | (np.abs(c[:, 0]) > .36)
@@ -39,7 +41,7 @@ def apresentador():
     e = np.zeros((1024, 1024, 4), np.uint8); lg = _logo(); az = lg.copy(); hs = cv2.cvtColor(lg[..., :3], cv2.COLOR_RGB2HSV); az[..., 3] = (az[..., 3] * (hs[..., 1] > 110)).astype(np.uint8); e = cola(np.dstack([np.zeros((1024, 1024, 3), np.uint8), np.full((1024, 1024), 255, np.uint8)]), az, .5, .652, .205)
     for x0 in (.0, .70): e[int(.372 * 1024):int(.382 * 1024), int(x0 * 1024):int((x0 + .3) * 1024), :3] = (20, 110, 200)
     e[int(.895 * 1024):int(.903 * 1024), 95:932, :3] = (20, 110, 200)
-    f.moletom(im, texemi=m.textura(e), emi=.75, rim=.7, sombra=(.50, .48, .66))
+    f.moletom(im, cordao=.46, texemi=m.textura(e), emi=.75, rim=.7, sombra=(.50, .48, .66))
     c = Pt.tecido(Tela2D(1024, cor='#4a5674').img(), None, .06, 5); base = f.img('Bottoms').astype(np.float32); g = base[..., :3].mean(2, keepdims=True); g = g / np.percentile(g, 80); c[..., :3] = np.clip(c[..., :3] * np.clip(g, .35, 1.5), 0, 255); c[..., 3] = 255; f.calca(c)
     s = f.img('Shoes'); g = s[..., :3].astype(np.float32).mean(2); g = np.clip(g / np.percentile(g, 82), .25, 1.7)[..., None]; q = np.clip(np.array([232, 238, 246.]) * g ** .55, 0, 255); s2 = np.dstack([q.astype(np.uint8), s[..., 3]]); s2[int(.78 * 512):, :, :3] = (s2[int(.78 * 512):, :, :3] * np.array([.25, .62, 1.])).astype(np.uint8); f.sapato(s2, spec=.15)
     return f.pronto('apresentador')
@@ -69,7 +71,7 @@ def barba(f, cor='#f1efe9', ponta='#d9d6d2', comp=.30, larg=1., bigode=True, che
             s = -1 + 2 * (i + .5 * (c % 2)) / (nn - 1) if nn > 1 else 0; s = max(-1, min(1, s + r.uniform(-.03, .03))); p0 = A_[int((s + 1) * 50)].copy(); k = 1 - abs(s); L = comp * (.20 + .80 * k ** .75) * r.uniform(.88, 1.06) * (1 - .10 * c) * larg; p0 += np.array([0, .012 + .016 * c, .010 - .012 * (cheia - 1 - c)]); fora = np.array([np.sign(s) * (1 - k) * .030, 0, .020 + .010 * c]); e = np.array([p0[0] * (.42 + .20 * r.rand()), p0[1] - L, p0[2] + .020 * k + .008 * c]); m1 = p0 * .7 + e * .3 + fora; m2 = p0 * .32 + e * .68 + fora * .9 + [r.uniform(-1, 1) * onda, 0, 0]
             lst.append(K.mecha([p0 + [0, .012, -.012], p0, m1, m2, e], .070 * (.75 + .5 * k) * r.uniform(.9, 1.15), .030, 10, normal=(s * .8, 0, 1), u0=r.uniform(0, .7), u1=0)); u = r.uniform(0, .72); lst[-1][2][:, 0] = u + lst[-1][2][:, 0] * .0 + np.tile(np.linspace(0, .22, 7), 10); inf.append(k)
     def pesos(p, t, i): return K.pesos_cadeia(p, np.clip((q + .0 - p[:, 1]) / comp, 0, 1) * min(1, inf[i] * 1.8), nos, hd, preso=.25)
-    b = K.conjunto(lst, mt, pesos, centro=(0, q + .02, -.03), mistura=.60); f.poe('Barba', b); f.grupos.append(([nos[0]], dict(k=.050, g=.010, a=.16, r=.045, col=2)))
+    b = K.conjunto(lst, mt, pesos, centro=(0, q + .02, -.03), mistura=.60); S_ = f.M.sup; k_ = Rt_ss(.60, .84, S_.t(b.pos[:, 1])) * (1 - Rt_ss(.45, .98, np.abs(b.pos[:, 0]) / S_.W0)); lb = Rt_ss(.66, .78, S_.t(b.pos[:, 1])) * (1 - Rt_ss(.88, 1.10, S_.t(b.pos[:, 1]))) * (1 - Rt_ss(.16, .42, np.abs(b.pos[:, 0]) / S_.W0)); b.pos[:, 1] -= (.055 * S_.W0 * lb).astype(np.float32); b.morfos = dict(QUEIXO=np.stack([0 * k_, -.150 * S_.W0 * k_, -.015 * S_.W0 * k_], 1).astype(np.float32)); f.poe('Barba', b); f.grupos.append(([nos[0]], dict(k=.050, g=.010, a=.16, r=.045, col=2)))
     if bigode: f.poe('Bigode', bigode_(f, mt, hd, r, .13 * larg))
     return b
 def bigode_(f, mt, hd, r, larg=.13, cai=.045, alto=.030, grosso=.030):
@@ -88,7 +90,7 @@ def cabelo_lados(f, cor, ponta=None, y0=1.03, y1=.80, comp=.17, n=26, seed=3, ab
             lst.append(K.mecha([q(a, yy + .010, -.006), q(a + va * .2, yy - L * .18, .008), q(a + va * .5, yy - L * .45, .017 * abre), q(a + va * .85, yy - L * .75, .018 * abre), q(a + va, yy - L, .008 * abre)], .078 * r.uniform(.85, 1.15), .026, 10, perfil=pf, normal=d)); lst[-1][2][:, 0] = r.uniform(0, .7) + np.tile(np.linspace(0, .22, 7), 10)
     f.poe('Cabelo', K.conjunto(lst, mt, lambda p, t, i: K.pesos_rigidos(len(p), hd), centro=(0, .93, -.02), mistura=.72))
 def oculos(f, cor='#2a2a30', raio=.066, redondo=True):
-    hd = f.no('head'); lado, ey, ez = f.M.rosto['olho']; ey = ey - .13 * f.M.rosto['H'] * .9; mt = f.mat(None, cor=(*m.lin(cor), 1), spec=1.2, specpow=60, rim=.8, cont=0); lente = f.mat(None, cor=(.75, .90, 1., .13), camada=7, projeta=0, cont=0, spec=2.5, specpow=90, recebe=0, dupla=1); ms = []; z = max(frente_z(f, s * lado, ey)[0] for s in (-1, 1)) + .030
+    hd = f.no('head'); lado, ey, ez = f.M.rosto['olho']; ey = ey - .13 * f.M.rosto['H'] * .9; mt = f.mat(None, cor=(*m.lin(cor), 1), spec=1.2, specpow=60, rim=.8, cont=0); lente = f.mat(None, cor=(.80, .92, 1., .07), camada=7, projeta=0, cont=0, spec=2.5, specpow=90, recebe=0, dupla=1); ms = []; z = max(frente_z(f, s * lado, ey)[0] for s in (-1, 1)) + .030
     for sg in (-1, 1):
         a = np.linspace(0, 2 * np.pi, 25)[:-1]; C = np.stack([sg * lado * 1.02 + np.cos(a) * raio * 1.04, ey + np.sin(a) * raio, z - .022 * np.abs(np.cos(a) * raio + sg * 0) / raio * (np.cos(a) * sg > 0) * np.abs(np.cos(a))], 1); C2 = np.vstack([C, C[:2]]); ms.append(K.faz(K.tubo(C2, .0050, 8, 60), mt, hd)); p = np.vstack([[C.mean(0)], C]); t = np.array([[0, i + 1, (i + 1) % 24 + 1] for i in range(24)]); ms.append(K.faz((p.astype(np.float32), np.tile([0, 0, 1.], (25, 1)).astype(np.float32), np.zeros((25, 2), np.float32), t), lente, hd))
         ms.append(K.faz(K.tubo([(sg * (lado * 1.02 + raio), ey + .01, z - .02), (sg * (lado + raio + .03), ey + .016, z - .07), (sg * .222, ey + .012, .03)], .0045, 6, 16), mt, hd))
@@ -108,7 +110,8 @@ def terno_tela(cor='#36456b', gravata='#c43a3a', camisa='#f7f5f0', risca=True, c
     # camisa e gravata no V
     t.poli([(.420, .455), (.580, .455), (.512, .775), (.488, .775)], camisa); t.poli([(.420, .455), (.470, .50), (.500, .535), (.500, .455)], camisa, borda='#c9c4bb', w=.003); t.poli([(.580, .455), (.530, .50), (.500, .535), (.500, .455)], camisa, borda='#c9c4bb', w=.003)
     t.poli([(.482, .520), (.518, .520), (.512, .556), (.488, .556)], gravata, borda='#7c1f23', w=.002); t.poli([(.489, .556), (.511, .556), (.526, .735), (.500, .775), (.474, .735)], gravata, borda='#7c1f23', w=.002)
-    for k in range(6): t.poli([(.470, .60 + k * .032), (.530, .575 + k * .032), (.530, .583 + k * .032), (.470, .608 + k * .032)], '#f1c65a', .75)
+    lg = lambda y: min(.026, .0095 + .015 * (y - .556) / .179)
+    for k in range(5): y = .600 + k * .032; t.poli([(.5 - lg(y), y + .010), (.5 + lg(y), y - .010), (.5 + lg(y), y - .002), (.5 - lg(y), y + .018)], '#f1c65a', .75)
     # lapelas
     for sg in (-1, 1):
         g = lambda x: .5 + sg * x
@@ -126,7 +129,7 @@ def corpo_barriga(k=.20, y=.545, s=.095, lado=.12):
 
 # ------------------------------------------------------------------ chefe
 def chefe():
-    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.06, olho_y=1.10, olho_desce=.10, queixo=.90, maxilar=.02, bochecha=.10, boca=.95, iris=.92, sobr=2.6))
+    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.06, olho_y=1.10, olho_desce=.10, queixo=.90, maxilar=.02, bochecha=.10, boca=.95, iris=.92, sobr=2.6), forma='velho', nariz=(.250, .120, .385))
     f.rosto(iris='#6b4a2f', sobr='#54433a', cilio='#33241f', pele=PELE['rosada'], ruga=lambda im: rosa(rosa(rugas(limpa_olheira(im), .55), .29, .645, .08, .30), .71, .645, .08, .30)); f.corpo_pele(MAO)
     d = F.dobra_de(f, 'Tops_01', .9); f.moletom(Pt.tecido(terno_tela().img(), d, .035, 8), capuz=False, cordao=False, mexe=corpo_barriga(.26), sombra=(.50, .46, .62)); b = f.img('Bottoms'); f.calca(Pt.tinge(b, '#36456b', .8)); f.sapato(Pt.tinge(f.img('Shoes'), '#4a2f22', .7), spec=.8, specpow=40)
     # colarinho
@@ -154,9 +157,13 @@ def foliao():
     for k in range(0, 1024, 128): c[k:k + 64, :, :3] = (c[k:k + 64, :, :3] * .82 + np.array([255, 235, 170]) * .18).astype(np.uint8)
     f.calca(c); f.sapato(Pt.tinge(f.img('Shoes'), '#7b2fbf', .6), spec=.6)
     # gola de babados
-    n = 120; a = np.linspace(0, 2 * np.pi, n, endpoint=False); ms = []
-    for cam_, (r1, y0, cor) in enumerate(((.182, .706, '#ffc72e'), (.160, .722, '#ffffff'))):
-        P = np.stack([np.stack([np.sin(a) * rr * 1.0, y0 + np.sin(a * 15 + cam_) * .020 * q - .012 * q ** 2 - .040 * q * np.cos(a), np.cos(a) * rr * .92 + .016], 1) for q, rr in zip(np.linspace(0, 1, 7), np.linspace(.060, r1, 7))]); g = K.grade(P, True); mt = f.mat(None, cor=(*m.lin(cor), 1), sombra=(.62, .50, .60), dupla=1); ms.append(K.faz(g, mt, jw=K.pesos_perto(g[0] * [.8, 1, .8], f.partes['Roupa'], so=np.abs(f.partes['Roupa'].pos[:, 0]) < .12)))
+    n = 168; a = np.linspace(0, 2 * np.pi, n, endpoint=False); ms = []; q_ = np.linspace(0, 1, 8)
+    for cam_, (r0, r1, y0, cor, fo) in enumerate(((.050, .158, .722, '#ffc72e', .007), (.048, .132, .732, '#ffffff', .014))):
+        P = np.stack([np.stack([np.sin(a) * rr, y0 + np.zeros(n) - .020 * q ** 2 - .036 * q * np.cos(a), np.cos(a) * rr * .92 + .012], 1) for q, rr in zip(q_, r0 + (r1 - r0) * q_)]); P = K.por_fora(P, f.partes['Roupa'], fo + .004 * q_, 6)
+        for _ in range(3): P = K.por_fora(gaussian_filter1d(gaussian_filter1d(P, 3.5, axis=1, mode='wrap'), .8, axis=0, mode='nearest'), f.partes['Roupa'], fo * .8 + .003 * q_, 2)
+        P = gaussian_filter1d(P, 1.6, axis=1, mode='wrap')
+        P[..., 1] += (.5 + .5 * np.sin(a * 14 + 1.6 * cam_))[None] * .017 * q_[:, None] ** 1.3   # as ondas do babado so sobem, nunca entram na blusa
+        g = K.grade(P, True); mt = f.mat(None, cor=(*m.lin(cor), 1), sombra=(.62, .50, .60), dupla=1); ms.append(K.faz(g, mt, jw=K.pesos_perto(g[0], f.partes['Roupa'])))
     f.poe('Gola', K.emenda(ms)); ouro = f.mat(None, cor=(*m.lin('#ffcb3d'), 1), sombra=(.55, .36, .22), spec=2.2, specpow=36, rim=.9)
     f.poe('Botoes', K.emenda([K.faz(K.esfera((0, y, _z(f, y) + .010), .017), ouro, jw=K.pesos_perto(np.array([[0, y, _z(f, y)]]) + np.zeros((160, 3)), f.partes['Roupa'])) if False else _bola(f, (0, y, _z(f, y) + .010), .017, ouro) for y in (.66, .59, .52)])); chapeu_bobo(f, ouro)
     return f.pronto('foliao')
@@ -222,8 +229,8 @@ def mitra(f, cor='#fbf8f0', y0=1.055, alt=.36, lateral=.10, ouro=True, cruz='#e2
     for x in (.405, .595, .095, .905): t.c.save(); t.c.translate(x, .50); t.c.scale(.27, 1); t.cruz(0, 0, .30, cruz, '#8f5f10'); t.c.restore()
     im = Pt.tecido(t.img(), None, .035, 4)[::-1]; mt = f.mat(im, sombra=(.60, .52, .62), rim=.5, spec=.35, specpow=22, dupla=1); g = K.grade(P, True, inv=True); f.poe('Mitra', K.faz(g, mt, hd))
 def bispo(roupa='#f4efe2', capa='#8c1f3a', estola='#8c1f3a', barba_='#f3f1ec', pele='idoso', seed=4, mitra_=True, comp=.29):
-    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.08, olho_y=1.16, olho_desce=.10, queixo=.92, maxilar=.04, bochecha=.07, boca=.95, iris=.95, sobr=3.0))
-    f.rosto(iris='#5b7fae', sobr='#e9e6df', cilio='#4a3c38', pele=PELE[pele], ruga=lambda im: rosa(rosa(rugas(limpa_olheira(im), 1.), .29, .645, .08, .22), .71, .645, .08, .22)); f.corpo_pele(MAO); batina(f, roupa); f.sapato(Pt.tinge(f.img('Shoes'), '#6e2230', .7), spec=.5)
+    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.08, olho_y=1.16, olho_desce=.10, queixo=.92, maxilar=.04, bochecha=.07, boca=.95, iris=.95, sobr=3.0), forma='velho')
+    f.rosto(boca=dict(folga=(.022, .070)), iris='#5b7fae', sobr='#e9e6df', cilio='#4a3c38', pele=PELE[pele], ruga=lambda im: rosa(rosa(rugas(limpa_olheira(im), 1.), .29, .645, .08, .22), .71, .645, .08, .22)); f.corpo_pele(MAO); batina(f, roupa); f.sapato(Pt.tinge(f.img('Shoes'), '#6e2230', .7), spec=.5)
     ouro = f.mat(None, cor=(*m.lin('#f0bd3e'), 1), sombra=(.52, .34, .20), spec=1.8, specpow=34, rim=.8)
     # estola com cruzes, por cima da bata
     t = Tela2D(256, 1024, cor=estola); t.ret(0, 0, .10, 1, '#efc04a'); t.ret(.90, 0, .10, 1, '#efc04a')
@@ -257,7 +264,7 @@ def saia_longa(f, cor='#8f4a38', avental='#fbf4e4', barra='#e9c46a'):
     g = K.torno([(.93, .474), (1.03, .470), (1.07, .456), (1.07, .438), (1.03, .424), (.96, .420)], 48, .096, .102, (0, 0, .016)); w = np.clip((g[0][:, 1] - .430) / .06, 0, .5); hp, sp = f.no('hips'), f.no('spine'); f.poe('Faixa', K.faz(g, f.mat(None, cor=(*m.lin('#fbf4e4'), 1), sombra=(.66, .58, .64), rim=.5, dupla=1), jw=(np.tile([hp, sp, 0, 0], (len(w), 1)), np.stack([1 - w, w, 0 * w, 0 * w], 1))))
 
 def panqueca():
-    f = F.Figura('Vivi', rosto=dict(olho_x=1.24, olho_y=1.34, iris=1.06, boca=1.0, boca_sobe=.04))
+    f = F.Figura('Vivi', rosto=dict(olho_x=1.24, olho_y=1.34, iris=1.06, boca=1.0, boca_sobe=.04), forma='moca')
     f.rosto(iris='#3f8f5a', sobr='#8a4526', cilio='#5a2a1c', pele=(1.03, .95, .92), brilho=1.15); f.corpo_pele(lambda c: (c[:, 1] > .50) | (np.abs(c[:, 0]) > .20))
     im = f.img('Tops_01'); im = Pt.troca_matiz(im, 95, 14, 60, 1.05, .80, 25); im = Pt.troca_matiz(im, 135, 350, 34, 1.0, .85, 40); f.poe('Roupa', f.original('Tops_01_CLOTH'), f.mat(im, sombra=(.58, .46, .58), rim=.45, dupla=1, corte=.4)); f.poe('Sapato', f.original('Shoes_01_CLOTH'), f.mat(f.img('Shoes'), sombra=(.5, .42, .5), rim=.4, spec=.3, dupla=1, corte=.4))
     q = f.partes['Roupa']; c = q.pos[q.tri].mean(1); f.partes['Roupa'] = q = q._corta(~((c[:, 1] < .440) & (np.abs(c[:, 0]) < .30))); saia_longa(f)

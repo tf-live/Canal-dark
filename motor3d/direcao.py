@@ -17,20 +17,37 @@ def parado(c, dur):
 def vaivem(c, dur):
     """estica um clipe curto indo e voltando, com as pontas suaves"""
     n = int(dur * FPS) + 1; L = len(c) - 1; t = np.arange(n) / L; k = np.abs(((t + 1) % 2) - 1) if False else (1 - np.cos(np.pi * t)) / 2; x = k * L; i = np.minimum(x.astype(int), L - 1); f = x - i; return A.Clip(slerp(c.q[i], c.q[i + 1], f), c.raiz[i] * (1 - f)[:, None] + c.raiz[i + 1] * f[:, None], FPS)
+def _trecho(n, B, a, b, k):
+    """captura (CMU pelo numero, ou biblioteca de atores 'rb:nome' / 'ov:nome') -> clipe com os dedos junto"""
+    if ':' in n:
+        import captura as Cp
+        R = Cp.pega(n); R = Cp.espelha(R) if k.pop('espelha', False) else R; k.setdefault('cabeca', .30); c = A.levar(R, B.esq, a, b, FPS, **k); i = int(a * FPS); c.dedos = R['dedos'][i:i + len(c)].astype(float)
+    else: k.pop('espelha', None); c = A.levar(n, B.esq, a, b, FPS, **k); c.dedos = None
+    return c
+def _dd(c):
+    if getattr(c, 'dedos', None) is None:
+        import captura as Cp
+        return np.repeat(Cp.pose_mao('relaxado')[None], len(c), 0)
+    return c.dedos
+def _estica_d(d, n, L=None):
+    x = np.linspace(0, len(d) - 1, n) if L is None else np.clip(L, 0, len(d) - 1); i = np.minimum(x.astype(int), len(d) - 2); f = (x - i)[:, None, None]; return d[i] * (1 - f) + d[i + 1] * f
 def sequencia(B, partes, pos=(0, 0), vira=0., fade=.4, limpa=True, no_lugar=0.):
-    """emenda trechos de captura: (nome, a, b, opcoes). Cada um comeca onde o anterior parou, na mesma direcao."""
-    q = raiz = None
+    """emenda trechos de captura: (nome, a, b, opcoes). Cada um comeca onde o anterior parou, na mesma direcao. O clipe sai com .dedos (F, 2, 25)."""
+    q = raiz = dd = None
     for i, x in enumerate(partes):
-        n, a, b, *r = x; k = dict(r[0]) if r else {}; v = k.pop('vel', 1.); gi = k.pop('vira', None); fd = k.pop('fade', fade); est = k.pop('dura', None); rumo = k.pop('rumo', 0.); preso = k.pop('no_lugar', no_lugar); c = A.levar(n, B.esq, a, b, FPS, **k); c = acelera(c, v)
+        n, a, b, *r = x; k = dict(r[0]) if r else {}; v = k.pop('vel', 1.); gi = k.pop('vira', None); fd = k.pop('fade', fade); est = k.pop('dura', None); rumo = k.pop('rumo', 0.); preso = k.pop('no_lugar', no_lugar); ritmo = k.pop('ritmo', None); c = _trecho(n, B, a, b, k); d = _dd(c)
+        if ritmo is not None:  # casa o gesto com a fala: [(tempo no trecho, tempo na cena)]
+            tn = np.arange(int(round(ritmo[-1][1] * FPS)) + 1) / FPS; xo = np.interp(tn, [z[1] for z in ritmo], [z[0] for z in ritmo]); xo = gf(xo, .10 * FPS, mode='nearest') * FPS; xo = np.clip(xo, 0, len(c) - 1.001); j = xo.astype(int); f = xo - j; d = _estica_d(d, 0, xo); c = A.Clip(slerp(c.q[j], c.q[np.minimum(j + 1, len(c) - 1)], f), c.raiz[j] * (1 - f)[:, None] + c.raiz[np.minimum(j + 1, len(c) - 1)] * f[:, None], FPS)
+        if v != 1.: c = acelera(c, v); d = _estica_d(d, len(c))
         if preso: s = gf(c.raiz, .8 * FPS, axis=0, mode='nearest'); c.raiz[:, [0, 2]] -= (s - s[:1])[:, [0, 2]] * preso
         if rumo: yy = np.unwrap(yaw_de(c.q[:, 0])); sy = gf(yy, .5 * FPS, mode='nearest'); dg = eixo([0, 1, 0], -(sy - sy[0]) * rumo); c.q[:, 0] = qmul(dg, c.q[:, 0]); c.raiz[:, :] = np.concatenate([c.raiz[:1], c.raiz[:1] + np.cumsum(qrot(dg[1:], np.diff(c.raiz, axis=0)), 0)])
-        if est: c = vaivem(c, est)
+        if est: c = vaivem(c, est); d = _estica_d(d, 0, (1 - np.cos(np.pi * np.arange(len(c)) / max(len(d) - 1, 1))) / 2 * (len(d) - 1))
         if q is None:
-            y0 = yaw_de(c.q[0, 0]); al = math.radians(vira) if gi is None else math.radians(gi); d = eixo([0, 1, 0], al - y0); q = c.q.copy(); q[:, 0] = qmul(np.broadcast_to(d, q[:, 0].shape), q[:, 0]); o = c.raiz[0] * [1, 0, 1]; raiz = qrot(d, c.raiz - o) + [pos[0], 0, pos[1]]; continue
-        h = max(2, int(fd * FPS)); h = min(h, len(q) - 1, len(c) - 1); y1 = yaw_de(q[-h, 0]) if gi is None else math.radians(gi); d = eixo([0, 1, 0], y1 - yaw_de(c.q[0, 0])); cq = c.q.copy(); cq[:, 0] = qmul(np.broadcast_to(d, cq[:, 0].shape), cq[:, 0]); cr = qrot(d, c.raiz - c.raiz[0] * [1, 0, 1]) + raiz[-h] * [1, 0, 1]; w = K.suav(np.linspace(0, 1, h)); mq = slerp(q[-h:], cq[:h], w); mr = raiz[-h:] * (1 - w)[:, None] + cr[:h] * w[:, None]; q = np.concatenate([q[:-h], mq, cq[h:]]); raiz = np.concatenate([raiz[:-h], mr, cr[h:]])
-    c = A.Clip(A.continuo(q), raiz, FPS); return B.limpar(c) if limpa else c
+            y0 = yaw_de(c.q[0, 0]); al = math.radians(vira) if gi is None else math.radians(gi); g = eixo([0, 1, 0], al - y0); q = c.q.copy(); q[:, 0] = qmul(np.broadcast_to(g, q[:, 0].shape), q[:, 0]); o = c.raiz[0] * [1, 0, 1]; raiz = qrot(g, c.raiz - o) + [pos[0], 0, pos[1]]; dd = d; continue
+        h = max(2, int(fd * FPS)); h = min(h, len(q) - 1, len(c) - 1); y1 = yaw_de(q[-h, 0]) if gi is None else math.radians(gi); g = eixo([0, 1, 0], y1 - yaw_de(c.q[0, 0])); cq = c.q.copy(); cq[:, 0] = qmul(np.broadcast_to(g, cq[:, 0].shape), cq[:, 0]); cr = qrot(g, c.raiz - c.raiz[0] * [1, 0, 1]) + raiz[-h] * [1, 0, 1]; w = K.suav(np.linspace(0, 1, h)); mq = slerp(q[-h:], cq[:h], w); mr = raiz[-h:] * (1 - w)[:, None] + cr[:h] * w[:, None]; md = dd[-h:] * (1 - w)[:, None, None] + d[:h] * w[:, None, None]; q = np.concatenate([q[:-h], mq, cq[h:]]); raiz = np.concatenate([raiz[:-h], mr, cr[h:]]); dd = np.concatenate([dd[:-h], md, d[h:]])
+    c = A.Clip(A.continuo(q), raiz, FPS); c = B.limpar(c) if limpa else c; c.dedos = dd; return c
 def corta(c, dur, ini=0.):
-    a = int(ini * FPS); n = int(round(dur * FPS)) + 2; c = A.Clip(c.q[a:a + n], c.raiz[a:a + n], FPS); return parado(c, (n - len(c)) / FPS + .02) if len(c) < n else c
+    a = int(ini * FPS); n = int(round(dur * FPS)) + 2; d = _dd(c)[a:a + n]; c = A.Clip(c.q[a:a + n], c.raiz[a:a + n], FPS); c = parado(c, (n - len(c)) / FPS + .02) if len(c) < n else c; c.dedos = np.concatenate([d, np.repeat(d[-1:], len(c) - len(d), 0)]) if len(c) > len(d) else d[:len(c)]; return c
 
 def olhar(B, c, alvo, peso=1., suave=.16, maxy=62, maxp=30, corpo=.0):
     """vira cabeca e pescoco para o alvo (funcao do tempo, em metros). Devolve o clipe e os olhos."""
@@ -86,11 +103,45 @@ def rosto_livre(B, c, forca=.9):
     for sd, sg in (('left', 1), ('right', -1)):
         h = P[:, I[sd + 'Hand']] + qrot(G[:, I[sd + 'Hand']], np.broadcast_to([sg * .06, 0, 0], (F, 3))); l = qrot(qinv(G[:, I['head']]), h - P[:, I['head']]); fr = K.suav((l[:, 2] - .04) / .08); u, v = l[:, 0] / rx, (l[:, 1] - yc) / ry; dd = np.hypot(u, v); w = fr * np.clip((1 - dd) / .5, 0, 1) ** .7 * forca; du, dv = u + sg * .10, v - .55 * np.exp(-(np.maximum(v, 0) / .5) ** 2); n = np.maximum(np.hypot(du, dv), 1e-6); alvo = l.copy(); alvo[:, 0] = du / n * rx; alvo[:, 1] = yc + dv / n * ry; nl = l + (alvo - l) * w[:, None]; mv = gf(qrot(G[:, I['head']], nl - l), 3.0, axis=0, mode='nearest'); A.ik2(G, P, B.esq, sd + 'UpperArm', sd + 'LowerArm', sd + 'Hand', P[:, I[sd + 'Hand']] + mv)
     return A.Clip(A.continuo(B.esq.locais(G)), c.raiz, FPS)
+def apruma(B, c, k=.5, maxg=16.):
+    """tira parte do tombo lateral da cabeca (cabeca grande tomba feio)"""
+    G, P = B.esq.fk(c.q, c.raiz); f = qrot(G[:, 5], np.array([0, 0, 1.])); u = qrot(G[:, 5], np.array([0, 1., 0])); up = np.array([0, 1., 0]) - f * f[:, 1:2]; up /= np.maximum(np.linalg.norm(up, axis=1, keepdims=True), 1e-6); a = np.arctan2((np.cross(up, u) * f).sum(1), (up * u).sum(1)); lim = math.radians(maxg); a2 = lim * np.tanh(a * k / lim); da = gf(a2 - a, 2., mode='nearest'); G[:, 5] = qn(qmul(eixo(f, da), G[:, 5])); r = A.Clip(A.continuo(B.esq.locais(G)), c.raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
+def v_alto(B, c, w, abre=.66, sobe=.86, frente=.10, lados=('left', 'right'), balanco=None):
+    """bracos comemorando em V, na medida do braco do boneco (as maos nao encostam no chapeu nem no rosto)"""
+    L_ = np.linalg.norm(B.esq.off[I['leftLowerArm']]) + np.linalg.norm(B.esq.off[I['leftHand']]); F = len(c); G, P = B.esq.fk(c.q, c.raiz); r = G[:, I['upperChest']]; bal = np.zeros(F) if balanco is None else balanco
+    for sd, sg in (('left', 1), ('right', -1)):
+        if sd in lados: c = mao(B, c, sd, P[:, I[sd + 'UpperArm']] + qrot(r, np.stack([sg * (abre + .10 * bal) * L_, (sobe + .05 * bal) * L_, np.full(F, frente * L_)], 1)), w, orient=orienta((sg * .55, .82, .08), (0, .0, 1.), sd, r))
+    return c
+def tchau(B, c, w, lado='right', fase=0., hz=2.0):
+    """acena com uma mao aberta, longe do rosto"""
+    L_ = np.linalg.norm(B.esq.off[I['leftLowerArm']]) + np.linalg.norm(B.esq.off[I['leftHand']]); F = len(c); t = np.arange(F) / FPS; s = np.sin(2 * np.pi * hz * t + fase); sg = 1 if lado == 'left' else -1; G, P = B.esq.fk(c.q, c.raiz); r = G[:, I['upperChest']]; alvo = P[:, I[lado + 'UpperArm']] + qrot(r, np.stack([sg * (.62 + .10 * s) * L_, .62 * L_ - .03 * L_ * np.abs(s), np.full(F, .30 * L_)], 1)); return mao(B, c, lado, alvo, w, orient=qmul(qmul(r, eixo([0, 0, 1], -sg * np.radians(20 * s + 8))), np.broadcast_to(orienta((0, 1., .05), (0, 0, 1.), lado), (F, 4))))
+def desloca_maos(B, c, d, w=1.):
+    """empurra as duas maos (metros, no quadro do peito) sem mexer no resto do gesto"""
+    G, P = B.esq.fk(c.q, c.raiz); r = G[:, I['upperChest']]; dv = qrot(r, np.broadcast_to(np.asarray(d, float), (len(c), 3)))
+    for sd in ('left', 'right'): G, P = B.esq.fk(c.q, c.raiz); c = mao(B, c, sd, P[:, I[sd + 'Hand']] + dv, w)
+    return c
+def reparte_giro(c, k=.5):
+    """metade do giro da mao vai para o antebraco, para o punho nao torcer sozinho"""
+    q = c.q.copy(); F = len(q)
+    for sd, sg in (('left', 1.), ('right', -1.)):
+        a, b = I[sd + 'LowerArm'], I[sd + 'Hand']; h = q[:, b]; ax = np.array([sg, 0, 0]); tw = np.arctan2((h[:, 1:] * ax).sum(1), h[:, 0]) * 2; tw = (tw + np.pi) % (2 * np.pi) - np.pi; tw = gf(np.unwrap(tw), 1.5, mode='nearest') * k; T = eixo(np.broadcast_to(ax, (F, 3)), tw); q[:, a] = qmul(q[:, a], T); q[:, b] = qmul(qinv(T), h)
+    r = A.Clip(A.continuo(qn(q)), c.raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
+def acentos(c, falas, forca=1., cabeca=4.2, tronco=1.6):
+    """a cabeca e o tronco marcam as silabas fortes da fala (por cima da captura)"""
+    F = len(c); v = np.zeros(F); t = np.arange(F) / FPS
+    for t0, cur in falas:
+        ult = -9
+        for a, k in sorted(cur.get('enfase', [])):
+            if k < .42 or a - ult < .30: continue
+            ult = a; u = t - (t0 + a - .035); v += k * (np.exp(-(u / .075) ** 2) - .45 * np.exp(-((u + .17) / .085) ** 2) - .25 * np.exp(-((u - .20) / .12) ** 2))
+    q = c.q.copy(); X = np.array([1., 0, 0])
+    for o, g in (('head', cabeca), ('neck', cabeca * .4), ('chest', tronco)): i = I[o]; q[:, i] = qmul(q[:, i], eixo(np.broadcast_to(X, (F, 3)), np.radians(v * g * forca)))
+    r = A.Clip(A.continuo(qn(q)), c.raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
 def acaba(B, c, pes=True, s=2.0, livre=True):
     """ultimo passe: pes plantados, braco fora do corpo e movimento sem tranco"""
     if pes: c = trava_pes(B, c)
     if livre: c = rosto_livre(B, c)
-    return alisa_bracos(B.limpar(c), s)
+    return reparte_giro(alisa_bracos(apruma(B, B.limpar(c)), s))
 def orienta(dedos, palma, lado, base=None):
     """rotacao global da mao a partir de para onde apontam os dedos e para onde olha a palma (F x 3 ou 3). base = quaternio (F,4) quando as direcoes sao locais (ex.: da cabeca)"""
     f = np.atleast_2d(np.asarray(dedos, float)); p = np.atleast_2d(np.asarray(palma, float)); f, p = np.broadcast_arrays(f, p); f = f / np.linalg.norm(f, axis=1, keepdims=True); p = p - f * (p * f).sum(1, keepdims=True); p = p / np.linalg.norm(p, axis=1, keepdims=True); f0 = np.array([1. if lado == 'left' else -1., 0, 0]); p0 = np.array([0, -1., 0]); A0 = np.stack([f0, p0, np.cross(f0, p0)], 1); A1 = np.stack([f, p, np.cross(f, p)], 2); q = matq(A1 @ A0.T); return q if base is None else qmul(base, np.broadcast_to(q, base.shape))
@@ -127,7 +178,10 @@ class Ator:
         """falas = [(t0, curvas de formas())]"""
         s.B, s.c = B, clip; n = len(clip); s.n = n; dq = {}
         dl = dedos if callable(dedos) else None
-        if dl is None: dq.update(B.dedos(*dedos))
+        if isinstance(dedos, np.ndarray):
+            import captura as Cp
+            d = dedos[:n] if len(dedos) >= n else np.concatenate([dedos, np.repeat(dedos[-1:], n - len(dedos), 0)]); dq.update(Cp.dedos_nos(B, gf(d, 1.2, axis=0, mode='nearest')))
+        elif dl is None: dq.update(B.dedos(*dedos))
         else:  # dedos(t) -> [(t, esq, dir)]
             ks = dl(); base = [B.dedos(a, b) for _, a, b in ks]; tt = [int(t * FPS) for t, _, _ in ks]
             for no in base[0]:
@@ -142,19 +196,24 @@ class Ator:
             dx = np.arange(n)[:, None] / FPS * np.array([esteira[0], 0, esteira[1]]); s.K = B.simular(A.Clip(clip.q, clip.raiz - dx, FPS), dq, vento=vento); s.K[:, :, [3, 7, 11]] += dx[:, None].astype(np.float32)
         s.dq = dq; mo = chaves([(t, feliz(e)) for t, e in expr], n); fe0 = np.clip(sum((mo.get(k, np.zeros(n)) for k in ('EYE_Close', 'EYE_Joy')), np.zeros(n)), 0, 1)
         for k, v in vida.items(): mo[k] = np.maximum(mo.get(k, np.zeros(n)), v * (1 - fe0))
-        fa = {k: np.zeros(n) for k in 'AIUEO'}; fala = np.zeros(n)
+        fala = np.zeros(n); s.morf = {k: v for k, v in mo.items() if not k.startswith('MTH')}; import rosto as Rt
+        X_ = Rt.FALA['X']; sor = mo.get('MTH_Sorriso', np.zeros(n)); V = np.repeat(X_[None], n, 0)
+        for k, f in (('MTH_A', 'A'), ('MTH_O', 'O'), ('MTH_E', 'EH'), ('MTH_I', 'I'), ('MTH_U', 'U')):
+            if k in mo: V += (Rt.FALA[f] - X_)[None] * mo[k][:, None]
+        if 'MTH_Joy' in mo: V += (Rt.RISO - X_)[None] * np.clip(mo['MTH_Joy'] * 1.8, 0, 1.15)[:, None]
+        Vf = np.zeros((n, 9)); env = np.zeros(n)
         for t0, cur in falas:
-            i = int(round(t0 * FPS)); 
-            for k in 'AIUEO': e = min(n, i + len(cur[k])); fa[k][i:e] += cur[k][:e - i]; 
-            e = min(n, i + len(cur['abre'])); fala[i:e] = 1
-        fala = gf(fala, .08 * FPS); s.morf = {}
-        for k, v in mo.items(): s.morf[k] = v * (1 - (.25 if k == 'MTH_Sorriso' else .60) * fala) if k.startswith('MTH') else v
-        for k in 'AIUEO': s.morf['MTH_' + k] = s.morf.get('MTH_' + k, 0) + fa[k] * (boca if k != 'U' else min(boca, .95))
-        if 'MTH_Sorriso' in s.morf: s.morf['MTH_Sorriso'] = s.morf['MTH_Sorriso'] * (1 - .8 * np.clip(s.morf['MTH_U'] + .6 * s.morf['MTH_O'], 0, 1))
+            i = int(round(t0 * FPS)); e = min(n, i + len(cur['V'])); Vf[i:e] = cur['V'][:e - i]; env[i:e] = 1
+            for a_, k in cur.get('enfase', []):  # sobrancelha sobe junto com a silaba forte
+                if k > .5: j = np.arange(n) / FPS - (t0 + a_); s.morf['BRW_Surprised'] = s.morf.get('BRW_Surprised', np.zeros(n)) + (k - .3) * .7 * np.exp(-np.where(j < 0, (j / .07) ** 2, (j / .20) ** 2))
+        fala = gf(env, .035 * FPS); m_ = np.where(env > 0, 1., 0.); m_ = np.maximum(m_, fala * (env > 0)); V = V * (1 - m_)[:, None] + Vf * m_[:, None]; ab = np.clip(V[:, 2] / .10, 0, 1); V[:, 3] += sor * (.034 - .016 * ab) * (1 - .8 * V[:, 8]); V[:, 0] *= 1 + .10 * sor * (1 - V[:, 8]); V[:, 0] = np.maximum(V[:, 0], .03); s.boca = V; s.morf['QUEIXO'] = np.clip(V[:, 2] / .25, 0, 1.15) * .95
         fe = np.clip(sum((s.morf.get(k, np.zeros(n)) for k in ('EYE_Close', 'EYE_Joy')), np.zeros(n)), 0, 1); bl = piscadas(n, seed, evita=list(olho_aberto) + [((n - 24) / FPS, n / FPS)]) * (1 - fe) if pisca else np.zeros(n); s.morf['EYE_Close'] = s.morf.get('EYE_Close', np.zeros(n)) + bl; s.fecha = np.clip(fe + bl, 0, 1); s.escala = escala; s.presos = []
     def prende(s, lote, no, pos=(0, 0, 0), rot=None): s.presos.append((lote, no, np.asarray(pos, float), np.eye(3) if rot is None else rot)); return s
     def quadro(s, f):
-        f = min(f, s.n - 1); mo = {k: float(v[f]) for k, v in s.morf.items() if abs(v[f]) > .004}; lo = s.B.posar(s.K[f], mo); 
+        f = min(f, s.n - 1); mo = {k: float(v[f]) for k, v in s.morf.items() if abs(v[f]) > .004}; lo = s.B.posar(s.K[f], mo); bo = s.B.boca
+        if bo is not None:
+            v = np.round(s.boca[f], 4)
+            if bo.ult is None or np.abs(v - bo.ult).max() > 2e-4: m.troca(bo.tex, bo.pinta(v)); bo.ult = v
         for i in s.B.mat_olho: s.B.mats[i].cor[3] = 0. if s.fecha[f] > .80 else 1.
         r = [dict(lo, mats=[type(x).from_buffer_copy(x) for x in s.B.mats], p=lo['p'].copy(), n=lo['n'].copy())]
         for lt, no, pos, rot in s.presos: M_ = s.K[f, no].reshape(3, 4); R_ = M_[:, :3]; j = R_ @ s.B.J[no] + M_[:, 3]; r.append(dict(lt, p=(((lt['p'] @ rot.T) + pos) @ R_.T + j).astype(np.float32), n=((lt['n'] @ rot.T) @ R_.T).astype(np.float32)))

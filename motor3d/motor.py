@@ -32,6 +32,10 @@ def textura(img):
     if img.shape[2] == 3: img = np.dstack([img, np.full(img.shape[:2], 255, np.uint8)])
     return L.tex_add(P(np.ascontiguousarray(img)), img.shape[1], img.shape[0])
 
+def troca(i, img):
+    """repinta uma textura que ja esta no motor (mesmo tamanho)"""
+    L.tex_troca(i, P(np.ascontiguousarray(img, np.uint8)))
+
 def material(tex=-1, cor=(1, 1, 1, 1), sombra=(.62, .47, .55), rim=.5, spec=0, specpow=30, emi=0, cont=.0016, contcor=(.22, .14, .16), corte=0, recebe=1, rampa=(-.12, .38), pele=0, dupla=0, camada=0, semluz=0, projeta=1, texemi=-1, fundo=0):
     m = Mat(); c = list(cor) + [1] * (4 - len(cor)); m.cor[:] = c; m.sombra[:] = sombra; m.rim = rim; m.spec = spec; m.specpow = specpow; m.emi = emi; m.cont = cont; m.contcor[:] = contcor; m.corte = corte; m.recebe = recebe; m.rampa0, m.rampa1 = rampa; m.pele = pele
     m.tex = tex; m.dupla = dupla; m.camada = camada; m.semluz = semluz; m.projeta = projeta; m.texemi = texemi; m.fundo = fundo; return m

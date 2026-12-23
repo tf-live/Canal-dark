@@ -1,6 +1,7 @@
 """Curadoria automatica do movimento: tremida, pe escorregando, mao dentro da cabeca/tronco/barba."""
 import sys, numpy as np, math
-import filme_teste as F, anim as A, direcao as D
+import os, anim as A, direcao as D
+import importlib; F = importlib.import_module(os.environ.get('FILME', 'filme2'))
 from anim import I, HUM, qmul, qinv, qrot
 def ang(q): return 2 * np.degrees(np.arccos(np.clip(np.abs(q[..., 0]), 0, 1)))
 def ator(nome, a, dur):

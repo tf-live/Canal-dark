@@ -35,6 +35,13 @@ def pesos_perto(p, base, k=8, so=None):
     b = base; idx = np.arange(len(b.pos)) if so is None else np.flatnonzero(so); t = cKDTree(b.pos[idx]); d, i = t.query(p, k=k); i = idx[i]; w = 1 / (d + 1e-3) ** 2; w /= w.sum(1, keepdims=True); nos = np.unique(b.junta[idx]); pos = {n: q for q, n in enumerate(nos)}; D = np.zeros((len(p), len(nos)))
     lut = np.full(nos.max() + 1, -1); lut[nos] = np.arange(len(nos)); jj = lut[b.junta[i]]; ww = b.peso[i] * w[..., None]; r = np.repeat(np.arange(len(p)), k * 4); np.add.at(D, (r, jj.reshape(-1)), ww.reshape(-1)); return junta_pesos(nos, D)
 
+def por_fora(P, base, folga, voltas=5, so=None):
+    """empurra a grade P (R, N, 3) para fora da roupa base: nenhum ponto fica a menos de folga (por anel) da superficie"""
+    idx = np.arange(len(base.pos)) if so is None else np.flatnonzero(so); t = cKDTree(base.pos[idx]); R, N = P.shape[:2]; Q = np.array(P, float).reshape(-1, 3); fg = np.broadcast_to(np.asarray(folga, float).reshape(-1, 1), (R, N)).ravel()
+    for _ in range(voltas):
+        d, i = t.query(Q, k=6); i = idx[i]; w = 1 / (d + 2e-3) ** 2; w /= w.sum(1, keepdims=True); n = (base.nor[i] * w[..., None]).sum(1); n /= np.maximum(np.linalg.norm(n, axis=1, keepdims=True), 1e-9); s = (((Q[:, None] - base.pos[i]) * base.nor[i]).sum(-1) * w).sum(1); Q += n * np.maximum(fg - s, 0)[:, None]
+    return Q.reshape(R, N, 3)
+
 def emenda(ms):
     """junta malhas numa so"""
     ms = [x for x in ms if x is not None]; nv = np.cumsum([0] + [len(x.pos) for x in ms])

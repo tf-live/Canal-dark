@@ -99,3 +99,50 @@ def rosto_chibi(M, rp=None):
     M.warp = w
     # a nuca (malha do corpo) acompanha a deformacao do rosto, para nao abrir fresta
     B = M.malhas['Body']; hd = M.humano['head']; k = ((B.junta == hd) * B.peso).sum(1); q = k > .02; B.pos[q] = (B.pos[q] * (1 - k[q, None]) + w(B.pos[q]) * k[q, None]).astype(np.float32); return M
+
+ALONGA = dict(cabeca=.88, pescoco=(.92, 1.75, .92), tronco=(.93, 1.12, .92), ombro=(.97, 1., .95), braco=(1.20, .90), antebraco=(1.20, .90), mao=.95, coxa=(1.38, .92), canela=(1.38, .92), pe=(.95, .95, .95), saia=(.96, 1.30, .96), capa=(.96, 1.20, .96), altura=1.03)
+def alonga(M, partes, pr=None):
+    """segunda passada, com a roupa ja montada: perna, braco e pescoco mais compridos e cabeca um pouco menor (movimento de gente aparece melhor). Mantem a altura total x altura"""
+    pr = {**ALONGA, **(pr or {})}; H = {v: k for k, v in M.humano.items()}; n = len(M.nomes); S = np.ones((n, 3))
+    def de(i):
+        while i >= 0 and i not in H: i = M.pai[i]
+        return H.get(i)
+    for i in range(n):
+        h = de(i); nm = M.nomes[i]
+        if h is None: continue
+        l = h.lower()
+        if h in ('head', 'leftEye', 'rightEye', 'jaw'): s = (pr['cabeca'],) * 3
+        elif h == 'neck': s = pr['pescoco']
+        elif 'shoulder' in l: s = pr['ombro']
+        elif 'upperarm' in l: a, t = pr['braco']; s = (a, t, t)
+        elif 'lowerarm' in l: a, t = pr['antebraco']; s = (a, t, t)
+        elif any(k in l for k in ('hand', 'thumb', 'index', 'middle', 'ring', 'little')): s = (pr['mao'],) * 3
+        elif 'upperleg' in l: a, t = pr['coxa']; s = (t, a, t)
+        elif 'lowerleg' in l: a, t = pr['canela']; s = (t, a, t)
+        elif 'foot' in l or 'toe' in l: s = pr['pe']
+        else: s = pr['tronco']
+        if nm.startswith('saia') or 'Skirt' in nm or 'Coat' in nm: s = pr['saia']
+        if nm.startswith('capa'): s = pr['capa']
+        S[i] = s
+    J = M.osso.astype(float); K = np.zeros_like(J); ok = np.zeros(n, bool); alt0 = max(p.pos[:, 1].max() for p in partes.values())
+    def g(i):
+        if ok[i]: return
+        p = M.pai[i]
+        if p < 0: K[i] = J[i]
+        else: g(p); K[i] = K[p] + S[p] * (J[i] - J[p])
+        ok[i] = True
+    [g(i) for i in range(n)]
+    for m in partes.values():
+        w = m.peso[..., None]; j = m.junta; nn = ((m.nor[:, None] / S[j]) * w).sum(1); m.pos = ((K[j] + S[j] * (m.pos[:, None] - J[j])) * w).sum(1).astype(np.float32); m.nor = (nn / np.maximum(np.linalg.norm(nn, axis=1, keepdims=True), 1e-9)).astype(np.float32)
+        for a in m.morfos: m.morfos[a] = ((S[j] * m.morfos[a][:, None]) * w).sum(1).astype(np.float32)
+    y0 = min(p.pos[:, 1].min() for p in partes.values()); y1 = max(p.pos[:, 1].max() for p in partes.values()); e = alt0 * pr['altura'] / (y1 - y0); vis = set()
+    for m in partes.values():
+        m.pos = ((m.pos - [0, y0, 0]) * e).astype(np.float32)
+        for a in m.morfos: m.morfos[a] = (m.morfos[a] * e).astype(np.float32)
+    M.osso = ((K - [0, y0, 0]) * e).astype(np.float32); M.along = dict(S=S, e=e, y0=y0, cab=pr['cabeca'] * e, J0=J)
+    if getattr(M, 'corpo', None) is not None:  # so para achar a sola do pe
+        c = M.corpo; w = c.peso[..., None]; j = c.junta; c.pos = (((K[j] + S[j] * (c.pos[:, None] - J[j])) * w).sum(1) - [0, y0, 0]) * e; c.pos = c.pos.astype(np.float32)
+    h = M.humano['head']; f = lambda p: M.osso[h] + (np.asarray(p, float) - J[h]) * pr['cabeca'] * e; r = dict(M.rosto); o = r['olho']; q = f([o[0], o[1], o[2]]); r['olho'] = (float(q[0]), float(q[1]), float(q[2])); r['queixo'] = float(f([0, r['queixo'], 0])[1])
+    for k in ('H', 'larg', 'W0', 'Hn'):
+        if k in r: r[k] = float(r[k]) * pr['cabeca'] * e
+    r['hz'] = float(f([0, 0, r['hz']])[2]); M.rosto = r; return M

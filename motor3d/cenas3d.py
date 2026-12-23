@@ -95,19 +95,20 @@ def casa_colonial(s, M, x0, x1, z, h, cor, porta, jans, seed=1, sobrado=False, p
 def bandeirinhas(s, mats, a, b, n=16, cai=.35, tam=.20):
     a, b = np.asarray(a, float), np.asarray(b, float); fio = s.cor('#f4efe4'); C_ = np.array([a + (b - a) * t - [0, cai * 4 * t * (1 - t), 0] for t in np.linspace(0, 1, 25)]); s.poe(K.tubo(C_[::3], .006, 5, 30), fio); d = (b - a) / np.linalg.norm(b - a); ang = -math.degrees(math.atan2(d[2], d[0]))
     for i in range(n): t = (i + .5) / n; p = a + (b - a) * t - [0, cai * 4 * t * (1 - t), 0]; v = np.array([[-tam / 2, 0, 0], [tam / 2, 0, 0], [tam / 2, -tam * 1.25, 0], [0, -tam * .95, 0], [-tam / 2, -tam * 1.25, 0]]); uv = np.array([[0, 0], [1, 0], [1, 1], [.5, .8], [0, 1]]); s.poe((v, np.tile([0, .35, .94], (5, 1)), uv, np.array([[0, 2, 1], [0, 3, 2], [0, 4, 3]])[:, ::-1][:, [0, 2, 1]]), mats[i % len(mats)], p, rot=ang); s.balanco.append((s.nv - 5, s.nv, 'bandeira', p[0] * 2 + p[2]))
-def rua(seed=4):
+def rua1(): return rua(sem=(-.35,))
+def rua(seed=4, sem=()):
     """rua colonial brasileira enfeitada para o Carnaval"""
     s = Cenario(); s.balanco = []; ceu(s, '#3f97e6', '#cfeafb', seed=5); M = dict(branco=s.cor('#f7f3ea'), jan=s.mat(janela_tex('vidro', '#f4efe4'), sombra=(.7, .66, .75), spec=.5), pedra=s.mat(tx_pedras(k=8, seed=6, tons=('#a9a294', '#97917f'), junta='#655f52')), telha=s.mat(tx_telha('#c0603c')), ferro=s.cor('#25262c', spec=.6))
     s.chao(s.mat(tx_pedras(k=13, kx=13, tijolo=True, jit=.20, tons=('#a29b8f', '#8d877d', '#b3ab9c', '#98948b'), junta='#857b69', junta_w=.007, seed=3, relevo=2.6)), -12, 12, -1.9, 9, passo=.28, uvm=.42); cal = s.mat(tx_pedras(k=5, jit=.12, tijolo=True, tons=('#cfc7b6', '#c2baa9', '#d8d0c0'), junta='#8a8272', junta_w=.006, seed=12, relevo=2.)); s.chao(cal, -12, 12, -2.75, -1.95, y=.11, passo=.3, uvm=.7); s.caixa(s.cor('#b9b1a1'), (0, .055, -1.92), (24, .115, .09))
     cs = [('#f2b63c', '#1f6f8f'), ('#e8697c', '#2f7d57'), ('#56b4c9', '#c4532f'), ('#f3e3b0', '#2b5fa8'), ('#8fc26a', '#7a3f8f'), ('#f08a4b', '#1f7f86')]; xs = [-11.5, -8.0, -4.55, -1.15, 2.35, 5.85, 9.4]; 
     for i in range(6): a, b = xs[i], xs[i + 1]; sob = i in (1, 4); casa_colonial(s, M, a, b, -2.75, 3.7 if sob else (2.55 + .12 * (i % 3)), cs[i][0], a + (.72 if i % 2 else (b - a) - .72), [a + 1.75, a + 2.72] if i % 2 else [a + .72, a + 1.70], seed=i + 3, sobrado=sob, portacor=cs[i][1])
-    fl = [s.cor(c, dupla=1, sombra=(.68, .58, .70)) for c in ('#e8307a', '#ffc72e', '#18b5a4', '#7b2fbf', '#ff7a2a', '#2f8bff')]
+    fl = [s.cor(c, dupla=1, sombra=(.68, .58, .70), projeta=0) for c in ('#e8307a', '#ffc72e', '#18b5a4', '#7b2fbf', '#ff7a2a', '#2f8bff')]
     for (a, b) in (((-6.5, 2.75, -2.55), (-1.0, 3.35, 3.4)), ((-1.0, 2.9, -2.55), (6.2, 3.3, 3.2)), ((-9.5, 3.0, -2.55), (-3.4, 3.4, 4.0)), ((3.6, 3.1, -2.55), (9.5, 3.3, 2.5)), ((-4.6, 2.42, -2.45), (2.3, 2.5, -2.45)), ((2.4, 2.75, -2.45), (9.3, 2.45, -2.45))): bandeirinhas(s, fl, a, b, 20, .38, .20)
     # lampioes e vasos
     for x in (-4.75, 2.15):
         s.poe(K.torno([(.018, 2.05), (.022, 1.6), (.026, .5), (.05, .42), (.045, .30), (.085, .10), (.095, 0)], 14), M['ferro'], (x, .11, -2.12)); s.poe(K.torno([(.001, 2.52), (.05, 2.46), (.125, 2.40), (.13, 2.38), (.10, 2.10), (.06, 2.05)], 6), s.cor('#ffe9b0', semluz=1, emi=.25), (x, .11, -2.12)); s.poe(K.torno([(.001, 2.62), (.03, 2.56), (.15, 2.41), (.14, 2.39)], 6), M['ferro'], (x, .11, -2.12))
     k = dict(corte=.42, dupla=1, sombra=(.62, .60, .66), recebe=.8); fs = [s.mat(tufo_tex(i, flor=f), **k) for i, f in ((1, ['#ff5c8a', '#ffd1df']), (2, ['#ffb02e', '#fff0a8']), (3, ['#c77dff', '#ffffff']))]; bar = s.mat(tx_reboco('#c56a42', 256, 3, .3)); r = R(3)
-    for x in (-7.2, -3.7, -.35, 3.1, 6.7): s.poe(K.torno([(.17, .34), (.19, .32), (.17, .29), (.12, 0)], 16), bar, (x, .11, -2.45)); [s.cartao(fs[r.randint(3)], (x + r.uniform(-.06, .06), .38, -2.45 + r.uniform(-.05, .05)), .42, .42, a) for a in (0, 60, 120)]
+    for x in [v for v in (-7.2, -3.7, -.35, 3.1, 6.7) if v not in sem]: s.poe(K.torno([(.17, .34), (.19, .32), (.17, .29), (.12, 0)], 16), bar, (x, .11, -2.45)); [s.cartao(fs[r.randint(3)], (x + r.uniform(-.06, .06), .38, -2.45 + r.uniform(-.05, .05)), .42, .42, a) for a in (0, 60, 120)]
     # confete no chao
     V, Nn, U, T = [], [], [], [[] for _ in fl]; vs = []
     for i in range(900):
@@ -121,7 +122,7 @@ def coluna(s, mt, x, z, h=4.2, r_=.27):
 def salao(seed=3):
     """salao do concilio: marmore, colunas, janelas altas e tapete vermelho"""
     s = Cenario(); par = s.mat(tx_blocos(1024, 4, 7, '#e6d4b0', '#b89f72', 8, .05, .0045, 1.8)); mar = s.mat(tx_reboco('#f3eadb', 512, 5, .2, rachas=0), spec=.25, sombra=(.66, .58, .68)); ouro = s.cor('#e9b740', spec=1.2, specpow=30, sombra=(.55, .38, .25)); s.chao(s.mat(tx_xadrez('#f1e8d8', '#c9a77a', k=4), spec=.35, specpow=40), -9, 9, -6, 6, passo=.3, uvm=.30)
-    t = Tela2D(512, cor='#a3202e'); [t.ret(x, 0, w, 1, c) for x, w, c in ((0, .07, '#e9b740'), (.93, .07, '#e9b740'), (.085, .012, '#6b1018'), (.903, .012, '#6b1018'))]; [t.cruz(.5, .125 + .25 * i, .11, '#c9444f') for i in range(4)]; s.chao(s.mat(Pt.tecido(t.img(), None, .08, 3)), -.95, .95, -6, 6, y=.008, passo=.3, uvm=1); uv = s.UV[-1]; p = s.P[-1]; uv[:, 0] = (p[:, 0] + .95) / 1.9; uv[:, 1] = p[:, 2] / 1.9
+    t = Tela2D(512, cor='#a3202e'); [t.ret(x, 0, w, 1, c) for x, w, c in ((0, .07, '#e9b740'), (.93, .07, '#e9b740'), (.085, .012, '#6b1018'), (.903, .012, '#6b1018'))]; s.chao(s.mat(Pt.tecido(t.img(), None, .08, 3)), -.95, .95, -6, 6, y=.008, passo=.3, uvm=1); uv = s.UV[-1]; p = s.P[-1]; uv[:, 0] = (p[:, 0] + .95) / 1.9; uv[:, 1] = p[:, 2] / 1.9
     H = 5.2; jx = (-6.2, -3.1, 3.1, 6.2); s.parede(par, (-9, -5.2), (9, -5.2), H, uvm=.4, furos=[(x + 9 - .62, x + 9 + .62, 1.35, 3.9) for x in jx]); s.parede(par, (-9, 6), (-9, -5.2), H, uvm=.4, passo=.5); s.parede(par, (9, -5.2), (9, 6), H, uvm=.4, passo=.5)
     vt = Tela2D(256, 512, cor='#ffe7a6'); vt.grad(0, 0, 1, 1, '#fff6d8', '#ffd98a')
     for i in range(1, 4): vt.ret(i / 4 - .008, 0, .016, 1, '#a5763c')

@@ -1,9 +1,10 @@
 """Base de montagem dos personagens: junta corpo, rosto, cabelo e roupas num Boneco."""
 import numpy as np, cv2, math
-import vrm, chibi, motor as m, boneco, costura as K, pintura as Pt
+import vrm, chibi, motor as m, boneco, costura as K, pintura as Pt, rosto as Rt
 from vrm import Malha
 import os; VR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'base', 'vroid', '')
 _img = {}
+ALONGA = {}   # None = proporcao antiga (cabecudo de perna curta)
 def _limpa(img):
     """espalha a cor para fora do recorte, evita halo"""
     a = img[..., 3] > 8
@@ -29,8 +30,8 @@ def linha_boca(im, base, cor=(112, 38, 36), grosso=1.):
     im[..., :3] = (im[..., :3] * (1 - a) + np.array(cor, np.float32) * a).astype(np.uint8); return im
 
 class Figura:
-    def __init__(s, base='HairSample_Male', prop=None, rosto=None):
-        s.M = vrm.carregar(f'{VR}{base}.vrm'); chibi.aplicar(s.M, prop); s.mats = []; s.partes = {}; s.grupos = []; chibi.rosto_chibi(s.M, rosto); s.M.corpo = s.M.malhas['Body']; s.H = s.M.humano; s.base = base; s.idx = {k['nome']: i for i, k in enumerate(s.M.materiais)}
+    def __init__(s, base='HairSample_Male', prop=None, rosto=None, forma='heroi', nariz=None):
+        s.M = vrm.carregar(f'{VR}{base}.vrm'); chibi.aplicar(s.M, prop); s.mats = []; s.partes = {}; s.grupos = []; chibi.rosto_chibi(s.M, rosto); Rt.resculpe(s.M, forma, nariz); s.M.corpo = s.M.malhas['Body']; s.H = s.M.humano; s.base = base; s.idx = {k['nome']: i for i, k in enumerate(s.M.materiais)}
     def no(s, h): return s.H[h]
     def p(s, h): return s.M.osso[s.H[h]].astype(float)
     def mat(s, img=None, **k):
@@ -45,16 +46,16 @@ class Figura:
         if mat is not None: malha.mat = np.full(len(malha.tri), mat, np.int32)
         s.partes[nome] = malha; return malha
     # ---- rosto
-    def rosto(s, iris='#2f7bff', sobr='#3a2b2b', cilio='#2a1c20', pele=(1., 1., 1.), ruga=None, brilho=1.15, fundo_sobr=0):
+    def rosto(s, iris='#2f7bff', sobr='#3a2b2b', cilio='#2a1c20', pele=(1., 1., 1.), ruga=None, brilho=1.15, fundo_sobr=0, boca=None):
         F = s.M.malhas['Face']; ordem = [('EyeWhite', dict(cont=0, recebe=.35, sombra=(.72, .66, .74), rim=0, projeta=0)), ('FaceMouth', dict(cont=0, recebe=.3, rim=0, projeta=0)), ('Face_00_SKIN', None), ('EyeIris', dict(camada=1, semluz=1)), ('EyeHighlight', dict(camada=2, semluz=1)), ('Eyeline', dict(camada=3)), ('Eyelash', dict(camada=4)), ('FaceBrow', dict(camada=5, fundo=fundo_sobr)), ('EyeExtra', None)]
         mapa = {}; s.pele = pele
         for t, k in ordem:
             i = [i for n, i in s.idx.items() if t in n][0]; im = vrm.imagem_de(s.M, s.M.materiais[i]['img'])
-            if t == 'EyeExtra': continue
+            if t in ('EyeExtra', 'FaceMouth'): continue
             if t == 'Face_00_SKIN':
                 im = im.copy()
                 if ruga: im = ruga(im)
-                im = linha_boca(im, s.base); s.im_rosto = im
+                im = Rt.limpa_pele(im, s.M.uv_nariz); s.im_rosto = im
                 mapa[i] = s.mat(im, cor=(*pele, 1), sombra=(.80, .58, .58), rim=.35, cont=.0013, contcor=(.40, .18, .16), pele=.9, recebe=.72, rampa=(-.35, .30)); s.mat_pele = mapa[i]; continue
             if t == 'EyeIris': im = muda_iris(im, iris, brilho)
             if t == 'EyeHighlight' and s.base != 'Vivi': im = brilho_olho(im.shape)
@@ -65,7 +66,9 @@ class Figura:
             if t in ('Eyeline', 'Eyelash'): k['cor'] = (*m.lin(cilio), 1)
             if t in ('EyeIris', 'EyeHighlight'): s.mat_olho = getattr(s, 'mat_olho', []) + [len(s.mats)]
             mapa[i] = s.mat(im, dupla=int(t in ('Eyeline', 'Eyelash', 'FaceBrow', 'EyeHighlight')), **k)
-        f = F.so(mapa); f.mat = np.array([mapa[x] for x in f.mat], np.int32); k0 = s.mats[s.mat_pele]; k1 = type(k0).from_buffer_copy(k0); k1.cont = 0; s.mats.append(k1); ce = f.pos[f.tri].mean(1); f.mat = np.where((f.mat == s.mat_pele) & ((ce[:, 2] < .055) | (ce[:, 1] > float(s.p('head')[1]) + .30)), len(s.mats) - 1, f.mat).astype(np.int32); s.partes['Face'] = f; return f
+        f = F.so(mapa); f.mat = np.array([mapa[x] for x in f.mat], np.int32); k0 = s.mats[s.mat_pele]; k1 = type(k0).from_buffer_copy(k0); k1.cont = 0; s.mats.append(k1); ce = f.pos[f.tri].mean(1); f.mat = np.where((f.mat == s.mat_pele) & ((ce[:, 2] < .055) | (ce[:, 1] > float(s.p('head')[1]) + .30)), len(s.mats) - 1, f.mat).astype(np.int32); # placa da boca desenhada
+        s.boca = Rt.Boca(s.M.sup, **(boca or {})); tx = m.textura(s.boca.pinta(Rt.FALA['X'])); mt = s.mat(tex=tx, semluz=1, camada=1, cont=0, projeta=0, rim=0); s.boca.tex = tx; pl = s.boca.malha(s.H['head'], mt); pl.morfos = {**{k: np.zeros_like(pl.pos) for k in f.morfos}, 'QUEIXO': pl.morfos['QUEIXO']}; mf = {k: np.concatenate([f.morfos[k], pl.morfos[k]]) for k in f.morfos}; f = K.emenda([f, pl]); f.morfos = mf
+        s.partes['Face'] = f; return f
     def corpo_pele(s, regra, pele=None):
         """pele do corpo, so onde a regra(pos) deixar"""
         b = s.original('Body_00_SKIN'); c = b.pos[b.tri].mean(1); b = b._corta(regra(c)); im = s.img('Body_00_SKIN'); s.im_corpo = im; kw = dict(cor=(*(pele or s.pele), 1), sombra=(.80, .58, .58), rim=.35, contcor=(.40, .18, .16), pele=.9, recebe=.8, rampa=(-.30, .32), corte=.4); t0 = m.textura(im); a_, b_ = s.mat(tex=t0, cont=.0013, **kw), s.mat(tex=t0, cont=0, **{**kw, 'rampa': (-.35, .30), 'recebe': .72}); s.partes['Pele'] = b; s.mat_couro = b_; b.mat = np.where(b.pos[b.tri].mean(1)[:, 1] > float(s.p('head')[1]) + .01, b_, a_).astype(np.int32); return b
@@ -103,6 +106,13 @@ class Figura:
         t = s.original('Tops_01_CLOTH'); uv = t.uv[t.tri].mean(1); fica = np.ones(len(t.tri), bool); u, v = uv[:, 0], uv[:, 1]; cz = ((u > .24) & (u < .76) & (v < .305)) | ((u > .325) & (u < .675) & (v > .305) & (v < .425)); cd = ((np.abs(u - .351) < .008) | (np.abs(u - .649) < .008)) & (v > .42) & (v < .625)
         if not capuz: fica &= ~cz
         if not cordao: fica &= ~cd
+        if cordao and cordao < 1:   # cordao mais curto, para nao cruzar o logo do peito
+            P = t.pos.astype(float).copy()
+            for lado in (u < .5, u > .5):
+                i = np.unique(t.tri[cd & lado]); y = P[i, 1]; yt, yb = y.max(), y.min(); ys = np.linspace(yb, yt, 14); li = lambda q: np.interp(q, ys, [np.interp(0, [0], [np.mean(P[i[np.abs(y - b) < (yt - yb) / 9 + 1e-4], c]) if (np.abs(y - b) < (yt - yb) / 9 + 1e-4).any() else 0]) for b in ys]); y2 = yt - (yt - y) * cordao; o = P[i].copy()
+                for c in (0, 2): P[i, c] = li(y2) + (o[:, c] - li(y))
+                P[i, 1] = y2
+            t.pos = P.astype(np.float32)
         if regra is not None: fica &= regra(t.pos[t.tri].mean(1))
         t = t._corta(fica)
         if mexe is not None: t.pos = mexe(t.pos.astype(float)).astype(np.float32); t.nor = K.m.normais(t.pos, t.tri).astype(np.float32) if False else t.nor
@@ -112,8 +122,8 @@ class Figura:
         return t
     def calca(s, img, **k): return s.poe('Calca', s.original('Bottoms_01_CLOTH'), s.mat(img, **{**dict(sombra=(.55, .47, .60), rim=.35, dupla=1, corte=.4), **k}))
     def sapato(s, img, **k): return s.poe('Sapato', s.original('Shoes_01_CLOTH'), s.mat(img, **{**dict(sombra=(.5, .42, .5), rim=.4, spec=.25, specpow=30, dupla=1, corte=.4), **k}))
-    def pronto(s, nome='', ao=True, liso=('Roupa', 'Calca', 'Sapato', 'Pele', 'Face')):
-        usa = {'EYE_Close', 'EYE_Joy', 'EYE_Fun', 'EYE_Angry', 'EYE_Sorrow', 'EYE_Surprised', 'BRW_Joy', 'BRW_Fun', 'BRW_Angry', 'BRW_Sorrow', 'BRW_Surprised', 'MTH_A', 'MTH_I', 'MTH_U', 'MTH_E', 'MTH_O', 'MTH_Joy', 'MTH_Fun', 'MTH_Angry', 'MTH_Sorrow', 'MTH_Surprised', 'MTH_Sorriso', 'EYE_Close_L', 'EYE_Close_R'}
+    def pronto(s, nome='', ao=True, alonga=None, liso=('Roupa', 'Calca', 'Sapato', 'Pele', 'Face')):
+        usa = {'EYE_Close', 'EYE_Joy', 'EYE_Fun', 'EYE_Angry', 'EYE_Sorrow', 'EYE_Surprised', 'BRW_Joy', 'BRW_Fun', 'BRW_Angry', 'BRW_Sorrow', 'BRW_Surprised', 'MTH_A', 'MTH_I', 'MTH_U', 'MTH_E', 'MTH_O', 'MTH_Joy', 'MTH_Fun', 'MTH_Angry', 'MTH_Sorrow', 'MTH_Surprised', 'MTH_Sorriso', 'EYE_Close_L', 'EYE_Close_R', 'QUEIXO'}
         if 'Pele' in s.partes and 'Face' in s.partes:  # emenda da careca: mesma normal dos dois lados, para nao abrir risquinho
             from scipy.spatial import cKDTree as KD
             a, b_ = s.partes['Pele'], s.partes['Face']; ok = np.unique(b_.tri[np.isin(b_.mat, np.unique(b_.mat[b_.mat >= 0]))]); vf = np.unique(b_.tri[(b_.mat == s.mat_pele) | (b_.mat == b_.mat[np.argmax(b_.pos[b_.tri].mean(1)[:, 1])])]); d, i = KD(b_.pos[vf]).query(a.pos); q = (d < 2e-4) & (a.pos[:, 1] > float(s.p('head')[1]) + .02); a.nor[q] = b_.nor[vf[i[q]]]; a.pos[q] = b_.pos[vf[i[q]]]
@@ -128,7 +138,8 @@ class Figura:
             if p.morfos: p.morfos = {a: v for a, v in p.morfos.items() if a in usa}
             if k == 'Face': ok = p.mat == s.mat_pele; ok |= p.mat == p.mat[np.argmax(p.pos[p.tri].mean(1)[:, 1])]; s.partes[k] = vrm.alisa(p, .7, ok)
             else: s.partes[k] = vrm.alisa(p, .7)
-        b = boneco.Boneco(s.M, s.mats, s.partes, ao); b.nome = nome; b.mat_olho = getattr(s, 'mat_olho', []); b.fisica(s.grupos); return b
+        if ALONGA is not None: chibi.alonga(s.M, s.partes, {**ALONGA, **(alonga or {})})
+        b = boneco.Boneco(s.M, s.mats, s.partes, ao); b.nome = nome; b.boca = getattr(s, 'boca', None); b.mat_olho = getattr(s, 'mat_olho', []); b.fisica(s.grupos); return b
 
 _cache = {}
 def _mod(n):
