@@ -75,6 +75,16 @@ def set_cor(ctx, c, alfa=None):
     ctx.set_source_rgba(r, g, b, a if alfa is None else alfa)
 
 
+_TINTA_PERS = None       # enquanto desenha personagem: a linha puxa um pouco a cor da peca (traco mais limpo, menos "preto chapado")
+
+
+def _cor_linha(cor):
+    if not _TINTA_PERS:
+        return (TINTA[0], TINTA[1], TINTA[2], 1.0)
+    c = mix((TINTA[0], TINTA[1], TINTA[2], 1.0), sombra_de(cor, 0.62), _TINTA_PERS)
+    return (c[0], c[1], c[2], 1.0)
+
+
 def forma(ctx, caminho, cor, sombra=None, cor_sombra=None, lw=3.0, contorno=True, brilho=None, cor_brilho=None):
     """preenche um caminho, aplica sombra/brilho de celula recortados dentro dele e contorna"""
     caminho()
@@ -101,7 +111,7 @@ def forma(ctx, caminho, cor, sombra=None, cor_sombra=None, lw=3.0, contorno=True
     if contorno and lw > 0:
         ctx.new_path()
         ctx.append_path(path)
-        ctx.set_source_rgba(*TINTA, 1)
+        ctx.set_source_rgba(*_cor_linha(cor))
         ctx.set_line_width(lw)
         ctx.set_line_join(cairo.LINE_JOIN_ROUND)
         ctx.set_line_cap(cairo.LINE_CAP_ROUND)
@@ -344,7 +354,7 @@ def estado(ator, t):
 
 
 # ------------------------------------------------------------------ cabeca
-def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway_extra=0.0):
+def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway_extra=0.0, com_pescoco=True):
     """cabeca virada pra direita (x+ = frente). (0,0) = centro do cranio."""
     pele = tipo["pele"]
     cab = tipo.get("cabelo", "#2a2018")
@@ -372,11 +382,11 @@ def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway
         forma(ctx, veu_tras, "#1f1b1d", sombra=lambda: elipse(ctx, -0.5 * u, 0.6 * u, 0.4 * u, 1.0 * u),
               cor_sombra="#121012", lw=lw)
     if estilo == "capuz":
-        def capuz_tras():
+        def capuz_tras():                              # capuz caindo macio nos ombros (sem "bloco" atras da cabeca)
             ctx.move_to(-0.05 * u, -0.78 * u)
-            ctx.curve_to(-0.95 * u, -0.72 * u, -1.0 * u, 0.6 * u * kb, -0.80 * u, 1.25 * u * kb)
-            ctx.line_to(0.35 * u, 1.25 * u * kb)
-            ctx.curve_to(0.5 * u, 0.6 * u * kb, 0.75 * u, -0.7 * u, -0.05 * u, -0.78 * u)
+            ctx.curve_to(-0.92 * u, -0.74 * u, -1.04 * u, 0.30 * u, -0.88 * u, 0.86 * u * kb)
+            ctx.curve_to(-0.74 * u, 1.10 * u * kb, -0.30 * u, 1.16 * u * kb, 0.12 * u, 1.04 * u * kb)
+            ctx.curve_to(0.44 * u, 0.80 * u * kb, 0.72 * u, -0.55 * u, -0.05 * u, -0.78 * u)
         forma(ctx, capuz_tras, tipo.get("cor", "#ece3cf"), sombra=lambda: elipse(ctx, -0.55 * u, 0.4 * u, 0.4 * u, 1.0 * u), lw=lw)
 
     if estilo in ESTILOS_CABELO or estilo in ("tranca",):
@@ -389,7 +399,8 @@ def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway
         ctx.line_to(0.19 * u, fim_pesc * u)
         ctx.line_to(0.17 * u, 0.40 * u)
         ctx.close_path()
-    forma(ctx, pescoco, pele, sombra=lambda: (ctx.rectangle(-0.3 * u, 0.30 * u, 0.6 * u, 0.30 * u)), lw=lw)
+    if com_pescoco:
+        forma(ctx, pescoco, pele, sombra=lambda: (ctx.rectangle(-0.3 * u, 0.30 * u, 0.6 * u, 0.30 * u)), lw=lw)
 
     # --- rosto (cranio + mandibula num caminho so)
     queixo_x = 0.28 * u if not mulher else 0.26 * u
@@ -407,9 +418,9 @@ def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway
             ctx.move_to(-0.30 * u, 0.40 * u)
             ctx.curve_to(-0.70 * u, 0.18 * u, -0.70 * u, -0.62 * u, -0.02 * u, -0.64 * u)
             ctx.curve_to(0.38 * u, -0.64 * u, 0.58 * u, -0.38 * u, 0.58 * u, -0.04 * u)
-            ctx.curve_to(0.58 * u, 0.16 * u, 0.52 * u, 0.30 * u, 0.44 * u, 0.44 * u)
-            ctx.line_to(0.30 * u, 0.70 * u)
-            ctx.curve_to(0.18 * u, 0.74 * u, -0.06 * u, 0.62 * u, -0.30 * u, 0.40 * u)
+            ctx.curve_to(0.58 * u, 0.16 * u, 0.52 * u, 0.30 * u, 0.45 * u, 0.42 * u)
+            ctx.curve_to(0.38 * u, 0.54 * u, 0.33 * u, 0.64 * u, 0.27 * u, 0.67 * u)
+            ctx.curve_to(0.16 * u, 0.71 * u, -0.06 * u, 0.60 * u, -0.30 * u, 0.40 * u)
             ctx.close_path()
             return
         ctx.move_to(-0.30 * u, 0.42 * u)
@@ -419,15 +430,15 @@ def desenhar_cabeca(ctx, tipo, u, t, exp, abre, semente, olhar=0.0, lw=3.0, sway
         ctx.curve_to(0.16 * u, 0.70 * u, -0.06 * u, 0.62 * u, -0.30 * u, 0.42 * u)
         ctx.close_path()
     def rosto_sombra():
-        ctx.move_to(-0.75 * u, -0.7 * u)
-        ctx.curve_to(-0.36 * u, -0.30 * u, -0.40 * u, 0.25 * u, -0.10 * u, 0.70 * u)
+        ctx.move_to(-0.80 * u, -0.7 * u)
+        ctx.curve_to(-0.50 * u, -0.34 * u, -0.50 * u, 0.18 * u, -0.22 * u, 0.66 * u)
         ctx.line_to(-0.8 * u, 0.8 * u)
         ctx.close_path()
-    forma(ctx, rosto, pele, sombra=rosto_sombra, cor_sombra=sombra_de(pele, 0.16), lw=lw)
+    forma(ctx, rosto, pele, sombra=rosto_sombra, cor_sombra=sombra_de(pele, 0.12), lw=lw)
     # orelha
     if estilo not in ("veu", "capuz", "longo", "tranca"):
-        forma(ctx, lambda: elipse(ctx, -0.20 * u, 0.10 * u, 0.10 * u, 0.15 * u, -0.2), pele,
-              sombra=lambda: elipse(ctx, -0.18 * u, 0.12 * u, 0.05 * u, 0.09 * u), lw=lw * 0.8)
+        forma(ctx, lambda: elipse(ctx, -0.23 * u, 0.12 * u, 0.085 * u, 0.125 * u, -0.2), pele,
+              sombra=lambda: elipse(ctx, -0.21 * u, 0.14 * u, 0.04 * u, 0.07 * u), lw=lw * 0.75)
     # bochecha corada
     corada = exp in ("feliz", "rindo", "envergonhado", "sereno") or mulher or CHIBI
     if corada:
@@ -1527,7 +1538,7 @@ def _capsula(ctx, a, b, w0, w1, bojo=0.0, pos=0.35):
 def _membros(ctx, segs, cor, lw, f=1, sombra=0.20):
     """varios segmentos como uma peca so: contorno por fora (sem risco nas juntas) e sombra de celula"""
     ctx.set_line_join(cairo.LINE_JOIN_ROUND)
-    ctx.set_source_rgba(*TINTA, 1)
+    ctx.set_source_rgba(*_cor_linha(cor))
     ctx.set_line_width(lw * 2)
     for sg in segs:
         ctx.new_path()
@@ -1566,6 +1577,17 @@ def _membros(ctx, segs, cor, lw, f=1, sombra=0.20):
         ctx.close_path()
         set_cor(ctx, cs)
         ctx.fill()
+        q0 = (a[0] - ux * r * 2 - nx * r * 0.62, a[1] - uy * r * 2 - ny * r * 0.62)
+        q1 = (b[0] + ux * r * 2 - nx * r * 0.62, b[1] + uy * r * 2 - ny * r * 0.62)
+        ctx.new_path()
+        ctx.move_to(*q0)
+        ctx.line_to(*q1)
+        ctx.line_to(q1[0] - nx * r * 4, q1[1] - ny * r * 4)
+        ctx.line_to(q0[0] - nx * r * 4, q0[1] - ny * r * 4)
+        ctx.close_path()
+        cl = luz_de(cor, 0.30)
+        ctx.set_source_rgba(cl[0], cl[1], cl[2], 0.75)
+        ctx.fill()
         ctx.restore()
         ctx.new_path()
 
@@ -1574,7 +1596,7 @@ def _uniao(ctx, desenhos, cor, lw, sombra=None):
     """varias formas com um contorno so por fora (palma + dedos)"""
     ctx.set_line_join(cairo.LINE_JOIN_ROUND)
     ctx.set_line_cap(cairo.LINE_CAP_ROUND)
-    ctx.set_source_rgba(*TINTA, 1)
+    ctx.set_source_rgba(*_cor_linha(cor))
     ctx.set_line_width(lw * 2)
     for d in desenhos:
         ctx.new_path()
@@ -1706,21 +1728,29 @@ def desenhar_mao2(ctx, pun, ang, mao, f, u, pele, lw):
     ctx.restore()
 
 
-def _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras):
+def _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras, manga=None):
     """bracos cruzados e maos juntas (rezando)"""
     if mao == "cruzado":
         if tras:
             return
-        y = ombro[1] + (0.62 if CHIBI else 0.85) * u
-
-        def bracos():
-            ctx.move_to(-0.55 * u, y - 0.12 * u)
-            ctx.curve_to(-0.2 * u, y - 0.28 * u, 0.3 * u, y - 0.28 * u, 0.62 * u, y - 0.05 * u)
-            ctx.curve_to(0.55 * u, y + 0.22 * u, -0.30 * u, y + 0.25 * u, -0.62 * u, y + 0.12 * u)
-            ctx.close_path()
-        forma(ctx, bracos, cor_braco, sombra=lambda: ctx.rectangle(-1 * u, y + 0.05 * u, 2 * u, 0.3 * u), lw=lw)
-        for xx in (-0.45 * u, 0.50 * u):
-            forma(ctx, lambda xx=xx: elipse(ctx, xx, y, 0.13 * u, 0.12 * u), pele, lw=lw * 0.8)
+        k = 1.0 if SHONEN else 0.9
+        y = ombro[1] + (0.62 if CHIBI else 0.78) * u
+        w_b, w_a = 0.38 * u * k, 0.27 * u * k
+        ox = abs(ombro[0])
+        cot_f = (f * (ox + 0.06 * u), y + 0.06 * u)
+        cot_t = (-f * (ox + 0.02 * u), y + 0.10 * u)
+        c_t = sombra_de(cor_braco, 0.14)
+        # braco de tras: do ombro (escondido) ate o cotovelo, antebraco passando por baixo
+        _membros(ctx, [((-f * 0.40 * u, ombro[1] + 0.04 * u), cot_t, w_b, w_a * 1.04, 0.08, 0.36),
+                       (cot_t, (f * 0.30 * u, y - 0.02 * u), w_a * 1.06, w_a * 0.92, 0.10, 0.3)], c_t, lw, f)
+        if manga and manga[0] == "curta":
+            _manga_curta(ctx, (-f * 0.40 * u, ombro[1] + 0.04 * u), cot_t, w_b, sombra_de(manga[1], 0.14), lw, f)
+        desenhar_mao2(ctx, (f * 0.30 * u, y - 0.02 * u), 90 + 10, "punho", f, u * 0.92, sombra_de(pele, 0.1), lw)
+        # braco da frente por cima, mao enfiada embaixo do outro braco
+        _membros(ctx, [(ombro, cot_f, w_b, w_a * 1.04, 0.08, 0.36),
+                       (cot_f, (-f * 0.28 * u, y + 0.06 * u), w_a * 1.06, w_a * 0.94, 0.10, 0.3)], cor_braco, lw, f)
+        if manga and manga[0] == "curta":
+            _manga_curta(ctx, ombro, cot_f, w_b, manga[1], lw, f)
         return
     k = 1.0 if SHONEN else 0.9
     cot = _seg(ombro, ang_om, 0.95 * PROP["braco"] * u, f)
@@ -1728,6 +1758,8 @@ def _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras):
     c = cor_braco if not tras else sombra_de(cor_braco, 0.14)
     _membros(ctx, [(ombro, cot, 0.36 * u * k, 0.26 * u * k, 0.08, 0.36), (cot, maos, 0.27 * u * k, 0.20 * u * k, 0.10, 0.25)],
              c, lw, f)
+    if manga and manga[0] == "curta":
+        _manga_curta(ctx, ombro, cot, 0.36 * u * k, manga[1] if not tras else sombra_de(manga[1], 0.14), lw, f)
     if not tras:
         def junta():
             ctx.move_to(maos[0] - 0.08 * u, maos[1] + 0.12 * u)
@@ -1745,10 +1777,76 @@ def _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras):
         ctx.stroke()
 
 
+def _pescoco(ctx, pele, f, hx, hy, uh, u, lw, y_base):
+    """pescoco fino, saindo de dentro da gola: desenhado antes da roupa e da cabeca"""
+    def X(xl):
+        return hx + f * xl * uh
+
+    def Y(yl):
+        return hy + yl * uh
+    yb = (y_base - hy) / uh
+
+    def p():
+        ctx.move_to(X(-0.15), Y(0.34))
+        ctx.curve_to(X(-0.14), Y(0.56), X(-0.15), Y(yb - 0.2), X(-0.17), Y(yb))
+        ctx.line_to(X(0.13), Y(yb))
+        ctx.curve_to(X(0.11), Y(yb - 0.2), X(0.10), Y(0.62), X(0.11), Y(0.50))
+        ctx.close_path()
+
+    def sombra():                                   # sombra do queixo no pescoco
+        ctx.move_to(X(-0.6), Y(0.27))
+        ctx.line_to(X(0.6), Y(0.80))
+        ctx.line_to(X(0.6), Y(0.98))
+        ctx.line_to(X(-0.6), Y(0.45))
+        ctx.close_path()
+    forma(ctx, p, pele, sombra=sombra, cor_sombra=sombra_de(pele, 0.24), lw=lw * 0.9)
+
+
+def _manga_curta(ctx, ombro, cot, w_om, cor, lw, f, comp=0.50):
+    """manga curta com boca mais larga (sino) e prega, por cima do braco"""
+    dx, dy = cot[0] - ombro[0], cot[1] - ombro[1]
+    L = math.hypot(dx, dy) or 1.0
+    ux, uy = dx / L, dy / L
+    nx, ny = -uy, ux
+    r0, r1 = w_om * 0.58, w_om * 0.70
+    hx_, hy_ = ombro[0] + ux * L * comp, ombro[1] + uy * L * comp
+    mx, my = ombro[0] + ux * L * comp * 0.5, ombro[1] + uy * L * comp * 0.5
+    a = math.atan2(uy, ux)
+
+    def p():
+        ctx.move_to(hx_ + nx * r1, hy_ + ny * r1)
+        ctx.curve_to(mx + nx * r1, my + ny * r1, ombro[0] + nx * r0 + ux * 0.1 * L, ombro[1] + ny * r0 + uy * 0.1 * L,
+                     ombro[0] + nx * r0, ombro[1] + ny * r0)
+        ctx.arc(ombro[0], ombro[1], r0, a + math.pi / 2, a + 1.5 * math.pi)
+        ctx.curve_to(ombro[0] - nx * r0 + ux * 0.1 * L, ombro[1] - ny * r0 + uy * 0.1 * L, mx - nx * r1, my - ny * r1,
+                     hx_ - nx * r1, hy_ - ny * r1)
+        ctx.curve_to(hx_ - nx * r1 * 0.3 + ux * 0.05 * L, hy_ - ny * r1 * 0.3 + uy * 0.05 * L,
+                     hx_ + nx * r1 * 0.3 + ux * 0.05 * L, hy_ + ny * r1 * 0.3 + uy * 0.05 * L, hx_ + nx * r1, hy_ + ny * r1)
+        ctx.close_path()
+    lx, ly = _LUZ[0] * f, _LUZ[1]
+    sx, sy = (nx, ny) if nx * lx + ny * ly < 0 else (-nx, -ny)
+
+    def sombra():
+        ctx.move_to(ombro[0] + sx * r0 * 0.25 - ux * L, ombro[1] + sy * r0 * 0.25 - uy * L)
+        ctx.line_to(hx_ + sx * r1 * 0.25 + ux * L, hy_ + sy * r1 * 0.25 + uy * L)
+        ctx.line_to(hx_ + sx * r1 * 4 + ux * L, hy_ + sy * r1 * 4 + uy * L)
+        ctx.line_to(ombro[0] + sx * r0 * 4 - ux * L, ombro[1] + sy * r0 * 4 - uy * L)
+        ctx.close_path()
+    forma(ctx, p, cor, sombra=sombra, lw=lw)
+    c = sombra_de(cor, 0.42)
+    ctx.new_path()
+    ctx.move_to(ombro[0] + ux * L * comp * 0.45 + nx * r0 * 0.1, ombro[1] + uy * L * comp * 0.45 + ny * r0 * 0.1)
+    ctx.line_to(hx_ + ux * 0.02 * L - nx * r1 * 0.15, hy_ + uy * 0.02 * L - ny * r1 * 0.15)
+    ctx.set_source_rgba(c[0], c[1], c[2], 0.7)
+    ctx.set_line_width(lw * 0.55)
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+    ctx.stroke()
+
+
 def desenhar_braco2(ctx, ombro, ang_om, ang_co, ang_pu, mao, f, u, lw, cor_braco, pele, tras, tipo, ator, t, manga=None):
     """ombro -> cotovelo -> punho -> mao. manga: ('curta', cor) sobre o braco nu ou ('punho', cor) no fim da manga"""
     if mao in ("cruzado", "junta"):
-        _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras)
+        _braco_especial(ctx, ombro, ang_om, mao, f, u, lw, cor_braco, pele, tras, manga)
         return
     L1 = 0.86 * PROP["braco"] * u
     L2 = 0.80 * PROP["braco"] * u
@@ -1760,8 +1858,7 @@ def desenhar_braco2(ctx, ombro, ang_om, ang_co, ang_pu, mao, f, u, lw, cor_braco
     _membros(ctx, [(ombro, cot, w_om, w_co * 1.04, 0.10, 0.36), (cot, pun, w_co * 1.08, w_pu, 0.14, 0.24)], c, lw, f)
     if manga and manga[0] == "curta":
         cm = manga[1] if not tras else sombra_de(manga[1], 0.14)
-        fim = (ombro[0] + (cot[0] - ombro[0]) * 0.46, ombro[1] + (cot[1] - ombro[1]) * 0.46)
-        _membros(ctx, [(ombro, fim, w_om * 1.14, w_co * 1.30, 0.0, 0.4)], cm, lw, f)
+        _manga_curta(ctx, ombro, cot, w_om, cm, lw, f)
     elif manga and manga[0] == "punho":
         cp = manga[1] if not tras else sombra_de(manga[1], 0.14)
         a0 = (cot[0] + (pun[0] - cot[0]) * 0.80, cot[1] + (pun[1] - cot[1]) * 0.80)
@@ -1824,13 +1921,22 @@ def _perna(ctx, quad, tor, rot, f, u, lw, cor_perna, cor_pe, visivel, tras, L1, 
 
 
 def desenhar_personagem(ctx, ator, t):
+    global _TINTA_PERS
+    _TINTA_PERS = 0.30
+    try:
+        return _desenhar_personagem(ctx, ator, t)
+    finally:
+        _TINTA_PERS = None
+
+
+def _desenhar_personagem(ctx, ator, t):
     tipo = dict(TIPOS[ator["tipo_p"]])
     tipo.update(ator.get("visual", {}))
     st = estado_rig(ator, t)
     stl = estado_rig(ator, t - 0.12)                   # um instante antes: cabelo e roupa vem atrasados
     u = st["u"]
     E = u / 64
-    lw = max(1.6, 3.0 * E)
+    lw = max(1.4, 2.6 * E)
     f = st["f"]
     sem = st["sem"]
     chao = ator.get("chao", CHAO)
@@ -1873,9 +1979,9 @@ def desenhar_personagem(ctx, ator, t):
         ax, ay, rot = st["pes"][k]
         _perna(ctx, quad, (ax, ay), rot, f, u, lw, cor_perna, cor_pe, not longa, tras, L1, L2)
     # bracos, roupa e cabeca
-    lo = 0.46 if CHIBI else 0.56 if SHONEN else 0.50
-    y_omb = yom0 + 0.12 * u - st["sh"] * u + (0.05 * u if tipo.get("idoso") else 0.0)
-    ombro_t, ombro_f = (-f * lo * u, y_omb), (f * lo * u, y_omb)
+    lo = 0.46 if CHIBI else (0.52 if tipo.get("mulher") else 0.64) if SHONEN else 0.48
+    y_omb = yom0 + 0.15 * u - st["sh"] * u + (0.05 * u if tipo.get("idoso") else 0.0)
+    ombro_t, ombro_f = (-f * 0.40 * u, y_omb + 0.04 * u), (f * lo * u, y_omb)   # o ombro de tras fica atras do tronco
     cor_manga = {"toga": pele, "tunica": pele, "casaca": cor, "sobretudo": cor, "papal": cor, "habito": cor,
                  "manto": cor, "vestido": "#f6f1e4", "camisola": cor, "moderno": cor, "moderna_vestido": pele}.get(roupa, cor)
     manga = {"toga": ("curta", cor), "tunica": ("curta", cor), "casaca": ("punho", "#f3efe6"),
@@ -1906,15 +2012,16 @@ def desenhar_personagem(ctx, ator, t):
     ctx.restore()
     ctx.save()
     peito()
+    hx, hy = f * 0.04 * u, ycab0 + 0.04 * u
+    _pescoco(ctx, pele, f, hx, hy, uh, u, lw, yom0 + 0.32 * u)
     desenhar_roupa(ctx, roupa, tipo, f, u, lw, yq0, yom0, chao, 0.0, t, sem, 0.0, parte="cima", sway_px=sway_roupa)
     ctx.save()
-    hx, hy = f * 0.04 * u, ycab0 + 0.04 * u
     pvx, pvy = hx, hy + 0.62 * uh                     # a cabeca gira no pescoco, nao no meio do rosto
     ctx.translate(pvx, pvy)
     ctx.rotate(math.radians(st["cab"]) * f)
     ctx.translate(hx - pvx, hy - pvy)
     ctx.scale(f, 1)
-    desenhar_cabeca(ctx, tipo, uh, t, st["exp"], st["abre"], sem, olhar=st["olhar"], lw=lw, sway_extra=sway_cab)
+    desenhar_cabeca(ctx, tipo, uh, t, st["exp"], st["abre"], sem, olhar=st["olhar"], lw=lw, sway_extra=sway_cab, com_pescoco=False)
     ctx.restore()
     desenhar_braco2(ctx, ombro_f, om_f, co_f, pu_f, mf, f, u, lw, cor_manga, pele, False, tipo, ator, t, manga)
     ctx.restore()
@@ -1983,167 +2090,322 @@ def desenhar_placa_mao(ctx, p, u, lw, t, texto):
     ctx.restore()
 
 
+def _contorno_tronco(ctx, u, y_om, y_q, so, sw, sq, wn, f, decote=0.14, fundo=0.10):
+    """tronco de verdade: ombro caindo do pescoco, deltoide redondo, cintura e decote (o pescoco aparece no decote)"""
+    sa = so - 0.08 * u
+    yn = y_om - 0.07 * u
+    ys = y_om + 0.12 * u
+    ya = y_om + 0.58 * u
+    yw = y_q - 0.20 * u
+    yb = y_q + fundo * u
+    cx = f * 0.05 * u
+    ctx.move_to(-wn, yn)
+    ctx.curve_to(-wn - 0.16 * u, yn + 0.02 * u, -so + 0.10 * u, ys - 0.12 * u, -so, ys)
+    ctx.curve_to(-so - 0.05 * u, ys + 0.16 * u, -sa - 0.03 * u, ya - 0.12 * u, -sa, ya)
+    ctx.curve_to(-sa + 0.03 * u, ya + 0.30 * u, -sw - 0.02 * u, yw - 0.25 * u, -sw, yw)
+    ctx.curve_to(-sw + 0.01 * u, yw + 0.12 * u, -sq, yb - 0.12 * u, -sq, yb)
+    ctx.line_to(sq, yb)
+    ctx.curve_to(sq, yb - 0.12 * u, sw - 0.01 * u, yw + 0.12 * u, sw, yw)
+    ctx.curve_to(sw + 0.02 * u, yw - 0.25 * u, sa - 0.03 * u, ya + 0.30 * u, sa, ya)
+    ctx.curve_to(sa + 0.03 * u, ya - 0.12 * u, so + 0.05 * u, ys + 0.16 * u, so, ys)
+    ctx.curve_to(so - 0.10 * u, ys - 0.12 * u, wn + 0.16 * u, yn + 0.02 * u, wn, yn)
+    if decote > 0:
+        yd = y_om + decote * u
+        ctx.curve_to(wn - 0.03 * u, yn + (yd - yn) * 0.6, cx + 0.12 * u, yd, cx, yd)
+        ctx.curve_to(cx - 0.12 * u, yd, -wn + 0.03 * u, yn + (yd - yn) * 0.6, -wn, yn)
+    ctx.close_path()
+
+
 def desenhar_roupa(ctx, roupa, tipo, f, u, lw, y_q, y_om, chao, pulo, t, sem, passo, parte="tudo", sway_px=None, barra_y=None):
     cor = tipo.get("cor", "#c9a46c")
     sway = sway_px if sway_px is not None else math.sin(t * 2.0 + sem) * 0.03 * u + passo * 0.10 * u
     baixo, cima = parte in ("tudo", "baixo"), parte in ("tudo", "cima")
-    larg_om, larg_q = (0.64 * u, 0.42 * u) if SHONEN else (0.56 * u, 0.44 * u)
-    if tipo.get("mulher"):
-        larg_om, larg_q = (0.50 * u, 0.40 * u) if SHONEN else (0.46 * u, 0.40 * u)
+    mulher = tipo.get("mulher")
+    so, sw, sq = (0.64 * u, 0.42 * u, 0.48 * u) if mulher else (0.80 * u, 0.52 * u, 0.54 * u)
     if tipo.get("idoso"):
         y_om += 0.05 * u
+    wn = 0.20 * u
+    larg_q = sq
     barra = barra_y if barra_y is not None else chao - 0.12 * u
-    def tronco():
-        ctx.move_to(-larg_om, y_om + 0.10 * u)
-        ctx.curve_to(-larg_om, y_om - 0.05 * u, larg_om, y_om - 0.05 * u, larg_om, y_om + 0.10 * u)
-        ctx.line_to(larg_q, y_q + 0.10 * u)
-        ctx.line_to(-larg_q, y_q + 0.10 * u)
+    cx = f * 0.05 * u
+
+    def tronco(decote=0.14, fundo=0.10):
+        _contorno_tronco(ctx, u, y_om, y_q, so, sw, sq, wn, f, decote, fundo)
+
+    def brilho_ombro():
+        elipse(ctx, f * (so - 0.24 * u), y_om + 0.06 * u, 0.24 * u, 0.06 * u, f * 0.35)
+
+    def sombra_tras():
+        bx = -f * 0.24 * u
+        ctx.move_to(bx - f * 2 * u, y_om - u)
+        ctx.line_to(bx, y_om - u)
+        ctx.curve_to(bx - f * 0.08 * u, y_om + 0.8 * u, bx + f * 0.04 * u, y_q, bx - f * 0.10 * u, chao + u)
+        ctx.line_to(bx - f * 2 * u, chao + u)
         ctx.close_path()
+
+    def dobras(base, linhas, alfa=0.55, larg=0.55):
+        ctx.new_path()
+        for (x0, y0, x1, y1, x2, y2) in linhas:
+            ctx.move_to(x0, y0)
+            ctx.curve_to(x1, y1, x1, y1, x2, y2)
+        c = sombra_de(base, 0.42)
+        ctx.set_source_rgba(c[0], c[1], c[2], alfa)
+        ctx.set_line_width(lw * larg)
+        ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.stroke()
+
+    def dobras_tronco(base):
+        dobras(base, [(f * 0.12 * u, y_om + 0.34 * u, f * 0.22 * u, y_om + 0.56 * u, f * 0.17 * u, y_om + 0.82 * u),
+                      (-f * (so - 0.16 * u), y_om + 0.64 * u, -f * (so - 0.24 * u), y_om + 0.84 * u, -f * (sw - 0.10 * u), y_q - 0.36 * u)])
+
     def saia(abre=0.16):
         ctx.move_to(-larg_q, y_q - 0.05 * u)
         ctx.line_to(larg_q, y_q - 0.05 * u)
         ctx.curve_to(larg_q + abre * u, (y_q + barra) / 2, larg_q + (abre + 0.06) * u + sway, barra - 0.2 * u,
                      larg_q + (abre + 0.10) * u + sway, barra)
-        ctx.line_to(-larg_q - (abre + 0.08) * u + sway, barra)
+        ctx.curve_to(0.3 * u + sway, barra + 0.04 * u, -0.3 * u + sway, barra + 0.04 * u, -larg_q - (abre + 0.08) * u + sway, barra)
         ctx.curve_to(-larg_q - abre * u + sway, barra - 0.2 * u, -larg_q - abre * u, (y_q + barra) / 2, -larg_q, y_q - 0.05 * u)
         ctx.close_path()
-    sombra_lado = lambda: ctx.rectangle(-2 * u if f > 0 else -0.05 * u, y_om - u, 2 * u, 5 * u)
-    def sombra_tras():
-        bx = -f * 0.22 * u
-        ctx.move_to(bx - f * 2 * u, y_om - u)
-        ctx.line_to(bx, y_om - u)
-        ctx.curve_to(bx - f * 0.10 * u, y_om + 0.8 * u, bx + f * 0.02 * u, y_q, bx - f * 0.12 * u, chao + u)
-        ctx.line_to(bx - f * 2 * u, chao + u)
-        ctx.close_path()
+
+    def gola_linha(base, decote, k=1.0):
+        """acabamento do decote (costura)"""
+        yn = y_om - 0.07 * u
+        yd = y_om + decote * u
+        ctx.new_path()
+        ctx.move_to(wn + 0.02 * u, yn + 0.02 * u)
+        ctx.curve_to(wn - 0.02 * u, yn + (yd - yn) * 0.62 + 0.03 * u, cx + 0.13 * u, yd + 0.05 * u, cx, yd + 0.05 * u)
+        ctx.curve_to(cx - 0.13 * u, yd + 0.05 * u, -wn + 0.02 * u, yn + (yd - yn) * 0.62 + 0.03 * u, -wn - 0.02 * u, yn + 0.02 * u)
+        c = sombra_de(base, 0.38)
+        ctx.set_source_rgba(c[0], c[1], c[2], 0.85)
+        ctx.set_line_width(lw * 0.6 * k)
+        ctx.stroke()
+
     if roupa in ("toga", "manto", "papal", "habito", "camisola", "vestido", "moderna_vestido"):
-        cor_saia = {"vestido": cor, "manto": cor}.get(roupa, cor)
+        cor_saia = cor
         if baixo:
             forma(ctx, lambda: saia(0.16 if roupa != "vestido" else 0.30), cor_saia, sombra=sombra_tras, lw=lw)
-            # pregas
-            ctx.set_source_rgba(*sombra_de(cor_saia, 0.35)[:3], 0.8)
-            ctx.set_line_width(lw * 0.7)
-            for k in (-0.18, 0.05, 0.25):
-                ctx.move_to(k * u, y_q + 0.4 * u)
-                ctx.curve_to((k + 0.03) * u, y_q + 1.2 * u, (k - 0.02) * u + sway, barra - 0.6 * u, (k + 0.02) * u + sway, barra - 0.1 * u)
-            ctx.stroke()
+            dobras(cor_saia, [(k * u, y_q + 0.4 * u, (k + 0.03) * u, y_q + 1.2 * u, (k + 0.02) * u + sway, barra - 0.12 * u)
+                              for k in (-0.20, 0.04, 0.26)], alfa=0.7, larg=0.6)
             if roupa == "vestido":
                 def avental():
                     ctx.move_to(-0.30 * u, y_q - 0.02 * u)
                     ctx.line_to(0.30 * u, y_q - 0.02 * u)
-                    ctx.line_to(0.34 * u + sway, barra - 0.25 * u)
-                    ctx.line_to(-0.34 * u + sway, barra - 0.25 * u)
+                    ctx.curve_to(0.32 * u, y_q + 0.5 * u, 0.34 * u + sway, barra - 0.5 * u, 0.36 * u + sway, barra - 0.25 * u)
+                    ctx.curve_to(0.12 * u + sway, barra - 0.20 * u, -0.12 * u + sway, barra - 0.20 * u, -0.36 * u + sway, barra - 0.25 * u)
+                    ctx.curve_to(-0.34 * u + sway, barra - 0.5 * u, -0.32 * u, y_q + 0.5 * u, -0.30 * u, y_q - 0.02 * u)
                     ctx.close_path()
                 forma(ctx, avental, tipo.get("avental", "#f6f1e4"), sombra=sombra_tras, lw=lw)
+            if roupa == "moderna_vestido":
+                pass
         if not cima:
             return
-        forma(ctx, tronco, cor if roupa != "vestido" else cor, sombra=sombra_tras, lw=lw)
+        decote = {"toga": 0.16, "papal": 0.06, "habito": 0.06, "manto": 0.12, "vestido": 0.12, "camisola": 0.12,
+                  "moderna_vestido": 0.16}[roupa]
+        forma(ctx, lambda: tronco(decote), cor, sombra=sombra_tras, brilho=brilho_ombro, cor_brilho=luz_de(cor, 0.22), lw=lw)
+        dobras_tronco(cor)
+        if roupa in ("toga", "moderna_vestido", "camisola"):
+            gola_linha(cor, decote)
         if roupa == "vestido":
-            forma(ctx, lambda: ctx.rectangle(-0.42 * u, y_om + 0.15 * u, 0.84 * u, 0.25 * u), "#f6f1e4", lw=lw * 0.8)
+            # corpete com laco e golinha branca de blusa
+            dobras(cor, [(cx - 0.10 * u, y_om + 0.30 * u, cx, y_om + 0.42 * u, cx + 0.10 * u, y_om + 0.54 * u),
+                         (cx + 0.10 * u, y_om + 0.30 * u, cx, y_om + 0.42 * u, cx - 0.10 * u, y_om + 0.54 * u)], alfa=0.9, larg=0.6)
+            for s in (-1, 1):
+                def gola(s=s):
+                    ctx.move_to(cx + s * 0.03 * u, y_om + 0.02 * u)
+                    ctx.curve_to(cx + s * 0.14 * u, y_om - 0.06 * u, cx + s * 0.30 * u, y_om - 0.05 * u, cx + s * 0.30 * u, y_om + 0.06 * u)
+                    ctx.curve_to(cx + s * 0.30 * u, y_om + 0.18 * u, cx + s * 0.14 * u, y_om + 0.22 * u, cx + s * 0.03 * u, y_om + 0.12 * u)
+                    ctx.close_path()
+                forma(ctx, gola, "#ffffff", sombra=lambda: ctx.rectangle(cx - u, y_om + 0.12 * u, 2 * u, u), lw=lw * 0.8)
         if roupa == "toga":
+            # panejamento: a faixa sai do ombro de tras, cruza o peito e cai no quadril da frente
             def faixa():
-                ctx.move_to(-f * larg_om, y_om + 0.05 * u)
-                ctx.line_to(-f * (larg_om - 0.30 * u), y_om - 0.02 * u)
-                ctx.curve_to(f * 0.10 * u, y_om + 0.9 * u, f * 0.35 * u, y_q - 0.2 * u, f * (larg_q + 0.12 * u), y_q + 0.55 * u)
-                ctx.line_to(f * (larg_q - 0.12 * u), y_q + 0.75 * u)
-                ctx.curve_to(f * 0.05 * u, y_q + 0.1 * u, -f * 0.25 * u, y_om + 1.1 * u, -f * larg_om, y_om + 0.45 * u)
+                ctx.move_to(-f * (so + 0.02 * u), y_om + 0.14 * u)
+                ctx.curve_to(-f * (so - 0.06 * u), y_om - 0.02 * u, -f * (wn + 0.14 * u), y_om - 0.08 * u, -f * (wn + 0.02 * u), y_om - 0.05 * u)
+                ctx.curve_to(f * 0.04 * u, y_om + 0.70 * u, f * 0.34 * u, y_q - 0.30 * u, f * (sq + 0.12 * u), y_q + 0.55 * u)
+                ctx.line_to(f * (sq - 0.12 * u), y_q + 0.78 * u)
+                ctx.curve_to(f * 0.02 * u, y_q + 0.10 * u, -f * 0.30 * u, y_om + 1.05 * u, -f * (so - 0.04 * u), y_om + 0.52 * u)
                 ctx.close_path()
-            forma(ctx, faixa, luz_de(cor, 0.25), sombra=lambda: ctx.rectangle(-2 * u, y_q - 0.4 * u, 4 * u, 1.4 * u), lw=lw)
+            forma(ctx, faixa, luz_de(cor, 0.25), sombra=lambda: ctx.rectangle(-2 * u, y_q - 0.35 * u, 4 * u, 1.4 * u), lw=lw)
+            dobras(luz_de(cor, 0.25), [(-f * 0.30 * u, y_om + 0.30 * u, f * 0.0 * u, y_om + 0.70 * u, f * 0.20 * u, y_q - 0.10 * u),
+                                       (-f * 0.42 * u, y_om + 0.52 * u, -f * 0.10 * u, y_om + 0.95 * u, f * 0.12 * u, y_q + 0.20 * u)])
             borda = tipo.get("borda")
             if borda:
                 set_cor(ctx, borda)
-                ctx.set_line_width(lw * 2.4)
-                ctx.move_to(-f * (larg_om - 0.30 * u), y_om + 0.02 * u)
-                ctx.curve_to(f * 0.10 * u, y_om + 0.9 * u, f * 0.35 * u, y_q - 0.2 * u, f * (larg_q + 0.10 * u), y_q + 0.55 * u)
+                ctx.set_line_width(lw * 2.2)
+                ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+                ctx.move_to(-f * (wn + 0.04 * u), y_om - 0.03 * u)
+                ctx.curve_to(f * 0.04 * u, y_om + 0.72 * u, f * 0.34 * u, y_q - 0.28 * u, f * (sq + 0.10 * u), y_q + 0.56 * u)
                 ctx.stroke()
         if roupa == "papal":
             def mozeta():
-                ctx.move_to(-0.62 * u, y_om + 0.25 * u)
-                ctx.curve_to(-0.62 * u, y_om - 0.10 * u, 0.62 * u, y_om - 0.10 * u, 0.62 * u, y_om + 0.25 * u)
-                ctx.curve_to(0.60 * u, y_om + 0.70 * u, -0.60 * u, y_om + 0.72 * u, -0.62 * u, y_om + 0.25 * u)
-            forma(ctx, mozeta, tipo.get("manto", "#b51c1f"), sombra=sombra_tras, lw=lw)
+                ctx.move_to(-wn - 0.02 * u, y_om - 0.09 * u)
+                ctx.curve_to(-wn - 0.22 * u, y_om - 0.06 * u, -so - 0.04 * u, y_om + 0.00 * u, -so - 0.07 * u, y_om + 0.22 * u)
+                ctx.curve_to(-so - 0.09 * u, y_om + 0.48 * u, -so + 0.12 * u, y_om + 0.70 * u, cx, y_om + 0.72 * u)
+                ctx.curve_to(so - 0.12 * u, y_om + 0.70 * u, so + 0.09 * u, y_om + 0.48 * u, so + 0.07 * u, y_om + 0.22 * u)
+                ctx.curve_to(so + 0.04 * u, y_om + 0.00 * u, wn + 0.22 * u, y_om - 0.06 * u, wn + 0.02 * u, y_om - 0.09 * u)
+                ctx.curve_to(wn - 0.02 * u, y_om + 0.02 * u, cx + 0.08 * u, y_om + 0.07 * u, cx, y_om + 0.07 * u)
+                ctx.curve_to(cx - 0.08 * u, y_om + 0.07 * u, -wn + 0.02 * u, y_om + 0.02 * u, -wn - 0.02 * u, y_om - 0.09 * u)
+                ctx.close_path()
+            vermelho = tipo.get("manto", "#b51c1f")
+            forma(ctx, mozeta, vermelho, sombra=sombra_tras, brilho=lambda: elipse(ctx, f * 0.30 * u, y_om + 0.12 * u, 0.20 * u, 0.06 * u, f * 0.3),
+                  lw=lw)
+            set_cor(ctx, luz_de(vermelho, 0.25))
+            for k in range(4):
+                elipse(ctx, cx, y_om + 0.16 * u + k * 0.14 * u, 0.025 * u, 0.025 * u)
+                ctx.fill()
+            # cruz peitoral no cordao
+            ctx.new_path()
+            ctx.move_to(-0.14 * u, y_om + 0.02 * u)
+            ctx.curve_to(-0.05 * u, y_om + 0.40 * u, f * 0.10 * u, y_om + 0.46 * u, f * 0.12 * u, y_om + 0.52 * u)
+            ctx.move_to(0.16 * u, y_om + 0.02 * u)
+            ctx.curve_to(0.18 * u, y_om + 0.30 * u, f * 0.14 * u, y_om + 0.46 * u, f * 0.12 * u, y_om + 0.52 * u)
+            set_cor(ctx, "#c99a2e")
+            ctx.set_line_width(lw * 0.6)
+            ctx.stroke()
             set_cor(ctx, "#e6b84a")
-            ctx.set_line_width(lw * 1.2)
-            cx = f * 0.12 * u
-            ctx.move_to(cx, y_om + 0.55 * u)
-            ctx.line_to(cx, y_om + 0.95 * u)
-            ctx.move_to(cx - 0.10 * u, y_om + 0.68 * u)
-            ctx.line_to(cx + 0.10 * u, y_om + 0.68 * u)
+            ctx.set_line_width(lw * 1.3)
+            x0 = f * 0.12 * u
+            ctx.move_to(x0, y_om + 0.52 * u)
+            ctx.line_to(x0, y_om + 0.86 * u)
+            ctx.move_to(x0 - 0.09 * u, y_om + 0.63 * u)
+            ctx.line_to(x0 + 0.09 * u, y_om + 0.63 * u)
             ctx.stroke()
         if roupa == "manto":
-            def manto():
-                ctx.move_to(-0.62 * u, y_om + 0.15 * u)
-                ctx.curve_to(-0.62 * u, y_om - 0.10 * u, 0.62 * u, y_om - 0.10 * u, 0.62 * u, y_om + 0.15 * u)
-                ctx.line_to(0.55 * u + sway, y_q + 0.9 * u)
-                ctx.curve_to(0.2 * u, y_q + 1.0 * u, -0.2 * u, y_q + 1.0 * u, -0.55 * u + sway, y_q + 0.9 * u)
+            def capa():
+                ctx.move_to(-wn - 0.02 * u, y_om - 0.09 * u)
+                ctx.curve_to(-wn - 0.24 * u, y_om - 0.06 * u, -so - 0.06 * u, y_om + 0.02 * u, -so - 0.09 * u, y_om + 0.24 * u)
+                ctx.curve_to(-so - 0.12 * u, y_om + 0.80 * u, -sq - 0.16 * u + sway, y_q + 0.40 * u, -sq - 0.12 * u + sway, y_q + 0.90 * u)
+                ctx.curve_to(-0.30 * u + sway, y_q + 0.98 * u, cx - 0.12 * u + sway, y_q + 0.96 * u, cx - 0.10 * u + sway, y_q + 0.92 * u)
+                ctx.curve_to(cx - 0.08 * u, y_q, cx - 0.06 * u, y_om + 0.50 * u, cx, y_om + 0.12 * u)
+                ctx.curve_to(cx + 0.06 * u, y_om + 0.50 * u, cx + 0.08 * u, y_q, cx + 0.10 * u + sway, y_q + 0.92 * u)
+                ctx.curve_to(cx + 0.12 * u + sway, y_q + 0.96 * u, 0.30 * u + sway, y_q + 0.98 * u, sq + 0.12 * u + sway, y_q + 0.90 * u)
+                ctx.curve_to(sq + 0.16 * u + sway, y_q + 0.40 * u, so + 0.12 * u, y_om + 0.80 * u, so + 0.09 * u, y_om + 0.24 * u)
+                ctx.curve_to(so + 0.06 * u, y_om + 0.02 * u, wn + 0.24 * u, y_om - 0.06 * u, wn + 0.02 * u, y_om - 0.09 * u)
+                ctx.curve_to(wn - 0.02 * u, y_om + 0.02 * u, cx + 0.06 * u, y_om + 0.06 * u, cx, y_om + 0.06 * u)
+                ctx.curve_to(cx - 0.06 * u, y_om + 0.06 * u, -wn + 0.02 * u, y_om + 0.02 * u, -wn - 0.02 * u, y_om - 0.09 * u)
                 ctx.close_path()
-            forma(ctx, manto, tipo.get("manto", "#e7dcc2"), sombra=sombra_tras, lw=lw)
+            cm = tipo.get("manto", "#e7dcc2")
+            forma(ctx, capa, cm, sombra=sombra_tras, lw=lw)
+            dobras(cm, [(-f * 0.40 * u, y_om + 0.40 * u, -f * 0.46 * u, y_q, -f * 0.40 * u + sway, y_q + 0.80 * u),
+                        (f * 0.36 * u, y_om + 0.50 * u, f * 0.42 * u, y_q, f * 0.36 * u + sway, y_q + 0.80 * u)])
+            forma(ctx, lambda: elipse(ctx, cx, y_om + 0.10 * u, 0.07 * u, 0.07 * u), "#d6a43a", lw=lw * 0.6)
         if roupa == "habito":
-            forma(ctx, lambda: (elipse(ctx, 0.0, y_om + 0.12 * u, 0.50 * u, 0.22 * u)), "#f6f2ea", lw=lw)
+            def touca_peito():
+                ctx.move_to(-0.42 * u, y_om - 0.04 * u)
+                ctx.curve_to(-0.48 * u, y_om + 0.30 * u, -0.22 * u, y_om + 0.48 * u, cx, y_om + 0.48 * u)
+                ctx.curve_to(0.22 * u, y_om + 0.48 * u, 0.48 * u, y_om + 0.30 * u, 0.42 * u, y_om - 0.04 * u)
+                ctx.curve_to(0.22 * u, y_om - 0.12 * u, -0.22 * u, y_om - 0.12 * u, -0.42 * u, y_om - 0.04 * u)
+                ctx.close_path()
+            forma(ctx, touca_peito, "#f6f2ea", sombra=lambda: ctx.rectangle(-u, y_om + 0.30 * u, 2 * u, u), lw=lw)
     elif roupa in ("tunica",):
-        # a linha lateral da tunica vai do ombro (larg_om) ate a barra (larg_q + 0.12u); na cintura fica no meio
-        def lado(y):
-            k = (y - (y_om + 0.10 * u)) / ((y_q + 1.05 * u) - (y_om + 0.10 * u))
-            return larg_om + (larg_q + 0.12 * u - larg_om) * k
         if baixo:
             def tunica_baixo():
                 yc = y_q - 0.34 * u
-                ctx.move_to(-lado(yc), yc)
-                ctx.line_to(lado(yc), yc)
-                ctx.line_to(larg_q + 0.12 * u + sway * 0.5, y_q + 1.05 * u)
-                ctx.line_to(-larg_q - 0.12 * u + sway * 0.5, y_q + 1.05 * u)
+                ctx.move_to(-sw - 0.01 * u, yc)
+                ctx.line_to(sw + 0.01 * u, yc)
+                ctx.curve_to(sw + 0.06 * u, y_q + 0.30 * u, sq + 0.12 * u + sway * 0.3, y_q + 0.80 * u, sq + 0.14 * u + sway * 0.5, y_q + 1.05 * u)
+                ctx.curve_to(0.25 * u + sway * 0.5, y_q + 1.09 * u, -0.25 * u + sway * 0.5, y_q + 1.09 * u, -sq - 0.14 * u + sway * 0.5, y_q + 1.05 * u)
+                ctx.curve_to(-sq - 0.12 * u + sway * 0.3, y_q + 0.80 * u, -sw - 0.06 * u, y_q + 0.30 * u, -sw - 0.01 * u, yc)
                 ctx.close_path()
             forma(ctx, tunica_baixo, cor, sombra=sombra_tras, lw=lw)
+            dobras(cor, [(-0.16 * u, y_q + 0.10 * u, -0.20 * u, y_q + 0.55 * u, -0.22 * u + sway * 0.4, y_q + 0.98 * u),
+                         (f * 0.14 * u, y_q + 0.10 * u, f * 0.20 * u, y_q + 0.55 * u, f * 0.24 * u + sway * 0.4, y_q + 0.98 * u)], alfa=0.6)
         if cima:
-            def tunica_cima():
-                ctx.move_to(-larg_om, y_om + 0.10 * u)
-                ctx.curve_to(-larg_om, y_om - 0.05 * u, larg_om, y_om - 0.05 * u, larg_om, y_om + 0.10 * u)
-                ctx.line_to(lado(y_q + 0.03 * u), y_q + 0.03 * u)
-                ctx.line_to(-lado(y_q + 0.03 * u), y_q + 0.03 * u)
+            forma(ctx, lambda: tronco(0.15, 0.04), cor, sombra=sombra_tras, brilho=brilho_ombro, cor_brilho=luz_de(cor, 0.22), lw=lw)
+            dobras_tronco(cor)
+            gola_linha(cor, 0.15)
+            dobras(cor, [(cx, y_om + 0.20 * u, cx, y_om + 0.27 * u, cx + f * 0.01 * u, y_om + 0.34 * u)], alfa=0.9, larg=0.6)
+            yb0 = y_q - 0.19 * u
+            def cinto():
+                ctx.move_to(-sw - 0.04 * u, yb0)
+                ctx.curve_to(-0.2 * u, yb0 + 0.04 * u, 0.2 * u, yb0 + 0.04 * u, sw + 0.04 * u, yb0)
+                ctx.line_to(sw + 0.04 * u, yb0 + 0.14 * u)
+                ctx.curve_to(0.2 * u, yb0 + 0.18 * u, -0.2 * u, yb0 + 0.18 * u, -sw - 0.04 * u, yb0 + 0.14 * u)
                 ctx.close_path()
-            forma(ctx, tunica_cima, cor, sombra=sombra_tras, lw=lw)
-            forma(ctx, lambda: ctx.rectangle(-larg_q - 0.06 * u, y_q - 0.15 * u, 2 * larg_q + 0.12 * u, 0.16 * u),
-                  tipo.get("cinto", "#6a4a28"), lw=lw * 0.8)
+            ccinto = tipo.get("cinto", "#6a4a28")
+            forma(ctx, cinto, ccinto, sombra=lambda: ctx.rectangle(-u, yb0 + 0.10 * u, 2 * u, u), lw=lw * 0.8)
+            forma(ctx, lambda: ctx.rectangle(cx + f * 0.02 * u - 0.07 * u, yb0 + 0.015 * u, 0.14 * u, 0.13 * u), "#d9b25a",
+                  sombra=lambda: ctx.rectangle(-u, yb0 + 0.10 * u, 2 * u, u), lw=lw * 0.6)
     elif not cima:
+        if roupa == "moderno":
+            def calca():
+                ctx.move_to(-sw - 0.02 * u, y_q - 0.12 * u)
+                ctx.line_to(sw + 0.02 * u, y_q - 0.12 * u)
+                ctx.line_to(sq + 0.04 * u, y_q + 0.55 * u)
+                ctx.line_to(-sq - 0.04 * u, y_q + 0.55 * u)
+                ctx.close_path()
+            forma(ctx, calca, cor, sombra=sombra_tras, lw=lw)
         return
     elif roupa == "casaca":
-        def casaca():
-            ctx.move_to(-larg_om, y_om + 0.10 * u)
-            ctx.curve_to(-larg_om, y_om - 0.05 * u, larg_om, y_om - 0.05 * u, larg_om, y_om + 0.10 * u)
-            ctx.line_to(larg_q + 0.20 * u + sway * 0.4, y_q + 1.10 * u)
-            ctx.line_to(-larg_q - 0.20 * u + sway * 0.4, y_q + 1.10 * u)
+        def abas():
+            ctx.move_to(-sw - 0.01 * u, y_q - 0.25 * u)
+            ctx.line_to(sw + 0.01 * u, y_q - 0.25 * u)
+            ctx.curve_to(sw + 0.10 * u, y_q + 0.40 * u, sq + 0.20 * u + sway * 0.4, y_q + 0.90 * u, sq + 0.22 * u + sway * 0.4, y_q + 1.10 * u)
+            ctx.curve_to(0.3 * u + sway * 0.4, y_q + 1.14 * u, -0.3 * u + sway * 0.4, y_q + 1.14 * u, -sq - 0.22 * u + sway * 0.4, y_q + 1.10 * u)
+            ctx.curve_to(-sq - 0.20 * u + sway * 0.4, y_q + 0.90 * u, -sw - 0.10 * u, y_q + 0.40 * u, -sw - 0.01 * u, y_q - 0.25 * u)
             ctx.close_path()
-        forma(ctx, casaca, cor, sombra=sombra_tras, lw=lw)
+        forma(ctx, abas, cor, sombra=sombra_tras, lw=lw)
+        dobras(cor, [(cx, y_q + 0.10 * u, cx, y_q + 0.60 * u, cx + sway * 0.4, y_q + 1.08 * u)], alfa=0.9, larg=0.7)
+        forma(ctx, lambda: tronco(0.08, 0.10), cor, sombra=sombra_tras, lw=lw)
         def colete():
-            ctx.move_to(-0.20 * u, y_om + 0.05 * u)
-            ctx.line_to(0.22 * u, y_om + 0.05 * u)
-            ctx.line_to(0.26 * u, y_q + 0.30 * u)
-            ctx.line_to(-0.24 * u, y_q + 0.30 * u)
+            ctx.move_to(cx - 0.17 * u, y_om + 0.04 * u)
+            ctx.line_to(cx + 0.19 * u, y_om + 0.04 * u)
+            ctx.line_to(cx + 0.25 * u, y_q + 0.22 * u)
+            ctx.curve_to(cx + 0.10 * u, y_q + 0.30 * u, cx - 0.08 * u, y_q + 0.30 * u, cx - 0.23 * u, y_q + 0.22 * u)
             ctx.close_path()
-        forma(ctx, colete, tipo.get("colete", "#e0cfa2"), sombra=lambda: ctx.rectangle(-0.3 * u, y_q, 0.6 * u, 0.4 * u), lw=lw * 0.8)
+        forma(ctx, colete, tipo.get("colete", "#e0cfa2"), sombra=lambda: ctx.rectangle(cx - u, y_q, 2 * u, 0.5 * u), lw=lw * 0.8)
         set_cor(ctx, "#e8c04a")
         for k in range(4):
-            elipse(ctx, 0.02 * u, y_om + 0.30 * u + k * 0.30 * u, 0.04 * u, 0.04 * u)
+            elipse(ctx, cx + 0.02 * u, y_om + 0.36 * u + k * 0.26 * u, 0.035 * u, 0.035 * u)
             ctx.fill()
-        forma(ctx, lambda: (elipse(ctx, 0.0, y_om + 0.06 * u, 0.18 * u, 0.12 * u)), "#ffffff", lw=lw * 0.7)
+        for s in (-1, 1):
+            def lapela(s=s):
+                ctx.move_to(cx + s * 0.17 * u, y_om + 0.02 * u)
+                ctx.line_to(cx + s * 0.34 * u, y_om + 0.10 * u)
+                ctx.line_to(cx + s * 0.25 * u, y_om + 0.62 * u)
+                ctx.line_to(cx + s * 0.20 * u, y_om + 0.60 * u)
+                ctx.close_path()
+            forma(ctx, lapela, sombra_de(cor, 0.25), lw=lw * 0.7)
+        def gravata():
+            elipse(ctx, cx, y_om + 0.07 * u, 0.15 * u, 0.11 * u)
+            ctx.new_sub_path()
+            elipse(ctx, cx + f * 0.01 * u, y_om + 0.22 * u, 0.10 * u, 0.09 * u)
+        forma(ctx, gravata, "#ffffff", sombra=lambda: ctx.rectangle(cx - u, y_om + 0.18 * u, 2 * u, u), lw=lw * 0.7)
     elif roupa == "sobretudo":
-        def sob():
-            ctx.move_to(-larg_om - 0.04 * u, y_om + 0.10 * u)
-            ctx.curve_to(-larg_om, y_om - 0.08 * u, larg_om, y_om - 0.08 * u, larg_om + 0.04 * u, y_om + 0.10 * u)
-            ctx.line_to(larg_q + 0.22 * u + sway * 0.3, y_q + 1.30 * u)
-            ctx.line_to(-larg_q - 0.22 * u + sway * 0.3, y_q + 1.30 * u)
+        def abas():
+            ctx.move_to(-sw - 0.01 * u, y_q - 0.25 * u)
+            ctx.line_to(sw + 0.01 * u, y_q - 0.25 * u)
+            ctx.curve_to(sw + 0.10 * u, y_q + 0.50 * u, sq + 0.20 * u + sway * 0.3, y_q + 1.10 * u, sq + 0.22 * u + sway * 0.3, y_q + 1.30 * u)
+            ctx.curve_to(0.3 * u + sway * 0.3, y_q + 1.34 * u, -0.3 * u + sway * 0.3, y_q + 1.34 * u, -sq - 0.22 * u + sway * 0.3, y_q + 1.30 * u)
+            ctx.curve_to(-sq - 0.20 * u + sway * 0.3, y_q + 1.10 * u, -sw - 0.10 * u, y_q + 0.50 * u, -sw - 0.01 * u, y_q - 0.25 * u)
             ctx.close_path()
-        forma(ctx, sob, cor, sombra=sombra_tras, lw=lw)
+        forma(ctx, abas, cor, sombra=sombra_tras, lw=lw)
+        forma(ctx, lambda: tronco(0.04, 0.10), cor, sombra=sombra_tras, lw=lw)
+        dobras_tronco(cor)
+        dobras(cor, [(cx + f * 0.06 * u, y_om + 0.10 * u, cx + f * 0.07 * u, y_q, cx + f * 0.08 * u + sway * 0.3, y_q + 1.28 * u)], alfa=0.9, larg=0.7)
         set_cor(ctx, "#1f1f22")
         for k in range(4):
-            elipse(ctx, f * 0.10 * u, y_om + 0.35 * u + k * 0.32 * u, 0.045 * u, 0.045 * u)
-            ctx.fill()
-        forma(ctx, lambda: ctx.rectangle(-0.46 * u, y_om - 0.02 * u, 0.92 * u, 0.22 * u), "#6a5a48", lw=lw * 0.8)
+            for s in (-1, 1):
+                elipse(ctx, cx + f * 0.06 * u + s * 0.13 * u, y_om + 0.36 * u + k * 0.30 * u, 0.04 * u, 0.04 * u)
+                ctx.fill()
+        def gola_pele():
+            ctx.move_to(-0.50 * u, y_om - 0.04 * u)
+            ctx.curve_to(-0.30 * u, y_om - 0.16 * u, 0.30 * u, y_om - 0.16 * u, 0.50 * u, y_om - 0.04 * u)
+            n = 6
+            for i in range(n):
+                x1 = 0.50 * u - (i + 1) * (1.00 * u / n)
+                xm = (0.50 * u - i * (1.00 * u / n) + x1) / 2
+                ctx.curve_to(xm + 0.05 * u, y_om + 0.26 * u, xm - 0.05 * u, y_om + 0.26 * u, x1, y_om + 0.14 * u)
+            ctx.close_path()
+        forma(ctx, gola_pele, "#6a5a48", sombra=lambda: ctx.rectangle(-u, y_om + 0.12 * u, 2 * u, u),
+              brilho=lambda: elipse(ctx, f * 0.18 * u, y_om - 0.05 * u, 0.20 * u, 0.04 * u), lw=lw * 0.8)
     elif roupa in ("moderno",):
-        forma(ctx, tronco, cor, sombra=sombra_tras, lw=lw)
-        forma(ctx, lambda: ctx.rectangle(-larg_q - 0.03 * u, y_q - 0.05 * u, 2 * larg_q + 0.06 * u, 0.9 * u), "#f2f2f2",
-              sombra=sombra_tras, lw=lw)
+        forma(ctx, lambda: tronco(0.12, 0.10), cor, sombra=sombra_tras, lw=lw)
+        dobras_tronco(cor)
+        gola_linha(cor, 0.12, 1.8)
     else:
-        forma(ctx, tronco, cor, sombra=sombra_tras, lw=lw)
+        forma(ctx, lambda: tronco(0.14, 0.10), cor, sombra=sombra_tras, lw=lw)
+        dobras_tronco(cor)
 
 
 # ------------------------------------------------------------------ efeitos de anime
