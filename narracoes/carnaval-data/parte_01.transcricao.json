@@ -1,0 +1,152 @@
+{
+ "texto": "Natal, 25 de dezembro, todo ano. Dia das crianças, 12 de outubro. Agora me diz, quando é o Carnaval de 2028?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.16,
+   "texto": "Natal, 25 de dezembro, todo ano.",
+   "palavras": [
+    {
+     "w": "Natal,",
+     "ini": 0.0,
+     "fim": 0.52,
+     "p": 0.96
+    },
+    {
+     "w": "25",
+     "ini": 0.88,
+     "fim": 1.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.5,
+     "fim": 1.78,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 1.78,
+     "fim": 2.38,
+     "p": 0.92
+    },
+    {
+     "w": "todo",
+     "ini": 2.6,
+     "fim": 2.78,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 2.78,
+     "fim": 3.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.64,
+   "fim": 6.04,
+   "texto": "Dia das crianças, 12 de outubro.",
+   "palavras": [
+    {
+     "w": "Dia",
+     "ini": 3.64,
+     "fim": 3.88,
+     "p": 0.86
+    },
+    {
+     "w": "das",
+     "ini": 3.88,
+     "fim": 4.04,
+     "p": 0.99
+    },
+    {
+     "w": "crianças,",
+     "ini": 4.04,
+     "fim": 4.44,
+     "p": 0.86
+    },
+    {
+     "w": "12",
+     "ini": 4.88,
+     "fim": 5.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 5.34,
+     "fim": 5.52,
+     "p": 1.0
+    },
+    {
+     "w": "outubro.",
+     "ini": 5.52,
+     "fim": 6.04,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.4,
+   "fim": 9.96,
+   "texto": "Agora me diz, quando é o Carnaval de 2028?",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 6.4,
+     "fim": 6.64,
+     "p": 0.99
+    },
+    {
+     "w": "me",
+     "ini": 6.64,
+     "fim": 6.82,
+     "p": 0.9
+    },
+    {
+     "w": "diz,",
+     "ini": 6.82,
+     "fim": 7.12,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 7.52,
+     "fim": 7.76,
+     "p": 0.86
+    },
+    {
+     "w": "é",
+     "ini": 7.76,
+     "fim": 8.08,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 8.08,
+     "fim": 8.2,
+     "p": 0.95
+    },
+    {
+     "w": "Carnaval",
+     "ini": 8.2,
+     "fim": 8.86,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 8.86,
+     "fim": 9.0,
+     "p": 1.0
+    },
+    {
+     "w": "2028?",
+     "ini": 9.0,
+     "fim": 9.96,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

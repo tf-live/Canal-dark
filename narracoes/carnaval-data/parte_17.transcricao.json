@@ -1,0 +1,60 @@
+{
+ "texto": "2285? Nem meu neto vai pular esse carnaval!",
+ "segmentos": [
+  {
+   "ini": 1.28,
+   "fim": 4.58,
+   "texto": "2285? Nem meu neto vai pular esse carnaval!",
+   "palavras": [
+    {
+     "w": "2285?",
+     "ini": 1.28,
+     "fim": 1.98,
+     "p": 0.77
+    },
+    {
+     "w": "Nem",
+     "ini": 2.44,
+     "fim": 2.86,
+     "p": 0.98
+    },
+    {
+     "w": "meu",
+     "ini": 2.86,
+     "fim": 3.08,
+     "p": 0.86
+    },
+    {
+     "w": "neto",
+     "ini": 3.08,
+     "fim": 3.5,
+     "p": 0.95
+    },
+    {
+     "w": "vai",
+     "ini": 3.5,
+     "fim": 3.6,
+     "p": 0.98
+    },
+    {
+     "w": "pular",
+     "ini": 3.6,
+     "fim": 3.88,
+     "p": 0.98
+    },
+    {
+     "w": "esse",
+     "ini": 3.88,
+     "fim": 4.0,
+     "p": 0.95
+    },
+    {
+     "w": "carnaval!",
+     "ini": 4.0,
+     "fim": 4.58,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

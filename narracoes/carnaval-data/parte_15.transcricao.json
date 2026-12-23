@@ -1,0 +1,42 @@
+{
+ "texto": "Patrão, pelo amor de Deus!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.94,
+   "texto": "Patrão, pelo amor de Deus!",
+   "palavras": [
+    {
+     "w": "Patrão,",
+     "ini": 0.0,
+     "fim": 0.5,
+     "p": 0.88
+    },
+    {
+     "w": "pelo",
+     "ini": 0.98,
+     "fim": 1.1,
+     "p": 0.98
+    },
+    {
+     "w": "amor",
+     "ini": 1.1,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.42,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "Deus!",
+     "ini": 1.62,
+     "fim": 1.94,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

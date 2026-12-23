@@ -1,0 +1,285 @@
+{
+ "texto": "E essa tabela tem dono, o Papa Gregório XIII. Lembra dele do vídeo do ano que teve 445 dias? Em 1582, o calendário estava tão atrasado que o equinócio já caía por volta de 11 de março, e a Páscoa estava escorregando.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.42,
+   "texto": "E essa tabela tem dono, o Papa Gregório XIII.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.77
+    },
+    {
+     "w": "essa",
+     "ini": 0.16,
+     "fim": 0.4,
+     "p": 0.86
+    },
+    {
+     "w": "tabela",
+     "ini": 0.4,
+     "fim": 0.88,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 0.88,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "dono,",
+     "ini": 1.08,
+     "fim": 1.54,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 1.84,
+     "fim": 1.94,
+     "p": 0.97
+    },
+    {
+     "w": "Papa",
+     "ini": 1.94,
+     "fim": 2.24,
+     "p": 0.87
+    },
+    {
+     "w": "Gregório",
+     "ini": 2.24,
+     "fim": 2.94,
+     "p": 0.92
+    },
+    {
+     "w": "XIII.",
+     "ini": 2.94,
+     "fim": 3.42,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 3.9,
+   "fim": 7.86,
+   "texto": "Lembra dele do vídeo do ano que teve 445 dias?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 3.9,
+     "fim": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "dele",
+     "ini": 4.18,
+     "fim": 4.42,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 4.42,
+     "fim": 4.84,
+     "p": 0.5
+    },
+    {
+     "w": "vídeo",
+     "ini": 4.84,
+     "fim": 5.08,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 5.08,
+     "fim": 5.3,
+     "p": 1.0
+    },
+    {
+     "w": "ano",
+     "ini": 5.3,
+     "fim": 5.48,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 5.48,
+     "fim": 5.66,
+     "p": 0.91
+    },
+    {
+     "w": "teve",
+     "ini": 5.66,
+     "fim": 5.88,
+     "p": 1.0
+    },
+    {
+     "w": "445",
+     "ini": 5.88,
+     "fim": 7.18,
+     "p": 0.97
+    },
+    {
+     "w": "dias?",
+     "ini": 7.18,
+     "fim": 7.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.52,
+   "fim": 12.56,
+   "texto": "Em 1582, o calendário estava tão atrasado",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 8.52,
+     "fim": 8.74,
+     "p": 1.0
+    },
+    {
+     "w": "1582,",
+     "ini": 8.74,
+     "fim": 10.08,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 10.56,
+     "fim": 10.64,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 10.64,
+     "fim": 11.1,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 11.1,
+     "fim": 11.36,
+     "p": 1.0
+    },
+    {
+     "w": "tão",
+     "ini": 11.36,
+     "fim": 11.84,
+     "p": 0.99
+    },
+    {
+     "w": "atrasado",
+     "ini": 11.84,
+     "fim": 12.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.56,
+   "fim": 18.08,
+   "texto": "que o equinócio já caía por volta de 11 de março, e a Páscoa estava escorregando.",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 12.56,
+     "fim": 12.84,
+     "p": 0.84
+    },
+    {
+     "w": "o",
+     "ini": 12.84,
+     "fim": 12.92,
+     "p": 0.99
+    },
+    {
+     "w": "equinócio",
+     "ini": 12.92,
+     "fim": 13.48,
+     "p": 0.93
+    },
+    {
+     "w": "já",
+     "ini": 13.48,
+     "fim": 13.66,
+     "p": 0.97
+    },
+    {
+     "w": "caía",
+     "ini": 13.66,
+     "fim": 13.98,
+     "p": 0.85
+    },
+    {
+     "w": "por",
+     "ini": 13.98,
+     "fim": 14.16,
+     "p": 1.0
+    },
+    {
+     "w": "volta",
+     "ini": 14.16,
+     "fim": 14.48,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 14.48,
+     "fim": 14.72,
+     "p": 1.0
+    },
+    {
+     "w": "11",
+     "ini": 14.72,
+     "fim": 15.1,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 15.1,
+     "fim": 15.34,
+     "p": 0.99
+    },
+    {
+     "w": "março,",
+     "ini": 15.34,
+     "fim": 15.82,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 16.1,
+     "fim": 16.2,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 16.2,
+     "fim": 16.26,
+     "p": 1.0
+    },
+    {
+     "w": "Páscoa",
+     "ini": 16.26,
+     "fim": 16.84,
+     "p": 0.83
+    },
+    {
+     "w": "estava",
+     "ini": 16.84,
+     "fim": 17.26,
+     "p": 0.99
+    },
+    {
+     "w": "escorregando.",
+     "ini": 17.26,
+     "fim": 18.08,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "texto": "Fevereiro, é? Ou é março? Pera, eu sempre me confundo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.18,
+   "texto": "Fevereiro, é? Ou é março?",
+   "palavras": [
+    {
+     "w": "Fevereiro,",
+     "ini": 0.0,
+     "fim": 0.84,
+     "p": 0.86
+    },
+    {
+     "w": "é?",
+     "ini": 0.86,
+     "fim": 1.04,
+     "p": 0.33
+    },
+    {
+     "w": "Ou",
+     "ini": 1.46,
+     "fim": 1.66,
+     "p": 0.84
+    },
+    {
+     "w": "é",
+     "ini": 1.66,
+     "fim": 1.78,
+     "p": 0.97
+    },
+    {
+     "w": "março?",
+     "ini": 1.78,
+     "fim": 2.18,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 2.56,
+   "fim": 4.34,
+   "texto": "Pera, eu sempre me confundo.",
+   "palavras": [
+    {
+     "w": "Pera,",
+     "ini": 2.56,
+     "fim": 2.84,
+     "p": 0.91
+    },
+    {
+     "w": "eu",
+     "ini": 3.16,
+     "fim": 3.26,
+     "p": 0.98
+    },
+    {
+     "w": "sempre",
+     "ini": 3.26,
+     "fim": 3.62,
+     "p": 1.0
+    },
+    {
+     "w": "me",
+     "ini": 3.62,
+     "fim": 3.78,
+     "p": 1.0
+    },
+    {
+     "w": "confundo.",
+     "ini": 3.78,
+     "fim": 4.34,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "texto": "Carnaval não é feriado? Então amanhã tem expediente, hein?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.94,
+   "texto": "Carnaval não é feriado? Então amanhã tem expediente, hein?",
+   "palavras": [
+    {
+     "w": "Carnaval",
+     "ini": 0.0,
+     "fim": 0.96,
+     "p": 0.88
+    },
+    {
+     "w": "não",
+     "ini": 0.96,
+     "fim": 1.08,
+     "p": 0.9
+    },
+    {
+     "w": "é",
+     "ini": 1.08,
+     "fim": 1.2,
+     "p": 1.0
+    },
+    {
+     "w": "feriado?",
+     "ini": 1.2,
+     "fim": 1.7,
+     "p": 0.98
+    },
+    {
+     "w": "Então",
+     "ini": 2.12,
+     "fim": 2.42,
+     "p": 0.98
+    },
+    {
+     "w": "amanhã",
+     "ini": 2.42,
+     "fim": 2.9,
+     "p": 0.84
+    },
+    {
+     "w": "tem",
+     "ini": 2.9,
+     "fim": 3.04,
+     "p": 0.98
+    },
+    {
+     "w": "expediente,",
+     "ini": 3.04,
+     "fim": 3.72,
+     "p": 0.66
+    },
+    {
+     "w": "hein?",
+     "ini": 3.78,
+     "fim": 3.94,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

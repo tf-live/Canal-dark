@@ -1,0 +1,78 @@
+{
+ "texto": "Então o carnaval é tipo a última pizza antes da dieta?",
+ "segmentos": [
+  {
+   "ini": 0.58,
+   "fim": 4.18,
+   "texto": "Então o carnaval é tipo a última pizza antes da dieta?",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 0.58,
+     "fim": 1.12,
+     "p": 0.42
+    },
+    {
+     "w": "o",
+     "ini": 1.12,
+     "fim": 1.4,
+     "p": 0.72
+    },
+    {
+     "w": "carnaval",
+     "ini": 1.4,
+     "fim": 1.94,
+     "p": 0.89
+    },
+    {
+     "w": "é",
+     "ini": 1.94,
+     "fim": 2.06,
+     "p": 0.99
+    },
+    {
+     "w": "tipo",
+     "ini": 2.06,
+     "fim": 2.3,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 2.3,
+     "fim": 2.68,
+     "p": 0.75
+    },
+    {
+     "w": "última",
+     "ini": 2.68,
+     "fim": 2.94,
+     "p": 0.91
+    },
+    {
+     "w": "pizza",
+     "ini": 2.94,
+     "fim": 3.44,
+     "p": 0.98
+    },
+    {
+     "w": "antes",
+     "ini": 3.44,
+     "fim": 3.74,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 3.74,
+     "fim": 3.92,
+     "p": 1.0
+    },
+    {
+     "w": "dieta?",
+     "ini": 3.92,
+     "fim": 4.18,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

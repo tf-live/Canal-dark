@@ -1,0 +1,48 @@
+{
+ "texto": "Traduzindo, quem marco feriadão sou eu!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.68,
+   "texto": "Traduzindo, quem marco feriadão sou eu!",
+   "palavras": [
+    {
+     "w": "Traduzindo,",
+     "ini": 0.0,
+     "fim": 0.74,
+     "p": 0.81
+    },
+    {
+     "w": "quem",
+     "ini": 1.06,
+     "fim": 1.18,
+     "p": 0.87
+    },
+    {
+     "w": "marco",
+     "ini": 1.18,
+     "fim": 1.58,
+     "p": 0.8
+    },
+    {
+     "w": "feriadão",
+     "ini": 1.58,
+     "fim": 2.16,
+     "p": 0.85
+    },
+    {
+     "w": "sou",
+     "ini": 2.16,
+     "fim": 2.4,
+     "p": 0.87
+    },
+    {
+     "w": "eu!",
+     "ini": 2.4,
+     "fim": 2.68,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

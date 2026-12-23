@@ -1,0 +1,1020 @@
+{
+ "texto": "Em 2028, a terça de Carnaval cai num 29 de fevereiro, coisa que não acontecia desde 1876. E quem decide isso não é prefeito, nem escola de samba, nem a televisão. É a Lua. Pode checar, é tudo verdade. Hoje você vai entender a conta que define o Carnaval, o que a Lua e um Papa têm a ver com isso e vai aprender a descobrir a data de qualquer ano. E no final, o Carnaval mais cedo e o mais tarde que podem existir. Um deles só volta daqui a mais de 250 anos. Primeiro, o nome. Carnaval vem, muito provavelmente, de uma expressão em latim que quer dizer tirar a carne. Carnen levare. Porque, para a igreja, depois do Carnaval vem a quaresma, 40 dias de penitência e jejum, que antigamente eram sem carne nenhuma, até a páscoa. O Carnaval era a última festa antes do regime, a despedida da carne, literalmente.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 9.0,
+   "texto": "Em 2028, a terça de Carnaval cai num 29 de fevereiro, coisa que não acontecia desde 1876.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.91
+    },
+    {
+     "w": "2028,",
+     "ini": 0.18,
+     "fim": 1.08,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 1.5,
+     "fim": 1.6,
+     "p": 0.99
+    },
+    {
+     "w": "terça",
+     "ini": 1.6,
+     "fim": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.98,
+     "fim": 2.12,
+     "p": 0.99
+    },
+    {
+     "w": "Carnaval",
+     "ini": 2.12,
+     "fim": 2.68,
+     "p": 0.92
+    },
+    {
+     "w": "cai",
+     "ini": 2.68,
+     "fim": 2.92,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 2.92,
+     "fim": 3.1,
+     "p": 0.76
+    },
+    {
+     "w": "29",
+     "ini": 3.1,
+     "fim": 3.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.62,
+     "fim": 4.14,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 4.14,
+     "fim": 4.7,
+     "p": 0.98
+    },
+    {
+     "w": "coisa",
+     "ini": 5.04,
+     "fim": 5.32,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 5.32,
+     "fim": 5.54,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 5.54,
+     "fim": 5.78,
+     "p": 1.0
+    },
+    {
+     "w": "acontecia",
+     "ini": 5.78,
+     "fim": 6.44,
+     "p": 0.99
+    },
+    {
+     "w": "desde",
+     "ini": 6.44,
+     "fim": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "1876.",
+     "ini": 6.74,
+     "fim": 9.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.68,
+   "fim": 14.38,
+   "texto": "E quem decide isso não é prefeito, nem escola de samba, nem a televisão.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 9.68,
+     "fim": 9.82,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 9.82,
+     "fim": 9.96,
+     "p": 0.98
+    },
+    {
+     "w": "decide",
+     "ini": 9.96,
+     "fim": 10.4,
+     "p": 0.98
+    },
+    {
+     "w": "isso",
+     "ini": 10.4,
+     "fim": 10.84,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 10.84,
+     "fim": 11.1,
+     "p": 0.84
+    },
+    {
+     "w": "é",
+     "ini": 11.1,
+     "fim": 11.26,
+     "p": 1.0
+    },
+    {
+     "w": "prefeito,",
+     "ini": 11.26,
+     "fim": 11.92,
+     "p": 0.97
+    },
+    {
+     "w": "nem",
+     "ini": 12.14,
+     "fim": 12.32,
+     "p": 0.99
+    },
+    {
+     "w": "escola",
+     "ini": 12.32,
+     "fim": 12.64,
+     "p": 0.62
+    },
+    {
+     "w": "de",
+     "ini": 12.64,
+     "fim": 12.84,
+     "p": 0.99
+    },
+    {
+     "w": "samba,",
+     "ini": 12.84,
+     "fim": 13.3,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 13.64,
+     "fim": 13.74,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 13.74,
+     "fim": 13.84,
+     "p": 0.98
+    },
+    {
+     "w": "televisão.",
+     "ini": 13.84,
+     "fim": 14.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.82,
+   "fim": 17.76,
+   "texto": "É a Lua. Pode checar, é tudo verdade.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 14.82,
+     "fim": 15.0,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 15.0,
+     "fim": 15.24,
+     "p": 0.97
+    },
+    {
+     "w": "Lua.",
+     "ini": 15.24,
+     "fim": 15.52,
+     "p": 0.87
+    },
+    {
+     "w": "Pode",
+     "ini": 16.0,
+     "fim": 16.22,
+     "p": 0.99
+    },
+    {
+     "w": "checar,",
+     "ini": 16.22,
+     "fim": 16.58,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 16.96,
+     "fim": 17.04,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 17.04,
+     "fim": 17.38,
+     "p": 1.0
+    },
+    {
+     "w": "verdade.",
+     "ini": 17.38,
+     "fim": 17.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.4,
+   "fim": 24.18,
+   "texto": "Hoje você vai entender a conta que define o Carnaval, o que a Lua e um Papa têm a ver com isso",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 18.4,
+     "fim": 18.66,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 18.66,
+     "fim": 19.06,
+     "p": 0.57
+    },
+    {
+     "w": "vai",
+     "ini": 19.06,
+     "fim": 19.22,
+     "p": 1.0
+    },
+    {
+     "w": "entender",
+     "ini": 19.22,
+     "fim": 19.56,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 19.56,
+     "fim": 19.8,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 19.8,
+     "fim": 20.1,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 20.1,
+     "fim": 20.32,
+     "p": 1.0
+    },
+    {
+     "w": "define",
+     "ini": 20.32,
+     "fim": 20.76,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 20.76,
+     "fim": 20.88,
+     "p": 0.99
+    },
+    {
+     "w": "Carnaval,",
+     "ini": 20.88,
+     "fim": 21.44,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 21.66,
+     "fim": 21.9,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 21.9,
+     "fim": 22.0,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 22.0,
+     "fim": 22.1,
+     "p": 0.98
+    },
+    {
+     "w": "Lua",
+     "ini": 22.1,
+     "fim": 22.44,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 22.44,
+     "fim": 22.64,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 22.64,
+     "fim": 22.74,
+     "p": 0.96
+    },
+    {
+     "w": "Papa",
+     "ini": 22.74,
+     "fim": 23.1,
+     "p": 0.8
+    },
+    {
+     "w": "têm",
+     "ini": 23.1,
+     "fim": 23.44,
+     "p": 0.72
+    },
+    {
+     "w": "a",
+     "ini": 23.44,
+     "fim": 23.54,
+     "p": 0.98
+    },
+    {
+     "w": "ver",
+     "ini": 23.54,
+     "fim": 23.68,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 23.68,
+     "fim": 23.86,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 23.86,
+     "fim": 24.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.18,
+   "fim": 27.24,
+   "texto": "e vai aprender a descobrir a data de qualquer ano.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 24.18,
+     "fim": 24.6,
+     "p": 0.71
+    },
+    {
+     "w": "vai",
+     "ini": 24.6,
+     "fim": 24.74,
+     "p": 0.99
+    },
+    {
+     "w": "aprender",
+     "ini": 24.74,
+     "fim": 25.1,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 25.1,
+     "fim": 25.28,
+     "p": 1.0
+    },
+    {
+     "w": "descobrir",
+     "ini": 25.28,
+     "fim": 25.66,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 25.66,
+     "fim": 25.92,
+     "p": 0.98
+    },
+    {
+     "w": "data",
+     "ini": 25.92,
+     "fim": 26.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 26.16,
+     "fim": 26.36,
+     "p": 1.0
+    },
+    {
+     "w": "qualquer",
+     "ini": 26.36,
+     "fim": 26.76,
+     "p": 1.0
+    },
+    {
+     "w": "ano.",
+     "ini": 26.76,
+     "fim": 27.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.24,
+   "fim": 32.12,
+   "texto": "E no final, o Carnaval mais cedo e o mais tarde que podem existir.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 27.24,
+     "fim": 27.72,
+     "p": 0.78
+    },
+    {
+     "w": "no",
+     "ini": 27.72,
+     "fim": 27.82,
+     "p": 0.74
+    },
+    {
+     "w": "final,",
+     "ini": 27.82,
+     "fim": 28.1,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 28.52,
+     "fim": 28.6,
+     "p": 0.99
+    },
+    {
+     "w": "Carnaval",
+     "ini": 28.6,
+     "fim": 29.08,
+     "p": 0.79
+    },
+    {
+     "w": "mais",
+     "ini": 29.08,
+     "fim": 29.42,
+     "p": 0.97
+    },
+    {
+     "w": "cedo",
+     "ini": 29.42,
+     "fim": 29.84,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 29.84,
+     "fim": 30.12,
+     "p": 0.92
+    },
+    {
+     "w": "o",
+     "ini": 30.12,
+     "fim": 30.2,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 30.2,
+     "fim": 30.52,
+     "p": 1.0
+    },
+    {
+     "w": "tarde",
+     "ini": 30.52,
+     "fim": 30.88,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 30.88,
+     "fim": 31.12,
+     "p": 0.99
+    },
+    {
+     "w": "podem",
+     "ini": 31.12,
+     "fim": 31.48,
+     "p": 0.99
+    },
+    {
+     "w": "existir.",
+     "ini": 31.48,
+     "fim": 32.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.42,
+   "fim": 36.34,
+   "texto": "Um deles só volta daqui a mais de 250 anos.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 32.42,
+     "fim": 32.64,
+     "p": 0.98
+    },
+    {
+     "w": "deles",
+     "ini": 32.64,
+     "fim": 33.0,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 33.0,
+     "fim": 33.4,
+     "p": 0.95
+    },
+    {
+     "w": "volta",
+     "ini": 33.4,
+     "fim": 33.7,
+     "p": 0.99
+    },
+    {
+     "w": "daqui",
+     "ini": 33.7,
+     "fim": 34.04,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 34.04,
+     "fim": 34.12,
+     "p": 0.97
+    },
+    {
+     "w": "mais",
+     "ini": 34.12,
+     "fim": 34.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 34.42,
+     "fim": 34.64,
+     "p": 1.0
+    },
+    {
+     "w": "250",
+     "ini": 34.64,
+     "fim": 35.4,
+     "p": 0.88
+    },
+    {
+     "w": "anos.",
+     "ini": 35.4,
+     "fim": 36.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 37.08,
+   "fim": 38.24,
+   "texto": "Primeiro, o nome.",
+   "palavras": [
+    {
+     "w": "Primeiro,",
+     "ini": 37.08,
+     "fim": 37.6,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 37.9,
+     "fim": 37.94,
+     "p": 1.0
+    },
+    {
+     "w": "nome.",
+     "ini": 37.94,
+     "fim": 38.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.76,
+   "fim": 44.68,
+   "texto": "Carnaval vem, muito provavelmente, de uma expressão em latim que quer dizer tirar a carne.",
+   "palavras": [
+    {
+     "w": "Carnaval",
+     "ini": 38.76,
+     "fim": 39.44,
+     "p": 0.98
+    },
+    {
+     "w": "vem,",
+     "ini": 39.44,
+     "fim": 39.8,
+     "p": 0.98
+    },
+    {
+     "w": "muito",
+     "ini": 40.16,
+     "fim": 40.4,
+     "p": 1.0
+    },
+    {
+     "w": "provavelmente,",
+     "ini": 40.4,
+     "fim": 41.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 41.38,
+     "fim": 41.52,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 41.52,
+     "fim": 41.64,
+     "p": 1.0
+    },
+    {
+     "w": "expressão",
+     "ini": 41.64,
+     "fim": 42.16,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 42.16,
+     "fim": 42.3,
+     "p": 0.97
+    },
+    {
+     "w": "latim",
+     "ini": 42.3,
+     "fim": 42.76,
+     "p": 0.95
+    },
+    {
+     "w": "que",
+     "ini": 42.76,
+     "fim": 42.98,
+     "p": 0.72
+    },
+    {
+     "w": "quer",
+     "ini": 42.98,
+     "fim": 43.16,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 43.16,
+     "fim": 43.56,
+     "p": 1.0
+    },
+    {
+     "w": "tirar",
+     "ini": 43.56,
+     "fim": 44.08,
+     "p": 0.16
+    },
+    {
+     "w": "a",
+     "ini": 44.08,
+     "fim": 44.34,
+     "p": 0.99
+    },
+    {
+     "w": "carne.",
+     "ini": 44.34,
+     "fim": 44.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.1,
+   "fim": 46.14,
+   "texto": "Carnen levare.",
+   "palavras": [
+    {
+     "w": "Carnen",
+     "ini": 45.1,
+     "fim": 45.56,
+     "p": 0.37
+    },
+    {
+     "w": "levare.",
+     "ini": 45.56,
+     "fim": 46.14,
+     "p": 0.57
+    }
+   ]
+  },
+  {
+   "ini": 46.52,
+   "fim": 50.16,
+   "texto": "Porque, para a igreja, depois do Carnaval vem a quaresma,",
+   "palavras": [
+    {
+     "w": "Porque,",
+     "ini": 46.52,
+     "fim": 46.9,
+     "p": 0.91
+    },
+    {
+     "w": "para",
+     "ini": 47.18,
+     "fim": 47.22,
+     "p": 0.69
+    },
+    {
+     "w": "a",
+     "ini": 47.22,
+     "fim": 47.34,
+     "p": 0.99
+    },
+    {
+     "w": "igreja,",
+     "ini": 47.34,
+     "fim": 47.8,
+     "p": 0.91
+    },
+    {
+     "w": "depois",
+     "ini": 48.06,
+     "fim": 48.38,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 48.38,
+     "fim": 48.56,
+     "p": 1.0
+    },
+    {
+     "w": "Carnaval",
+     "ini": 48.56,
+     "fim": 49.16,
+     "p": 0.93
+    },
+    {
+     "w": "vem",
+     "ini": 49.16,
+     "fim": 49.42,
+     "p": 0.85
+    },
+    {
+     "w": "a",
+     "ini": 49.42,
+     "fim": 49.54,
+     "p": 0.98
+    },
+    {
+     "w": "quaresma,",
+     "ini": 49.54,
+     "fim": 50.16,
+     "p": 0.63
+    }
+   ]
+  },
+  {
+   "ini": 50.48,
+   "fim": 56.38,
+   "texto": "40 dias de penitência e jejum, que antigamente eram sem carne nenhuma, até a páscoa.",
+   "palavras": [
+    {
+     "w": "40",
+     "ini": 50.48,
+     "fim": 50.86,
+     "p": 0.8
+    },
+    {
+     "w": "dias",
+     "ini": 50.86,
+     "fim": 51.36,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 51.36,
+     "fim": 51.56,
+     "p": 1.0
+    },
+    {
+     "w": "penitência",
+     "ini": 51.56,
+     "fim": 52.26,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 52.26,
+     "fim": 52.46,
+     "p": 0.98
+    },
+    {
+     "w": "jejum,",
+     "ini": 52.46,
+     "fim": 52.84,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 53.06,
+     "fim": 53.22,
+     "p": 1.0
+    },
+    {
+     "w": "antigamente",
+     "ini": 53.22,
+     "fim": 53.74,
+     "p": 0.99
+    },
+    {
+     "w": "eram",
+     "ini": 53.74,
+     "fim": 54.06,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 54.06,
+     "fim": 54.3,
+     "p": 0.99
+    },
+    {
+     "w": "carne",
+     "ini": 54.3,
+     "fim": 54.68,
+     "p": 1.0
+    },
+    {
+     "w": "nenhuma,",
+     "ini": 54.68,
+     "fim": 55.2,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 55.46,
+     "fim": 55.8,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 55.8,
+     "fim": 55.98,
+     "p": 0.95
+    },
+    {
+     "w": "páscoa.",
+     "ini": 55.98,
+     "fim": 56.38,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 56.38,
+   "fim": 62.9,
+   "texto": "O Carnaval era a última festa antes do regime, a despedida da carne, literalmente.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 56.38,
+     "fim": 56.8,
+     "p": 0.73
+    },
+    {
+     "w": "Carnaval",
+     "ini": 56.8,
+     "fim": 57.42,
+     "p": 0.82
+    },
+    {
+     "w": "era",
+     "ini": 57.42,
+     "fim": 57.72,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 57.72,
+     "fim": 57.9,
+     "p": 0.99
+    },
+    {
+     "w": "última",
+     "ini": 57.9,
+     "fim": 58.22,
+     "p": 1.0
+    },
+    {
+     "w": "festa",
+     "ini": 58.22,
+     "fim": 58.78,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 58.78,
+     "fim": 59.28,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 59.28,
+     "fim": 59.52,
+     "p": 1.0
+    },
+    {
+     "w": "regime,",
+     "ini": 59.52,
+     "fim": 59.92,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 60.36,
+     "fim": 60.46,
+     "p": 0.96
+    },
+    {
+     "w": "despedida",
+     "ini": 60.46,
+     "fim": 61.24,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 61.24,
+     "fim": 61.36,
+     "p": 1.0
+    },
+    {
+     "w": "carne,",
+     "ini": 61.36,
+     "fim": 61.8,
+     "p": 0.99
+    },
+    {
+     "w": "literalmente.",
+     "ini": 61.98,
+     "fim": 62.9,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

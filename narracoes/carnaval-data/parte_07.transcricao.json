@@ -1,0 +1,150 @@
+{
+ "texto": "A regra que ficou é esta. A Páscoa é o primeiro domingo depois da primeira lua cheia a partir de 21 de março.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.58,
+   "texto": "A regra que ficou é esta. A Páscoa é o primeiro domingo depois da primeira lua cheia a partir de 21 de março.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.96
+    },
+    {
+     "w": "regra",
+     "ini": 0.18,
+     "fim": 0.5,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 0.5,
+     "fim": 0.62,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 0.62,
+     "fim": 0.98,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 0.98,
+     "fim": 1.34,
+     "p": 0.99
+    },
+    {
+     "w": "esta.",
+     "ini": 1.34,
+     "fim": 1.7,
+     "p": 0.98
+    },
+    {
+     "w": "A",
+     "ini": 2.16,
+     "fim": 2.28,
+     "p": 0.89
+    },
+    {
+     "w": "Páscoa",
+     "ini": 2.28,
+     "fim": 2.9,
+     "p": 0.86
+    },
+    {
+     "w": "é",
+     "ini": 2.9,
+     "fim": 3.1,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 3.1,
+     "fim": 3.18,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 3.18,
+     "fim": 3.66,
+     "p": 0.94
+    },
+    {
+     "w": "domingo",
+     "ini": 3.66,
+     "fim": 4.26,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 4.26,
+     "fim": 4.72,
+     "p": 0.68
+    },
+    {
+     "w": "da",
+     "ini": 4.72,
+     "fim": 5.02,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 5.02,
+     "fim": 5.58,
+     "p": 0.96
+    },
+    {
+     "w": "lua",
+     "ini": 5.58,
+     "fim": 6.02,
+     "p": 0.77
+    },
+    {
+     "w": "cheia",
+     "ini": 6.02,
+     "fim": 6.54,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 6.54,
+     "fim": 6.76,
+     "p": 0.52
+    },
+    {
+     "w": "partir",
+     "ini": 6.76,
+     "fim": 7.06,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.06,
+     "fim": 7.34,
+     "p": 1.0
+    },
+    {
+     "w": "21",
+     "ini": 7.34,
+     "fim": 7.78,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 7.78,
+     "fim": 8.14,
+     "p": 0.99
+    },
+    {
+     "w": "março.",
+     "ini": 8.14,
+     "fim": 8.58,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

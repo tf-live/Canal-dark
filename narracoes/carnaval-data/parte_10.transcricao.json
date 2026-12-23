@@ -1,0 +1,60 @@
+{
+ "texto": "Eu estava lá, cheia e ninguém me consultou.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.14,
+   "texto": "Eu estava lá, cheia e ninguém me consultou.",
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.82
+    },
+    {
+     "w": "estava",
+     "ini": 0.16,
+     "fim": 0.44,
+     "p": 0.98
+    },
+    {
+     "w": "lá,",
+     "ini": 0.44,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "cheia",
+     "ini": 1.1,
+     "fim": 1.64,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 1.64,
+     "fim": 1.9,
+     "p": 0.75
+    },
+    {
+     "w": "ninguém",
+     "ini": 1.9,
+     "fim": 2.32,
+     "p": 0.99
+    },
+    {
+     "w": "me",
+     "ini": 2.32,
+     "fim": 2.52,
+     "p": 0.98
+    },
+    {
+     "w": "consultou.",
+     "ini": 2.52,
+     "fim": 3.14,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

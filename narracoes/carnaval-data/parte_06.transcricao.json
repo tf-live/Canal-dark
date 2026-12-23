@@ -1,0 +1,66 @@
+{
+ "texto": "Está decidido. Páscoa no domingo. E todo mundo junto!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.58,
+   "texto": "Está decidido. Páscoa no domingo. E todo mundo junto!",
+   "palavras": [
+    {
+     "w": "Está",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.91
+    },
+    {
+     "w": "decidido.",
+     "ini": 0.4,
+     "fim": 1.2,
+     "p": 0.99
+    },
+    {
+     "w": "Páscoa",
+     "ini": 1.56,
+     "fim": 2.28,
+     "p": 0.9
+    },
+    {
+     "w": "no",
+     "ini": 2.28,
+     "fim": 2.38,
+     "p": 0.99
+    },
+    {
+     "w": "domingo.",
+     "ini": 2.38,
+     "fim": 2.92,
+     "p": 0.98
+    },
+    {
+     "w": "E",
+     "ini": 3.26,
+     "fim": 3.46,
+     "p": 0.97
+    },
+    {
+     "w": "todo",
+     "ini": 3.46,
+     "fim": 3.84,
+     "p": 0.95
+    },
+    {
+     "w": "mundo",
+     "ini": 3.84,
+     "fim": 4.24,
+     "p": 0.99
+    },
+    {
+     "w": "junto!",
+     "ini": 4.24,
+     "fim": 4.58,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}
