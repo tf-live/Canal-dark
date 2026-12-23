@@ -1,0 +1,405 @@
+{
+ "texto": "Nacia o ano bissexto. E sabe por que esse nome? Os romanos não criavam um dia 29. Eles repetiam um dia, o sexto antes do começo de março. Bissexto. O sexto duas vezes. Nem todo mundo gostou. Quando alguém comentou que uma constelação ia aparecer no céu no dia seguinte, o orador Cícero soltou essa.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.86,
+   "texto": "Nacia o ano bissexto.",
+   "palavras": [
+    {
+     "w": "Nacia",
+     "ini": 0.0,
+     "fim": 0.58,
+     "p": 0.7
+    },
+    {
+     "w": "o",
+     "ini": 0.58,
+     "fim": 0.78,
+     "p": 0.95
+    },
+    {
+     "w": "ano",
+     "ini": 0.78,
+     "fim": 0.98,
+     "p": 0.97
+    },
+    {
+     "w": "bissexto.",
+     "ini": 0.98,
+     "fim": 1.86,
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 2.36,
+   "fim": 3.6,
+   "texto": "E sabe por que esse nome?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 2.36,
+     "fim": 2.42,
+     "p": 0.93
+    },
+    {
+     "w": "sabe",
+     "ini": 2.42,
+     "fim": 2.76,
+     "p": 0.94
+    },
+    {
+     "w": "por",
+     "ini": 2.76,
+     "fim": 3.0,
+     "p": 0.9
+    },
+    {
+     "w": "que",
+     "ini": 3.0,
+     "fim": 3.2,
+     "p": 0.48
+    },
+    {
+     "w": "esse",
+     "ini": 3.2,
+     "fim": 3.38,
+     "p": 0.96
+    },
+    {
+     "w": "nome?",
+     "ini": 3.38,
+     "fim": 3.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.14,
+   "fim": 6.32,
+   "texto": "Os romanos não criavam um dia 29.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 4.14,
+     "fim": 4.28,
+     "p": 0.99
+    },
+    {
+     "w": "romanos",
+     "ini": 4.28,
+     "fim": 4.8,
+     "p": 0.92
+    },
+    {
+     "w": "não",
+     "ini": 4.8,
+     "fim": 4.96,
+     "p": 0.99
+    },
+    {
+     "w": "criavam",
+     "ini": 4.96,
+     "fim": 5.52,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 5.52,
+     "fim": 5.72,
+     "p": 0.69
+    },
+    {
+     "w": "dia",
+     "ini": 5.72,
+     "fim": 5.86,
+     "p": 0.99
+    },
+    {
+     "w": "29.",
+     "ini": 5.86,
+     "fim": 6.32,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 6.9,
+   "fim": 8.3,
+   "texto": "Eles repetiam um dia,",
+   "palavras": [
+    {
+     "w": "Eles",
+     "ini": 6.9,
+     "fim": 7.06,
+     "p": 0.99
+    },
+    {
+     "w": "repetiam",
+     "ini": 7.06,
+     "fim": 7.66,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 7.66,
+     "fim": 8.0,
+     "p": 0.75
+    },
+    {
+     "w": "dia,",
+     "ini": 8.0,
+     "fim": 8.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.76,
+   "fim": 10.98,
+   "texto": "o sexto antes do começo de março.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 8.76,
+     "fim": 8.88,
+     "p": 0.94
+    },
+    {
+     "w": "sexto",
+     "ini": 8.88,
+     "fim": 9.46,
+     "p": 0.97
+    },
+    {
+     "w": "antes",
+     "ini": 9.46,
+     "fim": 9.84,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 9.84,
+     "fim": 10.08,
+     "p": 1.0
+    },
+    {
+     "w": "começo",
+     "ini": 10.08,
+     "fim": 10.36,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 10.36,
+     "fim": 10.56,
+     "p": 0.99
+    },
+    {
+     "w": "março.",
+     "ini": 10.56,
+     "fim": 10.98,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 11.92,
+   "fim": 12.52,
+   "texto": "Bissexto.",
+   "palavras": [
+    {
+     "w": "Bissexto.",
+     "ini": 11.92,
+     "fim": 12.52,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 12.82,
+   "fim": 14.18,
+   "texto": "O sexto duas vezes.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 12.82,
+     "fim": 12.96,
+     "p": 0.95
+    },
+    {
+     "w": "sexto",
+     "ini": 12.96,
+     "fim": 13.52,
+     "p": 0.99
+    },
+    {
+     "w": "duas",
+     "ini": 13.52,
+     "fim": 13.78,
+     "p": 0.87
+    },
+    {
+     "w": "vezes.",
+     "ini": 13.78,
+     "fim": 14.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.72,
+   "fim": 16.06,
+   "texto": "Nem todo mundo gostou.",
+   "palavras": [
+    {
+     "w": "Nem",
+     "ini": 14.72,
+     "fim": 15.02,
+     "p": 0.99
+    },
+    {
+     "w": "todo",
+     "ini": 15.02,
+     "fim": 15.24,
+     "p": 1.0
+    },
+    {
+     "w": "mundo",
+     "ini": 15.24,
+     "fim": 15.56,
+     "p": 0.98
+    },
+    {
+     "w": "gostou.",
+     "ini": 15.56,
+     "fim": 16.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.46,
+   "fim": 20.48,
+   "texto": "Quando alguém comentou que uma constelação ia aparecer no céu no dia seguinte,",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 16.46,
+     "fim": 16.64,
+     "p": 1.0
+    },
+    {
+     "w": "alguém",
+     "ini": 16.64,
+     "fim": 16.9,
+     "p": 1.0
+    },
+    {
+     "w": "comentou",
+     "ini": 16.9,
+     "fim": 17.46,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 17.46,
+     "fim": 17.6,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 17.6,
+     "fim": 17.76,
+     "p": 0.99
+    },
+    {
+     "w": "constelação",
+     "ini": 17.76,
+     "fim": 18.62,
+     "p": 0.96
+    },
+    {
+     "w": "ia",
+     "ini": 18.62,
+     "fim": 18.78,
+     "p": 0.98
+    },
+    {
+     "w": "aparecer",
+     "ini": 18.78,
+     "fim": 19.14,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 19.14,
+     "fim": 19.44,
+     "p": 0.99
+    },
+    {
+     "w": "céu",
+     "ini": 19.44,
+     "fim": 19.74,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 19.74,
+     "fim": 19.92,
+     "p": 0.77
+    },
+    {
+     "w": "dia",
+     "ini": 19.92,
+     "fim": 20.1,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 20.1,
+     "fim": 20.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.02,
+   "fim": 22.82,
+   "texto": "o orador Cícero soltou essa.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 21.02,
+     "fim": 21.12,
+     "p": 0.97
+    },
+    {
+     "w": "orador",
+     "ini": 21.12,
+     "fim": 21.36,
+     "p": 0.98
+    },
+    {
+     "w": "Cícero",
+     "ini": 21.36,
+     "fim": 22.02,
+     "p": 0.86
+    },
+    {
+     "w": "soltou",
+     "ini": 22.02,
+     "fim": 22.52,
+     "p": 0.99
+    },
+    {
+     "w": "essa.",
+     "ini": 22.52,
+     "fim": 22.82,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

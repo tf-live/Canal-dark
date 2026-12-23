@@ -1,0 +1,66 @@
+{
+ "texto": "Ao dia 4 de outubro, seguirá ao dia 15.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.04,
+   "texto": "Ao dia 4 de outubro, seguirá ao dia 15.",
+   "palavras": [
+    {
+     "w": "Ao",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.97
+    },
+    {
+     "w": "dia",
+     "ini": 0.16,
+     "fim": 0.38,
+     "p": 0.99
+    },
+    {
+     "w": "4",
+     "ini": 0.38,
+     "fim": 0.78,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 0.78,
+     "fim": 1.04,
+     "p": 1.0
+    },
+    {
+     "w": "outubro,",
+     "ini": 1.04,
+     "fim": 1.64,
+     "p": 0.99
+    },
+    {
+     "w": "seguirá",
+     "ini": 1.78,
+     "fim": 2.4,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 2.4,
+     "fim": 2.52,
+     "p": 0.62
+    },
+    {
+     "w": "dia",
+     "ini": 2.52,
+     "fim": 2.7,
+     "p": 1.0
+    },
+    {
+     "w": "15.",
+     "ini": 2.7,
+     "fim": 3.04,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

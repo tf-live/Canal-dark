@@ -1,0 +1,30 @@
+{
+ "texto": "Último mesmo? Promete?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.1,
+   "texto": "Último mesmo? Promete?",
+   "palavras": [
+    {
+     "w": "Último",
+     "ini": 0.0,
+     "fim": 0.56,
+     "p": 0.93
+    },
+    {
+     "w": "mesmo?",
+     "ini": 0.56,
+     "fim": 0.88,
+     "p": 0.99
+    },
+    {
+     "w": "Promete?",
+     "ini": 1.42,
+     "fim": 2.1,
+     "p": 0.89
+    }
+   ]
+  }
+ ]
+}

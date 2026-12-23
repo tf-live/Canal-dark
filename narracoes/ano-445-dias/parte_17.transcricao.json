@@ -1,0 +1,36 @@
+{
+ "texto": "Devolvam nossos 11 dias!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.64,
+   "texto": "Devolvam nossos 11 dias!",
+   "palavras": [
+    {
+     "w": "Devolvam",
+     "ini": 0.0,
+     "fim": 0.68,
+     "p": 0.91
+    },
+    {
+     "w": "nossos",
+     "ini": 0.68,
+     "fim": 0.9,
+     "p": 0.91
+    },
+    {
+     "w": "11",
+     "ini": 0.9,
+     "fim": 1.22,
+     "p": 0.59
+    },
+    {
+     "w": "dias!",
+     "ini": 1.22,
+     "fim": 1.64,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

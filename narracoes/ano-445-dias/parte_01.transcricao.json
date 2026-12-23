@@ -1,0 +1,170 @@
+{
+ "texto": "Imagina acordar e ouvir do governo. Este ano vai ter 445 dias, 15 meses. E não, ninguém vai ganhar salário a mais por isso.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.08,
+   "texto": "Imagina acordar e ouvir do governo.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 0.0,
+     "fim": 0.48,
+     "p": 0.84
+    },
+    {
+     "w": "acordar",
+     "ini": 0.48,
+     "fim": 1.16,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 1.16,
+     "fim": 1.28,
+     "p": 0.99
+    },
+    {
+     "w": "ouvir",
+     "ini": 1.28,
+     "fim": 1.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 1.58,
+     "fim": 1.66,
+     "p": 0.95
+    },
+    {
+     "w": "governo.",
+     "ini": 1.66,
+     "fim": 2.08,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 2.56,
+   "fim": 7.16,
+   "texto": "Este ano vai ter 445 dias, 15 meses.",
+   "palavras": [
+    {
+     "w": "Este",
+     "ini": 2.56,
+     "fim": 2.86,
+     "p": 0.96
+    },
+    {
+     "w": "ano",
+     "ini": 2.86,
+     "fim": 3.16,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 3.16,
+     "fim": 3.36,
+     "p": 0.94
+    },
+    {
+     "w": "ter",
+     "ini": 3.36,
+     "fim": 3.62,
+     "p": 1.0
+    },
+    {
+     "w": "445",
+     "ini": 3.62,
+     "fim": 4.94,
+     "p": 0.98
+    },
+    {
+     "w": "dias,",
+     "ini": 4.94,
+     "fim": 5.76,
+     "p": 0.99
+    },
+    {
+     "w": "15",
+     "ini": 6.28,
+     "fim": 6.62,
+     "p": 0.97
+    },
+    {
+     "w": "meses.",
+     "ini": 6.62,
+     "fim": 7.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.8,
+   "fim": 10.64,
+   "texto": "E não, ninguém vai ganhar salário a mais por isso.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 7.8,
+     "fim": 7.9,
+     "p": 0.98
+    },
+    {
+     "w": "não,",
+     "ini": 7.9,
+     "fim": 8.04,
+     "p": 0.98
+    },
+    {
+     "w": "ninguém",
+     "ini": 8.32,
+     "fim": 8.82,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 8.82,
+     "fim": 9.12,
+     "p": 1.0
+    },
+    {
+     "w": "ganhar",
+     "ini": 9.12,
+     "fim": 9.36,
+     "p": 1.0
+    },
+    {
+     "w": "salário",
+     "ini": 9.36,
+     "fim": 9.88,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 9.88,
+     "fim": 9.94,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 9.94,
+     "fim": 10.18,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 10.18,
+     "fim": 10.36,
+     "p": 0.98
+    },
+    {
+     "w": "isso.",
+     "ini": 10.36,
+     "fim": 10.64,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

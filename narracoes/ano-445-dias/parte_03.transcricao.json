@@ -1,0 +1,1055 @@
+{
+ "texto": "Isso aconteceu de verdade em Roma, e não foi a única bagunça. Já sumiram dez dias do calendário de uma vez, já existiu 30 de fevereiro, e o seu ano novo só cai em 1º de janeiro por causa de uma guerra na Espanha. Hoje você vai descobrir a história maluca do calendário que você usa todo o santo dia. Bora? Volta comigo uns dois mil anos. Romainos, Roma, o centro do mundo. E o calendário deles era, digamos, criativo. O ano romano tinha 355 dias, uns 10 a menos que o ano do sol. Para compensar, de vez em quando eles enfiavam um mês extra depois de fevereiro, o mercedônio. E quem decidia quando ia ter esse mês extra? Um sacerdote, o pontífice máximo, que, por acaso, também era político. Aí você já imagina, né? Seu aliado está no cargo, bota um mês a mais. Seu inimigo está no cargo, corta um mês extra e mande-lhe embora mais cedo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.44,
+   "texto": "Isso aconteceu de verdade em Roma, e não foi a única bagunça.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.74
+    },
+    {
+     "w": "aconteceu",
+     "ini": 0.24,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 0.82,
+     "fim": 1.06,
+     "p": 0.96
+    },
+    {
+     "w": "verdade",
+     "ini": 1.06,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 1.6,
+     "fim": 2.16,
+     "p": 0.74
+    },
+    {
+     "w": "Roma,",
+     "ini": 2.16,
+     "fim": 2.5,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.84,
+     "fim": 3.12,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 3.12,
+     "fim": 3.22,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 3.22,
+     "fim": 3.5,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 3.5,
+     "fim": 3.66,
+     "p": 1.0
+    },
+    {
+     "w": "única",
+     "ini": 3.66,
+     "fim": 3.88,
+     "p": 1.0
+    },
+    {
+     "w": "bagunça.",
+     "ini": 3.88,
+     "fim": 4.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.8,
+   "fim": 10.1,
+   "texto": "Já sumiram dez dias do calendário de uma vez, já existiu 30 de fevereiro,",
+   "palavras": [
+    {
+     "w": "Já",
+     "ini": 4.8,
+     "fim": 5.02,
+     "p": 0.99
+    },
+    {
+     "w": "sumiram",
+     "ini": 5.02,
+     "fim": 5.4,
+     "p": 0.82
+    },
+    {
+     "w": "dez",
+     "ini": 5.4,
+     "fim": 5.82,
+     "p": 0.46
+    },
+    {
+     "w": "dias",
+     "ini": 5.82,
+     "fim": 6.26,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 6.26,
+     "fim": 6.44,
+     "p": 0.98
+    },
+    {
+     "w": "calendário",
+     "ini": 6.44,
+     "fim": 6.98,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 6.98,
+     "fim": 7.18,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 7.18,
+     "fim": 7.34,
+     "p": 1.0
+    },
+    {
+     "w": "vez,",
+     "ini": 7.34,
+     "fim": 7.8,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 8.08,
+     "fim": 8.3,
+     "p": 0.99
+    },
+    {
+     "w": "existiu",
+     "ini": 8.3,
+     "fim": 8.74,
+     "p": 0.95
+    },
+    {
+     "w": "30",
+     "ini": 8.74,
+     "fim": 9.22,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 9.22,
+     "fim": 9.52,
+     "p": 0.99
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 9.52,
+     "fim": 10.1,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 10.46,
+   "fim": 15.08,
+   "texto": "e o seu ano novo só cai em 1º de janeiro por causa de uma guerra na Espanha.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 10.46,
+     "fim": 10.6,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 10.6,
+     "fim": 10.7,
+     "p": 0.93
+    },
+    {
+     "w": "seu",
+     "ini": 10.7,
+     "fim": 10.82,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 10.82,
+     "fim": 11.02,
+     "p": 0.95
+    },
+    {
+     "w": "novo",
+     "ini": 11.02,
+     "fim": 11.36,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 11.36,
+     "fim": 11.64,
+     "p": 1.0
+    },
+    {
+     "w": "cai",
+     "ini": 11.64,
+     "fim": 11.92,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 11.92,
+     "fim": 12.06,
+     "p": 0.99
+    },
+    {
+     "w": "1º",
+     "ini": 12.06,
+     "fim": 12.62,
+     "p": 0.59
+    },
+    {
+     "w": "de",
+     "ini": 12.62,
+     "fim": 12.74,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 12.74,
+     "fim": 13.2,
+     "p": 0.95
+    },
+    {
+     "w": "por",
+     "ini": 13.2,
+     "fim": 13.48,
+     "p": 0.84
+    },
+    {
+     "w": "causa",
+     "ini": 13.48,
+     "fim": 13.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.66,
+     "fim": 13.88,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 13.88,
+     "fim": 14.02,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 14.02,
+     "fim": 14.38,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 14.38,
+     "fim": 14.54,
+     "p": 0.99
+    },
+    {
+     "w": "Espanha.",
+     "ini": 14.54,
+     "fim": 15.08,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 15.5,
+   "fim": 20.96,
+   "texto": "Hoje você vai descobrir a história maluca do calendário que você usa todo o santo dia.",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 15.5,
+     "fim": 15.8,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 15.8,
+     "fim": 16.22,
+     "p": 0.65
+    },
+    {
+     "w": "vai",
+     "ini": 16.22,
+     "fim": 16.4,
+     "p": 1.0
+    },
+    {
+     "w": "descobrir",
+     "ini": 16.4,
+     "fim": 16.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 16.82,
+     "fim": 17.04,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 17.04,
+     "fim": 17.34,
+     "p": 1.0
+    },
+    {
+     "w": "maluca",
+     "ini": 17.34,
+     "fim": 18.16,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 18.16,
+     "fim": 18.32,
+     "p": 0.99
+    },
+    {
+     "w": "calendário",
+     "ini": 18.32,
+     "fim": 18.88,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.88,
+     "fim": 19.04,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 19.04,
+     "fim": 19.3,
+     "p": 1.0
+    },
+    {
+     "w": "usa",
+     "ini": 19.3,
+     "fim": 19.6,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 19.6,
+     "fim": 20.02,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 20.02,
+     "fim": 20.32,
+     "p": 0.53
+    },
+    {
+     "w": "santo",
+     "ini": 20.32,
+     "fim": 20.58,
+     "p": 0.81
+    },
+    {
+     "w": "dia.",
+     "ini": 20.58,
+     "fim": 20.96,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.34,
+   "fim": 23.94,
+   "texto": "Bora? Volta comigo uns dois mil anos.",
+   "palavras": [
+    {
+     "w": "Bora?",
+     "ini": 21.34,
+     "fim": 21.64,
+     "p": 0.86
+    },
+    {
+     "w": "Volta",
+     "ini": 22.24,
+     "fim": 22.54,
+     "p": 0.97
+    },
+    {
+     "w": "comigo",
+     "ini": 22.54,
+     "fim": 22.8,
+     "p": 1.0
+    },
+    {
+     "w": "uns",
+     "ini": 22.8,
+     "fim": 23.2,
+     "p": 0.88
+    },
+    {
+     "w": "dois",
+     "ini": 23.2,
+     "fim": 23.4,
+     "p": 0.58
+    },
+    {
+     "w": "mil",
+     "ini": 23.4,
+     "fim": 23.64,
+     "p": 1.0
+    },
+    {
+     "w": "anos.",
+     "ini": 23.64,
+     "fim": 23.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.94,
+   "fim": 30.34,
+   "texto": "Romainos, Roma, o centro do mundo. E o calendário deles era, digamos, criativo.",
+   "palavras": [
+    {
+     "w": "Romainos,",
+     "ini": 23.94,
+     "fim": 24.08,
+     "p": 0.1
+    },
+    {
+     "w": "Roma,",
+     "ini": 24.44,
+     "fim": 24.84,
+     "p": 0.71
+    },
+    {
+     "w": "o",
+     "ini": 25.24,
+     "fim": 25.34,
+     "p": 0.82
+    },
+    {
+     "w": "centro",
+     "ini": 25.34,
+     "fim": 25.76,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 25.76,
+     "fim": 26.02,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 26.02,
+     "fim": 26.32,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 26.72,
+     "fim": 26.84,
+     "p": 0.9
+    },
+    {
+     "w": "o",
+     "ini": 26.84,
+     "fim": 26.9,
+     "p": 0.99
+    },
+    {
+     "w": "calendário",
+     "ini": 26.9,
+     "fim": 27.36,
+     "p": 0.99
+    },
+    {
+     "w": "deles",
+     "ini": 27.36,
+     "fim": 27.66,
+     "p": 0.97
+    },
+    {
+     "w": "era,",
+     "ini": 27.66,
+     "fim": 28.08,
+     "p": 0.99
+    },
+    {
+     "w": "digamos,",
+     "ini": 28.46,
+     "fim": 28.92,
+     "p": 1.0
+    },
+    {
+     "w": "criativo.",
+     "ini": 29.7,
+     "fim": 30.34,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 30.84,
+   "fim": 36.34,
+   "texto": "O ano romano tinha 355 dias, uns 10 a menos que o ano do sol.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 30.84,
+     "fim": 31.02,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 31.02,
+     "fim": 31.16,
+     "p": 0.83
+    },
+    {
+     "w": "romano",
+     "ini": 31.16,
+     "fim": 31.64,
+     "p": 0.97
+    },
+    {
+     "w": "tinha",
+     "ini": 31.64,
+     "fim": 31.94,
+     "p": 0.99
+    },
+    {
+     "w": "355",
+     "ini": 31.94,
+     "fim": 33.6,
+     "p": 0.95
+    },
+    {
+     "w": "dias,",
+     "ini": 33.6,
+     "fim": 34.0,
+     "p": 1.0
+    },
+    {
+     "w": "uns",
+     "ini": 34.4,
+     "fim": 34.66,
+     "p": 0.99
+    },
+    {
+     "w": "10",
+     "ini": 34.66,
+     "fim": 34.98,
+     "p": 0.77
+    },
+    {
+     "w": "a",
+     "ini": 34.98,
+     "fim": 35.2,
+     "p": 0.97
+    },
+    {
+     "w": "menos",
+     "ini": 35.2,
+     "fim": 35.42,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 35.42,
+     "fim": 35.68,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 35.68,
+     "fim": 35.8,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 35.8,
+     "fim": 35.92,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 35.92,
+     "fim": 36.06,
+     "p": 0.99
+    },
+    {
+     "w": "sol.",
+     "ini": 36.06,
+     "fim": 36.34,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 36.7,
+   "fim": 42.76,
+   "texto": "Para compensar, de vez em quando eles enfiavam um mês extra depois de fevereiro, o mercedônio.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 36.7,
+     "fim": 36.86,
+     "p": 0.58
+    },
+    {
+     "w": "compensar,",
+     "ini": 36.86,
+     "fim": 37.5,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 37.8,
+     "fim": 37.92,
+     "p": 0.98
+    },
+    {
+     "w": "vez",
+     "ini": 37.92,
+     "fim": 38.06,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 38.06,
+     "fim": 38.2,
+     "p": 1.0
+    },
+    {
+     "w": "quando",
+     "ini": 38.2,
+     "fim": 38.42,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 38.42,
+     "fim": 38.72,
+     "p": 0.92
+    },
+    {
+     "w": "enfiavam",
+     "ini": 38.72,
+     "fim": 39.32,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 39.32,
+     "fim": 39.52,
+     "p": 0.97
+    },
+    {
+     "w": "mês",
+     "ini": 39.52,
+     "fim": 39.84,
+     "p": 0.99
+    },
+    {
+     "w": "extra",
+     "ini": 39.84,
+     "fim": 40.24,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 40.24,
+     "fim": 40.66,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 40.66,
+     "fim": 40.86,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 40.86,
+     "fim": 41.44,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 41.8,
+     "fim": 41.92,
+     "p": 0.97
+    },
+    {
+     "w": "mercedônio.",
+     "ini": 41.92,
+     "fim": 42.76,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 43.18,
+   "fim": 48.72,
+   "texto": "E quem decidia quando ia ter esse mês extra? Um sacerdote, o pontífice máximo,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 43.18,
+     "fim": 43.32,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 43.32,
+     "fim": 43.6,
+     "p": 0.98
+    },
+    {
+     "w": "decidia",
+     "ini": 43.6,
+     "fim": 44.22,
+     "p": 0.98
+    },
+    {
+     "w": "quando",
+     "ini": 44.22,
+     "fim": 44.62,
+     "p": 0.98
+    },
+    {
+     "w": "ia",
+     "ini": 44.62,
+     "fim": 44.88,
+     "p": 0.81
+    },
+    {
+     "w": "ter",
+     "ini": 44.88,
+     "fim": 45.08,
+     "p": 0.99
+    },
+    {
+     "w": "esse",
+     "ini": 45.08,
+     "fim": 45.28,
+     "p": 0.97
+    },
+    {
+     "w": "mês",
+     "ini": 45.28,
+     "fim": 45.48,
+     "p": 1.0
+    },
+    {
+     "w": "extra?",
+     "ini": 45.48,
+     "fim": 45.86,
+     "p": 0.99
+    },
+    {
+     "w": "Um",
+     "ini": 46.2,
+     "fim": 46.42,
+     "p": 0.96
+    },
+    {
+     "w": "sacerdote,",
+     "ini": 46.42,
+     "fim": 47.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 47.48,
+     "fim": 47.56,
+     "p": 0.97
+    },
+    {
+     "w": "pontífice",
+     "ini": 47.56,
+     "fim": 48.26,
+     "p": 0.93
+    },
+    {
+     "w": "máximo,",
+     "ini": 48.26,
+     "fim": 48.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 49.1,
+   "fim": 53.3,
+   "texto": "que, por acaso, também era político. Aí você já imagina, né?",
+   "palavras": [
+    {
+     "w": "que,",
+     "ini": 49.1,
+     "fim": 49.36,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 49.56,
+     "fim": 49.66,
+     "p": 1.0
+    },
+    {
+     "w": "acaso,",
+     "ini": 49.66,
+     "fim": 50.12,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 50.36,
+     "fim": 50.74,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 50.74,
+     "fim": 50.96,
+     "p": 1.0
+    },
+    {
+     "w": "político.",
+     "ini": 50.96,
+     "fim": 51.42,
+     "p": 0.99
+    },
+    {
+     "w": "Aí",
+     "ini": 51.88,
+     "fim": 52.14,
+     "p": 0.96
+    },
+    {
+     "w": "você",
+     "ini": 52.14,
+     "fim": 52.4,
+     "p": 0.93
+    },
+    {
+     "w": "já",
+     "ini": 52.4,
+     "fim": 52.6,
+     "p": 0.99
+    },
+    {
+     "w": "imagina,",
+     "ini": 52.6,
+     "fim": 53.1,
+     "p": 1.0
+    },
+    {
+     "w": "né?",
+     "ini": 53.22,
+     "fim": 53.3,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 53.3,
+   "fim": 58.16,
+   "texto": "Seu aliado está no cargo, bota um mês a mais. Seu inimigo está no cargo,",
+   "palavras": [
+    {
+     "w": "Seu",
+     "ini": 53.3,
+     "fim": 53.9,
+     "p": 0.92
+    },
+    {
+     "w": "aliado",
+     "ini": 53.9,
+     "fim": 54.3,
+     "p": 0.9
+    },
+    {
+     "w": "está",
+     "ini": 54.3,
+     "fim": 54.48,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 54.48,
+     "fim": 54.62,
+     "p": 0.99
+    },
+    {
+     "w": "cargo,",
+     "ini": 54.62,
+     "fim": 54.92,
+     "p": 0.99
+    },
+    {
+     "w": "bota",
+     "ini": 55.22,
+     "fim": 55.68,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 55.68,
+     "fim": 55.78,
+     "p": 0.95
+    },
+    {
+     "w": "mês",
+     "ini": 55.78,
+     "fim": 55.94,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 55.94,
+     "fim": 56.06,
+     "p": 1.0
+    },
+    {
+     "w": "mais.",
+     "ini": 56.06,
+     "fim": 56.28,
+     "p": 1.0
+    },
+    {
+     "w": "Seu",
+     "ini": 56.66,
+     "fim": 56.94,
+     "p": 1.0
+    },
+    {
+     "w": "inimigo",
+     "ini": 56.94,
+     "fim": 57.46,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 57.46,
+     "fim": 57.66,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 57.66,
+     "fim": 57.8,
+     "p": 1.0
+    },
+    {
+     "w": "cargo,",
+     "ini": 57.8,
+     "fim": 58.16,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 58.48,
+   "fim": 61.2,
+   "texto": "corta um mês extra e mande-lhe embora mais cedo.",
+   "palavras": [
+    {
+     "w": "corta",
+     "ini": 58.48,
+     "fim": 58.94,
+     "p": 0.93
+    },
+    {
+     "w": "um",
+     "ini": 58.94,
+     "fim": 58.94,
+     "p": 0.46
+    },
+    {
+     "w": "mês",
+     "ini": 58.94,
+     "fim": 59.12,
+     "p": 1.0
+    },
+    {
+     "w": "extra",
+     "ini": 59.12,
+     "fim": 59.52,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 59.52,
+     "fim": 59.82,
+     "p": 0.95
+    },
+    {
+     "w": "mande",
+     "ini": 59.82,
+     "fim": 60.24,
+     "p": 0.7
+    },
+    {
+     "w": "-lhe",
+     "ini": 60.24,
+     "fim": 60.32,
+     "p": 0.74
+    },
+    {
+     "w": "embora",
+     "ini": 60.32,
+     "fim": 60.56,
+     "p": 0.83
+    },
+    {
+     "w": "mais",
+     "ini": 60.56,
+     "fim": 60.82,
+     "p": 1.0
+    },
+    {
+     "w": "cedo.",
+     "ini": 60.82,
+     "fim": 61.2,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

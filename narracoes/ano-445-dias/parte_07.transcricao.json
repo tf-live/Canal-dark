@@ -1,0 +1,314 @@
+{
+ "texto": "E assim foi. Em 46 a.C., Roma ganhou o mercedônio de 23 dias e mais 2 meses inventados na hora, de 33 e 34 dias, enfiados entre novembro e dezembro. Total, 445 dias, o ano mais longo da história. César chamou de o ÚLTIMO ANO DA CONFUSÃO.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 9.2,
+   "texto": "E assim foi. Em 46 a.C., Roma ganhou o mercedônio de 23 dias e mais 2 meses inventados na hora,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.87
+    },
+    {
+     "w": "assim",
+     "ini": 0.2,
+     "fim": 0.48,
+     "p": 0.97
+    },
+    {
+     "w": "foi.",
+     "ini": 0.48,
+     "fim": 0.8,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 1.36,
+     "fim": 1.48,
+     "p": 1.0
+    },
+    {
+     "w": "46",
+     "ini": 1.48,
+     "fim": 2.14,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 2.14,
+     "fim": 2.46,
+     "p": 0.87
+    },
+    {
+     "w": ".C.,",
+     "ini": 2.46,
+     "fim": 3.48,
+     "p": 0.83
+    },
+    {
+     "w": "Roma",
+     "ini": 3.48,
+     "fim": 3.76,
+     "p": 0.97
+    },
+    {
+     "w": "ganhou",
+     "ini": 3.76,
+     "fim": 4.24,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 4.24,
+     "fim": 4.38,
+     "p": 0.92
+    },
+    {
+     "w": "mercedônio",
+     "ini": 4.38,
+     "fim": 5.16,
+     "p": 0.71
+    },
+    {
+     "w": "de",
+     "ini": 5.16,
+     "fim": 5.5,
+     "p": 0.94
+    },
+    {
+     "w": "23",
+     "ini": 5.5,
+     "fim": 6.06,
+     "p": 0.98
+    },
+    {
+     "w": "dias",
+     "ini": 6.06,
+     "fim": 6.46,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 6.46,
+     "fim": 7.0,
+     "p": 0.79
+    },
+    {
+     "w": "mais",
+     "ini": 7.0,
+     "fim": 7.18,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 7.18,
+     "fim": 7.54,
+     "p": 0.52
+    },
+    {
+     "w": "meses",
+     "ini": 7.54,
+     "fim": 8.0,
+     "p": 1.0
+    },
+    {
+     "w": "inventados",
+     "ini": 8.0,
+     "fim": 8.68,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 8.68,
+     "fim": 8.88,
+     "p": 0.99
+    },
+    {
+     "w": "hora,",
+     "ini": 8.88,
+     "fim": 9.2,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 9.42,
+   "fim": 20.14,
+   "texto": "de 33 e 34 dias, enfiados entre novembro e dezembro. Total, 445 dias, o ano mais longo da história.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 9.42,
+     "fim": 9.6,
+     "p": 1.0
+    },
+    {
+     "w": "33",
+     "ini": 9.6,
+     "fim": 10.2,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 10.2,
+     "fim": 10.66,
+     "p": 0.92
+    },
+    {
+     "w": "34",
+     "ini": 10.66,
+     "fim": 11.32,
+     "p": 1.0
+    },
+    {
+     "w": "dias,",
+     "ini": 11.32,
+     "fim": 11.78,
+     "p": 0.99
+    },
+    {
+     "w": "enfiados",
+     "ini": 12.2,
+     "fim": 12.68,
+     "p": 0.99
+    },
+    {
+     "w": "entre",
+     "ini": 12.68,
+     "fim": 13.02,
+     "p": 0.99
+    },
+    {
+     "w": "novembro",
+     "ini": 13.02,
+     "fim": 13.68,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 13.68,
+     "fim": 13.8,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro.",
+     "ini": 13.8,
+     "fim": 14.32,
+     "p": 0.98
+    },
+    {
+     "w": "Total,",
+     "ini": 14.66,
+     "fim": 15.02,
+     "p": 0.97
+    },
+    {
+     "w": "445",
+     "ini": 15.46,
+     "fim": 16.8,
+     "p": 0.98
+    },
+    {
+     "w": "dias,",
+     "ini": 16.8,
+     "fim": 17.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.28,
+     "fim": 18.4,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 18.4,
+     "fim": 18.56,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 18.56,
+     "fim": 19.04,
+     "p": 1.0
+    },
+    {
+     "w": "longo",
+     "ini": 19.04,
+     "fim": 19.48,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 19.48,
+     "fim": 19.7,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 19.7,
+     "fim": 20.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 20.7,
+   "fim": 24.22,
+   "texto": "César chamou de o ÚLTIMO ANO DA CONFUSÃO.",
+   "palavras": [
+    {
+     "w": "César",
+     "ini": 20.7,
+     "fim": 21.2,
+     "p": 0.93
+    },
+    {
+     "w": "chamou",
+     "ini": 21.2,
+     "fim": 21.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 21.62,
+     "fim": 21.86,
+     "p": 0.56
+    },
+    {
+     "w": "o",
+     "ini": 21.86,
+     "fim": 22.48,
+     "p": 0.06
+    },
+    {
+     "w": "ÚLTIMO",
+     "ini": 22.48,
+     "fim": 23.0,
+     "p": 0.72
+    },
+    {
+     "w": "ANO",
+     "ini": 23.0,
+     "fim": 23.36,
+     "p": 0.8
+    },
+    {
+     "w": "DA",
+     "ini": 23.36,
+     "fim": 23.46,
+     "p": 0.77
+    },
+    {
+     "w": "CONFUSÃO.",
+     "ini": 23.46,
+     "fim": 24.22,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "texto": "Um mês extra não resolve. Vamos precisar de três.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.68,
+   "texto": "Um mês extra não resolve. Vamos precisar de três.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.57
+    },
+    {
+     "w": "mês",
+     "ini": 0.16,
+     "fim": 0.48,
+     "p": 0.99
+    },
+    {
+     "w": "extra",
+     "ini": 0.48,
+     "fim": 0.92,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 0.92,
+     "fim": 1.24,
+     "p": 0.99
+    },
+    {
+     "w": "resolve.",
+     "ini": 1.24,
+     "fim": 1.84,
+     "p": 0.99
+    },
+    {
+     "w": "Vamos",
+     "ini": 2.16,
+     "fim": 2.52,
+     "p": 0.99
+    },
+    {
+     "w": "precisar",
+     "ini": 2.52,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 3.2,
+     "fim": 3.32,
+     "p": 1.0
+    },
+    {
+     "w": "três.",
+     "ini": 3.32,
+     "fim": 3.68,
+     "p": 0.81
+    }
+   ]
+  }
+ ]
+}

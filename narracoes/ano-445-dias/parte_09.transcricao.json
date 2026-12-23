@@ -1,0 +1,120 @@
+{
+ "texto": "A partir de agora, o ano terá 365 dias e a cada quatro anos, um dia a mais.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.9,
+   "texto": "A partir de agora, o ano terá 365 dias e a cada quatro anos, um dia a mais.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.93
+    },
+    {
+     "w": "partir",
+     "ini": 0.14,
+     "fim": 0.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 0.38,
+     "fim": 0.56,
+     "p": 1.0
+    },
+    {
+     "w": "agora,",
+     "ini": 0.56,
+     "fim": 0.88,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 1.2,
+     "fim": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": "ano",
+     "ini": 1.38,
+     "fim": 1.58,
+     "p": 1.0
+    },
+    {
+     "w": "terá",
+     "ini": 1.58,
+     "fim": 1.9,
+     "p": 0.99
+    },
+    {
+     "w": "365",
+     "ini": 1.9,
+     "fim": 2.96,
+     "p": 0.98
+    },
+    {
+     "w": "dias",
+     "ini": 2.96,
+     "fim": 3.96,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 3.96,
+     "fim": 4.68,
+     "p": 0.64
+    },
+    {
+     "w": "a",
+     "ini": 4.68,
+     "fim": 4.78,
+     "p": 0.83
+    },
+    {
+     "w": "cada",
+     "ini": 4.78,
+     "fim": 4.98,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 4.98,
+     "fim": 5.4,
+     "p": 0.62
+    },
+    {
+     "w": "anos,",
+     "ini": 5.4,
+     "fim": 5.74,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.0,
+     "fim": 6.32,
+     "p": 0.95
+    },
+    {
+     "w": "dia",
+     "ini": 6.32,
+     "fim": 6.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 6.58,
+     "fim": 6.72,
+     "p": 0.97
+    },
+    {
+     "w": "mais.",
+     "ini": 6.72,
+     "fim": 6.9,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

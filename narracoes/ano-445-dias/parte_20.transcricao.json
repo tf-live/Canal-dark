@@ -1,0 +1,1090 @@
+{
+ "texto": "E a Rússia esperou mais ainda. Só mudou em 1918, depois da revolução. Lá, o dia 31 de janeiro foi seguido pelo dia 14 de fevereiro. Por isso, a famosa Revolução de Outubro, pelo nosso calendário, aconteceu em novembro. E o nosso calendário de hoje é perfeito? Quase. Ele ainda erra uns 26 segundos por ano. Lá pelo ano 4900, isso vai virar um dia inteiro de diferença. Mas relaxa, esse problema fica para muitas gerações depois da gente. Então, quando der meia noite no dia 31, lembra, você vai comemorar uma data escolhida por causa de uma guerra na Espanha, concertada por um Papa, e que a Inglaterra levou 170 anos para aceitar. E tem país que comemoram o ano novo duas vezes. Mas essa história fica para o próximo vídeo. Se você curtiu, se inscreve no Infinito X e conta aqui nos comentários. Qual curiosidade mais te surpreendeu? Feliz ano novo! E que o seu tenha só 365 dias.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.0,
+   "texto": "E a Rússia esperou mais ainda.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.55
+    },
+    {
+     "w": "a",
+     "ini": 0.14,
+     "fim": 0.26,
+     "p": 0.99
+    },
+    {
+     "w": "Rússia",
+     "ini": 0.26,
+     "fim": 0.64,
+     "p": 0.99
+    },
+    {
+     "w": "esperou",
+     "ini": 0.64,
+     "fim": 1.08,
+     "p": 0.95
+    },
+    {
+     "w": "mais",
+     "ini": 1.08,
+     "fim": 1.52,
+     "p": 0.99
+    },
+    {
+     "w": "ainda.",
+     "ini": 1.52,
+     "fim": 2.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.3,
+   "fim": 5.88,
+   "texto": "Só mudou em 1918, depois da revolução.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 2.3,
+     "fim": 2.54,
+     "p": 0.99
+    },
+    {
+     "w": "mudou",
+     "ini": 2.54,
+     "fim": 2.84,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 2.84,
+     "fim": 3.08,
+     "p": 0.99
+    },
+    {
+     "w": "1918,",
+     "ini": 3.08,
+     "fim": 4.34,
+     "p": 0.98
+    },
+    {
+     "w": "depois",
+     "ini": 4.74,
+     "fim": 5.2,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 5.2,
+     "fim": 5.38,
+     "p": 1.0
+    },
+    {
+     "w": "revolução.",
+     "ini": 5.38,
+     "fim": 5.88,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 6.3,
+   "fim": 11.06,
+   "texto": "Lá, o dia 31 de janeiro foi seguido pelo dia 14 de fevereiro.",
+   "palavras": [
+    {
+     "w": "Lá,",
+     "ini": 6.3,
+     "fim": 6.54,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 6.86,
+     "fim": 6.92,
+     "p": 0.97
+    },
+    {
+     "w": "dia",
+     "ini": 6.92,
+     "fim": 7.08,
+     "p": 1.0
+    },
+    {
+     "w": "31",
+     "ini": 7.08,
+     "fim": 7.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.62,
+     "fim": 7.94,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 7.94,
+     "fim": 8.38,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 8.38,
+     "fim": 8.72,
+     "p": 0.59
+    },
+    {
+     "w": "seguido",
+     "ini": 8.72,
+     "fim": 9.12,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 9.12,
+     "fim": 9.3,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 9.3,
+     "fim": 9.6,
+     "p": 0.99
+    },
+    {
+     "w": "14",
+     "ini": 9.6,
+     "fim": 10.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 10.18,
+     "fim": 10.52,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro.",
+     "ini": 10.52,
+     "fim": 11.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.28,
+   "fim": 16.62,
+   "texto": "Por isso, a famosa Revolução de Outubro, pelo nosso calendário, aconteceu em novembro.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 11.28,
+     "fim": 11.5,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 11.5,
+     "fim": 11.74,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 11.9,
+     "fim": 11.9,
+     "p": 1.0
+    },
+    {
+     "w": "famosa",
+     "ini": 11.9,
+     "fim": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "Revolução",
+     "ini": 12.38,
+     "fim": 13.18,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 13.18,
+     "fim": 13.36,
+     "p": 1.0
+    },
+    {
+     "w": "Outubro,",
+     "ini": 13.36,
+     "fim": 13.86,
+     "p": 0.94
+    },
+    {
+     "w": "pelo",
+     "ini": 14.0,
+     "fim": 14.16,
+     "p": 1.0
+    },
+    {
+     "w": "nosso",
+     "ini": 14.16,
+     "fim": 14.4,
+     "p": 1.0
+    },
+    {
+     "w": "calendário,",
+     "ini": 14.4,
+     "fim": 14.96,
+     "p": 0.98
+    },
+    {
+     "w": "aconteceu",
+     "ini": 15.22,
+     "fim": 15.72,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 15.72,
+     "fim": 16.0,
+     "p": 1.0
+    },
+    {
+     "w": "novembro.",
+     "ini": 16.0,
+     "fim": 16.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.0,
+   "fim": 19.1,
+   "texto": "E o nosso calendário de hoje é perfeito?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 17.0,
+     "fim": 17.14,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 17.14,
+     "fim": 17.18,
+     "p": 0.97
+    },
+    {
+     "w": "nosso",
+     "ini": 17.18,
+     "fim": 17.36,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 17.36,
+     "fim": 17.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 17.9,
+     "fim": 18.08,
+     "p": 0.99
+    },
+    {
+     "w": "hoje",
+     "ini": 18.08,
+     "fim": 18.38,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 18.38,
+     "fim": 18.64,
+     "p": 0.92
+    },
+    {
+     "w": "perfeito?",
+     "ini": 18.64,
+     "fim": 19.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.62,
+   "fim": 23.28,
+   "texto": "Quase. Ele ainda erra uns 26 segundos por ano.",
+   "palavras": [
+    {
+     "w": "Quase.",
+     "ini": 19.62,
+     "fim": 20.06,
+     "p": 0.98
+    },
+    {
+     "w": "Ele",
+     "ini": 20.46,
+     "fim": 20.62,
+     "p": 0.98
+    },
+    {
+     "w": "ainda",
+     "ini": 20.62,
+     "fim": 20.9,
+     "p": 0.99
+    },
+    {
+     "w": "erra",
+     "ini": 20.9,
+     "fim": 21.28,
+     "p": 0.96
+    },
+    {
+     "w": "uns",
+     "ini": 21.28,
+     "fim": 21.5,
+     "p": 0.99
+    },
+    {
+     "w": "26",
+     "ini": 21.5,
+     "fim": 22.2,
+     "p": 0.98
+    },
+    {
+     "w": "segundos",
+     "ini": 22.2,
+     "fim": 22.68,
+     "p": 0.97
+    },
+    {
+     "w": "por",
+     "ini": 22.68,
+     "fim": 23.04,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 23.04,
+     "fim": 23.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.62,
+   "fim": 28.18,
+   "texto": "Lá pelo ano 4900, isso vai virar um dia inteiro de diferença.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 23.62,
+     "fim": 23.8,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 23.8,
+     "fim": 23.96,
+     "p": 0.78
+    },
+    {
+     "w": "ano",
+     "ini": 23.96,
+     "fim": 24.2,
+     "p": 1.0
+    },
+    {
+     "w": "4900,",
+     "ini": 24.2,
+     "fim": 25.5,
+     "p": 0.91
+    },
+    {
+     "w": "isso",
+     "ini": 25.82,
+     "fim": 26.04,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 26.04,
+     "fim": 26.2,
+     "p": 1.0
+    },
+    {
+     "w": "virar",
+     "ini": 26.2,
+     "fim": 26.5,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 26.5,
+     "fim": 26.6,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 26.6,
+     "fim": 26.8,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro",
+     "ini": 26.8,
+     "fim": 27.44,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 27.44,
+     "fim": 27.64,
+     "p": 0.99
+    },
+    {
+     "w": "diferença.",
+     "ini": 27.64,
+     "fim": 28.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.18,
+   "fim": 32.92,
+   "texto": "Mas relaxa, esse problema fica para muitas gerações depois da gente.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 28.18,
+     "fim": 28.72,
+     "p": 0.33
+    },
+    {
+     "w": "relaxa,",
+     "ini": 28.72,
+     "fim": 29.4,
+     "p": 0.89
+    },
+    {
+     "w": "esse",
+     "ini": 29.58,
+     "fim": 29.8,
+     "p": 0.97
+    },
+    {
+     "w": "problema",
+     "ini": 29.8,
+     "fim": 30.24,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 30.24,
+     "fim": 30.54,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 30.54,
+     "fim": 30.74,
+     "p": 0.77
+    },
+    {
+     "w": "muitas",
+     "ini": 30.74,
+     "fim": 31.22,
+     "p": 0.98
+    },
+    {
+     "w": "gerações",
+     "ini": 31.22,
+     "fim": 31.92,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 31.92,
+     "fim": 32.34,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 32.34,
+     "fim": 32.6,
+     "p": 0.98
+    },
+    {
+     "w": "gente.",
+     "ini": 32.6,
+     "fim": 32.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 33.26,
+   "fim": 36.84,
+   "texto": "Então, quando der meia noite no dia 31, lembra,",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 33.26,
+     "fim": 33.64,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 33.92,
+     "fim": 34.12,
+     "p": 1.0
+    },
+    {
+     "w": "der",
+     "ini": 34.12,
+     "fim": 34.34,
+     "p": 0.99
+    },
+    {
+     "w": "meia",
+     "ini": 34.34,
+     "fim": 34.74,
+     "p": 0.97
+    },
+    {
+     "w": "noite",
+     "ini": 34.74,
+     "fim": 35.0,
+     "p": 0.42
+    },
+    {
+     "w": "no",
+     "ini": 35.0,
+     "fim": 35.26,
+     "p": 0.92
+    },
+    {
+     "w": "dia",
+     "ini": 35.26,
+     "fim": 35.46,
+     "p": 1.0
+    },
+    {
+     "w": "31,",
+     "ini": 35.46,
+     "fim": 35.96,
+     "p": 1.0
+    },
+    {
+     "w": "lembra,",
+     "ini": 36.44,
+     "fim": 36.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 37.16,
+   "fim": 40.92,
+   "texto": "você vai comemorar uma data escolhida por causa de uma guerra na Espanha,",
+   "palavras": [
+    {
+     "w": "você",
+     "ini": 37.16,
+     "fim": 37.36,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 37.36,
+     "fim": 37.5,
+     "p": 1.0
+    },
+    {
+     "w": "comemorar",
+     "ini": 37.5,
+     "fim": 38.08,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 38.08,
+     "fim": 38.24,
+     "p": 1.0
+    },
+    {
+     "w": "data",
+     "ini": 38.24,
+     "fim": 38.48,
+     "p": 0.99
+    },
+    {
+     "w": "escolhida",
+     "ini": 38.48,
+     "fim": 39.04,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 39.04,
+     "fim": 39.24,
+     "p": 1.0
+    },
+    {
+     "w": "causa",
+     "ini": 39.24,
+     "fim": 39.44,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 39.44,
+     "fim": 39.64,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 39.64,
+     "fim": 39.76,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 39.76,
+     "fim": 40.12,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 40.12,
+     "fim": 40.32,
+     "p": 1.0
+    },
+    {
+     "w": "Espanha,",
+     "ini": 40.32,
+     "fim": 40.92,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 41.12,
+   "fim": 46.26,
+   "texto": "concertada por um Papa, e que a Inglaterra levou 170 anos para aceitar.",
+   "palavras": [
+    {
+     "w": "concertada",
+     "ini": 41.12,
+     "fim": 41.78,
+     "p": 0.69
+    },
+    {
+     "w": "por",
+     "ini": 41.78,
+     "fim": 42.0,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 42.0,
+     "fim": 42.12,
+     "p": 1.0
+    },
+    {
+     "w": "Papa,",
+     "ini": 42.12,
+     "fim": 42.44,
+     "p": 0.56
+    },
+    {
+     "w": "e",
+     "ini": 42.88,
+     "fim": 42.94,
+     "p": 0.71
+    },
+    {
+     "w": "que",
+     "ini": 42.94,
+     "fim": 43.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 43.02,
+     "fim": 43.08,
+     "p": 0.99
+    },
+    {
+     "w": "Inglaterra",
+     "ini": 43.08,
+     "fim": 43.66,
+     "p": 1.0
+    },
+    {
+     "w": "levou",
+     "ini": 43.66,
+     "fim": 43.98,
+     "p": 0.99
+    },
+    {
+     "w": "170",
+     "ini": 43.98,
+     "fim": 44.62,
+     "p": 0.98
+    },
+    {
+     "w": "anos",
+     "ini": 44.62,
+     "fim": 45.48,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 45.48,
+     "fim": 45.74,
+     "p": 0.84
+    },
+    {
+     "w": "aceitar.",
+     "ini": 45.74,
+     "fim": 46.26,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 46.64,
+   "fim": 49.42,
+   "texto": "E tem país que comemoram o ano novo duas vezes.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 46.64,
+     "fim": 46.78,
+     "p": 0.93
+    },
+    {
+     "w": "tem",
+     "ini": 46.78,
+     "fim": 46.9,
+     "p": 1.0
+    },
+    {
+     "w": "país",
+     "ini": 46.9,
+     "fim": 47.22,
+     "p": 0.91
+    },
+    {
+     "w": "que",
+     "ini": 47.22,
+     "fim": 47.46,
+     "p": 1.0
+    },
+    {
+     "w": "comemoram",
+     "ini": 47.46,
+     "fim": 47.98,
+     "p": 0.56
+    },
+    {
+     "w": "o",
+     "ini": 47.98,
+     "fim": 48.06,
+     "p": 0.81
+    },
+    {
+     "w": "ano",
+     "ini": 48.06,
+     "fim": 48.14,
+     "p": 0.58
+    },
+    {
+     "w": "novo",
+     "ini": 48.14,
+     "fim": 48.48,
+     "p": 0.99
+    },
+    {
+     "w": "duas",
+     "ini": 48.48,
+     "fim": 48.92,
+     "p": 0.95
+    },
+    {
+     "w": "vezes.",
+     "ini": 48.92,
+     "fim": 49.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.82,
+   "fim": 52.28,
+   "texto": "Mas essa história fica para o próximo vídeo.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 49.82,
+     "fim": 50.08,
+     "p": 0.98
+    },
+    {
+     "w": "essa",
+     "ini": 50.08,
+     "fim": 50.32,
+     "p": 0.95
+    },
+    {
+     "w": "história",
+     "ini": 50.32,
+     "fim": 50.84,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 50.84,
+     "fim": 51.2,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 51.2,
+     "fim": 51.4,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 51.4,
+     "fim": 51.52,
+     "p": 0.99
+    },
+    {
+     "w": "próximo",
+     "ini": 51.52,
+     "fim": 51.84,
+     "p": 1.0
+    },
+    {
+     "w": "vídeo.",
+     "ini": 51.84,
+     "fim": 52.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.64,
+   "fim": 56.7,
+   "texto": "Se você curtiu, se inscreve no Infinito X e conta aqui nos comentários.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 52.64,
+     "fim": 52.8,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 52.8,
+     "fim": 52.98,
+     "p": 1.0
+    },
+    {
+     "w": "curtiu,",
+     "ini": 52.98,
+     "fim": 53.44,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 53.7,
+     "fim": 53.82,
+     "p": 0.99
+    },
+    {
+     "w": "inscreve",
+     "ini": 53.82,
+     "fim": 54.32,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 54.32,
+     "fim": 54.46,
+     "p": 1.0
+    },
+    {
+     "w": "Infinito",
+     "ini": 54.46,
+     "fim": 54.88,
+     "p": 0.75
+    },
+    {
+     "w": "X",
+     "ini": 54.88,
+     "fim": 55.14,
+     "p": 0.69
+    },
+    {
+     "w": "e",
+     "ini": 55.14,
+     "fim": 55.62,
+     "p": 0.77
+    },
+    {
+     "w": "conta",
+     "ini": 55.62,
+     "fim": 55.88,
+     "p": 0.98
+    },
+    {
+     "w": "aqui",
+     "ini": 55.88,
+     "fim": 56.06,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 56.06,
+     "fim": 56.2,
+     "p": 1.0
+    },
+    {
+     "w": "comentários.",
+     "ini": 56.2,
+     "fim": 56.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 56.7,
+   "fim": 59.26,
+   "texto": "Qual curiosidade mais te surpreendeu?",
+   "palavras": [
+    {
+     "w": "Qual",
+     "ini": 56.7,
+     "fim": 57.3,
+     "p": 0.23
+    },
+    {
+     "w": "curiosidade",
+     "ini": 57.3,
+     "fim": 58.04,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 58.04,
+     "fim": 58.46,
+     "p": 0.99
+    },
+    {
+     "w": "te",
+     "ini": 58.46,
+     "fim": 58.66,
+     "p": 0.97
+    },
+    {
+     "w": "surpreendeu?",
+     "ini": 58.66,
+     "fim": 59.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 59.62,
+   "fim": 60.62,
+   "texto": "Feliz ano novo!",
+   "palavras": [
+    {
+     "w": "Feliz",
+     "ini": 59.62,
+     "fim": 60.12,
+     "p": 0.9
+    },
+    {
+     "w": "ano",
+     "ini": 60.12,
+     "fim": 60.24,
+     "p": 0.93
+    },
+    {
+     "w": "novo!",
+     "ini": 60.24,
+     "fim": 60.62,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 60.98,
+   "fim": 64.12,
+   "texto": "E que o seu tenha só 365 dias.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 60.98,
+     "fim": 61.04,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 61.04,
+     "fim": 61.14,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 61.14,
+     "fim": 61.28,
+     "p": 0.97
+    },
+    {
+     "w": "seu",
+     "ini": 61.28,
+     "fim": 61.46,
+     "p": 0.98
+    },
+    {
+     "w": "tenha",
+     "ini": 61.46,
+     "fim": 61.8,
+     "p": 0.97
+    },
+    {
+     "w": "só",
+     "ini": 61.8,
+     "fim": 62.16,
+     "p": 0.99
+    },
+    {
+     "w": "365",
+     "ini": 62.16,
+     "fim": 63.28,
+     "p": 0.99
+    },
+    {
+     "w": "dias.",
+     "ini": 63.28,
+     "fim": 64.12,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "texto": "Este ano não teremos mais extra.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.86,
+   "texto": "Este ano não teremos mais extra.",
+   "palavras": [
+    {
+     "w": "Este",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.8
+    },
+    {
+     "w": "ano",
+     "ini": 0.38,
+     "fim": 0.78,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 0.78,
+     "fim": 1.56,
+     "p": 0.52
+    },
+    {
+     "w": "teremos",
+     "ini": 1.56,
+     "fim": 2.08,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 2.08,
+     "fim": 2.4,
+     "p": 0.68
+    },
+    {
+     "w": "extra.",
+     "ini": 2.4,
+     "fim": 2.86,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

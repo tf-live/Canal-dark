@@ -1,0 +1,30 @@
+{
+ "texto": "Sim, por decreto.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.98,
+   "texto": "Sim, por decreto.",
+   "palavras": [
+    {
+     "w": "Sim,",
+     "ini": 0.0,
+     "fim": 0.52,
+     "p": 0.9
+    },
+    {
+     "w": "por",
+     "ini": 1.02,
+     "fim": 1.3,
+     "p": 0.99
+    },
+    {
+     "w": "decreto.",
+     "ini": 1.3,
+     "fim": 1.98,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

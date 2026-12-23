@@ -1,0 +1,613 @@
+{
+ "texto": "Resultado. Quem morava longe de Roma muitas vezes nem sabia que dia era, e aí entra um cara que você conhece, Júlio César. Ele virou pontífice máximo, ou seja, o dono do calendário. Só que César passou anos fora, guerreando na galha e depois numa guerra civil, e sem ele em Roma, ninguém colocava os meses extras. Quando ele voltou, o calendário estava uns três meses fora das estações. Festa da colheita caindo antes da colheita. Uma bagunça. César chamou um astrônomo de Alexandria no Egito, Sosígenes, e o diagnóstico foi direto.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.5,
+   "texto": "Resultado. Quem morava longe de Roma muitas vezes nem sabia que dia era, e aí entra um cara que você conhece,",
+   "palavras": [
+    {
+     "w": "Resultado.",
+     "ini": 0.0,
+     "fim": 0.64,
+     "p": 0.94
+    },
+    {
+     "w": "Quem",
+     "ini": 1.04,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "morava",
+     "ini": 1.22,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "longe",
+     "ini": 1.54,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.96,
+     "fim": 2.16,
+     "p": 1.0
+    },
+    {
+     "w": "Roma",
+     "ini": 2.16,
+     "fim": 2.46,
+     "p": 0.99
+    },
+    {
+     "w": "muitas",
+     "ini": 2.46,
+     "fim": 2.9,
+     "p": 0.59
+    },
+    {
+     "w": "vezes",
+     "ini": 2.9,
+     "fim": 3.32,
+     "p": 1.0
+    },
+    {
+     "w": "nem",
+     "ini": 3.32,
+     "fim": 3.74,
+     "p": 0.99
+    },
+    {
+     "w": "sabia",
+     "ini": 3.74,
+     "fim": 4.26,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 4.26,
+     "fim": 4.52,
+     "p": 0.96
+    },
+    {
+     "w": "dia",
+     "ini": 4.52,
+     "fim": 4.7,
+     "p": 1.0
+    },
+    {
+     "w": "era,",
+     "ini": 4.7,
+     "fim": 5.04,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 5.42,
+     "fim": 5.58,
+     "p": 0.98
+    },
+    {
+     "w": "aí",
+     "ini": 5.58,
+     "fim": 5.84,
+     "p": 0.99
+    },
+    {
+     "w": "entra",
+     "ini": 5.84,
+     "fim": 6.18,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 6.18,
+     "fim": 6.3,
+     "p": 0.99
+    },
+    {
+     "w": "cara",
+     "ini": 6.3,
+     "fim": 6.54,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 6.54,
+     "fim": 6.7,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 6.7,
+     "fim": 6.92,
+     "p": 1.0
+    },
+    {
+     "w": "conhece,",
+     "ini": 6.92,
+     "fim": 7.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.02,
+   "fim": 13.48,
+   "texto": "Júlio César. Ele virou pontífice máximo, ou seja, o dono do calendário.",
+   "palavras": [
+    {
+     "w": "Júlio",
+     "ini": 8.02,
+     "fim": 8.3,
+     "p": 0.88
+    },
+    {
+     "w": "César.",
+     "ini": 8.3,
+     "fim": 8.84,
+     "p": 0.94
+    },
+    {
+     "w": "Ele",
+     "ini": 9.28,
+     "fim": 9.46,
+     "p": 0.99
+    },
+    {
+     "w": "virou",
+     "ini": 9.46,
+     "fim": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "pontífice",
+     "ini": 9.74,
+     "fim": 10.56,
+     "p": 0.84
+    },
+    {
+     "w": "máximo,",
+     "ini": 10.56,
+     "fim": 11.08,
+     "p": 0.97
+    },
+    {
+     "w": "ou",
+     "ini": 11.44,
+     "fim": 11.58,
+     "p": 1.0
+    },
+    {
+     "w": "seja,",
+     "ini": 11.58,
+     "fim": 11.92,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 12.24,
+     "fim": 12.3,
+     "p": 0.99
+    },
+    {
+     "w": "dono",
+     "ini": 12.3,
+     "fim": 12.8,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 12.8,
+     "fim": 12.9,
+     "p": 1.0
+    },
+    {
+     "w": "calendário.",
+     "ini": 12.9,
+     "fim": 13.48,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 13.76,
+   "fim": 16.0,
+   "texto": "Só que César passou anos fora,",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 13.76,
+     "fim": 14.06,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 14.06,
+     "fim": 14.2,
+     "p": 1.0
+    },
+    {
+     "w": "César",
+     "ini": 14.2,
+     "fim": 14.76,
+     "p": 1.0
+    },
+    {
+     "w": "passou",
+     "ini": 14.76,
+     "fim": 15.08,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 15.08,
+     "fim": 15.58,
+     "p": 0.98
+    },
+    {
+     "w": "fora,",
+     "ini": 15.58,
+     "fim": 16.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.34,
+   "fim": 22.54,
+   "texto": "guerreando na galha e depois numa guerra civil, e sem ele em Roma, ninguém colocava os meses extras.",
+   "palavras": [
+    {
+     "w": "guerreando",
+     "ini": 16.34,
+     "fim": 16.74,
+     "p": 0.73
+    },
+    {
+     "w": "na",
+     "ini": 16.74,
+     "fim": 16.9,
+     "p": 1.0
+    },
+    {
+     "w": "galha",
+     "ini": 16.9,
+     "fim": 17.38,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 17.38,
+     "fim": 17.6,
+     "p": 0.93
+    },
+    {
+     "w": "depois",
+     "ini": 17.6,
+     "fim": 17.9,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 17.9,
+     "fim": 18.14,
+     "p": 0.92
+    },
+    {
+     "w": "guerra",
+     "ini": 18.14,
+     "fim": 18.46,
+     "p": 0.97
+    },
+    {
+     "w": "civil,",
+     "ini": 18.46,
+     "fim": 18.74,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 19.26,
+     "fim": 19.4,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 19.4,
+     "fim": 19.64,
+     "p": 0.92
+    },
+    {
+     "w": "ele",
+     "ini": 19.64,
+     "fim": 19.96,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 19.96,
+     "fim": 20.12,
+     "p": 0.86
+    },
+    {
+     "w": "Roma,",
+     "ini": 20.12,
+     "fim": 20.4,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 20.72,
+     "fim": 21.06,
+     "p": 1.0
+    },
+    {
+     "w": "colocava",
+     "ini": 21.06,
+     "fim": 21.8,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 21.8,
+     "fim": 21.9,
+     "p": 0.99
+    },
+    {
+     "w": "meses",
+     "ini": 21.9,
+     "fim": 22.1,
+     "p": 1.0
+    },
+    {
+     "w": "extras.",
+     "ini": 22.1,
+     "fim": 22.54,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 23.02,
+   "fim": 27.28,
+   "texto": "Quando ele voltou, o calendário estava uns três meses fora das estações.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 23.02,
+     "fim": 23.26,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 23.26,
+     "fim": 23.4,
+     "p": 0.99
+    },
+    {
+     "w": "voltou,",
+     "ini": 23.4,
+     "fim": 23.86,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 24.12,
+     "fim": 24.24,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 24.24,
+     "fim": 24.74,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 24.74,
+     "fim": 25.0,
+     "p": 0.98
+    },
+    {
+     "w": "uns",
+     "ini": 25.0,
+     "fim": 25.28,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 25.28,
+     "fim": 25.62,
+     "p": 0.72
+    },
+    {
+     "w": "meses",
+     "ini": 25.62,
+     "fim": 26.08,
+     "p": 1.0
+    },
+    {
+     "w": "fora",
+     "ini": 26.08,
+     "fim": 26.5,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 26.5,
+     "fim": 26.74,
+     "p": 0.99
+    },
+    {
+     "w": "estações.",
+     "ini": 26.74,
+     "fim": 27.28,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 27.28,
+   "fim": 31.6,
+   "texto": "Festa da colheita caindo antes da colheita. Uma bagunça.",
+   "palavras": [
+    {
+     "w": "Festa",
+     "ini": 27.28,
+     "fim": 28.12,
+     "p": 0.54
+    },
+    {
+     "w": "da",
+     "ini": 28.12,
+     "fim": 28.28,
+     "p": 0.99
+    },
+    {
+     "w": "colheita",
+     "ini": 28.28,
+     "fim": 28.78,
+     "p": 0.88
+    },
+    {
+     "w": "caindo",
+     "ini": 28.78,
+     "fim": 29.18,
+     "p": 0.9
+    },
+    {
+     "w": "antes",
+     "ini": 29.18,
+     "fim": 29.54,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 29.54,
+     "fim": 29.74,
+     "p": 1.0
+    },
+    {
+     "w": "colheita.",
+     "ini": 29.74,
+     "fim": 30.24,
+     "p": 1.0
+    },
+    {
+     "w": "Uma",
+     "ini": 30.56,
+     "fim": 30.8,
+     "p": 0.98
+    },
+    {
+     "w": "bagunça.",
+     "ini": 30.8,
+     "fim": 31.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 32.08,
+   "fim": 35.28,
+   "texto": "César chamou um astrônomo de Alexandria no Egito,",
+   "palavras": [
+    {
+     "w": "César",
+     "ini": 32.08,
+     "fim": 32.62,
+     "p": 0.84
+    },
+    {
+     "w": "chamou",
+     "ini": 32.62,
+     "fim": 32.98,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 32.98,
+     "fim": 33.1,
+     "p": 0.92
+    },
+    {
+     "w": "astrônomo",
+     "ini": 33.1,
+     "fim": 33.74,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 33.74,
+     "fim": 33.9,
+     "p": 1.0
+    },
+    {
+     "w": "Alexandria",
+     "ini": 33.9,
+     "fim": 34.38,
+     "p": 0.41
+    },
+    {
+     "w": "no",
+     "ini": 34.38,
+     "fim": 34.84,
+     "p": 0.57
+    },
+    {
+     "w": "Egito,",
+     "ini": 34.84,
+     "fim": 35.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 35.72,
+   "fim": 38.88,
+   "texto": "Sosígenes, e o diagnóstico foi direto.",
+   "palavras": [
+    {
+     "w": "Sosígenes,",
+     "ini": 35.72,
+     "fim": 36.34,
+     "p": 0.66
+    },
+    {
+     "w": "e",
+     "ini": 36.86,
+     "fim": 37.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 37.08,
+     "fim": 37.14,
+     "p": 1.0
+    },
+    {
+     "w": "diagnóstico",
+     "ini": 37.14,
+     "fim": 37.92,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 37.92,
+     "fim": 38.24,
+     "p": 1.0
+    },
+    {
+     "w": "direto.",
+     "ini": 38.24,
+     "fim": 38.88,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

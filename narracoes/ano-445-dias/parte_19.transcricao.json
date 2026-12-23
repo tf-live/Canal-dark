@@ -1,0 +1,60 @@
+{
+ "texto": "Amor, e quando é que a gente comemora?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.74,
+   "texto": "Amor, e quando é que a gente comemora?",
+   "palavras": [
+    {
+     "w": "Amor,",
+     "ini": 0.0,
+     "fim": 0.66,
+     "p": 0.87
+    },
+    {
+     "w": "e",
+     "ini": 1.24,
+     "fim": 1.34,
+     "p": 0.85
+    },
+    {
+     "w": "quando",
+     "ini": 1.34,
+     "fim": 1.68,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.68,
+     "fim": 1.84,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 1.84,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 1.9,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 1.96,
+     "fim": 2.08,
+     "p": 1.0
+    },
+    {
+     "w": "comemora?",
+     "ini": 2.08,
+     "fim": 2.74,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

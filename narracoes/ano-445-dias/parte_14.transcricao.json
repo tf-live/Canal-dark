@@ -1,0 +1,188 @@
+{
+ "texto": "Na Itália, na Espanha, em Portugal e na Polônia, as pessoas foram dormir numa quinta-feira, 4 de outubro de 1582, e acordaram na sexta, dia 15.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.44,
+   "texto": "Na Itália, na Espanha, em Portugal e na Polônia,",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.96
+    },
+    {
+     "w": "Itália,",
+     "ini": 0.16,
+     "fim": 0.74,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 0.94,
+     "fim": 1.0,
+     "p": 0.99
+    },
+    {
+     "w": "Espanha,",
+     "ini": 1.0,
+     "fim": 1.66,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 1.86,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "Portugal",
+     "ini": 1.96,
+     "fim": 2.36,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 2.36,
+     "fim": 2.76,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 2.76,
+     "fim": 2.88,
+     "p": 0.99
+    },
+    {
+     "w": "Polônia,",
+     "ini": 2.88,
+     "fim": 3.44,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 3.84,
+   "fim": 9.04,
+   "texto": "as pessoas foram dormir numa quinta-feira, 4 de outubro de 1582,",
+   "palavras": [
+    {
+     "w": "as",
+     "ini": 3.84,
+     "fim": 3.9,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas",
+     "ini": 3.9,
+     "fim": 4.18,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 4.18,
+     "fim": 4.48,
+     "p": 1.0
+    },
+    {
+     "w": "dormir",
+     "ini": 4.48,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 4.86,
+     "fim": 5.12,
+     "p": 0.93
+    },
+    {
+     "w": "quinta",
+     "ini": 5.12,
+     "fim": 5.54,
+     "p": 0.98
+    },
+    {
+     "w": "-feira,",
+     "ini": 5.54,
+     "fim": 6.1,
+     "p": 0.99
+    },
+    {
+     "w": "4",
+     "ini": 6.3,
+     "fim": 6.58,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 6.58,
+     "fim": 6.82,
+     "p": 0.99
+    },
+    {
+     "w": "outubro",
+     "ini": 6.82,
+     "fim": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.3,
+     "fim": 7.48,
+     "p": 0.49
+    },
+    {
+     "w": "1582,",
+     "ini": 7.48,
+     "fim": 9.04,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 9.78,
+   "fim": 11.86,
+   "texto": "e acordaram na sexta, dia 15.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 9.78,
+     "fim": 9.86,
+     "p": 0.99
+    },
+    {
+     "w": "acordaram",
+     "ini": 9.86,
+     "fim": 10.4,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 10.4,
+     "fim": 10.56,
+     "p": 0.99
+    },
+    {
+     "w": "sexta,",
+     "ini": 10.56,
+     "fim": 11.16,
+     "p": 0.94
+    },
+    {
+     "w": "dia",
+     "ini": 11.32,
+     "fim": 11.52,
+     "p": 0.99
+    },
+    {
+     "w": "15.",
+     "ini": 11.52,
+     "fim": 11.86,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

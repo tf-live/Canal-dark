@@ -1,0 +1,267 @@
+{
+ "hash": "9832c9d842c64bd8",
+ "modelo": "eleven_v4",
+ "multivoz": true,
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 155,
+   "marca": "3797544f5f35d596"
+  },
+  {
+   "arquivo": "parte_02.mp3",
+   "cenas": [
+    1
+   ],
+   "voz": "povo",
+   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "modo": "com-tempos",
+   "caracteres": 41,
+   "marca": "462eb0e4dc15d161"
+  },
+  {
+   "arquivo": "parte_03.mp3",
+   "cenas": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 869,
+   "marca": "1afa8a6aa7f3b5c5"
+  },
+  {
+   "arquivo": "parte_04.mp3",
+   "cenas": [
+    8
+   ],
+   "voz": "pontifice",
+   "voz_id": "rpNe0HOx7heUulPiOEaG",
+   "modo": "com-tempos",
+   "caracteres": 50,
+   "marca": "eb30f3fddcc2143a"
+  },
+  {
+   "arquivo": "parte_05.mp3",
+   "cenas": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 537,
+   "marca": "71a58557a1ee3386"
+  },
+  {
+   "arquivo": "parte_06.mp3",
+   "cenas": [
+    14
+   ],
+   "voz": "sosigenes",
+   "voz_id": "zJ72ys7tsUtDi2rbhNPg",
+   "modo": "com-tempos",
+   "caracteres": 49,
+   "marca": "1ab4d8deff32a404"
+  },
+  {
+   "arquivo": "parte_07.mp3",
+   "cenas": [
+    15,
+    16
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 330,
+   "marca": "8373904cd1f6f922"
+  },
+  {
+   "arquivo": "parte_08.mp3",
+   "cenas": [
+    17
+   ],
+   "voz": "povo",
+   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "modo": "com-tempos",
+   "caracteres": 34,
+   "marca": "2975faad463db986"
+  },
+  {
+   "arquivo": "parte_09.mp3",
+   "cenas": [
+    18
+   ],
+   "voz": "cesar",
+   "voz_id": "hwnuNyWkl9DjdTFykrN6",
+   "modo": "com-tempos",
+   "caracteres": 101,
+   "marca": "29f509b1692861d6"
+  },
+  {
+   "arquivo": "parte_10.mp3",
+   "cenas": [
+    19,
+    20
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 312,
+   "marca": "a6a2f86222d7ac7f"
+  },
+  {
+   "arquivo": "parte_11.mp3",
+   "cenas": [
+    21
+   ],
+   "voz": "cicero",
+   "voz_id": "X3j2R63Qu4Gdv6dsU2hB",
+   "modo": "com-tempos",
+   "caracteres": 29,
+   "marca": "02f3fa528eff6dc3"
+  },
+  {
+   "arquivo": "parte_12.mp3",
+   "cenas": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1833,
+   "marca": "40a9aef61d088380"
+  },
+  {
+   "arquivo": "parte_13.mp3",
+   "cenas": [
+    35
+   ],
+   "voz": "papa",
+   "voz_id": "Dps47AVoFamqqkDShRDS",
+   "modo": "com-tempos",
+   "caracteres": 47,
+   "marca": "1379a8b1f1428c92"
+  },
+  {
+   "arquivo": "parte_14.mp3",
+   "cenas": [
+    36
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 181,
+   "marca": "bee491a93e6b83e0"
+  },
+  {
+   "arquivo": "parte_15.mp3",
+   "cenas": [
+    37
+   ],
+   "voz": "povo",
+   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "modo": "com-tempos",
+   "caracteres": 35,
+   "marca": "2d73717d756cbc52"
+  },
+  {
+   "arquivo": "parte_16.mp3",
+   "cenas": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1245,
+   "marca": "931fa8730a0141b1"
+  },
+  {
+   "arquivo": "parte_17.mp3",
+   "cenas": [
+    47
+   ],
+   "voz": "ingles",
+   "voz_id": "7i7dgyCkKt4c16dLtwT3",
+   "modo": "com-tempos",
+   "caracteres": 34,
+   "marca": "1681c3e4332e5cd8"
+  },
+  {
+   "arquivo": "parte_18.mp3",
+   "cenas": [
+    48,
+    49,
+    50
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 521,
+   "marca": "c77b258685db2243"
+  },
+  {
+   "arquivo": "parte_19.mp3",
+   "cenas": [
+    51
+   ],
+   "voz": "sueca",
+   "voz_id": "tafm7ExcoJRarAhYvRDv",
+   "modo": "com-tempos",
+   "caracteres": 50,
+   "marca": "d8520529df4be264"
+  },
+  {
+   "arquivo": "parte_20.mp3",
+   "cenas": [
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 992,
+   "marca": "617c714f9ee7db6b"
+  }
+ ]
+}

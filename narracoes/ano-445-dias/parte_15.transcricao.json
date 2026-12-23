@@ -1,0 +1,42 @@
+{
+ "texto": "Ué, eu dormi dez dias!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.12,
+   "texto": "Ué, eu dormi dez dias!",
+   "palavras": [
+    {
+     "w": "Ué,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.95
+    },
+    {
+     "w": "eu",
+     "ini": 0.88,
+     "fim": 1.04,
+     "p": 0.99
+    },
+    {
+     "w": "dormi",
+     "ini": 1.04,
+     "fim": 1.42,
+     "p": 0.98
+    },
+    {
+     "w": "dez",
+     "ini": 1.42,
+     "fim": 1.68,
+     "p": 0.63
+    },
+    {
+     "w": "dias!",
+     "ini": 1.68,
+     "fim": 2.12,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
