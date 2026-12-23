@@ -1,58 +1,40 @@
 {
- "texto": "2285? Nem meu neto vai pular esse carnaval!",
+ "texto": "Patrão, pelo amor de Deus!",
  "segmentos": [
   {
-   "ini": 1.28,
-   "fim": 4.58,
-   "texto": "2285? Nem meu neto vai pular esse carnaval!",
+   "ini": 0.0,
+   "fim": 1.94,
+   "texto": "Patrão, pelo amor de Deus!",
    "palavras": [
     {
-     "w": "2285?",
-     "ini": 1.28,
-     "fim": 1.98,
-     "p": 0.77
+     "w": "Patrão,",
+     "ini": 0.0,
+     "fim": 0.5,
+     "p": 0.88
     },
     {
-     "w": "Nem",
-     "ini": 2.44,
-     "fim": 2.86,
+     "w": "pelo",
+     "ini": 0.98,
+     "fim": 1.1,
      "p": 0.98
     },
     {
-     "w": "meu",
-     "ini": 2.86,
-     "fim": 3.08,
-     "p": 0.86
+     "w": "amor",
+     "ini": 1.1,
+     "fim": 1.42,
+     "p": 1.0
     },
     {
-     "w": "neto",
-     "ini": 3.08,
-     "fim": 3.5,
-     "p": 0.95
+     "w": "de",
+     "ini": 1.42,
+     "fim": 1.62,
+     "p": 1.0
     },
     {
-     "w": "vai",
-     "ini": 3.5,
-     "fim": 3.6,
-     "p": 0.98
-    },
-    {
-     "w": "pular",
-     "ini": 3.6,
-     "fim": 3.88,
-     "p": 0.98
-    },
-    {
-     "w": "esse",
-     "ini": 3.88,
-     "fim": 4.0,
-     "p": 0.95
-    },
-    {
-     "w": "carnaval!",
-     "ini": 4.0,
-     "fim": 4.58,
-     "p": 0.97
+     "w": "Deus!",
+     "ini": 1.62,
+     "fim": 1.94,
+     "p": 0.96
     }
    ]
   }

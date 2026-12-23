@@ -1,1028 +1,749 @@
 {
- "texto": "Exatamente isso! E é aqui que começa a matemática. A quaresma tem 40 dias, mas os domingos não entram na conta. Somando os 6 domingos, a quarta-feira de cinzas cai 46 dias antes da páscoa. E a terça de carnaval é o dia anterior, 47 dias antes da páscoa. Sempre. Ou seja, o carnaval não tem data própria. Ele vem rebocado pela páscoa. Se a páscoa anda, o carnaval vai junto. Então, a pergunta certa é outra. Por que a páscoa muda de data? Porque a páscoa segue a lua. Segundo os evangelhos, Jesus morreu e ressuscitou na época da páscoa judaica, o Pessar, que segue um calendário lunar e cai na lua cheia da primavera do Enisfério Norte. Os primeiros cristãos discutiram por muito tempo qual era o dia certo, até que em 325, no Concilho de Niceia, os bispos decidiram que pôd o mundo e a comemorar no mesmo domingo, sem depender do calendário judaico.",
+ "texto": "Exatamente isso. E o mundo inteiro tem a sua versão. Em francês, esse dia se chama Mardi Gras, terça-feira gorda. Na Inglaterra é o dia da panqueca, o jeito de gastar os ovos e a gordura da casa antes da coaresma. Lá tem até corrida de panqueca. Segundo a tradição, a primeira foi em 1445, quando uma mulher ouviu o sino da igreja e saiu correndo com a frigideira na mão. E aqui no Brasil, o nome antigo era Entrudo, do latim Entróitos. A entrada da coaresma era uma guerra de água, farinha e limões de cheiro, bolinhas de cera cheias de água perfumada. Tão bagunçada que a Câmara do Rio chegou a proibir.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 8.74,
-   "texto": "Exatamente isso! E é aqui que começa a matemática. A quaresma tem 40 dias, mas os domingos não entram na conta.",
+   "fim": 5.98,
+   "texto": "Exatamente isso. E o mundo inteiro tem a sua versão. Em francês, esse dia se chama",
    "palavras": [
     {
      "w": "Exatamente",
      "ini": 0.0,
      "fim": 0.8,
-     "p": 0.82
+     "p": 0.75
     },
     {
-     "w": "isso!",
+     "w": "isso.",
      "ini": 0.8,
-     "fim": 1.34,
-     "p": 0.99
-    },
-    {
-     "w": "E",
-     "ini": 1.84,
-     "fim": 1.96,
-     "p": 0.93
-    },
-    {
-     "w": "é",
-     "ini": 1.96,
-     "fim": 2.06,
-     "p": 1.0
-    },
-    {
-     "w": "aqui",
-     "ini": 2.06,
-     "fim": 2.4,
-     "p": 0.99
-    },
-    {
-     "w": "que",
-     "ini": 2.4,
-     "fim": 2.58,
-     "p": 1.0
-    },
-    {
-     "w": "começa",
-     "ini": 2.58,
-     "fim": 2.96,
-     "p": 0.97
-    },
-    {
-     "w": "a",
-     "ini": 2.96,
-     "fim": 3.18,
-     "p": 0.97
-    },
-    {
-     "w": "matemática.",
-     "ini": 3.18,
-     "fim": 3.72,
-     "p": 0.99
-    },
-    {
-     "w": "A",
-     "ini": 4.22,
-     "fim": 4.38,
-     "p": 0.99
-    },
-    {
-     "w": "quaresma",
-     "ini": 4.38,
-     "fim": 4.92,
-     "p": 0.52
-    },
-    {
-     "w": "tem",
-     "ini": 4.92,
-     "fim": 5.14,
-     "p": 0.99
-    },
-    {
-     "w": "40",
-     "ini": 5.14,
-     "fim": 5.52,
-     "p": 0.97
-    },
-    {
-     "w": "dias,",
-     "ini": 5.52,
-     "fim": 6.06,
-     "p": 1.0
-    },
-    {
-     "w": "mas",
-     "ini": 6.5,
-     "fim": 6.76,
-     "p": 1.0
-    },
-    {
-     "w": "os",
-     "ini": 6.76,
-     "fim": 6.98,
-     "p": 1.0
-    },
-    {
-     "w": "domingos",
-     "ini": 6.98,
-     "fim": 7.54,
+     "fim": 1.26,
      "p": 0.98
     },
     {
-     "w": "não",
-     "ini": 7.54,
-     "fim": 7.88,
-     "p": 1.0
+     "w": "E",
+     "ini": 1.62,
+     "fim": 1.78,
+     "p": 0.97
     },
     {
-     "w": "entram",
-     "ini": 7.88,
-     "fim": 8.26,
+     "w": "o",
+     "ini": 1.78,
+     "fim": 1.88,
      "p": 0.99
     },
     {
-     "w": "na",
-     "ini": 8.26,
-     "fim": 8.42,
+     "w": "mundo",
+     "ini": 1.88,
+     "fim": 2.18,
      "p": 1.0
     },
     {
-     "w": "conta.",
-     "ini": 8.42,
-     "fim": 8.74,
+     "w": "inteiro",
+     "ini": 2.18,
+     "fim": 2.68,
      "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 2.68,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 2.94,
+     "fim": 3.04,
+     "p": 0.97
+    },
+    {
+     "w": "sua",
+     "ini": 3.04,
+     "fim": 3.18,
+     "p": 1.0
+    },
+    {
+     "w": "versão.",
+     "ini": 3.18,
+     "fim": 3.5,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 4.06,
+     "fim": 4.2,
+     "p": 0.98
+    },
+    {
+     "w": "francês,",
+     "ini": 4.2,
+     "fim": 4.82,
+     "p": 0.94
+    },
+    {
+     "w": "esse",
+     "ini": 4.98,
+     "fim": 5.16,
+     "p": 0.92
+    },
+    {
+     "w": "dia",
+     "ini": 5.16,
+     "fim": 5.46,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 5.46,
+     "fim": 5.62,
+     "p": 0.99
+    },
+    {
+     "w": "chama",
+     "ini": 5.62,
+     "fim": 5.98,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 9.18,
-   "fim": 15.16,
-   "texto": "Somando os 6 domingos, a quarta-feira de cinzas cai 46 dias antes da páscoa.",
+   "ini": 5.98,
+   "fim": 12.58,
+   "texto": "Mardi Gras, terça-feira gorda. Na Inglaterra é o dia da panqueca, o jeito de gastar os",
    "palavras": [
     {
-     "w": "Somando",
-     "ini": 9.18,
-     "fim": 9.66,
-     "p": 0.97
+     "w": "Mardi",
+     "ini": 5.98,
+     "fim": 6.54,
+     "p": 0.55
     },
     {
-     "w": "os",
-     "ini": 9.66,
-     "fim": 9.92,
-     "p": 0.97
+     "w": "Gras,",
+     "ini": 6.54,
+     "fim": 6.94,
+     "p": 0.82
     },
     {
-     "w": "6",
-     "ini": 9.92,
-     "fim": 10.06,
-     "p": 0.81
-    },
-    {
-     "w": "domingos,",
-     "ini": 10.06,
-     "fim": 10.72,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 11.0,
-     "fim": 11.12,
-     "p": 0.95
-    },
-    {
-     "w": "quarta",
-     "ini": 11.12,
-     "fim": 11.42,
-     "p": 0.93
+     "w": "terça",
+     "ini": 7.32,
+     "fim": 7.72,
+     "p": 0.96
     },
     {
      "w": "-feira",
-     "ini": 11.42,
-     "fim": 11.74,
-     "p": 0.93
-    },
-    {
-     "w": "de",
-     "ini": 11.74,
-     "fim": 11.9,
-     "p": 1.0
-    },
-    {
-     "w": "cinzas",
-     "ini": 11.9,
-     "fim": 12.32,
-     "p": 0.81
-    },
-    {
-     "w": "cai",
-     "ini": 12.32,
-     "fim": 12.64,
+     "ini": 7.72,
+     "fim": 8.06,
      "p": 0.98
     },
     {
-     "w": "46",
-     "ini": 12.64,
-     "fim": 13.48,
+     "w": "gorda.",
+     "ini": 8.06,
+     "fim": 8.62,
+     "p": 0.74
+    },
+    {
+     "w": "Na",
+     "ini": 9.02,
+     "fim": 9.16,
      "p": 0.99
     },
     {
-     "w": "dias",
-     "ini": 13.48,
-     "fim": 13.98,
+     "w": "Inglaterra",
+     "ini": 9.16,
+     "fim": 9.76,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 9.76,
+     "fim": 10.04,
+     "p": 0.5
+    },
+    {
+     "w": "o",
+     "ini": 10.04,
+     "fim": 10.16,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 10.16,
+     "fim": 10.5,
+     "p": 0.8
+    },
+    {
+     "w": "da",
+     "ini": 10.5,
+     "fim": 10.66,
+     "p": 0.99
+    },
+    {
+     "w": "panqueca,",
+     "ini": 10.66,
+     "fim": 11.24,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 11.54,
+     "fim": 11.66,
+     "p": 0.99
+    },
+    {
+     "w": "jeito",
+     "ini": 11.66,
+     "fim": 11.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 11.82,
+     "fim": 12.04,
      "p": 1.0
     },
     {
-     "w": "antes",
-     "ini": 13.98,
-     "fim": 14.42,
+     "w": "gastar",
+     "ini": 12.04,
+     "fim": 12.4,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 12.4,
+     "fim": 12.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 12.58,
+   "fim": 18.26,
+   "texto": "ovos e a gordura da casa antes da coaresma. Lá tem até corrida de panqueca. Segundo",
+   "palavras": [
+    {
+     "w": "ovos",
+     "ini": 12.58,
+     "fim": 13.0,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 13.0,
+     "fim": 13.12,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 13.12,
+     "fim": 13.2,
+     "p": 0.99
+    },
+    {
+     "w": "gordura",
+     "ini": 13.2,
+     "fim": 13.56,
      "p": 1.0
     },
     {
      "w": "da",
-     "ini": 14.42,
-     "fim": 14.68,
-     "p": 1.0
-    },
-    {
-     "w": "páscoa.",
-     "ini": 14.68,
-     "fim": 15.16,
-     "p": 0.82
-    }
-   ]
-  },
-  {
-   "ini": 15.42,
-   "fim": 21.34,
-   "texto": "E a terça de carnaval é o dia anterior, 47 dias antes da páscoa. Sempre.",
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 15.42,
-     "fim": 15.56,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 15.56,
-     "fim": 15.68,
+     "ini": 13.56,
+     "fim": 13.72,
      "p": 0.99
     },
     {
-     "w": "terça",
-     "ini": 15.68,
+     "w": "casa",
+     "ini": 13.72,
+     "fim": 14.1,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 14.1,
+     "fim": 14.5,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 14.5,
+     "fim": 14.72,
+     "p": 0.99
+    },
+    {
+     "w": "coaresma.",
+     "ini": 14.72,
+     "fim": 15.26,
+     "p": 0.51
+    },
+    {
+     "w": "Lá",
+     "ini": 15.6,
+     "fim": 15.88,
+     "p": 0.82
+    },
+    {
+     "w": "tem",
+     "ini": 15.88,
      "fim": 16.06,
      "p": 0.98
     },
     {
-     "w": "de",
+     "w": "até",
      "ini": 16.06,
-     "fim": 16.18,
+     "fim": 16.32,
+     "p": 1.0
+    },
+    {
+     "w": "corrida",
+     "ini": 16.32,
+     "fim": 16.92,
      "p": 0.99
     },
     {
-     "w": "carnaval",
-     "ini": 16.18,
-     "fim": 16.72,
-     "p": 0.87
-    },
-    {
-     "w": "é",
-     "ini": 16.72,
-     "fim": 16.98,
-     "p": 0.98
-    },
-    {
-     "w": "o",
-     "ini": 16.98,
+     "w": "de",
+     "ini": 16.92,
      "fim": 17.08,
      "p": 1.0
     },
     {
-     "w": "dia",
+     "w": "panqueca.",
      "ini": 17.08,
-     "fim": 17.32,
-     "p": 0.99
-    },
-    {
-     "w": "anterior,",
-     "ini": 17.32,
-     "fim": 17.68,
+     "fim": 17.62,
      "p": 1.0
     },
-    {
-     "w": "47",
-     "ini": 18.28,
-     "fim": 18.78,
-     "p": 0.99
-    },
-    {
-     "w": "dias",
-     "ini": 18.78,
-     "fim": 19.54,
-     "p": 1.0
-    },
-    {
-     "w": "antes",
-     "ini": 19.54,
-     "fim": 19.94,
-     "p": 1.0
-    },
-    {
-     "w": "da",
-     "ini": 19.94,
-     "fim": 20.18,
-     "p": 1.0
-    },
-    {
-     "w": "páscoa.",
-     "ini": 20.18,
-     "fim": 20.68,
-     "p": 1.0
-    },
-    {
-     "w": "Sempre.",
-     "ini": 20.9,
-     "fim": 21.34,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 21.9,
-   "fim": 27.22,
-   "texto": "Ou seja, o carnaval não tem data própria. Ele vem rebocado pela páscoa.",
-   "palavras": [
-    {
-     "w": "Ou",
-     "ini": 21.9,
-     "fim": 22.04,
-     "p": 1.0
-    },
-    {
-     "w": "seja,",
-     "ini": 22.04,
-     "fim": 22.34,
-     "p": 1.0
-    },
-    {
-     "w": "o",
-     "ini": 22.78,
-     "fim": 22.88,
-     "p": 1.0
-    },
-    {
-     "w": "carnaval",
-     "ini": 22.88,
-     "fim": 23.42,
-     "p": 1.0
-    },
-    {
-     "w": "não",
-     "ini": 23.42,
-     "fim": 23.78,
-     "p": 1.0
-    },
-    {
-     "w": "tem",
-     "ini": 23.78,
-     "fim": 24.14,
-     "p": 1.0
-    },
-    {
-     "w": "data",
-     "ini": 24.14,
-     "fim": 24.36,
-     "p": 1.0
-    },
-    {
-     "w": "própria.",
-     "ini": 24.36,
-     "fim": 24.84,
-     "p": 1.0
-    },
-    {
-     "w": "Ele",
-     "ini": 25.2,
-     "fim": 25.42,
-     "p": 0.99
-    },
-    {
-     "w": "vem",
-     "ini": 25.42,
-     "fim": 25.6,
-     "p": 0.99
-    },
-    {
-     "w": "rebocado",
-     "ini": 25.6,
-     "fim": 26.4,
-     "p": 0.63
-    },
-    {
-     "w": "pela",
-     "ini": 26.4,
-     "fim": 26.68,
-     "p": 1.0
-    },
-    {
-     "w": "páscoa.",
-     "ini": 26.68,
-     "fim": 27.22,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 27.22,
-   "fim": 32.34,
-   "texto": "Se a páscoa anda, o carnaval vai junto. Então, a pergunta certa é outra.",
-   "palavras": [
-    {
-     "w": "Se",
-     "ini": 27.22,
-     "fim": 27.72,
-     "p": 0.85
-    },
-    {
-     "w": "a",
-     "ini": 27.72,
-     "fim": 27.84,
-     "p": 0.97
-    },
-    {
-     "w": "páscoa",
-     "ini": 27.84,
-     "fim": 28.22,
-     "p": 0.77
-    },
-    {
-     "w": "anda,",
-     "ini": 28.22,
-     "fim": 28.48,
-     "p": 0.98
-    },
-    {
-     "w": "o",
-     "ini": 28.86,
-     "fim": 28.94,
-     "p": 1.0
-    },
-    {
-     "w": "carnaval",
-     "ini": 28.94,
-     "fim": 29.42,
-     "p": 0.9
-    },
-    {
-     "w": "vai",
-     "ini": 29.42,
-     "fim": 29.6,
-     "p": 1.0
-    },
-    {
-     "w": "junto.",
-     "ini": 29.6,
-     "fim": 29.86,
-     "p": 1.0
-    },
-    {
-     "w": "Então,",
-     "ini": 30.38,
-     "fim": 30.7,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 30.78,
-     "fim": 30.84,
-     "p": 1.0
-    },
-    {
-     "w": "pergunta",
-     "ini": 30.84,
-     "fim": 31.1,
-     "p": 1.0
-    },
-    {
-     "w": "certa",
-     "ini": 31.1,
-     "fim": 31.74,
-     "p": 1.0
-    },
-    {
-     "w": "é",
-     "ini": 31.74,
-     "fim": 32.0,
-     "p": 0.99
-    },
-    {
-     "w": "outra.",
-     "ini": 32.0,
-     "fim": 32.34,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 32.9,
-   "fim": 37.12,
-   "texto": "Por que a páscoa muda de data? Porque a páscoa segue a lua.",
-   "palavras": [
-    {
-     "w": "Por",
-     "ini": 32.9,
-     "fim": 32.94,
-     "p": 0.41
-    },
-    {
-     "w": "que",
-     "ini": 32.94,
-     "fim": 33.3,
-     "p": 0.95
-    },
-    {
-     "w": "a",
-     "ini": 33.3,
-     "fim": 33.46,
-     "p": 0.99
-    },
-    {
-     "w": "páscoa",
-     "ini": 33.46,
-     "fim": 33.94,
-     "p": 0.99
-    },
-    {
-     "w": "muda",
-     "ini": 33.94,
-     "fim": 34.3,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 34.3,
-     "fim": 34.42,
-     "p": 1.0
-    },
-    {
-     "w": "data?",
-     "ini": 34.42,
-     "fim": 34.68,
-     "p": 0.98
-    },
-    {
-     "w": "Porque",
-     "ini": 35.28,
-     "fim": 35.48,
-     "p": 0.84
-    },
-    {
-     "w": "a",
-     "ini": 35.48,
-     "fim": 35.66,
-     "p": 0.99
-    },
-    {
-     "w": "páscoa",
-     "ini": 35.66,
-     "fim": 36.22,
-     "p": 0.99
-    },
-    {
-     "w": "segue",
-     "ini": 36.22,
-     "fim": 36.56,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 36.56,
-     "fim": 36.76,
-     "p": 0.96
-    },
-    {
-     "w": "lua.",
-     "ini": 36.76,
-     "fim": 37.12,
-     "p": 0.72
-    }
-   ]
-  },
-  {
-   "ini": 37.6,
-   "fim": 43.32,
-   "texto": "Segundo os evangelhos, Jesus morreu e ressuscitou na época da páscoa judaica, o Pessar,",
-   "palavras": [
     {
      "w": "Segundo",
-     "ini": 37.6,
-     "fim": 37.98,
-     "p": 0.99
-    },
-    {
-     "w": "os",
-     "ini": 37.98,
-     "fim": 38.16,
-     "p": 0.96
-    },
-    {
-     "w": "evangelhos,",
-     "ini": 38.16,
-     "fim": 38.76,
-     "p": 0.84
-    },
-    {
-     "w": "Jesus",
-     "ini": 39.14,
-     "fim": 39.34,
-     "p": 1.0
-    },
-    {
-     "w": "morreu",
-     "ini": 39.34,
-     "fim": 39.9,
-     "p": 1.0
-    },
-    {
-     "w": "e",
-     "ini": 39.9,
-     "fim": 40.08,
-     "p": 1.0
-    },
-    {
-     "w": "ressuscitou",
-     "ini": 40.08,
-     "fim": 40.68,
-     "p": 0.99
-    },
-    {
-     "w": "na",
-     "ini": 40.68,
-     "fim": 40.88,
-     "p": 0.92
-    },
-    {
-     "w": "época",
-     "ini": 40.88,
-     "fim": 41.18,
-     "p": 1.0
-    },
-    {
-     "w": "da",
-     "ini": 41.18,
-     "fim": 41.4,
-     "p": 1.0
-    },
-    {
-     "w": "páscoa",
-     "ini": 41.4,
-     "fim": 41.9,
-     "p": 0.96
-    },
-    {
-     "w": "judaica,",
-     "ini": 41.9,
-     "fim": 42.42,
-     "p": 0.98
-    },
-    {
-     "w": "o",
-     "ini": 42.72,
-     "fim": 42.82,
-     "p": 0.98
-    },
-    {
-     "w": "Pessar,",
-     "ini": 42.82,
-     "fim": 43.32,
-     "p": 0.61
-    }
-   ]
-  },
-  {
-   "ini": 43.74,
-   "fim": 48.42,
-   "texto": "que segue um calendário lunar e cai na lua cheia da primavera do Enisfério Norte.",
-   "palavras": [
-    {
-     "w": "que",
-     "ini": 43.74,
-     "fim": 43.82,
-     "p": 1.0
-    },
-    {
-     "w": "segue",
-     "ini": 43.82,
-     "fim": 44.12,
-     "p": 1.0
-    },
-    {
-     "w": "um",
-     "ini": 44.12,
-     "fim": 44.28,
-     "p": 0.99
-    },
-    {
-     "w": "calendário",
-     "ini": 44.28,
-     "fim": 44.76,
-     "p": 0.98
-    },
-    {
-     "w": "lunar",
-     "ini": 44.76,
-     "fim": 45.14,
-     "p": 0.98
-    },
-    {
-     "w": "e",
-     "ini": 45.14,
-     "fim": 45.58,
-     "p": 0.97
-    },
-    {
-     "w": "cai",
-     "ini": 45.58,
-     "fim": 45.74,
-     "p": 0.99
-    },
-    {
-     "w": "na",
-     "ini": 45.74,
-     "fim": 45.9,
-     "p": 1.0
-    },
-    {
-     "w": "lua",
-     "ini": 45.9,
-     "fim": 46.1,
-     "p": 0.97
-    },
-    {
-     "w": "cheia",
-     "ini": 46.1,
-     "fim": 46.56,
-     "p": 1.0
-    },
-    {
-     "w": "da",
-     "ini": 46.56,
-     "fim": 46.72,
-     "p": 1.0
-    },
-    {
-     "w": "primavera",
-     "ini": 46.72,
-     "fim": 47.4,
-     "p": 0.95
-    },
-    {
-     "w": "do",
-     "ini": 47.4,
-     "fim": 47.54,
-     "p": 0.99
-    },
-    {
-     "w": "Enisfério",
-     "ini": 47.54,
-     "fim": 47.98,
-     "p": 0.75
-    },
-    {
-     "w": "Norte.",
-     "ini": 47.98,
-     "fim": 48.42,
+     "ini": 17.92,
+     "fim": 18.26,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 48.86,
-   "fim": 53.14,
-   "texto": "Os primeiros cristãos discutiram por muito tempo qual era o dia certo,",
+   "ini": 18.26,
+   "fim": 25.02,
+   "texto": "a tradição, a primeira foi em 1445, quando uma mulher ouviu o sino da igreja e saiu",
    "palavras": [
     {
-     "w": "Os",
-     "ini": 48.86,
-     "fim": 49.04,
-     "p": 1.0
-    },
-    {
-     "w": "primeiros",
-     "ini": 49.04,
-     "fim": 49.38,
-     "p": 0.93
-    },
-    {
-     "w": "cristãos",
-     "ini": 49.38,
-     "fim": 49.92,
+     "w": "a",
+     "ini": 18.26,
+     "fim": 18.4,
      "p": 0.99
     },
     {
-     "w": "discutiram",
-     "ini": 49.92,
-     "fim": 50.6,
+     "w": "tradição,",
+     "ini": 18.4,
+     "fim": 18.86,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 19.18,
+     "fim": 19.24,
      "p": 0.99
     },
     {
-     "w": "por",
-     "ini": 50.6,
-     "fim": 50.84,
-     "p": 0.95
-    },
-    {
-     "w": "muito",
-     "ini": 50.84,
-     "fim": 51.3,
-     "p": 1.0
-    },
-    {
-     "w": "tempo",
-     "ini": 51.3,
-     "fim": 51.76,
-     "p": 1.0
-    },
-    {
-     "w": "qual",
-     "ini": 51.76,
-     "fim": 52.14,
-     "p": 0.98
-    },
-    {
-     "w": "era",
-     "ini": 52.14,
-     "fim": 52.44,
-     "p": 1.0
-    },
-    {
-     "w": "o",
-     "ini": 52.44,
-     "fim": 52.54,
-     "p": 1.0
-    },
-    {
-     "w": "dia",
-     "ini": 52.54,
-     "fim": 52.68,
-     "p": 1.0
-    },
-    {
-     "w": "certo,",
-     "ini": 52.68,
-     "fim": 53.14,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 53.14,
-   "fim": 59.78,
-   "texto": "até que em 325, no Concilho de Niceia, os bispos decidiram que pôd o mundo e a",
-   "palavras": [
-    {
-     "w": "até",
-     "ini": 53.14,
-     "fim": 53.78,
-     "p": 0.11
-    },
-    {
-     "w": "que",
-     "ini": 53.78,
-     "fim": 54.06,
+     "w": "primeira",
+     "ini": 19.24,
+     "fim": 19.54,
      "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 19.54,
+     "fim": 19.86,
+     "p": 1.0
     },
     {
      "w": "em",
-     "ini": 54.06,
-     "fim": 54.22,
-     "p": 0.39
-    },
-    {
-     "w": "325,",
-     "ini": 54.22,
-     "fim": 55.4,
+     "ini": 19.86,
+     "fim": 20.12,
      "p": 0.99
     },
     {
-     "w": "no",
-     "ini": 55.76,
-     "fim": 55.88,
-     "p": 0.99
+     "w": "1445,",
+     "ini": 20.12,
+     "fim": 21.84,
+     "p": 0.91
     },
     {
-     "w": "Concilho",
-     "ini": 55.88,
-     "fim": 56.4,
-     "p": 0.84
-    },
-    {
-     "w": "de",
-     "ini": 56.4,
-     "fim": 56.52,
-     "p": 0.97
-    },
-    {
-     "w": "Niceia,",
-     "ini": 56.52,
-     "fim": 57.04,
-     "p": 0.75
-    },
-    {
-     "w": "os",
-     "ini": 57.36,
-     "fim": 57.52,
+     "w": "quando",
+     "ini": 22.28,
+     "fim": 22.48,
      "p": 1.0
     },
     {
-     "w": "bispos",
-     "ini": 57.52,
-     "fim": 57.88,
-     "p": 0.83
-    },
-    {
-     "w": "decidiram",
-     "ini": 57.88,
-     "fim": 58.52,
+     "w": "uma",
+     "ini": 22.48,
+     "fim": 22.7,
      "p": 1.0
     },
     {
-     "w": "que",
-     "ini": 58.52,
-     "fim": 58.72,
+     "w": "mulher",
+     "ini": 22.7,
+     "fim": 22.92,
      "p": 1.0
     },
     {
-     "w": "pôd",
-     "ini": 58.72,
-     "fim": 59.16,
-     "p": 0.84
+     "w": "ouviu",
+     "ini": 22.92,
+     "fim": 23.52,
+     "p": 0.98
     },
     {
      "w": "o",
-     "ini": 59.16,
-     "fim": 59.3,
-     "p": 0.68
+     "ini": 23.52,
+     "fim": 23.6,
+     "p": 0.99
     },
     {
-     "w": "mundo",
-     "ini": 59.3,
-     "fim": 59.56,
+     "w": "sino",
+     "ini": 23.6,
+     "fim": 23.78,
+     "p": 0.78
+    },
+    {
+     "w": "da",
+     "ini": 23.78,
+     "fim": 23.96,
      "p": 1.0
     },
     {
-     "w": "e",
-     "ini": 59.56,
-     "fim": 59.7,
-     "p": 0.12
+     "w": "igreja",
+     "ini": 23.96,
+     "fim": 24.42,
+     "p": 0.95
     },
     {
-     "w": "a",
-     "ini": 59.7,
-     "fim": 59.78,
-     "p": 0.81
+     "w": "e",
+     "ini": 24.42,
+     "fim": 24.76,
+     "p": 0.92
+    },
+    {
+     "w": "saiu",
+     "ini": 24.76,
+     "fim": 25.02,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 59.78,
-   "fim": 63.62,
-   "texto": "comemorar no mesmo domingo, sem depender do calendário judaico.",
+   "ini": 25.02,
+   "fim": 31.12,
+   "texto": "correndo com a frigideira na mão. E aqui no Brasil, o nome antigo era Entrudo, do latim",
    "palavras": [
     {
-     "w": "comemorar",
-     "ini": 59.78,
-     "fim": 60.36,
+     "w": "correndo",
+     "ini": 25.02,
+     "fim": 25.68,
+     "p": 0.67
+    },
+    {
+     "w": "com",
+     "ini": 25.68,
+     "fim": 25.84,
      "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 25.84,
+     "fim": 25.94,
+     "p": 0.96
+    },
+    {
+     "w": "frigideira",
+     "ini": 25.94,
+     "fim": 26.56,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 26.56,
+     "fim": 26.66,
+     "p": 1.0
+    },
+    {
+     "w": "mão.",
+     "ini": 26.66,
+     "fim": 26.92,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 27.44,
+     "fim": 27.46,
+     "p": 0.86
+    },
+    {
+     "w": "aqui",
+     "ini": 27.46,
+     "fim": 27.64,
+     "p": 0.86
     },
     {
      "w": "no",
-     "ini": 60.36,
-     "fim": 60.48,
+     "ini": 27.64,
+     "fim": 27.76,
+     "p": 0.91
+    },
+    {
+     "w": "Brasil,",
+     "ini": 27.76,
+     "fim": 28.12,
      "p": 0.99
     },
     {
-     "w": "mesmo",
-     "ini": 60.48,
-     "fim": 60.84,
-     "p": 1.0
+     "w": "o",
+     "ini": 28.44,
+     "fim": 28.54,
+     "p": 0.99
     },
     {
-     "w": "domingo,",
-     "ini": 60.84,
-     "fim": 61.42,
-     "p": 1.0
+     "w": "nome",
+     "ini": 28.54,
+     "fim": 28.7,
+     "p": 0.99
     },
     {
-     "w": "sem",
-     "ini": 61.58,
-     "fim": 61.94,
-     "p": 1.0
+     "w": "antigo",
+     "ini": 28.7,
+     "fim": 29.18,
+     "p": 0.99
     },
     {
-     "w": "depender",
-     "ini": 61.94,
-     "fim": 62.42,
-     "p": 1.0
+     "w": "era",
+     "ini": 29.18,
+     "fim": 29.42,
+     "p": 0.99
+    },
+    {
+     "w": "Entrudo,",
+     "ini": 29.42,
+     "fim": 30.28,
+     "p": 0.73
     },
     {
      "w": "do",
-     "ini": 62.42,
-     "fim": 62.62,
+     "ini": 30.58,
+     "fim": 30.66,
+     "p": 0.99
+    },
+    {
+     "w": "latim",
+     "ini": 30.66,
+     "fim": 31.12,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 31.12,
+   "fim": 37.84,
+   "texto": "Entróitos. A entrada da coaresma era uma guerra de água, farinha e limões de cheiro,",
+   "palavras": [
+    {
+     "w": "Entróitos.",
+     "ini": 31.12,
+     "fim": 32.0,
+     "p": 0.48
+    },
+    {
+     "w": "A",
+     "ini": 32.46,
+     "fim": 32.6,
+     "p": 0.91
+    },
+    {
+     "w": "entrada",
+     "ini": 32.6,
+     "fim": 32.96,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 32.96,
+     "fim": 33.64,
+     "p": 0.64
+    },
+    {
+     "w": "coaresma",
+     "ini": 33.64,
+     "fim": 34.24,
+     "p": 0.43
+    },
+    {
+     "w": "era",
+     "ini": 34.24,
+     "fim": 34.7,
+     "p": 0.84
+    },
+    {
+     "w": "uma",
+     "ini": 34.7,
+     "fim": 34.88,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 34.88,
+     "fim": 35.22,
      "p": 1.0
     },
     {
-     "w": "calendário",
-     "ini": 62.62,
-     "fim": 63.14,
+     "w": "de",
+     "ini": 35.22,
+     "fim": 35.48,
+     "p": 1.0
+    },
+    {
+     "w": "água,",
+     "ini": 35.48,
+     "fim": 35.9,
+     "p": 0.99
+    },
+    {
+     "w": "farinha",
+     "ini": 36.1,
+     "fim": 36.62,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 36.62,
+     "fim": 36.84,
+     "p": 0.97
+    },
+    {
+     "w": "limões",
+     "ini": 36.84,
+     "fim": 37.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 37.26,
+     "fim": 37.42,
+     "p": 1.0
+    },
+    {
+     "w": "cheiro,",
+     "ini": 37.42,
+     "fim": 37.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 38.12,
+   "fim": 43.02,
+   "texto": "bolinhas de cera cheias de água perfumada. Tão bagunçada que a Câmara do",
+   "palavras": [
+    {
+     "w": "bolinhas",
+     "ini": 38.12,
+     "fim": 38.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 38.5,
+     "fim": 38.68,
+     "p": 1.0
+    },
+    {
+     "w": "cera",
+     "ini": 38.68,
+     "fim": 39.06,
+     "p": 0.79
+    },
+    {
+     "w": "cheias",
+     "ini": 39.06,
+     "fim": 39.68,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 39.68,
+     "fim": 39.84,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 39.84,
+     "fim": 40.06,
+     "p": 1.0
+    },
+    {
+     "w": "perfumada.",
+     "ini": 40.06,
+     "fim": 40.74,
+     "p": 0.99
+    },
+    {
+     "w": "Tão",
+     "ini": 41.08,
+     "fim": 41.3,
+     "p": 0.79
+    },
+    {
+     "w": "bagunçada",
+     "ini": 41.3,
+     "fim": 42.0,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 42.0,
+     "fim": 42.36,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 42.36,
+     "fim": 42.42,
+     "p": 1.0
+    },
+    {
+     "w": "Câmara",
+     "ini": 42.42,
+     "fim": 42.9,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 42.9,
+     "fim": 43.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 43.02,
+   "fim": 44.42,
+   "texto": "Rio chegou a proibir.",
+   "palavras": [
+    {
+     "w": "Rio",
+     "ini": 43.02,
+     "fim": 43.26,
      "p": 0.94
     },
     {
-     "w": "judaico.",
-     "ini": 63.14,
-     "fim": 63.62,
-     "p": 0.97
+     "w": "chegou",
+     "ini": 43.26,
+     "fim": 43.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 43.58,
+     "fim": 43.78,
+     "p": 0.99
+    },
+    {
+     "w": "proibir.",
+     "ini": 43.78,
+     "fim": 44.42,
+     "p": 0.99
     }
    ]
   }

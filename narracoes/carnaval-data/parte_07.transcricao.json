@@ -1,148 +1,1043 @@
 {
- "texto": "A regra que ficou é esta. A Páscoa é o primeiro domingo depois da primeira lua cheia a partir de 21 de março.",
+ "texto": "Mas voltando à data, é aqui que começa a matemática. A quarezma tem 40 dias, mas os domingos não entram na conta. Somando os 6 domingos, a quarta-feira de cinzas cai 46 dias antes da páscoa. E a terça de carnaval é o dia anterior, 47 dias antes da páscoa. Sempre. Ou seja, o carnaval não tem data própria, ele vem rebocado pela páscoa. Se a páscoa anda, o carnaval vai junto. Então, a pergunta certa é outra. Por que a páscoa muda de data? Porque a páscoa segue a Lua. Segundo os evangelhos, Jesus morreu e ressuscitou na época da páscoa judaica, o Péssar, que segue um calendário lunar e cai na Lua cheia da primavera do hemisfério norte. Os primeiros cristãos discutiram por muito tempo qual era o dia certo. Até que, em 325, no Concilho de Niceia, os bispos decidiram que todo mundo ia comemorar no mesmo domingo, sem depender do calendário judaico.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 8.58,
-   "texto": "A regra que ficou é esta. A Páscoa é o primeiro domingo depois da primeira lua cheia a partir de 21 de março.",
+   "fim": 3.46,
+   "texto": "Mas voltando à data, é aqui que começa a matemática.",
    "palavras": [
     {
-     "w": "A",
+     "w": "Mas",
      "ini": 0.0,
-     "fim": 0.18,
-     "p": 0.96
+     "fim": 0.24,
+     "p": 0.67
     },
     {
-     "w": "regra",
-     "ini": 0.18,
-     "fim": 0.5,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 0.5,
-     "fim": 0.62,
-     "p": 1.0
-    },
-    {
-     "w": "ficou",
-     "ini": 0.62,
-     "fim": 0.98,
-     "p": 1.0
-    },
-    {
-     "w": "é",
-     "ini": 0.98,
-     "fim": 1.34,
-     "p": 0.99
-    },
-    {
-     "w": "esta.",
-     "ini": 1.34,
-     "fim": 1.7,
-     "p": 0.98
-    },
-    {
-     "w": "A",
-     "ini": 2.16,
-     "fim": 2.28,
+     "w": "voltando",
+     "ini": 0.24,
+     "fim": 0.72,
      "p": 0.89
     },
     {
-     "w": "Páscoa",
-     "ini": 2.28,
-     "fim": 2.9,
-     "p": 0.86
+     "w": "à",
+     "ini": 0.72,
+     "fim": 0.9,
+     "p": 0.84
+    },
+    {
+     "w": "data,",
+     "ini": 0.9,
+     "fim": 1.1,
+     "p": 0.99
     },
     {
      "w": "é",
-     "ini": 2.9,
-     "fim": 3.1,
-     "p": 0.95
+     "ini": 1.46,
+     "fim": 1.74,
+     "p": 0.99
     },
     {
-     "w": "o",
-     "ini": 3.1,
-     "fim": 3.18,
+     "w": "aqui",
+     "ini": 1.74,
+     "fim": 2.1,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 2.1,
+     "fim": 2.3,
+     "p": 1.0
+    },
+    {
+     "w": "começa",
+     "ini": 2.3,
+     "fim": 2.68,
      "p": 0.98
     },
     {
-     "w": "primeiro",
-     "ini": 3.18,
-     "fim": 3.66,
-     "p": 0.94
+     "w": "a",
+     "ini": 2.68,
+     "fim": 2.9,
+     "p": 0.99
     },
     {
-     "w": "domingo",
-     "ini": 3.66,
-     "fim": 4.26,
+     "w": "matemática.",
+     "ini": 2.9,
+     "fim": 3.46,
      "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.82,
+   "fim": 8.2,
+   "texto": "A quarezma tem 40 dias, mas os domingos não entram na conta.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 3.82,
+     "fim": 4.04,
+     "p": 0.98
     },
     {
-     "w": "depois",
-     "ini": 4.26,
-     "fim": 4.72,
-     "p": 0.68
+     "w": "quarezma",
+     "ini": 4.04,
+     "fim": 4.62,
+     "p": 0.67
     },
     {
-     "w": "da",
-     "ini": 4.72,
-     "fim": 5.02,
-     "p": 1.0
+     "w": "tem",
+     "ini": 4.62,
+     "fim": 4.8,
+     "p": 0.99
     },
     {
-     "w": "primeira",
-     "ini": 5.02,
-     "fim": 5.58,
+     "w": "40",
+     "ini": 4.8,
+     "fim": 5.26,
      "p": 0.96
     },
     {
-     "w": "lua",
-     "ini": 5.58,
-     "fim": 6.02,
-     "p": 0.77
+     "w": "dias,",
+     "ini": 5.26,
+     "fim": 5.78,
+     "p": 1.0
     },
     {
-     "w": "cheia",
-     "ini": 6.02,
-     "fim": 6.54,
+     "w": "mas",
+     "ini": 6.1,
+     "fim": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 6.34,
+     "fim": 6.5,
+     "p": 1.0
+    },
+    {
+     "w": "domingos",
+     "ini": 6.5,
+     "fim": 7.04,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 7.04,
+     "fim": 7.38,
+     "p": 1.0
+    },
+    {
+     "w": "entram",
+     "ini": 7.38,
+     "fim": 7.72,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 7.72,
+     "fim": 7.88,
+     "p": 1.0
+    },
+    {
+     "w": "conta.",
+     "ini": 7.88,
+     "fim": 8.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.58,
+   "fim": 14.54,
+   "texto": "Somando os 6 domingos, a quarta-feira de cinzas cai 46 dias antes da páscoa.",
+   "palavras": [
+    {
+     "w": "Somando",
+     "ini": 8.58,
+     "fim": 8.98,
+     "p": 0.97
+    },
+    {
+     "w": "os",
+     "ini": 8.98,
+     "fim": 9.28,
+     "p": 0.8
+    },
+    {
+     "w": "6",
+     "ini": 9.28,
+     "fim": 9.42,
+     "p": 0.85
+    },
+    {
+     "w": "domingos,",
+     "ini": 9.42,
+     "fim": 10.1,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 10.34,
+     "fim": 10.46,
+     "p": 0.94
+    },
+    {
+     "w": "quarta",
+     "ini": 10.46,
+     "fim": 10.78,
+     "p": 0.96
+    },
+    {
+     "w": "-feira",
+     "ini": 10.78,
+     "fim": 11.12,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 11.12,
+     "fim": 11.28,
+     "p": 0.99
+    },
+    {
+     "w": "cinzas",
+     "ini": 11.28,
+     "fim": 11.68,
+     "p": 0.88
+    },
+    {
+     "w": "cai",
+     "ini": 11.68,
+     "fim": 11.98,
+     "p": 0.99
+    },
+    {
+     "w": "46",
+     "ini": 11.98,
+     "fim": 12.76,
+     "p": 0.99
+    },
+    {
+     "w": "dias",
+     "ini": 12.76,
+     "fim": 13.26,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 13.26,
+     "fim": 13.78,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 13.78,
+     "fim": 14.04,
+     "p": 1.0
+    },
+    {
+     "w": "páscoa.",
+     "ini": 14.04,
+     "fim": 14.54,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 14.76,
+   "fim": 20.24,
+   "texto": "E a terça de carnaval é o dia anterior, 47 dias antes da páscoa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 14.76,
+     "fim": 14.94,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 14.94,
+     "fim": 15.02,
+     "p": 0.99
+    },
+    {
+     "w": "terça",
+     "ini": 15.02,
+     "fim": 15.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.42,
+     "fim": 15.54,
+     "p": 0.99
+    },
+    {
+     "w": "carnaval",
+     "ini": 15.54,
+     "fim": 16.12,
+     "p": 0.89
+    },
+    {
+     "w": "é",
+     "ini": 16.12,
+     "fim": 16.42,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 16.42,
+     "fim": 16.52,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 16.52,
+     "fim": 16.74,
+     "p": 0.99
+    },
+    {
+     "w": "anterior,",
+     "ini": 16.74,
+     "fim": 17.1,
+     "p": 1.0
+    },
+    {
+     "w": "47",
+     "ini": 17.64,
+     "fim": 18.2,
+     "p": 0.99
+    },
+    {
+     "w": "dias",
+     "ini": 18.2,
+     "fim": 18.98,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 18.98,
+     "fim": 19.46,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 19.46,
+     "fim": 19.72,
+     "p": 1.0
+    },
+    {
+     "w": "páscoa.",
+     "ini": 19.72,
+     "fim": 20.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.46,
+   "fim": 26.44,
+   "texto": "Sempre. Ou seja, o carnaval não tem data própria, ele vem rebocado pela páscoa.",
+   "palavras": [
+    {
+     "w": "Sempre.",
+     "ini": 20.46,
+     "fim": 20.92,
+     "p": 0.97
+    },
+    {
+     "w": "Ou",
+     "ini": 21.38,
+     "fim": 21.52,
+     "p": 1.0
+    },
+    {
+     "w": "seja,",
+     "ini": 21.52,
+     "fim": 21.84,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 22.22,
+     "fim": 22.3,
+     "p": 1.0
+    },
+    {
+     "w": "carnaval",
+     "ini": 22.3,
+     "fim": 22.82,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 22.82,
+     "fim": 23.16,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 23.16,
+     "fim": 23.5,
+     "p": 1.0
+    },
+    {
+     "w": "data",
+     "ini": 23.5,
+     "fim": 23.68,
+     "p": 0.99
+    },
+    {
+     "w": "própria,",
+     "ini": 23.68,
+     "fim": 24.16,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 24.52,
+     "fim": 24.68,
+     "p": 0.97
+    },
+    {
+     "w": "vem",
+     "ini": 24.68,
+     "fim": 24.84,
+     "p": 0.99
+    },
+    {
+     "w": "rebocado",
+     "ini": 24.84,
+     "fim": 25.62,
+     "p": 0.61
+    },
+    {
+     "w": "pela",
+     "ini": 25.62,
+     "fim": 25.88,
+     "p": 1.0
+    },
+    {
+     "w": "páscoa.",
+     "ini": 25.88,
+     "fim": 26.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.68,
+   "fim": 28.96,
+   "texto": "Se a páscoa anda, o carnaval vai junto.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 26.68,
+     "fim": 26.84,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 6.54,
-     "fim": 6.76,
-     "p": 0.52
-    },
-    {
-     "w": "partir",
-     "ini": 6.76,
-     "fim": 7.06,
+     "ini": 26.84,
+     "fim": 26.96,
      "p": 1.0
     },
     {
-     "w": "de",
-     "ini": 7.06,
-     "fim": 7.34,
+     "w": "páscoa",
+     "ini": 26.96,
+     "fim": 27.34,
      "p": 1.0
     },
     {
-     "w": "21",
-     "ini": 7.34,
-     "fim": 7.78,
-     "p": 0.97
-    },
-    {
-     "w": "de",
-     "ini": 7.78,
-     "fim": 8.14,
+     "w": "anda,",
+     "ini": 27.34,
+     "fim": 27.62,
      "p": 0.99
     },
     {
-     "w": "março.",
-     "ini": 8.14,
-     "fim": 8.58,
+     "w": "o",
+     "ini": 27.94,
+     "fim": 28.06,
+     "p": 1.0
+    },
+    {
+     "w": "carnaval",
+     "ini": 28.06,
+     "fim": 28.54,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 28.54,
+     "fim": 28.7,
+     "p": 1.0
+    },
+    {
+     "w": "junto.",
+     "ini": 28.7,
+     "fim": 28.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.96,
+   "fim": 31.2,
+   "texto": "Então, a pergunta certa é outra.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 28.96,
+     "fim": 29.62,
+     "p": 0.64
+    },
+    {
+     "w": "a",
+     "ini": 29.78,
+     "fim": 29.82,
+     "p": 0.99
+    },
+    {
+     "w": "pergunta",
+     "ini": 29.82,
+     "fim": 30.08,
+     "p": 1.0
+    },
+    {
+     "w": "certa",
+     "ini": 30.08,
+     "fim": 30.66,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 30.66,
+     "fim": 30.88,
+     "p": 1.0
+    },
+    {
+     "w": "outra.",
+     "ini": 30.88,
+     "fim": 31.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.56,
+   "fim": 33.5,
+   "texto": "Por que a páscoa muda de data?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 31.56,
+     "fim": 31.72,
+     "p": 0.25
+    },
+    {
+     "w": "que",
+     "ini": 31.72,
+     "fim": 32.08,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 32.08,
+     "fim": 32.28,
+     "p": 0.98
+    },
+    {
+     "w": "páscoa",
+     "ini": 32.28,
+     "fim": 32.68,
+     "p": 0.79
+    },
+    {
+     "w": "muda",
+     "ini": 32.68,
+     "fim": 33.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.12,
+     "fim": 33.26,
+     "p": 1.0
+    },
+    {
+     "w": "data?",
+     "ini": 33.26,
+     "fim": 33.5,
      "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 34.06,
+   "fim": 35.92,
+   "texto": "Porque a páscoa segue a Lua.",
+   "palavras": [
+    {
+     "w": "Porque",
+     "ini": 34.06,
+     "fim": 34.26,
+     "p": 0.8
+    },
+    {
+     "w": "a",
+     "ini": 34.26,
+     "fim": 34.46,
+     "p": 0.99
+    },
+    {
+     "w": "páscoa",
+     "ini": 34.46,
+     "fim": 35.0,
+     "p": 0.99
+    },
+    {
+     "w": "segue",
+     "ini": 35.0,
+     "fim": 35.42,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 35.42,
+     "fim": 35.6,
+     "p": 0.97
+    },
+    {
+     "w": "Lua.",
+     "ini": 35.6,
+     "fim": 35.92,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 36.34,
+   "fim": 41.28,
+   "texto": "Segundo os evangelhos, Jesus morreu e ressuscitou na época da páscoa judaica,",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 36.34,
+     "fim": 36.74,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 36.74,
+     "fim": 36.94,
+     "p": 0.94
+    },
+    {
+     "w": "evangelhos,",
+     "ini": 36.94,
+     "fim": 37.58,
+     "p": 0.86
+    },
+    {
+     "w": "Jesus",
+     "ini": 37.92,
+     "fim": 38.12,
+     "p": 1.0
+    },
+    {
+     "w": "morreu",
+     "ini": 38.12,
+     "fim": 38.68,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 38.68,
+     "fim": 38.88,
+     "p": 1.0
+    },
+    {
+     "w": "ressuscitou",
+     "ini": 38.88,
+     "fim": 39.58,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 39.58,
+     "fim": 39.8,
+     "p": 0.87
+    },
+    {
+     "w": "época",
+     "ini": 39.8,
+     "fim": 40.1,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 40.1,
+     "fim": 40.3,
+     "p": 0.99
+    },
+    {
+     "w": "páscoa",
+     "ini": 40.3,
+     "fim": 40.74,
+     "p": 0.96
+    },
+    {
+     "w": "judaica,",
+     "ini": 40.74,
+     "fim": 41.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 41.6,
+   "fim": 47.16,
+   "texto": "o Péssar, que segue um calendário lunar e cai na Lua cheia da primavera do hemisfério norte.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 41.6,
+     "fim": 41.7,
+     "p": 0.98
+    },
+    {
+     "w": "Péssar,",
+     "ini": 41.7,
+     "fim": 42.2,
+     "p": 0.73
+    },
+    {
+     "w": "que",
+     "ini": 42.54,
+     "fim": 42.62,
+     "p": 1.0
+    },
+    {
+     "w": "segue",
+     "ini": 42.62,
+     "fim": 42.92,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 42.92,
+     "fim": 43.1,
+     "p": 0.99
+    },
+    {
+     "w": "calendário",
+     "ini": 43.1,
+     "fim": 43.6,
+     "p": 0.98
+    },
+    {
+     "w": "lunar",
+     "ini": 43.6,
+     "fim": 43.96,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 43.96,
+     "fim": 44.42,
+     "p": 0.93
+    },
+    {
+     "w": "cai",
+     "ini": 44.42,
+     "fim": 44.62,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 44.62,
+     "fim": 44.8,
+     "p": 1.0
+    },
+    {
+     "w": "Lua",
+     "ini": 44.8,
+     "fim": 45.02,
+     "p": 0.97
+    },
+    {
+     "w": "cheia",
+     "ini": 45.02,
+     "fim": 45.44,
+     "p": 0.92
+    },
+    {
+     "w": "da",
+     "ini": 45.44,
+     "fim": 45.6,
+     "p": 1.0
+    },
+    {
+     "w": "primavera",
+     "ini": 45.6,
+     "fim": 46.26,
+     "p": 0.9
+    },
+    {
+     "w": "do",
+     "ini": 46.26,
+     "fim": 46.38,
+     "p": 0.99
+    },
+    {
+     "w": "hemisfério",
+     "ini": 46.38,
+     "fim": 46.8,
+     "p": 0.87
+    },
+    {
+     "w": "norte.",
+     "ini": 46.8,
+     "fim": 47.16,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 47.58,
+   "fim": 51.78,
+   "texto": "Os primeiros cristãos discutiram por muito tempo qual era o dia certo.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 47.58,
+     "fim": 47.72,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 47.72,
+     "fim": 48.1,
+     "p": 0.96
+    },
+    {
+     "w": "cristãos",
+     "ini": 48.1,
+     "fim": 48.66,
+     "p": 0.99
+    },
+    {
+     "w": "discutiram",
+     "ini": 48.66,
+     "fim": 49.34,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 49.34,
+     "fim": 49.56,
+     "p": 0.96
+    },
+    {
+     "w": "muito",
+     "ini": 49.56,
+     "fim": 50.0,
+     "p": 1.0
+    },
+    {
+     "w": "tempo",
+     "ini": 50.0,
+     "fim": 50.42,
+     "p": 1.0
+    },
+    {
+     "w": "qual",
+     "ini": 50.42,
+     "fim": 50.78,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 50.78,
+     "fim": 51.08,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 51.08,
+     "fim": 51.16,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 51.16,
+     "fim": 51.32,
+     "p": 1.0
+    },
+    {
+     "w": "certo.",
+     "ini": 51.32,
+     "fim": 51.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.1,
+   "fim": 55.92,
+   "texto": "Até que, em 325, no Concilho de Niceia,",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 52.1,
+     "fim": 52.42,
+     "p": 1.0
+    },
+    {
+     "w": "que,",
+     "ini": 52.42,
+     "fim": 52.68,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 52.9,
+     "fim": 53.06,
+     "p": 1.0
+    },
+    {
+     "w": "325,",
+     "ini": 53.06,
+     "fim": 54.22,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 54.6,
+     "fim": 54.7,
+     "p": 0.99
+    },
+    {
+     "w": "Concilho",
+     "ini": 54.7,
+     "fim": 55.24,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 55.24,
+     "fim": 55.38,
+     "p": 1.0
+    },
+    {
+     "w": "Niceia,",
+     "ini": 55.38,
+     "fim": 55.92,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 55.92,
+   "fim": 62.42,
+   "texto": "os bispos decidiram que todo mundo ia comemorar no mesmo domingo, sem depender do calendário judaico.",
+   "palavras": [
+    {
+     "w": "os",
+     "ini": 55.92,
+     "fim": 56.3,
+     "p": 0.82
+    },
+    {
+     "w": "bispos",
+     "ini": 56.3,
+     "fim": 56.68,
+     "p": 0.79
+    },
+    {
+     "w": "decidiram",
+     "ini": 56.68,
+     "fim": 57.32,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 57.32,
+     "fim": 57.52,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 57.52,
+     "fim": 57.86,
+     "p": 1.0
+    },
+    {
+     "w": "mundo",
+     "ini": 57.86,
+     "fim": 58.28,
+     "p": 0.97
+    },
+    {
+     "w": "ia",
+     "ini": 58.28,
+     "fim": 58.5,
+     "p": 0.95
+    },
+    {
+     "w": "comemorar",
+     "ini": 58.5,
+     "fim": 59.16,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 59.16,
+     "fim": 59.28,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 59.28,
+     "fim": 59.62,
+     "p": 1.0
+    },
+    {
+     "w": "domingo,",
+     "ini": 59.62,
+     "fim": 60.22,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 60.36,
+     "fim": 60.7,
+     "p": 1.0
+    },
+    {
+     "w": "depender",
+     "ini": 60.7,
+     "fim": 61.18,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 61.18,
+     "fim": 61.42,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 61.42,
+     "fim": 61.94,
+     "p": 0.97
+    },
+    {
+     "w": "judaico.",
+     "ini": 61.94,
+     "fim": 62.42,
+     "p": 0.99
     }
    ]
   }

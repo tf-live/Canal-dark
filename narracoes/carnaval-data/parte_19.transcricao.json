@@ -1,52 +1,58 @@
 {
- "texto": "Viu? Eu disse que mandava no Carnaval!",
+ "texto": "2285? Nem meu neto vai pular esse carnaval!",
  "segmentos": [
   {
-   "ini": 0.0,
-   "fim": 2.62,
-   "texto": "Viu? Eu disse que mandava no Carnaval!",
+   "ini": 1.28,
+   "fim": 4.58,
+   "texto": "2285? Nem meu neto vai pular esse carnaval!",
    "palavras": [
     {
-     "w": "Viu?",
-     "ini": 0.0,
-     "fim": 0.38,
-     "p": 0.66
+     "w": "2285?",
+     "ini": 1.28,
+     "fim": 1.98,
+     "p": 0.77
     },
     {
-     "w": "Eu",
-     "ini": 0.72,
-     "fim": 0.86,
-     "p": 0.92
-    },
-    {
-     "w": "disse",
-     "ini": 0.86,
-     "fim": 1.26,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 1.26,
-     "fim": 1.5,
-     "p": 0.99
-    },
-    {
-     "w": "mandava",
-     "ini": 1.5,
-     "fim": 1.92,
-     "p": 0.97
-    },
-    {
-     "w": "no",
-     "ini": 1.92,
-     "fim": 2.06,
+     "w": "Nem",
+     "ini": 2.44,
+     "fim": 2.86,
      "p": 0.98
     },
     {
-     "w": "Carnaval!",
-     "ini": 2.06,
-     "fim": 2.62,
+     "w": "meu",
+     "ini": 2.86,
+     "fim": 3.08,
      "p": 0.86
+    },
+    {
+     "w": "neto",
+     "ini": 3.08,
+     "fim": 3.5,
+     "p": 0.95
+    },
+    {
+     "w": "vai",
+     "ini": 3.5,
+     "fim": 3.6,
+     "p": 0.98
+    },
+    {
+     "w": "pular",
+     "ini": 3.6,
+     "fim": 3.88,
+     "p": 0.98
+    },
+    {
+     "w": "esse",
+     "ini": 3.88,
+     "fim": 4.0,
+     "p": 0.95
+    },
+    {
+     "w": "carnaval!",
+     "ini": 4.0,
+     "fim": 4.58,
+     "p": 0.97
     }
    ]
   }

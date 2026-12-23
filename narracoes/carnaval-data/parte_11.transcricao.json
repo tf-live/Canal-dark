@@ -1,283 +1,871 @@
 {
- "texto": "E essa tabela tem dono, o Papa Gregório XIII. Lembra dele do vídeo do ano que teve 445 dias? Em 1582, o calendário estava tão atrasado que o equinócio já caía por volta de 11 de março, e a Páscoa estava escorregando.",
+ "texto": "Os historiadores ainda discutem quanto dessa fórmula saiu mesmo de Nisseia, mas é ela que vale até hoje. Só que tem um detalhe que quase ninguém sabe. A igreja não usa a Lua do Céu, usa uma Lua de tabela, calculada com séculos de antecedência. E o equinócio, que marca a primavera lá no hemisfério norte, também tem data fixa, 21 de março, mesmo quando, de verdade, cai em outro dia. Quase sempre dá na mesma. Mas em 2019 não deu. A Lua Cheia do Céu apareceu logo depois do equinócio, e a Páscoa deveria ter caído em 24 de março. Pela tabela foi em 21 de abril. Resultado, o Carnaval de 2019 foi em 5 de março. Pela Lua do Céu teria sido em 5 de fevereiro, um mês inteiro de diferença.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 3.42,
-   "texto": "E essa tabela tem dono, o Papa Gregório XIII.",
+   "fim": 7.04,
+   "texto": "Os historiadores ainda discutem quanto dessa fórmula saiu mesmo de Nisseia, mas é ela que vale até hoje.",
    "palavras": [
     {
-     "w": "E",
+     "w": "Os",
      "ini": 0.0,
-     "fim": 0.16,
-     "p": 0.77
+     "fim": 0.18,
+     "p": 0.74
     },
     {
-     "w": "essa",
-     "ini": 0.16,
-     "fim": 0.4,
-     "p": 0.86
+     "w": "historiadores",
+     "ini": 0.18,
+     "fim": 0.76,
+     "p": 0.98
     },
     {
-     "w": "tabela",
-     "ini": 0.4,
-     "fim": 0.88,
+     "w": "ainda",
+     "ini": 0.76,
+     "fim": 1.14,
+     "p": 0.99
+    },
+    {
+     "w": "discutem",
+     "ini": 1.14,
+     "fim": 1.86,
+     "p": 0.96
+    },
+    {
+     "w": "quanto",
+     "ini": 1.86,
+     "fim": 2.3,
+     "p": 0.95
+    },
+    {
+     "w": "dessa",
+     "ini": 2.3,
+     "fim": 2.66,
+     "p": 0.91
+    },
+    {
+     "w": "fórmula",
+     "ini": 2.66,
+     "fim": 3.26,
+     "p": 0.98
+    },
+    {
+     "w": "saiu",
+     "ini": 3.26,
+     "fim": 3.66,
+     "p": 0.96
+    },
+    {
+     "w": "mesmo",
+     "ini": 3.66,
+     "fim": 4.0,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 4.0,
+     "fim": 4.24,
+     "p": 0.98
+    },
+    {
+     "w": "Nisseia,",
+     "ini": 4.24,
+     "fim": 4.82,
+     "p": 0.64
+    },
+    {
+     "w": "mas",
+     "ini": 5.18,
+     "fim": 5.46,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 5.46,
+     "fim": 5.68,
+     "p": 0.98
+    },
+    {
+     "w": "ela",
+     "ini": 5.68,
+     "fim": 5.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 5.92,
+     "fim": 6.08,
+     "p": 1.0
+    },
+    {
+     "w": "vale",
+     "ini": 6.08,
+     "fim": 6.38,
+     "p": 0.98
+    },
+    {
+     "w": "até",
+     "ini": 6.38,
+     "fim": 6.68,
+     "p": 1.0
+    },
+    {
+     "w": "hoje.",
+     "ini": 6.68,
+     "fim": 7.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.42,
+   "fim": 9.98,
+   "texto": "Só que tem um detalhe que quase ninguém sabe.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 7.42,
+     "fim": 7.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 7.64,
+     "fim": 7.78,
      "p": 1.0
     },
     {
      "w": "tem",
-     "ini": 0.88,
-     "fim": 1.08,
+     "ini": 7.78,
+     "fim": 7.92,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 7.92,
+     "fim": 8.06,
      "p": 1.0
     },
     {
-     "w": "dono,",
-     "ini": 1.08,
-     "fim": 1.54,
-     "p": 0.96
+     "w": "detalhe",
+     "ini": 8.06,
+     "fim": 8.5,
+     "p": 1.0
     },
     {
-     "w": "o",
-     "ini": 1.84,
-     "fim": 1.94,
-     "p": 0.97
+     "w": "que",
+     "ini": 8.5,
+     "fim": 8.62,
+     "p": 0.99
     },
     {
-     "w": "Papa",
-     "ini": 1.94,
-     "fim": 2.24,
-     "p": 0.87
+     "w": "quase",
+     "ini": 8.62,
+     "fim": 9.1,
+     "p": 0.99
     },
     {
-     "w": "Gregório",
-     "ini": 2.24,
-     "fim": 2.94,
+     "w": "ninguém",
+     "ini": 9.1,
+     "fim": 9.48,
+     "p": 1.0
+    },
+    {
+     "w": "sabe.",
+     "ini": 9.48,
+     "fim": 9.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.5,
+   "fim": 16.96,
+   "texto": "A igreja não usa a Lua do Céu, usa uma Lua de tabela, calculada com séculos de antecedência.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 10.5,
+     "fim": 10.62,
+     "p": 0.99
+    },
+    {
+     "w": "igreja",
+     "ini": 10.62,
+     "fim": 11.12,
      "p": 0.92
     },
     {
-     "w": "XIII.",
-     "ini": 2.94,
-     "fim": 3.42,
+     "w": "não",
+     "ini": 11.12,
+     "fim": 11.56,
+     "p": 0.99
+    },
+    {
+     "w": "usa",
+     "ini": 11.56,
+     "fim": 12.0,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 12.0,
+     "fim": 12.16,
+     "p": 0.98
+    },
+    {
+     "w": "Lua",
+     "ini": 12.16,
+     "fim": 12.32,
+     "p": 0.92
+    },
+    {
+     "w": "do",
+     "ini": 12.32,
+     "fim": 12.46,
+     "p": 0.98
+    },
+    {
+     "w": "Céu,",
+     "ini": 12.46,
+     "fim": 12.8,
+     "p": 0.88
+    },
+    {
+     "w": "usa",
+     "ini": 13.08,
+     "fim": 13.32,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 13.32,
+     "fim": 13.54,
+     "p": 0.99
+    },
+    {
+     "w": "Lua",
+     "ini": 13.54,
+     "fim": 13.8,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 13.8,
+     "fim": 13.94,
+     "p": 1.0
+    },
+    {
+     "w": "tabela,",
+     "ini": 13.94,
+     "fim": 14.46,
+     "p": 0.76
+    },
+    {
+     "w": "calculada",
+     "ini": 14.74,
+     "fim": 15.24,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 15.24,
+     "fim": 15.44,
+     "p": 1.0
+    },
+    {
+     "w": "séculos",
+     "ini": 15.44,
+     "fim": 16.06,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 16.06,
+     "fim": 16.28,
+     "p": 1.0
+    },
+    {
+     "w": "antecedência.",
+     "ini": 16.28,
+     "fim": 16.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.34,
+   "fim": 24.04,
+   "texto": "E o equinócio, que marca a primavera lá no hemisfério norte, também tem data fixa, 21 de março,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 17.34,
+     "fim": 17.5,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 17.5,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "equinócio,",
+     "ini": 17.56,
+     "fim": 18.2,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 18.4,
+     "fim": 18.5,
+     "p": 1.0
+    },
+    {
+     "w": "marca",
+     "ini": 18.5,
+     "fim": 18.72,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.72,
+     "fim": 18.94,
+     "p": 0.98
+    },
+    {
+     "w": "primavera",
+     "ini": 18.94,
+     "fim": 19.56,
+     "p": 0.91
+    },
+    {
+     "w": "lá",
+     "ini": 19.56,
+     "fim": 19.84,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 19.84,
+     "fim": 19.98,
+     "p": 0.99
+    },
+    {
+     "w": "hemisfério",
+     "ini": 19.98,
+     "fim": 20.38,
+     "p": 0.92
+    },
+    {
+     "w": "norte,",
+     "ini": 20.38,
+     "fim": 20.74,
+     "p": 0.94
+    },
+    {
+     "w": "também",
+     "ini": 21.06,
+     "fim": 21.38,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 21.38,
+     "fim": 21.72,
+     "p": 0.99
+    },
+    {
+     "w": "data",
+     "ini": 21.72,
+     "fim": 21.9,
+     "p": 0.97
+    },
+    {
+     "w": "fixa,",
+     "ini": 21.9,
+     "fim": 22.46,
+     "p": 0.99
+    },
+    {
+     "w": "21",
+     "ini": 22.8,
+     "fim": 23.2,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 23.2,
+     "fim": 23.6,
+     "p": 0.99
+    },
+    {
+     "w": "março,",
+     "ini": 23.6,
+     "fim": 24.04,
      "p": 0.95
     }
    ]
   },
   {
-   "ini": 3.9,
-   "fim": 7.86,
-   "texto": "Lembra dele do vídeo do ano que teve 445 dias?",
+   "ini": 24.28,
+   "fim": 28.8,
+   "texto": "mesmo quando, de verdade, cai em outro dia. Quase sempre dá na mesma.",
    "palavras": [
     {
-     "w": "Lembra",
-     "ini": 3.9,
-     "fim": 4.18,
-     "p": 0.99
-    },
-    {
-     "w": "dele",
-     "ini": 4.18,
-     "fim": 4.42,
-     "p": 0.99
-    },
-    {
-     "w": "do",
-     "ini": 4.42,
-     "fim": 4.84,
-     "p": 0.5
-    },
-    {
-     "w": "vídeo",
-     "ini": 4.84,
-     "fim": 5.08,
+     "w": "mesmo",
+     "ini": 24.28,
+     "fim": 24.68,
      "p": 1.0
     },
     {
-     "w": "do",
-     "ini": 5.08,
-     "fim": 5.3,
-     "p": 1.0
-    },
-    {
-     "w": "ano",
-     "ini": 5.3,
-     "fim": 5.48,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 5.48,
-     "fim": 5.66,
-     "p": 0.91
-    },
-    {
-     "w": "teve",
-     "ini": 5.66,
-     "fim": 5.88,
-     "p": 1.0
-    },
-    {
-     "w": "445",
-     "ini": 5.88,
-     "fim": 7.18,
-     "p": 0.97
-    },
-    {
-     "w": "dias?",
-     "ini": 7.18,
-     "fim": 7.86,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 8.52,
-   "fim": 12.56,
-   "texto": "Em 1582, o calendário estava tão atrasado",
-   "palavras": [
-    {
-     "w": "Em",
-     "ini": 8.52,
-     "fim": 8.74,
-     "p": 1.0
-    },
-    {
-     "w": "1582,",
-     "ini": 8.74,
-     "fim": 10.08,
-     "p": 0.96
-    },
-    {
-     "w": "o",
-     "ini": 10.56,
-     "fim": 10.64,
-     "p": 1.0
-    },
-    {
-     "w": "calendário",
-     "ini": 10.64,
-     "fim": 11.1,
-     "p": 0.99
-    },
-    {
-     "w": "estava",
-     "ini": 11.1,
-     "fim": 11.36,
-     "p": 1.0
-    },
-    {
-     "w": "tão",
-     "ini": 11.36,
-     "fim": 11.84,
-     "p": 0.99
-    },
-    {
-     "w": "atrasado",
-     "ini": 11.84,
-     "fim": 12.56,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 12.56,
-   "fim": 18.08,
-   "texto": "que o equinócio já caía por volta de 11 de março, e a Páscoa estava escorregando.",
-   "palavras": [
-    {
-     "w": "que",
-     "ini": 12.56,
-     "fim": 12.84,
-     "p": 0.84
-    },
-    {
-     "w": "o",
-     "ini": 12.84,
-     "fim": 12.92,
-     "p": 0.99
-    },
-    {
-     "w": "equinócio",
-     "ini": 12.92,
-     "fim": 13.48,
-     "p": 0.93
-    },
-    {
-     "w": "já",
-     "ini": 13.48,
-     "fim": 13.66,
-     "p": 0.97
-    },
-    {
-     "w": "caía",
-     "ini": 13.66,
-     "fim": 13.98,
-     "p": 0.85
-    },
-    {
-     "w": "por",
-     "ini": 13.98,
-     "fim": 14.16,
-     "p": 1.0
-    },
-    {
-     "w": "volta",
-     "ini": 14.16,
-     "fim": 14.48,
+     "w": "quando,",
+     "ini": 24.68,
+     "fim": 25.02,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 14.48,
-     "fim": 14.72,
+     "ini": 25.2,
+     "fim": 25.28,
      "p": 1.0
     },
     {
-     "w": "11",
-     "ini": 14.72,
-     "fim": 15.1,
+     "w": "verdade,",
+     "ini": 25.28,
+     "fim": 25.68,
+     "p": 1.0
+    },
+    {
+     "w": "cai",
+     "ini": 25.98,
+     "fim": 26.14,
+     "p": 0.65
+    },
+    {
+     "w": "em",
+     "ini": 26.14,
+     "fim": 26.32,
      "p": 0.94
     },
     {
-     "w": "de",
-     "ini": 15.1,
-     "fim": 15.34,
+     "w": "outro",
+     "ini": 26.32,
+     "fim": 26.58,
+     "p": 1.0
+    },
+    {
+     "w": "dia.",
+     "ini": 26.58,
+     "fim": 26.94,
+     "p": 1.0
+    },
+    {
+     "w": "Quase",
+     "ini": 27.28,
+     "fim": 27.62,
      "p": 0.99
     },
     {
-     "w": "março,",
-     "ini": 15.34,
-     "fim": 15.82,
-     "p": 0.98
+     "w": "sempre",
+     "ini": 27.62,
+     "fim": 28.12,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 28.12,
+     "fim": 28.36,
+     "p": 0.94
+    },
+    {
+     "w": "na",
+     "ini": 28.36,
+     "fim": 28.44,
+     "p": 0.99
+    },
+    {
+     "w": "mesma.",
+     "ini": 28.44,
+     "fim": 28.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.8,
+   "fim": 31.68,
+   "texto": "Mas em 2019 não deu.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 28.8,
+     "fim": 29.42,
+     "p": 0.13
+    },
+    {
+     "w": "em",
+     "ini": 29.42,
+     "fim": 29.74,
+     "p": 0.68
+    },
+    {
+     "w": "2019",
+     "ini": 29.74,
+     "fim": 30.78,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 30.78,
+     "fim": 31.44,
+     "p": 0.71
+    },
+    {
+     "w": "deu.",
+     "ini": 31.44,
+     "fim": 31.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.08,
+   "fim": 39.08,
+   "texto": "A Lua Cheia do Céu apareceu logo depois do equinócio, e a Páscoa deveria ter caído em 24 de março.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 32.08,
+     "fim": 32.22,
+     "p": 0.99
+    },
+    {
+     "w": "Lua",
+     "ini": 32.22,
+     "fim": 32.4,
+     "p": 0.88
+    },
+    {
+     "w": "Cheia",
+     "ini": 32.4,
+     "fim": 32.82,
+     "p": 0.86
+    },
+    {
+     "w": "do",
+     "ini": 32.82,
+     "fim": 32.94,
+     "p": 0.95
+    },
+    {
+     "w": "Céu",
+     "ini": 32.94,
+     "fim": 33.34,
+     "p": 0.93
+    },
+    {
+     "w": "apareceu",
+     "ini": 33.34,
+     "fim": 33.92,
+     "p": 0.99
+    },
+    {
+     "w": "logo",
+     "ini": 33.92,
+     "fim": 34.36,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 34.36,
+     "fim": 34.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 34.84,
+     "fim": 35.06,
+     "p": 1.0
+    },
+    {
+     "w": "equinócio,",
+     "ini": 35.06,
+     "fim": 35.62,
+     "p": 0.88
     },
     {
      "w": "e",
-     "ini": 16.1,
-     "fim": 16.2,
+     "ini": 36.0,
+     "fim": 36.04,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 16.2,
-     "fim": 16.26,
+     "ini": 36.04,
+     "fim": 36.14,
      "p": 1.0
     },
     {
      "w": "Páscoa",
-     "ini": 16.26,
-     "fim": 16.84,
-     "p": 0.83
+     "ini": 36.14,
+     "fim": 36.62,
+     "p": 0.9
     },
     {
-     "w": "estava",
-     "ini": 16.84,
-     "fim": 17.26,
+     "w": "deveria",
+     "ini": 36.62,
+     "fim": 37.04,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 37.04,
+     "fim": 37.2,
+     "p": 1.0
+    },
+    {
+     "w": "caído",
+     "ini": 37.2,
+     "fim": 37.6,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 37.6,
+     "fim": 37.74,
+     "p": 1.0
+    },
+    {
+     "w": "24",
+     "ini": 37.74,
+     "fim": 38.32,
      "p": 0.99
     },
     {
-     "w": "escorregando.",
-     "ini": 17.26,
-     "fim": 18.08,
+     "w": "de",
+     "ini": 38.32,
+     "fim": 38.64,
      "p": 0.99
+    },
+    {
+     "w": "março.",
+     "ini": 38.64,
+     "fim": 39.08,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 39.46,
+   "fim": 41.78,
+   "texto": "Pela tabela foi em 21 de abril.",
+   "palavras": [
+    {
+     "w": "Pela",
+     "ini": 39.46,
+     "fim": 39.6,
+     "p": 0.99
+    },
+    {
+     "w": "tabela",
+     "ini": 39.6,
+     "fim": 40.1,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 40.1,
+     "fim": 40.52,
+     "p": 0.46
+    },
+    {
+     "w": "em",
+     "ini": 40.52,
+     "fim": 40.7,
+     "p": 0.99
+    },
+    {
+     "w": "21",
+     "ini": 40.7,
+     "fim": 41.2,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 41.2,
+     "fim": 41.5,
+     "p": 1.0
+    },
+    {
+     "w": "abril.",
+     "ini": 41.5,
+     "fim": 41.78,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 42.2,
+   "fim": 46.64,
+   "texto": "Resultado, o Carnaval de 2019 foi em 5 de março.",
+   "palavras": [
+    {
+     "w": "Resultado,",
+     "ini": 42.2,
+     "fim": 42.9,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 43.2,
+     "fim": 43.28,
+     "p": 0.99
+    },
+    {
+     "w": "Carnaval",
+     "ini": 43.28,
+     "fim": 43.9,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 43.9,
+     "fim": 44.04,
+     "p": 0.99
+    },
+    {
+     "w": "2019",
+     "ini": 44.04,
+     "fim": 44.88,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 44.88,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 45.4,
+     "fim": 45.56,
+     "p": 1.0
+    },
+    {
+     "w": "5",
+     "ini": 45.56,
+     "fim": 45.98,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 45.98,
+     "fim": 46.2,
+     "p": 1.0
+    },
+    {
+     "w": "março.",
+     "ini": 46.2,
+     "fim": 46.64,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.94,
+   "fim": 51.94,
+   "texto": "Pela Lua do Céu teria sido em 5 de fevereiro, um mês inteiro de diferença.",
+   "palavras": [
+    {
+     "w": "Pela",
+     "ini": 46.94,
+     "fim": 47.18,
+     "p": 1.0
+    },
+    {
+     "w": "Lua",
+     "ini": 47.18,
+     "fim": 47.46,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 47.46,
+     "fim": 47.56,
+     "p": 1.0
+    },
+    {
+     "w": "Céu",
+     "ini": 47.56,
+     "fim": 48.02,
+     "p": 1.0
+    },
+    {
+     "w": "teria",
+     "ini": 48.02,
+     "fim": 48.26,
+     "p": 0.95
+    },
+    {
+     "w": "sido",
+     "ini": 48.26,
+     "fim": 48.62,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 48.62,
+     "fim": 48.76,
+     "p": 1.0
+    },
+    {
+     "w": "5",
+     "ini": 48.76,
+     "fim": 49.14,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 49.14,
+     "fim": 49.3,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 49.3,
+     "fim": 50.02,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 50.32,
+     "fim": 50.48,
+     "p": 0.96
+    },
+    {
+     "w": "mês",
+     "ini": 50.48,
+     "fim": 50.76,
+     "p": 0.99
+    },
+    {
+     "w": "inteiro",
+     "ini": 50.76,
+     "fim": 51.36,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 51.36,
+     "fim": 51.58,
+     "p": 1.0
+    },
+    {
+     "w": "diferença.",
+     "ini": 51.58,
+     "fim": 51.94,
+     "p": 1.0
     }
    ]
   }

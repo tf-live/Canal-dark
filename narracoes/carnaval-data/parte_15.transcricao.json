@@ -1,40 +1,984 @@
 {
- "texto": "Patrão, pelo amor de Deus!",
+ "texto": "Ele cortou 10 dias de outubro e mandou refazer as tabelas da lua. Ou seja, o seu carnaval ainda segue uma conta de 1582, e quem não aceitou a reforma ficou com a conta antiga. As igrejas ortodoxas, como as da Grécia e da Rússia, na maioria dos anos, comemoram a Páscoa em outro dia. Em 2027, a nossa cai em 28 de março, a deles só em 2 de maio. E tem mais coisa presa nessa corrente. A sexta-feira santa e o Corpus Christ, que vem 60 dias depois da Páscoa, andam junto com o carnaval. Se um cai cedo, todos caem cedo. Ah, e uma surpresa. Pela lei federal, o carnaval nem é feriado nacional. Quem decide são os estados e as cidades. No Rio de Janeiro, a terça de carnaval é feriado estadual. No estado de São Paulo, é só ponto facultativo.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 1.94,
-   "texto": "Patrão, pelo amor de Deus!",
+   "fim": 4.38,
+   "texto": "Ele cortou 10 dias de outubro e mandou refazer as tabelas da lua.",
    "palavras": [
     {
-     "w": "Patrão,",
+     "w": "Ele",
      "ini": 0.0,
-     "fim": 0.5,
-     "p": 0.88
+     "fim": 0.16,
+     "p": 0.62
     },
     {
-     "w": "pelo",
-     "ini": 0.98,
-     "fim": 1.1,
+     "w": "cortou",
+     "ini": 0.16,
+     "fim": 0.6,
      "p": 0.98
     },
     {
-     "w": "amor",
-     "ini": 1.1,
-     "fim": 1.42,
+     "w": "10",
+     "ini": 0.6,
+     "fim": 1.0,
+     "p": 0.59
+    },
+    {
+     "w": "dias",
+     "ini": 1.0,
+     "fim": 1.44,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.44,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "outubro",
+     "ini": 1.6,
+     "fim": 2.1,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 2.1,
+     "fim": 2.36,
+     "p": 0.87
+    },
+    {
+     "w": "mandou",
+     "ini": 2.36,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "refazer",
+     "ini": 2.64,
+     "fim": 3.36,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 3.36,
+     "fim": 3.54,
+     "p": 1.0
+    },
+    {
+     "w": "tabelas",
+     "ini": 3.54,
+     "fim": 3.9,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 3.9,
+     "fim": 4.1,
+     "p": 1.0
+    },
+    {
+     "w": "lua.",
+     "ini": 4.1,
+     "fim": 4.38,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 4.58,
+   "fim": 12.7,
+   "texto": "Ou seja, o seu carnaval ainda segue uma conta de 1582, e quem não aceitou a reforma ficou",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 4.58,
+     "fim": 4.88,
+     "p": 0.99
+    },
+    {
+     "w": "seja,",
+     "ini": 4.88,
+     "fim": 5.18,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 5.62,
+     "fim": 5.72,
+     "p": 0.97
+    },
+    {
+     "w": "seu",
+     "ini": 5.72,
+     "fim": 5.94,
+     "p": 0.99
+    },
+    {
+     "w": "carnaval",
+     "ini": 5.94,
+     "fim": 6.62,
+     "p": 0.83
+    },
+    {
+     "w": "ainda",
+     "ini": 6.62,
+     "fim": 6.92,
+     "p": 0.99
+    },
+    {
+     "w": "segue",
+     "ini": 6.92,
+     "fim": 7.34,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 7.34,
+     "fim": 7.54,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 7.54,
+     "fim": 7.86,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 1.42,
-     "fim": 1.62,
+     "ini": 7.86,
+     "fim": 8.06,
      "p": 1.0
     },
     {
-     "w": "Deus!",
-     "ini": 1.62,
-     "fim": 1.94,
+     "w": "1582,",
+     "ini": 8.06,
+     "fim": 9.66,
+     "p": 0.86
+    },
+    {
+     "w": "e",
+     "ini": 10.26,
+     "fim": 10.68,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 10.68,
+     "fim": 10.9,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 10.9,
+     "fim": 11.18,
+     "p": 1.0
+    },
+    {
+     "w": "aceitou",
+     "ini": 11.18,
+     "fim": 11.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 11.68,
+     "fim": 11.8,
+     "p": 0.99
+    },
+    {
+     "w": "reforma",
+     "ini": 11.8,
+     "fim": 12.36,
+     "p": 0.95
+    },
+    {
+     "w": "ficou",
+     "ini": 12.36,
+     "fim": 12.7,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 12.7,
+   "fim": 13.76,
+   "texto": "com a conta antiga.",
+   "palavras": [
+    {
+     "w": "com",
+     "ini": 12.7,
+     "fim": 12.96,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 12.96,
+     "fim": 13.08,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 13.08,
+     "fim": 13.32,
+     "p": 0.98
+    },
+    {
+     "w": "antiga.",
+     "ini": 13.32,
+     "fim": 13.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.26,
+   "fim": 19.46,
+   "texto": "As igrejas ortodoxas, como as da Grécia e da Rússia, na maioria dos anos, comemoram",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 14.26,
+     "fim": 14.46,
+     "p": 0.99
+    },
+    {
+     "w": "igrejas",
+     "ini": 14.46,
+     "fim": 14.82,
+     "p": 0.97
+    },
+    {
+     "w": "ortodoxas,",
+     "ini": 14.82,
+     "fim": 15.7,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 15.82,
+     "fim": 16.02,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 16.02,
+     "fim": 16.18,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 16.18,
+     "fim": 16.28,
+     "p": 0.99
+    },
+    {
+     "w": "Grécia",
+     "ini": 16.28,
+     "fim": 16.8,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 16.8,
+     "fim": 16.96,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 16.96,
+     "fim": 17.06,
+     "p": 1.0
+    },
+    {
+     "w": "Rússia,",
+     "ini": 17.06,
+     "fim": 17.5,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 17.82,
+     "fim": 17.92,
+     "p": 1.0
+    },
+    {
+     "w": "maioria",
+     "ini": 17.92,
+     "fim": 18.22,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 18.22,
+     "fim": 18.52,
+     "p": 1.0
+    },
+    {
+     "w": "anos,",
+     "ini": 18.52,
+     "fim": 18.82,
+     "p": 1.0
+    },
+    {
+     "w": "comemoram",
+     "ini": 19.06,
+     "fim": 19.46,
      "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 19.46,
+   "fim": 21.02,
+   "texto": "a Páscoa em outro dia.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 19.46,
+     "fim": 19.62,
+     "p": 0.98
+    },
+    {
+     "w": "Páscoa",
+     "ini": 19.62,
+     "fim": 20.12,
+     "p": 0.88
+    },
+    {
+     "w": "em",
+     "ini": 20.12,
+     "fim": 20.36,
+     "p": 0.99
+    },
+    {
+     "w": "outro",
+     "ini": 20.36,
+     "fim": 20.62,
+     "p": 0.99
+    },
+    {
+     "w": "dia.",
+     "ini": 20.62,
+     "fim": 21.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.5,
+   "fim": 27.68,
+   "texto": "Em 2027, a nossa cai em 28 de março, a deles só em 2 de maio.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 21.5,
+     "fim": 21.66,
+     "p": 0.99
+    },
+    {
+     "w": "2027,",
+     "ini": 21.66,
+     "fim": 22.58,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 23.04,
+     "fim": 23.12,
+     "p": 1.0
+    },
+    {
+     "w": "nossa",
+     "ini": 23.12,
+     "fim": 23.46,
+     "p": 0.88
+    },
+    {
+     "w": "cai",
+     "ini": 23.46,
+     "fim": 23.74,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 23.74,
+     "fim": 23.94,
+     "p": 0.99
+    },
+    {
+     "w": "28",
+     "ini": 23.94,
+     "fim": 24.38,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 24.38,
+     "fim": 24.78,
+     "p": 0.99
+    },
+    {
+     "w": "março,",
+     "ini": 24.78,
+     "fim": 25.2,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 25.52,
+     "fim": 25.68,
+     "p": 0.96
+    },
+    {
+     "w": "deles",
+     "ini": 25.68,
+     "fim": 25.96,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 25.96,
+     "fim": 26.6,
+     "p": 0.93
+    },
+    {
+     "w": "em",
+     "ini": 26.6,
+     "fim": 26.78,
+     "p": 1.0
+    },
+    {
+     "w": "2",
+     "ini": 26.78,
+     "fim": 27.08,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 27.08,
+     "fim": 27.32,
+     "p": 0.99
+    },
+    {
+     "w": "maio.",
+     "ini": 27.32,
+     "fim": 27.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.68,
+   "fim": 30.26,
+   "texto": "E tem mais coisa presa nessa corrente.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 27.68,
+     "fim": 28.2,
+     "p": 0.56
+    },
+    {
+     "w": "tem",
+     "ini": 28.2,
+     "fim": 28.36,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 28.36,
+     "fim": 28.7,
+     "p": 1.0
+    },
+    {
+     "w": "coisa",
+     "ini": 28.7,
+     "fim": 29.02,
+     "p": 0.98
+    },
+    {
+     "w": "presa",
+     "ini": 29.02,
+     "fim": 29.56,
+     "p": 0.97
+    },
+    {
+     "w": "nessa",
+     "ini": 29.56,
+     "fim": 29.74,
+     "p": 0.86
+    },
+    {
+     "w": "corrente.",
+     "ini": 29.74,
+     "fim": 30.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.74,
+   "fim": 36.8,
+   "texto": "A sexta-feira santa e o Corpus Christ, que vem 60 dias depois da Páscoa, andam junto com",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 30.74,
+     "fim": 30.82,
+     "p": 0.92
+    },
+    {
+     "w": "sexta",
+     "ini": 30.82,
+     "fim": 31.14,
+     "p": 0.9
+    },
+    {
+     "w": "-feira",
+     "ini": 31.14,
+     "fim": 31.34,
+     "p": 0.98
+    },
+    {
+     "w": "santa",
+     "ini": 31.34,
+     "fim": 31.84,
+     "p": 0.66
+    },
+    {
+     "w": "e",
+     "ini": 31.84,
+     "fim": 32.0,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 32.0,
+     "fim": 32.12,
+     "p": 0.96
+    },
+    {
+     "w": "Corpus",
+     "ini": 32.12,
+     "fim": 32.48,
+     "p": 0.87
+    },
+    {
+     "w": "Christ,",
+     "ini": 32.48,
+     "fim": 32.76,
+     "p": 0.51
+    },
+    {
+     "w": "que",
+     "ini": 33.06,
+     "fim": 33.18,
+     "p": 1.0
+    },
+    {
+     "w": "vem",
+     "ini": 33.18,
+     "fim": 33.32,
+     "p": 0.93
+    },
+    {
+     "w": "60",
+     "ini": 33.32,
+     "fim": 33.8,
+     "p": 0.9
+    },
+    {
+     "w": "dias",
+     "ini": 33.8,
+     "fim": 34.4,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 34.4,
+     "fim": 34.86,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 34.86,
+     "fim": 35.12,
+     "p": 1.0
+    },
+    {
+     "w": "Páscoa,",
+     "ini": 35.12,
+     "fim": 35.62,
+     "p": 0.8
+    },
+    {
+     "w": "andam",
+     "ini": 35.88,
+     "fim": 36.12,
+     "p": 0.99
+    },
+    {
+     "w": "junto",
+     "ini": 36.12,
+     "fim": 36.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 36.54,
+     "fim": 36.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.8,
+   "fim": 37.4,
+   "texto": "o carnaval.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 36.8,
+     "fim": 36.92,
+     "p": 0.93
+    },
+    {
+     "w": "carnaval.",
+     "ini": 36.92,
+     "fim": 37.4,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 37.76,
+   "fim": 40.12,
+   "texto": "Se um cai cedo, todos caem cedo.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 37.76,
+     "fim": 38.04,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 38.04,
+     "fim": 38.22,
+     "p": 0.97
+    },
+    {
+     "w": "cai",
+     "ini": 38.22,
+     "fim": 38.38,
+     "p": 0.99
+    },
+    {
+     "w": "cedo,",
+     "ini": 38.38,
+     "fim": 38.78,
+     "p": 0.99
+    },
+    {
+     "w": "todos",
+     "ini": 39.16,
+     "fim": 39.42,
+     "p": 1.0
+    },
+    {
+     "w": "caem",
+     "ini": 39.42,
+     "fim": 39.78,
+     "p": 0.96
+    },
+    {
+     "w": "cedo.",
+     "ini": 39.78,
+     "fim": 40.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.52,
+   "fim": 41.74,
+   "texto": "Ah, e uma surpresa.",
+   "palavras": [
+    {
+     "w": "Ah,",
+     "ini": 40.52,
+     "fim": 40.74,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 41.0,
+     "fim": 41.1,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 41.1,
+     "fim": 41.24,
+     "p": 1.0
+    },
+    {
+     "w": "surpresa.",
+     "ini": 41.24,
+     "fim": 41.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.22,
+   "fim": 45.32,
+   "texto": "Pela lei federal, o carnaval nem é feriado nacional.",
+   "palavras": [
+    {
+     "w": "Pela",
+     "ini": 42.22,
+     "fim": 42.46,
+     "p": 0.99
+    },
+    {
+     "w": "lei",
+     "ini": 42.46,
+     "fim": 42.74,
+     "p": 0.85
+    },
+    {
+     "w": "federal,",
+     "ini": 42.74,
+     "fim": 43.08,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 43.5,
+     "fim": 43.54,
+     "p": 1.0
+    },
+    {
+     "w": "carnaval",
+     "ini": 43.54,
+     "fim": 44.04,
+     "p": 1.0
+    },
+    {
+     "w": "nem",
+     "ini": 44.04,
+     "fim": 44.36,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 44.36,
+     "fim": 44.64,
+     "p": 1.0
+    },
+    {
+     "w": "feriado",
+     "ini": 44.64,
+     "fim": 45.08,
+     "p": 0.98
+    },
+    {
+     "w": "nacional.",
+     "ini": 45.08,
+     "fim": 45.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.04,
+   "fim": 48.38,
+   "texto": "Quem decide são os estados e as cidades.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 46.04,
+     "fim": 46.16,
+     "p": 0.99
+    },
+    {
+     "w": "decide",
+     "ini": 46.16,
+     "fim": 46.58,
+     "p": 0.99
+    },
+    {
+     "w": "são",
+     "ini": 46.58,
+     "fim": 46.92,
+     "p": 0.91
+    },
+    {
+     "w": "os",
+     "ini": 46.92,
+     "fim": 47.08,
+     "p": 0.99
+    },
+    {
+     "w": "estados",
+     "ini": 47.08,
+     "fim": 47.6,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 47.6,
+     "fim": 47.9,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 47.9,
+     "fim": 48.02,
+     "p": 0.96
+    },
+    {
+     "w": "cidades.",
+     "ini": 48.02,
+     "fim": 48.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.94,
+   "fim": 52.58,
+   "texto": "No Rio de Janeiro, a terça de carnaval é feriado estadual.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 48.94,
+     "fim": 49.08,
+     "p": 0.99
+    },
+    {
+     "w": "Rio",
+     "ini": 49.08,
+     "fim": 49.22,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 49.22,
+     "fim": 49.36,
+     "p": 1.0
+    },
+    {
+     "w": "Janeiro,",
+     "ini": 49.36,
+     "fim": 49.66,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 50.06,
+     "fim": 50.16,
+     "p": 1.0
+    },
+    {
+     "w": "terça",
+     "ini": 50.16,
+     "fim": 50.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 50.62,
+     "fim": 50.74,
+     "p": 1.0
+    },
+    {
+     "w": "carnaval",
+     "ini": 50.74,
+     "fim": 51.3,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 51.3,
+     "fim": 51.52,
+     "p": 1.0
+    },
+    {
+     "w": "feriado",
+     "ini": 51.52,
+     "fim": 51.94,
+     "p": 0.99
+    },
+    {
+     "w": "estadual.",
+     "ini": 51.94,
+     "fim": 52.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 52.94,
+   "fim": 55.88,
+   "texto": "No estado de São Paulo, é só ponto facultativo.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 52.94,
+     "fim": 53.06,
+     "p": 0.99
+    },
+    {
+     "w": "estado",
+     "ini": 53.06,
+     "fim": 53.34,
+     "p": 0.78
+    },
+    {
+     "w": "de",
+     "ini": 53.34,
+     "fim": 53.54,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 53.54,
+     "fim": 53.7,
+     "p": 0.97
+    },
+    {
+     "w": "Paulo,",
+     "ini": 53.7,
+     "fim": 54.08,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 54.3,
+     "fim": 54.46,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 54.46,
+     "fim": 54.72,
+     "p": 1.0
+    },
+    {
+     "w": "ponto",
+     "ini": 54.72,
+     "fim": 55.1,
+     "p": 0.99
+    },
+    {
+     "w": "facultativo.",
+     "ini": 55.1,
+     "fim": 55.88,
+     "p": 0.95
     }
    ]
   }

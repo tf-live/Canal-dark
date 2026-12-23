@@ -1,57 +1,45 @@
 {
- "texto": "Eu estava lá, cheia e ninguém me consultou.",
+ "texto": "Traduzindo, quem marco feriadão sou eu!",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 3.14,
-   "texto": "Eu estava lá, cheia e ninguém me consultou.",
+   "fim": 2.68,
+   "texto": "Traduzindo, quem marco feriadão sou eu!",
    "palavras": [
     {
-     "w": "Eu",
+     "w": "Traduzindo,",
      "ini": 0.0,
-     "fim": 0.16,
-     "p": 0.82
+     "fim": 0.74,
+     "p": 0.81
     },
     {
-     "w": "estava",
-     "ini": 0.16,
-     "fim": 0.44,
-     "p": 0.98
+     "w": "quem",
+     "ini": 1.06,
+     "fim": 1.18,
+     "p": 0.87
     },
     {
-     "w": "lá,",
-     "ini": 0.44,
-     "fim": 0.82,
-     "p": 0.99
+     "w": "marco",
+     "ini": 1.18,
+     "fim": 1.58,
+     "p": 0.8
     },
     {
-     "w": "cheia",
-     "ini": 1.1,
-     "fim": 1.64,
-     "p": 0.95
+     "w": "feriadão",
+     "ini": 1.58,
+     "fim": 2.16,
+     "p": 0.85
     },
     {
-     "w": "e",
-     "ini": 1.64,
-     "fim": 1.9,
-     "p": 0.75
+     "w": "sou",
+     "ini": 2.16,
+     "fim": 2.4,
+     "p": 0.87
     },
     {
-     "w": "ninguém",
-     "ini": 1.9,
-     "fim": 2.32,
-     "p": 0.99
-    },
-    {
-     "w": "me",
-     "ini": 2.32,
-     "fim": 2.52,
-     "p": 0.98
-    },
-    {
-     "w": "consultou.",
-     "ini": 2.52,
-     "fim": 3.14,
+     "w": "eu!",
+     "ini": 2.4,
+     "fim": 2.68,
      "p": 0.99
     }
    ]
