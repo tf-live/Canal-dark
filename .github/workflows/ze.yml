@@ -1,0 +1,66 @@
+# Fábrica do Zé Banana. Vive só no ramo "ze-banana", separada do canal dark.
+# Roda quando o Claude muda algo em pedidos/ e guarda o resultado no ramo "ze-saida".
+name: Fabrica do Ze Banana
+
+on:
+  push:
+    branches: [ze-banana]
+    paths: ["pedidos/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ze-banana
+  cancel-in-progress: false
+
+jobs:
+  produzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Trazer o que ja foi produzido
+        run: bash scripts/trazer.sh
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Preparar
+        run: |
+          python -m pip install -q "google-genai==3.12.0"
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+
+      - name: Imagens e clipes (Google)
+        timeout-minutes: 95
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/gerar.py
+
+      - name: Voz fixa dos personagens (ElevenLabs)
+        if: ${{ !cancelled() }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python scripts/voz.py
+
+      - name: Cache do modelo de transcricao
+        if: ${{ !cancelled() }}
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+
+      - name: Tempo das palavras para a legenda
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          python -m pip install -q faster-whisper numpy
+          python scripts/transcrever.py
+
+      - name: Guardar a producao
+        if: ${{ !cancelled() }}
+        env:
+          ZE_REMOTO: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: bash scripts/guardar.sh

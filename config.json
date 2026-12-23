@@ -1,0 +1,10 @@
+{
+  "teto_mensal_usd": 30.0,
+  "modelo_voz": "eleven_multilingual_sts_v2",
+  "estabilidade": 0.5,
+  "similaridade": 0.8,
+  "vozes": {
+    "ze": "rpNe0HOx7heUulPiOEaG",
+    "muki": "CstacWqMhJQlnfLPxRG4"
+  }
+}

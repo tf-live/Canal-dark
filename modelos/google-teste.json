@@ -1,0 +1,13 @@
+{
+  "pedido": "teste-de-ligacao",
+  "teto_usd": 0.3,
+  "imagens": [
+    {"id": "ze", "referencias": ["referencias/ze-banana.jpg"], "tamanho": "1K", "opcoes": 1,
+     "prompt": "O mesmo personagem da referência, idêntico, sentado atrás da mesa da sala de controle de transmissão, de frente para a câmera, plano médio, acenando com a luva branca. Óculos verde-oliva escuro igual ao da referência. Sem texto, sem letras, sem logotipos."}
+  ],
+  "clipes": [
+    {"id": "ze-oi", "quadro_inicial": "referencias/ze-banana.jpg", "segundos": 4, "resolucao": "360p", "personagem": "ze",
+     "fala": "Falaaa, vMixsseiro!",
+     "prompt": "Plano único, sem corte. O personagem olha para a câmera, abre os braços e fala, animado, em português do Brasil: \"Falaaa, vMixsseiro!\". Som ambiente de sala de controle. Sem música, sem legenda, sem texto na tela."}
+  ]
+}
