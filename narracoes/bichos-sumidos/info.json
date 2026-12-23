@@ -1,5 +1,5 @@
 {
- "hash": "fd82c744fe42fb1a",
+ "hash": "ec457ccac7b8f5c9",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -175,8 +175,8 @@
    "voz": "narrador",
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
-   "caracteres": 730,
-   "marca": "d88cd0969b10b183"
+   "caracteres": 728,
+   "marca": "bc966808d1aa656b"
   },
   {
    "arquivo": "parte_14.mp3",

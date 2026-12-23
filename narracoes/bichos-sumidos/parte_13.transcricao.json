@@ -1,777 +1,783 @@
 {
- "texto": "Em 1774, outro alemão, o naturalista Schreiber, deu nome científico a esse macaco. Simia Flávia, o macaco amarelo. Só que ninguém tinha um exemplar guardado. E aí, o macaco sumiu. Não da natureza, da ciência. Sem exemplar para comparar, especialistas chegaram a dizer que era impossível saber que bicho era aquele. Passaram três séculos e meio. Até que, no começo dos anos 2000, técnicos que cuidavam de macacos aprendidos no Nordeste notaram uma coisa estranha. Alguns tinham uma pelagem dourada diferente e vinham sempre da mesma região. Em 2006, veio a confirmação, com uma confusão digna de novela. No mesmo ano, uma equipe anunciou o macaco como espécie nova, com nome novo e tudo.",
+ "texto": "Em 1774, outro alemão, o naturalista Schreiber, deu o nome científico a esse macaco. Simia Flávia, o macaco amarelo. Só que ninguém tinha um exemplar guardado. E aí, o macaco sumiu. Não da natureza, da ciência. Sem exemplar para comparar, especialistas chegaram a dizer que era impossível saber que bicho era aquele. Passaram três séculos e meio. Até que, no começo dos anos 2000, técnicos que cuidavam de macacos resgatados do tráfico notaram uma coisa estranha. Alguns tinham uma pelagem dourada diferente e vinham sempre da mesma região. Em 2006, veio a confirmação, com uma confusão digna de novela. No mesmo ano, uma equipe anunciou o macaco como espécie nova, com nome novo e tudo.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 6.84,
-   "texto": "Em 1774, outro alemão, o naturalista Schreiber, deu nome científico a esse macaco.",
+   "fim": 6.98,
+   "texto": "Em 1774, outro alemão, o naturalista Schreiber, deu o nome científico a esse macaco.",
    "palavras": [
     {
      "w": "Em",
      "ini": 0.0,
-     "fim": 0.18,
+     "fim": 0.22,
      "p": 0.81
     },
     {
      "w": "1774,",
-     "ini": 0.18,
-     "fim": 1.72,
-     "p": 0.97
+     "ini": 0.22,
+     "fim": 1.82,
+     "p": 0.98
     },
     {
      "w": "outro",
-     "ini": 2.18,
-     "fim": 2.52,
+     "ini": 2.28,
+     "fim": 2.6,
      "p": 0.98
     },
     {
      "w": "alemão,",
-     "ini": 2.52,
-     "fim": 2.92,
+     "ini": 2.6,
+     "fim": 3.04,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 3.16,
-     "fim": 3.28,
-     "p": 0.93
+     "ini": 3.32,
+     "fim": 3.42,
+     "p": 0.95
     },
     {
      "w": "naturalista",
-     "ini": 3.28,
-     "fim": 3.88,
+     "ini": 3.42,
+     "fim": 4.06,
      "p": 1.0
     },
     {
      "w": "Schreiber,",
-     "ini": 3.88,
-     "fim": 4.4,
-     "p": 0.72
+     "ini": 4.06,
+     "fim": 4.6,
+     "p": 0.94
     },
     {
      "w": "deu",
-     "ini": 4.92,
-     "fim": 5.02,
+     "ini": 5.04,
+     "fim": 5.12,
      "p": 0.98
     },
     {
+     "w": "o",
+     "ini": 5.12,
+     "fim": 5.24,
+     "p": 0.6
+    },
+    {
      "w": "nome",
-     "ini": 5.02,
-     "fim": 5.34,
-     "p": 0.66
+     "ini": 5.24,
+     "fim": 5.44,
+     "p": 1.0
     },
     {
      "w": "científico",
-     "ini": 5.34,
-     "fim": 6.12,
+     "ini": 5.44,
+     "fim": 6.24,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 6.12,
-     "fim": 6.2,
+     "ini": 6.24,
+     "fim": 6.34,
      "p": 0.99
     },
     {
      "w": "esse",
-     "ini": 6.2,
-     "fim": 6.36,
-     "p": 0.9
+     "ini": 6.34,
+     "fim": 6.52,
+     "p": 0.92
     },
     {
      "w": "macaco.",
-     "ini": 6.36,
-     "fim": 6.84,
-     "p": 0.92
+     "ini": 6.52,
+     "fim": 6.98,
+     "p": 0.93
     }
    ]
   },
   {
-   "ini": 7.22,
-   "fim": 9.72,
+   "ini": 7.44,
+   "fim": 9.96,
    "texto": "Simia Flávia, o macaco amarelo.",
    "palavras": [
     {
      "w": "Simia",
-     "ini": 7.22,
-     "fim": 7.78,
-     "p": 0.75
+     "ini": 7.44,
+     "fim": 8.0,
+     "p": 0.77
     },
     {
      "w": "Flávia,",
-     "ini": 7.78,
-     "fim": 8.3,
-     "p": 0.84
+     "ini": 8.0,
+     "fim": 8.52,
+     "p": 0.91
     },
     {
      "w": "o",
-     "ini": 8.68,
-     "fim": 8.76,
+     "ini": 8.9,
+     "fim": 9.0,
      "p": 0.98
     },
     {
      "w": "macaco",
-     "ini": 8.76,
-     "fim": 9.18,
-     "p": 0.97
+     "ini": 9.0,
+     "fim": 9.42,
+     "p": 0.98
     },
     {
      "w": "amarelo.",
-     "ini": 9.18,
-     "fim": 9.72,
+     "ini": 9.42,
+     "fim": 9.96,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 10.18,
-   "fim": 12.68,
+   "ini": 10.38,
+   "fim": 12.86,
    "texto": "Só que ninguém tinha um exemplar guardado.",
    "palavras": [
     {
      "w": "Só",
-     "ini": 10.18,
-     "fim": 10.4,
+     "ini": 10.38,
+     "fim": 10.64,
      "p": 0.99
     },
     {
      "w": "que",
-     "ini": 10.4,
-     "fim": 10.6,
+     "ini": 10.64,
+     "fim": 10.86,
      "p": 1.0
     },
     {
      "w": "ninguém",
-     "ini": 10.6,
-     "fim": 11.12,
-     "p": 0.88
+     "ini": 10.86,
+     "fim": 11.32,
+     "p": 0.94
     },
     {
      "w": "tinha",
-     "ini": 11.12,
-     "fim": 11.6,
-     "p": 0.99
-    },
-    {
-     "w": "um",
-     "ini": 11.6,
+     "ini": 11.32,
      "fim": 11.74,
      "p": 0.99
     },
     {
-     "w": "exemplar",
+     "w": "um",
      "ini": 11.74,
-     "fim": 12.14,
+     "fim": 11.94,
+     "p": 0.98
+    },
+    {
+     "w": "exemplar",
+     "ini": 11.94,
+     "fim": 12.32,
      "p": 0.99
     },
     {
      "w": "guardado.",
-     "ini": 12.14,
-     "fim": 12.68,
+     "ini": 12.32,
+     "fim": 12.86,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 13.08,
-   "fim": 14.66,
+   "ini": 13.3,
+   "fim": 14.86,
    "texto": "E aí, o macaco sumiu.",
    "palavras": [
     {
      "w": "E",
-     "ini": 13.08,
-     "fim": 13.22,
-     "p": 0.98
+     "ini": 13.3,
+     "fim": 13.44,
+     "p": 0.95
     },
     {
      "w": "aí,",
-     "ini": 13.22,
-     "fim": 13.42,
-     "p": 0.96
+     "ini": 13.44,
+     "fim": 13.64,
+     "p": 0.95
     },
     {
      "w": "o",
-     "ini": 13.72,
-     "fim": 13.76,
+     "ini": 14.02,
+     "fim": 14.06,
      "p": 1.0
     },
     {
      "w": "macaco",
-     "ini": 13.76,
-     "fim": 14.16,
+     "ini": 14.06,
+     "fim": 14.42,
      "p": 0.99
     },
     {
      "w": "sumiu.",
-     "ini": 14.16,
-     "fim": 14.66,
+     "ini": 14.42,
+     "fim": 14.86,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 15.22,
-   "fim": 17.1,
+   "ini": 15.36,
+   "fim": 17.36,
    "texto": "Não da natureza, da ciência.",
    "palavras": [
     {
      "w": "Não",
-     "ini": 15.22,
-     "fim": 15.34,
+     "ini": 15.36,
+     "fim": 15.54,
      "p": 0.98
     },
     {
      "w": "da",
-     "ini": 15.34,
-     "fim": 15.5,
+     "ini": 15.54,
+     "fim": 15.68,
      "p": 0.99
     },
     {
      "w": "natureza,",
-     "ini": 15.5,
-     "fim": 16.06,
+     "ini": 15.68,
+     "fim": 16.24,
      "p": 0.99
     },
     {
      "w": "da",
-     "ini": 16.38,
-     "fim": 16.5,
-     "p": 1.0
+     "ini": 16.58,
+     "fim": 16.7,
+     "p": 0.99
     },
     {
      "w": "ciência.",
-     "ini": 16.5,
-     "fim": 17.1,
+     "ini": 16.7,
+     "fim": 17.36,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 17.64,
-   "fim": 22.58,
+   "ini": 17.84,
+   "fim": 22.78,
    "texto": "Sem exemplar para comparar, especialistas chegaram a dizer que era impossível saber",
    "palavras": [
     {
      "w": "Sem",
-     "ini": 17.64,
-     "fim": 17.88,
+     "ini": 17.84,
+     "fim": 18.08,
      "p": 0.99
     },
     {
      "w": "exemplar",
-     "ini": 17.88,
-     "fim": 18.46,
+     "ini": 18.08,
+     "fim": 18.62,
      "p": 1.0
     },
     {
      "w": "para",
-     "ini": 18.46,
-     "fim": 18.58,
-     "p": 0.6
+     "ini": 18.62,
+     "fim": 18.76,
+     "p": 0.74
     },
     {
      "w": "comparar,",
-     "ini": 18.58,
-     "fim": 19.14,
-     "p": 0.99
+     "ini": 18.76,
+     "fim": 19.38,
+     "p": 1.0
     },
     {
      "w": "especialistas",
-     "ini": 19.46,
-     "fim": 20.02,
+     "ini": 19.68,
+     "fim": 20.24,
      "p": 0.99
     },
     {
      "w": "chegaram",
-     "ini": 20.02,
-     "fim": 20.52,
+     "ini": 20.24,
+     "fim": 20.72,
      "p": 0.99
     },
     {
      "w": "a",
-     "ini": 20.52,
-     "fim": 20.6,
-     "p": 0.99
+     "ini": 20.72,
+     "fim": 20.82,
+     "p": 1.0
     },
     {
      "w": "dizer",
-     "ini": 20.6,
-     "fim": 20.86,
+     "ini": 20.82,
+     "fim": 21.08,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 20.86,
-     "fim": 21.1,
+     "ini": 21.08,
+     "fim": 21.32,
      "p": 1.0
     },
     {
      "w": "era",
-     "ini": 21.1,
-     "fim": 21.24,
+     "ini": 21.32,
+     "fim": 21.44,
      "p": 1.0
     },
     {
      "w": "impossível",
-     "ini": 21.24,
-     "fim": 22.28,
+     "ini": 21.44,
+     "fim": 22.44,
      "p": 0.99
     },
     {
      "w": "saber",
-     "ini": 22.28,
-     "fim": 22.58,
+     "ini": 22.44,
+     "fim": 22.78,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 22.58,
-   "fim": 23.74,
+   "ini": 22.78,
+   "fim": 24.04,
    "texto": "que bicho era aquele.",
    "palavras": [
     {
      "w": "que",
-     "ini": 22.58,
-     "fim": 22.86,
+     "ini": 22.78,
+     "fim": 23.1,
      "p": 0.99
     },
     {
      "w": "bicho",
-     "ini": 22.86,
-     "fim": 23.3,
-     "p": 0.97
+     "ini": 23.1,
+     "fim": 23.56,
+     "p": 0.96
     },
     {
      "w": "era",
-     "ini": 23.3,
-     "fim": 23.44,
+     "ini": 23.56,
+     "fim": 23.72,
      "p": 1.0
     },
     {
      "w": "aquele.",
-     "ini": 23.44,
-     "fim": 23.74,
+     "ini": 23.72,
+     "fim": 24.04,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 24.24,
-   "fim": 26.24,
+   "ini": 24.52,
+   "fim": 26.54,
    "texto": "Passaram três séculos e meio.",
    "palavras": [
     {
      "w": "Passaram",
-     "ini": 24.24,
-     "fim": 24.7,
-     "p": 0.99
+     "ini": 24.52,
+     "fim": 24.96,
+     "p": 1.0
     },
     {
      "w": "três",
-     "ini": 24.7,
-     "fim": 25.14,
+     "ini": 24.96,
+     "fim": 25.42,
      "p": 0.66
     },
     {
      "w": "séculos",
-     "ini": 25.14,
-     "fim": 25.72,
+     "ini": 25.42,
+     "fim": 25.98,
      "p": 0.99
     },
     {
      "w": "e",
-     "ini": 25.72,
-     "fim": 25.96,
+     "ini": 25.98,
+     "fim": 26.24,
      "p": 1.0
     },
     {
      "w": "meio.",
-     "ini": 25.96,
-     "fim": 26.24,
+     "ini": 26.24,
+     "fim": 26.54,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 26.24,
-   "fim": 32.28,
-   "texto": "Até que, no começo dos anos 2000, técnicos que cuidavam de macacos aprendidos no Nordeste",
+   "ini": 26.54,
+   "fim": 32.84,
+   "texto": "Até que, no começo dos anos 2000, técnicos que cuidavam de macacos resgatados do tráfico",
    "palavras": [
     {
      "w": "Até",
-     "ini": 26.24,
-     "fim": 26.88,
-     "p": 0.87
+     "ini": 26.54,
+     "fim": 27.22,
+     "p": 0.81
     },
     {
      "w": "que,",
-     "ini": 26.88,
-     "fim": 27.12,
+     "ini": 27.22,
+     "fim": 27.5,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 27.28,
-     "fim": 27.38,
+     "ini": 27.64,
+     "fim": 27.72,
      "p": 1.0
     },
     {
      "w": "começo",
-     "ini": 27.38,
-     "fim": 27.82,
+     "ini": 27.72,
+     "fim": 28.16,
      "p": 1.0
     },
     {
      "w": "dos",
-     "ini": 27.82,
-     "fim": 28.06,
+     "ini": 28.16,
+     "fim": 28.38,
      "p": 1.0
     },
     {
      "w": "anos",
-     "ini": 28.06,
-     "fim": 28.22,
-     "p": 0.99
+     "ini": 28.38,
+     "fim": 28.58,
+     "p": 1.0
     },
     {
      "w": "2000,",
-     "ini": 28.22,
-     "fim": 28.7,
+     "ini": 28.58,
+     "fim": 29.06,
      "p": 1.0
     },
     {
      "w": "técnicos",
-     "ini": 29.1,
-     "fim": 29.54,
+     "ini": 29.42,
+     "fim": 29.9,
      "p": 0.98
     },
     {
      "w": "que",
-     "ini": 29.54,
-     "fim": 29.74,
+     "ini": 29.9,
+     "fim": 30.12,
      "p": 1.0
     },
     {
      "w": "cuidavam",
-     "ini": 29.74,
-     "fim": 30.24,
+     "ini": 30.12,
+     "fim": 30.64,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 30.24,
-     "fim": 30.4,
-     "p": 1.0
-    },
-    {
-     "w": "macacos",
-     "ini": 30.4,
-     "fim": 30.86,
-     "p": 0.98
-    },
-    {
-     "w": "aprendidos",
-     "ini": 30.86,
-     "fim": 31.52,
-     "p": 0.82
-    },
-    {
-     "w": "no",
-     "ini": 31.52,
-     "fim": 31.7,
+     "ini": 30.64,
+     "fim": 30.8,
      "p": 0.99
     },
     {
-     "w": "Nordeste",
-     "ini": 31.7,
-     "fim": 32.28,
-     "p": 0.9
+     "w": "macacos",
+     "ini": 30.8,
+     "fim": 31.32,
+     "p": 0.98
+    },
+    {
+     "w": "resgatados",
+     "ini": 31.32,
+     "fim": 32.02,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 32.02,
+     "fim": 32.2,
+     "p": 0.99
+    },
+    {
+     "w": "tráfico",
+     "ini": 32.2,
+     "fim": 32.84,
+     "p": 0.98
     }
    ]
   },
   {
-   "ini": 32.28,
-   "fim": 34.06,
+   "ini": 32.84,
+   "fim": 34.5,
    "texto": "notaram uma coisa estranha.",
    "palavras": [
     {
      "w": "notaram",
-     "ini": 32.28,
-     "fim": 32.92,
-     "p": 0.96
+     "ini": 32.84,
+     "fim": 33.3,
+     "p": 0.98
     },
     {
      "w": "uma",
-     "ini": 32.92,
-     "fim": 33.18,
+     "ini": 33.3,
+     "fim": 33.54,
      "p": 1.0
     },
     {
      "w": "coisa",
-     "ini": 33.18,
-     "fim": 33.42,
+     "ini": 33.54,
+     "fim": 33.78,
      "p": 1.0
     },
     {
      "w": "estranha.",
-     "ini": 33.42,
-     "fim": 34.06,
+     "ini": 33.78,
+     "fim": 34.5,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 34.46,
-   "fim": 39.52,
+   "ini": 34.86,
+   "fim": 39.94,
    "texto": "Alguns tinham uma pelagem dourada diferente e vinham sempre da mesma região.",
    "palavras": [
     {
      "w": "Alguns",
-     "ini": 34.46,
-     "fim": 35.12,
+     "ini": 34.86,
+     "fim": 35.5,
      "p": 0.98
     },
     {
      "w": "tinham",
-     "ini": 35.12,
-     "fim": 35.34,
+     "ini": 35.5,
+     "fim": 35.68,
      "p": 1.0
     },
     {
      "w": "uma",
-     "ini": 35.34,
-     "fim": 35.62,
+     "ini": 35.68,
+     "fim": 35.94,
      "p": 1.0
     },
     {
      "w": "pelagem",
-     "ini": 35.62,
-     "fim": 36.0,
-     "p": 0.99
+     "ini": 35.94,
+     "fim": 36.36,
+     "p": 0.98
     },
     {
      "w": "dourada",
-     "ini": 36.0,
-     "fim": 36.5,
+     "ini": 36.36,
+     "fim": 36.86,
      "p": 0.99
     },
     {
      "w": "diferente",
-     "ini": 36.5,
-     "fim": 36.94,
+     "ini": 36.86,
+     "fim": 37.3,
      "p": 1.0
     },
     {
      "w": "e",
-     "ini": 36.94,
-     "fim": 37.68,
-     "p": 0.86
+     "ini": 37.3,
+     "fim": 38.04,
+     "p": 0.84
     },
     {
      "w": "vinham",
-     "ini": 37.68,
-     "fim": 37.94,
-     "p": 0.92
+     "ini": 38.04,
+     "fim": 38.3,
+     "p": 0.91
     },
     {
      "w": "sempre",
-     "ini": 37.94,
-     "fim": 38.54,
+     "ini": 38.3,
+     "fim": 38.86,
      "p": 1.0
     },
     {
      "w": "da",
-     "ini": 38.54,
-     "fim": 38.74,
+     "ini": 38.86,
+     "fim": 39.08,
      "p": 0.99
     },
     {
      "w": "mesma",
-     "ini": 38.74,
-     "fim": 39.08,
+     "ini": 39.08,
+     "fim": 39.46,
      "p": 1.0
     },
     {
      "w": "região.",
-     "ini": 39.08,
-     "fim": 39.52,
+     "ini": 39.46,
+     "fim": 39.94,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 40.06,
-   "fim": 44.76,
+   "ini": 40.46,
+   "fim": 45.36,
    "texto": "Em 2006, veio a confirmação, com uma confusão digna de novela.",
    "palavras": [
     {
      "w": "Em",
-     "ini": 40.06,
-     "fim": 40.2,
+     "ini": 40.46,
+     "fim": 40.6,
      "p": 1.0
     },
     {
      "w": "2006,",
-     "ini": 40.2,
-     "fim": 40.86,
+     "ini": 40.6,
+     "fim": 41.26,
      "p": 1.0
     },
     {
      "w": "veio",
-     "ini": 41.16,
-     "fim": 41.48,
+     "ini": 41.6,
+     "fim": 41.9,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 41.48,
-     "fim": 41.62,
+     "ini": 41.9,
+     "fim": 42.04,
      "p": 1.0
     },
     {
      "w": "confirmação,",
-     "ini": 41.62,
-     "fim": 42.36,
+     "ini": 42.04,
+     "fim": 42.92,
      "p": 0.99
     },
     {
      "w": "com",
-     "ini": 42.66,
-     "fim": 42.76,
-     "p": 1.0
+     "ini": 43.2,
+     "fim": 43.36,
+     "p": 0.99
     },
     {
      "w": "uma",
-     "ini": 42.76,
-     "fim": 42.94,
+     "ini": 43.36,
+     "fim": 43.54,
      "p": 1.0
     },
     {
      "w": "confusão",
-     "ini": 42.94,
-     "fim": 43.5,
+     "ini": 43.54,
+     "fim": 44.14,
      "p": 1.0
     },
     {
      "w": "digna",
-     "ini": 43.5,
-     "fim": 44.1,
+     "ini": 44.14,
+     "fim": 44.72,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 44.1,
-     "fim": 44.24,
+     "ini": 44.72,
+     "fim": 44.84,
      "p": 1.0
     },
     {
      "w": "novela.",
-     "ini": 44.24,
-     "fim": 44.76,
-     "p": 0.98
+     "ini": 44.84,
+     "fim": 45.36,
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 45.1,
-   "fim": 50.4,
+   "ini": 45.74,
+   "fim": 51.0,
    "texto": "No mesmo ano, uma equipe anunciou o macaco como espécie nova, com nome novo e tudo.",
    "palavras": [
     {
      "w": "No",
-     "ini": 45.1,
-     "fim": 45.26,
+     "ini": 45.74,
+     "fim": 45.86,
      "p": 0.99
     },
     {
      "w": "mesmo",
-     "ini": 45.26,
-     "fim": 45.6,
+     "ini": 45.86,
+     "fim": 46.18,
      "p": 1.0
     },
     {
      "w": "ano,",
-     "ini": 45.6,
-     "fim": 45.98,
+     "ini": 46.18,
+     "fim": 46.58,
      "p": 1.0
     },
     {
      "w": "uma",
-     "ini": 46.24,
-     "fim": 46.36,
-     "p": 1.0
+     "ini": 46.84,
+     "fim": 46.96,
+     "p": 0.99
     },
     {
      "w": "equipe",
-     "ini": 46.36,
-     "fim": 46.72,
+     "ini": 46.96,
+     "fim": 47.36,
      "p": 1.0
     },
     {
      "w": "anunciou",
-     "ini": 46.72,
-     "fim": 47.2,
+     "ini": 47.36,
+     "fim": 47.82,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 47.2,
-     "fim": 47.3,
-     "p": 0.97
+     "ini": 47.82,
+     "fim": 47.92,
+     "p": 0.98
     },
     {
      "w": "macaco",
-     "ini": 47.3,
-     "fim": 47.74,
+     "ini": 47.92,
+     "fim": 48.34,
      "p": 0.97
     },
     {
      "w": "como",
-     "ini": 47.74,
-     "fim": 47.96,
+     "ini": 48.34,
+     "fim": 48.58,
      "p": 1.0
     },
     {
      "w": "espécie",
-     "ini": 47.96,
-     "fim": 48.44,
+     "ini": 48.58,
+     "fim": 49.06,
      "p": 0.99
     },
     {
      "w": "nova,",
-     "ini": 48.44,
-     "fim": 48.9,
-     "p": 0.99
+     "ini": 49.06,
+     "fim": 49.48,
+     "p": 1.0
     },
     {
      "w": "com",
-     "ini": 49.2,
-     "fim": 49.32,
+     "ini": 49.78,
+     "fim": 49.9,
      "p": 1.0
     },
     {
      "w": "nome",
-     "ini": 49.32,
-     "fim": 49.64,
-     "p": 0.9
+     "ini": 49.9,
+     "fim": 50.24,
+     "p": 0.76
     },
     {
      "w": "novo",
-     "ini": 49.64,
-     "fim": 49.94,
+     "ini": 50.24,
+     "fim": 50.6,
      "p": 1.0
     },
     {
      "w": "e",
-     "ini": 49.94,
-     "fim": 50.16,
+     "ini": 50.6,
+     "fim": 50.8,
      "p": 0.99
     },
     {
      "w": "tudo.",
-     "ini": 50.16,
-     "fim": 50.4,
+     "ini": 50.8,
+     "fim": 51.0,
      "p": 1.0
     }
    ]
