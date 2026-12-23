@@ -1,5 +1,5 @@
 {
- "hash": "9832c9d842c64bd8",
+ "hash": "ec1a02e9dae11294",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -185,11 +185,11 @@
    "cenas": [
     37
    ],
-   "voz": "povo",
-   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "voz": "dorminhoca",
+   "voz_id": "33B4UnXyTNbgLmdEDh5P",
    "modo": "com-tempos",
    "caracteres": 35,
-   "marca": "2d73717d756cbc52"
+   "marca": "6ecc572c80369e4b"
   },
   {
    "arquivo": "parte_16.mp3",
