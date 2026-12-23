@@ -47,7 +47,27 @@
   },
   {
    "voz": "narrador",
-   "fala": "Exatamente isso. E é aqui que começa a matemática."
+   "fala": "Exatamente isso. E o mundo inteiro tem a sua versão. Em francês, esse dia se chama Mardi Gras: terça-feira gorda. Na Inglaterra, é o Dia da Panqueca, o jeito de gastar os ovos e a gordura da casa antes da Quaresma.",
+   "fala_voz": "Exatamente isso. E o mundo inteiro tem a sua versão. Em francês, esse dia se chama Mardí Grá: terça-feira gorda. Na Inglaterra, é o Dia da Panqueca, o jeito de gastar os ovos e a gordura da casa antes da Quaresma."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá tem até corrida de panqueca. Segundo a tradição, a primeira foi em 1445, quando uma mulher ouviu o sino da igreja e saiu correndo com a frigideira na mão.",
+   "fala_voz": "Lá tem até corrida de panqueca. Segundo a tradição, a primeira foi em mil quatrocentos e quarenta e cinco, quando uma mulher ouviu o sino da igreja e saiu correndo com a frigideira na mão."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aqui no Brasil o nome antigo era entrudo, do latim introitus: a entrada... da Quaresma. Era uma guerra de água, farinha e limões-de-cheiro, bolinhas de cera cheias de água perfumada. Tão bagunçada que a Câmara do Rio chegou a proibir.",
+   "fala_voz": "E aqui no Brasil o nome antigo era entrudo, do latim intróitus: a entrada... da Quaresma. Era uma guerra de água, farinha e limões-de-cheiro, bolinhas de cera cheias de água perfumada. Tão bagunçada que a Câmara do Rio chegou a proibir."
+  },
+  {
+   "voz": "foliao",
+   "fala": "Guerra de água no Carnaval? Isso eu apoio!",
+   "fala_voz": "[laughs] Guerra de água no Carnaval? Isso eu apoio!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas voltando à data: é aqui que começa a matemática."
   },
   {
    "voz": "narrador",
