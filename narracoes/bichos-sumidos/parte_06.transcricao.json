@@ -1,0 +1,60 @@
+{
+ "texto": "Ele está vivo! O tatu bola está vivo!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.44,
+   "texto": "Ele está vivo! O tatu bola está vivo!",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.73
+    },
+    {
+     "w": "está",
+     "ini": 0.16,
+     "fim": 0.34,
+     "p": 0.61
+    },
+    {
+     "w": "vivo!",
+     "ini": 0.34,
+     "fim": 0.8,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 1.24,
+     "fim": 1.32,
+     "p": 0.98
+    },
+    {
+     "w": "tatu",
+     "ini": 1.32,
+     "fim": 1.62,
+     "p": 0.49
+    },
+    {
+     "w": "bola",
+     "ini": 1.62,
+     "fim": 1.84,
+     "p": 0.33
+    },
+    {
+     "w": "está",
+     "ini": 1.84,
+     "fim": 2.02,
+     "p": 0.97
+    },
+    {
+     "w": "vivo!",
+     "ini": 2.02,
+     "fim": 2.44,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "texto": "E a reviravolta continuou. Em 2012, o Tatu Bola foi escolhido o mascote da Copa do Mundo de 2014, aqui no Brasil.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.78,
+   "texto": "E a reviravolta continuou. Em 2012, o Tatu Bola foi escolhido o mascote da Copa do Mundo de 2014, aqui no Brasil.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.54
+    },
+    {
+     "w": "a",
+     "ini": 0.16,
+     "fim": 0.28,
+     "p": 0.96
+    },
+    {
+     "w": "reviravolta",
+     "ini": 0.28,
+     "fim": 1.1,
+     "p": 0.93
+    },
+    {
+     "w": "continuou.",
+     "ini": 1.1,
+     "fim": 1.82,
+     "p": 0.98
+    },
+    {
+     "w": "Em",
+     "ini": 2.18,
+     "fim": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "2012,",
+     "ini": 2.34,
+     "fim": 3.04,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 3.48,
+     "fim": 3.58,
+     "p": 0.98
+    },
+    {
+     "w": "Tatu",
+     "ini": 3.58,
+     "fim": 3.84,
+     "p": 0.46
+    },
+    {
+     "w": "Bola",
+     "ini": 3.84,
+     "fim": 4.16,
+     "p": 0.96
+    },
+    {
+     "w": "foi",
+     "ini": 4.16,
+     "fim": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "escolhido",
+     "ini": 4.34,
+     "fim": 4.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 4.8,
+     "fim": 4.9,
+     "p": 0.5
+    },
+    {
+     "w": "mascote",
+     "ini": 4.9,
+     "fim": 5.48,
+     "p": 0.83
+    },
+    {
+     "w": "da",
+     "ini": 5.48,
+     "fim": 5.64,
+     "p": 0.99
+    },
+    {
+     "w": "Copa",
+     "ini": 5.64,
+     "fim": 6.1,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 6.1,
+     "fim": 6.22,
+     "p": 0.99
+    },
+    {
+     "w": "Mundo",
+     "ini": 6.22,
+     "fim": 6.54,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 6.54,
+     "fim": 6.7,
+     "p": 0.97
+    },
+    {
+     "w": "2014,",
+     "ini": 6.7,
+     "fim": 7.7,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "ini": 8.0,
+     "fim": 8.38,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 8.38,
+     "fim": 8.56,
+     "p": 0.98
+    },
+    {
+     "w": "Brasil.",
+     "ini": 8.56,
+     "fim": 8.78,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

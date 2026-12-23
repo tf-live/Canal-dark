@@ -1,0 +1,92 @@
+{
+ "texto": "Macaco prego de pelo comprido e cor de mel. Anotado. Caithaya.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.84,
+   "texto": "Macaco prego de pelo comprido e cor de mel.",
+   "palavras": [
+    {
+     "w": "Macaco",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.71
+    },
+    {
+     "w": "prego",
+     "ini": 0.46,
+     "fim": 0.9,
+     "p": 0.73
+    },
+    {
+     "w": "de",
+     "ini": 0.9,
+     "fim": 1.02,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 1.02,
+     "fim": 1.24,
+     "p": 0.96
+    },
+    {
+     "w": "comprido",
+     "ini": 1.24,
+     "fim": 1.92,
+     "p": 0.8
+    },
+    {
+     "w": "e",
+     "ini": 1.92,
+     "fim": 2.06,
+     "p": 0.99
+    },
+    {
+     "w": "cor",
+     "ini": 2.06,
+     "fim": 2.32,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 2.32,
+     "fim": 2.48,
+     "p": 0.94
+    },
+    {
+     "w": "mel.",
+     "ini": 2.48,
+     "fim": 2.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.32,
+   "fim": 4.0,
+   "texto": "Anotado.",
+   "palavras": [
+    {
+     "w": "Anotado.",
+     "ini": 3.32,
+     "fim": 4.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.34,
+   "fim": 4.96,
+   "texto": "Caithaya.",
+   "palavras": [
+    {
+     "w": "Caithaya.",
+     "ini": 4.34,
+     "fim": 4.96,
+     "p": 0.57
+    }
+   ]
+  }
+ ]
+}

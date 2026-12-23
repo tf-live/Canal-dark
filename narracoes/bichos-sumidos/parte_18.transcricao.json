@@ -1,0 +1,85 @@
+{
+ "texto": "Rato com o nome de presidente? Esse aí subiu na vida!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.34,
+   "texto": "Rato com o nome de presidente?",
+   "palavras": [
+    {
+     "w": "Rato",
+     "ini": 0.0,
+     "fim": 1.18,
+     "p": 0.7
+    },
+    {
+     "w": "com",
+     "ini": 1.18,
+     "fim": 1.36,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 1.36,
+     "fim": 1.46,
+     "p": 0.66
+    },
+    {
+     "w": "nome",
+     "ini": 1.46,
+     "fim": 1.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.66,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "presidente?",
+     "ini": 1.8,
+     "fim": 2.34,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 3.0,
+   "fim": 4.52,
+   "texto": "Esse aí subiu na vida!",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 3.0,
+     "fim": 3.36,
+     "p": 0.95
+    },
+    {
+     "w": "aí",
+     "ini": 3.36,
+     "fim": 3.58,
+     "p": 0.97
+    },
+    {
+     "w": "subiu",
+     "ini": 3.58,
+     "fim": 4.1,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 4.1,
+     "fim": 4.22,
+     "p": 0.99
+    },
+    {
+     "w": "vida!",
+     "ini": 4.22,
+     "fim": 4.52,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

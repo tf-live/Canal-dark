@@ -1,0 +1,91 @@
+{
+ "texto": "Que canto é esse? Não é de nenhuma ave que eu conheço.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.1,
+   "texto": "Que canto é esse?",
+   "palavras": [
+    {
+     "w": "Que",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.63
+    },
+    {
+     "w": "canto",
+     "ini": 0.22,
+     "fim": 0.62,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 0.62,
+     "fim": 0.74,
+     "p": 0.99
+    },
+    {
+     "w": "esse?",
+     "ini": 0.74,
+     "fim": 1.1,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 1.56,
+   "fim": 3.42,
+   "texto": "Não é de nenhuma ave que eu conheço.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 1.56,
+     "fim": 1.86,
+     "p": 0.88
+    },
+    {
+     "w": "é",
+     "ini": 1.86,
+     "fim": 1.96,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 1.96,
+     "fim": 2.06,
+     "p": 0.99
+    },
+    {
+     "w": "nenhuma",
+     "ini": 2.06,
+     "fim": 2.3,
+     "p": 0.97
+    },
+    {
+     "w": "ave",
+     "ini": 2.3,
+     "fim": 2.7,
+     "p": 0.8
+    },
+    {
+     "w": "que",
+     "ini": 2.7,
+     "fim": 2.86,
+     "p": 0.91
+    },
+    {
+     "w": "eu",
+     "ini": 2.86,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "conheço.",
+     "ini": 2.94,
+     "fim": 3.42,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

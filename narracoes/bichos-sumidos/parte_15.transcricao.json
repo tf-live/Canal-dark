@@ -1,0 +1,109 @@
+{
+ "texto": "Só que outra equipe comparou os animais com o velho livro de 1648. E bateu!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.52,
+   "texto": "Só que outra equipe comparou os animais com o velho livro de 1648.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.75
+    },
+    {
+     "w": "que",
+     "ini": 0.18,
+     "fim": 0.38,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 0.38,
+     "fim": 0.78,
+     "p": 0.87
+    },
+    {
+     "w": "equipe",
+     "ini": 0.78,
+     "fim": 1.32,
+     "p": 1.0
+    },
+    {
+     "w": "comparou",
+     "ini": 1.32,
+     "fim": 1.86,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 1.86,
+     "fim": 2.0,
+     "p": 1.0
+    },
+    {
+     "w": "animais",
+     "ini": 2.0,
+     "fim": 2.48,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 2.48,
+     "fim": 2.72,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 2.72,
+     "fim": 2.84,
+     "p": 0.64
+    },
+    {
+     "w": "velho",
+     "ini": 2.84,
+     "fim": 3.28,
+     "p": 0.87
+    },
+    {
+     "w": "livro",
+     "ini": 3.28,
+     "fim": 3.64,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.64,
+     "fim": 3.86,
+     "p": 1.0
+    },
+    {
+     "w": "1648.",
+     "ini": 3.86,
+     "fim": 5.52,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 6.04,
+   "fim": 6.64,
+   "texto": "E bateu!",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 6.04,
+     "fim": 6.22,
+     "p": 0.96
+    },
+    {
+     "w": "bateu!",
+     "ini": 6.22,
+     "fim": 6.64,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

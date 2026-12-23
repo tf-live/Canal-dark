@@ -1,0 +1,66 @@
+{
+ "texto": "Nova nada. Esse é o Caitaia do mais grave.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.2,
+   "texto": "Nova nada. Esse é o Caitaia do mais grave.",
+   "palavras": [
+    {
+     "w": "Nova",
+     "ini": 0.0,
+     "fim": 1.22,
+     "p": 0.55
+    },
+    {
+     "w": "nada.",
+     "ini": 1.22,
+     "fim": 1.7,
+     "p": 0.79
+    },
+    {
+     "w": "Esse",
+     "ini": 2.24,
+     "fim": 2.64,
+     "p": 0.94
+    },
+    {
+     "w": "é",
+     "ini": 2.64,
+     "fim": 2.76,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 2.76,
+     "fim": 2.84,
+     "p": 0.98
+    },
+    {
+     "w": "Caitaia",
+     "ini": 2.84,
+     "fim": 3.48,
+     "p": 0.64
+    },
+    {
+     "w": "do",
+     "ini": 3.48,
+     "fim": 3.62,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 3.62,
+     "fim": 3.84,
+     "p": 0.54
+    },
+    {
+     "w": "grave.",
+     "ini": 3.84,
+     "fim": 4.2,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "texto": "Gente, é uma espécie nova de macaco prego!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.04,
+   "texto": "Gente, é uma espécie nova de macaco prego!",
+   "palavras": [
+    {
+     "w": "Gente,",
+     "ini": 0.0,
+     "fim": 0.5,
+     "p": 0.92
+    },
+    {
+     "w": "é",
+     "ini": 0.86,
+     "fim": 1.06,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 1.06,
+     "fim": 1.16,
+     "p": 1.0
+    },
+    {
+     "w": "espécie",
+     "ini": 1.16,
+     "fim": 1.58,
+     "p": 1.0
+    },
+    {
+     "w": "nova",
+     "ini": 1.58,
+     "fim": 1.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.9,
+     "fim": 2.08,
+     "p": 0.99
+    },
+    {
+     "w": "macaco",
+     "ini": 2.08,
+     "fim": 2.44,
+     "p": 0.92
+    },
+    {
+     "w": "prego!",
+     "ini": 2.44,
+     "fim": 3.04,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

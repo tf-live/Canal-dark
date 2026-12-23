@@ -1,0 +1,1029 @@
+{
+ "texto": "Era o mesmo bicho. Na ciência, vale o nome mais antigo. O nome novo foi descartado, e ele ficou com o de 1774. Hoje ele se chama Sapajos Flávius, o macaco prego galego. Foram 358 anos entre o livro e a confirmação. E ele não estava numa floresta isolada. Vive em pedaços de mata atlântica cercados por canaviais, no Nordeste. Hoje ele está criticamente em perigo de extinção. Foi reencontrado depois de séculos, e já corre o risco de sumir de novo. Mas nem toda história tem final feliz. Volta para 1960, Brasília sendo construída no meio do Cerrado. Nas escavações da nova capital, no terreno onde hoje fica o zoológico de Brasília, apareceram uns ratinhos escuros de rabo curto e grosso. Coletaram nove. A espécie foi descrita em 1965 com o nome de dupla homenagem, Juscelinomes Candango. Juscelino, do presidente que construiu Brasília, e Candango, dos trabalhadores que ergueram a cidade.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.32,
+   "texto": "Era o mesmo bicho.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.58
+    },
+    {
+     "w": "o",
+     "ini": 0.24,
+     "fim": 0.38,
+     "p": 0.95
+    },
+    {
+     "w": "mesmo",
+     "ini": 0.38,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "bicho.",
+     "ini": 0.78,
+     "fim": 1.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.8,
+   "fim": 4.16,
+   "texto": "Na ciência, vale o nome mais antigo.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 1.8,
+     "fim": 1.96,
+     "p": 0.97
+    },
+    {
+     "w": "ciência,",
+     "ini": 1.96,
+     "fim": 2.5,
+     "p": 0.97
+    },
+    {
+     "w": "vale",
+     "ini": 2.8,
+     "fim": 2.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 2.96,
+     "fim": 3.06,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 3.06,
+     "fim": 3.28,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 3.28,
+     "fim": 3.62,
+     "p": 0.99
+    },
+    {
+     "w": "antigo.",
+     "ini": 3.62,
+     "fim": 4.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.54,
+   "fim": 9.44,
+   "texto": "O nome novo foi descartado, e ele ficou com o de 1774.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 4.54,
+     "fim": 4.64,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 4.64,
+     "fim": 4.84,
+     "p": 0.99
+    },
+    {
+     "w": "novo",
+     "ini": 4.84,
+     "fim": 5.18,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 5.18,
+     "fim": 5.5,
+     "p": 0.99
+    },
+    {
+     "w": "descartado,",
+     "ini": 5.5,
+     "fim": 6.26,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 6.58,
+     "fim": 6.64,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 6.64,
+     "fim": 6.74,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 6.74,
+     "fim": 7.02,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 7.02,
+     "fim": 7.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.34,
+     "fim": 7.42,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 7.42,
+     "fim": 7.56,
+     "p": 1.0
+    },
+    {
+     "w": "1774.",
+     "ini": 7.56,
+     "fim": 9.44,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 10.08,
+   "fim": 14.6,
+   "texto": "Hoje ele se chama Sapajos Flávius, o macaco prego galego.",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 10.08,
+     "fim": 10.36,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 10.36,
+     "fim": 10.58,
+     "p": 0.67
+    },
+    {
+     "w": "se",
+     "ini": 10.58,
+     "fim": 10.74,
+     "p": 1.0
+    },
+    {
+     "w": "chama",
+     "ini": 10.74,
+     "fim": 11.08,
+     "p": 1.0
+    },
+    {
+     "w": "Sapajos",
+     "ini": 11.08,
+     "fim": 11.92,
+     "p": 0.69
+    },
+    {
+     "w": "Flávius,",
+     "ini": 11.92,
+     "fim": 12.64,
+     "p": 0.7
+    },
+    {
+     "w": "o",
+     "ini": 12.96,
+     "fim": 13.1,
+     "p": 0.99
+    },
+    {
+     "w": "macaco",
+     "ini": 13.1,
+     "fim": 13.6,
+     "p": 0.84
+    },
+    {
+     "w": "prego",
+     "ini": 13.6,
+     "fim": 14.1,
+     "p": 0.94
+    },
+    {
+     "w": "galego.",
+     "ini": 14.1,
+     "fim": 14.6,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 14.98,
+   "fim": 19.44,
+   "texto": "Foram 358 anos entre o livro e a confirmação.",
+   "palavras": [
+    {
+     "w": "Foram",
+     "ini": 14.98,
+     "fim": 15.3,
+     "p": 0.98
+    },
+    {
+     "w": "358",
+     "ini": 15.3,
+     "fim": 17.06,
+     "p": 0.98
+    },
+    {
+     "w": "anos",
+     "ini": 17.06,
+     "fim": 17.48,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 17.48,
+     "fim": 17.82,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 17.82,
+     "fim": 17.96,
+     "p": 1.0
+    },
+    {
+     "w": "livro",
+     "ini": 17.96,
+     "fim": 18.28,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 18.28,
+     "fim": 18.64,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.64,
+     "fim": 18.74,
+     "p": 1.0
+    },
+    {
+     "w": "confirmação.",
+     "ini": 18.74,
+     "fim": 19.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.88,
+   "fim": 21.92,
+   "texto": "E ele não estava numa floresta isolada.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 19.88,
+     "fim": 19.96,
+     "p": 0.95
+    },
+    {
+     "w": "ele",
+     "ini": 19.96,
+     "fim": 20.1,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 20.1,
+     "fim": 20.22,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 20.22,
+     "fim": 20.64,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 20.64,
+     "fim": 20.86,
+     "p": 0.69
+    },
+    {
+     "w": "floresta",
+     "ini": 20.86,
+     "fim": 21.38,
+     "p": 1.0
+    },
+    {
+     "w": "isolada.",
+     "ini": 21.38,
+     "fim": 21.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.36,
+   "fim": 26.6,
+   "texto": "Vive em pedaços de mata atlântica cercados por canaviais, no Nordeste.",
+   "palavras": [
+    {
+     "w": "Vive",
+     "ini": 22.36,
+     "fim": 22.46,
+     "p": 0.75
+    },
+    {
+     "w": "em",
+     "ini": 22.46,
+     "fim": 22.68,
+     "p": 0.83
+    },
+    {
+     "w": "pedaços",
+     "ini": 22.68,
+     "fim": 23.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 23.22,
+     "fim": 23.46,
+     "p": 1.0
+    },
+    {
+     "w": "mata",
+     "ini": 23.46,
+     "fim": 23.6,
+     "p": 0.84
+    },
+    {
+     "w": "atlântica",
+     "ini": 23.6,
+     "fim": 24.22,
+     "p": 0.96
+    },
+    {
+     "w": "cercados",
+     "ini": 24.22,
+     "fim": 24.74,
+     "p": 0.94
+    },
+    {
+     "w": "por",
+     "ini": 24.74,
+     "fim": 24.98,
+     "p": 1.0
+    },
+    {
+     "w": "canaviais,",
+     "ini": 24.98,
+     "fim": 25.68,
+     "p": 0.66
+    },
+    {
+     "w": "no",
+     "ini": 25.98,
+     "fim": 26.06,
+     "p": 0.99
+    },
+    {
+     "w": "Nordeste.",
+     "ini": 26.06,
+     "fim": 26.6,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 26.6,
+   "fim": 29.9,
+   "texto": "Hoje ele está criticamente em perigo de extinção.",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 26.6,
+     "fim": 27.38,
+     "p": 0.81
+    },
+    {
+     "w": "ele",
+     "ini": 27.38,
+     "fim": 27.58,
+     "p": 0.39
+    },
+    {
+     "w": "está",
+     "ini": 27.58,
+     "fim": 27.8,
+     "p": 0.99
+    },
+    {
+     "w": "criticamente",
+     "ini": 27.8,
+     "fim": 28.68,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 28.68,
+     "fim": 28.92,
+     "p": 1.0
+    },
+    {
+     "w": "perigo",
+     "ini": 28.92,
+     "fim": 29.26,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 29.26,
+     "fim": 29.4,
+     "p": 1.0
+    },
+    {
+     "w": "extinção.",
+     "ini": 29.4,
+     "fim": 29.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.24,
+   "fim": 34.74,
+   "texto": "Foi reencontrado depois de séculos, e já corre o risco de sumir de novo.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 30.24,
+     "fim": 30.5,
+     "p": 0.98
+    },
+    {
+     "w": "reencontrado",
+     "ini": 30.5,
+     "fim": 31.18,
+     "p": 0.97
+    },
+    {
+     "w": "depois",
+     "ini": 31.18,
+     "fim": 31.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 31.54,
+     "fim": 31.76,
+     "p": 1.0
+    },
+    {
+     "w": "séculos,",
+     "ini": 31.76,
+     "fim": 32.36,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 32.66,
+     "fim": 32.88,
+     "p": 0.97
+    },
+    {
+     "w": "já",
+     "ini": 32.88,
+     "fim": 33.04,
+     "p": 0.99
+    },
+    {
+     "w": "corre",
+     "ini": 33.04,
+     "fim": 33.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 33.28,
+     "fim": 33.42,
+     "p": 1.0
+    },
+    {
+     "w": "risco",
+     "ini": 33.42,
+     "fim": 33.74,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.74,
+     "fim": 33.86,
+     "p": 1.0
+    },
+    {
+     "w": "sumir",
+     "ini": 33.86,
+     "fim": 34.32,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 34.32,
+     "fim": 34.46,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 34.46,
+     "fim": 34.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.16,
+   "fim": 37.6,
+   "texto": "Mas nem toda história tem final feliz.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 35.16,
+     "fim": 35.42,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 35.42,
+     "fim": 35.88,
+     "p": 0.87
+    },
+    {
+     "w": "toda",
+     "ini": 35.88,
+     "fim": 36.2,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 36.2,
+     "fim": 36.76,
+     "p": 0.62
+    },
+    {
+     "w": "tem",
+     "ini": 36.76,
+     "fim": 37.0,
+     "p": 0.99
+    },
+    {
+     "w": "final",
+     "ini": 37.0,
+     "fim": 37.36,
+     "p": 0.99
+    },
+    {
+     "w": "feliz.",
+     "ini": 37.36,
+     "fim": 37.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 38.34,
+   "fim": 43.62,
+   "texto": "Volta para 1960, Brasília sendo construída no meio do Cerrado.",
+   "palavras": [
+    {
+     "w": "Volta",
+     "ini": 38.34,
+     "fim": 38.68,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 38.68,
+     "fim": 38.86,
+     "p": 0.88
+    },
+    {
+     "w": "1960,",
+     "ini": 38.86,
+     "fim": 39.62,
+     "p": 0.98
+    },
+    {
+     "w": "Brasília",
+     "ini": 40.74,
+     "fim": 41.34,
+     "p": 0.98
+    },
+    {
+     "w": "sendo",
+     "ini": 41.34,
+     "fim": 41.64,
+     "p": 1.0
+    },
+    {
+     "w": "construída",
+     "ini": 41.64,
+     "fim": 42.36,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 42.36,
+     "fim": 42.54,
+     "p": 1.0
+    },
+    {
+     "w": "meio",
+     "ini": 42.54,
+     "fim": 42.94,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 42.94,
+     "fim": 43.1,
+     "p": 0.98
+    },
+    {
+     "w": "Cerrado.",
+     "ini": 43.1,
+     "fim": 43.62,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 43.98,
+   "fim": 48.82,
+   "texto": "Nas escavações da nova capital, no terreno onde hoje fica o zoológico de Brasília,",
+   "palavras": [
+    {
+     "w": "Nas",
+     "ini": 43.98,
+     "fim": 44.14,
+     "p": 0.91
+    },
+    {
+     "w": "escavações",
+     "ini": 44.14,
+     "fim": 44.82,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 44.82,
+     "fim": 45.0,
+     "p": 0.99
+    },
+    {
+     "w": "nova",
+     "ini": 45.0,
+     "fim": 45.2,
+     "p": 0.54
+    },
+    {
+     "w": "capital,",
+     "ini": 45.2,
+     "fim": 45.62,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 46.0,
+     "fim": 46.12,
+     "p": 0.98
+    },
+    {
+     "w": "terreno",
+     "ini": 46.12,
+     "fim": 46.54,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 46.54,
+     "fim": 46.74,
+     "p": 0.94
+    },
+    {
+     "w": "hoje",
+     "ini": 46.74,
+     "fim": 47.1,
+     "p": 0.93
+    },
+    {
+     "w": "fica",
+     "ini": 47.1,
+     "fim": 47.4,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 47.4,
+     "fim": 47.56,
+     "p": 0.95
+    },
+    {
+     "w": "zoológico",
+     "ini": 47.56,
+     "fim": 48.2,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 48.2,
+     "fim": 48.34,
+     "p": 1.0
+    },
+    {
+     "w": "Brasília,",
+     "ini": 48.34,
+     "fim": 48.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.1,
+   "fim": 53.0,
+   "texto": "apareceram uns ratinhos escuros de rabo curto e grosso.",
+   "palavras": [
+    {
+     "w": "apareceram",
+     "ini": 49.1,
+     "fim": 49.76,
+     "p": 0.98
+    },
+    {
+     "w": "uns",
+     "ini": 49.76,
+     "fim": 49.94,
+     "p": 0.8
+    },
+    {
+     "w": "ratinhos",
+     "ini": 49.94,
+     "fim": 50.36,
+     "p": 0.99
+    },
+    {
+     "w": "escuros",
+     "ini": 50.36,
+     "fim": 51.04,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 51.04,
+     "fim": 51.42,
+     "p": 0.63
+    },
+    {
+     "w": "rabo",
+     "ini": 51.42,
+     "fim": 51.74,
+     "p": 0.98
+    },
+    {
+     "w": "curto",
+     "ini": 51.74,
+     "fim": 52.26,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 52.26,
+     "fim": 52.52,
+     "p": 1.0
+    },
+    {
+     "w": "grosso.",
+     "ini": 52.52,
+     "fim": 53.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.3,
+   "fim": 54.32,
+   "texto": "Coletaram nove.",
+   "palavras": [
+    {
+     "w": "Coletaram",
+     "ini": 53.3,
+     "fim": 53.82,
+     "p": 0.94
+    },
+    {
+     "w": "nove.",
+     "ini": 53.82,
+     "fim": 54.32,
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "ini": 54.32,
+   "fim": 62.2,
+   "texto": "A espécie foi descrita em 1965 com o nome de dupla homenagem, Juscelinomes Candango.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 54.32,
+     "fim": 54.92,
+     "p": 0.66
+    },
+    {
+     "w": "espécie",
+     "ini": 54.92,
+     "fim": 55.42,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 55.42,
+     "fim": 55.6,
+     "p": 1.0
+    },
+    {
+     "w": "descrita",
+     "ini": 55.6,
+     "fim": 56.12,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 56.12,
+     "fim": 56.28,
+     "p": 0.99
+    },
+    {
+     "w": "1965",
+     "ini": 56.28,
+     "fim": 57.6,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 57.6,
+     "fim": 58.54,
+     "p": 0.76
+    },
+    {
+     "w": "o",
+     "ini": 58.54,
+     "fim": 58.66,
+     "p": 0.77
+    },
+    {
+     "w": "nome",
+     "ini": 58.66,
+     "fim": 58.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 58.94,
+     "fim": 59.14,
+     "p": 1.0
+    },
+    {
+     "w": "dupla",
+     "ini": 59.14,
+     "fim": 59.56,
+     "p": 0.91
+    },
+    {
+     "w": "homenagem,",
+     "ini": 59.56,
+     "fim": 60.12,
+     "p": 0.99
+    },
+    {
+     "w": "Juscelinomes",
+     "ini": 60.62,
+     "fim": 61.44,
+     "p": 0.61
+    },
+    {
+     "w": "Candango.",
+     "ini": 61.44,
+     "fim": 62.2,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 62.52,
+   "fim": 68.58,
+   "texto": "Juscelino, do presidente que construiu Brasília, e Candango, dos trabalhadores que ergueram a cidade.",
+   "palavras": [
+    {
+     "w": "Juscelino,",
+     "ini": 62.52,
+     "fim": 63.32,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 63.52,
+     "fim": 63.62,
+     "p": 0.96
+    },
+    {
+     "w": "presidente",
+     "ini": 63.62,
+     "fim": 64.04,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 64.04,
+     "fim": 64.36,
+     "p": 0.99
+    },
+    {
+     "w": "construiu",
+     "ini": 64.36,
+     "fim": 64.88,
+     "p": 0.99
+    },
+    {
+     "w": "Brasília,",
+     "ini": 64.88,
+     "fim": 65.44,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 65.76,
+     "fim": 65.82,
+     "p": 0.93
+    },
+    {
+     "w": "Candango,",
+     "ini": 65.82,
+     "fim": 66.44,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 66.68,
+     "fim": 66.8,
+     "p": 0.99
+    },
+    {
+     "w": "trabalhadores",
+     "ini": 66.8,
+     "fim": 67.44,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 67.44,
+     "fim": 67.74,
+     "p": 1.0
+    },
+    {
+     "w": "ergueram",
+     "ini": 67.74,
+     "fim": 68.24,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 68.24,
+     "fim": 68.32,
+     "p": 0.99
+    },
+    {
+     "w": "cidade.",
+     "ini": 68.32,
+     "fim": 68.58,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

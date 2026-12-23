@@ -1,0 +1,860 @@
+{
+ "texto": "Só que ninguém nunca mais viu o Rato Candango. Procuraram muito e nada. Hoje ele é considerado extinto. A capital ficou de pé. O ratinho que homenageava quem a construiu, não. Por isso, cada bicho sumido que reaparece é uma segunda chance. O Rato Candango não teve a dele. E pra você, qual foi o mais absurdo? O passarinho da nascente, o mico vizinho de São Paulo, o tatuque virou mascote, a rolinha do atalho ou o macaco de 358 anos? Conta aqui nos comentários. E se você já viu algum desses bichos de perto, conta onde. Vai que você ajuda a ciência a achar o próximo. Se inscreve no Infinito X pra mais histórias que parecem mentira, mas não são. Até o próximo vídeo!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.02,
+   "texto": "Só que ninguém nunca mais viu o Rato Candango.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.64
+    },
+    {
+     "w": "que",
+     "ini": 0.18,
+     "fim": 0.32,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 0.32,
+     "fim": 0.54,
+     "p": 0.99
+    },
+    {
+     "w": "nunca",
+     "ini": 0.54,
+     "fim": 1.24,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 1.24,
+     "fim": 1.76,
+     "p": 1.0
+    },
+    {
+     "w": "viu",
+     "ini": 1.76,
+     "fim": 2.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 2.08,
+     "fim": 2.24,
+     "p": 0.98
+    },
+    {
+     "w": "Rato",
+     "ini": 2.24,
+     "fim": 2.46,
+     "p": 0.69
+    },
+    {
+     "w": "Candango.",
+     "ini": 2.46,
+     "fim": 3.02,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 3.38,
+   "fim": 5.32,
+   "texto": "Procuraram muito e nada.",
+   "palavras": [
+    {
+     "w": "Procuraram",
+     "ini": 3.38,
+     "fim": 3.88,
+     "p": 0.91
+    },
+    {
+     "w": "muito",
+     "ini": 3.88,
+     "fim": 4.38,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 4.38,
+     "fim": 4.96,
+     "p": 0.35
+    },
+    {
+     "w": "nada.",
+     "ini": 4.96,
+     "fim": 5.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.86,
+   "fim": 7.64,
+   "texto": "Hoje ele é considerado extinto.",
+   "palavras": [
+    {
+     "w": "Hoje",
+     "ini": 5.86,
+     "fim": 6.14,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 6.14,
+     "fim": 6.48,
+     "p": 0.59
+    },
+    {
+     "w": "é",
+     "ini": 6.48,
+     "fim": 6.56,
+     "p": 1.0
+    },
+    {
+     "w": "considerado",
+     "ini": 6.56,
+     "fim": 7.12,
+     "p": 1.0
+    },
+    {
+     "w": "extinto.",
+     "ini": 7.12,
+     "fim": 7.64,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 8.1,
+   "fim": 9.38,
+   "texto": "A capital ficou de pé.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 8.1,
+     "fim": 8.2,
+     "p": 0.99
+    },
+    {
+     "w": "capital",
+     "ini": 8.2,
+     "fim": 8.62,
+     "p": 0.82
+    },
+    {
+     "w": "ficou",
+     "ini": 8.62,
+     "fim": 8.98,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 8.98,
+     "fim": 9.16,
+     "p": 1.0
+    },
+    {
+     "w": "pé.",
+     "ini": 9.16,
+     "fim": 9.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.8,
+   "fim": 12.68,
+   "texto": "O ratinho que homenageava quem a construiu, não.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 9.8,
+     "fim": 9.88,
+     "p": 0.97
+    },
+    {
+     "w": "ratinho",
+     "ini": 9.88,
+     "fim": 10.34,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 10.34,
+     "fim": 10.52,
+     "p": 0.97
+    },
+    {
+     "w": "homenageava",
+     "ini": 10.52,
+     "fim": 11.16,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 11.16,
+     "fim": 11.4,
+     "p": 0.86
+    },
+    {
+     "w": "a",
+     "ini": 11.4,
+     "fim": 11.52,
+     "p": 0.85
+    },
+    {
+     "w": "construiu,",
+     "ini": 11.52,
+     "fim": 12.08,
+     "p": 0.99
+    },
+    {
+     "w": "não.",
+     "ini": 12.44,
+     "fim": 12.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.18,
+   "fim": 17.4,
+   "texto": "Por isso, cada bicho sumido que reaparece é uma segunda chance.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 13.18,
+     "fim": 13.34,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 13.34,
+     "fim": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 13.86,
+     "fim": 14.1,
+     "p": 1.0
+    },
+    {
+     "w": "bicho",
+     "ini": 14.1,
+     "fim": 14.52,
+     "p": 0.98
+    },
+    {
+     "w": "sumido",
+     "ini": 14.52,
+     "fim": 14.98,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 14.98,
+     "fim": 15.2,
+     "p": 0.99
+    },
+    {
+     "w": "reaparece",
+     "ini": 15.2,
+     "fim": 16.02,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 16.02,
+     "fim": 16.3,
+     "p": 0.75
+    },
+    {
+     "w": "uma",
+     "ini": 16.3,
+     "fim": 16.44,
+     "p": 1.0
+    },
+    {
+     "w": "segunda",
+     "ini": 16.44,
+     "fim": 16.92,
+     "p": 1.0
+    },
+    {
+     "w": "chance.",
+     "ini": 16.92,
+     "fim": 17.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.96,
+   "fim": 20.02,
+   "texto": "O Rato Candango não teve a dele.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 17.96,
+     "fim": 18.1,
+     "p": 0.99
+    },
+    {
+     "w": "Rato",
+     "ini": 18.1,
+     "fim": 18.32,
+     "p": 0.99
+    },
+    {
+     "w": "Candango",
+     "ini": 18.32,
+     "fim": 18.9,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 18.9,
+     "fim": 19.38,
+     "p": 0.99
+    },
+    {
+     "w": "teve",
+     "ini": 19.38,
+     "fim": 19.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 19.68,
+     "fim": 19.82,
+     "p": 0.97
+    },
+    {
+     "w": "dele.",
+     "ini": 19.82,
+     "fim": 20.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.5,
+   "fim": 22.98,
+   "texto": "E pra você, qual foi o mais absurdo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 20.5,
+     "fim": 20.68,
+     "p": 0.99
+    },
+    {
+     "w": "pra",
+     "ini": 20.68,
+     "fim": 20.78,
+     "p": 0.56
+    },
+    {
+     "w": "você,",
+     "ini": 20.78,
+     "fim": 21.08,
+     "p": 1.0
+    },
+    {
+     "w": "qual",
+     "ini": 21.42,
+     "fim": 21.56,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 21.56,
+     "fim": 21.92,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 21.92,
+     "fim": 22.02,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 22.02,
+     "fim": 22.34,
+     "p": 1.0
+    },
+    {
+     "w": "absurdo?",
+     "ini": 22.34,
+     "fim": 22.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.3,
+   "fim": 26.44,
+   "texto": "O passarinho da nascente, o mico vizinho de São Paulo,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 23.3,
+     "fim": 23.4,
+     "p": 0.98
+    },
+    {
+     "w": "passarinho",
+     "ini": 23.4,
+     "fim": 23.84,
+     "p": 0.85
+    },
+    {
+     "w": "da",
+     "ini": 23.84,
+     "fim": 23.98,
+     "p": 0.73
+    },
+    {
+     "w": "nascente,",
+     "ini": 23.98,
+     "fim": 24.48,
+     "p": 0.83
+    },
+    {
+     "w": "o",
+     "ini": 24.84,
+     "fim": 24.94,
+     "p": 0.98
+    },
+    {
+     "w": "mico",
+     "ini": 24.94,
+     "fim": 25.24,
+     "p": 0.61
+    },
+    {
+     "w": "vizinho",
+     "ini": 25.24,
+     "fim": 25.74,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 25.74,
+     "fim": 25.86,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 25.86,
+     "fim": 26.02,
+     "p": 0.97
+    },
+    {
+     "w": "Paulo,",
+     "ini": 26.02,
+     "fim": 26.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.44,
+   "fim": 32.58,
+   "texto": "o tatuque virou mascote, a rolinha do atalho ou o macaco de 358 anos?",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 26.44,
+     "fim": 26.78,
+     "p": 0.49
+    },
+    {
+     "w": "tatuque",
+     "ini": 26.78,
+     "fim": 27.34,
+     "p": 0.75
+    },
+    {
+     "w": "virou",
+     "ini": 27.34,
+     "fim": 27.58,
+     "p": 0.99
+    },
+    {
+     "w": "mascote,",
+     "ini": 27.58,
+     "fim": 28.18,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 28.54,
+     "fim": 28.6,
+     "p": 0.98
+    },
+    {
+     "w": "rolinha",
+     "ini": 28.6,
+     "fim": 29.06,
+     "p": 0.92
+    },
+    {
+     "w": "do",
+     "ini": 29.06,
+     "fim": 29.18,
+     "p": 0.99
+    },
+    {
+     "w": "atalho",
+     "ini": 29.18,
+     "fim": 29.66,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 29.66,
+     "fim": 30.06,
+     "p": 0.86
+    },
+    {
+     "w": "o",
+     "ini": 30.06,
+     "fim": 30.18,
+     "p": 0.78
+    },
+    {
+     "w": "macaco",
+     "ini": 30.18,
+     "fim": 30.62,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 30.62,
+     "fim": 30.8,
+     "p": 1.0
+    },
+    {
+     "w": "358",
+     "ini": 30.8,
+     "fim": 32.24,
+     "p": 0.97
+    },
+    {
+     "w": "anos?",
+     "ini": 32.24,
+     "fim": 32.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 33.0,
+   "fim": 34.06,
+   "texto": "Conta aqui nos comentários.",
+   "palavras": [
+    {
+     "w": "Conta",
+     "ini": 33.0,
+     "fim": 33.3,
+     "p": 0.96
+    },
+    {
+     "w": "aqui",
+     "ini": 33.3,
+     "fim": 33.44,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 33.44,
+     "fim": 33.56,
+     "p": 1.0
+    },
+    {
+     "w": "comentários.",
+     "ini": 33.56,
+     "fim": 34.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.5,
+   "fim": 38.02,
+   "texto": "E se você já viu algum desses bichos de perto, conta onde.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 34.5,
+     "fim": 34.62,
+     "p": 0.95
+    },
+    {
+     "w": "se",
+     "ini": 34.62,
+     "fim": 34.66,
+     "p": 0.98
+    },
+    {
+     "w": "você",
+     "ini": 34.66,
+     "fim": 34.88,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 34.88,
+     "fim": 35.14,
+     "p": 1.0
+    },
+    {
+     "w": "viu",
+     "ini": 35.14,
+     "fim": 35.44,
+     "p": 1.0
+    },
+    {
+     "w": "algum",
+     "ini": 35.44,
+     "fim": 35.86,
+     "p": 0.99
+    },
+    {
+     "w": "desses",
+     "ini": 35.86,
+     "fim": 36.06,
+     "p": 1.0
+    },
+    {
+     "w": "bichos",
+     "ini": 36.06,
+     "fim": 36.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 36.56,
+     "fim": 36.68,
+     "p": 1.0
+    },
+    {
+     "w": "perto,",
+     "ini": 36.68,
+     "fim": 37.06,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 37.4,
+     "fim": 37.66,
+     "p": 0.99
+    },
+    {
+     "w": "onde.",
+     "ini": 37.66,
+     "fim": 38.02,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 38.36,
+   "fim": 40.8,
+   "texto": "Vai que você ajuda a ciência a achar o próximo.",
+   "palavras": [
+    {
+     "w": "Vai",
+     "ini": 38.36,
+     "fim": 38.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 38.64,
+     "fim": 38.82,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 38.82,
+     "fim": 39.0,
+     "p": 1.0
+    },
+    {
+     "w": "ajuda",
+     "ini": 39.0,
+     "fim": 39.4,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 39.4,
+     "fim": 39.54,
+     "p": 0.77
+    },
+    {
+     "w": "ciência",
+     "ini": 39.54,
+     "fim": 39.94,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 39.94,
+     "fim": 40.2,
+     "p": 0.96
+    },
+    {
+     "w": "achar",
+     "ini": 40.2,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 40.36,
+     "fim": 40.44,
+     "p": 1.0
+    },
+    {
+     "w": "próximo.",
+     "ini": 40.44,
+     "fim": 40.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.32,
+   "fim": 45.92,
+   "texto": "Se inscreve no Infinito X pra mais histórias que parecem mentira, mas não são.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 41.32,
+     "fim": 41.42,
+     "p": 0.99
+    },
+    {
+     "w": "inscreve",
+     "ini": 41.42,
+     "fim": 41.9,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 41.9,
+     "fim": 42.02,
+     "p": 1.0
+    },
+    {
+     "w": "Infinito",
+     "ini": 42.02,
+     "fim": 42.4,
+     "p": 0.83
+    },
+    {
+     "w": "X",
+     "ini": 42.4,
+     "fim": 42.64,
+     "p": 0.71
+    },
+    {
+     "w": "pra",
+     "ini": 42.64,
+     "fim": 42.94,
+     "p": 0.34
+    },
+    {
+     "w": "mais",
+     "ini": 42.94,
+     "fim": 43.32,
+     "p": 1.0
+    },
+    {
+     "w": "histórias",
+     "ini": 43.32,
+     "fim": 43.78,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 43.78,
+     "fim": 43.98,
+     "p": 1.0
+    },
+    {
+     "w": "parecem",
+     "ini": 43.98,
+     "fim": 44.58,
+     "p": 0.99
+    },
+    {
+     "w": "mentira,",
+     "ini": 44.58,
+     "fim": 45.06,
+     "p": 0.98
+    },
+    {
+     "w": "mas",
+     "ini": 45.42,
+     "fim": 45.48,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 45.48,
+     "fim": 45.66,
+     "p": 1.0
+    },
+    {
+     "w": "são.",
+     "ini": 45.66,
+     "fim": 45.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.34,
+   "fim": 47.48,
+   "texto": "Até o próximo vídeo!",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 46.34,
+     "fim": 46.6,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 46.6,
+     "fim": 46.76,
+     "p": 0.99
+    },
+    {
+     "w": "próximo",
+     "ini": 46.76,
+     "fim": 47.1,
+     "p": 1.0
+    },
+    {
+     "w": "vídeo!",
+     "ini": 47.1,
+     "fim": 47.48,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

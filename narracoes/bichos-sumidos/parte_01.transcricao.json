@@ -1,0 +1,863 @@
+{
+ "texto": "Imagina desenhar um macaco, publicar num livro, e a ciência levar 358 anos para confirmar que ele existe. Isso aconteceu aqui no Brasil. E esse macaco não é o único bicho que ficou escondido da ciência bem debaixo do nosso nariz. Pode checar, é tudo verdade. São cinco bichos de verdade, com nome científico e endereço no mapa. Nada de lenda nem monstro. A gente vai do menos ao mais absurdo, e o macaco do desenho fica pro final. Número 5 O soldadinho do Araripe, sul do Ceará. Na chapada do Araripe, a água brota da pedra e forma nascentes no meio da mata. Em dezembro de 1996, dois biólogos estavam numa dessas nascentes, em Arajara, distrito de Barbália, quando viram um passarinho que não aparecia em nenhum livro.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.32,
+   "texto": "Imagina desenhar um macaco, publicar num livro, e a ciência levar 358 anos para confirmar que ele existe.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.81
+    },
+    {
+     "w": "desenhar",
+     "ini": 0.46,
+     "fim": 0.9,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 0.9,
+     "fim": 1.06,
+     "p": 0.86
+    },
+    {
+     "w": "macaco,",
+     "ini": 1.06,
+     "fim": 1.64,
+     "p": 0.92
+    },
+    {
+     "w": "publicar",
+     "ini": 1.92,
+     "fim": 2.5,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 2.5,
+     "fim": 2.66,
+     "p": 0.81
+    },
+    {
+     "w": "livro,",
+     "ini": 2.66,
+     "fim": 3.06,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 3.44,
+     "fim": 3.64,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 3.64,
+     "fim": 3.76,
+     "p": 0.99
+    },
+    {
+     "w": "ciência",
+     "ini": 3.76,
+     "fim": 4.2,
+     "p": 0.99
+    },
+    {
+     "w": "levar",
+     "ini": 4.2,
+     "fim": 4.48,
+     "p": 0.88
+    },
+    {
+     "w": "358",
+     "ini": 4.48,
+     "fim": 6.26,
+     "p": 0.97
+    },
+    {
+     "w": "anos",
+     "ini": 6.26,
+     "fim": 6.64,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 6.64,
+     "fim": 6.88,
+     "p": 0.6
+    },
+    {
+     "w": "confirmar",
+     "ini": 6.88,
+     "fim": 7.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 7.64,
+     "fim": 7.78,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 7.78,
+     "fim": 7.9,
+     "p": 0.93
+    },
+    {
+     "w": "existe.",
+     "ini": 7.9,
+     "fim": 8.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.88,
+   "fim": 10.38,
+   "texto": "Isso aconteceu aqui no Brasil.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 8.88,
+     "fim": 9.14,
+     "p": 0.84
+    },
+    {
+     "w": "aconteceu",
+     "ini": 9.14,
+     "fim": 9.72,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "ini": 9.72,
+     "fim": 9.96,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 9.96,
+     "fim": 10.08,
+     "p": 0.97
+    },
+    {
+     "w": "Brasil.",
+     "ini": 10.08,
+     "fim": 10.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 10.96,
+   "fim": 16.62,
+   "texto": "E esse macaco não é o único bicho que ficou escondido da ciência bem debaixo do nosso nariz.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.96,
+     "fim": 11.08,
+     "p": 0.92
+    },
+    {
+     "w": "esse",
+     "ini": 11.08,
+     "fim": 11.22,
+     "p": 0.94
+    },
+    {
+     "w": "macaco",
+     "ini": 11.22,
+     "fim": 11.72,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 11.72,
+     "fim": 12.0,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 12.0,
+     "fim": 12.24,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 12.24,
+     "fim": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "único",
+     "ini": 12.38,
+     "fim": 12.6,
+     "p": 0.99
+    },
+    {
+     "w": "bicho",
+     "ini": 12.6,
+     "fim": 13.0,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 13.0,
+     "fim": 13.16,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 13.16,
+     "fim": 13.38,
+     "p": 1.0
+    },
+    {
+     "w": "escondido",
+     "ini": 13.38,
+     "fim": 14.04,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 14.04,
+     "fim": 14.24,
+     "p": 0.99
+    },
+    {
+     "w": "ciência",
+     "ini": 14.24,
+     "fim": 14.72,
+     "p": 1.0
+    },
+    {
+     "w": "bem",
+     "ini": 14.72,
+     "fim": 15.22,
+     "p": 0.98
+    },
+    {
+     "w": "debaixo",
+     "ini": 15.22,
+     "fim": 15.8,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 15.8,
+     "fim": 15.96,
+     "p": 0.99
+    },
+    {
+     "w": "nosso",
+     "ini": 15.96,
+     "fim": 16.16,
+     "p": 0.99
+    },
+    {
+     "w": "nariz.",
+     "ini": 16.16,
+     "fim": 16.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.9,
+   "fim": 18.78,
+   "texto": "Pode checar, é tudo verdade.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 16.9,
+     "fim": 17.22,
+     "p": 0.99
+    },
+    {
+     "w": "checar,",
+     "ini": 17.22,
+     "fim": 17.56,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 17.96,
+     "fim": 18.06,
+     "p": 0.99
+    },
+    {
+     "w": "tudo",
+     "ini": 18.06,
+     "fim": 18.38,
+     "p": 0.99
+    },
+    {
+     "w": "verdade.",
+     "ini": 18.38,
+     "fim": 18.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.44,
+   "fim": 24.1,
+   "texto": "São cinco bichos de verdade, com nome científico e endereço no mapa.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 19.44,
+     "fim": 19.62,
+     "p": 0.99
+    },
+    {
+     "w": "cinco",
+     "ini": 19.62,
+     "fim": 20.1,
+     "p": 0.5
+    },
+    {
+     "w": "bichos",
+     "ini": 20.1,
+     "fim": 20.58,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 20.58,
+     "fim": 20.8,
+     "p": 1.0
+    },
+    {
+     "w": "verdade,",
+     "ini": 20.8,
+     "fim": 21.22,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 21.56,
+     "fim": 21.74,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 21.74,
+     "fim": 22.02,
+     "p": 0.6
+    },
+    {
+     "w": "científico",
+     "ini": 22.02,
+     "fim": 22.82,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 22.82,
+     "fim": 22.98,
+     "p": 0.99
+    },
+    {
+     "w": "endereço",
+     "ini": 22.98,
+     "fim": 23.64,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 23.64,
+     "fim": 23.78,
+     "p": 0.99
+    },
+    {
+     "w": "mapa.",
+     "ini": 23.78,
+     "fim": 24.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.4,
+   "fim": 26.06,
+   "texto": "Nada de lenda nem monstro.",
+   "palavras": [
+    {
+     "w": "Nada",
+     "ini": 24.4,
+     "fim": 24.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 24.82,
+     "fim": 25.08,
+     "p": 1.0
+    },
+    {
+     "w": "lenda",
+     "ini": 25.08,
+     "fim": 25.38,
+     "p": 0.97
+    },
+    {
+     "w": "nem",
+     "ini": 25.38,
+     "fim": 25.62,
+     "p": 0.79
+    },
+    {
+     "w": "monstro.",
+     "ini": 25.62,
+     "fim": 26.06,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.06,
+   "fim": 31.14,
+   "texto": "A gente vai do menos ao mais absurdo, e o macaco do desenho fica pro final.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 26.06,
+     "fim": 26.54,
+     "p": 0.39
+    },
+    {
+     "w": "gente",
+     "ini": 26.54,
+     "fim": 26.7,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 26.7,
+     "fim": 26.94,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 26.94,
+     "fim": 27.1,
+     "p": 0.96
+    },
+    {
+     "w": "menos",
+     "ini": 27.1,
+     "fim": 27.54,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 27.54,
+     "fim": 27.92,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 27.92,
+     "fim": 28.3,
+     "p": 0.99
+    },
+    {
+     "w": "absurdo,",
+     "ini": 28.3,
+     "fim": 28.96,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 29.08,
+     "fim": 29.32,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 29.32,
+     "fim": 29.42,
+     "p": 0.99
+    },
+    {
+     "w": "macaco",
+     "ini": 29.42,
+     "fim": 29.8,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 29.8,
+     "fim": 29.94,
+     "p": 1.0
+    },
+    {
+     "w": "desenho",
+     "ini": 29.94,
+     "fim": 30.46,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 30.46,
+     "fim": 30.72,
+     "p": 1.0
+    },
+    {
+     "w": "pro",
+     "ini": 30.72,
+     "fim": 30.88,
+     "p": 0.58
+    },
+    {
+     "w": "final.",
+     "ini": 30.88,
+     "fim": 31.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.76,
+   "fim": 32.48,
+   "texto": "Número 5",
+   "palavras": [
+    {
+     "w": "Número",
+     "ini": 31.76,
+     "fim": 32.16,
+     "p": 0.95
+    },
+    {
+     "w": "5",
+     "ini": 32.16,
+     "fim": 32.48,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 32.48,
+   "fim": 35.82,
+   "texto": "O soldadinho do Araripe, sul do Ceará.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 32.48,
+     "fim": 33.08,
+     "p": 0.18
+    },
+    {
+     "w": "soldadinho",
+     "ini": 33.08,
+     "fim": 33.88,
+     "p": 0.86
+    },
+    {
+     "w": "do",
+     "ini": 33.88,
+     "fim": 34.1,
+     "p": 0.99
+    },
+    {
+     "w": "Araripe,",
+     "ini": 34.1,
+     "fim": 34.62,
+     "p": 0.7
+    },
+    {
+     "w": "sul",
+     "ini": 34.94,
+     "fim": 35.3,
+     "p": 0.65
+    },
+    {
+     "w": "do",
+     "ini": 35.3,
+     "fim": 35.44,
+     "p": 0.97
+    },
+    {
+     "w": "Ceará.",
+     "ini": 35.44,
+     "fim": 35.82,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 36.5,
+   "fim": 41.58,
+   "texto": "Na chapada do Araripe, a água brota da pedra e forma nascentes no meio da mata.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 36.5,
+     "fim": 36.64,
+     "p": 0.99
+    },
+    {
+     "w": "chapada",
+     "ini": 36.64,
+     "fim": 37.12,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 37.12,
+     "fim": 37.28,
+     "p": 1.0
+    },
+    {
+     "w": "Araripe,",
+     "ini": 37.28,
+     "fim": 37.76,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 38.1,
+     "fim": 38.12,
+     "p": 0.99
+    },
+    {
+     "w": "água",
+     "ini": 38.12,
+     "fim": 38.36,
+     "p": 1.0
+    },
+    {
+     "w": "brota",
+     "ini": 38.36,
+     "fim": 38.78,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 38.78,
+     "fim": 38.94,
+     "p": 0.99
+    },
+    {
+     "w": "pedra",
+     "ini": 38.94,
+     "fim": 39.42,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 39.42,
+     "fim": 39.64,
+     "p": 0.98
+    },
+    {
+     "w": "forma",
+     "ini": 39.64,
+     "fim": 39.9,
+     "p": 0.99
+    },
+    {
+     "w": "nascentes",
+     "ini": 39.9,
+     "fim": 40.64,
+     "p": 0.89
+    },
+    {
+     "w": "no",
+     "ini": 40.64,
+     "fim": 40.8,
+     "p": 0.98
+    },
+    {
+     "w": "meio",
+     "ini": 40.8,
+     "fim": 41.1,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 41.1,
+     "fim": 41.28,
+     "p": 1.0
+    },
+    {
+     "w": "mata.",
+     "ini": 41.28,
+     "fim": 41.58,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 42.08,
+   "fim": 49.9,
+   "texto": "Em dezembro de 1996, dois biólogos estavam numa dessas nascentes, em Arajara, distrito de Barbália,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 42.08,
+     "fim": 42.22,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro",
+     "ini": 42.22,
+     "fim": 42.7,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 42.7,
+     "fim": 42.88,
+     "p": 1.0
+    },
+    {
+     "w": "1996,",
+     "ini": 42.88,
+     "fim": 44.04,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 44.94,
+     "fim": 45.2,
+     "p": 0.98
+    },
+    {
+     "w": "biólogos",
+     "ini": 45.2,
+     "fim": 45.82,
+     "p": 0.99
+    },
+    {
+     "w": "estavam",
+     "ini": 45.82,
+     "fim": 46.14,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 46.14,
+     "fim": 46.5,
+     "p": 0.95
+    },
+    {
+     "w": "dessas",
+     "ini": 46.5,
+     "fim": 46.76,
+     "p": 0.99
+    },
+    {
+     "w": "nascentes,",
+     "ini": 46.76,
+     "fim": 47.56,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 47.7,
+     "fim": 47.86,
+     "p": 1.0
+    },
+    {
+     "w": "Arajara,",
+     "ini": 47.86,
+     "fim": 48.46,
+     "p": 0.79
+    },
+    {
+     "w": "distrito",
+     "ini": 48.74,
+     "fim": 49.16,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 49.16,
+     "fim": 49.34,
+     "p": 1.0
+    },
+    {
+     "w": "Barbália,",
+     "ini": 49.34,
+     "fim": 49.9,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 50.22,
+   "fim": 53.54,
+   "texto": "quando viram um passarinho que não aparecia em nenhum livro.",
+   "palavras": [
+    {
+     "w": "quando",
+     "ini": 50.22,
+     "fim": 50.36,
+     "p": 1.0
+    },
+    {
+     "w": "viram",
+     "ini": 50.36,
+     "fim": 50.74,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 50.74,
+     "fim": 50.86,
+     "p": 0.98
+    },
+    {
+     "w": "passarinho",
+     "ini": 50.86,
+     "fim": 51.46,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 51.46,
+     "fim": 51.7,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 51.7,
+     "fim": 51.96,
+     "p": 1.0
+    },
+    {
+     "w": "aparecia",
+     "ini": 51.96,
+     "fim": 52.6,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 52.6,
+     "fim": 52.78,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 52.78,
+     "fim": 53.18,
+     "p": 1.0
+    },
+    {
+     "w": "livro.",
+     "ini": 53.18,
+     "fim": 53.54,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

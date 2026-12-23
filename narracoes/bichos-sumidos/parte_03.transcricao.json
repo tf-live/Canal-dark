@@ -1,0 +1,745 @@
+{
+ "texto": "Não estava mesmo. Ele foi descrito como espécie nova em 1998, e hoje é a única ave que só existe no Ceará. Ele vive colado nas nascentes. Onde a água limpa, some, o soldadinho some junto. Em 2019 ganhou até um refúgio de vida silvestre com o nome dele, um passarinho que atravessou o século 20 escondido ao lado de uma fonte. Mas o próximo bicho se escondeu num lugar ainda mais ousado, a poucas horas de São Paulo. Número 4. O micro-leão de Cara Preta. Ilha de Superaguí, no litoral norte do Paraná, há uns 250 quilômetros de São Paulo em Inha-Reta, praia, mata-Atlântica e uma vila de pescadores caissaras.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.26,
+   "texto": "Não estava mesmo. Ele foi descrito como espécie nova em 1998, e hoje é a única ave que só",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.37
+    },
+    {
+     "w": "estava",
+     "ini": 0.24,
+     "fim": 0.62,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo.",
+     "ini": 0.62,
+     "fim": 1.0,
+     "p": 1.0
+    },
+    {
+     "w": "Ele",
+     "ini": 1.56,
+     "fim": 1.76,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 1.76,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "descrito",
+     "ini": 1.9,
+     "fim": 2.36,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 2.36,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "espécie",
+     "ini": 2.64,
+     "fim": 3.1,
+     "p": 0.99
+    },
+    {
+     "w": "nova",
+     "ini": 3.1,
+     "fim": 3.52,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 3.52,
+     "fim": 3.84,
+     "p": 0.96
+    },
+    {
+     "w": "1998,",
+     "ini": 3.84,
+     "fim": 5.12,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 5.96,
+     "fim": 6.06,
+     "p": 0.99
+    },
+    {
+     "w": "hoje",
+     "ini": 6.06,
+     "fim": 6.3,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 6.3,
+     "fim": 6.72,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 6.72,
+     "fim": 6.88,
+     "p": 1.0
+    },
+    {
+     "w": "única",
+     "ini": 6.88,
+     "fim": 7.28,
+     "p": 1.0
+    },
+    {
+     "w": "ave",
+     "ini": 7.28,
+     "fim": 7.66,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 7.66,
+     "fim": 7.86,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 7.86,
+     "fim": 8.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.26,
+   "fim": 14.96,
+   "texto": "existe no Ceará. Ele vive colado nas nascentes. Onde a água limpa, some, o soldadinho some",
+   "palavras": [
+    {
+     "w": "existe",
+     "ini": 8.26,
+     "fim": 8.7,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 8.7,
+     "fim": 8.98,
+     "p": 0.99
+    },
+    {
+     "w": "Ceará.",
+     "ini": 8.98,
+     "fim": 9.32,
+     "p": 0.89
+    },
+    {
+     "w": "Ele",
+     "ini": 9.86,
+     "fim": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "vive",
+     "ini": 10.0,
+     "fim": 10.18,
+     "p": 1.0
+    },
+    {
+     "w": "colado",
+     "ini": 10.18,
+     "fim": 10.88,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 10.88,
+     "fim": 11.12,
+     "p": 1.0
+    },
+    {
+     "w": "nascentes.",
+     "ini": 11.12,
+     "fim": 11.64,
+     "p": 0.85
+    },
+    {
+     "w": "Onde",
+     "ini": 12.18,
+     "fim": 12.46,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 12.46,
+     "fim": 12.54,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 12.54,
+     "fim": 12.76,
+     "p": 0.99
+    },
+    {
+     "w": "limpa,",
+     "ini": 12.76,
+     "fim": 13.12,
+     "p": 0.98
+    },
+    {
+     "w": "some,",
+     "ini": 13.3,
+     "fim": 13.54,
+     "p": 0.87
+    },
+    {
+     "w": "o",
+     "ini": 13.88,
+     "fim": 14.02,
+     "p": 0.95
+    },
+    {
+     "w": "soldadinho",
+     "ini": 14.02,
+     "fim": 14.66,
+     "p": 0.99
+    },
+    {
+     "w": "some",
+     "ini": 14.66,
+     "fim": 14.96,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 14.96,
+   "fim": 21.3,
+   "texto": "junto. Em 2019 ganhou até um refúgio de vida silvestre com o nome dele, um passarinho",
+   "palavras": [
+    {
+     "w": "junto.",
+     "ini": 14.96,
+     "fim": 15.3,
+     "p": 0.96
+    },
+    {
+     "w": "Em",
+     "ini": 15.86,
+     "fim": 16.0,
+     "p": 0.99
+    },
+    {
+     "w": "2019",
+     "ini": 16.0,
+     "fim": 16.78,
+     "p": 0.99
+    },
+    {
+     "w": "ganhou",
+     "ini": 16.78,
+     "fim": 17.4,
+     "p": 0.84
+    },
+    {
+     "w": "até",
+     "ini": 17.4,
+     "fim": 17.62,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 17.62,
+     "fim": 17.74,
+     "p": 0.97
+    },
+    {
+     "w": "refúgio",
+     "ini": 17.74,
+     "fim": 18.32,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 18.32,
+     "fim": 18.52,
+     "p": 0.99
+    },
+    {
+     "w": "vida",
+     "ini": 18.52,
+     "fim": 18.68,
+     "p": 0.98
+    },
+    {
+     "w": "silvestre",
+     "ini": 18.68,
+     "fim": 19.44,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 19.44,
+     "fim": 19.62,
+     "p": 0.83
+    },
+    {
+     "w": "o",
+     "ini": 19.62,
+     "fim": 19.74,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 19.74,
+     "fim": 19.98,
+     "p": 1.0
+    },
+    {
+     "w": "dele,",
+     "ini": 19.98,
+     "fim": 20.26,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 20.64,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "passarinho",
+     "ini": 20.76,
+     "fim": 21.3,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.3,
+   "fim": 25.28,
+   "texto": "que atravessou o século 20 escondido ao lado de uma fonte.",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 21.3,
+     "fim": 21.46,
+     "p": 1.0
+    },
+    {
+     "w": "atravessou",
+     "ini": 21.46,
+     "fim": 22.12,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 22.12,
+     "fim": 22.3,
+     "p": 0.99
+    },
+    {
+     "w": "século",
+     "ini": 22.3,
+     "fim": 22.52,
+     "p": 1.0
+    },
+    {
+     "w": "20",
+     "ini": 22.52,
+     "fim": 22.9,
+     "p": 0.6
+    },
+    {
+     "w": "escondido",
+     "ini": 22.9,
+     "fim": 23.98,
+     "p": 0.93
+    },
+    {
+     "w": "ao",
+     "ini": 23.98,
+     "fim": 24.22,
+     "p": 0.99
+    },
+    {
+     "w": "lado",
+     "ini": 24.22,
+     "fim": 24.54,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 24.54,
+     "fim": 24.72,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 24.72,
+     "fim": 24.86,
+     "p": 1.0
+    },
+    {
+     "w": "fonte.",
+     "ini": 24.86,
+     "fim": 25.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.28,
+   "fim": 31.66,
+   "texto": "Mas o próximo bicho se escondeu num lugar ainda mais ousado, a poucas horas de São Paulo.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 25.28,
+     "fim": 25.94,
+     "p": 0.16
+    },
+    {
+     "w": "o",
+     "ini": 25.94,
+     "fim": 26.16,
+     "p": 0.98
+    },
+    {
+     "w": "próximo",
+     "ini": 26.16,
+     "fim": 26.52,
+     "p": 1.0
+    },
+    {
+     "w": "bicho",
+     "ini": 26.52,
+     "fim": 27.0,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 27.0,
+     "fim": 27.18,
+     "p": 1.0
+    },
+    {
+     "w": "escondeu",
+     "ini": 27.18,
+     "fim": 27.62,
+     "p": 0.97
+    },
+    {
+     "w": "num",
+     "ini": 27.62,
+     "fim": 27.7,
+     "p": 0.73
+    },
+    {
+     "w": "lugar",
+     "ini": 27.7,
+     "fim": 28.06,
+     "p": 1.0
+    },
+    {
+     "w": "ainda",
+     "ini": 28.06,
+     "fim": 28.38,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 28.38,
+     "fim": 29.0,
+     "p": 1.0
+    },
+    {
+     "w": "ousado,",
+     "ini": 29.0,
+     "fim": 29.52,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 29.92,
+     "fim": 30.0,
+     "p": 0.34
+    },
+    {
+     "w": "poucas",
+     "ini": 30.0,
+     "fim": 30.52,
+     "p": 0.99
+    },
+    {
+     "w": "horas",
+     "ini": 30.52,
+     "fim": 30.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.9,
+     "fim": 31.1,
+     "p": 0.99
+    },
+    {
+     "w": "São",
+     "ini": 31.1,
+     "fim": 31.28,
+     "p": 0.96
+    },
+    {
+     "w": "Paulo.",
+     "ini": 31.28,
+     "fim": 31.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.18,
+   "fim": 38.9,
+   "texto": "Número 4. O micro-leão de Cara Preta. Ilha de Superaguí, no litoral norte do Paraná,",
+   "palavras": [
+    {
+     "w": "Número",
+     "ini": 32.18,
+     "fim": 32.66,
+     "p": 0.95
+    },
+    {
+     "w": "4.",
+     "ini": 32.66,
+     "fim": 33.0,
+     "p": 0.95
+    },
+    {
+     "w": "O",
+     "ini": 33.6,
+     "fim": 33.64,
+     "p": 0.9
+    },
+    {
+     "w": "micro",
+     "ini": 33.64,
+     "fim": 33.96,
+     "p": 0.25
+    },
+    {
+     "w": "-leão",
+     "ini": 33.96,
+     "fim": 34.46,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 34.46,
+     "fim": 34.62,
+     "p": 0.99
+    },
+    {
+     "w": "Cara",
+     "ini": 34.62,
+     "fim": 34.9,
+     "p": 0.54
+    },
+    {
+     "w": "Preta.",
+     "ini": 34.9,
+     "fim": 35.38,
+     "p": 0.85
+    },
+    {
+     "w": "Ilha",
+     "ini": 35.86,
+     "fim": 36.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 36.26,
+     "fim": 36.4,
+     "p": 1.0
+    },
+    {
+     "w": "Superaguí,",
+     "ini": 36.4,
+     "fim": 37.12,
+     "p": 0.67
+    },
+    {
+     "w": "no",
+     "ini": 37.36,
+     "fim": 37.42,
+     "p": 0.99
+    },
+    {
+     "w": "litoral",
+     "ini": 37.42,
+     "fim": 37.84,
+     "p": 0.99
+    },
+    {
+     "w": "norte",
+     "ini": 37.84,
+     "fim": 38.2,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 38.2,
+     "fim": 38.42,
+     "p": 0.99
+    },
+    {
+     "w": "Paraná,",
+     "ini": 38.42,
+     "fim": 38.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 39.16,
+   "fim": 46.16,
+   "texto": "há uns 250 quilômetros de São Paulo em Inha-Reta, praia, mata-Atlântica e uma vila de pescadores",
+   "palavras": [
+    {
+     "w": "há",
+     "ini": 39.16,
+     "fim": 39.26,
+     "p": 0.75
+    },
+    {
+     "w": "uns",
+     "ini": 39.26,
+     "fim": 39.46,
+     "p": 0.99
+    },
+    {
+     "w": "250",
+     "ini": 39.46,
+     "fim": 40.02,
+     "p": 0.98
+    },
+    {
+     "w": "quilômetros",
+     "ini": 40.02,
+     "fim": 41.08,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 41.08,
+     "fim": 41.26,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 41.26,
+     "fim": 41.44,
+     "p": 0.99
+    },
+    {
+     "w": "Paulo",
+     "ini": 41.44,
+     "fim": 41.86,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 41.86,
+     "fim": 42.0,
+     "p": 0.86
+    },
+    {
+     "w": "Inha",
+     "ini": 42.0,
+     "fim": 42.26,
+     "p": 0.49
+    },
+    {
+     "w": "-Reta,",
+     "ini": 42.26,
+     "fim": 42.58,
+     "p": 0.47
+    },
+    {
+     "w": "praia,",
+     "ini": 42.9,
+     "fim": 43.46,
+     "p": 0.98
+    },
+    {
+     "w": "mata",
+     "ini": 43.68,
+     "fim": 43.84,
+     "p": 0.55
+    },
+    {
+     "w": "-Atlântica",
+     "ini": 43.84,
+     "fim": 44.48,
+     "p": 0.9
+    },
+    {
+     "w": "e",
+     "ini": 44.48,
+     "fim": 44.88,
+     "p": 0.82
+    },
+    {
+     "w": "uma",
+     "ini": 44.88,
+     "fim": 45.06,
+     "p": 1.0
+    },
+    {
+     "w": "vila",
+     "ini": 45.06,
+     "fim": 45.44,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 45.44,
+     "fim": 45.58,
+     "p": 1.0
+    },
+    {
+     "w": "pescadores",
+     "ini": 45.58,
+     "fim": 46.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.16,
+   "fim": 46.82,
+   "texto": "caissaras.",
+   "palavras": [
+    {
+     "w": "caissaras.",
+     "ini": 46.16,
+     "fim": 46.82,
+     "p": 0.87
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "texto": "Branco, com asa preta e um tupete vermelho descendo pelas costas? Isso não está em guia nenhum!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.94,
+   "texto": "Branco, com asa preta e um tupete vermelho descendo pelas costas?",
+   "palavras": [
+    {
+     "w": "Branco,",
+     "ini": 0.0,
+     "fim": 0.62,
+     "p": 0.78
+    },
+    {
+     "w": "com",
+     "ini": 0.92,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "asa",
+     "ini": 1.08,
+     "fim": 1.36,
+     "p": 0.95
+    },
+    {
+     "w": "preta",
+     "ini": 1.36,
+     "fim": 1.84,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 1.84,
+     "fim": 1.86,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 1.86,
+     "fim": 1.96,
+     "p": 0.99
+    },
+    {
+     "w": "tupete",
+     "ini": 1.96,
+     "fim": 2.26,
+     "p": 0.84
+    },
+    {
+     "w": "vermelho",
+     "ini": 2.26,
+     "fim": 2.78,
+     "p": 0.95
+    },
+    {
+     "w": "descendo",
+     "ini": 2.78,
+     "fim": 3.08,
+     "p": 0.98
+    },
+    {
+     "w": "pelas",
+     "ini": 3.08,
+     "fim": 3.4,
+     "p": 1.0
+    },
+    {
+     "w": "costas?",
+     "ini": 3.4,
+     "fim": 3.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.28,
+   "fim": 5.52,
+   "texto": "Isso não está em guia nenhum!",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 4.28,
+     "fim": 4.52,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 4.52,
+     "fim": 4.66,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 4.66,
+     "fim": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 4.86,
+     "fim": 5.0,
+     "p": 1.0
+    },
+    {
+     "w": "guia",
+     "ini": 5.0,
+     "fim": 5.26,
+     "p": 0.93
+    },
+    {
+     "w": "nenhum!",
+     "ini": 5.26,
+     "fim": 5.52,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

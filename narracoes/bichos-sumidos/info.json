@@ -1,0 +1,257 @@
+{
+ "hash": "fd82c744fe42fb1a",
+ "modelo": "eleven_v4",
+ "multivoz": true,
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 783,
+   "marca": "0d3e7044ea8b9439"
+  },
+  {
+   "arquivo": "parte_02.mp3",
+   "cenas": [
+    7
+   ],
+   "voz": "biologo",
+   "voz_id": "X3j2R63Qu4Gdv6dsU2hB",
+   "modo": "com-tempos",
+   "caracteres": 107,
+   "marca": "da6d1d5b20bc9fa7"
+  },
+  {
+   "arquivo": "parte_03.mp3",
+   "cenas": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 676,
+   "marca": "c899ada9096d5060"
+  },
+  {
+   "arquivo": "parte_04.mp3",
+   "cenas": [
+    13
+   ],
+   "voz": "caicara",
+   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "modo": "com-tempos",
+   "caracteres": 79,
+   "marca": "92b0181481c10b8b"
+  },
+  {
+   "arquivo": "parte_05.mp3",
+   "cenas": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1065,
+   "marca": "235b6e4eba610d23"
+  },
+  {
+   "arquivo": "parte_06.mp3",
+   "cenas": [
+    23
+   ],
+   "voz": "biologa",
+   "voz_id": "tafm7ExcoJRarAhYvRDv",
+   "modo": "com-tempos",
+   "caracteres": 43,
+   "marca": "a845a92f547ab7ed"
+  },
+  {
+   "arquivo": "parte_07.mp3",
+   "cenas": [
+    24
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 136,
+   "marca": "65ea450a5b001960"
+  },
+  {
+   "arquivo": "parte_08.mp3",
+   "cenas": [
+    25
+   ],
+   "voz": "torcedor",
+   "voz_id": "hwnuNyWkl9DjdTFykrN6",
+   "modo": "com-tempos",
+   "caracteres": 77,
+   "marca": "51f02b33bd03e484"
+  },
+  {
+   "arquivo": "parte_09.mp3",
+   "cenas": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 781,
+   "marca": "673e1c065a4838f0"
+  },
+  {
+   "arquivo": "parte_10.mp3",
+   "cenas": [
+    34
+   ],
+   "voz": "ornitologo",
+   "voz_id": "rpNe0HOx7heUulPiOEaG",
+   "modo": "com-tempos",
+   "caracteres": 67,
+   "marca": "4a8d009364912189"
+  },
+  {
+   "arquivo": "parte_11.mp3",
+   "cenas": [
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 747,
+   "marca": "133664799f53a8b6"
+  },
+  {
+   "arquivo": "parte_12.mp3",
+   "cenas": [
+    40
+   ],
+   "voz": "marcgrave",
+   "voz_id": "7i7dgyCkKt4c16dLtwT3",
+   "modo": "com-tempos",
+   "caracteres": 63,
+   "marca": "1f255c2308817ab3"
+  },
+  {
+   "arquivo": "parte_13.mp3",
+   "cenas": [
+    41,
+    42,
+    43,
+    44
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 730,
+   "marca": "d88cd0969b10b183"
+  },
+  {
+   "arquivo": "parte_14.mp3",
+   "cenas": [
+    45
+   ],
+   "voz": "cientista_a",
+   "voz_id": "33B4UnXyTNbgLmdEDh5P",
+   "modo": "com-tempos",
+   "caracteres": 52,
+   "marca": "c07d424124b887c3"
+  },
+  {
+   "arquivo": "parte_15.mp3",
+   "cenas": [
+    46
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 103,
+   "marca": "5ecc34954b07daa8"
+  },
+  {
+   "arquivo": "parte_16.mp3",
+   "cenas": [
+    47
+   ],
+   "voz": "cientista_b",
+   "voz_id": "zJ72ys7tsUtDi2rbhNPg",
+   "modo": "com-tempos",
+   "caracteres": 50,
+   "marca": "6bb0d517b7542e41"
+  },
+  {
+   "arquivo": "parte_17.mp3",
+   "cenas": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1000,
+   "marca": "0100164af5044d2e"
+  },
+  {
+   "arquivo": "parte_18.mp3",
+   "cenas": [
+    54
+   ],
+   "voz": "candango",
+   "voz_id": "Dps47AVoFamqqkDShRDS",
+   "modo": "com-tempos",
+   "caracteres": 60,
+   "marca": "5b1d66488ac2d57e"
+  },
+  {
+   "arquivo": "parte_19.mp3",
+   "cenas": [
+    55,
+    56,
+    57,
+    58,
+    59
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 700,
+   "marca": "2632e3b5f485f44c"
+  }
+ ]
+}

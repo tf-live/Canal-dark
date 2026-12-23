@@ -1,0 +1,1194 @@
+{
+ "texto": "Para a ciência, ele só passou a existir em 1990, quando duas pesquisadoras descreveram a espécie. E o nome científico homenageia os caissaras da ilha, Leontopithecus caissara. Repara no ano. Em 1990, já tinha computador, videogame e até celular. E ainda dava para descobrir um macaco novo a um bate-volta da maior cidade do país. Ele tem corpo dourado, cara e juba pretas, e é do tamanho de um esquilo. E é raríssimo. As estimativas falam em uns 400 no mundo inteiro. Esses dois eram bichos novos para a ciência. Agora vem a parte boa. Bichos que a ciência já dava como mortos. Número 3. O tatu bola. Ele é um dos dois únicos tatus do mundo que conseguem se fechar numa bola completa. A cara passa vira uma armadura redonda que quase nenhum bicho consegue abrir. O problema é que a armadura não funciona contra a gente. Basta pegar a bola do chão e ir embora. Com a caça e a destruição da caatinga, o tatu bola sumiu tanto que chegou a ser considerado extinto. Até que, em 1988, ele reapareceu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.38,
+   "texto": "Para a ciência, ele só passou a existir em 1990, quando duas pesquisadoras descreveram a espécie.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.66
+    },
+    {
+     "w": "a",
+     "ini": 0.16,
+     "fim": 0.26,
+     "p": 0.88
+    },
+    {
+     "w": "ciência,",
+     "ini": 0.26,
+     "fim": 0.66,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 1.02,
+     "fim": 1.14,
+     "p": 0.97
+    },
+    {
+     "w": "só",
+     "ini": 1.14,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "passou",
+     "ini": 1.42,
+     "fim": 1.74,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 1.74,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "existir",
+     "ini": 1.96,
+     "fim": 2.44,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 2.44,
+     "fim": 2.68,
+     "p": 0.99
+    },
+    {
+     "w": "1990,",
+     "ini": 2.68,
+     "fim": 3.6,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 4.5,
+     "fim": 4.76,
+     "p": 1.0
+    },
+    {
+     "w": "duas",
+     "ini": 4.76,
+     "fim": 5.18,
+     "p": 0.99
+    },
+    {
+     "w": "pesquisadoras",
+     "ini": 5.18,
+     "fim": 6.08,
+     "p": 1.0
+    },
+    {
+     "w": "descreveram",
+     "ini": 6.08,
+     "fim": 6.82,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.82,
+     "fim": 6.9,
+     "p": 0.98
+    },
+    {
+     "w": "espécie.",
+     "ini": 6.9,
+     "fim": 7.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.72,
+   "fim": 13.02,
+   "texto": "E o nome científico homenageia os caissaras da ilha, Leontopithecus caissara.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 7.72,
+     "fim": 7.8,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 7.8,
+     "fim": 7.88,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 7.88,
+     "fim": 8.08,
+     "p": 0.99
+    },
+    {
+     "w": "científico",
+     "ini": 8.08,
+     "fim": 8.86,
+     "p": 1.0
+    },
+    {
+     "w": "homenageia",
+     "ini": 8.86,
+     "fim": 9.6,
+     "p": 0.9
+    },
+    {
+     "w": "os",
+     "ini": 9.6,
+     "fim": 9.76,
+     "p": 0.7
+    },
+    {
+     "w": "caissaras",
+     "ini": 9.76,
+     "fim": 10.34,
+     "p": 0.78
+    },
+    {
+     "w": "da",
+     "ini": 10.34,
+     "fim": 10.54,
+     "p": 0.99
+    },
+    {
+     "w": "ilha,",
+     "ini": 10.54,
+     "fim": 10.88,
+     "p": 0.94
+    },
+    {
+     "w": "Leontopithecus",
+     "ini": 11.3,
+     "fim": 12.3,
+     "p": 0.7
+    },
+    {
+     "w": "caissara.",
+     "ini": 12.3,
+     "fim": 13.02,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 13.56,
+   "fim": 19.9,
+   "texto": "Repara no ano. Em 1990, já tinha computador, videogame e até celular.",
+   "palavras": [
+    {
+     "w": "Repara",
+     "ini": 13.56,
+     "fim": 13.94,
+     "p": 0.92
+    },
+    {
+     "w": "no",
+     "ini": 13.94,
+     "fim": 14.14,
+     "p": 0.93
+    },
+    {
+     "w": "ano.",
+     "ini": 14.14,
+     "fim": 14.38,
+     "p": 1.0
+    },
+    {
+     "w": "Em",
+     "ini": 14.84,
+     "fim": 15.0,
+     "p": 0.99
+    },
+    {
+     "w": "1990,",
+     "ini": 15.0,
+     "fim": 15.94,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 16.76,
+     "fim": 17.02,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 17.02,
+     "fim": 17.24,
+     "p": 1.0
+    },
+    {
+     "w": "computador,",
+     "ini": 17.24,
+     "fim": 18.0,
+     "p": 1.0
+    },
+    {
+     "w": "videogame",
+     "ini": 18.3,
+     "fim": 18.86,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 18.86,
+     "fim": 19.18,
+     "p": 0.94
+    },
+    {
+     "w": "até",
+     "ini": 19.18,
+     "fim": 19.46,
+     "p": 1.0
+    },
+    {
+     "w": "celular.",
+     "ini": 19.46,
+     "fim": 19.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 20.44,
+   "fim": 25.5,
+   "texto": "E ainda dava para descobrir um macaco novo a um bate-volta da maior cidade do país.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 20.44,
+     "fim": 20.52,
+     "p": 0.95
+    },
+    {
+     "w": "ainda",
+     "ini": 20.52,
+     "fim": 20.88,
+     "p": 0.98
+    },
+    {
+     "w": "dava",
+     "ini": 20.88,
+     "fim": 21.18,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 21.18,
+     "fim": 21.36,
+     "p": 0.75
+    },
+    {
+     "w": "descobrir",
+     "ini": 21.36,
+     "fim": 21.8,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 21.8,
+     "fim": 22.0,
+     "p": 0.96
+    },
+    {
+     "w": "macaco",
+     "ini": 22.0,
+     "fim": 22.4,
+     "p": 0.95
+    },
+    {
+     "w": "novo",
+     "ini": 22.4,
+     "fim": 22.82,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 22.82,
+     "fim": 23.16,
+     "p": 0.86
+    },
+    {
+     "w": "um",
+     "ini": 23.16,
+     "fim": 23.3,
+     "p": 0.97
+    },
+    {
+     "w": "bate",
+     "ini": 23.3,
+     "fim": 23.58,
+     "p": 0.97
+    },
+    {
+     "w": "-volta",
+     "ini": 23.58,
+     "fim": 24.1,
+     "p": 0.94
+    },
+    {
+     "w": "da",
+     "ini": 24.1,
+     "fim": 24.24,
+     "p": 0.99
+    },
+    {
+     "w": "maior",
+     "ini": 24.24,
+     "fim": 24.58,
+     "p": 1.0
+    },
+    {
+     "w": "cidade",
+     "ini": 24.58,
+     "fim": 25.02,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 25.02,
+     "fim": 25.24,
+     "p": 0.99
+    },
+    {
+     "w": "país.",
+     "ini": 25.24,
+     "fim": 25.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.5,
+   "fim": 30.82,
+   "texto": "Ele tem corpo dourado, cara e juba pretas, e é do tamanho de um esquilo.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 25.5,
+     "fim": 26.22,
+     "p": 0.1
+    },
+    {
+     "w": "tem",
+     "ini": 26.22,
+     "fim": 26.4,
+     "p": 0.98
+    },
+    {
+     "w": "corpo",
+     "ini": 26.4,
+     "fim": 26.72,
+     "p": 0.99
+    },
+    {
+     "w": "dourado,",
+     "ini": 26.72,
+     "fim": 27.34,
+     "p": 0.97
+    },
+    {
+     "w": "cara",
+     "ini": 27.58,
+     "fim": 27.94,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 27.94,
+     "fim": 28.24,
+     "p": 0.96
+    },
+    {
+     "w": "juba",
+     "ini": 28.24,
+     "fim": 28.5,
+     "p": 0.88
+    },
+    {
+     "w": "pretas,",
+     "ini": 28.5,
+     "fim": 29.14,
+     "p": 0.94
+    },
+    {
+     "w": "e",
+     "ini": 29.28,
+     "fim": 29.5,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 29.5,
+     "fim": 29.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 29.58,
+     "fim": 29.64,
+     "p": 0.98
+    },
+    {
+     "w": "tamanho",
+     "ini": 29.64,
+     "fim": 30.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.0,
+     "fim": 30.22,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 30.22,
+     "fim": 30.32,
+     "p": 0.98
+    },
+    {
+     "w": "esquilo.",
+     "ini": 30.32,
+     "fim": 30.82,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 31.34,
+   "fim": 36.14,
+   "texto": "E é raríssimo. As estimativas falam em uns 400 no mundo inteiro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 31.34,
+     "fim": 31.42,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 31.42,
+     "fim": 31.54,
+     "p": 0.99
+    },
+    {
+     "w": "raríssimo.",
+     "ini": 31.54,
+     "fim": 32.4,
+     "p": 0.95
+    },
+    {
+     "w": "As",
+     "ini": 32.7,
+     "fim": 32.88,
+     "p": 0.98
+    },
+    {
+     "w": "estimativas",
+     "ini": 32.88,
+     "fim": 33.48,
+     "p": 0.99
+    },
+    {
+     "w": "falam",
+     "ini": 33.48,
+     "fim": 33.94,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 33.94,
+     "fim": 34.1,
+     "p": 1.0
+    },
+    {
+     "w": "uns",
+     "ini": 34.1,
+     "fim": 34.28,
+     "p": 0.99
+    },
+    {
+     "w": "400",
+     "ini": 34.28,
+     "fim": 34.7,
+     "p": 0.82
+    },
+    {
+     "w": "no",
+     "ini": 34.7,
+     "fim": 35.4,
+     "p": 0.91
+    },
+    {
+     "w": "mundo",
+     "ini": 35.4,
+     "fim": 35.74,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro.",
+     "ini": 35.74,
+     "fim": 36.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.76,
+   "fim": 41.08,
+   "texto": "Esses dois eram bichos novos para a ciência. Agora vem a parte boa.",
+   "palavras": [
+    {
+     "w": "Esses",
+     "ini": 36.76,
+     "fim": 37.08,
+     "p": 0.93
+    },
+    {
+     "w": "dois",
+     "ini": 37.08,
+     "fim": 37.32,
+     "p": 0.97
+    },
+    {
+     "w": "eram",
+     "ini": 37.32,
+     "fim": 37.76,
+     "p": 0.99
+    },
+    {
+     "w": "bichos",
+     "ini": 37.76,
+     "fim": 38.16,
+     "p": 0.98
+    },
+    {
+     "w": "novos",
+     "ini": 38.16,
+     "fim": 38.64,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 38.64,
+     "fim": 38.84,
+     "p": 0.86
+    },
+    {
+     "w": "a",
+     "ini": 38.84,
+     "fim": 38.94,
+     "p": 0.79
+    },
+    {
+     "w": "ciência.",
+     "ini": 38.94,
+     "fim": 39.28,
+     "p": 0.99
+    },
+    {
+     "w": "Agora",
+     "ini": 39.7,
+     "fim": 40.14,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 40.14,
+     "fim": 40.44,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 40.44,
+     "fim": 40.56,
+     "p": 0.99
+    },
+    {
+     "w": "parte",
+     "ini": 40.56,
+     "fim": 40.76,
+     "p": 1.0
+    },
+    {
+     "w": "boa.",
+     "ini": 40.76,
+     "fim": 41.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.5,
+   "fim": 44.14,
+   "texto": "Bichos que a ciência já dava como mortos.",
+   "palavras": [
+    {
+     "w": "Bichos",
+     "ini": 41.5,
+     "fim": 41.94,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 41.94,
+     "fim": 42.1,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 42.1,
+     "fim": 42.2,
+     "p": 1.0
+    },
+    {
+     "w": "ciência",
+     "ini": 42.2,
+     "fim": 42.62,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 42.62,
+     "fim": 43.0,
+     "p": 1.0
+    },
+    {
+     "w": "dava",
+     "ini": 43.0,
+     "fim": 43.38,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 43.38,
+     "fim": 43.64,
+     "p": 1.0
+    },
+    {
+     "w": "mortos.",
+     "ini": 43.64,
+     "fim": 44.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.84,
+   "fim": 52.44,
+   "texto": "Número 3. O tatu bola. Ele é um dos dois únicos tatus do mundo que conseguem se fechar numa bola completa.",
+   "palavras": [
+    {
+     "w": "Número",
+     "ini": 44.84,
+     "fim": 45.14,
+     "p": 0.95
+    },
+    {
+     "w": "3.",
+     "ini": 45.14,
+     "fim": 45.5,
+     "p": 0.81
+    },
+    {
+     "w": "O",
+     "ini": 46.04,
+     "fim": 46.16,
+     "p": 0.93
+    },
+    {
+     "w": "tatu",
+     "ini": 46.16,
+     "fim": 46.56,
+     "p": 0.61
+    },
+    {
+     "w": "bola.",
+     "ini": 46.56,
+     "fim": 46.94,
+     "p": 0.87
+    },
+    {
+     "w": "Ele",
+     "ini": 47.42,
+     "fim": 47.58,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 47.58,
+     "fim": 47.66,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 47.66,
+     "fim": 47.78,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 47.78,
+     "fim": 48.0,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 48.0,
+     "fim": 48.22,
+     "p": 0.99
+    },
+    {
+     "w": "únicos",
+     "ini": 48.22,
+     "fim": 48.72,
+     "p": 1.0
+    },
+    {
+     "w": "tatus",
+     "ini": 48.72,
+     "fim": 49.2,
+     "p": 0.78
+    },
+    {
+     "w": "do",
+     "ini": 49.2,
+     "fim": 49.4,
+     "p": 0.98
+    },
+    {
+     "w": "mundo",
+     "ini": 49.4,
+     "fim": 49.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 49.76,
+     "fim": 50.04,
+     "p": 0.89
+    },
+    {
+     "w": "conseguem",
+     "ini": 50.04,
+     "fim": 50.58,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 50.58,
+     "fim": 50.74,
+     "p": 0.96
+    },
+    {
+     "w": "fechar",
+     "ini": 50.74,
+     "fim": 51.2,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 51.2,
+     "fim": 51.44,
+     "p": 0.8
+    },
+    {
+     "w": "bola",
+     "ini": 51.44,
+     "fim": 51.82,
+     "p": 1.0
+    },
+    {
+     "w": "completa.",
+     "ini": 51.82,
+     "fim": 52.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.44,
+   "fim": 57.48,
+   "texto": "A cara passa vira uma armadura redonda que quase nenhum bicho consegue abrir.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 52.44,
+     "fim": 53.06,
+     "p": 0.38
+    },
+    {
+     "w": "cara",
+     "ini": 53.06,
+     "fim": 53.26,
+     "p": 0.45
+    },
+    {
+     "w": "passa",
+     "ini": 53.26,
+     "fim": 53.68,
+     "p": 0.98
+    },
+    {
+     "w": "vira",
+     "ini": 53.68,
+     "fim": 54.06,
+     "p": 0.77
+    },
+    {
+     "w": "uma",
+     "ini": 54.06,
+     "fim": 54.18,
+     "p": 1.0
+    },
+    {
+     "w": "armadura",
+     "ini": 54.18,
+     "fim": 54.6,
+     "p": 1.0
+    },
+    {
+     "w": "redonda",
+     "ini": 54.6,
+     "fim": 55.2,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 55.2,
+     "fim": 55.48,
+     "p": 0.95
+    },
+    {
+     "w": "quase",
+     "ini": 55.48,
+     "fim": 55.92,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 55.92,
+     "fim": 56.28,
+     "p": 0.97
+    },
+    {
+     "w": "bicho",
+     "ini": 56.28,
+     "fim": 56.76,
+     "p": 0.99
+    },
+    {
+     "w": "consegue",
+     "ini": 56.76,
+     "fim": 57.16,
+     "p": 1.0
+    },
+    {
+     "w": "abrir.",
+     "ini": 57.16,
+     "fim": 57.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 57.96,
+   "fim": 63.54,
+   "texto": "O problema é que a armadura não funciona contra a gente. Basta pegar a bola do chão e ir embora.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 57.96,
+     "fim": 58.06,
+     "p": 0.99
+    },
+    {
+     "w": "problema",
+     "ini": 58.06,
+     "fim": 58.42,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 58.42,
+     "fim": 58.8,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 58.8,
+     "fim": 58.9,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 58.9,
+     "fim": 58.94,
+     "p": 0.99
+    },
+    {
+     "w": "armadura",
+     "ini": 58.94,
+     "fim": 59.34,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 59.34,
+     "fim": 59.68,
+     "p": 1.0
+    },
+    {
+     "w": "funciona",
+     "ini": 59.68,
+     "fim": 60.2,
+     "p": 1.0
+    },
+    {
+     "w": "contra",
+     "ini": 60.2,
+     "fim": 60.54,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 60.54,
+     "fim": 60.68,
+     "p": 0.95
+    },
+    {
+     "w": "gente.",
+     "ini": 60.68,
+     "fim": 60.92,
+     "p": 1.0
+    },
+    {
+     "w": "Basta",
+     "ini": 61.36,
+     "fim": 61.66,
+     "p": 0.99
+    },
+    {
+     "w": "pegar",
+     "ini": 61.66,
+     "fim": 61.96,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 61.96,
+     "fim": 62.14,
+     "p": 1.0
+    },
+    {
+     "w": "bola",
+     "ini": 62.14,
+     "fim": 62.32,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 62.32,
+     "fim": 62.5,
+     "p": 0.99
+    },
+    {
+     "w": "chão",
+     "ini": 62.5,
+     "fim": 62.84,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 62.84,
+     "fim": 63.14,
+     "p": 0.97
+    },
+    {
+     "w": "ir",
+     "ini": 63.14,
+     "fim": 63.28,
+     "p": 0.99
+    },
+    {
+     "w": "embora.",
+     "ini": 63.28,
+     "fim": 63.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.04,
+   "fim": 70.38,
+   "texto": "Com a caça e a destruição da caatinga, o tatu bola sumiu tanto que chegou a ser considerado extinto.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 64.04,
+     "fim": 64.2,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 64.2,
+     "fim": 64.36,
+     "p": 1.0
+    },
+    {
+     "w": "caça",
+     "ini": 64.36,
+     "fim": 64.78,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 64.78,
+     "fim": 64.92,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 64.92,
+     "fim": 64.98,
+     "p": 0.99
+    },
+    {
+     "w": "destruição",
+     "ini": 64.98,
+     "fim": 65.58,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 65.58,
+     "fim": 65.74,
+     "p": 0.99
+    },
+    {
+     "w": "caatinga,",
+     "ini": 65.74,
+     "fim": 66.36,
+     "p": 0.86
+    },
+    {
+     "w": "o",
+     "ini": 66.68,
+     "fim": 66.72,
+     "p": 0.99
+    },
+    {
+     "w": "tatu",
+     "ini": 66.72,
+     "fim": 66.98,
+     "p": 0.49
+    },
+    {
+     "w": "bola",
+     "ini": 66.98,
+     "fim": 67.24,
+     "p": 0.57
+    },
+    {
+     "w": "sumiu",
+     "ini": 67.24,
+     "fim": 67.68,
+     "p": 1.0
+    },
+    {
+     "w": "tanto",
+     "ini": 67.68,
+     "fim": 68.08,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 68.08,
+     "fim": 68.5,
+     "p": 0.94
+    },
+    {
+     "w": "chegou",
+     "ini": 68.5,
+     "fim": 68.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 68.78,
+     "fim": 68.9,
+     "p": 1.0
+    },
+    {
+     "w": "ser",
+     "ini": 68.9,
+     "fim": 69.02,
+     "p": 1.0
+    },
+    {
+     "w": "considerado",
+     "ini": 69.02,
+     "fim": 69.7,
+     "p": 0.99
+    },
+    {
+     "w": "extinto.",
+     "ini": 69.7,
+     "fim": 70.38,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 70.76,
+   "fim": 74.96,
+   "texto": "Até que, em 1988, ele reapareceu.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 70.76,
+     "fim": 71.1,
+     "p": 1.0
+    },
+    {
+     "w": "que,",
+     "ini": 71.1,
+     "fim": 71.38,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 71.56,
+     "fim": 71.8,
+     "p": 1.0
+    },
+    {
+     "w": "1988,",
+     "ini": 71.8,
+     "fim": 73.12,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 73.96,
+     "fim": 74.04,
+     "p": 0.99
+    },
+    {
+     "w": "reapareceu.",
+     "ini": 74.04,
+     "fim": 74.96,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}
