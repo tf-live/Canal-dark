@@ -1,8 +1,70 @@
 {
-  "pedido": "ponte-teste",
-  "teto_usd": 0.01,
-  "buscar": [
-    {"arquivo": "teaser-antigo.mp4", "transcrever": true,
-     "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/vnjvc3owckkwgj5azo1plyxl.mp4"}
-  ]
+ "pedido": "teaser",
+ "teto_usd": 0.01,
+ "buscar": [
+  {
+   "arquivo": "vibra-mesa-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ekQNZrSz7G5BlH-AOkLiOT4xC2dnr7XC2cv7tDUgIKw"
+  },
+  {
+   "arquivo": "vibra-mesa-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/nzDL6HO2h0Geb5KmF1BfnaJ-XpR1pBQLR82Pgf6k6HI"
+  },
+  {
+   "arquivo": "batida-oca.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Z7vYlbpXuQptjwdIVH_Lr6bNm4CH3absyEUIF-wMilY"
+  },
+  {
+   "arquivo": "interruptor.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/JuC2Q5n_EXqdVAafPjAmsxdrHKUfPvd1EXABg0su9Hc"
+  },
+  {
+   "arquivo": "chave-antiga.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/jsftCQOF1988vKXuAJkgNxObIxGYTk7ZK4dXz4f33po"
+  },
+  {
+   "arquivo": "whoosh-tick.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/4uSfdxr1ka2V8nQe-NVt5gUAiI4DgrQpjd__Vsm7PtY"
+  },
+  {
+   "arquivo": "whoosh-metal.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/dljnSSxc_7LtfeuVHXdtXrpik48zuq9K1NaCf7n_N9w"
+  },
+  {
+   "arquivo": "bateria-comedia.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VyPFwxfkb1WIcPOJvmwZwzuDYTr_7yyNOrjGF7_PRcQ"
+  },
+  {
+   "arquivo": "rimshot.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/oTMxipAT120O3mCRnxGDp7___LDL4ey08p42zCuw5hk"
+  },
+  {
+   "arquivo": "trombone.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/D1OJj8z94tkvkrnuYzTv4U47iQz3WhDWncJK1xviwK0"
+  },
+  {
+   "arquivo": "apito-desce.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VERafB1ZraQDxogw480p5kjgHzdFHBYvn93v9ALVryw"
+  },
+  {
+   "arquivo": "boing.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/LtHAvggXjnhhmlYbC7p29wXyx9gY9qnNWY3T6edu8vw"
+  },
+  {
+   "arquivo": "plateia.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ZTvf0AtFXmp5-0p3h4Esi9iUCg4co_TDbVam2lZEpCI"
+  },
+  {
+   "arquivo": "tada.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Q-0E6DYBa5uzb-HLxCISIDlHDmtUBLDwimLxZKk_4-Y"
+  },
+  {
+   "arquivo": "sala-vazia.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/5m9MUC0BkF7H_eiinL3fZpdqFujdY3-ymby4jsPZSys"
+  },
+  {
+   "arquivo": "telefone.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/BmBsGKLpZqHlq1AQDup020Zv4mAWHhdsbZdE7vsoFfQ"
+  }
+ ]
 }

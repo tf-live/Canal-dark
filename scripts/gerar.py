@@ -31,7 +31,7 @@ PRECO_VIDEO_SEG = {"360p": 0.0232, "720p": 0.0695, "1080p": 0.1043}
 PRECO_IMAGEM = {"1K": 0.0336, "2K": 0.0504}
 MODELO_VIDEO = "gemini-omni-1.2-flash"
 MODELO_IMAGEM = "gemini-nano-banana-3"
-HOSTS_VIDIQ = {"assets.vidiq.com", "ai-thumbnails.s3.amazonaws.com"}
+HOSTS_VIDIQ = {"assets.vidiq.com", "videogen.vidiq.com", "mcp.vidiq.com", "ai-thumbnails.s3.amazonaws.com"}
 PRAZO_MIN = float(os.environ.get("ZE_PRAZO_MIN", "80"))
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
 
@@ -100,7 +100,7 @@ def conferir_buscas(pedido):
         livre = os.environ.get("ZE_SERVIDOR_TESTE", "")
         if not (livre and str(b["url"]).startswith(livre)) and (u.scheme != "https" or u.hostname not in HOSTS_VIDIQ):
             raise PedidoInvalido(f"endereço fora da lista permitida: {str(b.get('url'))[:80]}")
-        if not re.fullmatch(r"[A-Za-z0-9_-]{1,30}\.(mp4|mp3|png|jpg)", str(b.get("arquivo", ""))):
+        if not re.fullmatch(r"[A-Za-z0-9_-]{1,30}\.(mp4|mp3|wav|png|jpg|jpeg)", str(b.get("arquivo", ""))):
             raise PedidoInvalido(f"nome de arquivo inválido: {b.get('arquivo')!r}")
         if Path(b["arquivo"]).stem in ids and b["arquivo"].endswith(".mp4"):
             raise PedidoInvalido(f"{b['arquivo']}: já existe um clipe com esse nome no pedido")
@@ -110,7 +110,7 @@ def buscar(pedido, relatorio):
     """Traz arquivos prontos do vidIQ para o mesmo lugar dos clipes do Google. Não custa nada."""
     falhas = 0
     for b in pedido.get("buscar", []):
-        pasta = {".mp4": "clipes", ".mp3": "sons"}.get(Path(b["arquivo"]).suffix, "imagens")
+        pasta = {".mp4": "clipes", ".mp3": "sons", ".wav": "sons"}.get(Path(b["arquivo"]).suffix, "imagens")
         destino = SAIDA / pedido["pedido"] / pasta / b["arquivo"]
         marca = hashlib.sha256(b["url"].encode()).hexdigest()
         if ja_feito(destino, marca):
