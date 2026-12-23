@@ -193,7 +193,7 @@
    "fala_voz": "Na Itália, na Espanha, em Portugal e na Polônia, as pessoas foram dormir numa quinta-feira, quatro de outubro de mil quinhentos e oitenta e dois... e acordaram na sexta, dia quinze."
   },
   {
-   "voz": "povo",
+   "voz": "dorminhoca",
    "fala": "Ué... eu dormi dez dias?",
    "fala_voz": "[confused] Ué... eu dormi dez dias?"
   },
@@ -319,7 +319,8 @@
   "cicero": "X3j2R63Qu4Gdv6dsU2hB",
   "papa": "Dps47AVoFamqqkDShRDS",
   "ingles": "7i7dgyCkKt4c16dLtwT3",
-  "sueca": "tafm7ExcoJRarAhYvRDv"
+  "sueca": "tafm7ExcoJRarAhYvRDv",
+  "dorminhoca": "33B4UnXyTNbgLmdEDh5P"
  },
  "elenco_nomes": {
   "narrador": "Will",
@@ -330,6 +331,7 @@
   "cicero": "Moutella",
   "papa": "Fabio Oliveira",
   "ingles": "David",
-  "sueca": "Ester"
+  "sueca": "Ester",
+  "dorminhoca": "Keren"
  }
 }
