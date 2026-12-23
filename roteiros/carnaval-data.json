@@ -1,0 +1,239 @@
+{
+ "titulo": "Por que o Carnaval muda de data todo ano?",
+ "vozes_por_bloco": true,
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Natal? 25 de dezembro, todo ano. Dia das Crianças? 12 de outubro. Agora me diz: quando é o Carnaval de 2028?",
+   "fala_voz": "Natal? Vinte e cinco de dezembro, todo ano. Dia das Crianças? Doze de outubro. Agora me diz: quando é o Carnaval de dois mil e vinte e oito?",
+   "secao": "abertura"
+  },
+  {
+   "voz": "foliao",
+   "fala": "Fevereiro, ué! Ou é março? Pera, eu sempre me confundo...",
+   "fala_voz": "[confused] Fevereiro, ué! Ou é março? Pera, eu sempre me confundo..."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2028, a terça de Carnaval cai num 29 de fevereiro, coisa que não acontecia desde 1876. E quem decide isso não é prefeito, nem escola de samba, nem a televisão. É a Lua.",
+   "fala_voz": "Em dois mil e vinte e oito, a terça de Carnaval cai num vinte e nove de fevereiro, coisa que não acontecia desde mil oitocentos e setenta e seis. E quem decide isso não é prefeito, nem escola de samba, nem a televisão. É a Lua."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pode checar: é tudo verdade."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Hoje você vai entender a conta que define o Carnaval, o que a Lua e um papa têm a ver com isso, e vai aprender a descobrir a data de qualquer ano. E no final, o Carnaval mais cedo e o mais tarde que podem existir. Um deles só volta daqui a mais de 250 anos.",
+   "fala_voz": "Hoje você vai entender a conta que define o Carnaval, o que a Lua e um papa têm a ver com isso, e vai aprender a descobrir a data de qualquer ano. E no final, o Carnaval mais cedo e o mais tarde que podem existir. Um deles só volta daqui a mais de duzentos e cinquenta anos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro, o nome. Carnaval vem, muito provavelmente, de uma expressão em latim que quer dizer tirar a carne: carnem levare.",
+   "secao": "despedida"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque, pra Igreja, depois do Carnaval vem a Quaresma: quarenta dias de penitência e jejum, que antigamente eram sem carne nenhuma, até a Páscoa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Carnaval era a última festa antes do regime. A despedida da carne, literalmente."
+  },
+  {
+   "voz": "foliao",
+   "fala": "Então o Carnaval é tipo a última pizza antes da dieta?",
+   "fala_voz": "[laughs] Então o Carnaval é tipo a última pizza antes da dieta?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Exatamente isso. E é aqui que começa a matemática."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Quaresma tem quarenta dias, mas os domingos não entram na conta. Somando os seis domingos, a Quarta-feira de Cinzas cai 46 dias antes da Páscoa.",
+   "fala_voz": "A Quaresma tem quarenta dias, mas os domingos não entram na conta. Somando os seis domingos, a Quarta-feira de Cinzas cai quarenta e seis dias antes da Páscoa.",
+   "secao": "conta"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a terça de Carnaval é o dia anterior: 47 dias antes da Páscoa. Sempre.",
+   "fala_voz": "E a terça de Carnaval é o dia anterior: quarenta e sete dias antes da Páscoa. Sempre."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ou seja: o Carnaval não tem data própria. Ele vem rebocado pela Páscoa. Se a Páscoa anda, o Carnaval vai junto."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então a pergunta certa é outra: por que a Páscoa muda de data?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque a Páscoa segue a Lua. Segundo os Evangelhos, Jesus morreu e ressuscitou na época da Páscoa judaica, o Pessach, que segue um calendário lunar e cai na lua cheia da primavera do hemisfério norte.",
+   "fala_voz": "Porque a Páscoa segue a Lua. Segundo os Evangelhos, Jesus morreu e ressuscitou na época da Páscoa judaica, o Pêssach, que segue um calendário lunar e cai na lua cheia da primavera do hemisfério norte.",
+   "secao": "lua"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os primeiros cristãos discutiram por muito tempo qual era o dia certo. Até que, em 325, no Concílio de Niceia, os bispos decidiram que todo mundo ia comemorar no mesmo domingo, sem depender do calendário judaico.",
+   "fala_voz": "Os primeiros cristãos discutiram por muito tempo qual era o dia certo. Até que, em trezentos e vinte e cinco, no Concílio de Niceia, os bispos decidiram que todo mundo ia comemorar no mesmo domingo, sem depender do calendário judaico."
+  },
+  {
+   "voz": "bispo",
+   "fala": "Está decidido: Páscoa no domingo. E todo mundo junto!",
+   "fala_voz": "[solemn] Está decidido: Páscoa no domingo. E todo mundo junto!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A regra que ficou é esta: a Páscoa é o primeiro domingo depois da primeira lua cheia a partir de 21 de março.",
+   "fala_voz": "A regra que ficou é esta: a Páscoa é o primeiro domingo depois da primeira lua cheia a partir de vinte e um de março."
+  },
+  {
+   "voz": "lua",
+   "fala": "Traduzindo: quem marca o feriadão sou eu!",
+   "fala_voz": "[playful] Traduzindo: quem marca o feriadão sou eu!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os historiadores ainda discutem quanto dessa fórmula saiu mesmo de Niceia. Mas é ela que vale até hoje."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que tem um detalhe que quase ninguém sabe: a Igreja não usa a Lua do céu. Usa uma Lua de tabela, calculada com séculos de antecedência. E o equinócio, que marca a primavera lá no hemisfério norte, também tem data fixa: 21 de março, mesmo quando o de verdade cai em outro dia.",
+   "fala_voz": "Só que tem um detalhe que quase ninguém sabe: a Igreja não usa a Lua do céu. Usa uma Lua de tabela, calculada com séculos de antecedência. E o equinócio, que marca a primavera lá no hemisfério norte, também tem data fixa: vinte e um de março, mesmo quando o de verdade cai em outro dia.",
+   "secao": "tabela"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quase sempre dá na mesma. Mas em 2019, não deu. A lua cheia do céu apareceu logo depois do equinócio, e a Páscoa deveria ter caído em 24 de março. Pela tabela, foi em 21 de abril.",
+   "fala_voz": "Quase sempre dá na mesma. Mas em dois mil e dezenove, não deu. A lua cheia do céu apareceu logo depois do equinócio, e a Páscoa deveria ter caído em vinte e quatro de março. Pela tabela, foi em vinte e um de abril."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Resultado: o Carnaval de 2019 foi em 5 de março. Pela Lua do céu, teria sido em 5 de fevereiro. Um mês inteiro de diferença.",
+   "fala_voz": "Resultado: o Carnaval de dois mil e dezenove foi em cinco de março. Pela Lua do céu, teria sido em cinco de fevereiro. Um mês inteiro de diferença."
+  },
+  {
+   "voz": "lua",
+   "fala": "Eu estava lá, cheinha, e ninguém me consultou!",
+   "fala_voz": "[annoyed] Eu estava lá, cheinha, e ninguém me consultou!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E essa tabela tem dono: o papa Gregório XIII. Lembra dele, do vídeo do ano que teve 445 dias? Em 1582, o calendário estava tão atrasado que o equinócio já caía por volta de 11 de março, e a Páscoa estava escorregando.",
+   "fala_voz": "E essa tabela tem dono: o papa Gregório Treze. Lembra dele, do vídeo do ano que teve quatrocentos e quarenta e cinco dias? Em mil quinhentos e oitenta e dois, o calendário estava tão atrasado que o equinócio já caía por volta de onze de março, e a Páscoa estava escorregando.",
+   "secao": "papa"
+  },
+  {
+   "voz": "papa",
+   "fala": "Tirem dez dias do calendário. E consertem essa Lua!",
+   "fala_voz": "[firm] Tirem dez dias do calendário. E consertem essa Lua!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele cortou dez dias de outubro e mandou refazer as tabelas da Lua. Ou seja: o seu Carnaval ainda segue uma conta de 1582.",
+   "fala_voz": "Ele cortou dez dias de outubro e mandou refazer as tabelas da Lua. Ou seja: o seu Carnaval ainda segue uma conta de mil quinhentos e oitenta e dois."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E quem não aceitou a reforma ficou com a conta antiga. As igrejas ortodoxas, como as da Grécia e da Rússia, na maioria dos anos comemoram a Páscoa em outro dia. Em 2027, a nossa cai em 28 de março. A deles, só em 2 de maio.",
+   "fala_voz": "E quem não aceitou a reforma ficou com a conta antiga. As igrejas ortodoxas, como as da Grécia e da Rússia, na maioria dos anos comemoram a Páscoa em outro dia. Em dois mil e vinte e sete, a nossa cai em vinte e oito de março. A deles, só em dois de maio."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem mais coisa presa nessa corrente. A Sexta-feira Santa e o Corpus Christi, que vem sessenta dias depois da Páscoa, andam junto com o Carnaval. Se um cai cedo, todos caem cedo.",
+   "secao": "feriado"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ah, e uma surpresa: pela lei federal, o Carnaval nem é feriado nacional. Quem decide são os estados e as cidades. No Rio de Janeiro, a terça de Carnaval é feriado estadual. No estado de São Paulo, é só ponto facultativo."
+  },
+  {
+   "voz": "chefe",
+   "fala": "Carnaval não é feriado? Então amanhã tem expediente, hein!",
+   "fala_voz": "[smug] Carnaval não é feriado? Então amanhã tem expediente, hein!"
+  },
+  {
+   "voz": "foliao",
+   "fala": "Patrão, pelo amor de Deus!",
+   "fala_voz": "[desperate] Patrão, pelo amor de Deus!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, o grande final. Como a Páscoa só pode cair entre 22 de março e 25 de abril, a terça de Carnaval só pode cair entre 3 de fevereiro e 9 de março.",
+   "fala_voz": "Agora, o grande final. Como a Páscoa só pode cair entre vinte e dois de março e vinte e cinco de abril, a terça de Carnaval só pode cair entre três de fevereiro e nove de março.",
+   "secao": "extremos"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Carnaval mais tarde possível, em 9 de março, aconteceu pela última vez em 1943. E volta em 2038.",
+   "fala_voz": "O Carnaval mais tarde possível, em nove de março, aconteceu pela última vez em mil novecentos e quarenta e três. E volta em dois mil e trinta e oito."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Já o mais cedo possível, em 3 de fevereiro, aconteceu pela última vez em 1818, quando o Brasil nem era independente. E o próximo... só em 2285.",
+   "fala_voz": "Já o mais cedo possível, em três de fevereiro, aconteceu pela última vez em mil oitocentos e dezoito, quando o Brasil nem era independente. E o próximo... só em dois mil duzentos e oitenta e cinco."
+  },
+  {
+   "voz": "foliao",
+   "fala": "2285?! Nem meu neto vai pular esse Carnaval!",
+   "fala_voz": "[shocked] Dois mil duzentos e oitenta e cinco?! Nem meu neto vai pular esse Carnaval!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o de 2028 vai ser num 29 de fevereiro. Depois dele, só em 2180. Quem faz aniversário nesse dia vai poder dizer que o Carnaval caiu bem no dia dele.",
+   "fala_voz": "E o de dois mil e vinte e oito vai ser num vinte e nove de fevereiro. Depois dele, só em dois mil cento e oitenta. Quem faz aniversário nesse dia vai poder dizer que o Carnaval caiu bem no dia dele."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E se quiser descobrir o Carnaval de qualquer ano, é fácil: pega a data da Páscoa e volta 47 dias. Em 2027, dá terça, 9 de fevereiro.",
+   "fala_voz": "E se quiser descobrir o Carnaval de qualquer ano, é fácil: pega a data da Páscoa e volta quarenta e sete dias. Em dois mil e vinte e sete, dá terça, nove de fevereiro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o Carnaval de 2027 ainda vai ter um convidado especial. No sábado, 6 de fevereiro, a Lua vai passar na frente do Sol: é um eclipse solar anular.",
+   "fala_voz": "E o Carnaval de dois mil e vinte e sete ainda vai ter um convidado especial. No sábado, seis de fevereiro, a Lua vai passar na frente do Sol: é um eclipse solar anular.",
+   "secao": "eclipse"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele aparece, pelo menos em parte, no Brasil inteiro. No Rio, a Lua vai cobrir cerca de 84% do Sol no começo da tarde. E numa faixa pequenininha do litoral gaúcho, perto do Chuí, dá pra ver o anel de fogo completo.",
+   "fala_voz": "Ele aparece, pelo menos em parte, no Brasil inteiro. No Rio, a Lua vai cobrir cerca de oitenta e quatro por cento do Sol no começo da tarde. E numa faixa pequenininha do litoral gaúcho, perto do Chuí, dá pra ver o anel de fogo completo."
+  },
+  {
+   "voz": "lua",
+   "fala": "Viu? Eu disse que mandava no Carnaval!",
+   "fala_voz": "[proud] Viu? Eu disse que mandava no Carnaval!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no mesmo dia, do outro lado do mundo, começa o Ano-Novo Chinês, que também segue a Lua. Mas atenção: eclipse se olha só com óculos próprios pra isso. Óculos escuros não protegem, e olhar direto pro Sol machuca os olhos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aí: você prefere Carnaval cedo, em fevereiro, ou tarde, em março? E na sua cidade, é feriado ou ponto facultativo? Conta nos comentários."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se ainda não viu, assiste ao vídeo do ano que teve 445 dias, porque é lá que começa a confusão do calendário. Se inscreve no Infinito_X e até o próximo vídeo!",
+   "fala_voz": "Se ainda não viu, assiste ao vídeo do ano que teve quatrocentos e quarenta e cinco dias, porque é lá que começa a confusão do calendário. Se inscreve no Infinito X e até o próximo vídeo!"
+  }
+ ],
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "foliao": "tS45q0QcrDHqHoaWdCDR",
+  "bispo": "zJ72ys7tsUtDi2rbhNPg",
+  "lua": "33B4UnXyTNbgLmdEDh5P",
+  "papa": "Dps47AVoFamqqkDShRDS",
+  "chefe": "hwnuNyWkl9DjdTFykrN6"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "foliao": "Lax",
+  "bispo": "Begonsi",
+  "lua": "Keren",
+  "papa": "Fabio Oliveira",
+  "chefe": "Adriano"
+ }
+}
