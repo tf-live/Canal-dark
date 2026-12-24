@@ -4,8 +4,8 @@
  "cenas": [
   {
    "voz": "narrador",
-   "fala": "Segunda-feira, 21 de dezembro, seis e quarenta da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
-   "fala_voz": "Segunda-feira, vinte e um de dezembro, seis e quarenta da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+   "fala": "Segunda-feira, 21 de dezembro, pouco depois das seis e meia da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+   "fala_voz": "Segunda-feira, vinte e um de dezembro, pouco depois das seis e meia da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
    "secao": "abertura"
   },
   {
@@ -225,19 +225,19 @@
   },
   {
    "voz": "narrador",
-   "fala": "Lá em cima, a nave ainda precisava de um empurrãozinho pra entrar em órbita: um motor só, por vinte segundos. Isso foi às seis e quarenta da noite, no horário de Brasília. Adivinha por onde ela estava passando.",
-   "fala_voz": "Lá em cima, a nave ainda precisava de um empurrãozinho pra entrar em órbita: um motor só, por vinte segundos. Isso foi às seis e quarenta da noite, no horário de Brasília. Adivinha por onde ela estava passando.",
+   "fala": "Porque a nave ainda estava subindo pra órbita. E, vinte minutos depois de sair do Texas, já de noite no nosso lado do mapa, ela passou por cima de um lugar que você conhece.",
+   "fala_voz": "Porque a nave ainda estava subindo pra órbita. E, vinte minutos depois de sair do Texas, já de noite no nosso lado do mapa, ela passou por cima de um lugar que você conhece.",
    "secao": "nordeste"
   },
   {
    "voz": "narrador",
-   "fala": "Era isso que o Nordeste estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e a fumaça do motor acendeu no escuro feito um leque de luz.",
-   "fala_voz": "Era isso que o Nordeste estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e a fumaça do motor acendeu no escuro feito um leque de luz."
+   "fala": "O Nordeste. Era isso que o povo estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e o gás que ela soltava acendeu no escuro, feito um leque de luz.",
+   "fala_voz": "O Nordeste. Era isso que o povo estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e o gás que ela soltava acendeu no escuro, feito um leque de luz."
   },
   {
    "voz": "narrador",
-   "fala": "Depois, ela abriu uma portinha e foi soltando 24 satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando.",
-   "fala_voz": "Depois, ela abriu uma portinha e foi soltando vinte e quatro satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando."
+   "fala": "Minutos depois, um motor ligou por vinte segundos, e pronto: em órbita. Aí ela abriu uma portinha e foi soltando 24 satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando.",
+   "fala_voz": "Minutos depois, um motor ligou por vinte segundos, e pronto: em órbita. Aí ela abriu uma portinha e foi soltando vinte e quatro satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando."
   },
   {
    "voz": "narrador",
