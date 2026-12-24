@@ -1,0 +1,152 @@
+"""Busca videos e fotos reais de uso livre (Wikimedia Commons e NASA) para um video do canal.
+
+Uso (dentro do GitHub Actions):  python scripts/midia_livre.py pedidos/midia/<video>.json saida/
+
+Cada item do pedido tem "id" e:
+  "commons": nome do arquivo no Wikimedia Commons (a licenca e lida e conferida na hora), ou
+  "url": endereco direto num site da NASA/NOAA (obra do governo dos EUA), com "autor" escrito no pedido.
+Opcoes: "de"/"ate" (segundos, corta o video), "lado" (maior lado da foto), "recorte" [x0, y0, x1, y1] em fracao.
+
+So aceita dominio publico, CC0, CC BY e CC BY-SA. Grava creditos.json (autor, licenca, link) e relatorio.json.
+Arquivo final sempre abaixo de 95 MB (limite do GitHub)."""
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+
+API = "https://commons.wikimedia.org/w/api.php"
+UA = "CanalDarkFabrica/1.0 (https://github.com/tf-live/Canal-dark; video com credito das imagens)"
+LICENCAS_OK = re.compile(r"^(public domain|pd\b|pd-|cc0|cc by(-sa)? ?\d|cc-by(-sa)?-\d)", re.I)
+SITES_GOV = re.compile(r"^https://([a-z0-9-]+\.)*(nasa\.gov|noaa\.gov)/")
+LIMITE = 95 * 1024 * 1024
+
+
+def limpar(txt):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", txt or ""))).strip()
+
+
+def abrir(url, tent=4):
+    erro = None
+    for n in range(tent):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300)
+        except Exception as e:
+            erro = e
+            time.sleep(5 * (n + 1))
+    raise erro
+
+
+def baixar(url, destino):
+    with abrir(url) as r, open(destino, "wb") as f:
+        while True:
+            b = r.read(1 << 20)
+            if not b:
+                break
+            f.write(b)
+    return os.path.getsize(destino)
+
+
+def dados_commons(nome):
+    q = urllib.parse.urlencode({"action": "query", "titles": "File:" + nome, "prop": "imageinfo", "redirects": 1,
+                                "iiprop": "url|size|mime|extmetadata", "iiextmetadatalanguage": "en",
+                                "format": "json", "formatversion": 2})
+    with abrir(API + "?" + q) as r:
+        p = json.loads(r.read())["query"]["pages"][0]
+    if p.get("missing") or not p.get("imageinfo"):
+        raise RuntimeError("nao existe no Commons")
+    ii = p["imageinfo"][0]
+    m = ii.get("extmetadata", {})
+    lic = limpar(m.get("LicenseShortName", {}).get("value"))
+    if not LICENCAS_OK.match(lic):
+        raise RuntimeError("licenca nao aceita: " + (lic or "sem licenca"))
+    return ii["url"], ii["mime"], {
+        "titulo": p["title"], "autor": limpar(m.get("Artist", {}).get("value"))[:200], "licenca": lic,
+        "licenca_url": m.get("LicenseUrl", {}).get("value", ""), "data": limpar(m.get("DateTimeOriginal", {}).get("value"))[:60],
+        "descricao": limpar(m.get("ImageDescription", {}).get("value"))[:400],
+        "pagina": "https://commons.wikimedia.org/wiki/" + urllib.parse.quote(p["title"].replace(" ", "_")),
+        "original": [ii.get("width"), ii.get("height"), ii.get("size")]}
+
+
+def video(bruto, base, item):
+    corta = "de" in item or "ate" in item
+    if os.path.getsize(bruto) < 60 * 1024 * 1024 and not corta:
+        saida = base + os.path.splitext(bruto)[1]
+        os.replace(bruto, saida)
+        return saida
+    for crf in (18, 21, 24, 27):
+        saida = base + ".mp4"
+        ini = ["-ss", str(item["de"])] if "de" in item else []
+        dur = ["-t", str(item["ate"] - item.get("de", 0))] if "ate" in item else []
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *ini, "-i", bruto, *dur, "-vf", "scale='min(1920,iw)':-2",
+                        "-c:v", "libx264", "-preset", "fast", "-crf", str(crf), "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", saida], check=True)
+        if os.path.getsize(saida) < LIMITE:
+            break
+    os.remove(bruto)
+    return saida
+
+
+def foto(bruto, base, item):
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = None
+    im = Image.open(bruto)
+    icc = im.info.get("icc_profile")
+    lado = item.get("lado", 4200)
+    if "recorte" in item:
+        x0, y0, x1, y1 = item["recorte"]
+        im = im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height)))
+    elif max(im.size) <= lado and im.format == "JPEG":
+        im.close()
+        os.replace(bruto, base + ".jpg")
+        return base + ".jpg"
+    if im.mode not in ("RGB", "L"):
+        im = im.convert("RGB")
+    if max(im.size) > lado:
+        im.thumbnail((lado, lado), Image.LANCZOS)
+    im.save(base + ".jpg", quality=93, subsampling=0, **({"icc_profile": icc} if icc else {}))
+    os.remove(bruto)
+    return base + ".jpg"
+
+
+def main():
+    pedido, saida = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
+    os.makedirs(saida, exist_ok=True)
+    creditos, relatorio = [], []
+    for it in pedido["itens"]:
+        r = {"id": it["id"]}
+        try:
+            if "commons" in it:
+                url, mime, cred = dados_commons(it["commons"])
+            else:
+                url = it["url"]
+                if not SITES_GOV.match(url):
+                    raise RuntimeError("endereco fora da NASA/NOAA")
+                mime = "video/mp4" if url.lower().endswith((".mp4", ".mov", ".webm")) else "image/jpeg"
+                cred = {"titulo": it.get("titulo", os.path.basename(url)), "autor": it["autor"],
+                        "licenca": "Dominio publico (governo dos EUA)", "pagina": it.get("pagina", url)}
+            ext = os.path.splitext(urllib.parse.urlparse(url).path)[1] or ".bin"
+            bruto = f"/tmp/bruto{ext}"
+            r["baixado"] = baixar(url, bruto)
+            base = os.path.join(saida, it["id"])
+            f = (video if mime.startswith("video") else foto)(bruto, base, it)
+            r["arquivo"], r["tamanho"] = os.path.basename(f), os.path.getsize(f)
+            if r["tamanho"] > LIMITE:
+                os.remove(f)
+                raise RuntimeError("ficou acima do limite do GitHub")
+            creditos.append({"arquivo": os.path.basename(f), "id": it["id"], **cred})
+        except Exception as e:
+            r["erro"] = f"{type(e).__name__}: {e}"[:300]
+        relatorio.append(r)
+        print(json.dumps(r, ensure_ascii=False), flush=True)
+        time.sleep(1)
+    json.dump(creditos, open(f"{saida}/creditos.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(relatorio, open(f"{saida}/relatorio.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
