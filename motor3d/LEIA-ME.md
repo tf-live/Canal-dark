@@ -22,7 +22,12 @@ Roda só com processador (sem placa de vídeo). O desenho é feito em C (`motor3
 | `cenario.py`, `cenas3d.py` | Cenários: vila inglesa, rua colonial, salão do concílio e escritório |
 | `direcao.py`, `camadas.py` | Câmera, atores, filmagem, cartões, rótulos e efeitos de anime |
 | `confere.py` | Curadoria automática: tremida, pé escorregando, mão dentro da barba ou do corpo |
-| `filme2.py`, `som_teste3.py` | Teste 3, de 44 segundos: movimento real e boca sincronizada (versão atual) |
+| `elenco_ano.py`, `cenas_ano3d.py` | Elenco e cenários do vídeo do Ano-Novo: Roma, Alexandria, Vaticano, Inglaterra, Suécia, Rússia e Réveillon |
+| `palco.py`, `graficos.py`, `legenda_ano.py` | Encenação (gestos, câmera, olhar), folhinhas, rótulos e legenda |
+| `filme_ano.py` | O vídeo "O ano que teve 445 dias": 113 planos |
+| `eventos_ano.py`, `som_ano3d.py` | Hora exata de tudo que aparece na tela e os efeitos sonoros |
+| `junta_ano.py`, `capa_ano.py`, `quadro_satirico.py` | Junta os planos, faz a capa e o quadro da época |
+| `filme2.py`, `som_teste3.py` | Teste 3, de 44 segundos: movimento real e boca sincronizada |
 | `filme_teste.py`, `som_teste.py`, `som_teste_anime.py` | Testes 1 e 2, guardados para comparar |
 
 ## Como renderizar o teste
@@ -35,6 +40,27 @@ python3 filme2.py render 0,1,2,3,4,5,6,7 60
 python3 confere.py
 python3 som_teste3.py mudo.mp4 final.mp4  # junta voz, música e efeitos
 ```
+
+## Como renderizar o vídeo do Ano-Novo
+
+A voz e os tempos saem do `motor/montar_audio_ano.py`. A variável `M3D_TRABALHO` diz a pasta de trabalho.
+
+```
+python3 filme_ano.py folha acorda,arauto        # folha de conferência de alguns planos
+python3 filme_ano.py foto arauto 1.2,3.0        # quadros soltos
+python3 filme_ano.py render 60 0 2              # metade dos planos (rode 0 e 1 em paralelo)
+python3 eventos_ano.py && python3 som_ano3d.py  # efeitos sonoros
+python3 junta_ano.py                            # junta os planos com a abertura
+python3 capa_ano.py a b                         # capas
+```
+
+O filme inteiro leva cerca de 2 h 20 em 2 núcleos.
+
+## O que olhar na curadoria da roupa
+
+- Abrir e levantar os braços de todo personagem novo e olhar de frente e de lado: manga sem buraco, barra da blusa dentro da saia, cabelo sem furar chapéu ou touca.
+- Túnica curta andando: enquadrar da cintura para cima, porque a perna ainda pode passar na frente do pano.
+- Capinha por cima da roupa (`mozeta`): usar `esconde=.8`, que tira a roupa de baixo.
 
 ## Como usar um movimento novo
 

@@ -892,6 +892,53 @@ def desenhar_cabelo_frente(ctx, tipo, estilo, cab, u, sway, lw):
         forma(ctx, ush, "#5a4632", sombra=lambda: ctx.rectangle(-1 * u, -0.6 * u, 2 * u, 0.4 * u),
               brilho=lambda: elipse(ctx, 0.0, -0.92 * u, 0.3 * u, 0.06 * u), lw=lw)
         forma(ctx, lambda: (ctx.rectangle(-0.62 * u, -0.48 * u, 1.32 * u, 0.20 * u)), "#7a6248", lw=lw)
+    elif ch in ("palha", "safari"):
+        cp = tipo.get("cor_chapeu", "#e3c27a" if ch == "palha" else "#c7ae7c")
+        forma(ctx, lambda: elipse(ctx, 0.06 * u, -0.50 * u, 1.16 * u if ch == "palha" else 1.02 * u, 0.17 * u), cp,
+              sombra=lambda: elipse(ctx, 0.06 * u, -0.43 * u, 1.2 * u, 0.12 * u), lw=lw)
+        def copa():
+            ctx.move_to(-0.60 * u, -0.54 * u)
+            ctx.curve_to(-0.66 * u, -1.08 * u, 0.70 * u, -1.10 * u, 0.70 * u, -0.54 * u)
+            ctx.close_path()
+        forma(ctx, copa, cp, sombra=lambda: ctx.rectangle(0.25 * u, -1.3 * u, u, 1.0 * u),
+              brilho=lambda: elipse(ctx, -0.15 * u, -0.92 * u, 0.25 * u, 0.06 * u), cor_brilho=luz_de(cp, 0.3), lw=lw)
+        forma(ctx, lambda: ctx.rectangle(-0.62 * u, -0.70 * u, 1.34 * u, 0.12 * u), tipo.get("cor_fita", "#8a4a2a"), lw=lw * 0.7)
+        if ch == "palha":
+            ctx.set_source_rgba(0.55, 0.38, 0.16, 0.55)
+            ctx.set_line_width(lw * 0.35)
+            for k in range(6):
+                xx = -0.45 * u + k * 0.2 * u
+                ctx.move_to(xx, -0.58 * u)
+                ctx.line_to(xx + 0.05 * u, -0.98 * u + abs(k - 2.5) * 0.04 * u)
+            ctx.stroke()
+    elif ch == "bone":
+        cb = tipo.get("cor_chapeu", "#2f6fb0")
+        def copa_b():
+            ctx.move_to(-0.74 * u, -0.36 * u)
+            ctx.curve_to(-0.80 * u, -1.04 * u, 0.60 * u, -1.12 * u, 0.72 * u, -0.42 * u)
+            ctx.close_path()
+        forma(ctx, copa_b, cb, sombra=lambda: ctx.rectangle(0.2 * u, -1.3 * u, u, 1.0 * u),
+              brilho=lambda: elipse(ctx, -0.2 * u, -0.90 * u, 0.25 * u, 0.06 * u), cor_brilho=luz_de(cb, 0.3), lw=lw)
+        def aba_b():
+            ctx.move_to(0.36 * u, -0.48 * u)
+            ctx.curve_to(0.80 * u, -0.56 * u, 1.12 * u, -0.48 * u, 1.14 * u, -0.37 * u)
+            ctx.curve_to(0.95 * u, -0.30 * u, 0.60 * u, -0.33 * u, 0.36 * u, -0.38 * u)
+            ctx.close_path()
+        forma(ctx, aba_b, sombra_de(cb, 0.12), lw=lw)
+        forma(ctx, lambda: elipse(ctx, -0.06 * u, -0.99 * u, 0.08 * u, 0.04 * u), sombra_de(cb, 0.25), lw=lw * 0.6)
+    elif ch == "aba":
+        cc = tipo.get("cor_chapeu", "#2a2226")
+        forma(ctx, lambda: elipse(ctx, 0.02 * u, -0.56 * u, 1.24 * u, 0.19 * u), cc,
+              brilho=lambda: elipse(ctx, -0.3 * u, -0.62 * u, 0.5 * u, 0.05 * u), cor_brilho="#4a4046", lw=lw)
+        def copa_a():
+            ctx.move_to(-0.56 * u, -0.62 * u)
+            ctx.line_to(-0.46 * u, -1.30 * u)
+            ctx.curve_to(-0.1 * u, -1.36 * u, 0.2 * u, -1.36 * u, 0.50 * u, -1.30 * u)
+            ctx.line_to(0.62 * u, -0.62 * u)
+            ctx.close_path()
+        forma(ctx, copa_a, cc, sombra=lambda: ctx.rectangle(0.2 * u, -1.5 * u, u, 1.0 * u),
+              brilho=lambda: ctx.rectangle(-0.35 * u, -1.25 * u, 0.12 * u, 0.5 * u), cor_brilho="#4a4046", lw=lw)
+        forma(ctx, lambda: ctx.rectangle(-0.57 * u, -0.80 * u, 1.20 * u, 0.13 * u), tipo.get("cor_fita", "#8a6a3a"), lw=lw * 0.7)
 
 
 def _faixa_brilho(ctx, u, y):
@@ -2061,6 +2108,80 @@ def desenhar_item(ctx, item, p, f, u, lw, t, ang):
         ctx.move_to(cx - math.cos(rr) * 0.34 * u, cy - math.sin(rr) * 0.34 * u)
         ctx.line_to(cx + math.cos(rr) * 0.34 * u, cy + math.sin(rr) * 0.34 * u)
         ctx.stroke()
+    elif item == "caderno":
+        x0, y0 = p[0] + f * 0.05 * u, p[1] - 0.55 * u
+        forma(ctx, lambda: ctx.rectangle(x0 - 0.40 * u, y0, 0.80 * u, 0.56 * u), "#6a4a2e", lw=lw * 0.8)
+        forma(ctx, lambda: ctx.rectangle(x0 - 0.35 * u, y0 + 0.04 * u, 0.70 * u, 0.48 * u), "#f2e6c8", lw=lw * 0.6)
+        ctx.set_source_rgba(0.45, 0.30, 0.18, 0.8)
+        ctx.set_line_width(lw * 0.45)
+        ctx.arc(x0 + f * 0.05 * u, y0 + 0.22 * u, 0.09 * u, 0, 2 * math.pi)
+        ctx.move_to(x0 + f * 0.05 * u, y0 + 0.31 * u)
+        ctx.curve_to(x0 + f * 0.12 * u, y0 + 0.38 * u, x0 + f * 0.02 * u, y0 + 0.44 * u, x0 - f * 0.12 * u, y0 + 0.42 * u)
+        ctx.move_to(x0 + f * 0.13 * u, y0 + 0.36 * u)
+        ctx.curve_to(x0 + f * 0.28 * u, y0 + 0.30 * u, x0 + f * 0.24 * u, y0 + 0.12 * u, x0 + f * 0.30 * u, y0 + 0.08 * u)
+        ctx.stroke()
+    elif item == "frigideira":
+        # cabo na mao, panela para fora, panqueca pulando
+        cx, cy = p[0] + f * 0.62 * u, p[1] - 0.10 * u
+        ctx.set_source_rgba(*TINTA, 1)
+        ctx.set_line_width(0.13 * u)
+        ctx.move_to(p[0] - f * 0.05 * u, p[1])
+        ctx.line_to(cx - f * 0.30 * u, cy)
+        ctx.stroke()
+        set_cor(ctx, "#5a3a22")
+        ctx.set_line_width(0.08 * u)
+        ctx.move_to(p[0] - f * 0.05 * u, p[1])
+        ctx.line_to(cx - f * 0.30 * u, cy)
+        ctx.stroke()
+        forma(ctx, lambda: elipse(ctx, cx, cy, 0.34 * u, 0.10 * u), "#3a3a42", lw=lw * 0.8)
+        pulo = abs(math.sin(t * 3.2)) * 0.55 * u
+        forma(ctx, lambda: elipse(ctx, cx, cy - 0.06 * u - pulo, 0.24 * u, 0.06 * u), "#e8b65a",
+              brilho=lambda: elipse(ctx, cx - 0.06 * u, cy - 0.08 * u - pulo, 0.08 * u, 0.02 * u), cor_brilho="#f6dc9a", lw=lw * 0.6)
+    elif item == "pizza":
+        x0, y0 = p[0] + f * 0.04 * u, p[1] - 0.06 * u
+        pts = [(x0 - 0.22 * u, y0 - 0.02 * u), (x0 + 0.22 * u, y0 - 0.02 * u), (x0 + f * 0.02 * u, y0 - 0.62 * u)]
+        forma(ctx, lambda: (ctx.move_to(*pts[0]), ctx.line_to(*pts[1]), ctx.line_to(*pts[2]), ctx.close_path()), "#f2c45a", lw=lw * 0.7)
+        forma(ctx, lambda: (ctx.move_to(x0 - 0.24 * u, y0 + 0.02 * u), ctx.line_to(x0 + 0.24 * u, y0 + 0.02 * u),
+                            ctx.line_to(x0 + 0.22 * u, y0 - 0.06 * u), ctx.line_to(x0 - 0.22 * u, y0 - 0.06 * u), ctx.close_path()),
+              "#c98a3a", lw=lw * 0.7)
+        for dx, dy in ((-0.06, -0.18), (0.07, -0.28), (-0.01, -0.42)):
+            forma(ctx, lambda dx=dx, dy=dy: ctx.arc(x0 + dx * u, y0 + dy * u, 0.05 * u, 0, 2 * math.pi), "#c8322a", lw=lw * 0.5)
+    elif item == "binoculo":
+        for dx in (-0.13, 0.13):
+            forma(ctx, lambda dx=dx: ctx.rectangle(p[0] + dx * u - 0.10 * u, p[1] - 0.40 * u, 0.20 * u, 0.34 * u), "#2c2c34",
+                  brilho=lambda dx=dx: ctx.rectangle(p[0] + dx * u - 0.07 * u, p[1] - 0.38 * u, 0.04 * u, 0.28 * u), cor_brilho="#5a5a66",
+                  lw=lw * 0.7)
+            forma(ctx, lambda dx=dx: elipse(ctx, p[0] + dx * u, p[1] - 0.42 * u, 0.11 * u, 0.04 * u), "#7aa6c9", lw=lw * 0.5)
+    elif item == "lupa":
+        cx, cy = p[0] + f * 0.18 * u, p[1] - 0.42 * u
+        ctx.set_source_rgba(*TINTA, 1)
+        ctx.set_line_width(0.10 * u)
+        ctx.move_to(p[0], p[1])
+        ctx.line_to(cx - f * 0.12 * u, cy + 0.16 * u)
+        ctx.stroke()
+        forma(ctx, lambda: ctx.arc(cx, cy, 0.24 * u, 0, 2 * math.pi), "#bfe3ff", lw=lw)
+        set_cor(ctx, "#ffffff", 0.7)
+        elipse(ctx, cx - 0.08 * u, cy - 0.08 * u, 0.06 * u, 0.04 * u)
+        ctx.fill()
+    elif item == "gravador":
+        forma(ctx, lambda: ctx.rectangle(p[0] - 0.10 * u, p[1] - 0.46 * u, 0.20 * u, 0.40 * u), "#24242a", lw=lw * 0.7)
+        forma(ctx, lambda: elipse(ctx, p[0], p[1] - 0.50 * u, 0.12 * u, 0.08 * u), "#6a6a72", lw=lw * 0.6)
+        set_cor(ctx, "#ff3b3b", 0.6 + 0.4 * (math.sin(t * 6) > 0))
+        ctx.arc(p[0] + 0.04 * u, p[1] - 0.34 * u, 0.025 * u, 0, 2 * math.pi)
+        ctx.fill()
+    elif item == "livro":
+        forma(ctx, lambda: ctx.rectangle(p[0] + f * 0.02 * u - 0.32 * u, p[1] - 0.62 * u, 0.64 * u, 0.50 * u), "#7a4a26",
+              sombra=lambda: ctx.rectangle(p[0] - 0.32 * u, p[1] - 0.22 * u, 0.64 * u, 0.1 * u), lw=lw * 0.8)
+        forma(ctx, lambda: ctx.rectangle(p[0] + f * 0.02 * u - 0.30 * u, p[1] - 0.18 * u, 0.60 * u, 0.06 * u), "#efe2bf", lw=lw * 0.5)
+        set_cor(ctx, "#d9a441")
+        ctx.rectangle(p[0] + f * 0.02 * u - 0.12 * u, p[1] - 0.50 * u, 0.24 * u, 0.04 * u)
+        ctx.fill()
+    elif item == "pena":
+        def pena():
+            ctx.move_to(p[0], p[1])
+            ctx.curve_to(p[0] + f * 0.05 * u, p[1] - 0.40 * u, p[0] + f * 0.30 * u, p[1] - 0.80 * u, p[0] + f * 0.42 * u, p[1] - 0.95 * u)
+            ctx.curve_to(p[0] + f * 0.20 * u, p[1] - 0.70 * u, p[0] + f * 0.02 * u, p[1] - 0.40 * u, p[0], p[1])
+        forma(ctx, pena, "#f4f1ea", lw=lw * 0.6)
     elif item == "placa":
         # placa de protesto acima da cabeca (segurada pelas duas maos)
         pass
@@ -2334,7 +2455,7 @@ def desenhar_roupa(ctx, roupa, tipo, f, u, lw, y_q, y_om, chao, pulo, t, sem, pa
                 ctx.line_to(sq + 0.04 * u, y_q + 0.55 * u)
                 ctx.line_to(-sq - 0.04 * u, y_q + 0.55 * u)
                 ctx.close_path()
-            forma(ctx, calca, cor, sombra=sombra_tras, lw=lw)
+            forma(ctx, calca, tipo.get("calca", cor), sombra=sombra_tras, lw=lw)
         return
     elif roupa == "casaca":
         def abas():

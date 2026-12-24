@@ -104,6 +104,7 @@ class Figura:
     def moletom(s, img, capuz=True, cordao=True, regra=None, mexe=None, **k):
         """malha do moletom com outra pintura. regra(centro) corta partes; mexe(pos) deforma"""
         t = s.original('Tops_01_CLOTH'); uv = t.uv[t.tri].mean(1); fica = np.ones(len(t.tri), bool); u, v = uv[:, 0], uv[:, 1]; cz = ((u > .24) & (u < .76) & (v < .305)) | ((u > .325) & (u < .675) & (v > .305) & (v < .425)); cd = ((np.abs(u - .351) < .008) | (np.abs(u - .649) < .008)) & (v > .42) & (v < .625)
+        cz &= np.abs(t.pos[t.tri].mean(1)[:, 0]) < .12   # um pedaco das mangas divide a mesma faixa da textura: nao e capuz
         if not capuz: fica &= ~cz
         if not cordao: fica &= ~cd
         if cordao and cordao < 1:   # cordao mais curto, para nao cruzar o logo do peito
@@ -113,6 +114,10 @@ class Figura:
                 for c in (0, 2): P[i, c] = li(y2) + (o[:, c] - li(y))
                 P[i, 1] = y2
             t.pos = P.astype(np.float32)
+        if not capuz:   # fecha a boca do bolso canguru, que virava um risco na cintura das roupas de epoca
+            for ui, uo in (((.3867, .7937), (.3903, .7950)), ((.3775, .8231), (.3811, .8231)), ((.3713, .8424), (.3740, .8430))):
+                for esp in (0, 1):
+                    g_ = lambda z: int(np.argmin(np.hypot(t.uv[:, 0] - (1 - z[0] if esp else z[0]), t.uv[:, 1] - z[1]))); i, o = g_(ui), g_(uo); t.pos[i] = t.pos[o]; n_ = t.nor[i] + t.nor[o]; t.nor[i] = t.nor[o] = n_ / max(np.linalg.norm(n_), 1e-6); t.junta[i] = t.junta[o]; t.peso[i] = t.peso[o]
         if regra is not None: fica &= regra(t.pos[t.tri].mean(1))
         t = t._corta(fica)
         if mexe is not None: t.pos = mexe(t.pos.astype(float)).astype(np.float32); t.nor = K.m.normais(t.pos, t.tri).astype(np.float32) if False else t.nor

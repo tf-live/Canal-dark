@@ -111,7 +111,10 @@ def ceu(s, cima='#5fa7e6', baixo='#d9eefb', nuvem=True, raio=46, seed=3, sol=Non
         b = cv2.GaussianBlur(a, (0, 0), 7); b2 = cv2.GaussianBlur(np.roll(a, 16, 0), (0, 0), 20); al = np.clip(b * 1.25, 0, 1)[..., None] * .92
         if P2.ANIME: aw = np.tile(a, (1, 3)); b = cv2.GaussianBlur(aw, (0, 0), 6)[:, 2 * n:4 * n]; bs = cv2.GaussianBlur(np.roll(aw, 20, 0) * (1 - np.roll(aw, -26, 0) * 0), (0, 0), 12)[:, 2 * n:4 * n]; up = cv2.GaussianBlur(np.roll(aw, -34, 0), (0, 0), 9)[:, 2 * n:4 * n]; al = P2._ss(.44, .54, b)[..., None]; som_ = (1 - P2._ss(.42, .50, up))[..., None]; c = c * (1 - al) + (np.array([255, 255, 255.]) * (1 - som_) + np.array([206, 224, 245.]) * som_) * al; al = np.zeros_like(al)
         tom = np.array([255, 255, 255.]) * (1 - .20 * np.clip(b2[..., None] - .25, 0, 1)) - np.array([22, 12, 0]) * np.clip(b2[..., None] - .25, 0, 1); c = c * (1 - al) + tom * al
-    mt = s.mat(rgba(c), semluz=1, projeta=0); a = np.linspace(-np.pi, np.pi, 49); ys = np.linspace(26, -4, 9); P = np.stack([np.stack([np.sin(a) * raio, np.full(49, y), np.cos(a) * raio], 1) for y in ys]); u, w = np.meshgrid(np.linspace(0, 2, 49), np.linspace(0, 1, 9)); s.poe(K.grade(P, uv=np.stack([u, w], -1), inv=True), mt); return s
+    mt = s.mat(rgba(c), semluz=1, projeta=0); a = np.linspace(-np.pi, np.pi, 49); ys = np.linspace(26, -4, 9); P = np.stack([np.stack([np.sin(a) * raio, np.full(49, y), np.cos(a) * raio], 1) for y in ys]); u, w = np.meshgrid(np.linspace(0, 2, 49), np.linspace(0, 1, 9)); s.poe(K.grade(P, uv=np.stack([u, w], -1), inv=True), mt); tampa(s, mt, raio); return s
+def tampa(s, mt, raio, y=26.):
+    """fecha o ceu em cima, para a camera poder olhar para o alto"""
+    a = np.linspace(-np.pi, np.pi, 49); P = np.stack([np.stack([np.sin(a) * r_, np.full(49, h), np.cos(a) * r_], 1) for r_, h in ((.01, y + 24), (raio * .35, y + 20), (raio * .7, y + 12), (raio, y - .05))]); s.poe(K.grade(P, uv=np.full((4, 49, 2), .002), inv=True), mt); return s
 def tufo_tex(seed=1, cor=('#5f8f34', '#79a845', '#4a7529'), flor=None, n=256, folhas=34, alt=.9):
     """moita de capim (com ou sem flor) em fundo transparente"""
     r = np.random.RandomState(seed); t = Tela2D(n, cor='#5f8f34', alfa=0); c = t.c

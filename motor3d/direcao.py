@@ -19,6 +19,7 @@ def vaivem(c, dur):
     n = int(dur * FPS) + 1; L = len(c) - 1; t = np.arange(n) / L; k = np.abs(((t + 1) % 2) - 1) if False else (1 - np.cos(np.pi * t)) / 2; x = k * L; i = np.minimum(x.astype(int), L - 1); f = x - i; return A.Clip(slerp(c.q[i], c.q[i + 1], f), c.raiz[i] * (1 - f)[:, None] + c.raiz[i + 1] * f[:, None], FPS)
 def _trecho(n, B, a, b, k):
     """captura (CMU pelo numero, ou biblioteca de atores 'rb:nome' / 'ov:nome') -> clipe com os dedos junto"""
+    if isinstance(n, A.Clip): k.pop('espelha', None); r = A.Clip(n.q.copy(), n.raiz.copy(), FPS); r.dedos = None if getattr(n, 'dedos', None) is None else n.dedos.copy(); return r
     if ':' in n:
         import captura as Cp
         R = Cp.pega(n); R = Cp.espelha(R) if k.pop('espelha', False) else R; k.setdefault('cabeca', .30); c = A.levar(R, B.esq, a, b, FPS, **k); i = int(a * FPS); c.dedos = R['dedos'][i:i + len(c)].astype(float)
@@ -137,6 +138,19 @@ def acentos(c, falas, forca=1., cabeca=4.2, tronco=1.6):
     q = c.q.copy(); X = np.array([1., 0, 0])
     for o, g in (('head', cabeca), ('neck', cabeca * .4), ('chest', tronco)): i = I[o]; q[:, i] = qmul(q[:, i], eixo(np.broadcast_to(X, (F, 3)), np.radians(v * g * forca)))
     r = A.Clip(A.continuo(qn(q)), c.raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
+def freia(c, lim=dict(Shoulder=330., UpperArm=600., LowerArm=860., Hand=860.), voltas=26):
+    """nenhum braco da tranco: onde a junta gira rapido demais, o movimento se espalha por mais quadros"""
+    from scipy.ndimage import maximum_filter1d as mx
+    q = A.continuo(c.q).copy()
+    for sd in ('left', 'right'):
+        for o, L_ in lim.items():
+            i = I[sd + o]; x = q[:, i]
+            for _ in range(voltas):
+                v = 2 * np.degrees(np.arccos(np.clip(np.abs((x[:-1] * x[1:]).sum(1)), 0, 1))) * FPS
+                if v.max(initial=0) <= L_: break
+                w = gf(np.clip((mx(np.append(v, v[-1]), 15) / L_ - 1) * 3, 0, 1), 3., mode='nearest')[:, None]; x = qn(x * (1 - w) + qn(gf(x, 2.6, axis=0, mode='nearest')) * w)
+            q[:, i] = x
+    r = A.Clip(A.continuo(q), c.raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
 def acaba(B, c, pes=True, s=2.0, livre=True):
     """ultimo passe: pes plantados, braco fora do corpo e movimento sem tranco"""
     if pes: c = trava_pes(B, c)
@@ -193,7 +207,7 @@ class Ator:
             if h in B.M.humano: dq[B.M.humano[h]] = qo
         if esteira is None: s.K = B.simular(clip, dq, vento=vento)
         else:  # corre no lugar para a fisica e depois devolve o deslocamento
-            dx = np.arange(n)[:, None] / FPS * np.array([esteira[0], 0, esteira[1]]); s.K = B.simular(A.Clip(clip.q, clip.raiz - dx, FPS), dq, vento=vento); s.K[:, :, [3, 7, 11]] += dx[:, None].astype(np.float32)
+            dx = esteira[:n] if isinstance(esteira, np.ndarray) else np.arange(n)[:, None] / FPS * np.array([esteira[0], 0, esteira[1]]); s.K = B.simular(A.Clip(clip.q, clip.raiz - dx, FPS), dq, vento=vento); s.K[:, :, [3, 7, 11]] += dx[:, None].astype(np.float32)
         s.dq = dq; mo = chaves([(t, feliz(e)) for t, e in expr], n); fe0 = np.clip(sum((mo.get(k, np.zeros(n)) for k in ('EYE_Close', 'EYE_Joy')), np.zeros(n)), 0, 1)
         for k, v in vida.items(): mo[k] = np.maximum(mo.get(k, np.zeros(n)), v * (1 - fe0))
         fala = np.zeros(n); s.morf = {k: v for k, v in mo.items() if not k.startswith('MTH')}; import rosto as Rt
@@ -208,7 +222,7 @@ class Ator:
                 if k > .5: j = np.arange(n) / FPS - (t0 + a_); s.morf['BRW_Surprised'] = s.morf.get('BRW_Surprised', np.zeros(n)) + (k - .3) * .7 * np.exp(-np.where(j < 0, (j / .07) ** 2, (j / .20) ** 2))
         fala = gf(env, .035 * FPS); m_ = np.where(env > 0, 1., 0.); m_ = np.maximum(m_, fala * (env > 0)); V = V * (1 - m_)[:, None] + Vf * m_[:, None]; ab = np.clip(V[:, 2] / .10, 0, 1); V[:, 3] += sor * (.034 - .016 * ab) * (1 - .8 * V[:, 8]); V[:, 0] *= 1 + .10 * sor * (1 - V[:, 8]); V[:, 0] = np.maximum(V[:, 0], .03); s.boca = V; s.morf['QUEIXO'] = np.clip(V[:, 2] / .25, 0, 1.15) * .95
         fe = np.clip(sum((s.morf.get(k, np.zeros(n)) for k in ('EYE_Close', 'EYE_Joy')), np.zeros(n)), 0, 1); bl = piscadas(n, seed, evita=list(olho_aberto) + [((n - 24) / FPS, n / FPS)]) * (1 - fe) if pisca else np.zeros(n); s.morf['EYE_Close'] = s.morf.get('EYE_Close', np.zeros(n)) + bl; s.fecha = np.clip(fe + bl, 0, 1); s.escala = escala; s.presos = []
-    def prende(s, lote, no, pos=(0, 0, 0), rot=None): s.presos.append((lote, no, np.asarray(pos, float), np.eye(3) if rot is None else rot)); return s
+    def prende(s, lote, no, pos=(0, 0, 0), rot=None, janela=None): s.presos.append((lote, no, np.asarray(pos, float), np.eye(3) if rot is None else rot, janela)); return s
     def quadro(s, f):
         f = min(f, s.n - 1); mo = {k: float(v[f]) for k, v in s.morf.items() if abs(v[f]) > .004}; lo = s.B.posar(s.K[f], mo); bo = s.B.boca
         if bo is not None:
@@ -216,7 +230,9 @@ class Ator:
             if bo.ult is None or np.abs(v - bo.ult).max() > 2e-4: m.troca(bo.tex, bo.pinta(v)); bo.ult = v
         for i in s.B.mat_olho: s.B.mats[i].cor[3] = 0. if s.fecha[f] > .80 else 1.
         r = [dict(lo, mats=[type(x).from_buffer_copy(x) for x in s.B.mats], p=lo['p'].copy(), n=lo['n'].copy())]
-        for lt, no, pos, rot in s.presos: M_ = s.K[f, no].reshape(3, 4); R_ = M_[:, :3]; j = R_ @ s.B.J[no] + M_[:, 3]; r.append(dict(lt, p=(((lt['p'] @ rot.T) + pos) @ R_.T + j).astype(np.float32), n=((lt['n'] @ rot.T) @ R_.T).astype(np.float32)))
+        for lt, no, pos, rot, jan in s.presos:
+            if jan is not None and not jan[0] <= f / FPS <= jan[1]: continue
+            M_ = s.K[f, no].reshape(3, 4); R_ = M_[:, :3]; j = R_ @ s.B.J[no] + M_[:, 3]; r.append(dict(lt, p=(((lt['p'] @ rot.T) + pos) @ R_.T + j).astype(np.float32), n=((lt['n'] @ rot.T) @ R_.T).astype(np.float32)))
         return r
     def no_mundo(s, no, f, desl=(0, 0, 0)): M_ = s.K[min(f, s.n - 1), no].reshape(3, 4); return M_[:, :3] @ (s.B.J[no] + np.asarray(desl)) + M_[:, 3]
 
@@ -260,8 +276,9 @@ class Plano:
         w, h = T.w, T.h; ao = np.empty((h // 2, w // 2), np.float32); m.L.r_ssao(m.P(T.prof), m.P(T.nor), m.P(T.cor), m.P(ao), .055, T.fy, .85); ao = cv2.blur(ao, (4, 4)); zf = s.foco(t) if s.foco else float(np.linalg.norm(np.asarray(al) - o)); m1 = cv2.resize(T.cor, (w // 2, h // 2), interpolation=cv2.INTER_AREA); z = 1 / np.maximum(T.prof[::2, ::2], 1e-3); mk = np.clip((z - zf - s.dof[0] * .6) / .5, 0, 1).astype(np.float32); q = np.dstack([m1[..., :3] * mk[..., None], mk]); b1 = cv2.GaussianBlur(q, (0, 0), 2.6 * h / 1080); q4 = cv2.resize(q, (w // 4, h // 4), interpolation=cv2.INTER_AREA); b2 = cv2.GaussianBlur(q4, (0, 0), 3.6 * h / 1080); b1 = np.ascontiguousarray(b1[..., :3] / np.maximum(b1[..., 3:], 1e-3)); b2 = np.ascontiguousarray(b2[..., :3] / np.maximum(b2[..., 3:], 1e-3))
         b4 = np.maximum(cv2.resize(m1[..., :3], (w // 4, h // 4), interpolation=cv2.INTER_AREA) - .82, 0); bl = np.ascontiguousarray(cv2.GaussianBlur(b4, (0, 0), 5 * h / 1080) * .6 + cv2.GaussianBlur(b4, (0, 0), 18 * h / 1080) * .4); out = np.empty((h, w, 3), np.uint8); m.L.r_compoe(m.P(ao), m.P(b1), m.P(b2), m.P(bl), zf + s.dof[0], zf + s.dof[1], s.dof[2], s.brilho, s.vin, s.exp, m.P(s.tinta), s.sat, m.P(out)); return out
 
+_TELA = {}
 def filma(plano, arq, fps=30, w=1920, h=1080, ini=0., fim=None, pos=None, crf=17, log=True):
-    T = m.Tela(w, h, 4, 4096); fim = plano.dur if fim is None else fim; n = int(round((fim - ini) * fps)); tmp = arq.replace('.mp4', '.tmp.mp4'); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf), '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE); t0 = time.time()
+    T = _TELA.get((w, h)) or _TELA.setdefault((w, h), m.Tela(w, h, 4, 4096)); fim = plano.dur if fim is None else fim; n = int(round((fim - ini) * fps)); tmp = arq.replace('.mp4', '.tmp.mp4'); p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{w}x{h}', '-r', str(fps), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', str(crf), '-g', '120', '-vf', 'scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', tmp], stdin=subprocess.PIPE); t0 = time.time()
     for i in range(n):
         t = ini + i / fps; im = plano.desenha(T, t); im = pos(im, t) if pos else im; p.stdin.write(im.tobytes())
     p.stdin.close(); p.wait(); import os; os.rename(tmp, arq); log and print(arq.split('/')[-1], n, 'quadros', round((time.time() - t0) / max(n, 1), 3), 's/quadro', flush=True)

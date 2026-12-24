@@ -5,8 +5,8 @@ from scipy.ndimage import gaussian_filter1d
 from pintura import Tela2D
 from rosto import ss as Rt_ss
 R = np.random.RandomState
-PELE = dict(clara=(1.03, .96, .93), morena=(.86, .72, .62), negra=(.56, .42, .35), idoso=(1.0, .92, .88), rosada=(1.04, .93, .90))
-MAO = lambda c: (c[:, 1] > .735) & (np.abs(c[:, 0]) < .2) | (np.abs(c[:, 0]) > .36)
+PELE = dict(clara=(1.03, .96, .93), morena=(.86, .72, .62), negra=(.60, .42, .33), idoso=(1.0, .92, .88), rosada=(1.04, .93, .90))
+MAO = lambda c: (c[:, 1] > .735) & (np.abs(c[:, 0]) < .2) & ~((c[:, 1] < .79) & (np.abs(c[:, 0]) > .118)) | (np.abs(c[:, 0]) > .36)   # sem a pele de cima do ombro (furava a manga com o braco no alto); o couro cabeludo fica
 
 def _logo(n=1024):
     """so o simbolo (infinito + X) do logo do canal, com alfa tirado do brilho"""
@@ -129,7 +129,7 @@ def corpo_barriga(k=.20, y=.545, s=.095, lado=.12):
 
 # ------------------------------------------------------------------ chefe
 def chefe():
-    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.06, olho_y=1.10, olho_desce=.10, queixo=.90, maxilar=.02, bochecha=.10, boca=.95, iris=.92, sobr=2.6), forma='velho', nariz=(.250, .120, .385))
+    f = F.Figura('HairSample_Male', rosto=dict(olho_x=1.06, olho_y=1.10, olho_desce=.10, queixo=.90, maxilar=.02, bochecha=.10, boca=.95, iris=.92, sobr=2.6), forma='velho', nariz=(.165, .110, .385))
     f.rosto(iris='#6b4a2f', sobr='#54433a', cilio='#33241f', pele=PELE['rosada'], ruga=lambda im: rosa(rosa(rugas(limpa_olheira(im), .55), .29, .645, .08, .30), .71, .645, .08, .30)); f.corpo_pele(MAO)
     d = F.dobra_de(f, 'Tops_01', .9); f.moletom(Pt.tecido(terno_tela().img(), d, .035, 8), capuz=False, cordao=False, mexe=corpo_barriga(.26), sombra=(.50, .46, .62)); b = f.img('Bottoms'); f.calca(Pt.tinge(b, '#36456b', .8)); f.sapato(Pt.tinge(f.img('Shoes'), '#4a2f22', .7), spec=.8, specpow=40)
     # colarinho
@@ -198,6 +198,9 @@ def barra_ouro(y=.90, h=.055, cor='#e9b93c', esc='#a8741a', enf='#fff0b8', n=36)
         t.ret(0, y, 1, h, cor); t.ret(0, y, 1, h * .12, esc); t.ret(0, y + h * .88, 1, h * .12, esc)
         for i in range(n): x = (i + .5) / n; t.poli([(x - .008, y + h / 2), (x, y + h * .24), (x + .008, y + h / 2), (x, y + h * .76)], enf); t.circ(x + .5 / n, y + h / 2, h * .10, esc)
     return fz
+def barra_dentro(f, y=.516, rx=.147, rz=.125, fecha=.034):
+    """a barra da blusa entra para dentro da saia (nao escapa quando o corpo gira) e o bolso do moletom some"""
+    q = f.partes['Roupa']; vrm.amacia(q, 8, K.suav((.625 - q.pos[:, 1]) / .04) * K.suav((q.pos[:, 2] - .03) / .03) * K.suav((.155 - np.abs(q.pos[:, 0])) / .02)); p = q.pos.astype(float); k = np.clip((y - p[:, 1]) / .040, 0, 1); ra = np.hypot(p[:, 0] / (rx - fecha * k), (p[:, 2] - .004) / (rz - fecha * k)); g = np.where((k > 0) & (ra > 1), 1 / np.maximum(ra, 1e-6), 1); p[:, 0] *= g; p[:, 2] = (p[:, 2] - .004) * g + .004; q.pos = p.astype(np.float32)
 def batina(f, cor='#f4efe2', barra=True, manga=1.55, sobe=.50, abre=(.215, .19), pinta=None, dob=.75, cadeias=10):
     """bata longa com mangas largas: aproveita o moletom em cima e uma saia com fisica embaixo"""
     ay = float(f.p('leftLowerArm')[1]) - .004; az = .014
@@ -206,7 +209,7 @@ def batina(f, cor='#f4efe2', barra=True, manga=1.55, sobe=.50, abre=(.215, .19),
     t = Tela2D(2048, cor=cor); 
     if barra:
         for x0 in (.0, .70): barra_ouro(.385, .05)(_janela(t, x0, .30))
-    pinta and pinta(t); im = Pt.tecido(t.img(), F.dobra_de(f, 'Tops_01', dob), .03, 6); f.moletom(im, capuz=False, cordao=False, regra=lambda c: c[:, 1] > .462, mexe=mexe, sombra=(.60, .52, .62))
+    pinta and pinta(t); im = Pt.tecido(t.img(), F.dobra_de(f, 'Tops_01', dob), .03, 6); f.moletom(im, capuz=False, cordao=False, regra=lambda c: c[:, 1] > .462, mexe=mexe, sombra=(.60, .52, .62)); barra_dentro(f)
     ms, ra = K.saia(f.M, (sobe + .012, .150, .128), (.030, *abre), f.mat(pano_liso(cor, barra=barra_ouro(.905, .06) if barra else None), sombra=(.60, .52, .62), rim=.45, dupla=1), f.no('hips'), cadeias=cadeias, seg=3, pregas=13, amp=.035, cz=.004, solta=.10); f.poe('Saia', ms); f.grupos.append((ra, dict(k=.050, g=.012, a=.20, r=.012, col=4 | 8)))
 class _janela:
     """desenha numa faixa horizontal da textura como se fosse 0..1"""
