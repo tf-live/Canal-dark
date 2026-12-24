@@ -1,11 +1,95 @@
 {
- "pedido": "vozes",
+ "pedido": "ep1-sons",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "falaaa.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/ad3ae4cf-6a0a-4b7a-9f71-2e25d4270feb.mp3"
+   "arquivo": "murmurio-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Mlz3HLO-9rTNFuUJ_V3tehALFFyYLPpaCsCKDlwv2pY"
+  },
+  {
+   "arquivo": "murmurio-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/K4MavT0OI23hvg7xS2nGFEeX-LgiloKInetx7DMkgRc"
+  },
+  {
+   "arquivo": "papel-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/bZMVxlzyIQThKUOeWHk3-nLfjTnaucMNOO3brLPwb8M"
+  },
+  {
+   "arquivo": "papel-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/MeVv4Pox5VxTJHosA89_Htacbo62FAQ73u0o4PqQmJU"
+  },
+  {
+   "arquivo": "passos.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/trs-cA9VwjSM2rtwL0_QMeecmwDbmoSF79iNWbn561A"
+  },
+  {
+   "arquivo": "botao.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/PUk8DQOcU1dGicaUcPSgZ9EAiaCZK-1cda3qUNAUk-A"
+  },
+  {
+   "arquivo": "aviso-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/wDb2mYRbkzGUo4E2LwWJ44_kEZ9_SL9c6fQHlugQIzc"
+  },
+  {
+   "arquivo": "aviso-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/cwrd-PIP0h5OxB7JotsCB2H6h2fDXiA7FLpnQ2ANfN8"
+  },
+  {
+   "arquivo": "avisos-monte.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/U6TTZ0EdZHV6_FokyHvyfQwXfUQGEFt0sVP9vp9ZOcA"
+  },
+  {
+   "arquivo": "aviso-c.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/My9kcu7Xk347oUydqPc-26a8mM_j8olRa6MOe3kB1T0"
+  },
+  {
+   "arquivo": "trava-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/u7ouoVkygUL0KhA-2EQYy54vXHF6el1WoTthXpIbHhY"
+  },
+  {
+   "arquivo": "trava-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/37qMZLjdhNwMeLmUM9-_LD02_dSBOsJESE90CFuSeyk"
+  },
+  {
+   "arquivo": "ziper.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/zo3neu1ZQwqne8-8epT-nfhzOQ9hK3D5p1ybR8lIZZs"
+  },
+  {
+   "arquivo": "relogio.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/33NkILuW2KmFL7kN5zu_DHGzKjYFM694yVEIJ7IioDM"
+  },
+  {
+   "arquivo": "prato-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/hDYhRdaZSthmzGrz2A_4llTU2o962oGLB89q5q0TI3w"
+  },
+  {
+   "arquivo": "susto-plateia.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Rlx1jQlJQtPIJ96X90UYLZCyMp5NlHXoyiqdCx0zcO4"
+  },
+  {
+   "arquivo": "susto-curto.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/CCUQp327t3WQzaJR39sy-NMVUTxjv96tKELX5r2FR8E"
+  },
+  {
+   "arquivo": "suspense.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Ab6LfAr8zZTKv1dpqWe3Q_P1gEKQwFjizmfELp0hv_c"
+  },
+  {
+   "arquivo": "freada.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/dQpOISGx4hKKTMGBLYtL3RdxmRAnyc-C3GPeb4PfrHk"
+  },
+  {
+   "arquivo": "risada.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/-TXc4OVoe8JEuKMl4iyW_TrW8bg-ar8KlA0MEM250lc"
+  },
+  {
+   "arquivo": "radio.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/aT8FGUSTdA12O-fGN3NDWiZtSdpf76M6eZAd8q7jyj0"
+  },
+  {
+   "arquivo": "caixa-registradora.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/imphkvvWi0YO_6oEmAhB5EZKjICAuycI3yZkoYTD6EY"
   }
  ]
 }
