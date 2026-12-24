@@ -1,0 +1,177 @@
+"""Ferramentas de malha: grades, tubos, mechas, formas arredondadas (iso-superfície), costuras e pesos."""
+import numpy as np, math
+from scipy.interpolate import PchipInterpolator, CubicSpline
+from scipy.ndimage import gaussian_filter1d as gf
+
+def suav(x): x = np.clip(x, 0, 1); return x * x * (3 - 2 * x)
+def ss(a, b, x): return suav((np.asarray(x, float) - a) / (b - a))
+def un(v): v = np.asarray(v, float); return v / np.maximum(np.linalg.norm(v, axis=-1, keepdims=True), 1e-12)
+def curva(xs, ys, suave=True):
+    """função que passa pelos pontos (sem ondular)"""
+    f = PchipInterpolator(xs, ys, axis=0, extrapolate=False); a, b = xs[0], xs[-1]; return lambda x: f(np.clip(x, a, b))
+def spline(pts, n):
+    """n pontos igualmente espaçados numa curva macia que passa pelos pontos dados"""
+    pts = np.asarray(pts, float); d = np.r_[0, np.cumsum(np.maximum(np.linalg.norm(np.diff(pts, axis=0), axis=1), 1e-9) ** .5)]
+    f = CubicSpline(d, pts, bc_type='natural') if len(pts) > 2 else (lambda t: pts[0] + (pts[1] - pts[0]) * (np.asarray(t)[:, None] / d[-1])); q = f(np.linspace(0, d[-1], n * 6)); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; t = np.linspace(0, s[-1], n); return np.stack([np.interp(t, s, q[:, k]) for k in range(q.shape[1])], 1)
+def fecha(pts, n):
+    """curva fechada macia com n pontos igualmente espaçados"""
+    pts = np.asarray(pts, float); q = np.concatenate([pts, pts[:1]]); d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1) ** .5)]; f = CubicSpline(d, q, bc_type='periodic'); q = f(np.linspace(0, d[-1], n * 6)); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(q, axis=0), axis=1))]; t = np.linspace(0, s[-1], n + 1)[:-1]; return np.stack([np.interp(t, s, q[:, k]) for k in range(q.shape[1])], 1)
+
+class Malha:
+    """p posições, tri triângulos, uv, cor (r, g, b em sRGB 0..1, multiplica o material), mat = nome do material, j/w = ossos e pesos"""
+    def __init__(s, p, tri, uv=None, cor=None, mat='pele', n=None, j=None, w=None):
+        s.p = np.asarray(p, float); s.tri = np.asarray(tri, np.int32).reshape(-1, 3); N = len(s.p); s.uv = np.zeros((N, 2)) if uv is None else np.asarray(uv, float); s.cor = np.ones((N, 3)) if cor is None else np.broadcast_to(np.asarray(cor, float), (N, 3)).copy(); s.mat = mat; s.n = n if n is not None else normais(s.p, s.tri); s.j = j; s.w = w; s.ao = None; s.extra = {}
+    def copia(s): m = Malha(s.p.copy(), s.tri.copy(), s.uv.copy(), s.cor.copy(), s.mat, s.n.copy(), None if s.j is None else s.j.copy(), None if s.w is None else s.w.copy()); m.ao = None if s.ao is None else s.ao.copy(); m.extra = dict(s.extra); return m
+    def espelha(s):
+        m = s.copia(); m.p[:, 0] *= -1; m.n[:, 0] *= -1; m.tri = m.tri[:, ::-1].copy(); return m
+    def move(s, t=(0, 0, 0), R=None, e=1.):
+        s.p = s.p * e
+        if R is not None: s.p = s.p @ np.asarray(R).T; s.n = s.n @ np.asarray(R).T
+        s.p = s.p + np.asarray(t, float); return s
+    def renormaliza(s): s.n = normais(s.p, s.tri); return s
+    def vira(s): s.tri = s.tri[:, ::-1].copy(); s.n = -s.n; return s
+    def pinta(s, cor, peso=None):
+        cor = np.asarray(cor, float);
+        if peso is None: s.cor[:] = cor
+        else: k = np.asarray(peso)[:, None]; s.cor = s.cor * (1 - k) + cor * k
+        return s
+    def fora(s, centro=None):
+        """garante que as faces olham para fora"""
+        c = s.p.mean(0) if centro is None else np.asarray(centro); return s.vira() if ((s.p - c) * s.n).sum() < 0 else s
+    def corta(s, fica):
+        """fica só com os triângulos marcados"""
+        t = s.tri[fica]; u, inv = np.unique(t, return_inverse=True); m = Malha(s.p[u], inv.reshape(-1, 3), s.uv[u], s.cor[u], s.mat, s.n[u], None if s.j is None else s.j[u], None if s.w is None else s.w[u]); m.extra = {k: (v[u] if isinstance(v, np.ndarray) and len(v) == len(s.p) else v) for k, v in s.extra.items()}; return m
+
+def cor(h): return np.array([int(h[i:i + 2], 16) for i in (1, 3, 5)], float) / 255
+def une(ms, mat=None):
+    ms = [m for m in ms if m is not None and len(m.p)]; o = np.cumsum([0] + [len(m.p) for m in ms]); r = Malha(np.concatenate([m.p for m in ms]), np.concatenate([m.tri + o[i] for i, m in enumerate(ms)]), np.concatenate([m.uv for m in ms]), np.concatenate([m.cor for m in ms]), mat or ms[0].mat, np.concatenate([m.n for m in ms]))
+    if all(m.j is not None for m in ms): r.j = np.concatenate([m.j for m in ms]); r.w = np.concatenate([m.w for m in ms])
+    return r
+def normais(p, tri, solda=True):
+    """normal suave; vértices no mesmo lugar dividem a normal (a emenda some)"""
+    p = np.asarray(p, float)
+    if solda: k = np.round(p * 2e5).astype(np.int64); _, inv = np.unique(k, axis=0, return_inverse=True); inv = inv.ravel()
+    else: inv = np.arange(len(p))
+    t = inv[tri]; a, b, c = p[tri[:, 0]], p[tri[:, 1]], p[tri[:, 2]]; f = np.cross(b - a, c - a); m = inv.max() + 1 if len(inv) else 0; n = np.zeros((m, 3))
+    for i in range(3):
+        for d in range(3): n[:, d] += np.bincount(t[:, i], f[:, d], m)
+    return un(n)[inv]
+
+def grade(P, fecha_u=False, uv=None, mat='pele', cor=None, vira=False):
+    """P (linhas, colunas, 3) -> malha. fecha_u = a última coluna emenda na primeira"""
+    P = np.asarray(P, float); nv, nu = P.shape[:2]
+    if fecha_u: P = np.concatenate([P, P[:, :1]], 1); nu += 1
+    if uv is None: U, V = np.meshgrid(np.linspace(0, 1, nu), np.linspace(0, 1, nv)); uv = np.stack([U, V], -1)
+    elif fecha_u and uv.shape[1] == nu - 1: uv = np.concatenate([uv, uv[:, :1]], 1)
+    i = np.arange(nv - 1)[:, None] * nu + np.arange(nu - 1)[None]; a, b, c, d = i, i + 1, i + nu, i + nu + 1; t = np.concatenate([np.stack([a, c, b], -1).reshape(-1, 3), np.stack([b, c, d], -1).reshape(-1, 3)])
+    if vira: t = t[:, ::-1]
+    return Malha(P.reshape(-1, 3), t, uv.reshape(-1, 2), cor, mat)
+
+def quadros(cam, cima=None):
+    """tangente, normal e binormal ao longo do caminho. cima = para onde a normal deve apontar (vetor, lista por ponto ou None = transporte)"""
+    cam = np.asarray(cam, float); t = un(np.gradient(cam, axis=0)); n = np.zeros_like(cam)
+    if cima is not None: c = np.broadcast_to(np.asarray(cima, float), cam.shape); n = un(c - t * (c * t).sum(1, keepdims=True))
+    else:
+        r = np.array([0, 1., 0]) if abs(t[0, 1]) < .9 else np.array([1., 0, 0]); n[0] = un(r - t[0] * (r @ t[0]))
+        for i in range(1, len(cam)): v = n[i - 1] - t[i] * (n[i - 1] @ t[i]); n[i] = un(v)
+    return t, n, np.cross(t, n)
+def elipse(n, a=1., b=1., p=2.): t = np.linspace(0, 2 * np.pi, n, endpoint=False); c, s = np.cos(t), np.sin(t); return np.stack([np.sign(c) * np.abs(c) ** (2 / p) * a, np.sign(s) * np.abs(s) ** (2 / p) * b], 1)
+def varre(cam, sec, cima=None, larg=1., alt=1., torce=None, tampas=True, mat='pele', cor=None, fechado=False, uvv=None):
+    """arrasta um contorno (m, 2) pelo caminho (k, 3). larg/alt = escala por ponto; o contorno pode mudar: sec (k, m, 2)"""
+    cam = np.asarray(cam, float); k = len(cam)
+    if fechado:
+        e = np.concatenate([cam[-2:], cam, cam[:2]]); c2 = None if cima is None else (cima if np.ndim(cima) == 1 else np.concatenate([cima[-2:], cima, cima[:2]])); t, n, b = (x[2:-2] for x in quadros(e, c2))
+    else: t, n, b = quadros(cam, cima)
+    if torce is not None: a = np.broadcast_to(np.asarray(torce, float), (k,))[:, None]; n, b = n * np.cos(a) + b * np.sin(a), b * np.cos(a) - n * np.sin(a)
+    sec = np.broadcast_to(sec, (k,) + np.shape(sec)[-2:]); lx = np.broadcast_to(np.asarray(larg, float), (k,))[:, None]; ly = np.broadcast_to(np.asarray(alt, float), (k,))[:, None]
+    P = cam[:, None] + b[:, None] * (sec[..., 0] * lx)[..., None] + n[:, None] * (sec[..., 1] * ly)[..., None]
+    cx_ = cam if not fechado else np.concatenate([cam, cam[:1]])
+    if fechado: P = np.concatenate([P, P[:1]])
+    m = grade(P, True, mat=mat, cor=cor, vira=False)
+    d_ = m.p - np.repeat(cx_, sec.shape[1] + 1, 0); m = m.vira() if (d_ * m.n).sum() < 0 else m  # faces sempre para fora do tubo
+    if uvv is not None: m.uv[:, 1] = np.repeat(np.r_[uvv, uvv[-1:]] if fechado else uvv, sec.shape[1] + 1)
+    if tampas and not fechado:
+        q = [m]
+        for i, inv in ((0, False), (k - 1, True)):
+            c = P[i].mean(0); M_ = sec.shape[1]; a = np.arange(M_); T = np.stack([np.full(M_, M_), a, (a + 1) % M_], 1); x = Malha(np.concatenate([P[i], [c]]), T, None, cor, mat); q.append(x.vira() if (x.n[-1] @ t[i]) * (1 if inv else -1) < 0 else x)
+        m = une(q)
+    return m
+def tubo(cam, r, lados=10, **k): return varre(cam, elipse(lados), larg=r, alt=r, **k)
+
+_nm = [0]
+def mecha(pts, larg, alt, fora, n=26, lados=16, ponta=.0, raiz=.55, sulcos=3, fundo=.16, perfil=None, mat='cabelo', cor0=None, cor1=None, giro=None, barriga=.45, semente=None, cor_borda=None):
+    """mecha de cabelo esculpida: fita grossa e arredondada que afina na ponta, com sulcos no comprimento.
+    pts = pontos do caminho; larg/alt = meia largura e meia espessura; fora = direção (ou função) que aponta para fora da cabeça"""
+    cam = spline(pts, n); t = np.linspace(0, 1, n); f = fora(cam) if callable(fora) else fora; _nm[0] += 1; idm = _nm[0] if semente is None else semente; R = np.random.RandomState(idm)
+    pf = (raiz + (1 - raiz) * ss(0, barriga, t)) * np.maximum(1 - np.clip((t - barriga) / (1 - barriga), 0, 1) ** 2.2, 0) ** .75 if perfil is None else np.interp(t, *perfil); pf = np.maximum(pf, ponta + .02)
+    a = np.linspace(0, 2 * np.pi, lados, endpoint=False); fase = R.uniform(0, 6.28); up = np.clip(np.sin(a), 0, 1); on = 1 - fundo * (.5 - .5 * np.cos(sulcos * (np.cos(a) * 1.55 + R.uniform(-.2, .2)) * np.pi + fase)) * up ** .5
+    sx = np.sign(np.cos(a)) * np.abs(np.cos(a)) ** .9; sy = np.where(np.sin(a) > 0, np.abs(np.sin(a)) ** .8, -np.abs(np.sin(a)) ** .9 * .55); sec = np.stack([sx * (.92 + .08 * on), sy * on], 1)
+    m = varre(cam, sec, f, larg=larg * pf, alt=alt * pf ** .8, torce=giro, tampas=False, mat=mat); nl = lados + 1
+    # fecha as pontas
+    P = m.p.reshape(n, nl, 3); q = []
+    for i, inv in ((0, False), (n - 1, True)): c = P[i, :-1].mean(0); T = np.stack([np.full(lados, lados), np.arange(lados), (np.arange(lados) + 1) % lados], 1); q.append((np.concatenate([P[i, :-1], [c]]), T[:, ::-1] if inv else T, i))
+    U = 4 * idm + np.linspace(0, 1, nl) * 2.0; V = t * 3 + R.uniform(0, 3); m.uv = np.stack(np.broadcast_arrays(U[None], V[:, None]), -1).reshape(-1, 2); c0 = np.ones(3) if cor0 is None else np.asarray(cor0); c1 = c0 if cor1 is None else np.asarray(cor1); k = ss(.15, 1., t)[:, None]; C = np.repeat((c0 * (1 - k) + c1 * k)[:, None], nl, 1)
+    if cor_borda is not None: e = np.r_[np.abs(np.cos(a)), 1.][None, :, None] ** 3 * .8 * ss(.05, .4, t)[:, None, None]; C = C * (1 - e) + np.asarray(cor_borda) * e
+    C = C * R.uniform(.90, 1.08); m.cor = C.reshape(-1, 3); m = m.fora() if False else m; ms = [m]
+    for p_, T, i in q: x = Malha(p_, T, np.repeat([[U[0] + 1, V[i]]], len(p_), 0), C[i, 0], mat); ms.append(x)
+    m = une(ms); m.renormaliza(); c = cam[n // 2]; g = m.p.reshape(-1, 3)[:n * nl].reshape(n, nl, 3)
+    # sentido das faces: confere no meio da mecha
+    nn = m.n[:n * nl].reshape(n, nl, 3)[n // 2]; pp = g[n // 2]
+    if ((pp - pp[:-1].mean(0)) * nn).sum() < 0: m.vira()
+    m.extra = dict(cam=cam); return m
+
+def iso(f, lo, hi, passo, mat='pele', cor=None, alisa=0):
+    """superfície onde f(x, y, z) = 0 (negativo = dentro)"""
+    from skimage.measure import marching_cubes
+    lo, hi = np.asarray(lo, float), np.asarray(hi, float); n = np.ceil((hi - lo) / passo).astype(int) + 1; X = [lo[i] + np.arange(n[i]) * passo for i in range(3)]; g = np.stack(np.meshgrid(*X, indexing='ij'), -1); v = f(g.reshape(-1, 3)).reshape(n); p, t, nn, _ = marching_cubes(v.astype(np.float32), 0., spacing=(passo,) * 3); p = p + lo; m = Malha(p, t[:, ::-1], None, cor, mat)
+    if alisa: suaviza(m, alisa)
+    e = passo * .5; q = m.p; gr = np.stack([f(q + np.eye(3)[k] * e) - f(q - np.eye(3)[k] * e) for k in range(3)], 1); m.n = un(gr); a = m.p[m.tri]; fc = np.cross(a[:, 1] - a[:, 0], a[:, 2] - a[:, 0])
+    if (fc * m.n[m.tri[:, 0]]).sum() < 0: m.tri = m.tri[:, ::-1].copy()
+    return m
+# distâncias com sinal
+def d_elip(p, c, r, R=None): q = p - np.asarray(c); q = q if R is None else q @ np.asarray(R); r = np.asarray(r, float); k0 = np.linalg.norm(q / r, axis=1); k1 = np.linalg.norm(q / (r * r), axis=1); return k0 * (k0 - 1) / np.maximum(k1, 1e-9)
+def d_caps(p, a, b, ra, rb=None):
+    a, b = np.asarray(a, float), np.asarray(b, float); rb = ra if rb is None else rb; ab = b - a; h = np.clip(((p - a) @ ab) / max(ab @ ab, 1e-12), 0, 1); return np.linalg.norm(p - a - h[:, None] * ab, axis=1) - (ra + (rb - ra) * h)
+def d_caixa(p, c, r, arred=.004, R=None): q = p - np.asarray(c); q = q if R is None else q @ np.asarray(R); d = np.abs(q) - (np.asarray(r) - arred); return np.linalg.norm(np.maximum(d, 0), axis=1) + np.minimum(d.max(1), 0) - arred
+def funde(a, b, k): h = np.clip(.5 + .5 * (b - a) / k, 0, 1); return b * (1 - h) + a * h - k * h * (1 - h)
+def tira(a, b, k): h = np.clip(.5 - .5 * (a + b) / k, 0, 1); return a * (1 - h) - b * h + k * h * (1 - h)
+
+def suaviza(m, vezes=6, lam=.55, mu=-.57, marca=None):
+    """tira amassado sem encolher (Taubin)"""
+    k = np.round(m.p * 2e5).astype(np.int64); _, ini, inv = np.unique(k, axis=0, return_index=True, return_inverse=True); inv = inv.ravel(); n = len(ini); Pp = m.p[ini]; t = inv[m.tri]; e = np.unique(np.sort(np.concatenate([t[:, [0, 1]], t[:, [1, 2]], t[:, [2, 0]]]), 1), axis=0); e = e[e[:, 0] != e[:, 1]]; g = np.maximum(np.bincount(e.ravel(), minlength=n), 1)[:, None]; w = 1. if marca is None else np.asarray(marca)[ini][:, None]
+    for i in range(vezes * 2):
+        s = np.stack([np.bincount(e[:, 0], Pp[e[:, 1], d], n) + np.bincount(e[:, 1], Pp[e[:, 0], d], n) for d in range(3)], 1); Pp = Pp + (s / g - Pp) * (lam if i % 2 == 0 else mu) * w
+    m.p = Pp[inv]; m.renormaliza(); return m
+
+def esfera(c, r, n=24, mat='pele', cor=None, R=None):
+    a = np.linspace(0, np.pi, n // 2 + 1); b = np.linspace(0, 2 * np.pi, n, endpoint=False); P_ = np.stack([np.sin(a)[:, None] * np.cos(b), np.cos(a)[:, None] * np.ones(n), np.sin(a)[:, None] * np.sin(b)], -1) * np.asarray(r, float); P_ = P_ if R is None else P_ @ np.asarray(R).T; return grade(P_ + np.asarray(c, float), True, mat=mat, cor=cor).fora()
+def toro(c, R1, r, eixo=(0, 0, 1), n=40, m=12, mat='metal', cor=None, achata=1.):
+    e = un(eixo); a = un(np.cross(e, [0, 1, 0]) if abs(e[1]) < .9 else np.cross(e, [1, 0, 0])); b = np.cross(e, a); t = np.linspace(0, 2 * np.pi, n, endpoint=False); cam = np.asarray(c, float) + R1 * (np.cos(t)[:, None] * a + np.sin(t)[:, None] * b); mm = varre(cam, elipse(m, 1, achata), np.broadcast_to(e, cam.shape), larg=r, alt=r, fechado=True, mat=mat, cor=cor); q = mm.p - np.asarray(c, float); return mm
+_CX = None
+def caixinhas(C_, X, Y, Z_, tam, mat='metal', cor=None, chanfro=.25):
+    """muitas caixinhas iguais (dente de zíper): centros e eixos por caixa, tam = meia medida"""
+    global _CX
+    if _CX is None:
+        f = [];
+        for ax in range(3):
+            for sg in (1, -1):
+                u, v = (ax + 1) % 3, (ax + 2) % 3; q = []
+                for a, b in ((-1, -1), (1, -1), (1, 1), (-1, 1)): w = np.zeros(3); w[ax] = sg; w[u] = a; w[v] = b; q.append(w)
+                f.append((np.array(q)[::sg], ax, sg))
+        V, T, N = [], [], []
+        for q, ax, sg in f: o = len(V) * 4; V.append(q); T += [[o, o + 1, o + 2], [o, o + 2, o + 3]]; nn = np.repeat([[0., 0, 0]], 4, 0); nn[:, ax] = sg; N.append(un(nn + q * .35))
+        _CX = np.concatenate(V), np.array(T), np.concatenate(N)
+    V, T, N = _CX; C_ = np.asarray(C_, float); k = len(C_); B = np.stack([np.broadcast_to(X, (k, 3)), np.broadcast_to(Y, (k, 3)), np.broadcast_to(Z_, (k, 3))], 1); p = C_[:, None] + np.einsum('vi,kij->kvj', V * np.asarray(tam), B); n = np.einsum('vi,kij->kvj', N, B); tri = (T[None] + np.arange(k)[:, None, None] * 24).reshape(-1, 3); m = Malha(p.reshape(-1, 3), tri, None, cor, mat, un(n.reshape(-1, 3))); a = m.p[tri]; f = np.cross(a[:, 1] - a[:, 0], a[:, 2] - a[:, 0]); r = (f * m.n[tri[:, 0]]).sum(1) < 0; m.tri[r] = m.tri[r][:, ::-1]; return m
+def pontos_costura(cam, normal, passo=.0065, comp=.0038, r=.00075, mat='linha', cor=None):
+    """linha de costura: tracinhos arredondados ao longo do caminho"""
+    s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(cam, axis=0), axis=1))]; k = np.arange(passo * .5, s[-1], passo); at = lambda x, a: np.stack([np.interp(x, s, a[:, i]) for i in range(3)], 1); nm = np.broadcast_to(normal, np.shape(cam)); c = at(k, np.asarray(cam)); t = un(at(k + 1e-3, np.asarray(cam)) - at(k - 1e-3, np.asarray(cam))); n = un(at(k, nm)); return caixinhas(c + n * r * .6, t, un(np.cross(n, t)), n, (comp / 2, r, r), mat, cor)
+
+def ruido3(p, f, semente=0):
+    """ruído macio 3D, -1..1"""
+    p = np.asarray(p, float) * f + semente * 17.31; i = np.floor(p).astype(np.int64); u = p - i; u = u * u * u * (u * (u * 6 - 15) + 10); r = 0
+    for dx in (0, 1):
+        for dy in (0, 1):
+            for dz in (0, 1):
+                h = (i[..., 0] + dx) * 374761393 + (i[..., 1] + dy) * 668265263 + (i[..., 2] + dz) * 1440662683; h = (h ^ (h >> 13)) * 1274126177; h = ((h ^ (h >> 16)) & 0xffffff) / 0xffffff
+                r = r + h * np.where(dx, u[..., 0], 1 - u[..., 0]) * np.where(dy, u[..., 1], 1 - u[..., 1]) * np.where(dz, u[..., 2], 1 - u[..., 2])
+    return r * 2 - 1
