@@ -1,6 +1,7 @@
 """Busca videos e fotos reais de uso livre (Wikimedia Commons e NASA) para um video do canal.
 
-Uso (dentro do GitHub Actions):  python scripts/midia_livre.py pedidos/midia/<video>.json saida/
+Uso (dentro do GitHub Actions):  python scripts/midia_livre.py pedidos/midia/<video>.json saida/ [parte/total]
+       python scripts/midia_livre.py juntar pasta_das_partes/ saida/
 
 Cada item do pedido tem "id" e:
   "commons": nome do arquivo no Wikimedia Commons (a licenca e lida e conferida na hora), ou
@@ -49,6 +50,20 @@ def baixar(url, destino):
                 break
             f.write(b)
     return os.path.getsize(destino)
+
+
+def versao_leve(titulo):
+    """endereco da copia em 1080p (ou menor) que o proprio Commons ja deixa pronta"""
+    q = urllib.parse.urlencode({"action": "query", "titles": titulo, "prop": "videoinfo", "viprop": "derivatives",
+                                "format": "json", "formatversion": 2})
+    with abrir(API + "?" + q) as r:
+        d = json.loads(r.read())["query"]["pages"][0].get("videoinfo", [{}])[0].get("derivatives", [])
+    d = [x for x in d if x.get("transcodekey") and x.get("height", 9999) <= 1080 and "vp9" in x["transcodekey"]]
+    if not d:
+        return None
+    m = max(d, key=lambda x: x["height"])
+    src = m["src"]
+    return ("https:" + src if src.startswith("//") else src), m["width"], m["height"]
 
 
 def dados_commons(nome):
@@ -113,9 +128,28 @@ def foto(bruto, base, item):
     return base + ".jpg"
 
 
+def juntar(partes, saida):
+    os.makedirs(saida, exist_ok=True)
+    tudo = {"creditos.json": [], "relatorio.json": []}
+    for raiz, _, arqs in os.walk(partes):
+        for a in arqs:
+            c = os.path.join(raiz, a)
+            if a in tudo:
+                tudo[a] += json.load(open(c, encoding="utf-8"))
+            else:
+                os.replace(c, os.path.join(saida, a))
+    for a, v in tudo.items():
+        json.dump(v, open(os.path.join(saida, a), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 def main():
+    if sys.argv[1] == "juntar":
+        return juntar(sys.argv[2], sys.argv[3])
     pedido, saida = json.load(open(sys.argv[1], encoding="utf-8")), sys.argv[2]
     os.makedirs(saida, exist_ok=True)
+    if len(sys.argv) > 3:
+        i, n = map(int, sys.argv[3].split("/"))
+        pedido["itens"] = pedido["itens"][i::n]
     creditos, relatorio = [], []
     for it in pedido["itens"]:
         r = {"id": it["id"]}
@@ -129,9 +163,16 @@ def main():
                 mime = "video/mp4" if url.lower().endswith((".mp4", ".mov", ".webm")) else "image/jpeg"
                 cred = {"titulo": it.get("titulo", os.path.basename(url)), "autor": it["autor"],
                         "licenca": "Dominio publico (governo dos EUA)", "pagina": it.get("pagina", url)}
+            if "commons" in it and mime.startswith("video"):
+                leve = versao_leve(cred["titulo"])
+                if leve:
+                    url = leve[0]
+                    r["versao"] = list(leve[1:])
             ext = os.path.splitext(urllib.parse.urlparse(url).path)[1] or ".bin"
             bruto = f"/tmp/bruto{ext}"
+            t0 = time.time()
             r["baixado"] = baixar(url, bruto)
+            r["segundos"] = round(time.time() - t0)
             base = os.path.join(saida, it["id"])
             f = (video if mime.startswith("video") else foto)(bruto, base, it)
             r["arquivo"], r["tamanho"] = os.path.basename(f), os.path.getsize(f)

@@ -16,7 +16,11 @@ permissions:
 jobs:
   buscar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,11 +33,30 @@ jobs:
       - name: Baixar e conferir as licencas
         env:
           PEDIDO: ${{ inputs.pedido }}
-        run: python scripts/midia_livre.py "$PEDIDO" /tmp/midia
+          PARTE: ${{ matrix.parte }}
+        run: python scripts/midia_livre.py "$PEDIDO" /tmp/midia "$PARTE/6"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: parte-${{ matrix.parte }}
+          path: /tmp/midia
+          retention-days: 1
+          compression-level: 0
+  guardar:
+    needs: buscar
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/partes
       - name: Guardar no ramo midia
         env:
           TOKEN: ${{ github.token }}
         run: |
+          python3 scripts/midia_livre.py juntar /tmp/partes /tmp/midia
           cd /tmp/midia
           ls -l
           git init -q
