@@ -1,109 +1,11 @@
 {
- "pedido": "teaser",
+ "pedido": "vozes",
  "teto_usd": 0.01,
+ "rodada": 1,
  "buscar": [
   {
-   "arquivo": "vibra-mesa-a.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ekQNZrSz7G5BlH-AOkLiOT4xC2dnr7XC2cv7tDUgIKw"
-  },
-  {
-   "arquivo": "vibra-mesa-b.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/nzDL6HO2h0Geb5KmF1BfnaJ-XpR1pBQLR82Pgf6k6HI"
-  },
-  {
-   "arquivo": "batida-oca.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Z7vYlbpXuQptjwdIVH_Lr6bNm4CH3absyEUIF-wMilY"
-  },
-  {
-   "arquivo": "interruptor.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/JuC2Q5n_EXqdVAafPjAmsxdrHKUfPvd1EXABg0su9Hc"
-  },
-  {
-   "arquivo": "chave-antiga.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/jsftCQOF1988vKXuAJkgNxObIxGYTk7ZK4dXz4f33po"
-  },
-  {
-   "arquivo": "whoosh-tick.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/4uSfdxr1ka2V8nQe-NVt5gUAiI4DgrQpjd__Vsm7PtY"
-  },
-  {
-   "arquivo": "whoosh-metal.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/dljnSSxc_7LtfeuVHXdtXrpik48zuq9K1NaCf7n_N9w"
-  },
-  {
-   "arquivo": "bateria-comedia.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VyPFwxfkb1WIcPOJvmwZwzuDYTr_7yyNOrjGF7_PRcQ"
-  },
-  {
-   "arquivo": "rimshot.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/oTMxipAT120O3mCRnxGDp7___LDL4ey08p42zCuw5hk"
-  },
-  {
-   "arquivo": "trombone.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/D1OJj8z94tkvkrnuYzTv4U47iQz3WhDWncJK1xviwK0"
-  },
-  {
-   "arquivo": "apito-desce.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VERafB1ZraQDxogw480p5kjgHzdFHBYvn93v9ALVryw"
-  },
-  {
-   "arquivo": "boing.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/LtHAvggXjnhhmlYbC7p29wXyx9gY9qnNWY3T6edu8vw"
-  },
-  {
-   "arquivo": "plateia.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ZTvf0AtFXmp5-0p3h4Esi9iUCg4co_TDbVam2lZEpCI"
-  },
-  {
-   "arquivo": "tada.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Q-0E6DYBa5uzb-HLxCISIDlHDmtUBLDwimLxZKk_4-Y"
-  },
-  {
-   "arquivo": "sala-vazia.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/5m9MUC0BkF7H_eiinL3fZpdqFujdY3-ymby4jsPZSys"
-  },
-  {
-   "arquivo": "telefone.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/BmBsGKLpZqHlq1AQDup020Zv4mAWHhdsbZdE7vsoFfQ"
-  },
-  {
-   "arquivo": "t1.mp4",
-   "transcrever": true,
-   "fala": "O senhor Muki Rana falou: Zé, te ligo em cinco minutinhos. Isso foi em janeiro.",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/0ee9dd61-3529-4162-a5a5-1b67e720906a_ai-proxy:minimax:MiniMax-H3-Lite:477254689407056_8acbfedf-ffd4-41d4-b904-6b4639ab9d76.mp4"
-  },
-  {
-   "arquivo": "t1v.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2c629-e16c-7fb1-8000-408fb8ecd48f/plnohyf4807q3qd78tzfugnk.mp4"
-  },
-  {
-   "arquivo": "t2v.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2c629-fd09-7b19-8000-eb6f387ff051/uwwx87lqptwr5q44i13psfda.mp4"
-  },
-  {
-   "arquivo": "t4b.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2c62a-1836-7ef6-8000-28137abf2c84/vvaqs1tb48kt55ca4j2n9n4a.mp4"
-  },
-  {
-   "arquivo": "t6v.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2c62a-3698-782e-8000-127fe9883bf2/qgzicqsqjmtluyuhvbjxzu0q.mp4"
-  },
-  {
-   "arquivo": "t5v.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2c62a-50a7-77a4-8000-70325b9534e7/hmapoqk6ki9u2uyesfw5b0f2.mp4"
-  },
-  {
-   "arquivo": "t4a.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/5deb1884-1055-46f6-9f27-c2de7ad497d4_ai-proxy:minimax:MiniMax-H3-Lite:477255810867442_7cbb9906-6ab4-4d21-b0f4-21b14053eba5.mp4"
-  },
-  {
-   "arquivo": "t7.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/291c729d-30f0-40b2-91c4-59017dc8a1d5_ai-proxy:minimax:MiniMax-H3-Lite:477256016052437_2db7a46b-812c-4b33-9a9a-9d57b5ee2a20.mp4"
-  },
-  {
-   "arquivo": "t6o.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/6ab45c8c-6a9b-4d2c-a70c-a06fd61044fe_ai-proxy:minimax:MiniMax-H3-Lite:477256763851035_ab0b875f-5816-468a-b8f4-eb1cba7c7961.mp4"
+   "arquivo": "falaaa.mp3",
+   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/ad3ae4cf-6a0a-4b7a-9f71-2e25d4270feb.mp3"
   }
- ],
- "rodada": 5
+ ]
 }
