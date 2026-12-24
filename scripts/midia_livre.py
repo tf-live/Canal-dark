@@ -5,6 +5,7 @@ Uso (dentro do GitHub Actions):  python scripts/midia_livre.py pedidos/midia/<vi
 
 Cada item do pedido tem "id" e:
   "commons": nome do arquivo no Wikimedia Commons (a licenca e lida e conferida na hora), ou
+  "busca": palavras para procurar no Commons ("quantos" = limite): devolve so uma folha de miniaturas numeradas, ou
   "url": endereco direto num site da NASA/NOAA (obra do governo dos EUA), com "autor" escrito no pedido.
 Opcoes: "de"/"ate" (segundos, corta o video), "lado" (maior lado da foto), "recorte" [x0, y0, x1, y1] em fracao.
 
@@ -87,6 +88,48 @@ def dados_commons(nome):
         "original": [ii.get("width"), ii.get("height"), ii.get("size")]}
 
 
+def procurar(item, saida):
+    """procura no Commons e monta uma folha de miniaturas numeradas, para escolher com os olhos antes de usar"""
+    from io import BytesIO
+    from PIL import Image, ImageDraw
+    q = urllib.parse.urlencode({"action": "query", "generator": "search", "gsrsearch": item["busca"], "gsrnamespace": 6,
+                                "gsrlimit": item.get("quantos", 24), "prop": "imageinfo", "iiurlwidth": 640,
+                                "iiprop": "url|size|mime|extmetadata", "iiextmetadatalanguage": "en",
+                                "format": "json", "formatversion": 2})
+    with abrir(API + "?" + q) as r:
+        pgs = sorted(json.loads(r.read()).get("query", {}).get("pages", []), key=lambda p: p.get("index", 0))
+    lista, tela = [], []
+    for p in pgs:
+        ii = (p.get("imageinfo") or [{}])[0]
+        m = ii.get("extmetadata", {})
+        lic = limpar(m.get("LicenseShortName", {}).get("value"))
+        if not LICENCAS_OK.match(lic) or not ii.get("thumburl"):
+            continue
+        try:
+            with abrir(ii["thumburl"], 2) as r:
+                im = Image.open(BytesIO(r.read())).convert("RGB")
+        except Exception:
+            continue
+        im.thumbnail((460, 340))
+        c = Image.new("RGB", (470, 370), (18, 18, 18))
+        c.paste(im, (5, 24))
+        ImageDraw.Draw(c).text((6, 5), f"{len(lista)}: {p['title'][5:72]}", fill=(255, 235, 60))
+        tela.append(c)
+        lista.append({"n": len(lista), "commons": p["title"][5:], "licenca": lic, "tipo": ii.get("mime"),
+                      "tamanho": [ii.get("width"), ii.get("height")], "autor": limpar(m.get("Artist", {}).get("value"))[:120],
+                      "data": limpar(m.get("DateTimeOriginal", {}).get("value"))[:40],
+                      "descricao": limpar(m.get("ImageDescription", {}).get("value"))[:240]})
+        time.sleep(.2)
+    base = os.path.join(saida, "busca_" + item["id"])
+    json.dump(lista, open(base + ".json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if tela:
+        f = Image.new("RGB", (470 * 4, 370 * -(-len(tela) // 4)), (18, 18, 18))
+        for i, c in enumerate(tela):
+            f.paste(c, (470 * (i % 4), 370 * (i // 4)))
+        f.save(base + ".jpg", quality=86)
+    return len(lista)
+
+
 def video(bruto, base, item):
     corta = "de" in item or "ate" in item
     if os.path.getsize(bruto) < 60 * 1024 * 1024 and not corta:
@@ -154,6 +197,11 @@ def main():
     for it in pedido["itens"]:
         r = {"id": it["id"]}
         try:
+            if "busca" in it:
+                r["achados"] = procurar(it, saida)
+                relatorio.append(r)
+                print(json.dumps(r, ensure_ascii=False), flush=True)
+                continue
             if "commons" in it:
                 url, mime, cred = dados_commons(it["commons"])
             else:
