@@ -1,0 +1,364 @@
+{
+ "titulo": "A luz no céu do Nordeste era ISSO (e voltou 22 horas depois)",
+ "vozes_por_bloco": true,
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Segunda-feira, 21 de dezembro, seis e quarenta da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+   "fala_voz": "Segunda-feira, vinte e um de dezembro, seis e quarenta da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+   "secao": "abertura"
+  },
+  {
+   "voz": "moca",
+   "fala": "Gente... o que é aquilo?!",
+   "fala_voz": "[shocked] Gente... o que é aquilo?!"
+  },
+  {
+   "voz": "vizinho",
+   "fala": "É óvni! Eu falei que eles vinham!",
+   "fala_voz": "[excited] É óvni! Eu falei que eles vinham!"
+  },
+  {
+   "voz": "tia",
+   "fala": "Será que é o Papai Noel?",
+   "fala_voz": "[curious] Será que é o Papai Noel?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na internet, deu de tudo: cometa Halley, óvni e, sim, Papai Noel. Só que aquela luz era um foguete. E ele estava no meio de uma missão que ninguém, em toda a história, tinha conseguido completar.",
+   "fala_voz": "Na internet, deu de tudo: cometa Halley, óvni e, sim, Papai Noel. Só que aquela luz era um foguete. E ele estava no meio de uma missão que ninguém, em toda a história, tinha conseguido completar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Vinte e duas horas depois, aquela mesma luz ia voltar do espaço, despencar de barriga em cima do Texas e ser agarrada no ar por dois braços de aço. Um prédio de dezessete andares. Pego no ar.",
+   "fala_voz": "Vinte e duas horas depois, aquela mesma luz ia voltar do espaço, despencar de barriga em cima do Texas e ser agarrada no ar por dois braços de aço. Um prédio de dezessete andares. Pego no ar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tudo isso quase não aconteceu por causa de um segundo. Um. Fica aí que eu te conto.",
+   "fala_voz": "E tudo isso quase não aconteceu por causa de um segundo. Um. Fica aí que eu te conto."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra quem caiu de paraquedas: essa é a Starship, da SpaceX. O maior e mais forte foguete que já voou. 124 metros. Pega o gramado do Maracanã, coloca em pé... e ainda sobra foguete.",
+   "fala_voz": "Pra quem caiu de paraquedas: essa é a Starship, da SpaceX. O maior e mais forte foguete que já voou. Cento e vinte e quatro metros. Pega o gramado do Maracanã, coloca em pé... e ainda sobra foguete.",
+   "secao": "gigante"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela vem em duas partes. Embaixo, o Super Heavy: 72 metros, 33 motores e um emprego só: empurrar. Em cima vai a nave, que também se chama Starship. Criatividade pra nome não era a prioridade.",
+   "fala_voz": "Ela vem em duas partes. Embaixo, o Super Heavy: setenta e dois metros, trinta e três motores e um emprego só: empurrar. Em cima vai a nave, que também se chama Starship. Criatividade pra nome não era a prioridade."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E sabe de que é feita a parede desse monstro? Aço inox, com quatro milímetros. Proporcionalmente, é mais fina que a parede de uma latinha de refrigerante. Uma latinha de cinco mil toneladas.",
+   "fala_voz": "E sabe de que é feita a parede desse monstro? Aço inox, com quatro milímetros. Proporcionalmente, é mais fina que a parede de uma latinha de refrigerante. Uma latinha de cinco mil toneladas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, o problema que ela veio resolver. Desde 1957, quando subiu o primeiro satélite, todo foguete que chegou à órbita jogou pedaço fora no caminho. Todos. Até o ônibus espacial: a cada voo, aquele tanque laranja gigante ia pro lixo.",
+   "fala_voz": "Agora, o problema que ela veio resolver. Desde mil novecentos e cinquenta e sete, quando subiu o primeiro satélite, todo foguete que chegou à órbita jogou pedaço fora no caminho. Todos. Até o ônibus espacial: a cada voo, aquele tanque laranja gigante ia pro lixo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Imagina se avião fosse assim. Chegou em Lisboa? Obrigado por voar com a gente, agora ajuda a empurrar o avião no mar. Quanto ia custar a passagem?",
+   "fala_voz": "Imagina se avião fosse assim. Chegou em Lisboa? Obrigado por voar com a gente, agora ajuda a empurrar o avião no mar. Quanto ia custar a passagem?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Falcon 9, da própria SpaceX, já devolve a parte de baixo faz tempo. Mas a de cima se perde em todo voo. Faltava alguém trazer tudo de volta. Tudo.",
+   "fala_voz": "O Falcon nove, da própria SpaceX, já devolve a parte de baixo faz tempo. Mas a de cima se perde em todo voo. Faltava alguém trazer tudo de volta. Tudo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que tem um detalhe: esse foguete não tem perna. Nenhuma das duas partes. Perna pesa, e quanto mais peso, menos carga. Então como é que ele pousa? Não pousa. A torre pega.",
+   "fala_voz": "Só que tem um detalhe: esse foguete não tem perna. Nenhuma das duas partes. Perna pesa, e quanto mais peso, menos carga. Então como é que ele pousa? Não pousa. A torre pega.",
+   "secao": "torre"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 30 de dezembro de 2020, respondendo a um fã na internet, o Elon Musk contou o plano: pegar o foguete no ar, com o braço da torre. Depois, ele mesmo comparou com aquela cena do Karatê Kid pegando mosca com pauzinho.",
+   "fala_voz": "Em trinta de dezembro de dois mil e vinte, respondendo a um fã na internet, o Elon Musk contou o plano: pegar o foguete no ar, com o braço da torre. Depois, ele mesmo comparou com aquela cena do Karatê Kid pegando mosca com pauzinho."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A torre até ganhou apelido: Mechazilla, o Godzilla mecânico. E os braços que pegam o foguete são os mesmos que fazem a montagem, antes de ele subir. É guindaste e goleiro ao mesmo tempo.",
+   "fala_voz": "A torre até ganhou apelido: Mecazila, o Godzilla mecânico. E os braços que pegam o foguete são os mesmos que fazem a montagem, antes de ele subir. É guindaste e goleiro ao mesmo tempo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aliás, aquele lugar virou cidade de verdade, com eleição e tudo. O nome? Starbase, Texas.",
+   "fala_voz": "Aliás, aquele lugar virou cidade de verdade, com eleição e tudo. O nome? Starbase, Texas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Parecia loucura. E, no começo, deu tudo errado... com muito estilo.",
+   "fala_voz": "Parecia loucura. E, no começo, deu tudo errado... com muito estilo.",
+   "secao": "estilo"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Voo 1, abril de 2023. O foguete abriu uma cratera embaixo da própria plataforma, subiu, rodopiou e explodiu.",
+   "fala_voz": "Voo um, abril de dois mil e vinte e três. O foguete abriu uma cratera embaixo da própria plataforma, subiu, rodopiou e explodiu."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Voo 2: explodiram as duas partes, uma de cada vez. Voo 3: a nave chegou ao espaço, mas se desmanchou na volta. Voo 4: as duas desceram inteiras... no mar. Treino.",
+   "fala_voz": "Voo dois: explodiram as duas partes, uma de cada vez. Voo três: a nave chegou ao espaço, mas se desmanchou na volta. Voo quatro: as duas desceram inteiras... no mar. Treino."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aí, 13 de outubro de 2024. Voo 5. A primeira tentativa de pegar o Super Heavy no ar.",
+   "fala_voz": "E aí, treze de outubro de dois mil e vinte e quatro. Voo cinco. A primeira tentativa de pegar o Super Heavy no ar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "De primeira! Só que, dias depois, vazou um segredo. E vazou do jeito mais besta do mundo: o Elon Musk postou um vídeo dele jogando Diablo e, pelo jeito, esqueceu o áudio da reunião no fundo. Um dos engenheiros dizia:",
+   "fala_voz": "De primeira! Só que, dias depois, vazou um segredo. E vazou do jeito mais besta do mundo: o Elon Musk postou um vídeo dele jogando Diablo e, pelo jeito, esqueceu o áudio da reunião no fundo. Um dos engenheiros dizia:"
+  },
+  {
+   "voz": "engenheiro",
+   "fala": "Nós estávamos a um segundo de o sistema mandar o foguete abortar... e tentar se jogar no chão, do lado da torre.",
+   "fala_voz": "[serious] Nós estávamos a um segundo de o sistema mandar o foguete abortar... e tentar se jogar no chão, do lado da torre."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um segundo. Guarda esse número, porque ele volta.",
+   "fala_voz": "Um segundo. Guarda esse número, porque ele volta."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois disso teve de tudo. O voo 6 levou a primeira carga da história da Starship: uma banana. De pelúcia.",
+   "fala_voz": "Depois disso teve de tudo. O voo seis levou a primeira carga da história da Starship: uma banana. De pelúcia."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2025, três naves seguidas se perderam no voo, e a quarta explodiu ainda no chão.",
+   "fala_voz": "Em dois mil e vinte e cinco, três naves seguidas se perderam no voo, e a quarta explodiu ainda no chão."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no voo 10 eles fizeram uma coisa esquisita: na hora de frear, desligaram um motor do Super Heavy de propósito. Só pra ver se outro dava conta do recado. Guarda essa também.",
+   "fala_voz": "E no voo dez eles fizeram uma coisa esquisita: na hora de frear, desligaram um motor do Super Heavy de propósito. Só pra ver se outro dava conta do recado. Guarda essa também."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Novembro de 2026, voo 15. O plano era pegar as duas partes na mesma missão. A nave passou quase um dia em órbita, voltou, e a torre pegou. Ninguém nunca tinha feito isso.",
+   "fala_voz": "Novembro de dois mil e vinte e seis, voo quinze. O plano era pegar as duas partes na mesma missão. A nave passou quase um dia em órbita, voltou, e a torre pegou. Ninguém nunca tinha feito isso.",
+   "secao": "milagre"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Detalhe pra quem é nerd: era a nave número 42, e estava escrito nela: não entre em pânico. Quem leu O Guia do Mochileiro das Galáxias entendeu.",
+   "fala_voz": "Detalhe pra quem é nerd: era a nave número quarenta e dois, e estava escrito nela: não entre em pânico. Quem leu O Guia do Mochileiro das Galáxias entendeu."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que o Super Heavy não chegou à torre. No meio da volta, o combustível ficou curto. O computador percebeu, desviou sozinho pro mar, e ele foi destruído em cima da água.",
+   "fala_voz": "Só que o Super Heavy não chegou à torre. No meio da volta, o combustível ficou curto. O computador percebeu, desviou sozinho pro mar, e ele foi destruído em cima da água."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Meio milagre. E qual foi o conserto pro voo seguinte? Levar dois satélites a menos. E desligar os motores da subida um pouco mais cedo, pra sobrar combustível pra volta. Quanto mais cedo?",
+   "fala_voz": "Meio milagre. E qual foi o conserto pro voo seguinte? Levar dois satélites a menos. E desligar os motores da subida um pouco mais cedo, pra sobrar combustível pra volta. Quanto mais cedo?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No plano do voo 15, o corte era aos dois minutos e dezenove. No do voo 16, dois minutos e dezoito. Um segundo.",
+   "fala_voz": "No plano do voo quinze, o corte era aos dois minutos e dezenove. No do voo dezesseis, dois minutos e dezoito. Um segundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "20 de dezembro. Tanques enchendo, contagem correndo... e um vazamento no equipamento do chão para tudo, faltando uns vinte minutos. Fica pra amanhã.",
+   "fala_voz": "Vinte de dezembro. Tanques enchendo, contagem correndo... e um vazamento no equipamento do chão para tudo, faltando uns vinte minutos. Fica pra amanhã.",
+   "secao": "emocao"
+  },
+  {
+   "voz": "narrador",
+   "fala": "21 de dezembro. A mesma data em que, onze anos antes, a SpaceX pousou pela primeira vez um foguete que voltava do espaço.",
+   "fala_voz": "Vinte e um de dezembro. A mesma data em que, onze anos antes, a SpaceX pousou pela primeira vez um foguete que voltava do espaço."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E olha a contagem oficial deles. Na linha do zero, onde devia estar escrito decolagem, está escrito: emoção garantida.",
+   "fala_voz": "E olha a contagem oficial deles. Na linha do zero, onde devia estar escrito decolagem, está escrito: emoção garantida."
+  },
+  {
+   "voz": "narrador",
+   "fala": "33 motores. Mais que o dobro da força do Saturno 5, o foguete que levou o homem à Lua. E dentro de cada motor, a pressão é igual à do fundo do mar a três quilômetros e meio, quase a profundidade do Titanic.",
+   "fala_voz": "Trinta e três motores. Mais que o dobro da força do Saturno cinco, o foguete que levou o homem à Lua. E dentro de cada motor, a pressão é igual à do fundo do mar a três quilômetros e meio, quase a profundidade do Titanic."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dois minutos e vinte de voo. E vem a parte que parece erro: a nave liga os motores com o Super Heavy ainda grudado embaixo. Chama separação a quente. Ela sopra fogo na cara do colega e vai embora. Amizade é isso.",
+   "fala_voz": "Dois minutos e vinte de voo. E vem a parte que parece erro: a nave liga os motores com o Super Heavy ainda grudado embaixo. Chama separação a quente. Ela sopra fogo na cara do colega e vai embora. Amizade é isso."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A nave segue pro espaço. O Super Heavy dá uma cambalhota, religa os motores e volta de ré pra casa.",
+   "fala_voz": "A nave segue pro espaço. O Super Heavy dá uma cambalhota, religa os motores e volta de ré pra casa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E lá vem ele. Um prédio de vinte e quatro andares, caindo em cima da torre de onde acabou de sair.",
+   "fala_voz": "E lá vem ele. Um prédio de vinte e quatro andares, caindo em cima da torre de onde acabou de sair."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Treze motores ligam pra frear. Quer dizer... doze. Um não pegou. E não era qualquer um: era um dos três do meio, justo os que seguram o foguete no final.",
+   "fala_voz": "Treze motores ligam pra frear. Quer dizer... doze. Um não pegou. E não era qualquer um: era um dos três do meio, justo os que seguram o foguete no final."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra do voo 10? Do motor desligado de propósito? Era pra isso. Ele já tinha ensaiado essa pane. Outro motor assumiu o lugar, e...",
+   "fala_voz": "Lembra do voo dez? Do motor desligado de propósito? Era pra isso. Ele já tinha ensaiado essa pane. Outro motor assumiu o lugar, e..."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pegaram! Seis minutos e meio depois de sair, o Super Heavy estava de volta no mesmo lugar. É o tempo de fazer dois miojos.",
+   "fala_voz": "Pegaram! Seis minutos e meio depois de sair, o Super Heavy estava de volta no mesmo lugar. É o tempo de fazer dois miojos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que essa era a metade fácil.",
+   "fala_voz": "Só que essa era a metade fácil."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá em cima, a nave ainda precisava de um empurrãozinho pra entrar em órbita: um motor só, por vinte segundos. Isso foi às seis e quarenta da noite, no horário de Brasília. Adivinha por onde ela estava passando.",
+   "fala_voz": "Lá em cima, a nave ainda precisava de um empurrãozinho pra entrar em órbita: um motor só, por vinte segundos. Isso foi às seis e quarenta da noite, no horário de Brasília. Adivinha por onde ela estava passando.",
+   "secao": "nordeste"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Era isso que o Nordeste estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e a fumaça do motor acendeu no escuro feito um leque de luz.",
+   "fala_voz": "Era isso que o Nordeste estava filmando. No chão, já era noite. Mas lá no alto, a mais de duzentos quilômetros, ainda batia sol. A nave brilhou, e a fumaça do motor acendeu no escuro feito um leque de luz."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois, ela abriu uma portinha e foi soltando 24 satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando.",
+   "fala_voz": "Depois, ela abriu uma portinha e foi soltando vinte e quatro satélites, um por um, igual balinha de dispenser. E três deles tinham câmera, pra virar pra trás e fotografar a própria nave, procurando peça faltando."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aí começa a espera. Quase vinte e duas horas girando em volta da Terra, a 26 mil quilômetros por hora. Nessa velocidade, dá pra ir de São Paulo ao Rio em cinquenta segundos.",
+   "fala_voz": "E aí começa a espera. Quase vinte e duas horas girando em volta da Terra, a vinte e seis mil quilômetros por hora. Nessa velocidade, dá pra ir de São Paulo ao Rio em cinquenta segundos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "No chão, outro problema: só tem uma torre que consegue pegar a nave, e ela estava ocupada. Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres. Igual restaurante pequeno no domingo: libera a mesa, que tem gente esperando.",
+   "fala_voz": "No chão, outro problema: só tem uma torre que consegue pegar a nave, e ela estava ocupada. Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres. Igual restaurante pequeno no domingo: libera a mesa, que tem gente esperando."
+  },
+  {
+   "voz": "narrador",
+   "fala": "22 de dezembro, dez pras quatro da tarde em Brasília. Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga um motor. Dez segundos. É só isso que separa estar em órbita de estar caindo.",
+   "fala_voz": "Vinte e dois de dezembro, dez pras quatro da tarde em Brasília. Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga um motor. Dez segundos. É só isso que separa estar em órbita de estar caindo.",
+   "secao": "dezoito"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora não tem mais volta. Ou melhor: só tem volta.",
+   "fala_voz": "Agora não tem mais volta. Ou melhor: só tem volta."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Meia hora depois, ela bate na atmosfera. É tão rápido que o ar da frente não tem tempo de sair do caminho. Ele é esmagado, e vira fogo.",
+   "fala_voz": "Meia hora depois, ela bate na atmosfera. É tão rápido que o ar da frente não tem tempo de sair do caminho. Ele é esmagado, e vira fogo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na barriga da nave, mais de mil e quatrocentos graus. Nessa temperatura, aço inox começa a derreter. Entre o fogo e o aço, só umas 19 mil plaquinhas pretas, encaixadas uma do lado da outra.",
+   "fala_voz": "Na barriga da nave, mais de mil e quatrocentos graus. Nessa temperatura, aço inox começa a derreter. Entre o fogo e o aço, só umas dezenove mil plaquinhas pretas, encaixadas uma do lado da outra."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na primeira vez que uma Starship aguentou isso, em 2024, ela chegou com uma das abas quase toda derretida. Dessa vez, de 19 mil plaquinhas, faltavam duas.",
+   "fala_voz": "Na primeira vez que uma Starship aguentou isso, em dois mil e vinte e quatro, ela chegou com uma das abas quase toda derretida. Dessa vez, de dezenove mil plaquinhas, faltavam duas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E olha a malandragem: a nave passa reto pela praia, vai pra cima do mar, e só então faz a curva de volta pra torre. Se alguma coisa falhar, cai na água, e não em cima de alguém.",
+   "fala_voz": "E olha a malandragem: a nave passa reto pela praia, vai pra cima do mar, e só então faz a curva de volta pra torre. Se alguma coisa falhar, cai na água, e não em cima de alguém."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que não falhou. E agora ela está caindo. De barriga, sem motor, feito paraquedista. Dezessete andares de aço, deitados no ar.",
+   "fala_voz": "Só que não falhou. E agora ela está caindo. De barriga, sem motor, feito paraquedista. Dezessete andares de aço, deitados no ar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Faltam dezoito segundos.",
+   "fala_voz": "Faltam dezoito segundos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Três motores acendem. Ela levanta o corpo. Os braços estão abertos.",
+   "fala_voz": "Três motores acendem. Ela levanta o corpo. Os braços estão abertos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "As duas. Na mesma missão. Pela primeira vez na história.",
+   "fala_voz": "As duas. Na mesma missão. Pela primeira vez na história."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quatro e quarenta e seis da tarde. Aquela luz que o Nordeste filmou, achando que era óvni, estava pendurada numa torre no Texas. Inteirinha.",
+   "fala_voz": "Quatro e quarenta e seis da tarde. Aquela luz que o Nordeste filmou, achando que era óvni, estava pendurada numa torre no Texas. Inteirinha."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tá, inteirinha não. Perdeu duas plaquinhas. A gente releva.",
+   "fala_voz": "Tá, inteirinha não. Perdeu duas plaquinhas. A gente releva."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E por que isso importa? Porque foguete é caro pelo mesmo motivo que um avião de uma viagem só seria caro. Se volta tudo, a próxima viagem vira combustível e revisão.",
+   "fala_voz": "E por que isso importa? Porque foguete é caro pelo mesmo motivo que um avião de uma viagem só seria caro. Se volta tudo, a próxima viagem vira combustível e revisão.",
+   "secao": "agora"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas calma: pegar não é reusar. O Super Heavy já voou mais de uma vez. A nave, ainda não. Esse é o próximo teste.",
+   "fala_voz": "Mas calma: pegar não é reusar. O Super Heavy já voou mais de uma vez. A nave, ainda não. Esse é o próximo teste."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E vem mais coisa inédita por aí: abastecer uma nave na outra, no espaço. Sem isso, a Starship não chega à Lua, e a NASA quer gente pisando lá de novo em 2028.",
+   "fala_voz": "E vem mais coisa inédita por aí: abastecer uma nave na outra, no espaço. Sem isso, a Starship não chega à Lua, e a Nasa quer gente pisando lá de novo em dois mil e vinte e oito."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foram 16 voos. Cratera, explosão, banana de pelúcia, reunião vazada em videogame. E, no fim, a diferença entre o fundo do mar e a história foi um segundo.",
+   "fala_voz": "Foram dezesseis voos. Cratera, explosão, banana de pelúcia, reunião vazada em videogame. E, no fim, a diferença entre o fundo do mar e a história foi um segundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, da próxima vez que aparecer uma luz estranha no céu, filma. Vai que ela está indo fazer história.",
+   "fala_voz": "Então, da próxima vez que aparecer uma luz estranha no céu, filma. Vai que ela está indo fazer história."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora me conta nos comentários: você viu a luz? De qual cidade? E quem, na sua família, jurou que era óvni?",
+   "fala_voz": "E agora me conta nos comentários: você viu a luz? De qual cidade? E quem, na sua família, jurou que era óvni?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se inscreve no Infinito_X, e até o próximo vídeo!",
+   "fala_voz": "Se inscreve no Infinito Xis, e até o próximo vídeo!"
+  }
+ ],
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "moca": "33B4UnXyTNbgLmdEDh5P",
+  "vizinho": "tS45q0QcrDHqHoaWdCDR",
+  "tia": "tafm7ExcoJRarAhYvRDv",
+  "engenheiro": "hwnuNyWkl9DjdTFykrN6"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "moca": "Keren",
+  "vizinho": "Lax",
+  "tia": "Ester",
+  "engenheiro": "Adriano"
+ }
+}
