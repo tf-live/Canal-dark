@@ -1,7 +1,7 @@
 """Movimento: leva captura de movimento (BVH da CMU, livre) e poses para o esqueleto do bonequinho."""
 import numpy as np, os, hashlib
 import bvh
-AQUI = os.path.dirname(os.path.abspath(__file__)); CMU = '/home/claude/base3d/cmu-mocap/data'; CACHE = os.path.join(AQUI, 'base', 'movimentos'); os.makedirs(CACHE, exist_ok=True)  # clipes ja convertidos; os outros saem do repositorio una-dinosauria/cmu-mocap
+CMU = '/home/claude/base3d/cmu-mocap/data'; CACHE = '/home/claude/base3d/cache'; os.makedirs(CACHE, exist_ok=True)
 
 HUM = ['hips', 'spine', 'chest', 'upperChest', 'neck', 'head', 'leftShoulder', 'leftUpperArm', 'leftLowerArm', 'leftHand', 'rightShoulder', 'rightUpperArm', 'rightLowerArm', 'rightHand', 'leftUpperLeg', 'leftLowerLeg', 'leftFoot', 'leftToes', 'rightUpperLeg', 'rightLowerLeg', 'rightFoot', 'rightToes']
 PAIH = [-1, 0, 1, 2, 3, 4, 3, 6, 7, 8, 3, 10, 11, 12, 0, 14, 15, 16, 0, 18, 19, 20]

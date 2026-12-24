@@ -4,7 +4,7 @@ import numpy as np, os, functools
 import anim as A
 from anim import I, HUM, qmul, qinv, qrot, qn, matq, qmat, eixo, entre, slerp, continuo, Clip
 from scipy.ndimage import gaussian_filter1d as gf
-AQ = os.path.dirname(os.path.abspath(__file__)); FONTE = os.environ.get('ATORES_FONTE', '/home/claude/base3d/fontes/'); CACHE = os.path.join(AQ, 'base', 'atores'); os.makedirs(CACHE, exist_ok=True)
+AQ = os.path.dirname(os.path.abspath(__file__)); FONTE = '/home/claude/base3d/fontes/'; CACHE = os.path.join(AQ, 'base', 'atores'); os.makedirs(CACHE, exist_ok=True)
 RB = FONTE + 'rocketbox/Assets/Animations/all_animations_max_motextr_'; OV = FONTE + 'overte/interface/resources/avatar/animations/'
 FPS = 60
 # colunas = para onde vao os eixos locais X, Y, Z do osso na pose de T

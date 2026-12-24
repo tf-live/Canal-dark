@@ -4,9 +4,9 @@ import numpy as np, cv2
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import palco as P, motor as m, direcao as D, camadas as Cm, graficos as G, captura as Cp, cenas_ano3d as S, elenco_ano as EA, costura as K, pintura as Pt, filme_teste as F1
 from palco import Fala, ator, cam, lugar, gente, Plano, caminho, suav, FPS, NOITE, INTERNO, FESTA, NEVE, VELA, na_mao, no_peito
-REPO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); TRAB = os.environ.get('M3D_TRABALHO', '/home/claude/work'); AUD = TRAB + '/ano/audio'; F = Fala(f'{AUD}/voz.wav', f'{AUD}/tempos.json', REPO + '/narracoes/ano-445-dias', REPO + '/roteiros/ano-445-dias.json')   # voz.wav e tempos.json saem do motor/montar_audio_ano.py
-SD = TRAB + '/ano3d'; PL = []  # (nome, T0, T1, funcao)
-p = F.p; ROT = REPO + '/roteiros/ano-445-dias.json'; ABRE = (37.72, 42.22); TOTAL = 558.834
+AUD = '/home/claude/work/ano/audio'; F = Fala(f'{AUD}/voz.wav', f'{AUD}/tempos.json', '/home/claude/canal-dark/narracoes/ano-445-dias', '/home/claude/canal-dark/roteiros/ano-445-dias.json')
+SD = '/home/claude/work/ano3d'; PL = []  # (nome, T0, T1, funcao)
+p = F.p; ROT = '/home/claude/canal-dark/roteiros/ano-445-dias.json'; ABRE = (37.72, 42.22); TOTAL = 558.834
 qd = lambda t: int(round(t * FPS))
 def plano(T0, T1):
     def d(f): PL.append((f.__name__, qd(T0) / FPS, qd(T1) / FPS, f)); return f

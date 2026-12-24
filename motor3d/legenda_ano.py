@@ -1,7 +1,7 @@
 """Legenda palavra por palavra (tempo medido no som), nome de quem fala e cartao de capitulo, no mesmo desenho dos videos do canal."""
 import sys, os, re, json, math, difflib, functools
 import numpy as np, cv2
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'motor'))
+sys.path.insert(0, '/home/claude/factory')
 import render_ano as RA, cenas_ano as CA, anime as AN, abertura_infinito as AB
 from palco import _norm
 NOMES = dict(povo=('CIDADÃO ROMANO', '#d9702f'), pontifice=('PONTÍFICE', '#7b4fc0'), sosigenes=('SOSÍGENES', '#1f8f8a'), cesar=('JÚLIO CÉSAR', '#b3192f'), cicero=('CÍCERO', '#7a6a55'), papa=('PAPA GREGÓRIO XIII', '#b8322f'), dorminhoca=('MORADORA DE 1582', '#8a5fc0'), ingles=('INGLÊS DE 1752', '#a8343c'), sueca=('SUECA DE 1712', '#2f5aa8'))

@@ -470,7 +470,7 @@ def placas(lista, hz=2.1):
         for i, (a, b, p, g) in enumerate(L_): R_ = giro_z(-g + .06 * math.sin(2 * math.pi * hz * .5 * t + i)); q = p + [0, 1.62 + .07 * math.sin(2 * math.pi * hz * t + i * 1.3), 0]; o += [move_lote(b, R_, q), move_lote(a, R_, q)]
         return o
     return f
-def pintura_no_cavalete(pos, graus=-14, arq=os.environ.get('M3D_TRABALHO', '/home/claude/work') + '/ano3d/quadro.png', larg=1.12):
+def pintura_no_cavalete(pos, graus=-14, arq='/home/claude/work/ano3d/quadro.png', larg=1.12):
     """o quadro satirico (a cena do protesto pintada) num cavalete com moldura dourada"""
     from cenario import Cenario, tx_madeira
     im = cv2.imread(arq)[..., ::-1]; h, w = im.shape[:2]; alt = larg * h / w; mt = m.material(m.textura(im), (1, 1, 1, 1), sombra=(.80, .76, .80), rim=.1, cont=0, dupla=1); g = K.grade(np.array([[[-larg / 2, alt / 2, 0], [larg / 2, alt / 2, 0]], [[-larg / 2, -alt / 2, 0], [larg / 2, -alt / 2, 0]]], float), uv=np.array([[[0, 0], [1, 0]], [[0, 1], [1, 1]]], float)); s = Cenario(); ou = s.cor('#e2b04a', sombra=(.55, .38, .28), spec=1.0, specpow=30); md = s.mat(tx_madeira('#8a5b36', 256, 3, 2)); b = .075

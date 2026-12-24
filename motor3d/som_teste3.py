@@ -1,6 +1,6 @@
 """Som do teste em 3D: vozes do video do Carnaval (blocos inteiros, sem corte no meio), musica e efeitos nossos."""
 import sys, json, os, subprocess, numpy as np, soundfile as sf
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'motor')); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, '/home/claude/factory'); sys.path.insert(0, '/home/claude/factory/m3d')
 import trilha_jan as J, mixar_ano as MX
 from trilha_ano import valsa, _bp
 from scipy.signal import resample_poly

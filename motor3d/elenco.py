@@ -10,7 +10,7 @@ MAO = lambda c: (c[:, 1] > .735) & (np.abs(c[:, 0]) < .2) & ~((c[:, 1] < .79) & 
 
 def _logo(n=1024):
     """so o simbolo (infinito + X) do logo do canal, com alfa tirado do brilho"""
-    im = cv2.imread(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', 'marca', 'logo.png'))[295:655, 165:1105]; im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB); im = cv2.resize(im, (n, int(n * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); v = im.max(2).astype(np.float32); a = np.clip((v - 60) / 60, 0, 1); k = cv2.morphologyEx((a > .5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5))); q, l, st, _ = cv2.connectedComponentsWithStats(k); 
+    im = cv2.imread('/home/claude/canal-dark/marca/logo.png')[295:655, 165:1105]; im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB); im = cv2.resize(im, (n, int(n * im.shape[0] / im.shape[1])), interpolation=cv2.INTER_AREA); v = im.max(2).astype(np.float32); a = np.clip((v - 60) / 60, 0, 1); k = cv2.morphologyEx((a > .5).astype(np.uint8), cv2.MORPH_OPEN, np.ones((5, 5))); q, l, st, _ = cv2.connectedComponentsWithStats(k); 
     fica = np.zeros_like(k); [fica.__setitem__(l == i, 1) for i in range(1, q) if st[i, 4] > 2500]; fica = cv2.dilate(fica, np.ones((5, 5))); h, w = k.shape; yy, xx = np.mgrid[0:h, 0:w]; fica[(yy < h * .06)] = 0; a = a * cv2.GaussianBlur(fica.astype(np.float32), (0, 0), 1.5); return np.dstack([im, (a * 255).astype(np.uint8)])
 def cola(img, adesivo, cx, cy, larg):
     """cola uma imagem RGBA na textura (coordenadas 0..1)"""

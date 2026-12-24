@@ -2,7 +2,7 @@
 import numpy as np, cv2, math
 import vrm, chibi, motor as m, boneco, costura as K, pintura as Pt, rosto as Rt
 from vrm import Malha
-import os; VR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'base', 'vroid', '')
+VR = '/home/claude/base3d/vrm-samples/vroid/beta/'
 _img = {}
 ALONGA = {}   # None = proporcao antiga (cabecudo de perna curta)
 def _limpa(img):

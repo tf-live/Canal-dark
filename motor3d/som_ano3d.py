@@ -6,7 +6,7 @@ import numpy as np, soundfile as sf
 AQ = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(AQ)); sys.path.insert(0, AQ)
 import trilha_jan as J, mixar_ano as MX
 from trilha_ano import _bp, _lp, _hp
-SR = J.SR; SD = os.environ.get('M3D_TRABALHO', '/home/claude/work') + '/ano3d'; ANT = os.environ.get('M3D_TRABALHO', '/home/claude/work') + '/ano'; EV = json.load(open(SD + '/eventos.json')); PA = json.load(open(SD + '/passos.json')); DUR = 558.834; ABRE = (37.72, 42.22)
+SR = J.SR; SD = '/home/claude/work/ano3d'; ANT = '/home/claude/work/ano'; EV = json.load(open(SD + '/eventos.json')); PA = json.load(open(SD + '/passos.json')); DUR = 558.834; ABRE = (37.72, 42.22)
 ef = J.Trilha(DUR); am = J.Trilha(DUR); R = np.random.default_rng(445)
 # ---------------------------------------------------------------- sons novos
 def passo(vol=.05, sem=0, tipo='pedra'):
