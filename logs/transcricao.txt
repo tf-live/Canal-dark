@@ -1,10 +1,2 @@
 transcrito: narracoes/starship-16/parte_01.mp3
-transcrito: narracoes/starship-16/parte_02.mp3
-transcrito: narracoes/starship-16/parte_03.mp3
-transcrito: narracoes/starship-16/parte_04.mp3
-transcrito: narracoes/starship-16/parte_05.mp3
-transcrito: narracoes/starship-16/parte_06.mp3
-transcrito: narracoes/starship-16/parte_07.mp3
-transcrito: narracoes/starship-16/parte_08.mp3
 transcrito: narracoes/starship-16/parte_09.mp3
-transcrito: narracoes/starship-16/parte_10.mp3

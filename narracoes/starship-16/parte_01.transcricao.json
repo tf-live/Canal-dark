@@ -1,10 +1,10 @@
 {
- "texto": "Segunda-feira, 21 de dezembro, 6h40 da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+ "texto": "Segunda-feira, 21 de dezembro, pouco depois da 6 e meia da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 3.86,
-   "texto": "Segunda-feira, 21 de dezembro, 6h40 da noite.",
+   "fim": 4.58,
+   "texto": "Segunda-feira, 21 de dezembro, pouco depois da 6 e meia da noite.",
    "palavras": [
     {
      "w": "Segunda",
@@ -15,158 +15,188 @@
     {
      "w": "-feira,",
      "ini": 0.42,
-     "fim": 0.88,
-     "p": 0.98
+     "fim": 0.9,
+     "p": 0.96
     },
     {
      "w": "21",
-     "ini": 1.08,
-     "fim": 1.4,
-     "p": 0.97
+     "ini": 1.06,
+     "fim": 1.48,
+     "p": 0.98
     },
     {
      "w": "de",
-     "ini": 1.4,
-     "fim": 1.7,
+     "ini": 1.48,
+     "fim": 1.76,
      "p": 1.0
     },
     {
      "w": "dezembro,",
-     "ini": 1.7,
-     "fim": 2.22,
+     "ini": 1.76,
+     "fim": 2.32,
      "p": 0.94
     },
     {
-     "w": "6h40",
-     "ini": 2.5,
-     "fim": 3.24,
-     "p": 0.77
+     "w": "pouco",
+     "ini": 2.62,
+     "fim": 2.8,
+     "p": 0.7
+    },
+    {
+     "w": "depois",
+     "ini": 2.8,
+     "fim": 3.2,
+     "p": 1.0
     },
     {
      "w": "da",
-     "ini": 3.24,
-     "fim": 3.56,
-     "p": 0.96
+     "ini": 3.2,
+     "fim": 3.44,
+     "p": 0.8
+    },
+    {
+     "w": "6",
+     "ini": 3.44,
+     "fim": 3.76,
+     "p": 0.61
+    },
+    {
+     "w": "e",
+     "ini": 3.76,
+     "fim": 3.96,
+     "p": 0.5
+    },
+    {
+     "w": "meia",
+     "ini": 3.96,
+     "fim": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 4.18,
+     "fim": 4.26,
+     "p": 0.99
     },
     {
      "w": "noite.",
-     "ini": 3.56,
-     "fim": 3.86,
+     "ini": 4.26,
+     "fim": 4.58,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 4.5,
-   "fim": 10.42,
+   "ini": 5.1,
+   "fim": 11.36,
    "texto": "Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
    "palavras": [
     {
      "w": "Nos",
-     "ini": 4.5,
-     "fim": 4.68,
+     "ini": 5.1,
+     "fim": 5.28,
      "p": 0.98
     },
     {
      "w": "nove",
-     "ini": 4.68,
-     "fim": 5.0,
-     "p": 0.7
+     "ini": 5.28,
+     "fim": 5.62,
+     "p": 0.82
     },
     {
      "w": "estados",
-     "ini": 5.0,
-     "fim": 5.52,
-     "p": 0.94
+     "ini": 5.62,
+     "fim": 6.18,
+     "p": 0.92
     },
     {
      "w": "do",
-     "ini": 5.52,
-     "fim": 5.68,
+     "ini": 6.18,
+     "fim": 6.36,
      "p": 0.99
     },
     {
      "w": "Nordeste,",
-     "ini": 5.68,
-     "fim": 6.28,
-     "p": 0.93
+     "ini": 6.36,
+     "fim": 6.94,
+     "p": 0.92
     },
     {
      "w": "tem",
-     "ini": 6.5,
-     "fim": 6.66,
+     "ini": 7.18,
+     "fim": 7.38,
      "p": 0.98
     },
     {
      "w": "gente",
-     "ini": 6.66,
-     "fim": 6.88,
+     "ini": 7.38,
+     "fim": 7.6,
      "p": 1.0
     },
     {
      "w": "parada",
-     "ini": 6.88,
-     "fim": 7.34,
+     "ini": 7.6,
+     "fim": 8.06,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 7.34,
-     "fim": 7.48,
+     "ini": 8.06,
+     "fim": 8.22,
      "p": 0.99
     },
     {
      "w": "meio",
-     "ini": 7.48,
-     "fim": 7.76,
+     "ini": 8.22,
+     "fim": 8.54,
      "p": 1.0
     },
     {
      "w": "da",
-     "ini": 7.76,
-     "fim": 7.92,
+     "ini": 8.54,
+     "fim": 8.72,
      "p": 1.0
     },
     {
      "w": "rua,",
-     "ini": 7.92,
-     "fim": 8.24,
-     "p": 0.99
+     "ini": 8.72,
+     "fim": 9.04,
+     "p": 1.0
     },
     {
      "w": "filmando",
-     "ini": 8.56,
-     "fim": 8.98,
+     "ini": 9.36,
+     "fim": 9.86,
      "p": 0.99
     },
     {
      "w": "uma",
-     "ini": 8.98,
-     "fim": 9.12,
+     "ini": 9.86,
+     "fim": 10.0,
      "p": 1.0
     },
     {
      "w": "luz",
-     "ini": 9.12,
-     "fim": 9.38,
-     "p": 0.99
+     "ini": 10.0,
+     "fim": 10.24,
+     "p": 1.0
     },
     {
      "w": "estranha",
-     "ini": 9.38,
-     "fim": 10.04,
+     "ini": 10.24,
+     "fim": 10.96,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 10.04,
-     "fim": 10.16,
+     "ini": 10.96,
+     "fim": 11.08,
      "p": 0.99
     },
     {
      "w": "céu.",
-     "ini": 10.16,
-     "fim": 10.42,
+     "ini": 11.08,
+     "fim": 11.36,
      "p": 1.0
     }
    ]

@@ -1,5 +1,5 @@
 {
- "hash": "ee4530e2b9b8c2a9",
+ "hash": "4ba01d5c910736f4",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -11,8 +11,8 @@
    "voz": "narrador",
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
-   "caracteres": 161,
-   "marca": "ee27f2dc9e2000e2"
+   "caracteres": 174,
+   "marca": "423925dca7b0244c"
   },
   {
    "arquivo": "parte_02.mp3",
@@ -143,8 +143,8 @@
    "voz": "narrador",
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
-   "caracteres": 2298,
-   "marca": "41b734fa576c47fd"
+   "caracteres": 2341,
+   "marca": "c31d2be8c9a4431f"
   },
   {
    "arquivo": "parte_10.mp3",

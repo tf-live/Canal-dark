@@ -1,209 +1,209 @@
 {
- "texto": "13 motores ligam para frear, quer dizer, 12. 1 não pegou, e não era qualquer um. Era um dos 3 do meio, justos que seguram o foguete no final. Lembra do V10, do motor desligado de propósito? Era para isso. Ele já tinha ensaiado essa pane. Outro motor assumiu o lugar e pegaram. 6 minutos e meio depois de sair, o Super Heavy estava de volta no mesmo lugar. É o tempo de fazer 2 milhôs. Só que essa era a metade fácil. Lá em cima, a nave ainda precisava de um empurrãozinho para entrar em órbita. Um motor só, por 20 segundos. Isso foi a 6 e 40 da noite, no horário de Brasília. Adivinha por onde ela estava passando. Era isso que o Nordeste estava filmando. No chão, já era noite. Mas lá no alto, a mais de 200 quilômetros, ainda batia sol. A nave brilhou e a fumaça do motor acendeu no escuro feito um leque de luz. Depois, ela abriu uma portinha e foi soltando 24 satélites. Um por um, igual balinha de dispenser. E três deles tinham câmera para virar para trás e fotografar a própria nave, procurando peça faltando. E aí começa a espera. Quase 22 horas girando em volta da terra a 26 mil quilômetros por hora. Nessa velocidade, dá para ir de São Paulo ao Rio em 50 segundos. No chão, outro problema. Só tem uma torre que consegue pegar a nave, e ela estava ocupada. Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres. Igual o restaurante pequeno no domingo. Libera a mesa, que tem gente esperando. 22 de dezembro, 10 para 4 da tarde em Brasília. Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga um motor. 10 segundos. É só isso que separe estar em órbita de estar caindo. Agora não tem mais volta. Ou melhor, só tem volta. Meia hora depois, ela bate na atmosfera. É tão rápido que o ar da frente não tem tempo de sair do caminho. Ele é esmagado e vira fogo. Na barriga da nave, mais de 1.400 graus. Nessa temperatura, aço inox começa a derreter. Entre o fogo e o aço, só umas 19 mil plaquinhas pretas, encaixadas uma do lado da outra. Na primeira vez que uma Starship aguentou isso, em 2024, ela chegou com uma das abas quase toda derretida. Dessa vez, de 19 mil plaquinhas, faltavam duas.",
+ "texto": "13 motores ligam para frear, quer dizer, 12. 1 não pegou, e não era qualquer 1. Era um dos 3 do meio, justos que seguram o foguete no final. Lembra do V10? Do motor desligado de propósito? Era para isso. Ele já tinha ensaiado essa pane. Outro motor assumiu o lugar e pegaram. 6 minutos e meio depois de sair, o Super Heavy estava de volta no mesmo lugar. É o tempo de fazer 2 milhojos. Só que essa era a metade fácil, porque a nave ainda estava subindo para a órbita. E, 20 minutos depois de sair do Texas, já de noite no nosso lado do mapa, ela passou por cima de um lugar que você conhece, o Nordeste. Era isso que o povo estava filmando. No chão, já era noite, mas lá no alto, há mais de 200 quilômetros, ainda batia sol. A nave brilhou, e o gás que ela soltava acendeu no escuro, feito um leque de luz. Minutos depois, um motor ligou por 20 segundos. E pronto, em órbita. Aí ela abriu uma portinha e foi soltando 24 satélites, 1 por 1, igual o balinha de dispenser. E três deles tinham câmera, para virar para trás e fotografar a própria nave, procurando peça faltando. E aí começa a espera. Quase 22 horas girando em volta da Terra a 26 mil quilômetros por hora. Nessa velocidade, dá para ir de São Paulo ao Rio em 50 segundos. No chão, outro problema. Só tem uma torre que consegue pegar a nave, e ela estava ocupada. Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres. Igual o restaurante pequeno no domingo. Libera a mesa, que tem gente esperando. 22 de dezembro, 10 para as 4 da tarde em Brasília. Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga o motor. 10 segundos. É só isso que separe estar em órbita de estar caindo. Agora, não tem mais volta. Ou melhor, só tem volta. Meia hora depois, ela bate na atmosfera. É tão rápido que o ar da frente não tem tempo de sair do caminho. Ele é esmagado e vira fogo. Na barriga da nave, mais de 1.400 graus. Nessa temperatura, a suinóx começa a derreter. Entre o fogo e o aço, só umas 19 mil plaquinhas pretas, encaixadas uma do lado da outra. Na primeira vez que uma Starship aguentou isso, em 2024, ela chegou com uma das abas quase toda derretida. Dessa vez, de 19 mil plaquinhas, faltavam duas.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 3.76,
+   "fim": 3.74,
    "texto": "13 motores ligam para frear, quer dizer, 12.",
    "palavras": [
     {
      "w": "13",
      "ini": 0.0,
      "fim": 0.32,
-     "p": 0.37
+     "p": 0.42
     },
     {
      "w": "motores",
      "ini": 0.32,
-     "fim": 0.88,
+     "fim": 0.86,
      "p": 0.97
     },
     {
      "w": "ligam",
-     "ini": 0.88,
-     "fim": 1.42,
+     "ini": 0.86,
+     "fim": 1.36,
      "p": 1.0
     },
     {
      "w": "para",
-     "ini": 1.42,
-     "fim": 1.6,
-     "p": 0.59
+     "ini": 1.36,
+     "fim": 1.54,
+     "p": 0.53
     },
     {
      "w": "frear,",
-     "ini": 1.6,
-     "fim": 2.06,
-     "p": 0.99
+     "ini": 1.54,
+     "fim": 1.98,
+     "p": 1.0
     },
     {
      "w": "quer",
-     "ini": 2.46,
-     "fim": 2.56,
-     "p": 0.97
+     "ini": 2.36,
+     "fim": 2.48,
+     "p": 0.98
     },
     {
      "w": "dizer,",
-     "ini": 2.56,
-     "fim": 2.86,
+     "ini": 2.48,
+     "fim": 2.84,
      "p": 1.0
     },
     {
      "w": "12.",
-     "ini": 3.28,
-     "fim": 3.76,
-     "p": 0.93
+     "ini": 3.26,
+     "fim": 3.74,
+     "p": 0.94
     }
    ]
   },
   {
-   "ini": 4.16,
-   "fim": 6.34,
-   "texto": "1 não pegou, e não era qualquer um.",
+   "ini": 4.2,
+   "fim": 6.36,
+   "texto": "1 não pegou, e não era qualquer 1.",
    "palavras": [
     {
      "w": "1",
-     "ini": 4.16,
+     "ini": 4.2,
      "fim": 4.44,
-     "p": 0.55
+     "p": 0.5
     },
     {
      "w": "não",
      "ini": 4.44,
-     "fim": 4.56,
-     "p": 0.94
+     "fim": 4.58,
+     "p": 0.96
     },
     {
      "w": "pegou,",
-     "ini": 4.56,
-     "fim": 4.94,
+     "ini": 4.58,
+     "fim": 4.96,
      "p": 0.99
     },
     {
      "w": "e",
-     "ini": 5.3,
-     "fim": 5.42,
+     "ini": 5.38,
+     "fim": 5.5,
      "p": 0.95
     },
     {
      "w": "não",
-     "ini": 5.42,
-     "fim": 5.5,
+     "ini": 5.5,
+     "fim": 5.58,
      "p": 1.0
     },
     {
      "w": "era",
-     "ini": 5.5,
-     "fim": 5.76,
-     "p": 1.0
-    },
-    {
-     "w": "qualquer",
-     "ini": 5.76,
-     "fim": 5.98,
+     "ini": 5.58,
+     "fim": 5.82,
      "p": 0.99
     },
     {
-     "w": "um.",
-     "ini": 5.98,
-     "fim": 6.34,
-     "p": 0.57
+     "w": "qualquer",
+     "ini": 5.82,
+     "fim": 6.02,
+     "p": 0.99
+    },
+    {
+     "w": "1.",
+     "ini": 6.02,
+     "fim": 6.36,
+     "p": 0.61
     }
    ]
   },
   {
    "ini": 6.68,
-   "fim": 10.6,
+   "fim": 10.62,
    "texto": "Era um dos 3 do meio, justos que seguram o foguete no final.",
    "palavras": [
     {
      "w": "Era",
      "ini": 6.68,
-     "fim": 6.88,
-     "p": 0.98
-    },
-    {
-     "w": "um",
-     "ini": 6.88,
-     "fim": 7.04,
+     "fim": 6.86,
      "p": 0.99
     },
     {
+     "w": "um",
+     "ini": 6.86,
+     "fim": 7.08,
+     "p": 0.98
+    },
+    {
      "w": "dos",
-     "ini": 7.04,
+     "ini": 7.08,
      "fim": 7.22,
      "p": 1.0
     },
     {
      "w": "3",
      "ini": 7.22,
-     "fim": 7.56,
-     "p": 0.61
+     "fim": 7.6,
+     "p": 0.63
     },
     {
      "w": "do",
-     "ini": 7.56,
-     "fim": 7.76,
+     "ini": 7.6,
+     "fim": 7.82,
      "p": 0.93
     },
     {
      "w": "meio,",
-     "ini": 7.76,
-     "fim": 8.12,
+     "ini": 7.82,
+     "fim": 8.2,
      "p": 0.99
     },
     {
      "w": "justos",
-     "ini": 8.46,
-     "fim": 9.04,
-     "p": 0.87
+     "ini": 8.5,
+     "fim": 9.1,
+     "p": 0.89
     },
     {
      "w": "que",
-     "ini": 9.04,
-     "fim": 9.24,
-     "p": 0.96
+     "ini": 9.1,
+     "fim": 9.26,
+     "p": 0.98
     },
     {
      "w": "seguram",
-     "ini": 9.24,
-     "fim": 9.7,
-     "p": 0.96
+     "ini": 9.26,
+     "fim": 9.74,
+     "p": 0.97
     },
     {
      "w": "o",
-     "ini": 9.7,
-     "fim": 9.84,
-     "p": 0.76
+     "ini": 9.74,
+     "fim": 9.86,
+     "p": 0.85
     },
     {
      "w": "foguete",
-     "ini": 9.84,
-     "fim": 10.2,
+     "ini": 9.86,
+     "fim": 10.22,
      "p": 0.99
     },
     {
      "w": "no",
-     "ini": 10.2,
-     "fim": 10.34,
+     "ini": 10.22,
+     "fim": 10.36,
      "p": 0.99
     },
     {
      "w": "final.",
-     "ini": 10.34,
-     "fim": 10.6,
+     "ini": 10.36,
+     "fim": 10.62,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 11.12,
-   "fim": 14.16,
-   "texto": "Lembra do V10, do motor desligado de propósito?",
+   "ini": 11.1,
+   "fim": 14.18,
+   "texto": "Lembra do V10? Do motor desligado de propósito?",
    "palavras": [
     {
      "w": "Lembra",
-     "ini": 11.12,
+     "ini": 11.1,
      "fim": 11.36,
      "p": 0.99
     },
@@ -211,23 +211,23 @@
      "w": "do",
      "ini": 11.36,
      "fim": 11.5,
-     "p": 0.98
+     "p": 0.99
     },
     {
-     "w": "V10,",
+     "w": "V10?",
      "ini": 11.5,
-     "fim": 11.9,
-     "p": 0.47
+     "fim": 11.88,
+     "p": 0.41
     },
     {
-     "w": "do",
-     "ini": 12.32,
-     "fim": 12.44,
-     "p": 0.98
+     "w": "Do",
+     "ini": 12.38,
+     "fim": 12.46,
+     "p": 0.9
     },
     {
      "w": "motor",
-     "ini": 12.44,
+     "ini": 12.46,
      "fim": 12.74,
      "p": 1.0
     },
@@ -240,2531 +240,2615 @@
     {
      "w": "de",
      "ini": 13.42,
-     "fim": 13.56,
-     "p": 0.63
+     "fim": 13.58,
+     "p": 0.69
     },
     {
      "w": "propósito?",
-     "ini": 13.56,
-     "fim": 14.16,
+     "ini": 13.58,
+     "fim": 14.18,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 14.54,
-   "fim": 17.32,
+   "ini": 14.52,
+   "fim": 17.4,
    "texto": "Era para isso. Ele já tinha ensaiado essa pane.",
    "palavras": [
     {
      "w": "Era",
-     "ini": 14.54,
+     "ini": 14.52,
      "fim": 14.72,
-     "p": 0.96
+     "p": 0.98
     },
     {
      "w": "para",
      "ini": 14.72,
-     "fim": 14.92,
-     "p": 0.57
+     "fim": 14.9,
+     "p": 0.48
     },
     {
      "w": "isso.",
-     "ini": 14.92,
-     "fim": 15.28,
-     "p": 1.0
+     "ini": 14.9,
+     "fim": 15.2,
+     "p": 0.99
     },
     {
      "w": "Ele",
-     "ini": 15.62,
-     "fim": 15.76,
-     "p": 0.97
+     "ini": 15.58,
+     "fim": 15.72,
+     "p": 0.96
     },
     {
      "w": "já",
-     "ini": 15.76,
-     "fim": 15.96,
+     "ini": 15.72,
+     "fim": 15.92,
      "p": 1.0
     },
     {
      "w": "tinha",
-     "ini": 15.96,
-     "fim": 16.26,
+     "ini": 15.92,
+     "fim": 16.28,
      "p": 1.0
     },
     {
      "w": "ensaiado",
-     "ini": 16.26,
-     "fim": 16.86,
-     "p": 0.95
+     "ini": 16.28,
+     "fim": 16.92,
+     "p": 0.96
     },
     {
      "w": "essa",
-     "ini": 16.86,
-     "fim": 17.02,
+     "ini": 16.92,
+     "fim": 17.08,
      "p": 0.99
     },
     {
      "w": "pane.",
-     "ini": 17.02,
-     "fim": 17.32,
-     "p": 0.47
+     "ini": 17.08,
+     "fim": 17.4,
+     "p": 0.52
     }
    ]
   },
   {
-   "ini": 17.7,
-   "fim": 20.96,
+   "ini": 17.82,
+   "fim": 20.92,
    "texto": "Outro motor assumiu o lugar e pegaram.",
    "palavras": [
     {
      "w": "Outro",
-     "ini": 17.7,
-     "fim": 17.98,
+     "ini": 17.82,
+     "fim": 18.12,
      "p": 1.0
     },
     {
      "w": "motor",
-     "ini": 17.98,
-     "fim": 18.34,
+     "ini": 18.12,
+     "fim": 18.48,
      "p": 1.0
     },
     {
      "w": "assumiu",
-     "ini": 18.34,
-     "fim": 18.88,
-     "p": 0.99
+     "ini": 18.48,
+     "fim": 18.96,
+     "p": 1.0
     },
     {
      "w": "o",
-     "ini": 18.88,
-     "fim": 18.98,
-     "p": 0.83
+     "ini": 18.96,
+     "fim": 19.08,
+     "p": 0.97
     },
     {
      "w": "lugar",
-     "ini": 18.98,
-     "fim": 19.26,
+     "ini": 19.08,
+     "fim": 19.34,
      "p": 1.0
     },
     {
      "w": "e",
-     "ini": 19.26,
-     "fim": 19.9,
-     "p": 0.73
+     "ini": 19.34,
+     "fim": 19.86,
+     "p": 0.4
     },
     {
      "w": "pegaram.",
-     "ini": 19.9,
-     "fim": 20.96,
-     "p": 0.68
+     "ini": 19.86,
+     "fim": 20.92,
+     "p": 0.72
     }
    ]
   },
   {
-   "ini": 21.28,
-   "fim": 26.62,
+   "ini": 21.3,
+   "fim": 26.6,
    "texto": "6 minutos e meio depois de sair, o Super Heavy estava de volta no mesmo lugar.",
    "palavras": [
     {
      "w": "6",
-     "ini": 21.28,
-     "fim": 21.68,
-     "p": 0.86
+     "ini": 21.3,
+     "fim": 21.66,
+     "p": 0.84
     },
     {
      "w": "minutos",
-     "ini": 21.68,
+     "ini": 21.66,
      "fim": 22.1,
-     "p": 0.96
+     "p": 0.97
     },
     {
      "w": "e",
      "ini": 22.1,
-     "fim": 22.44,
+     "fim": 22.38,
      "p": 1.0
     },
     {
      "w": "meio",
-     "ini": 22.44,
+     "ini": 22.38,
      "fim": 22.7,
      "p": 0.99
     },
     {
      "w": "depois",
      "ini": 22.7,
-     "fim": 23.12,
-     "p": 0.88
+     "fim": 23.08,
+     "p": 0.97
     },
     {
      "w": "de",
-     "ini": 23.12,
-     "fim": 23.32,
+     "ini": 23.08,
+     "fim": 23.26,
      "p": 1.0
     },
     {
      "w": "sair,",
-     "ini": 23.32,
-     "fim": 23.62,
+     "ini": 23.26,
+     "fim": 23.56,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 24.02,
-     "fim": 24.08,
+     "ini": 23.94,
+     "fim": 24.0,
      "p": 0.98
     },
     {
      "w": "Super",
-     "ini": 24.08,
-     "fim": 24.36,
-     "p": 0.73
+     "ini": 24.0,
+     "fim": 24.3,
+     "p": 0.66
     },
     {
      "w": "Heavy",
-     "ini": 24.36,
-     "fim": 24.7,
-     "p": 0.91
+     "ini": 24.3,
+     "fim": 24.62,
+     "p": 0.94
     },
     {
      "w": "estava",
-     "ini": 24.7,
-     "fim": 25.02,
+     "ini": 24.62,
+     "fim": 24.94,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 25.02,
-     "fim": 25.22,
+     "ini": 24.94,
+     "fim": 25.12,
      "p": 1.0
     },
     {
      "w": "volta",
-     "ini": 25.22,
-     "fim": 25.6,
+     "ini": 25.12,
+     "fim": 25.52,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 25.6,
-     "fim": 25.84,
-     "p": 0.96
+     "ini": 25.52,
+     "fim": 25.76,
+     "p": 0.98
     },
     {
      "w": "mesmo",
-     "ini": 25.84,
+     "ini": 25.76,
      "fim": 26.18,
      "p": 1.0
     },
     {
      "w": "lugar.",
      "ini": 26.18,
-     "fim": 26.62,
+     "fim": 26.6,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 26.96,
-   "fim": 28.68,
-   "texto": "É o tempo de fazer 2 milhôs.",
+   "ini": 26.98,
+   "fim": 28.74,
+   "texto": "É o tempo de fazer 2 milhojos.",
    "palavras": [
     {
      "w": "É",
-     "ini": 26.96,
-     "fim": 27.08,
+     "ini": 26.98,
+     "fim": 27.12,
      "p": 0.98
     },
     {
      "w": "o",
-     "ini": 27.08,
-     "fim": 27.16,
+     "ini": 27.12,
+     "fim": 27.2,
      "p": 0.99
     },
     {
      "w": "tempo",
-     "ini": 27.16,
-     "fim": 27.38,
+     "ini": 27.2,
+     "fim": 27.44,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 27.38,
-     "fim": 27.54,
+     "ini": 27.44,
+     "fim": 27.6,
      "p": 1.0
     },
     {
      "w": "fazer",
-     "ini": 27.54,
-     "fim": 27.8,
+     "ini": 27.6,
+     "fim": 27.86,
      "p": 1.0
     },
     {
      "w": "2",
-     "ini": 27.8,
-     "fim": 28.18,
-     "p": 0.74
+     "ini": 27.86,
+     "fim": 28.26,
+     "p": 0.68
     },
     {
-     "w": "milhôs.",
-     "ini": 28.18,
-     "fim": 28.68,
-     "p": 0.46
+     "w": "milhojos.",
+     "ini": 28.26,
+     "fim": 28.74,
+     "p": 0.6
     }
    ]
   },
   {
-   "ini": 28.68,
-   "fim": 31.12,
-   "texto": "Só que essa era a metade fácil.",
+   "ini": 28.74,
+   "fim": 31.24,
+   "texto": "Só que essa era a metade fácil,",
    "palavras": [
     {
      "w": "Só",
-     "ini": 28.68,
-     "fim": 29.24,
-     "p": 0.44
+     "ini": 28.74,
+     "fim": 29.4,
+     "p": 0.6
     },
     {
      "w": "que",
-     "ini": 29.24,
-     "fim": 29.44,
+     "ini": 29.4,
+     "fim": 29.6,
      "p": 1.0
     },
     {
      "w": "essa",
-     "ini": 29.44,
-     "fim": 29.8,
-     "p": 0.94
+     "ini": 29.6,
+     "fim": 29.98,
+     "p": 0.95
     },
     {
      "w": "era",
-     "ini": 29.8,
-     "fim": 30.04,
-     "p": 0.98
+     "ini": 29.98,
+     "fim": 30.32,
+     "p": 0.95
     },
     {
      "w": "a",
-     "ini": 30.04,
-     "fim": 30.16,
-     "p": 0.55
+     "ini": 30.32,
+     "fim": 30.4,
+     "p": 0.67
     },
     {
      "w": "metade",
-     "ini": 30.16,
-     "fim": 30.56,
+     "ini": 30.4,
+     "fim": 30.72,
      "p": 0.99
     },
     {
-     "w": "fácil.",
-     "ini": 30.56,
-     "fim": 31.12,
-     "p": 0.99
+     "w": "fácil,",
+     "ini": 30.72,
+     "fim": 31.24,
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 31.52,
-   "fim": 35.94,
-   "texto": "Lá em cima, a nave ainda precisava de um empurrãozinho para entrar em órbita.",
+   "ini": 31.54,
+   "fim": 34.3,
+   "texto": "porque a nave ainda estava subindo para a órbita.",
    "palavras": [
     {
-     "w": "Lá",
-     "ini": 31.52,
-     "fim": 31.76,
-     "p": 0.98
-    },
-    {
-     "w": "em",
-     "ini": 31.76,
-     "fim": 31.94,
-     "p": 1.0
-    },
-    {
-     "w": "cima,",
-     "ini": 31.94,
-     "fim": 32.2,
-     "p": 1.0
-    },
-    {
-     "w": "a",
-     "ini": 32.5,
-     "fim": 32.56,
+     "w": "porque",
+     "ini": 31.54,
+     "fim": 31.86,
      "p": 0.99
     },
     {
+     "w": "a",
+     "ini": 31.86,
+     "fim": 32.02,
+     "p": 1.0
+    },
+    {
      "w": "nave",
-     "ini": 32.56,
-     "fim": 32.78,
+     "ini": 32.02,
+     "fim": 32.24,
      "p": 0.96
     },
     {
      "w": "ainda",
-     "ini": 32.78,
-     "fim": 32.96,
+     "ini": 32.24,
+     "fim": 32.6,
      "p": 0.99
     },
     {
-     "w": "precisava",
-     "ini": 32.96,
-     "fim": 33.56,
+     "w": "estava",
+     "ini": 32.6,
+     "fim": 33.06,
      "p": 1.0
     },
     {
-     "w": "de",
-     "ini": 33.56,
-     "fim": 33.74,
+     "w": "subindo",
+     "ini": 33.06,
+     "fim": 33.64,
      "p": 1.0
-    },
-    {
-     "w": "um",
-     "ini": 33.74,
-     "fim": 33.88,
-     "p": 1.0
-    },
-    {
-     "w": "empurrãozinho",
-     "ini": 33.88,
-     "fim": 34.74,
-     "p": 0.99
     },
     {
      "w": "para",
-     "ini": 34.74,
-     "fim": 35.04,
-     "p": 0.79
-    },
-    {
-     "w": "entrar",
-     "ini": 35.04,
-     "fim": 35.34,
-     "p": 1.0
-    },
-    {
-     "w": "em",
-     "ini": 35.34,
-     "fim": 35.52,
-     "p": 1.0
-    },
-    {
-     "w": "órbita.",
-     "ini": 35.52,
-     "fim": 35.94,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 36.24,
-   "fim": 38.42,
-   "texto": "Um motor só, por 20 segundos.",
-   "palavras": [
-    {
-     "w": "Um",
-     "ini": 36.24,
-     "fim": 36.48,
-     "p": 0.98
-    },
-    {
-     "w": "motor",
-     "ini": 36.48,
-     "fim": 36.82,
-     "p": 0.99
-    },
-    {
-     "w": "só,",
-     "ini": 36.82,
-     "fim": 37.12,
-     "p": 1.0
-    },
-    {
-     "w": "por",
-     "ini": 37.28,
-     "fim": 37.54,
-     "p": 1.0
-    },
-    {
-     "w": "20",
-     "ini": 37.54,
-     "fim": 37.94,
-     "p": 0.86
-    },
-    {
-     "w": "segundos.",
-     "ini": 37.94,
-     "fim": 38.42,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 39.0,
-   "fim": 42.32,
-   "texto": "Isso foi a 6 e 40 da noite, no horário de Brasília.",
-   "palavras": [
-    {
-     "w": "Isso",
-     "ini": 39.0,
-     "fim": 39.3,
-     "p": 0.99
-    },
-    {
-     "w": "foi",
-     "ini": 39.3,
-     "fim": 39.58,
-     "p": 1.0
+     "ini": 33.64,
+     "fim": 33.84,
+     "p": 0.73
     },
     {
      "w": "a",
-     "ini": 39.58,
-     "fim": 39.68,
-     "p": 0.64
-    },
-    {
-     "w": "6",
-     "ini": 39.68,
-     "fim": 40.04,
-     "p": 0.93
-    },
-    {
-     "w": "e",
-     "ini": 40.04,
-     "fim": 40.26,
-     "p": 0.29
-    },
-    {
-     "w": "40",
-     "ini": 40.26,
-     "fim": 40.44,
-     "p": 0.98
-    },
-    {
-     "w": "da",
-     "ini": 40.44,
-     "fim": 40.8,
-     "p": 0.98
-    },
-    {
-     "w": "noite,",
-     "ini": 40.8,
-     "fim": 41.12,
-     "p": 1.0
-    },
-    {
-     "w": "no",
-     "ini": 41.24,
-     "fim": 41.36,
-     "p": 0.97
-    },
-    {
-     "w": "horário",
-     "ini": 41.36,
-     "fim": 41.66,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 41.66,
-     "fim": 41.82,
-     "p": 0.99
-    },
-    {
-     "w": "Brasília.",
-     "ini": 41.82,
-     "fim": 42.32,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 42.68,
-   "fim": 44.96,
-   "texto": "Adivinha por onde ela estava passando.",
-   "palavras": [
-    {
-     "w": "Adivinha",
-     "ini": 42.68,
-     "fim": 43.28,
-     "p": 0.95
-    },
-    {
-     "w": "por",
-     "ini": 43.28,
-     "fim": 43.6,
+     "ini": 33.84,
+     "fim": 33.94,
      "p": 0.8
     },
     {
-     "w": "onde",
-     "ini": 43.6,
-     "fim": 43.9,
-     "p": 1.0
-    },
-    {
-     "w": "ela",
-     "ini": 43.9,
-     "fim": 44.04,
-     "p": 0.99
-    },
-    {
-     "w": "estava",
-     "ini": 44.04,
-     "fim": 44.36,
-     "p": 0.99
-    },
-    {
-     "w": "passando.",
-     "ini": 44.36,
-     "fim": 44.96,
+     "w": "órbita.",
+     "ini": 33.94,
+     "fim": 34.3,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 45.32,
-   "fim": 47.58,
-   "texto": "Era isso que o Nordeste estava filmando.",
+   "ini": 34.58,
+   "fim": 39.66,
+   "texto": "E, 20 minutos depois de sair do Texas, já de noite no nosso lado do mapa,",
    "palavras": [
     {
-     "w": "Era",
-     "ini": 45.32,
-     "fim": 45.52,
+     "w": "E,",
+     "ini": 34.58,
+     "fim": 34.88,
      "p": 0.99
     },
     {
-     "w": "isso",
-     "ini": 45.52,
-     "fim": 45.98,
-     "p": 0.99
-    },
-    {
-     "w": "que",
-     "ini": 45.98,
-     "fim": 46.16,
-     "p": 0.92
-    },
-    {
-     "w": "o",
-     "ini": 46.16,
-     "fim": 46.24,
-     "p": 0.99
-    },
-    {
-     "w": "Nordeste",
-     "ini": 46.24,
-     "fim": 46.74,
-     "p": 0.88
-    },
-    {
-     "w": "estava",
-     "ini": 46.74,
-     "fim": 47.06,
-     "p": 1.0
-    },
-    {
-     "w": "filmando.",
-     "ini": 47.06,
-     "fim": 47.58,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 47.96,
-   "fim": 49.4,
-   "texto": "No chão, já era noite.",
-   "palavras": [
-    {
-     "w": "No",
-     "ini": 47.96,
-     "fim": 48.14,
-     "p": 0.99
-    },
-    {
-     "w": "chão,",
-     "ini": 48.14,
-     "fim": 48.48,
-     "p": 1.0
-    },
-    {
-     "w": "já",
-     "ini": 48.68,
-     "fim": 48.9,
-     "p": 1.0
-    },
-    {
-     "w": "era",
-     "ini": 48.9,
-     "fim": 49.04,
-     "p": 1.0
-    },
-    {
-     "w": "noite.",
-     "ini": 49.04,
-     "fim": 49.4,
-     "p": 0.71
-    }
-   ]
-  },
-  {
-   "ini": 49.76,
-   "fim": 54.5,
-   "texto": "Mas lá no alto, a mais de 200 quilômetros, ainda batia sol.",
-   "palavras": [
-    {
-     "w": "Mas",
-     "ini": 49.76,
-     "fim": 49.96,
-     "p": 0.99
-    },
-    {
-     "w": "lá",
-     "ini": 49.96,
-     "fim": 50.3,
-     "p": 0.72
-    },
-    {
-     "w": "no",
-     "ini": 50.3,
-     "fim": 50.5,
-     "p": 0.99
-    },
-    {
-     "w": "alto,",
-     "ini": 50.5,
-     "fim": 50.82,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 51.1,
-     "fim": 51.2,
-     "p": 0.47
-    },
-    {
-     "w": "mais",
-     "ini": 51.2,
-     "fim": 51.44,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 51.44,
-     "fim": 51.6,
-     "p": 1.0
-    },
-    {
-     "w": "200",
-     "ini": 51.6,
-     "fim": 52.16,
-     "p": 0.97
-    },
-    {
-     "w": "quilômetros,",
-     "ini": 52.16,
-     "fim": 52.88,
-     "p": 0.88
-    },
-    {
-     "w": "ainda",
-     "ini": 53.18,
-     "fim": 53.56,
-     "p": 1.0
-    },
-    {
-     "w": "batia",
-     "ini": 53.56,
-     "fim": 54.12,
-     "p": 0.97
-    },
-    {
-     "w": "sol.",
-     "ini": 54.12,
-     "fim": 54.5,
-     "p": 0.93
-    }
-   ]
-  },
-  {
-   "ini": 54.5,
-   "fim": 59.92,
-   "texto": "A nave brilhou e a fumaça do motor acendeu no escuro feito um leque de luz.",
-   "palavras": [
-    {
-     "w": "A",
-     "ini": 54.5,
-     "fim": 55.04,
-     "p": 0.22
-    },
-    {
-     "w": "nave",
-     "ini": 55.04,
-     "fim": 55.34,
+     "w": "20",
+     "ini": 35.04,
+     "fim": 35.46,
      "p": 0.87
     },
     {
-     "w": "brilhou",
-     "ini": 55.34,
-     "fim": 55.92,
-     "p": 0.98
-    },
-    {
-     "w": "e",
-     "ini": 55.92,
-     "fim": 56.36,
-     "p": 0.49
-    },
-    {
-     "w": "a",
-     "ini": 56.36,
-     "fim": 56.46,
-     "p": 0.99
-    },
-    {
-     "w": "fumaça",
-     "ini": 56.46,
-     "fim": 56.92,
-     "p": 0.99
-    },
-    {
-     "w": "do",
-     "ini": 56.92,
-     "fim": 57.04,
-     "p": 0.99
-    },
-    {
-     "w": "motor",
-     "ini": 57.04,
-     "fim": 57.38,
-     "p": 0.99
-    },
-    {
-     "w": "acendeu",
-     "ini": 57.38,
-     "fim": 57.88,
-     "p": 0.98
-    },
-    {
-     "w": "no",
-     "ini": 57.88,
-     "fim": 58.14,
-     "p": 0.99
-    },
-    {
-     "w": "escuro",
-     "ini": 58.14,
-     "fim": 58.56,
-     "p": 0.99
-    },
-    {
-     "w": "feito",
-     "ini": 58.56,
-     "fim": 58.88,
-     "p": 0.74
-    },
-    {
-     "w": "um",
-     "ini": 58.88,
-     "fim": 59.14,
-     "p": 0.99
-    },
-    {
-     "w": "leque",
-     "ini": 59.14,
-     "fim": 59.5,
-     "p": 0.9
-    },
-    {
-     "w": "de",
-     "ini": 59.5,
-     "fim": 59.68,
+     "w": "minutos",
+     "ini": 35.46,
+     "fim": 35.78,
      "p": 1.0
     },
     {
-     "w": "luz.",
-     "ini": 59.68,
-     "fim": 59.92,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 60.28,
-   "fim": 64.88,
-   "texto": "Depois, ela abriu uma portinha e foi soltando 24 satélites.",
-   "palavras": [
-    {
-     "w": "Depois,",
-     "ini": 60.28,
-     "fim": 60.72,
-     "p": 0.97
-    },
-    {
-     "w": "ela",
-     "ini": 60.98,
-     "fim": 61.26,
-     "p": 1.0
-    },
-    {
-     "w": "abriu",
-     "ini": 61.26,
-     "fim": 61.62,
-     "p": 0.97
-    },
-    {
-     "w": "uma",
-     "ini": 61.62,
-     "fim": 61.74,
-     "p": 0.99
-    },
-    {
-     "w": "portinha",
-     "ini": 61.74,
-     "fim": 62.3,
-     "p": 0.96
-    },
-    {
-     "w": "e",
-     "ini": 62.3,
-     "fim": 62.6,
-     "p": 0.96
-    },
-    {
-     "w": "foi",
-     "ini": 62.6,
-     "fim": 62.74,
-     "p": 1.0
-    },
-    {
-     "w": "soltando",
-     "ini": 62.74,
-     "fim": 63.22,
-     "p": 0.99
-    },
-    {
-     "w": "24",
-     "ini": 63.22,
-     "fim": 64.06,
-     "p": 0.98
-    },
-    {
-     "w": "satélites.",
-     "ini": 64.06,
-     "fim": 64.88,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 65.28,
-   "fim": 67.6,
-   "texto": "Um por um, igual balinha de dispenser.",
-   "palavras": [
-    {
-     "w": "Um",
-     "ini": 65.28,
-     "fim": 65.52,
-     "p": 0.79
-    },
-    {
-     "w": "por",
-     "ini": 65.52,
-     "fim": 65.7,
-     "p": 1.0
-    },
-    {
-     "w": "um,",
-     "ini": 65.7,
-     "fim": 65.88,
-     "p": 0.99
-    },
-    {
-     "w": "igual",
-     "ini": 66.1,
-     "fim": 66.4,
-     "p": 1.0
-    },
-    {
-     "w": "balinha",
-     "ini": 66.4,
-     "fim": 66.88,
-     "p": 0.77
-    },
-    {
-     "w": "de",
-     "ini": 66.88,
-     "fim": 67.04,
-     "p": 1.0
-    },
-    {
-     "w": "dispenser.",
-     "ini": 67.04,
-     "fim": 67.6,
-     "p": 0.9
-    }
-   ]
-  },
-  {
-   "ini": 67.98,
-   "fim": 72.84,
-   "texto": "E três deles tinham câmera para virar para trás e fotografar a própria nave,",
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 67.98,
-     "fim": 68.16,
-     "p": 0.96
-    },
-    {
-     "w": "três",
-     "ini": 68.16,
-     "fim": 68.54,
-     "p": 0.9
-    },
-    {
-     "w": "deles",
-     "ini": 68.54,
-     "fim": 68.92,
-     "p": 0.98
-    },
-    {
-     "w": "tinham",
-     "ini": 68.92,
-     "fim": 69.28,
-     "p": 0.98
-    },
-    {
-     "w": "câmera",
-     "ini": 69.28,
-     "fim": 69.8,
-     "p": 0.97
-    },
-    {
-     "w": "para",
-     "ini": 69.8,
-     "fim": 70.16,
-     "p": 0.59
-    },
-    {
-     "w": "virar",
-     "ini": 70.16,
-     "fim": 70.52,
-     "p": 1.0
-    },
-    {
-     "w": "para",
-     "ini": 70.52,
-     "fim": 70.66,
-     "p": 0.73
-    },
-    {
-     "w": "trás",
-     "ini": 70.66,
-     "fim": 70.98,
-     "p": 0.98
-    },
-    {
-     "w": "e",
-     "ini": 70.98,
-     "fim": 71.24,
-     "p": 0.99
-    },
-    {
-     "w": "fotografar",
-     "ini": 71.24,
-     "fim": 71.9,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 71.9,
-     "fim": 72.06,
-     "p": 0.99
-    },
-    {
-     "w": "própria",
-     "ini": 72.06,
-     "fim": 72.32,
-     "p": 1.0
-    },
-    {
-     "w": "nave,",
-     "ini": 72.32,
-     "fim": 72.84,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 73.1,
-   "fim": 74.44,
-   "texto": "procurando peça faltando.",
-   "palavras": [
-    {
-     "w": "procurando",
-     "ini": 73.1,
-     "fim": 73.52,
-     "p": 1.0
-    },
-    {
-     "w": "peça",
-     "ini": 73.52,
-     "fim": 73.9,
-     "p": 0.97
-    },
-    {
-     "w": "faltando.",
-     "ini": 73.9,
-     "fim": 74.44,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 74.78,
-   "fim": 76.4,
-   "texto": "E aí começa a espera.",
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 74.78,
-     "fim": 74.96,
-     "p": 0.97
-    },
-    {
-     "w": "aí",
-     "ini": 74.96,
-     "fim": 75.18,
-     "p": 0.97
-    },
-    {
-     "w": "começa",
-     "ini": 75.18,
-     "fim": 75.7,
-     "p": 0.54
-    },
-    {
-     "w": "a",
-     "ini": 75.7,
-     "fim": 76.0,
-     "p": 0.99
-    },
-    {
-     "w": "espera.",
-     "ini": 76.0,
-     "fim": 76.4,
-     "p": 0.95
-    }
-   ]
-  },
-  {
-   "ini": 76.76,
-   "fim": 82.86,
-   "texto": "Quase 22 horas girando em volta da terra a 26 mil quilômetros por hora.",
-   "palavras": [
-    {
-     "w": "Quase",
-     "ini": 76.76,
-     "fim": 77.08,
-     "p": 0.99
-    },
-    {
-     "w": "22",
-     "ini": 77.08,
-     "fim": 77.68,
-     "p": 0.39
-    },
-    {
-     "w": "horas",
-     "ini": 77.68,
-     "fim": 78.38,
-     "p": 0.98
-    },
-    {
-     "w": "girando",
-     "ini": 78.38,
-     "fim": 79.0,
-     "p": 0.98
-    },
-    {
-     "w": "em",
-     "ini": 79.0,
-     "fim": 79.14,
-     "p": 0.99
-    },
-    {
-     "w": "volta",
-     "ini": 79.14,
-     "fim": 79.38,
-     "p": 1.0
-    },
-    {
-     "w": "da",
-     "ini": 79.38,
-     "fim": 79.62,
-     "p": 1.0
-    },
-    {
-     "w": "terra",
-     "ini": 79.62,
-     "fim": 79.98,
-     "p": 0.62
-    },
-    {
-     "w": "a",
-     "ini": 79.98,
-     "fim": 80.38,
-     "p": 0.77
-    },
-    {
-     "w": "26",
-     "ini": 80.38,
-     "fim": 80.92,
-     "p": 0.99
-    },
-    {
-     "w": "mil",
-     "ini": 80.92,
-     "fim": 81.64,
-     "p": 0.93
-    },
-    {
-     "w": "quilômetros",
-     "ini": 81.64,
-     "fim": 82.34,
-     "p": 0.92
-    },
-    {
-     "w": "por",
-     "ini": 82.34,
-     "fim": 82.62,
-     "p": 0.99
-    },
-    {
-     "w": "hora.",
-     "ini": 82.62,
-     "fim": 82.86,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 82.86,
-   "fim": 87.22,
-   "texto": "Nessa velocidade, dá para ir de São Paulo ao Rio em 50 segundos.",
-   "palavras": [
-    {
-     "w": "Nessa",
-     "ini": 82.86,
-     "fim": 83.46,
-     "p": 0.81
-    },
-    {
-     "w": "velocidade,",
-     "ini": 83.46,
-     "fim": 83.96,
-     "p": 1.0
-    },
-    {
-     "w": "dá",
-     "ini": 84.36,
-     "fim": 84.48,
-     "p": 0.95
-    },
-    {
-     "w": "para",
-     "ini": 84.48,
-     "fim": 84.64,
-     "p": 0.29
-    },
-    {
-     "w": "ir",
-     "ini": 84.64,
-     "fim": 84.78,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 84.78,
-     "fim": 84.92,
-     "p": 0.99
-    },
-    {
-     "w": "São",
-     "ini": 84.92,
-     "fim": 85.12,
-     "p": 0.95
-    },
-    {
-     "w": "Paulo",
-     "ini": 85.12,
-     "fim": 85.52,
-     "p": 0.99
-    },
-    {
-     "w": "ao",
-     "ini": 85.52,
-     "fim": 85.68,
-     "p": 0.94
-    },
-    {
-     "w": "Rio",
-     "ini": 85.68,
-     "fim": 85.9,
-     "p": 0.79
-    },
-    {
-     "w": "em",
-     "ini": 85.9,
-     "fim": 86.2,
-     "p": 0.89
-    },
-    {
-     "w": "50",
-     "ini": 86.2,
-     "fim": 86.7,
-     "p": 0.85
-    },
-    {
-     "w": "segundos.",
-     "ini": 86.7,
-     "fim": 87.22,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 87.68,
-   "fim": 89.28,
-   "texto": "No chão, outro problema.",
-   "palavras": [
-    {
-     "w": "No",
-     "ini": 87.68,
-     "fim": 87.92,
-     "p": 0.99
-    },
-    {
-     "w": "chão,",
-     "ini": 87.92,
-     "fim": 88.26,
-     "p": 1.0
-    },
-    {
-     "w": "outro",
-     "ini": 88.5,
-     "fim": 88.84,
-     "p": 0.99
-    },
-    {
-     "w": "problema.",
-     "ini": 88.84,
-     "fim": 89.28,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 89.66,
-   "fim": 93.84,
-   "texto": "Só tem uma torre que consegue pegar a nave, e ela estava ocupada.",
-   "palavras": [
-    {
-     "w": "Só",
-     "ini": 89.66,
-     "fim": 89.88,
-     "p": 0.99
-    },
-    {
-     "w": "tem",
-     "ini": 89.88,
-     "fim": 90.1,
-     "p": 0.99
-    },
-    {
-     "w": "uma",
-     "ini": 90.1,
-     "fim": 90.52,
-     "p": 0.94
-    },
-    {
-     "w": "torre",
-     "ini": 90.52,
-     "fim": 91.0,
-     "p": 0.98
-    },
-    {
-     "w": "que",
-     "ini": 91.0,
-     "fim": 91.12,
-     "p": 0.99
-    },
-    {
-     "w": "consegue",
-     "ini": 91.12,
-     "fim": 91.54,
-     "p": 1.0
-    },
-    {
-     "w": "pegar",
-     "ini": 91.54,
-     "fim": 91.84,
-     "p": 1.0
-    },
-    {
-     "w": "a",
-     "ini": 91.84,
-     "fim": 92.06,
-     "p": 1.0
-    },
-    {
-     "w": "nave,",
-     "ini": 92.06,
-     "fim": 92.34,
-     "p": 0.99
-    },
-    {
-     "w": "e",
-     "ini": 92.58,
-     "fim": 92.76,
-     "p": 0.98
-    },
-    {
-     "w": "ela",
-     "ini": 92.76,
-     "fim": 92.96,
-     "p": 1.0
-    },
-    {
-     "w": "estava",
-     "ini": 92.96,
-     "fim": 93.24,
-     "p": 0.85
-    },
-    {
-     "w": "ocupada.",
-     "ini": 93.24,
-     "fim": 93.84,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 94.14,
-   "fim": 98.94,
-   "texto": "Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres.",
-   "palavras": [
-    {
-     "w": "Então,",
-     "ini": 94.14,
-     "fim": 94.44,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 94.8,
-     "fim": 94.92,
-     "p": 1.0
-    },
-    {
-     "w": "manhã,",
-     "ini": 94.92,
-     "fim": 95.28,
-     "p": 0.99
-    },
-    {
-     "w": "tiraram",
-     "ini": 95.54,
-     "fim": 96.02,
-     "p": 0.97
-    },
-    {
-     "w": "o",
-     "ini": 96.02,
-     "fim": 96.22,
-     "p": 0.97
-    },
-    {
-     "w": "Super",
-     "ini": 96.22,
-     "fim": 96.46,
-     "p": 0.65
-    },
-    {
-     "w": "Heavy",
-     "ini": 96.46,
-     "fim": 96.76,
-     "p": 0.87
-    },
-    {
-     "w": "dali",
-     "ini": 96.76,
-     "fim": 97.12,
-     "p": 0.92
-    },
-    {
-     "w": "e",
-     "ini": 97.12,
-     "fim": 97.48,
-     "p": 0.95
-    },
-    {
-     "w": "deixaram",
-     "ini": 97.48,
-     "fim": 97.98,
-     "p": 0.99
-    },
-    {
-     "w": "os",
-     "ini": 97.98,
-     "fim": 98.18,
-     "p": 1.0
-    },
-    {
-     "w": "braços",
-     "ini": 98.18,
-     "fim": 98.52,
-     "p": 0.98
-    },
-    {
-     "w": "livres.",
-     "ini": 98.52,
-     "fim": 98.94,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 99.38,
-   "fim": 101.44,
-   "texto": "Igual o restaurante pequeno no domingo.",
-   "palavras": [
-    {
-     "w": "Igual",
-     "ini": 99.38,
-     "fim": 99.74,
-     "p": 0.96
-    },
-    {
-     "w": "o",
-     "ini": 99.74,
-     "fim": 99.94,
-     "p": 0.38
-    },
-    {
-     "w": "restaurante",
-     "ini": 99.94,
-     "fim": 100.38,
-     "p": 0.96
-    },
-    {
-     "w": "pequeno",
-     "ini": 100.38,
-     "fim": 100.86,
-     "p": 0.94
-    },
-    {
-     "w": "no",
-     "ini": 100.86,
-     "fim": 101.02,
-     "p": 0.95
-    },
-    {
-     "w": "domingo.",
-     "ini": 101.02,
-     "fim": 101.44,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 101.78,
-   "fim": 103.56,
-   "texto": "Libera a mesa, que tem gente esperando.",
-   "palavras": [
-    {
-     "w": "Libera",
-     "ini": 101.78,
-     "fim": 102.14,
-     "p": 0.95
-    },
-    {
-     "w": "a",
-     "ini": 102.14,
-     "fim": 102.2,
-     "p": 0.99
-    },
-    {
-     "w": "mesa,",
-     "ini": 102.2,
-     "fim": 102.48,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 102.62,
-     "fim": 102.74,
-     "p": 0.99
-    },
-    {
-     "w": "tem",
-     "ini": 102.74,
-     "fim": 102.92,
-     "p": 0.99
-    },
-    {
-     "w": "gente",
-     "ini": 102.92,
-     "fim": 103.22,
-     "p": 1.0
-    },
-    {
-     "w": "esperando.",
-     "ini": 103.22,
-     "fim": 103.56,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 104.1,
-   "fim": 107.8,
-   "texto": "22 de dezembro, 10 para 4 da tarde em Brasília.",
-   "palavras": [
-    {
-     "w": "22",
-     "ini": 104.1,
-     "fim": 104.56,
-     "p": 0.97
-    },
-    {
-     "w": "de",
-     "ini": 104.56,
-     "fim": 104.96,
-     "p": 0.99
-    },
-    {
-     "w": "dezembro,",
-     "ini": 104.96,
-     "fim": 105.52,
-     "p": 0.95
-    },
-    {
-     "w": "10",
-     "ini": 105.8,
-     "fim": 106.04,
-     "p": 0.97
-    },
-    {
-     "w": "para",
-     "ini": 106.04,
-     "fim": 106.22,
-     "p": 0.55
-    },
-    {
-     "w": "4",
-     "ini": 106.22,
-     "fim": 106.64,
-     "p": 0.48
-    },
-    {
-     "w": "da",
-     "ini": 106.64,
-     "fim": 106.86,
-     "p": 0.94
-    },
-    {
-     "w": "tarde",
-     "ini": 106.86,
-     "fim": 107.16,
-     "p": 1.0
-    },
-    {
-     "w": "em",
-     "ini": 107.16,
-     "fim": 107.32,
-     "p": 0.87
-    },
-    {
-     "w": "Brasília.",
-     "ini": 107.32,
-     "fim": 107.8,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 107.8,
-   "fim": 113.86,
-   "texto": "Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga um motor.",
-   "palavras": [
-    {
-     "w": "Do",
-     "ini": 107.8,
-     "fim": 108.28,
-     "p": 0.26
-    },
-    {
-     "w": "outro",
-     "ini": 108.28,
-     "fim": 108.6,
-     "p": 1.0
-    },
-    {
-     "w": "lado",
-     "ini": 108.6,
-     "fim": 108.84,
-     "p": 1.0
-    },
-    {
-     "w": "do",
-     "ini": 108.84,
-     "fim": 109.02,
-     "p": 0.99
-    },
-    {
-     "w": "mundo,",
-     "ini": 109.02,
-     "fim": 109.32,
-     "p": 0.99
-    },
-    {
-     "w": "em",
-     "ini": 109.58,
-     "fim": 109.7,
-     "p": 0.98
-    },
-    {
-     "w": "cima",
-     "ini": 109.7,
-     "fim": 110.08,
-     "p": 1.0
-    },
-    {
-     "w": "do",
-     "ini": 110.08,
-     "fim": 110.24,
-     "p": 1.0
-    },
-    {
-     "w": "Oceano",
-     "ini": 110.24,
-     "fim": 110.6,
-     "p": 0.85
-    },
-    {
-     "w": "Índico,",
-     "ini": 110.6,
-     "fim": 111.04,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 111.42,
-     "fim": 111.48,
-     "p": 0.98
-    },
-    {
-     "w": "nave",
-     "ini": 111.48,
-     "fim": 111.7,
-     "p": 0.98
-    },
-    {
-     "w": "vira",
-     "ini": 111.7,
-     "fim": 112.16,
-     "p": 0.92
-    },
-    {
-     "w": "de",
-     "ini": 112.16,
-     "fim": 112.26,
-     "p": 1.0
-    },
-    {
-     "w": "costas",
-     "ini": 112.26,
-     "fim": 112.84,
-     "p": 0.99
-    },
-    {
-     "w": "e",
-     "ini": 112.84,
-     "fim": 113.08,
-     "p": 0.98
-    },
-    {
-     "w": "liga",
-     "ini": 113.08,
-     "fim": 113.4,
-     "p": 0.99
-    },
-    {
-     "w": "um",
-     "ini": 113.4,
-     "fim": 113.56,
-     "p": 0.73
-    },
-    {
-     "w": "motor.",
-     "ini": 113.56,
-     "fim": 113.86,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 114.34,
-   "fim": 115.06,
-   "texto": "10 segundos.",
-   "palavras": [
-    {
-     "w": "10",
-     "ini": 114.34,
-     "fim": 114.66,
-     "p": 0.55
-    },
-    {
-     "w": "segundos.",
-     "ini": 114.66,
-     "fim": 115.06,
-     "p": 0.97
-    }
-   ]
-  },
-  {
-   "ini": 115.62,
-   "fim": 119.04,
-   "texto": "É só isso que separe estar em órbita de estar caindo.",
-   "palavras": [
-    {
-     "w": "É",
-     "ini": 115.62,
-     "fim": 115.76,
-     "p": 0.98
-    },
-    {
-     "w": "só",
-     "ini": 115.76,
-     "fim": 116.04,
-     "p": 1.0
-    },
-    {
-     "w": "isso",
-     "ini": 116.04,
-     "fim": 116.34,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 116.34,
-     "fim": 116.52,
-     "p": 0.99
-    },
-    {
-     "w": "separe",
-     "ini": 116.52,
-     "fim": 117.0,
-     "p": 0.85
-    },
-    {
-     "w": "estar",
-     "ini": 117.0,
-     "fim": 117.3,
-     "p": 0.88
-    },
-    {
-     "w": "em",
-     "ini": 117.3,
-     "fim": 117.5,
-     "p": 1.0
-    },
-    {
-     "w": "órbita",
-     "ini": 117.5,
-     "fim": 117.94,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 117.94,
-     "fim": 118.28,
-     "p": 0.91
-    },
-    {
-     "w": "estar",
-     "ini": 118.28,
-     "fim": 118.56,
-     "p": 0.98
-    },
-    {
-     "w": "caindo.",
-     "ini": 118.56,
-     "fim": 119.04,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 119.38,
-   "fim": 121.04,
-   "texto": "Agora não tem mais volta.",
-   "palavras": [
-    {
-     "w": "Agora",
-     "ini": 119.38,
-     "fim": 119.78,
-     "p": 0.99
-    },
-    {
-     "w": "não",
-     "ini": 119.78,
-     "fim": 120.22,
-     "p": 0.49
-    },
-    {
-     "w": "tem",
-     "ini": 120.22,
-     "fim": 120.5,
-     "p": 0.99
-    },
-    {
-     "w": "mais",
-     "ini": 120.5,
-     "fim": 120.72,
-     "p": 1.0
-    },
-    {
-     "w": "volta.",
-     "ini": 120.72,
-     "fim": 121.04,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 121.42,
-   "fim": 123.14,
-   "texto": "Ou melhor, só tem volta.",
-   "palavras": [
-    {
-     "w": "Ou",
-     "ini": 121.42,
-     "fim": 121.56,
-     "p": 0.98
-    },
-    {
-     "w": "melhor,",
-     "ini": 121.56,
-     "fim": 121.74,
-     "p": 0.99
-    },
-    {
-     "w": "só",
-     "ini": 122.24,
-     "fim": 122.42,
-     "p": 1.0
-    },
-    {
-     "w": "tem",
-     "ini": 122.42,
-     "fim": 122.76,
-     "p": 0.99
-    },
-    {
-     "w": "volta.",
-     "ini": 122.76,
-     "fim": 123.14,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 123.6,
-   "fim": 126.22,
-   "texto": "Meia hora depois, ela bate na atmosfera.",
-   "palavras": [
-    {
-     "w": "Meia",
-     "ini": 123.6,
-     "fim": 123.88,
-     "p": 0.99
-    },
-    {
-     "w": "hora",
-     "ini": 123.88,
-     "fim": 124.1,
-     "p": 0.98
-    },
-    {
-     "w": "depois,",
-     "ini": 124.1,
-     "fim": 124.44,
-     "p": 0.99
-    },
-    {
-     "w": "ela",
-     "ini": 124.76,
-     "fim": 124.96,
-     "p": 1.0
-    },
-    {
-     "w": "bate",
-     "ini": 124.96,
-     "fim": 125.44,
-     "p": 0.99
-    },
-    {
-     "w": "na",
-     "ini": 125.44,
-     "fim": 125.6,
-     "p": 0.99
-    },
-    {
-     "w": "atmosfera.",
-     "ini": 125.6,
-     "fim": 126.22,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 126.56,
-   "fim": 130.16,
-   "texto": "É tão rápido que o ar da frente não tem tempo de sair do caminho.",
-   "palavras": [
-    {
-     "w": "É",
-     "ini": 126.56,
-     "fim": 126.72,
-     "p": 0.99
-    },
-    {
-     "w": "tão",
-     "ini": 126.72,
-     "fim": 126.98,
-     "p": 1.0
-    },
-    {
-     "w": "rápido",
-     "ini": 126.98,
-     "fim": 127.42,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 127.42,
-     "fim": 127.78,
-     "p": 0.91
-    },
-    {
-     "w": "o",
-     "ini": 127.78,
-     "fim": 127.94,
-     "p": 0.99
-    },
-    {
-     "w": "ar",
-     "ini": 127.94,
-     "fim": 128.08,
-     "p": 0.98
-    },
-    {
-     "w": "da",
-     "ini": 128.08,
-     "fim": 128.18,
-     "p": 0.99
-    },
-    {
-     "w": "frente",
-     "ini": 128.18,
-     "fim": 128.5,
-     "p": 1.0
-    },
-    {
-     "w": "não",
-     "ini": 128.5,
-     "fim": 128.76,
-     "p": 1.0
-    },
-    {
-     "w": "tem",
-     "ini": 128.76,
-     "fim": 128.94,
-     "p": 1.0
-    },
-    {
-     "w": "tempo",
-     "ini": 128.94,
-     "fim": 129.34,
+     "w": "depois",
+     "ini": 35.78,
+     "fim": 36.34,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 129.34,
-     "fim": 129.48,
+     "ini": 36.34,
+     "fim": 36.54,
      "p": 1.0
     },
     {
      "w": "sair",
-     "ini": 129.48,
-     "fim": 129.7,
-     "p": 1.0
-    },
-    {
-     "w": "do",
-     "ini": 129.7,
-     "fim": 129.86,
+     "ini": 36.54,
+     "fim": 36.8,
      "p": 0.99
     },
     {
-     "w": "caminho.",
-     "ini": 129.86,
-     "fim": 130.16,
+     "w": "do",
+     "ini": 36.8,
+     "fim": 36.98,
+     "p": 0.98
+    },
+    {
+     "w": "Texas,",
+     "ini": 36.98,
+     "fim": 37.34,
+     "p": 0.98
+    },
+    {
+     "w": "já",
+     "ini": 37.78,
+     "fim": 37.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 37.94,
+     "fim": 38.1,
+     "p": 0.99
+    },
+    {
+     "w": "noite",
+     "ini": 38.1,
+     "fim": 38.42,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 38.42,
+     "fim": 38.66,
+     "p": 0.71
+    },
+    {
+     "w": "nosso",
+     "ini": 38.66,
+     "fim": 38.94,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 38.94,
+     "fim": 39.22,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 39.22,
+     "fim": 39.4,
+     "p": 0.99
+    },
+    {
+     "w": "mapa,",
+     "ini": 39.4,
+     "fim": 39.66,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 130.58,
-   "fim": 133.12,
-   "texto": "Ele é esmagado e vira fogo.",
+   "ini": 40.06,
+   "fim": 43.74,
+   "texto": "ela passou por cima de um lugar que você conhece, o Nordeste.",
    "palavras": [
     {
-     "w": "Ele",
-     "ini": 130.58,
-     "fim": 130.78,
-     "p": 0.98
+     "w": "ela",
+     "ini": 40.06,
+     "fim": 40.16,
+     "p": 0.99
     },
     {
-     "w": "é",
-     "ini": 130.78,
-     "fim": 130.9,
+     "w": "passou",
+     "ini": 40.16,
+     "fim": 40.44,
      "p": 1.0
     },
     {
-     "w": "esmagado",
-     "ini": 130.9,
-     "fim": 131.7,
+     "w": "por",
+     "ini": 40.44,
+     "fim": 40.66,
+     "p": 1.0
+    },
+    {
+     "w": "cima",
+     "ini": 40.66,
+     "fim": 40.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 40.96,
+     "fim": 41.12,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 41.12,
+     "fim": 41.22,
+     "p": 1.0
+    },
+    {
+     "w": "lugar",
+     "ini": 41.22,
+     "fim": 41.5,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 41.5,
+     "fim": 41.68,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 41.68,
+     "fim": 41.98,
+     "p": 1.0
+    },
+    {
+     "w": "conhece,",
+     "ini": 41.98,
+     "fim": 42.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 42.96,
+     "fim": 43.06,
+     "p": 0.97
+    },
+    {
+     "w": "Nordeste.",
+     "ini": 43.06,
+     "fim": 43.74,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 44.12,
+   "fim": 45.78,
+   "texto": "Era isso que o povo estava filmando.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 44.12,
+     "fim": 44.3,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 44.3,
+     "fim": 44.62,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 44.62,
+     "fim": 44.78,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 44.78,
+     "fim": 44.88,
+     "p": 1.0
+    },
+    {
+     "w": "povo",
+     "ini": 44.88,
+     "fim": 45.0,
+     "p": 0.98
+    },
+    {
+     "w": "estava",
+     "ini": 45.0,
+     "fim": 45.26,
+     "p": 1.0
+    },
+    {
+     "w": "filmando.",
+     "ini": 45.26,
+     "fim": 45.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.18,
+   "fim": 52.58,
+   "texto": "No chão, já era noite, mas lá no alto, há mais de 200 quilômetros, ainda batia sol.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 46.18,
+     "fim": 46.34,
+     "p": 0.99
+    },
+    {
+     "w": "chão,",
+     "ini": 46.34,
+     "fim": 46.7,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 46.88,
+     "fim": 47.08,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 47.08,
+     "fim": 47.26,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 47.26,
+     "fim": 47.66,
+     "p": 0.72
+    },
+    {
+     "w": "mas",
+     "ini": 48.02,
+     "fim": 48.22,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 48.22,
+     "fim": 48.56,
+     "p": 0.9
+    },
+    {
+     "w": "no",
+     "ini": 48.56,
+     "fim": 48.74,
+     "p": 0.99
+    },
+    {
+     "w": "alto,",
+     "ini": 48.74,
+     "fim": 49.04,
+     "p": 0.98
+    },
+    {
+     "w": "há",
+     "ini": 49.32,
+     "fim": 49.42,
+     "p": 0.73
+    },
+    {
+     "w": "mais",
+     "ini": 49.42,
+     "fim": 49.6,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 49.6,
+     "fim": 49.78,
+     "p": 0.99
+    },
+    {
+     "w": "200",
+     "ini": 49.78,
+     "fim": 50.32,
+     "p": 0.98
+    },
+    {
+     "w": "quilômetros,",
+     "ini": 50.32,
+     "fim": 51.0,
+     "p": 0.89
+    },
+    {
+     "w": "ainda",
+     "ini": 51.34,
+     "fim": 51.7,
+     "p": 0.99
+    },
+    {
+     "w": "batia",
+     "ini": 51.7,
+     "fim": 52.24,
+     "p": 0.92
+    },
+    {
+     "w": "sol.",
+     "ini": 52.24,
+     "fim": 52.58,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 52.94,
+   "fim": 58.36,
+   "texto": "A nave brilhou, e o gás que ela soltava acendeu no escuro, feito um leque de luz.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 52.94,
+     "fim": 53.08,
+     "p": 1.0
+    },
+    {
+     "w": "nave",
+     "ini": 53.08,
+     "fim": 53.34,
+     "p": 1.0
+    },
+    {
+     "w": "brilhou,",
+     "ini": 53.34,
+     "fim": 53.94,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 54.28,
+     "fim": 54.4,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 54.4,
+     "fim": 54.52,
+     "p": 1.0
+    },
+    {
+     "w": "gás",
+     "ini": 54.52,
+     "fim": 54.76,
+     "p": 0.75
+    },
+    {
+     "w": "que",
+     "ini": 54.76,
+     "fim": 54.88,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 54.88,
+     "fim": 55.0,
+     "p": 0.99
+    },
+    {
+     "w": "soltava",
+     "ini": 55.0,
+     "fim": 55.5,
+     "p": 0.99
+    },
+    {
+     "w": "acendeu",
+     "ini": 55.5,
+     "fim": 56.16,
+     "p": 0.9
+    },
+    {
+     "w": "no",
+     "ini": 56.16,
+     "fim": 56.38,
+     "p": 0.99
+    },
+    {
+     "w": "escuro,",
+     "ini": 56.38,
+     "fim": 56.92,
+     "p": 0.99
+    },
+    {
+     "w": "feito",
+     "ini": 57.1,
+     "fim": 57.38,
+     "p": 0.85
+    },
+    {
+     "w": "um",
+     "ini": 57.38,
+     "fim": 57.64,
+     "p": 0.99
+    },
+    {
+     "w": "leque",
+     "ini": 57.64,
+     "fim": 57.96,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 57.96,
+     "fim": 58.14,
+     "p": 1.0
+    },
+    {
+     "w": "luz.",
+     "ini": 58.14,
+     "fim": 58.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 58.36,
+   "fim": 61.84,
+   "texto": "Minutos depois, um motor ligou por 20 segundos.",
+   "palavras": [
+    {
+     "w": "Minutos",
+     "ini": 58.36,
+     "fim": 59.28,
+     "p": 0.84
+    },
+    {
+     "w": "depois,",
+     "ini": 59.28,
+     "fim": 59.58,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 60.02,
+     "fim": 60.18,
+     "p": 0.79
+    },
+    {
+     "w": "motor",
+     "ini": 60.18,
+     "fim": 60.42,
+     "p": 1.0
+    },
+    {
+     "w": "ligou",
+     "ini": 60.42,
+     "fim": 60.8,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 60.8,
+     "fim": 61.04,
+     "p": 1.0
+    },
+    {
+     "w": "20",
+     "ini": 61.04,
+     "fim": 61.4,
+     "p": 0.94
+    },
+    {
+     "w": "segundos.",
+     "ini": 61.4,
+     "fim": 61.84,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 62.28,
+   "fim": 63.88,
+   "texto": "E pronto, em órbita.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 62.28,
+     "fim": 62.5,
+     "p": 0.97
+    },
+    {
+     "w": "pronto,",
+     "ini": 62.5,
+     "fim": 62.78,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 63.26,
+     "fim": 63.46,
+     "p": 1.0
+    },
+    {
+     "w": "órbita.",
+     "ini": 63.46,
+     "fim": 63.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 64.3,
+   "fim": 70.92,
+   "texto": "Aí ela abriu uma portinha e foi soltando 24 satélites, 1 por 1, igual o balinha de dispenser.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 64.3,
+     "fim": 64.56,
+     "p": 0.94
+    },
+    {
+     "w": "ela",
+     "ini": 64.56,
+     "fim": 64.78,
+     "p": 0.73
+    },
+    {
+     "w": "abriu",
+     "ini": 64.78,
+     "fim": 65.12,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 65.12,
+     "fim": 65.22,
+     "p": 0.99
+    },
+    {
+     "w": "portinha",
+     "ini": 65.22,
+     "fim": 65.74,
      "p": 0.96
     },
     {
      "w": "e",
-     "ini": 131.7,
-     "fim": 132.04,
+     "ini": 65.74,
+     "fim": 66.0,
      "p": 0.92
     },
     {
+     "w": "foi",
+     "ini": 66.0,
+     "fim": 66.14,
+     "p": 1.0
+    },
+    {
+     "w": "soltando",
+     "ini": 66.14,
+     "fim": 66.64,
+     "p": 0.99
+    },
+    {
+     "w": "24",
+     "ini": 66.64,
+     "fim": 67.46,
+     "p": 0.99
+    },
+    {
+     "w": "satélites,",
+     "ini": 67.46,
+     "fim": 68.24,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 68.56,
+     "fim": 68.8,
+     "p": 0.36
+    },
+    {
+     "w": "por",
+     "ini": 68.8,
+     "fim": 68.96,
+     "p": 0.75
+    },
+    {
+     "w": "1,",
+     "ini": 68.96,
+     "fim": 69.22,
+     "p": 0.95
+    },
+    {
+     "w": "igual",
+     "ini": 69.38,
+     "fim": 69.68,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 69.68,
+     "fim": 69.9,
+     "p": 0.51
+    },
+    {
+     "w": "balinha",
+     "ini": 69.9,
+     "fim": 70.24,
+     "p": 0.81
+    },
+    {
+     "w": "de",
+     "ini": 70.24,
+     "fim": 70.4,
+     "p": 1.0
+    },
+    {
+     "w": "dispenser.",
+     "ini": 70.4,
+     "fim": 70.92,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 71.32,
+   "fim": 75.78,
+   "texto": "E três deles tinham câmera, para virar para trás e fotografar a própria nave,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 71.32,
+     "fim": 71.48,
+     "p": 0.98
+    },
+    {
+     "w": "três",
+     "ini": 71.48,
+     "fim": 71.86,
+     "p": 0.81
+    },
+    {
+     "w": "deles",
+     "ini": 71.86,
+     "fim": 72.16,
+     "p": 0.99
+    },
+    {
+     "w": "tinham",
+     "ini": 72.16,
+     "fim": 72.48,
+     "p": 0.99
+    },
+    {
+     "w": "câmera,",
+     "ini": 72.48,
+     "fim": 72.9,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 73.14,
+     "fim": 73.28,
+     "p": 0.43
+    },
+    {
+     "w": "virar",
+     "ini": 73.28,
+     "fim": 73.58,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 73.58,
+     "fim": 73.72,
+     "p": 0.82
+    },
+    {
+     "w": "trás",
+     "ini": 73.72,
+     "fim": 74.04,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 74.04,
+     "fim": 74.28,
+     "p": 0.97
+    },
+    {
+     "w": "fotografar",
+     "ini": 74.28,
+     "fim": 74.88,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 74.88,
+     "fim": 75.04,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 75.04,
+     "fim": 75.3,
+     "p": 1.0
+    },
+    {
+     "w": "nave,",
+     "ini": 75.3,
+     "fim": 75.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 75.98,
+   "fim": 77.38,
+   "texto": "procurando peça faltando.",
+   "palavras": [
+    {
+     "w": "procurando",
+     "ini": 75.98,
+     "fim": 76.5,
+     "p": 1.0
+    },
+    {
+     "w": "peça",
+     "ini": 76.5,
+     "fim": 76.86,
+     "p": 0.88
+    },
+    {
+     "w": "faltando.",
+     "ini": 76.86,
+     "fim": 77.38,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 77.74,
+   "fim": 79.5,
+   "texto": "E aí começa a espera.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 77.74,
+     "fim": 77.92,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 77.92,
+     "fim": 78.2,
+     "p": 0.98
+    },
+    {
+     "w": "começa",
+     "ini": 78.2,
+     "fim": 78.74,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 78.74,
+     "fim": 79.06,
+     "p": 0.99
+    },
+    {
+     "w": "espera.",
+     "ini": 79.06,
+     "fim": 79.5,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 79.96,
+   "fim": 85.78,
+   "texto": "Quase 22 horas girando em volta da Terra a 26 mil quilômetros por hora.",
+   "palavras": [
+    {
+     "w": "Quase",
+     "ini": 79.96,
+     "fim": 80.3,
+     "p": 0.99
+    },
+    {
+     "w": "22",
+     "ini": 80.3,
+     "fim": 80.94,
+     "p": 0.58
+    },
+    {
+     "w": "horas",
+     "ini": 80.94,
+     "fim": 81.62,
+     "p": 0.98
+    },
+    {
+     "w": "girando",
+     "ini": 81.62,
+     "fim": 82.18,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 82.18,
+     "fim": 82.32,
+     "p": 0.99
+    },
+    {
+     "w": "volta",
+     "ini": 82.32,
+     "fim": 82.54,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 82.54,
+     "fim": 82.78,
+     "p": 1.0
+    },
+    {
+     "w": "Terra",
+     "ini": 82.78,
+     "fim": 83.1,
+     "p": 0.46
+    },
+    {
+     "w": "a",
+     "ini": 83.1,
+     "fim": 83.48,
+     "p": 0.73
+    },
+    {
+     "w": "26",
+     "ini": 83.48,
+     "fim": 84.1,
+     "p": 0.99
+    },
+    {
+     "w": "mil",
+     "ini": 84.1,
+     "fim": 84.62,
+     "p": 0.91
+    },
+    {
+     "w": "quilômetros",
+     "ini": 84.62,
+     "fim": 85.28,
+     "p": 0.86
+    },
+    {
+     "w": "por",
+     "ini": 85.28,
+     "fim": 85.56,
+     "p": 0.99
+    },
+    {
+     "w": "hora.",
+     "ini": 85.56,
+     "fim": 85.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 85.78,
+   "fim": 90.22,
+   "texto": "Nessa velocidade, dá para ir de São Paulo ao Rio em 50 segundos.",
+   "palavras": [
+    {
+     "w": "Nessa",
+     "ini": 85.78,
+     "fim": 86.4,
+     "p": 0.79
+    },
+    {
+     "w": "velocidade,",
+     "ini": 86.4,
+     "fim": 86.9,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 87.32,
+     "fim": 87.44,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 87.44,
+     "fim": 87.6,
+     "p": 0.29
+    },
+    {
+     "w": "ir",
+     "ini": 87.6,
+     "fim": 87.74,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 87.74,
+     "fim": 87.88,
+     "p": 0.99
+    },
+    {
+     "w": "São",
+     "ini": 87.88,
+     "fim": 88.08,
+     "p": 0.95
+    },
+    {
+     "w": "Paulo",
+     "ini": 88.08,
+     "fim": 88.48,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 88.48,
+     "fim": 88.64,
+     "p": 0.96
+    },
+    {
+     "w": "Rio",
+     "ini": 88.64,
+     "fim": 88.86,
+     "p": 0.79
+    },
+    {
+     "w": "em",
+     "ini": 88.86,
+     "fim": 89.16,
+     "p": 0.93
+    },
+    {
+     "w": "50",
+     "ini": 89.16,
+     "fim": 89.68,
+     "p": 0.86
+    },
+    {
+     "w": "segundos.",
+     "ini": 89.68,
+     "fim": 90.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 90.68,
+   "fim": 92.28,
+   "texto": "No chão, outro problema.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 90.68,
+     "fim": 90.94,
+     "p": 0.99
+    },
+    {
+     "w": "chão,",
+     "ini": 90.94,
+     "fim": 91.32,
+     "p": 1.0
+    },
+    {
+     "w": "outro",
+     "ini": 91.58,
+     "fim": 91.88,
+     "p": 0.99
+    },
+    {
+     "w": "problema.",
+     "ini": 91.88,
+     "fim": 92.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 92.68,
+   "fim": 96.78,
+   "texto": "Só tem uma torre que consegue pegar a nave, e ela estava ocupada.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 92.68,
+     "fim": 92.9,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 92.9,
+     "fim": 93.12,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 93.12,
+     "fim": 93.5,
+     "p": 0.96
+    },
+    {
+     "w": "torre",
+     "ini": 93.5,
+     "fim": 93.94,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 93.94,
+     "fim": 94.06,
+     "p": 0.99
+    },
+    {
+     "w": "consegue",
+     "ini": 94.06,
+     "fim": 94.48,
+     "p": 0.99
+    },
+    {
+     "w": "pegar",
+     "ini": 94.48,
+     "fim": 94.8,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 94.8,
+     "fim": 95.04,
+     "p": 0.99
+    },
+    {
+     "w": "nave,",
+     "ini": 95.04,
+     "fim": 95.32,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 95.54,
+     "fim": 95.72,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 95.72,
+     "fim": 95.94,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 95.94,
+     "fim": 96.24,
+     "p": 0.8
+    },
+    {
+     "w": "ocupada.",
+     "ini": 96.24,
+     "fim": 96.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 97.1,
+   "fim": 101.72,
+   "texto": "Então, de manhã, tiraram o Super Heavy dali e deixaram os braços livres.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 97.1,
+     "fim": 97.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 97.74,
+     "fim": 97.86,
+     "p": 1.0
+    },
+    {
+     "w": "manhã,",
+     "ini": 97.86,
+     "fim": 98.2,
+     "p": 0.99
+    },
+    {
+     "w": "tiraram",
+     "ini": 98.46,
+     "fim": 98.94,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 98.94,
+     "fim": 99.12,
+     "p": 0.97
+    },
+    {
+     "w": "Super",
+     "ini": 99.12,
+     "fim": 99.32,
+     "p": 0.67
+    },
+    {
+     "w": "Heavy",
+     "ini": 99.32,
+     "fim": 99.6,
+     "p": 0.83
+    },
+    {
+     "w": "dali",
+     "ini": 99.6,
+     "fim": 99.98,
+     "p": 0.88
+    },
+    {
+     "w": "e",
+     "ini": 99.98,
+     "fim": 100.28,
+     "p": 0.92
+    },
+    {
+     "w": "deixaram",
+     "ini": 100.28,
+     "fim": 100.78,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 100.78,
+     "fim": 100.96,
+     "p": 1.0
+    },
+    {
+     "w": "braços",
+     "ini": 100.96,
+     "fim": 101.28,
+     "p": 0.98
+    },
+    {
+     "w": "livres.",
+     "ini": 101.28,
+     "fim": 101.72,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 102.14,
+   "fim": 104.2,
+   "texto": "Igual o restaurante pequeno no domingo.",
+   "palavras": [
+    {
+     "w": "Igual",
+     "ini": 102.14,
+     "fim": 102.48,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 102.48,
+     "fim": 102.7,
+     "p": 0.74
+    },
+    {
+     "w": "restaurante",
+     "ini": 102.7,
+     "fim": 103.18,
+     "p": 0.95
+    },
+    {
+     "w": "pequeno",
+     "ini": 103.18,
+     "fim": 103.64,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 103.64,
+     "fim": 103.78,
+     "p": 0.94
+    },
+    {
+     "w": "domingo.",
+     "ini": 103.78,
+     "fim": 104.2,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 104.56,
+   "fim": 106.42,
+   "texto": "Libera a mesa, que tem gente esperando.",
+   "palavras": [
+    {
+     "w": "Libera",
+     "ini": 104.56,
+     "fim": 104.96,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 104.96,
+     "fim": 105.02,
+     "p": 0.99
+    },
+    {
+     "w": "mesa,",
+     "ini": 105.02,
+     "fim": 105.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 105.52,
+     "fim": 105.6,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 105.6,
+     "fim": 105.78,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 105.78,
+     "fim": 106.06,
+     "p": 1.0
+    },
+    {
+     "w": "esperando.",
+     "ini": 106.06,
+     "fim": 106.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 106.96,
+   "fim": 110.58,
+   "texto": "22 de dezembro, 10 para as 4 da tarde em Brasília.",
+   "palavras": [
+    {
+     "w": "22",
+     "ini": 106.96,
+     "fim": 107.4,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 107.4,
+     "fim": 107.84,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 107.84,
+     "fim": 108.36,
+     "p": 0.94
+    },
+    {
+     "w": "10",
+     "ini": 108.6,
+     "fim": 108.9,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 108.9,
+     "fim": 109.04,
+     "p": 0.38
+    },
+    {
+     "w": "as",
+     "ini": 109.04,
+     "fim": 109.18,
+     "p": 0.43
+    },
+    {
+     "w": "4",
+     "ini": 109.18,
+     "fim": 109.42,
+     "p": 0.68
+    },
+    {
+     "w": "da",
+     "ini": 109.42,
+     "fim": 109.66,
+     "p": 0.95
+    },
+    {
+     "w": "tarde",
+     "ini": 109.66,
+     "fim": 109.96,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 109.96,
+     "fim": 110.1,
+     "p": 0.89
+    },
+    {
+     "w": "Brasília.",
+     "ini": 110.1,
+     "fim": 110.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 110.58,
+   "fim": 116.52,
+   "texto": "Do outro lado do mundo, em cima do Oceano Índico, a nave vira de costas e liga o motor.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 110.58,
+     "fim": 111.08,
+     "p": 0.23
+    },
+    {
+     "w": "outro",
+     "ini": 111.08,
+     "fim": 111.42,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 111.42,
+     "fim": 111.66,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 111.66,
+     "fim": 111.84,
+     "p": 1.0
+    },
+    {
+     "w": "mundo,",
+     "ini": 111.84,
+     "fim": 112.12,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 112.36,
+     "fim": 112.48,
+     "p": 0.97
+    },
+    {
+     "w": "cima",
+     "ini": 112.48,
+     "fim": 112.86,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 112.86,
+     "fim": 113.02,
+     "p": 0.99
+    },
+    {
+     "w": "Oceano",
+     "ini": 113.02,
+     "fim": 113.38,
+     "p": 0.9
+    },
+    {
+     "w": "Índico,",
+     "ini": 113.38,
+     "fim": 113.82,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 114.16,
+     "fim": 114.26,
+     "p": 0.98
+    },
+    {
+     "w": "nave",
+     "ini": 114.26,
+     "fim": 114.46,
+     "p": 0.98
+    },
+    {
      "w": "vira",
-     "ini": 132.04,
-     "fim": 132.46,
+     "ini": 114.46,
+     "fim": 114.9,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 114.9,
+     "fim": 115.0,
+     "p": 1.0
+    },
+    {
+     "w": "costas",
+     "ini": 115.0,
+     "fim": 115.54,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 115.54,
+     "fim": 115.76,
+     "p": 0.97
+    },
+    {
+     "w": "liga",
+     "ini": 115.76,
+     "fim": 116.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 116.08,
+     "fim": 116.2,
+     "p": 0.94
+    },
+    {
+     "w": "motor.",
+     "ini": 116.2,
+     "fim": 116.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 117.04,
+   "fim": 117.78,
+   "texto": "10 segundos.",
+   "palavras": [
+    {
+     "w": "10",
+     "ini": 117.04,
+     "fim": 117.4,
+     "p": 0.35
+    },
+    {
+     "w": "segundos.",
+     "ini": 117.4,
+     "fim": 117.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 118.3,
+   "fim": 121.68,
+   "texto": "É só isso que separe estar em órbita de estar caindo.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 118.3,
+     "fim": 118.44,
+     "p": 0.98
+    },
+    {
+     "w": "só",
+     "ini": 118.44,
+     "fim": 118.76,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 118.76,
+     "fim": 119.06,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 119.06,
+     "fim": 119.24,
+     "p": 0.99
+    },
+    {
+     "w": "separe",
+     "ini": 119.24,
+     "fim": 119.66,
+     "p": 0.91
+    },
+    {
+     "w": "estar",
+     "ini": 119.66,
+     "fim": 119.94,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 119.94,
+     "fim": 120.14,
+     "p": 1.0
+    },
+    {
+     "w": "órbita",
+     "ini": 120.14,
+     "fim": 120.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 120.54,
+     "fim": 120.9,
+     "p": 0.92
+    },
+    {
+     "w": "estar",
+     "ini": 120.9,
+     "fim": 121.18,
+     "p": 0.97
+    },
+    {
+     "w": "caindo.",
+     "ini": 121.18,
+     "fim": 121.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 122.06,
+   "fim": 123.86,
+   "texto": "Agora, não tem mais volta.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 122.06,
+     "fim": 122.54,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 122.94,
+     "fim": 123.0,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 123.0,
+     "fim": 123.3,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 123.3,
+     "fim": 123.52,
+     "p": 1.0
+    },
+    {
+     "w": "volta.",
+     "ini": 123.52,
+     "fim": 123.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 124.26,
+   "fim": 126.06,
+   "texto": "Ou melhor, só tem volta.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 124.26,
+     "fim": 124.4,
+     "p": 0.98
+    },
+    {
+     "w": "melhor,",
+     "ini": 124.4,
+     "fim": 124.58,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 125.14,
+     "fim": 125.3,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 125.3,
+     "fim": 125.68,
+     "p": 0.99
+    },
+    {
+     "w": "volta.",
+     "ini": 125.68,
+     "fim": 126.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 126.54,
+   "fim": 129.22,
+   "texto": "Meia hora depois, ela bate na atmosfera.",
+   "palavras": [
+    {
+     "w": "Meia",
+     "ini": 126.54,
+     "fim": 126.92,
+     "p": 0.99
+    },
+    {
+     "w": "hora",
+     "ini": 126.92,
+     "fim": 127.12,
+     "p": 0.98
+    },
+    {
+     "w": "depois,",
+     "ini": 127.12,
+     "fim": 127.44,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 127.8,
+     "fim": 128.0,
+     "p": 1.0
+    },
+    {
+     "w": "bate",
+     "ini": 128.0,
+     "fim": 128.46,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 128.46,
+     "fim": 128.64,
+     "p": 0.99
+    },
+    {
+     "w": "atmosfera.",
+     "ini": 128.64,
+     "fim": 129.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 129.58,
+   "fim": 133.2,
+   "texto": "É tão rápido que o ar da frente não tem tempo de sair do caminho.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 129.58,
+     "fim": 129.7,
+     "p": 0.99
+    },
+    {
+     "w": "tão",
+     "ini": 129.7,
+     "fim": 130.0,
+     "p": 1.0
+    },
+    {
+     "w": "rápido",
+     "ini": 130.0,
+     "fim": 130.44,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 130.44,
+     "fim": 130.8,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 130.8,
+     "fim": 130.94,
+     "p": 1.0
+    },
+    {
+     "w": "ar",
+     "ini": 130.94,
+     "fim": 131.08,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 131.08,
+     "fim": 131.18,
+     "p": 0.98
+    },
+    {
+     "w": "frente",
+     "ini": 131.18,
+     "fim": 131.5,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 131.5,
+     "fim": 131.74,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 131.74,
+     "fim": 131.92,
+     "p": 1.0
+    },
+    {
+     "w": "tempo",
+     "ini": 131.92,
+     "fim": 132.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 132.34,
+     "fim": 132.48,
+     "p": 1.0
+    },
+    {
+     "w": "sair",
+     "ini": 132.48,
+     "fim": 132.74,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 132.74,
+     "fim": 132.92,
+     "p": 1.0
+    },
+    {
+     "w": "caminho.",
+     "ini": 132.92,
+     "fim": 133.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 133.64,
+   "fim": 136.0,
+   "texto": "Ele é esmagado e vira fogo.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 133.64,
+     "fim": 133.84,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 133.84,
+     "fim": 133.96,
+     "p": 1.0
+    },
+    {
+     "w": "esmagado",
+     "ini": 133.96,
+     "fim": 134.72,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 134.72,
+     "fim": 135.08,
+     "p": 0.88
+    },
+    {
+     "w": "vira",
+     "ini": 135.08,
+     "fim": 135.46,
      "p": 0.99
     },
     {
      "w": "fogo.",
-     "ini": 132.46,
-     "fim": 133.12,
+     "ini": 135.46,
+     "fim": 136.0,
      "p": 0.97
     }
    ]
   },
   {
-   "ini": 133.24,
-   "fim": 136.82,
+   "ini": 136.26,
+   "fim": 139.66,
    "texto": "Na barriga da nave, mais de 1.400 graus.",
    "palavras": [
     {
      "w": "Na",
-     "ini": 133.24,
-     "fim": 133.44,
+     "ini": 136.26,
+     "fim": 136.44,
      "p": 0.99
     },
     {
      "w": "barriga",
-     "ini": 133.44,
-     "fim": 133.84,
+     "ini": 136.44,
+     "fim": 136.86,
      "p": 0.98
     },
     {
      "w": "da",
-     "ini": 133.84,
-     "fim": 133.96,
+     "ini": 136.86,
+     "fim": 136.96,
      "p": 0.99
     },
     {
      "w": "nave,",
-     "ini": 133.96,
-     "fim": 134.28,
-     "p": 1.0
+     "ini": 136.96,
+     "fim": 137.28,
+     "p": 0.99
     },
     {
      "w": "mais",
-     "ini": 134.54,
-     "fim": 134.78,
-     "p": 1.0
+     "ini": 137.5,
+     "fim": 137.74,
+     "p": 0.99
     },
     {
      "w": "de",
-     "ini": 134.78,
-     "fim": 135.0,
-     "p": 1.0
+     "ini": 137.74,
+     "fim": 137.94,
+     "p": 0.99
     },
     {
      "w": "1",
-     "ini": 135.0,
-     "fim": 135.22,
-     "p": 0.64
+     "ini": 137.94,
+     "fim": 138.12,
+     "p": 0.6
     },
     {
      "w": ".400",
-     "ini": 135.22,
-     "fim": 136.02,
+     "ini": 138.12,
+     "fim": 138.82,
      "p": 0.98
     },
     {
      "w": "graus.",
-     "ini": 136.02,
-     "fim": 136.82,
+     "ini": 138.82,
+     "fim": 139.66,
      "p": 0.8
     }
    ]
   },
   {
-   "ini": 136.82,
-   "fim": 140.18,
-   "texto": "Nessa temperatura, aço inox começa a derreter.",
+   "ini": 139.66,
+   "fim": 143.0,
+   "texto": "Nessa temperatura, a suinóx começa a derreter.",
    "palavras": [
     {
      "w": "Nessa",
-     "ini": 136.82,
-     "fim": 137.38,
-     "p": 0.89
-    },
-    {
-     "w": "temperatura,",
-     "ini": 137.38,
-     "fim": 137.94,
-     "p": 1.0
-    },
-    {
-     "w": "aço",
-     "ini": 138.4,
-     "fim": 138.66,
-     "p": 0.93
-    },
-    {
-     "w": "inox",
-     "ini": 138.66,
-     "fim": 139.02,
+     "ini": 139.66,
+     "fim": 140.28,
      "p": 0.85
     },
     {
-     "w": "começa",
-     "ini": 139.02,
-     "fim": 139.46,
-     "p": 0.96
+     "w": "temperatura,",
+     "ini": 140.28,
+     "fim": 140.84,
+     "p": 1.0
     },
     {
      "w": "a",
-     "ini": 139.46,
-     "fim": 139.68,
+     "ini": 141.26,
+     "fim": 141.34,
+     "p": 0.75
+    },
+    {
+     "w": "suinóx",
+     "ini": 141.34,
+     "fim": 141.92,
+     "p": 0.57
+    },
+    {
+     "w": "começa",
+     "ini": 141.92,
+     "fim": 142.34,
+     "p": 0.86
+    },
+    {
+     "w": "a",
+     "ini": 142.34,
+     "fim": 142.52,
      "p": 1.0
     },
     {
      "w": "derreter.",
-     "ini": 139.68,
-     "fim": 140.18,
+     "ini": 142.52,
+     "fim": 143.0,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 140.44,
-   "fim": 146.96,
+   "ini": 143.3,
+   "fim": 149.48,
    "texto": "Entre o fogo e o aço, só umas 19 mil plaquinhas pretas, encaixadas uma do lado da outra.",
    "palavras": [
     {
      "w": "Entre",
-     "ini": 140.44,
-     "fim": 140.72,
+     "ini": 143.3,
+     "fim": 143.56,
      "p": 0.99
     },
     {
      "w": "o",
-     "ini": 140.72,
-     "fim": 140.86,
+     "ini": 143.56,
+     "fim": 143.68,
      "p": 0.99
     },
     {
      "w": "fogo",
-     "ini": 140.86,
-     "fim": 141.32,
+     "ini": 143.68,
+     "fim": 144.1,
      "p": 1.0
     },
     {
      "w": "e",
-     "ini": 141.32,
-     "fim": 141.44,
+     "ini": 144.1,
+     "fim": 144.18,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 141.44,
-     "fim": 141.54,
+     "ini": 144.18,
+     "fim": 144.28,
      "p": 1.0
     },
     {
      "w": "aço,",
-     "ini": 141.54,
-     "fim": 141.92,
-     "p": 0.99
+     "ini": 144.28,
+     "fim": 144.62,
+     "p": 0.92
     },
     {
      "w": "só",
-     "ini": 142.32,
-     "fim": 142.4,
-     "p": 0.62
+     "ini": 145.02,
+     "fim": 145.1,
+     "p": 0.39
     },
     {
      "w": "umas",
-     "ini": 142.4,
-     "fim": 142.6,
-     "p": 0.98
+     "ini": 145.1,
+     "fim": 145.3,
+     "p": 0.95
     },
     {
      "w": "19",
-     "ini": 142.6,
-     "fim": 143.22,
-     "p": 0.97
+     "ini": 145.3,
+     "fim": 145.92,
+     "p": 0.98
     },
     {
      "w": "mil",
-     "ini": 143.22,
-     "fim": 143.6,
+     "ini": 145.92,
+     "fim": 146.28,
      "p": 0.87
     },
     {
      "w": "plaquinhas",
-     "ini": 143.6,
-     "fim": 144.16,
+     "ini": 146.28,
+     "fim": 146.8,
      "p": 0.99
     },
     {
      "w": "pretas,",
-     "ini": 144.16,
-     "fim": 144.82,
+     "ini": 146.8,
+     "fim": 147.44,
      "p": 0.98
     },
     {
      "w": "encaixadas",
-     "ini": 144.98,
-     "fim": 145.64,
-     "p": 0.99
-    },
-    {
-     "w": "uma",
-     "ini": 145.64,
-     "fim": 146.02,
-     "p": 0.96
-    },
-    {
-     "w": "do",
-     "ini": 146.02,
-     "fim": 146.2,
+     "ini": 147.58,
+     "fim": 148.18,
      "p": 1.0
     },
     {
+     "w": "uma",
+     "ini": 148.18,
+     "fim": 148.58,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 148.58,
+     "fim": 148.76,
+     "p": 0.99
+    },
+    {
      "w": "lado",
-     "ini": 146.2,
-     "fim": 146.46,
+     "ini": 148.76,
+     "fim": 149.0,
      "p": 1.0
     },
     {
      "w": "da",
-     "ini": 146.46,
-     "fim": 146.64,
+     "ini": 149.0,
+     "fim": 149.18,
      "p": 0.99
     },
     {
      "w": "outra.",
-     "ini": 146.64,
-     "fim": 146.96,
+     "ini": 149.18,
+     "fim": 149.48,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 147.3,
-   "fim": 154.44,
-   "texto": "Na primeira vez que uma Starship aguentou isso, em 2024, ela chegou com uma das abas quase toda derretida.",
+   "ini": 149.84,
+   "fim": 153.42,
+   "texto": "Na primeira vez que uma Starship aguentou isso, em 2024,",
    "palavras": [
     {
      "w": "Na",
-     "ini": 147.3,
-     "fim": 147.42,
+     "ini": 149.84,
+     "fim": 149.96,
      "p": 1.0
     },
     {
      "w": "primeira",
-     "ini": 147.42,
-     "fim": 147.7,
+     "ini": 149.96,
+     "fim": 150.26,
      "p": 1.0
     },
     {
      "w": "vez",
-     "ini": 147.7,
-     "fim": 148.06,
+     "ini": 150.26,
+     "fim": 150.58,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 148.06,
-     "fim": 148.22,
+     "ini": 150.58,
+     "fim": 150.74,
      "p": 0.99
     },
     {
      "w": "uma",
-     "ini": 148.22,
-     "fim": 148.34,
-     "p": 1.0
+     "ini": 150.74,
+     "fim": 150.86,
+     "p": 0.99
     },
     {
      "w": "Starship",
-     "ini": 148.34,
-     "fim": 148.96,
-     "p": 0.84
+     "ini": 150.86,
+     "fim": 151.44,
+     "p": 0.89
     },
     {
      "w": "aguentou",
-     "ini": 148.96,
-     "fim": 149.44,
-     "p": 0.97
+     "ini": 151.44,
+     "fim": 151.9,
+     "p": 0.99
     },
     {
      "w": "isso,",
-     "ini": 149.44,
-     "fim": 149.76,
-     "p": 1.0
+     "ini": 151.9,
+     "fim": 152.24,
+     "p": 0.99
     },
     {
      "w": "em",
-     "ini": 150.0,
-     "fim": 150.06,
+     "ini": 152.48,
+     "fim": 152.54,
      "p": 1.0
     },
     {
      "w": "2024,",
-     "ini": 150.06,
-     "fim": 150.96,
-     "p": 0.99
-    },
-    {
-     "w": "ela",
-     "ini": 151.42,
-     "fim": 151.6,
-     "p": 1.0
-    },
-    {
-     "w": "chegou",
-     "ini": 151.6,
-     "fim": 151.92,
-     "p": 1.0
-    },
-    {
-     "w": "com",
-     "ini": 151.92,
-     "fim": 152.2,
-     "p": 1.0
-    },
-    {
-     "w": "uma",
-     "ini": 152.2,
-     "fim": 152.42,
-     "p": 0.99
-    },
-    {
-     "w": "das",
-     "ini": 152.42,
-     "fim": 152.54,
-     "p": 0.96
-    },
-    {
-     "w": "abas",
      "ini": 152.54,
-     "fim": 153.0,
-     "p": 0.92
-    },
-    {
-     "w": "quase",
-     "ini": 153.0,
-     "fim": 153.3,
-     "p": 1.0
-    },
-    {
-     "w": "toda",
-     "ini": 153.3,
-     "fim": 153.74,
-     "p": 1.0
-    },
-    {
-     "w": "derretida.",
-     "ini": 153.74,
-     "fim": 154.44,
-     "p": 1.0
+     "fim": 153.42,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 154.74,
-   "fim": 158.28,
+   "ini": 153.98,
+   "fim": 156.92,
+   "texto": "ela chegou com uma das abas quase toda derretida.",
+   "palavras": [
+    {
+     "w": "ela",
+     "ini": 153.98,
+     "fim": 154.06,
+     "p": 0.99
+    },
+    {
+     "w": "chegou",
+     "ini": 154.06,
+     "fim": 154.34,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 154.34,
+     "fim": 154.58,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 154.58,
+     "fim": 154.8,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 154.8,
+     "fim": 154.96,
+     "p": 0.97
+    },
+    {
+     "w": "abas",
+     "ini": 154.96,
+     "fim": 155.38,
+     "p": 0.9
+    },
+    {
+     "w": "quase",
+     "ini": 155.38,
+     "fim": 155.76,
+     "p": 1.0
+    },
+    {
+     "w": "toda",
+     "ini": 155.76,
+     "fim": 156.2,
+     "p": 1.0
+    },
+    {
+     "w": "derretida.",
+     "ini": 156.2,
+     "fim": 156.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 157.26,
+   "fim": 161.0,
    "texto": "Dessa vez, de 19 mil plaquinhas, faltavam duas.",
    "palavras": [
     {
      "w": "Dessa",
-     "ini": 154.74,
-     "fim": 155.04,
-     "p": 0.98
+     "ini": 157.26,
+     "fim": 157.58,
+     "p": 0.97
     },
     {
      "w": "vez,",
-     "ini": 155.04,
-     "fim": 155.3,
+     "ini": 157.58,
+     "fim": 157.82,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 155.66,
-     "fim": 155.74,
+     "ini": 158.16,
+     "fim": 158.3,
      "p": 0.97
     },
     {
      "w": "19",
-     "ini": 155.74,
-     "fim": 156.28,
+     "ini": 158.3,
+     "fim": 158.88,
      "p": 1.0
     },
     {
      "w": "mil",
-     "ini": 156.28,
-     "fim": 156.6,
+     "ini": 158.88,
+     "fim": 159.24,
      "p": 0.99
     },
     {
      "w": "plaquinhas,",
-     "ini": 156.6,
-     "fim": 157.22,
+     "ini": 159.24,
+     "fim": 159.84,
      "p": 1.0
     },
     {
      "w": "faltavam",
-     "ini": 157.44,
-     "fim": 157.98,
+     "ini": 160.04,
+     "fim": 160.64,
      "p": 0.99
     },
     {
      "w": "duas.",
-     "ini": 157.98,
-     "fim": 158.28,
-     "p": 0.99
+     "ini": 160.64,
+     "fim": 161.0,
+     "p": 0.98
     }
    ]
   }
