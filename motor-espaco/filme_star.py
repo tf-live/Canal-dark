@@ -435,4 +435,8 @@ if __name__ == '__main__':
             try: filma(i, VID)
             except FileNotFoundError as e: print('SEM MIDIA', PL[i][0], e, flush=True)
             os.path.exists(tr) and os.remove(tr)
-            if len(sys.argv) <= 2 and memoria() > 1950: os.execv(sys.executable, [sys.executable] + sys.argv)
+            for pid in [x for x in os.listdir('/proc') if x.isdigit()]:   # fecha os leitores de video que ficaram abertos
+                try:
+                    if open(f'/proc/{pid}/stat').read().rsplit(')', 1)[1].split()[1] == str(os.getpid()): os.kill(int(pid), 9)
+                except (OSError, IndexError): pass
+            if len(sys.argv) <= 2 and memoria() > 1500: os.execv(sys.executable, [sys.executable] + sys.argv)
