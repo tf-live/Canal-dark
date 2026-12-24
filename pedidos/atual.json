@@ -1,11 +1,75 @@
 {
- "pedido": "ep1m",
+ "pedido": "ep1-sons2",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "musica.mp3",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/5b243b06-4576-4f4b-8418-b72fca88affe/4b9821dd-dd54-4f4e-aaa4-02d8d2f27556.mp3"
+   "arquivo": "moeda.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/53hc0v_xFSWPozkZON_zWW0d6M0jil07O96pJ1d24bk"
+  },
+  {
+   "arquivo": "palmas-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/D1rd-jRo1w-qofxSJTvLEhO-2sAJQMMdee4S1CsCWok"
+  },
+  {
+   "arquivo": "vinil-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/qKIBJ-GsHKLl01G2DGcHRBl6QLbTdX4IALIti5FMOok"
+  },
+  {
+   "arquivo": "vinil-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/I_9wQYBpPJ5q3JfW0MCBzx_HNr6RQX3SLcZH7vSrj0g"
+  },
+  {
+   "arquivo": "vinil-c.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/j0ykjImV39LqvGLvZ9mUKW5anuoqgiOXGtWK9JfOH9E"
+  },
+  {
+   "arquivo": "tosse-a.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/xpfAp0NuEuH4zr5HYBZBsp00jamtisuTsUnnVkLgk2Q"
+  },
+  {
+   "arquivo": "tosse-b.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/buZV62V0zYd90_0Q0J0WmOyfJpbrfwlyh4UynJZ-76Y"
+  },
+  {
+   "arquivo": "conectou.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/QjF5wFwN3Ea1tLkcyKfrtB-mlhmZHUBRNe9ExHlfbFE"
+  },
+  {
+   "arquivo": "bolacha-3.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/HZtHUw96DfHD4oQhYL8arFL5J_IxX_E8x1k3fpM0jVQ"
+  },
+  {
+   "arquivo": "bolacha-1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/WJQqCcoBDdc_nmG24wH-QYT1DeUHjBXJzQqhduQR5AI"
+  },
+  {
+   "arquivo": "batatinha.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/N71KxxLcmic8HKYXobNYU8gJB0KqufV5QMHE0HHChn0"
+  },
+  {
+   "arquivo": "cascalho.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/9OSZeuOmsnD6b6nAYPhaSdiiIFEMO3MTbIU_4SbHDn0"
+  },
+  {
+   "arquivo": "minerio.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/MG_oMw5btAeXSLJZusrHkmf37NrkVrkIHVnV_0wTYiM"
+  },
+  {
+   "arquivo": "baque-mesa.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/u2J-mcc1WM7vHIiCRm3XF9aQQjqFFV1FVDkLWFLM27w"
+  },
+  {
+   "arquivo": "estalo-dedo.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/3HZIP6O_AuyjIZeA-Clh_L-YUel35H-PAIk-jIZweZ8"
+  },
+  {
+   "arquivo": "brilho.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/cbY_Mt9A2IYLeFsH7AMbpsWOJ_BSTOvWba3c8I7WiJ0"
+  },
+  {
+   "arquivo": "saguao.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/o2YLdJQxjhEVzadKOkwzUyLTBJzUYqkcUK8pV8IcNAo"
   }
  ]
 }
