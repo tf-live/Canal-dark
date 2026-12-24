@@ -1,0 +1,42 @@
+{
+ "texto": "Gente, o que é aquilo?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.9,
+   "texto": "Gente, o que é aquilo?",
+   "palavras": [
+    {
+     "w": "Gente,",
+     "ini": 0.0,
+     "fim": 0.54,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 1.16,
+     "fim": 1.26,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 1.26,
+     "fim": 1.38,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.38,
+     "fim": 1.48,
+     "p": 0.99
+    },
+    {
+     "w": "aquilo?",
+     "ini": 1.48,
+     "fim": 1.9,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "texto": "Segunda-feira, 21 de dezembro, 6h40 da noite. Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.86,
+   "texto": "Segunda-feira, 21 de dezembro, 6h40 da noite.",
+   "palavras": [
+    {
+     "w": "Segunda",
+     "ini": 0.0,
+     "fim": 0.42,
+     "p": 0.9
+    },
+    {
+     "w": "-feira,",
+     "ini": 0.42,
+     "fim": 0.88,
+     "p": 0.98
+    },
+    {
+     "w": "21",
+     "ini": 1.08,
+     "fim": 1.4,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 1.4,
+     "fim": 1.7,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 1.7,
+     "fim": 2.22,
+     "p": 0.94
+    },
+    {
+     "w": "6h40",
+     "ini": 2.5,
+     "fim": 3.24,
+     "p": 0.77
+    },
+    {
+     "w": "da",
+     "ini": 3.24,
+     "fim": 3.56,
+     "p": 0.96
+    },
+    {
+     "w": "noite.",
+     "ini": 3.56,
+     "fim": 3.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.5,
+   "fim": 10.42,
+   "texto": "Nos nove estados do Nordeste, tem gente parada no meio da rua, filmando uma luz estranha no céu.",
+   "palavras": [
+    {
+     "w": "Nos",
+     "ini": 4.5,
+     "fim": 4.68,
+     "p": 0.98
+    },
+    {
+     "w": "nove",
+     "ini": 4.68,
+     "fim": 5.0,
+     "p": 0.7
+    },
+    {
+     "w": "estados",
+     "ini": 5.0,
+     "fim": 5.52,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 5.52,
+     "fim": 5.68,
+     "p": 0.99
+    },
+    {
+     "w": "Nordeste,",
+     "ini": 5.68,
+     "fim": 6.28,
+     "p": 0.93
+    },
+    {
+     "w": "tem",
+     "ini": 6.5,
+     "fim": 6.66,
+     "p": 0.98
+    },
+    {
+     "w": "gente",
+     "ini": 6.66,
+     "fim": 6.88,
+     "p": 1.0
+    },
+    {
+     "w": "parada",
+     "ini": 6.88,
+     "fim": 7.34,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 7.34,
+     "fim": 7.48,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 7.48,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 7.76,
+     "fim": 7.92,
+     "p": 1.0
+    },
+    {
+     "w": "rua,",
+     "ini": 7.92,
+     "fim": 8.24,
+     "p": 0.99
+    },
+    {
+     "w": "filmando",
+     "ini": 8.56,
+     "fim": 8.98,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 8.98,
+     "fim": 9.12,
+     "p": 1.0
+    },
+    {
+     "w": "luz",
+     "ini": 9.12,
+     "fim": 9.38,
+     "p": 0.99
+    },
+    {
+     "w": "estranha",
+     "ini": 9.38,
+     "fim": 10.04,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 10.04,
+     "fim": 10.16,
+     "p": 0.99
+    },
+    {
+     "w": "céu.",
+     "ini": 10.16,
+     "fim": 10.42,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

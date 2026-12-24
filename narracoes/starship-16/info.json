@@ -1,0 +1,174 @@
+{
+ "hash": "ee4530e2b9b8c2a9",
+ "modelo": "eleven_v4",
+ "multivoz": true,
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 161,
+   "marca": "ee27f2dc9e2000e2"
+  },
+  {
+   "arquivo": "parte_02.mp3",
+   "cenas": [
+    1
+   ],
+   "voz": "moca",
+   "voz_id": "33B4UnXyTNbgLmdEDh5P",
+   "modo": "com-tempos",
+   "caracteres": 35,
+   "marca": "12cc49d42e2393a1"
+  },
+  {
+   "arquivo": "parte_03.mp3",
+   "cenas": [
+    2
+   ],
+   "voz": "vizinho",
+   "voz_id": "tS45q0QcrDHqHoaWdCDR",
+   "modo": "com-tempos",
+   "caracteres": 43,
+   "marca": "8935670b8a21d93e"
+  },
+  {
+   "arquivo": "parte_04.mp3",
+   "cenas": [
+    3
+   ],
+   "voz": "tia",
+   "voz_id": "tafm7ExcoJRarAhYvRDv",
+   "modo": "com-tempos",
+   "caracteres": 34,
+   "marca": "2ddbacf60501244f"
+  },
+  {
+   "arquivo": "parte_05.mp3",
+   "cenas": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 2335,
+   "marca": "2f9ddcae2649161b"
+  },
+  {
+   "arquivo": "parte_06.mp3",
+   "cenas": [
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 706,
+   "marca": "09de2cf138b855a8"
+  },
+  {
+   "arquivo": "parte_07.mp3",
+   "cenas": [
+    22
+   ],
+   "voz": "engenheiro",
+   "voz_id": "hwnuNyWkl9DjdTFykrN6",
+   "modo": "com-tempos",
+   "caracteres": 122,
+   "marca": "68c2675e1e1d9eb4"
+  },
+  {
+   "arquivo": "parte_08.mp3",
+   "cenas": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 2321,
+   "marca": "c7634f309f6d2b00"
+  },
+  {
+   "arquivo": "parte_09.mp3",
+   "cenas": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 2298,
+   "marca": "41b734fa576c47fd"
+  },
+  {
+   "arquivo": "parte_10.mp3",
+   "cenas": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1556,
+   "marca": "028036389c3b523b"
+  }
+ ]
+}

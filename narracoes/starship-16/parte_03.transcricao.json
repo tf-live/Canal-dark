@@ -1,0 +1,54 @@
+{
+ "texto": "É, OVNI! Eu falei que eles vinham!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.24,
+   "texto": "É, OVNI! Eu falei que eles vinham!",
+   "palavras": [
+    {
+     "w": "É,",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.51
+    },
+    {
+     "w": "OVNI!",
+     "ini": 0.22,
+     "fim": 0.64,
+     "p": 0.62
+    },
+    {
+     "w": "Eu",
+     "ini": 0.92,
+     "fim": 1.06,
+     "p": 0.97
+    },
+    {
+     "w": "falei",
+     "ini": 1.06,
+     "fim": 1.46,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 1.46,
+     "fim": 1.66,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 1.66,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "vinham!",
+     "ini": 1.8,
+     "fim": 2.24,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

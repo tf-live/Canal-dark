@@ -1,0 +1,151 @@
+{
+ "texto": "Nós estávamos a um segundo de o sistema mandar o foguete abortar e tentar se jogar no chão do lado da torre.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.04,
+   "texto": "Nós estávamos a um segundo de o sistema mandar o foguete abortar",
+   "palavras": [
+    {
+     "w": "Nós",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.72
+    },
+    {
+     "w": "estávamos",
+     "ini": 0.24,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 0.78,
+     "fim": 0.92,
+     "p": 0.64
+    },
+    {
+     "w": "um",
+     "ini": 0.92,
+     "fim": 1.04,
+     "p": 0.9
+    },
+    {
+     "w": "segundo",
+     "ini": 1.04,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.6,
+     "fim": 1.86,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 1.86,
+     "fim": 1.92,
+     "p": 0.9
+    },
+    {
+     "w": "sistema",
+     "ini": 1.92,
+     "fim": 2.2,
+     "p": 0.94
+    },
+    {
+     "w": "mandar",
+     "ini": 2.2,
+     "fim": 2.58,
+     "p": 0.82
+    },
+    {
+     "w": "o",
+     "ini": 2.58,
+     "fim": 2.74,
+     "p": 0.99
+    },
+    {
+     "w": "foguete",
+     "ini": 2.74,
+     "fim": 3.06,
+     "p": 0.98
+    },
+    {
+     "w": "abortar",
+     "ini": 3.06,
+     "fim": 4.04,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 4.04,
+   "fim": 6.44,
+   "texto": "e tentar se jogar no chão do lado da torre.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 4.04,
+     "fim": 4.18,
+     "p": 0.76
+    },
+    {
+     "w": "tentar",
+     "ini": 4.18,
+     "fim": 4.44,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 4.44,
+     "fim": 4.62,
+     "p": 0.69
+    },
+    {
+     "w": "jogar",
+     "ini": 4.62,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 4.86,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "chão",
+     "ini": 5.06,
+     "fim": 5.42,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 5.42,
+     "fim": 5.66,
+     "p": 0.84
+    },
+    {
+     "w": "lado",
+     "ini": 5.66,
+     "fim": 5.9,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 5.9,
+     "fim": 6.06,
+     "p": 1.0
+    },
+    {
+     "w": "torre.",
+     "ini": 6.06,
+     "fim": 6.44,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

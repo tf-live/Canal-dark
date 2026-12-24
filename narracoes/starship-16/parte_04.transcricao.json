@@ -1,0 +1,48 @@
+{
+ "texto": "Será que é o Papai Noel?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.26,
+   "texto": "Será que é o Papai Noel?",
+   "palavras": [
+    {
+     "w": "Será",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.9
+    },
+    {
+     "w": "que",
+     "ini": 0.44,
+     "fim": 0.66,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 0.66,
+     "fim": 0.76,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 0.76,
+     "fim": 0.76,
+     "p": 0.95
+    },
+    {
+     "w": "Papai",
+     "ini": 0.76,
+     "fim": 1.1,
+     "p": 0.9
+    },
+    {
+     "w": "Noel?",
+     "ini": 1.1,
+     "fim": 1.26,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}
