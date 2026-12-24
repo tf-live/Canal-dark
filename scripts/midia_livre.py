@@ -96,8 +96,14 @@ def procurar(item, saida):
                                 "gsrlimit": item.get("quantos", 24), "prop": "imageinfo", "iiurlwidth": 640,
                                 "iiprop": "url|size|mime|extmetadata", "iiextmetadatalanguage": "en",
                                 "format": "json", "formatversion": 2})
-    with abrir(API + "?" + q) as r:
-        pgs = sorted(json.loads(r.read()).get("query", {}).get("pages", []), key=lambda p: p.get("index", 0))
+    for n in range(5):
+        with abrir(API + "?" + q) as r:
+            d = json.loads(r.read())
+        pgs = sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0))
+        if pgs or "error" not in d:
+            break
+        print("busca", item["id"], json.dumps(d["error"], ensure_ascii=False)[:200], flush=True)
+        time.sleep(12 * (n + 1))
     lista, tela = [], []
     for p in pgs:
         ii = (p.get("imageinfo") or [{}])[0]
