@@ -31,7 +31,7 @@ PRECO_VIDEO_SEG = {"360p": 0.0232, "720p": 0.0695, "1080p": 0.1043}
 PRECO_IMAGEM = {"1K": 0.0336, "2K": 0.0504}
 MODELO_VIDEO = "gemini-omni-1.2-flash"
 MODELO_IMAGEM = "gemini-nano-banana-3"
-HOSTS_VIDIQ = {"assets.vidiq.com", "videogen.vidiq.com", "mcp.vidiq.com", "ai-thumbnails.s3.amazonaws.com"}
+HOSTS_VIDIQ = {"assets.vidiq.com", "videogen.vidiq.com", "mcp.vidiq.com", "ai-thumbnails.s3.amazonaws.com","ai-music-tracks.s3.us-east-1.amazonaws.com"}
 PRAZO_MIN = float(os.environ.get("ZE_PRAZO_MIN", "80"))
 MIME = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png"}
 

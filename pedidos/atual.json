@@ -1,12 +1,11 @@
 {
- "pedido": "ep1c",
+ "pedido": "ep1m",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "remendos.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/ac411548-c059-41b9-8fdb-1dd85a0f3794.mp3",
-   "transcrever": true
+   "arquivo": "musica.mp3",
+   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/5b243b06-4576-4f4b-8418-b72fca88affe/4b9821dd-dd54-4f4e-aaa4-02d8d2f27556.mp3"
   }
  ]
 }
