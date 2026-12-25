@@ -1,0 +1,52 @@
+{
+ "titulo": "Short: o foguete que não tem perna",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Esse foguete não tem perna. Nenhuma.",
+   "fala_voz": "Esse foguete não tem perna. Nenhuma."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque perna pesa, e quanto mais peso, menos carga. Então como é que ele pousa? Não pousa. A torre pega.",
+   "fala_voz": "Porque perna pesa, e quanto mais peso, menos carga. Então como é que ele pousa? Não pousa. A torre pega."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro, a parte de baixo. 24 andares, caindo em cima da torre de onde acabou de sair. Um motor falha. Outro assume o lugar, e...",
+   "fala_voz": "Primeiro, a parte de baixo. Vinte e quatro andares, caindo em cima da torre de onde acabou de sair. Um motor falha. Outro assume o lugar, e..."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pegaram!",
+   "fala_voz": "Pegaram!"
+  },
+  {
+   "voz": "narrador",
+   "fala": "E essa era a metade fácil. No dia seguinte, veio a nave. 17 andares, caindo de barriga, sem motor, feito paraquedista.",
+   "fala_voz": "E essa era a metade fácil. No dia seguinte, veio a nave. Dezessete andares, caindo de barriga, sem motor, feito paraquedista."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Faltam 18 segundos. Três motores acendem. Ela levanta o corpo. Os braços estão abertos...",
+   "fala_voz": "Faltam dezoito segundos. Três motores acendem. Ela levanta o corpo. Os braços estão abertos..."
+  },
+  {
+   "voz": "narrador",
+   "fala": "As duas partes. Na mesma missão. Pela primeira vez na história.",
+   "fala_voz": "As duas partes. Na mesma missão. Pela primeira vez na história."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E eu aqui, sofrendo pra fazer baliza.",
+   "fala_voz": "E eu aqui, sofrendo pra fazer baliza."
+  }
+ ]
+}

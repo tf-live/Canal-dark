@@ -1,0 +1,42 @@
+{
+ "titulo": "Short: o segredo que vazou num videogame",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Esse foguete quase se jogou no chão. E a gente só descobriu por causa de um videogame.",
+   "fala_voz": "Esse foguete quase se jogou no chão. E a gente só descobriu por causa de um videogame."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Outubro de 2024. A SpaceX tenta, pela primeira vez, pegar no ar um foguete de 24 andares.",
+   "fala_voz": "Outubro de dois mil e vinte e quatro. A SpaceX tenta, pela primeira vez, pegar no ar um foguete de vinte e quatro andares."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E pega. De primeira! Foi aquela festa.",
+   "fala_voz": "E pega. De primeira! Foi aquela festa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que, dias depois, o Elon Musk posta um vídeo dele jogando Diablo... e, pelo jeito, esquece que dava pra ouvir a reunião no fundo.",
+   "fala_voz": "Só que, dias depois, o Elon Musk posta um vídeo dele jogando Diablo... e, pelo jeito, esquece que dava pra ouvir a reunião no fundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, na reunião, um engenheiro soltou essa:",
+   "fala_voz": "E, na reunião, um engenheiro soltou essa:"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um segundo. E, do lado de fora, todo mundo batendo palma.",
+   "fala_voz": "Um segundo. E, do lado de fora, todo mundo batendo palma."
+  }
+ ]
+}

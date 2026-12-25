@@ -1,0 +1,42 @@
+{
+ "titulo": "Short: a luz no céu do Nordeste",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Segunda-feira, 21 de dezembro. Os nove estados do Nordeste filmando a mesma luz no céu. E não era óvni, nem cometa, nem trenó.",
+   "fala_voz": "Segunda-feira, vinte e um de dezembro. Os nove estados do Nordeste filmando a mesma luz no céu. E não era óvni, nem cometa, nem trenó."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Era um foguete. A Starship, passando a mais de 200 quilômetros de altura.",
+   "fala_voz": "Era um foguete. A Starship, passando a mais de duzentos quilômetros de altura."
+  },
+  {
+   "voz": "narrador",
+   "fala": "No chão, já era noite. Mas lá em cima, ainda batia sol. Aí, o gás que ela soltava acendeu no escuro, feito um leque.",
+   "fala_voz": "No chão, já era noite. Mas lá em cima, ainda batia sol. Aí, o gás que ela soltava acendeu no escuro, feito um leque."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E sabe onde essa luz foi parar? 22 horas depois, ela despencou do espaço, de barriga, em cima do Texas... e foi agarrada no ar por dois braços de aço.",
+   "fala_voz": "E sabe onde essa luz foi parar? Vinte e duas horas depois, ela despencou do espaço, de barriga, em cima do Texas... e foi agarrada no ar por dois braços de aço."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um prédio de 17 andares. Pego no ar.",
+   "fala_voz": "Um prédio de dezessete andares. Pego no ar."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, se aparecer luz estranha no céu, filma. Vai que ela está indo fazer história.",
+   "fala_voz": "Então, se aparecer luz estranha no céu, filma. Vai que ela está indo fazer história."
+  }
+ ]
+}
