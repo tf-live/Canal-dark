@@ -109,7 +109,7 @@ def tudo():
     trecho(tf + .02, 36.1, 92, EP, pad=.05, coro=.035, esc=.05, baixo=.07, spi=.05, sp='8', bat='taiko', bv=.55, cresc=(.75, 1.1))
     tp = P(5, 'pego'); trecho(36.15, tp - .12, 116, EP, pad=.05, met=.035, baixo=.085, bx='8', spi=.075, bat='taiko2', bv=.6, coro=.02, cresc=(.55, 1.25), sai=.06); M.por(tp - 2.2, sobe(2.1, .15, 2), 1, .15); hit(tp + .02, .55, 40.); M.por(tp + .02, naipe('coro', (50, 57, 62, 69), 1.0, .06, .05, 1.2, 6, 12, .003, 1., 3), 1, .6)
     for k in range(13): M.por(51.0 + .5 * k, tique_m(.050, k % 2 == 0), 1, .35)
-    M.por(50.95, sub(6.6, 36.7, .10, .5, .5), 1, 0); M.por(51.2, naipe('escura', (38, 45), 5.6, .05, 1., 1., 5, 9, .002, .8, 4), 1, .3); hit(P(6, 'um', 2), .34, 42., 1); M.por(P(6, 'um', 2), piano(38, .20, 3.4), 1, .5); M.por(56.7, sobe(1.62, .10, 3), 1, .15)
+    M.por(50.95, sub(6.6, 36.7, .10, .5, .5), 1, 0); M.por(51.2, naipe('escura', (38, 45), 5.6, .05, 1., 1., 5, 9, .002, .8, 4), 1, .3); tu = P(6, 'um', 2) + .27; hit(tu, .34, 42., 1); M.por(tu, piano(38, .20, 3.4), 1, .5); M.por(56.7, sobe(1.62, .10, 3), 1, .15)
     # ---------------------------------------------------------------- 1. gigante
     M.por(62.85, prato(.12, 3.), 1, .2); trecho(62.85, 69.3, 104, EP, pad=.045, arp=.05, baixo=.07, bat='estalo', bv=.6); trecho(69.35, 95.95, 104, EP, pad=.040, arp=.045, baixo=.085, bx='groove', bat='leve', bv=.85, spi=.022, sp='8'); hit(69.36, .30, 46.)
     trecho(96.0, P(9, 'cinco') - .04, 104, ['Dm', 'Bb'], pad=.032, pz=.07, pzz='espia', baixo=.05, bat='estalo', bv=.5); hit(P(9, 'cinco'), .36, 40., 2); trecho(P(9, 'cinco'), 109.35, 104, ['Dm', 'Bb'], esc=.06, baixo=.09, bat='taiko', bv=.5)
@@ -117,7 +117,7 @@ def tudo():
     trecho(128.25, 137.55, 118, ['F', 'C7', 'C7', 'F'], pz=.10, pzz='pah', arp=.040, ar='marimba', bat='bossa', bv=1.); [M.por(t, pizz(m_, .11), 1, .2) for t, m_ in ((137.0, 65), (137.2, 60), (137.4, 53))]
     trecho(137.6, 145.3, 88, ['Bb', 'C', 'Dm', 'C'], pad=.05, baixo=.06, spi=.028, sp='8', cresc=(.7, 1.15)); M.por(P(12, 'tudo', 1) - 1.4, sobe(1.4, .09, 4), 1, .15); trecho(145.35, 149.0, 88, ['Bb', 'C'], pad=.055, coro=.03, baixo=.08, bat='taiko', bv=.5); hit(P(12, 'tudo', 2), .42, 44., 2)
     # ---------------------------------------------------------------- 2. torre
-    trecho(149.15, 164.3, 98, ['Dm', 'Dm', 'Gm', 'A'], pz=.080, pzz='espia', baixo=.075, bx='groove', bat='estalo', bv=.9, pad=.018); hit(P(13, 'torre'), .42, 42., 1); M.por(P(13, 'torre'), pancada_metais((38, 45, 50), .16, .8), 1, .35)
+    trecho(149.15, 164.3, 98, ['Dm', 'Dm', 'Gm', 'A'], pz=.080, pzz='espia', baixo=.075, bx='groove', bat='estalo', bv=.9, pad=.018); hit(164.09, .42, 42., 1); M.por(164.09, pancada_metais((38, 45, 50), .16, .8), 1, .35)
     trecho(164.4, P(15, 'mecazila') - .05, 108, ['Dm', 'C', 'Bb', 'A'], arp=.050, ar='marimba', baixo=.06, bx='anda', pad=.022, bat='leve', bv=.55)
     tm = P(15, 'mecazila'); hit(tm, .50, 38., 3); M.por(tm, braam(36, 1.9, .24), 1, .25); trecho(tm + .02, 192.8, 88, ['Dm', 'Dm', 'Bb', 'C'], met=.030, baixo=.09, bx='p', bat='taiko', bv=.75, esc=.05, spi=.022, sp='8')
     trecho(193.0, 200.6, 112, ['F', 'Bb', 'C', 'F'], arp=.055, ar='dedo', baixo=.07, bx='anda', bat='leve', bv=.7, pad=.02)
