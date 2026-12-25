@@ -21,4 +21,4 @@ else:
     import f_c
     im = f_c.Confete(0., 90)(im, 1.25)
     for f in (bon('lua_b', 480, 1080, .98), tx('QUEM MANDA', 134, '#ffffff', 1390, 150), tx('É A LUA', 236, '#ffd02e', 1390, 345)): im = f(im)
-    im = cola(im, G.folha('FEVEREIRO', '29', 'Carnaval de 2028', '#c2185b'), 1390, 790, 1.18, 4); salva(im, 'capa-carnaval')
+    im = cola(im, G.folha('FEVEREIRO', '9', 'Carnaval de 2027', '#c2185b'), 1390, 790, 1.18, 4); salva(im, 'capa-carnaval')

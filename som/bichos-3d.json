@@ -1783,9 +1783,9 @@
    "cena": false
   },
   {
-   "nome": "plop",
+   "nome": "bambu",
    "t": 27.075,
-   "nivel": -5,
+   "nivel": 0,
    "lado": -0.1,
    "var": 1,
    "cena": false
@@ -1799,17 +1799,17 @@
    "cena": false
   },
   {
-   "nome": "plop",
+   "nome": "bambu",
    "t": 27.715,
-   "nivel": -5,
+   "nivel": 0,
    "lado": 0.1,
    "var": 0,
    "cena": false
   },
   {
-   "nome": "plop",
+   "nome": "baque",
    "t": 28.035,
-   "nivel": -5,
+   "nivel": -8,
    "lado": 0.5,
    "var": 1,
    "cena": false
@@ -1831,26 +1831,10 @@
   },
   {
    "nome": "ar-rapido",
-   "t": 33.97,
-   "nivel": -7,
-   "lado": -0.3,
-   "var": 1,
-   "cena": false
-  },
-  {
-   "nome": "ar-rapido",
    "t": 34.27,
    "nivel": -7,
    "lado": 0,
    "var": 2,
-   "cena": false
-  },
-  {
-   "nome": "ar-rapido",
-   "t": 34.57,
-   "nivel": -7,
-   "lado": 0.3,
-   "var": 0,
    "cena": false
   },
   {
@@ -2007,7 +1991,7 @@
   {
    "nome": "plop",
    "t": 151.99,
-   "nivel": -6,
+   "nivel": 1,
    "lado": -0.3,
    "var": 1,
    "cena": false
@@ -2120,7 +2104,7 @@
   {
    "nome": "plop",
    "t": 244.763,
-   "nivel": -6,
+   "nivel": 1,
    "lado": 0.1,
    "cena": false
   },
@@ -2196,7 +2180,7 @@
   {
    "nome": "plop",
    "t": 301.587,
-   "nivel": -8,
+   "nivel": -3,
    "lado": -0.5,
    "var": 0,
    "cena": false
@@ -2204,7 +2188,7 @@
   {
    "nome": "plop",
    "t": 301.797,
-   "nivel": -8,
+   "nivel": -3,
    "lado": -0.1,
    "var": 1,
    "cena": false
@@ -2212,7 +2196,7 @@
   {
    "nome": "plop",
    "t": 302.007,
-   "nivel": -8,
+   "nivel": -3,
    "lado": 0.3,
    "var": 2,
    "cena": false
@@ -2220,7 +2204,7 @@
   {
    "nome": "plop",
    "t": 302.217,
-   "nivel": -8,
+   "nivel": -3,
    "lado": 0.6,
    "var": 0,
    "cena": false
@@ -2274,7 +2258,7 @@
    "var": 0
   },
   {
-   "nome": "pagina",
+   "nome": "papel",
    "t": 331.287,
    "nivel": -3,
    "lado": -0.2,
@@ -2288,7 +2272,7 @@
    "var": 2
   },
   {
-   "nome": "pagina",
+   "nome": "papel",
    "t": 331.887,
    "nivel": -3,
    "lado": 0.5,
@@ -2378,7 +2362,7 @@
   {
    "nome": "portao",
    "t": 374.483,
-   "nivel": 2,
+   "nivel": 11,
    "lado": 0
   },
   {

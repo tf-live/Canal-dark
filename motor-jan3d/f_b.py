@@ -100,12 +100,13 @@ class Coisas:
         im = np.ascontiguousarray(im)
         for i, (sp, x, t0_) in enumerate(s.it): im = cola(im, sp, x, 560 + 4 * math.sin(t * 1.7 + i), pop(t, t0_, 99, .3), (-2.2, 0, 2.2)[i]) if t > t0_ else im
         return im
+BF = lambda q, c_: Passa((0, Borra(FotoK('mico_b', (0, .37, .30, 1.1), (c_ + .4, .37, .30, 1.3)), 7., .5)), (c_, Fundo()), fus=.3)
 @plano(t0(15) - .20, p(15, 'E', 3) - .15)
-def d_coisas(q): return Fundo(), J(Pop(_tit('1990', 170, '#ffd02e'), 960, 150, q.t(15, 'mil') - .1), Coisas([('pc', 370, 560, 500, q.t(15, 'computador') - .12, 0), ('game', 960, 560, 500, q.t(15, 'videogame') - .12, 0), ('cel', 1550, 560, 500, q.t(15, 'celular') - .15, 1)]))
+def d_coisas(q): c_ = q.t(15, 'computador') - .3; return BF(q, c_), J(Pop(_tit('1990', 380, '#ffd02e'), 960, 470, .05, c_), Pop(_tit('1990', 170, '#ffd02e'), 960, 150, c_), Coisas([('pc', 370, 560, 500, q.t(15, 'computador') - .12, 0), ('game', 960, 560, 500, q.t(15, 'videogame') - .12, 0), ('cel', 1550, 560, 500, q.t(15, 'celular') - .15, 1)]))
 @plano(p(15, 'E', 3) - .15, t0(16) - .20)
 def d_volta(q): m_ = Mapa(PRSP, (0, -47.4, -24.62, 7.0), (q.dur, -47.35, -24.62, 6.2)); a = q.t(15, 'macaco') - .1; return m_, J(Reta(m_, (-46.63, -23.55), (-48.15, -25.45), '', a, .8), Reta(m_, (-48.15, -25.45), (-46.63, -23.55), 'BATE-VOLTA', q.t(15, 'bate') - .1, .7, co=(255, 208, 46), dy=-60), Ponto(m_, -46.63, -23.55, 'SÃO PAULO', 200, -110, -.3, tam=54), Ponto(m_, -48.15, -25.45, 'MACACO NOVO', -170, 90, a + .5, co='#ff5a4d', tam=54))
 @plano(t0(16) - .20, p(16, 'E', 1) - .15 if False else p(16, 'rarissimo') - .35)
-def d_ficha(q): f = FotoK('mico_a', (0, .56, .36, 1.35), (q.t(16, 'cara') - .2, .56, .32, 1.55), (q.t(16, 'cara') + .8, .53, .29, 1.5), (q.t(16, 'tamanho') - .2, .53, .30, 1.5), (q.dur, .56, .42, 1.2)); a = q.t(16, 'tamanho') - .15; return f, J(ponta(f, .60, .40, 'CORPO DOURADO', 160, -90, q.t(16, 'dourado') - .15, a, co='#ffc72e', tam=54), ponta(f, .53, .20, 'CARA E JUBA PRETAS', -270, 170, q.t(16, 'cara') + .05, a, tam=54), ET('TAMANHO DE UM ESQUILO', 960, 170, a, 99, AM, AZE, 66))
+def d_ficha(q): f = FotoK('mico_a', (0, .56, .36, 1.35), (q.t(16, 'cara') - .2, .56, .32, 1.55), (q.t(16, 'cara') + .8, .53, .29, 1.5), (q.t(16, 'tamanho') - .2, .53, .30, 1.5), (q.dur, .56, .42, 1.2)); a = q.t(16, 'tamanho') - .15; return f, J(ponta(f, .60, .40, 'CORPO DOURADO', 160, -90, q.t(16, 'dourado') - .15, a, co='#ffc72e', tam=54), ponta(f, .53, .20, 'CARA E JUBA PRETAS', -270, 170, q.t(16, 'cara') + .05, a, tam=54), ET('TAMANHO DE UM ESQUILO', 1440, 190, a, 99, AM, AZE, 56))
 @plano(p(16, 'rarissimo') - .35, t0(17) - .20)
 def d_400(q): return Fundo((8, 12, 30), (18, 28, 66), False), J(Tapete('mico_a', (.555, .30, .58), 400, 32, q.t(16, 'estimativas') - .2, 1.7), ET('UNS 400 NO MUNDO INTEIRO', 960, 500, q.t(16, 'quatrocentos') - .1, 99, AM, AZE, 88))
 @plano(t0(17) - .20, p(17, 'Agora') - .15)
@@ -231,11 +232,11 @@ class Grade_:
 @plano(p(43, 'Ate') - .15, p(43, 'alguns') - .15)
 def h_resgate(q): return FotoK('gal_h', (0, .5, .5, 1.05), (q.dur, .46, .42, 1.5)), J(Grade_(), faixa('ANOS 2000', 'macacos resgatados do tráfico', q.t(43, 'anos') - .15))
 @plano(p(43, 'alguns') - .15, p(43, 'e', 2) - .15)
-def h_dourado(q): return FotoK('gal_a', (0, .58, .30, 1.15), (q.dur, .58, .28, 1.75)), J(ET('PELAGEM DOURADA', 1420, 220, q.t(43, 'pelagem') - .1, 99, AM, AZE, 72))
+def h_dourado(q): return FotoK('gal_a', (0, .54, .30, 1.05), (q.dur, .54, .28, 1.35)), J(ET('PELAGEM DOURADA', 430, 200, q.t(43, 'pelagem') - .1, 99, AM, AZE, 72))
 @plano(p(43, 'e', 2) - .15, t0(44) - .20)
 def h_regiao(q): m_ = Mapa(NEB, (0, -37.6, -7.6, 8.4), (q.dur, -36.4, -7.6, 6.0)); return m_, J(Acende(m_, ['Paraíba', 'Pernambuco', 'Alagoas', 'Rio Grande do Norte'], q.t(43, 'mesma') - .3, f=.42), ET('SEMPRE DAQUI', 620, 180, q.t(43, 'mesma') - .1, 99, AM, AZE, 78))
 @plano(t0(44) - .20, p(44, 'no') - .15)
-def h_2006(q): return FotoK('gal_c', (0, .54, .38, 1.2), (q.dur, .55, .36, 1.75)), J(Pop(_tit('2006', 300, '#ffd02e'), 460, 280, q.t(44, 'dois') - .1))
+def h_2006(q): return FotoK('gal_c', (0, .47, .40, 1.2), (q.dur, .46, .38, 1.55)), J(Pop(_tit('2006', 270, '#ffd02e'), 400, 230, q.t(44, 'dois') - .1))
 @plano(p(44, 'no') - .15, P0('m11'))
 def h_equipe(q): return FotoK('gal_d', (0, .55, .42, 1.1), (q.dur, .62, .38, 1.55)), J(ET('ESPÉCIE NOVA!', 480, 200, q.t(44, 'especie') - .1, 99, '#22b45e', '#ffffff', 86, '#ffffff'), ET('Cebus queirozi', 480, 340, q.t(44, 'nome') - .1, 99, '#ffffff', AZE, 62))
 TOON('m11')
@@ -253,7 +254,7 @@ class Nomes:
     def __init__(s, q):
         def pl(ano, nome, co): st, c = _tela(860, 330); redondo(c, 30, 30, 800, 250, 30); c.set_source_rgba(*cor('#ffffff')); c.fill_preserve(); c.set_source_rgba(*cor(co)); c.set_line_width(10); c.stroke(); texto(c, ano, 430, 104, 88, co); texto(c, nome, 430, 208, 76, AZE); return Cm.sombra(_img(st), dy=10, s=12, f=.4)
         s.a, s.b = pl('2006', 'Cebus queirozi', '#8b9ac2'), pl('1774', 'Simia flavia', '#22b45e'); s.t = (q.t(48, 'nome', 2) - .15, q.t(48, 'antigo') - .3, q.t(48, 'descartado') - .05)
-    def __call__(s, im, t): ta, tb, tx = s.t; im = np.ascontiguousarray(im); u = sv(tx, tx + .5, t); im = cola(im, s.b, 960, 300, pop(t, tb, 99, .3)) if t > tb else im; im = cola(im, s.a, 960, 640 + 500 * sv(tx + .9, tx + 1.6, t), pop(t, .12, 99, .3), 10 * u, 1 - .25 * u) if t > .12 else im; return cola(im, G.marca(False, 200), 1330, 590 + 500 * sv(tx + .9, tx + 1.6, t), pop(t, tx, 99, .2)) if t > tx else im
+    def __call__(s, im, t): ta, tb, tx = s.t; im = np.ascontiguousarray(im); u = sv(tx, tx + .5, t); im = cola(im, s.b, 960, 300, pop(t, tb, 99, .3)) if t > tb else im; im = cola(im, s.a, 960, 640 + 900 * sv(tx + .9, tx + 1.7, t), pop(t, .12, 99, .3), 10 * u, 1 - .25 * u) if t > .12 else im; return cola(im, G.marca(False, 200), 1330, 590 + 900 * sv(tx + .9, tx + 1.7, t), pop(t, tx, 99, .2)) if t > tx else im
 @plano(p(48, 'Na') - .15, p(48, 'Hoje') - .15)
 def h_nome(q): return Borra(FotoK('hnb_cor', (0, .5, .16, 1.05), (q.dur, .5, .20, 1.2)), 8., .5), Nomes(q)
 @plano(p(48, 'Hoje') - .15, t0(49) - .20)
@@ -269,7 +270,7 @@ def h_358(q): return Borra(FotoK('gal_e', (0, .5, .45, 1.05), (q.dur, .5, .45, 1
 @plano(p(49, 'E', 4) - .15, t0(50) - .20)
 def h_cana(q): b = q.t(49, 'cercados') - .1; return Passa((0, FotoK('gal_g', (0, .5, .40, 1.05), (b, .58, .32, 1.4))), (b, FotoK('gal_cana', (0, .5, .5, 1.02), (q.dur - b, .68, .72, 1.75)))), J(ET('NO MEIO DO CANAVIAL', 620, 180, q.t(49, 'canaviais') - .1, 99, AM, AZE, 72))
 @plano(t0(50) - .20, p(50, 'Foi') - .15)
-def h_perigo(q): return FotoK('gal_f', (0, .5, .5, 1.05), (q.dur, .44, .42, 1.4)), J(ET('CRITICAMENTE EM PERIGO', 960, 180, q.t(50, 'criticamente') - .1, 99, '#e5403c', '#ffffff', 82, '#ffffff'))
+def h_perigo(q): return FotoK('gal_f', (0, .5, .5, 1.02), (q.dur, .47, .46, 1.2)), J(ET('CRITICAMENTE EM PERIGO', 960, 845, q.t(50, 'criticamente') - .1, 99, '#e5403c', '#ffffff', 82, '#ffffff'))
 @plano(p(50, 'Foi') - .15, t0(51) - .55)
 def h_denovo(q): a = q.t(50, 'sumir') - .4; return Seca(FotoK('gal_e', (0, .45, .42, 1.55), (q.dur, .5, .45, 1.1)), a, a + 1.3, fim=.45), None
 # ================================================================ 8. O RATO-CANDANGO
@@ -301,7 +302,7 @@ def i_extinto(q): v = Video(f'{SD}/toon/r03.mp4', 2.6, q.dur) if os.path.exists(
 def i_capital(q): return FotoK('cand_a', (0, .5, .5, 1.02), (q.dur, .5, .46, 1.12)), None
 TOON('r06', RR)
 @plano(RR['r06'][1], RR['r07'][0])
-def i_chance(q): d = q.dur / 5; L_ = [('sold_a', .42, .36, 1.35), ('mico_b', .37, .28, 1.35), ('tatu_a', .45, .48, 1.15), ('rol_a', .50, .42, 1.35), ('gal_a', .58, .30, 1.15)]; return Passa(*[(d * i, FotoK(n, (0, x, y, z), (d, x, y, z * 1.10))) for i, (n, x, y, z) in enumerate(L_)]), J(ET('SEGUNDA CHANCE', 960, 170, q.t(56, 'segunda') - .1, 99, AM, AZE, 84))
+def i_chance(q): d = q.dur / 5; L_ = [('sold_a', .42, .36, 1.35), ('mico_b', .37, .28, 1.35), ('tatu_a', .45, .48, 1.15), ('rol_a', .50, .42, 1.35), ('gal_a', .58, .30, 1.15)]; return Passa(*[(d * i, FotoK(n, (0, x, y, z), (d, x, y, z * 1.10))) for i, (n, x, y, z) in enumerate(L_)]), J(ET('SEGUNDA CHANCE', 960, 845, q.t(56, 'segunda') - .1, 99, AM, AZE, 84))
 def _r07(q): return toon('r07')(q), Preto(q.dur - .9, q.dur + .1)
 _r07.__name__ = 'r07'; plano(*RR['r07'])(_r07)
 # ================================================================ 9. FECHO
@@ -310,9 +311,9 @@ TOON('m14')
 def j_qual(q): return Borra(FotoK('mata_c', (0, .5, .5, 1.05), (q.dur, .5, .5, 1.2)), 8., .55), J(Fila([('sold_a', (.40, .32, 1.9), '5', q.t(57, 'passarinho') - .2), ('mico_a', (.56, .28, 1.6), '4', q.t(57, 'mico') - .2), ('tatu_a', (.40, .5, 1.25), '3', q.t(57, 'tatu') - .2), ('rol_a', (.56, .42, 1.9), '2', q.t(57, 'rolinha') - .2), ('gal_a', (.6, .3, 1.35), '1', q.t(57, 'macaco') - .2)], y=450), ET('CONTA AÍ NOS COMENTÁRIOS', 960, 830, q.t(57, 'Conta') - .1, 99, '#e5403c', '#ffffff', 72, '#ffffff'))
 @plano(t0(58) - .20, p(58, 'Vai') - .15)
 def j_onde(q):
-    m_ = Mapa(BRA, (0, -50, -14, 52), (q.dur, -48, -14.5, 45)); L_ = [(-39.4, -7.3), (-48.1, -25.4), (-41.5, -9.8), (-43., -16.9), (-35.2, -7.1), (-60, -3), (-55, -21), (-56, -13)]; return m_, J(*[Boneca(_tit('?', 120, '#ffd02e'), (lambda lo, la, a: (lambda t: (*m_.ll(lo, la), pop(t, a, 99, .25), 0, 1)))(lo, la, .3 + .22 * i)) for i, (lo, la) in enumerate(L_)], ET('ONDE VOCÊ VIU?', 470, 200, q.t(58, 'conta') - .1, 99, AM, AZE, 78))
+    m_ = Mapa(BRA, (0, -52, -15, 74), (q.dur, -50, -15.5, 64)); L_ = [(-39.4, -7.3), (-48.1, -25.4), (-41.5, -9.8), (-43., -16.9), (-35.2, -7.1), (-64.5, -9.6), (-55, -21), (-56, -13)]; return m_, J(*[Boneca(_tit('?', 120, '#ffd02e'), (lambda lo, la, a: (lambda t: (*m_.ll(lo, la), pop(t, a, 99, .25), 0, 1)))(lo, la, .3 + .22 * i)) for i, (lo, la) in enumerate(L_)], ET('ONDE VOCÊ VIU?', 470, 200, q.t(58, 'conta') - .1, 99, AM, AZE, 78))
 @plano(p(58, 'Vai') - .15, P0('m15'))
-def j_acha(q): return Binoculo(FotoK('mico_c', (0, .30, .45, 1.9), (.9, .42, .42, 1.8), (1.8, .74, .40, 2.2), (q.dur, .75, .40, 2.4)), 410), None
+def j_acha(q): return Binoculo(FotoK('mico_c', (0, .30, .45, 1.9), (.9, .42, .40, 1.8), (1.8, .70, .23, 1.9), (q.dur, .705, .22, 2.1)), 410), None
 TOON('m15')
 @plano(P1('m15'), TOTAL)
 def j_fim(q): return Fim(Borra(FotoK('mata_b', (0, .5, .5, 1.05), (q.dur, .5, .5, 1.25)), 7., .42)), J(ET('INSCREVA-SE', 560, 690, .25, 99, '#e5403c', '#ffffff', 84, '#ffffff'), Preto(q.dur - .7, q.dur - .05))

@@ -1,23 +1,23 @@
 {
  "video": "carnaval-3d",
  "canal": "dark",
- "duracao": 527.567,
+ "duracao": 531.717,
  "semente": 33,
  "vozes": [
   {
    "quem": "narrador",
-   "arquivo": "narracoes/carnaval-data/parte_01.mp3",
-   "em": 0.8,
-   "de": 0.0,
-   "ate": 10.32,
    "jeito": "narracao",
    "lado": 0,
-   "cena": 0
+   "cena": 0,
+   "arquivo": "narracoes/carnaval-2027-falas/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 10.247
   },
   {
    "quem": "foliao",
    "arquivo": "narracoes/carnaval-data/parte_02.mp3",
-   "em": 11.46,
+   "em": 11.543,
    "de": 0.0,
    "ate": 4.626,
    "jeito": "narracao",
@@ -26,18 +26,18 @@
   },
   {
    "quem": "narrador",
-   "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 16.6,
-   "de": 0.0,
-   "ate": 15.789,
    "jeito": "narracao",
    "lado": 0,
-   "cena": 2
+   "cena": 2,
+   "arquivo": "narracoes/carnaval-2027-falas/parte_01.mp3",
+   "em": 16.614,
+   "de": 10.491,
+   "ate": 24.32
   },
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 33.228,
+   "em": 31.345,
    "de": 16.028,
    "ate": 18.197,
    "jeito": "narracao",
@@ -47,7 +47,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 40.802,
+   "em": 38.919,
    "de": 18.352,
    "ate": 36.74,
    "jeito": "narracao",
@@ -57,7 +57,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 61.176,
+   "em": 59.293,
    "de": 37.106,
    "ate": 46.352,
    "jeito": "narracao",
@@ -67,7 +67,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 70.8,
+   "em": 68.917,
    "de": 46.55,
    "ate": 56.527,
    "jeito": "narracao",
@@ -77,7 +77,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_03.mp3",
-   "em": 81.112,
+   "em": 79.229,
    "de": 56.682,
    "ate": 62.74,
    "jeito": "narracao",
@@ -87,7 +87,7 @@
   {
    "quem": "foliao",
    "arquivo": "narracoes/carnaval-data/parte_04.mp3",
-   "em": 87.17,
+   "em": 85.287,
    "de": 0.0,
    "ate": 4.547,
    "jeito": "narracao",
@@ -97,7 +97,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_05.mp3",
-   "em": 92.23,
+   "em": 90.347,
    "de": 0.0,
    "ate": 15.436,
    "jeito": "narracao",
@@ -107,7 +107,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_05.mp3",
-   "em": 108.119,
+   "em": 106.236,
    "de": 15.589,
    "ate": 27.097,
    "jeito": "narracao",
@@ -117,7 +117,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_05.mp3",
-   "em": 119.967,
+   "em": 118.084,
    "de": 27.337,
    "ate": 44.42,
    "jeito": "narracao",
@@ -127,7 +127,7 @@
   {
    "quem": "foliao",
    "arquivo": "narracoes/carnaval-data/parte_06.mp3",
-   "em": 137.05,
+   "em": 135.167,
    "de": 0.0,
    "ate": 3.547,
    "jeito": "narracao",
@@ -137,7 +137,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 141.15,
+   "em": 139.267,
    "de": 0.0,
    "ate": 3.713,
    "jeito": "narracao",
@@ -147,7 +147,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 146.742,
+   "em": 144.859,
    "de": 3.892,
    "ate": 14.654,
    "jeito": "narracao",
@@ -157,7 +157,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 158.115,
+   "em": 156.232,
    "de": 14.805,
    "ate": 21.2,
    "jeito": "narracao",
@@ -167,7 +167,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 164.992,
+   "em": 163.109,
    "de": 21.342,
    "ate": 29.303,
    "jeito": "narracao",
@@ -177,7 +177,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 173.687,
+   "em": 171.804,
    "de": 29.397,
    "ate": 33.789,
    "jeito": "narracao",
@@ -187,7 +187,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 179.82,
+   "em": 177.937,
    "de": 34.03,
    "ate": 47.436,
    "jeito": "narracao",
@@ -197,7 +197,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_07.mp3",
-   "em": 193.679,
+   "em": 191.796,
    "de": 47.549,
    "ate": 62.639,
    "jeito": "narracao",
@@ -207,7 +207,7 @@
   {
    "quem": "bispo",
    "arquivo": "narracoes/carnaval-data/parte_08.mp3",
-   "em": 209.161,
+   "em": 207.278,
    "de": 0.051,
    "ate": 5.035,
    "jeito": "narracao",
@@ -217,7 +217,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_09.mp3",
-   "em": 214.651,
+   "em": 212.768,
    "de": 0.001,
    "ate": 8.767,
    "jeito": "narracao",
@@ -227,7 +227,7 @@
   {
    "quem": "lua",
    "arquivo": "narracoes/carnaval-data/parte_10.mp3",
-   "em": 223.744,
+   "em": 221.861,
    "de": 0.0,
    "ate": 3.053,
    "jeito": "narracao",
@@ -237,7 +237,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_11.mp3",
-   "em": 227.284,
+   "em": 225.401,
    "de": 0.0,
    "ate": 7.225,
    "jeito": "narracao",
@@ -247,7 +247,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_11.mp3",
-   "em": 236.627,
+   "em": 234.744,
    "de": 7.47,
    "ate": 27.138,
    "jeito": "narracao",
@@ -257,7 +257,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_11.mp3",
-   "em": 257.054,
+   "em": 255.171,
    "de": 27.297,
    "ate": 41.955,
    "jeito": "narracao",
@@ -267,7 +267,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_11.mp3",
-   "em": 272.13,
+   "em": 270.247,
    "de": 42.193,
    "ate": 52.408,
    "jeito": "narracao",
@@ -277,7 +277,7 @@
   {
    "quem": "lua",
    "arquivo": "narracoes/carnaval-data/parte_12.mp3",
-   "em": 282.795,
+   "em": 280.912,
    "de": 0.018,
    "ate": 3.488,
    "jeito": "narracao",
@@ -287,7 +287,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_13.mp3",
-   "em": 288.037,
+   "em": 286.154,
    "de": 0.0,
    "ate": 18.32,
    "jeito": "narracao",
@@ -297,7 +297,7 @@
   {
    "quem": "papa",
    "arquivo": "narracoes/carnaval-data/parte_14.mp3",
-   "em": 306.777,
+   "em": 304.894,
    "de": 0.0,
    "ate": 3.92,
    "jeito": "narracao",
@@ -307,7 +307,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_15.mp3",
-   "em": 311.197,
+   "em": 309.314,
    "de": 0.0,
    "ate": 10.296,
    "jeito": "narracao",
@@ -317,7 +317,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_15.mp3",
-   "em": 321.804,
+   "em": 319.921,
    "de": 10.507,
    "ate": 27.834,
    "jeito": "narracao",
@@ -327,7 +327,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_15.mp3",
-   "em": 341.033,
+   "em": 339.15,
    "de": 28.036,
    "ate": 40.306,
    "jeito": "narracao",
@@ -337,7 +337,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_15.mp3",
-   "em": 353.79,
+   "em": 351.907,
    "de": 40.493,
    "ate": 56.132,
    "jeito": "narracao",
@@ -347,7 +347,7 @@
   {
    "quem": "chefe",
    "arquivo": "narracoes/carnaval-data/parte_16.mp3",
-   "em": 369.717,
+   "em": 367.834,
    "de": 0.0,
    "ate": 4.212,
    "jeito": "narracao",
@@ -357,7 +357,7 @@
   {
    "quem": "foliao",
    "arquivo": "narracoes/carnaval-data/parte_17.mp3",
-   "em": 374.445,
+   "em": 372.562,
    "de": 0.068,
    "ate": 2.32,
    "jeito": "narracao",
@@ -367,7 +367,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_18.mp3",
-   "em": 378.677,
+   "em": 376.794,
    "de": 0.0,
    "ate": 12.511,
    "jeito": "narracao",
@@ -377,7 +377,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_18.mp3",
-   "em": 391.529,
+   "em": 389.646,
    "de": 12.752,
    "ate": 22.637,
    "jeito": "narracao",
@@ -387,7 +387,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_18.mp3",
-   "em": 402.327,
+   "em": 400.444,
    "de": 22.83,
    "ate": 36.561,
    "jeito": "narracao",
@@ -397,7 +397,7 @@
   {
    "quem": "foliao",
    "arquivo": "narracoes/carnaval-data/parte_19.mp3",
-   "em": 416.777,
+   "em": 414.894,
    "de": 0.0,
    "ate": 4.833,
    "jeito": "narracao",
@@ -406,18 +406,28 @@
   },
   {
    "quem": "narrador",
-   "arquivo": "narracoes/carnaval-data/parte_20.mp3",
-   "em": 422.157,
-   "de": 0.0,
-   "ate": 12.801,
    "jeito": "narracao",
    "lado": 0,
-   "cena": 40
+   "cena": 40,
+   "arquivo": "narracoes/carnaval-data/parte_03.mp3",
+   "em": 420.274,
+   "de": 0.0,
+   "ate": 9.7
+  },
+  {
+   "quem": "narrador",
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40,
+   "arquivo": "narracoes/carnaval-data/parte_20.mp3",
+   "em": 430.444,
+   "de": 4.14,
+   "ate": 12.801
   },
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_20.mp3",
-   "em": 435.634,
+   "em": 439.784,
    "de": 13.017,
    "ate": 24.316,
    "jeito": "narracao",
@@ -427,7 +437,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_20.mp3",
-   "em": 449.017,
+   "em": 453.167,
    "de": 24.54,
    "ate": 35.798,
    "jeito": "narracao",
@@ -437,7 +447,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_20.mp3",
-   "em": 460.887,
+   "em": 465.037,
    "de": 35.95,
    "ate": 51.507,
    "jeito": "narracao",
@@ -447,7 +457,7 @@
   {
    "quem": "lua",
    "arquivo": "narracoes/carnaval-data/parte_21.mp3",
-   "em": 476.817,
+   "em": 480.967,
    "de": 0.0,
    "ate": 2.941,
    "jeito": "narracao",
@@ -457,7 +467,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_22.mp3",
-   "em": 480.277,
+   "em": 484.427,
    "de": 0.0,
    "ate": 16.262,
    "jeito": "narracao",
@@ -467,7 +477,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_22.mp3",
-   "em": 497.561,
+   "em": 501.711,
    "de": 16.614,
    "ate": 26.509,
    "jeito": "narracao",
@@ -477,7 +487,7 @@
   {
    "quem": "narrador",
    "arquivo": "narracoes/carnaval-data/parte_22.mp3",
-   "em": 507.896,
+   "em": 512.046,
    "de": 26.649,
    "ate": 38.585,
    "jeito": "narracao",
@@ -489,601 +499,607 @@
   {
    "nome": "rua",
    "de": 0,
-   "ate": 7.017,
+   "ate": 7.05,
    "nivel": -3
   },
   {
    "nome": "carnaval-rua",
-   "de": 7.017,
-   "ate": 19.25,
+   "de": 7.05,
+   "ate": 19.367,
    "nivel": -3
   },
   {
    "nome": "carnaval-rua",
-   "de": 19.25,
-   "ate": 21.567,
+   "de": 19.367,
+   "ate": 21.4,
    "nivel": -8
   },
   {
-   "nome": "feira",
-   "de": 21.567,
-   "ate": 26.267,
-   "nivel": -3
+   "nome": "noite",
+   "de": 21.4,
+   "ate": 24.45,
+   "nivel": 0
   },
   {
    "nome": "carnaval-rua",
-   "de": 26.267,
-   "ate": 31.267,
+   "de": 24.45,
+   "ate": 29.55,
    "nivel": -8
   },
   {
    "nome": "espaco",
-   "de": 31.267,
-   "ate": 32.95,
+   "de": 29.55,
+   "ate": 31.067,
    "nivel": 0
   },
   {
    "nome": "noite",
-   "de": 32.95,
-   "ate": 36.167,
+   "de": 31.067,
+   "ate": 34.283,
    "nivel": 0
   },
   {
    "nome": "espaco",
-   "de": 36.167,
-   "ate": 40.667,
+   "de": 34.283,
+   "ate": 38.783,
    "nivel": 0
   },
   {
    "nome": "biblioteca",
-   "de": 40.667,
-   "ate": 44.183,
+   "de": 38.783,
+   "ate": 42.3,
    "nivel": -1
   },
   {
    "nome": "noite",
-   "de": 44.183,
-   "ate": 46.883,
+   "de": 42.3,
+   "ate": 45.0,
    "nivel": -1
   },
   {
    "nome": "rua",
-   "de": 46.883,
-   "ate": 60.983,
+   "de": 45.0,
+   "ate": 59.1,
    "nivel": -4
   },
   {
    "nome": "carnaval-rua",
-   "de": 60.983,
-   "ate": 65.583,
+   "de": 59.1,
+   "ate": 63.7,
    "nivel": -5
   },
   {
    "nome": "biblioteca",
-   "de": 65.583,
-   "ate": 70.617,
+   "de": 63.7,
+   "ate": 68.733,
    "nivel": -1
   },
   {
    "nome": "igreja",
-   "de": 70.617,
-   "ate": 78.033,
+   "de": 68.733,
+   "ate": 76.15,
    "nivel": 0
   },
   {
    "nome": "fazenda",
-   "de": 78.033,
-   "ate": 81.0,
+   "de": 76.15,
+   "ate": 79.117,
    "nivel": 0
   },
   {
    "nome": "feira",
-   "de": 81.0,
-   "ate": 84.633,
+   "de": 79.117,
+   "ate": 82.75,
    "nivel": 0
   },
   {
    "nome": "fogueira",
-   "de": 84.633,
-   "ate": 87.85,
+   "de": 82.75,
+   "ate": 85.967,
    "nivel": 2
   },
   {
    "nome": "carnaval-rua",
-   "de": 87.85,
-   "ate": 92.033,
+   "de": 85.967,
+   "ate": 90.15,
    "nivel": -6
   },
   {
    "nome": "mar",
-   "de": 92.033,
-   "ate": 96.183,
+   "de": 90.15,
+   "ate": 94.3,
    "nivel": -4
   },
   {
    "nome": "carnaval-rua",
-   "de": 96.183,
-   "ate": 101.15,
+   "de": 94.3,
+   "ate": 99.267,
    "nivel": -6
   },
   {
    "nome": "sala",
-   "de": 101.15,
-   "ate": 108.017,
+   "de": 99.267,
+   "ate": 106.133,
    "nivel": 0
   },
   {
    "nome": "rua",
-   "de": 108.017,
-   "ate": 111.517,
+   "de": 106.133,
+   "ate": 109.633,
    "nivel": 1
   },
   {
    "nome": "rua",
-   "de": 111.517,
-   "ate": 114.767,
+   "de": 109.633,
+   "ate": 112.883,
    "nivel": 0
   },
   {
    "nome": "rua",
-   "de": 114.767,
-   "ate": 119.783,
+   "de": 112.883,
+   "ate": 117.9,
    "nivel": 0
   },
   {
    "nome": "feira",
-   "de": 119.783,
-   "ate": 122.967,
+   "de": 117.9,
+   "ate": 121.083,
    "nivel": 0
   },
   {
    "nome": "biblioteca",
-   "de": 122.967,
-   "ate": 127.117,
+   "de": 121.083,
+   "ate": 125.233,
    "nivel": -1
   },
   {
    "nome": "feira",
-   "de": 127.117,
-   "ate": 133.617,
+   "de": 125.233,
+   "ate": 131.733,
    "nivel": 1
   },
   {
    "nome": "rua",
-   "de": 133.617,
-   "ate": 137.567,
+   "de": 131.733,
+   "ate": 135.683,
    "nivel": 0
   },
   {
    "nome": "carnaval-rua",
-   "de": 137.567,
-   "ate": 141.0,
+   "de": 135.683,
+   "ate": 139.117,
    "nivel": -5
   },
   {
    "nome": "museu",
-   "de": 141.0,
-   "ate": 146.567,
+   "de": 139.117,
+   "ate": 144.683,
    "nivel": -2
   },
   {
    "nome": "sala",
-   "de": 146.567,
-   "ate": 153.167,
+   "de": 144.683,
+   "ate": 151.3,
    "nivel": -4
   },
   {
    "nome": "igreja",
-   "de": 153.167,
-   "ate": 157.95,
+   "de": 151.3,
+   "ate": 156.067,
    "nivel": -3
   },
   {
    "nome": "rua",
-   "de": 157.95,
-   "ate": 173.483,
+   "de": 156.067,
+   "ate": 171.6,
    "nivel": -4
   },
   {
    "nome": "sala",
-   "de": 173.483,
-   "ate": 178.517,
+   "de": 171.6,
+   "ate": 176.633,
    "nivel": -2
   },
   {
    "nome": "noite",
-   "de": 178.517,
-   "ate": 182.033,
+   "de": 176.633,
+   "ate": 180.15,
    "nivel": 0
   },
   {
    "nome": "deserto",
-   "de": 182.033,
-   "ate": 185.35,
+   "de": 180.15,
+   "ate": 183.467,
    "nivel": -1
   },
   {
    "nome": "sala",
-   "de": 185.35,
-   "ate": 190.083,
+   "de": 183.467,
+   "ate": 188.2,
    "nivel": 0
   },
   {
    "nome": "noite",
-   "de": 190.083,
-   "ate": 193.533,
+   "de": 188.2,
+   "ate": 191.65,
    "nivel": 1
   },
   {
    "nome": "igreja",
-   "de": 193.533,
-   "ate": 198.117,
+   "de": 191.65,
+   "ate": 196.233,
    "nivel": 0
   },
   {
    "nome": "mar",
-   "de": 198.117,
-   "ate": 202.167,
+   "de": 196.233,
+   "ate": 200.3,
    "nivel": -3
   },
   {
    "nome": "igreja",
-   "de": 202.167,
-   "ate": 214.45,
+   "de": 200.3,
+   "ate": 212.567,
    "nivel": 0
   },
   {
    "nome": "sala",
-   "de": 214.45,
-   "ate": 223.75,
+   "de": 212.567,
+   "ate": 221.867,
    "nivel": -4
   },
   {
    "nome": "noite",
-   "de": 223.75,
-   "ate": 227.083,
+   "de": 221.867,
+   "ate": 225.2,
    "nivel": 0
   },
   {
    "nome": "igreja",
-   "de": 227.083,
-   "ate": 232.35,
+   "de": 225.2,
+   "ate": 230.467,
    "nivel": -1
   },
   {
    "nome": "saguao",
-   "de": 232.35,
-   "ate": 236.5,
+   "de": 230.467,
+   "ate": 234.617,
    "nivel": -1
   },
   {
    "nome": "noite",
-   "de": 236.5,
-   "ate": 242.117,
+   "de": 234.617,
+   "ate": 240.233,
    "nivel": 0
   },
   {
    "nome": "biblioteca",
-   "de": 242.117,
-   "ate": 246.383,
+   "de": 240.233,
+   "ate": 244.5,
    "nivel": 0
   },
   {
    "nome": "espaco",
-   "de": 246.383,
-   "ate": 256.917,
+   "de": 244.5,
+   "ate": 255.033,
    "nivel": 0
   },
   {
    "nome": "noite",
-   "de": 256.917,
-   "ate": 265.6,
+   "de": 255.033,
+   "ate": 263.717,
    "nivel": 0
   },
   {
    "nome": "biblioteca",
-   "de": 265.6,
-   "ate": 272.3,
+   "de": 263.717,
+   "ate": 270.417,
    "nivel": -2
   },
   {
    "nome": "carnaval-rua",
-   "de": 272.3,
-   "ate": 282.717,
+   "de": 270.417,
+   "ate": 280.833,
    "nivel": -9
   },
   {
    "nome": "noite",
-   "de": 282.717,
-   "ate": 286.683,
+   "de": 280.833,
+   "ate": 284.8,
    "nivel": 0
   },
   {
    "nome": "biblioteca",
-   "de": 286.683,
-   "ate": 289.733,
+   "de": 284.8,
+   "ate": 287.85,
    "nivel": 0
   },
   {
    "nome": "palacio",
-   "de": 289.733,
-   "ate": 300.667,
+   "de": 287.85,
+   "ate": 298.783,
    "nivel": 0
   },
   {
    "nome": "museu",
-   "de": 300.667,
-   "ate": 306.65,
+   "de": 298.783,
+   "ate": 304.767,
    "nivel": -2
   },
   {
    "nome": "palacio",
-   "de": 306.65,
-   "ate": 311.0,
+   "de": 304.767,
+   "ate": 309.117,
    "nivel": 0
   },
   {
    "nome": "sala",
-   "de": 311.0,
-   "ate": 314.5,
+   "de": 309.117,
+   "ate": 312.617,
    "nivel": -4
   },
   {
    "nome": "biblioteca",
-   "de": 314.5,
-   "ate": 315.833,
+   "de": 312.617,
+   "ate": 313.95,
    "nivel": 0
   },
   {
    "nome": "carnaval-rua",
-   "de": 315.833,
-   "ate": 321.65,
+   "de": 313.95,
+   "ate": 319.767,
    "nivel": -6
   },
   {
    "nome": "rio",
-   "de": 321.65,
-   "ate": 325.467,
+   "de": 319.767,
+   "ate": 323.583,
    "nivel": -5
   },
   {
    "nome": "deserto",
-   "de": 325.467,
-   "ate": 329.017,
+   "de": 323.583,
+   "ate": 327.133,
    "nivel": -4
   },
   {
    "nome": "igreja",
-   "de": 329.017,
-   "ate": 332.7,
+   "de": 327.133,
+   "ate": 330.817,
    "nivel": 1
   },
   {
    "nome": "igreja",
-   "de": 332.7,
-   "ate": 340.883,
+   "de": 330.817,
+   "ate": 339.0,
    "nivel": -3
   },
   {
    "nome": "rua",
-   "de": 340.883,
-   "ate": 343.583,
+   "de": 339.0,
+   "ate": 341.7,
    "nivel": -3
   },
   {
    "nome": "igreja",
-   "de": 343.583,
-   "ate": 348.75,
+   "de": 341.7,
+   "ate": 346.867,
    "nivel": 0
   },
   {
    "nome": "rua",
-   "de": 348.75,
-   "ate": 353.65,
+   "de": 346.867,
+   "ate": 351.767,
    "nivel": -3
   },
   {
    "nome": "carnaval-rua",
-   "de": 353.65,
-   "ate": 359.167,
+   "de": 351.767,
+   "ate": 357.283,
    "nivel": -7
   },
   {
    "nome": "deserto",
-   "de": 359.167,
-   "ate": 362.15,
+   "de": 357.283,
+   "ate": 360.267,
    "nivel": -4
   },
   {
    "nome": "mar",
-   "de": 362.15,
-   "ate": 366.133,
+   "de": 360.267,
+   "ate": 364.25,
    "nivel": -2
   },
   {
    "nome": "transito",
-   "de": 366.133,
-   "ate": 369.75,
+   "de": 364.25,
+   "ate": 367.867,
    "nivel": -1
   },
   {
    "nome": "escritorio",
-   "de": 369.75,
-   "ate": 377.433,
+   "de": 367.867,
+   "ate": 375.55,
    "nivel": 1
   },
   {
    "nome": "carnaval-rua",
-   "de": 377.433,
-   "ate": 380.833,
+   "de": 375.55,
+   "ate": 378.95,
    "nivel": -4
   },
   {
    "nome": "sala",
-   "de": 380.833,
-   "ate": 385.983,
+   "de": 378.95,
+   "ate": 384.1,
    "nivel": -3
   },
   {
    "nome": "rua",
-   "de": 385.983,
-   "ate": 391.383,
+   "de": 384.1,
+   "ate": 389.5,
    "nivel": -4
   },
   {
    "nome": "carnaval-rua",
-   "de": 391.383,
-   "ate": 394.9,
+   "de": 389.5,
+   "ate": 393.017,
    "nivel": -6
   },
   {
    "nome": "carnaval-rua",
-   "de": 394.9,
-   "ate": 402.25,
+   "de": 393.017,
+   "ate": 400.367,
    "nivel": -9
   },
   {
    "nome": "carnaval-rua",
-   "de": 402.25,
-   "ate": 405.35,
+   "de": 400.367,
+   "ate": 403.467,
    "nivel": -6
   },
   {
    "nome": "mar",
-   "de": 405.35,
-   "ate": 411.8,
+   "de": 403.467,
+   "ate": 409.917,
    "nivel": -1
   },
   {
    "nome": "espaco",
-   "de": 411.8,
-   "ate": 416.733,
+   "de": 409.917,
+   "ate": 414.85,
    "nivel": 0
   },
   {
    "nome": "carnaval-rua",
-   "de": 416.733,
-   "ate": 421.95,
+   "de": 414.85,
+   "ate": 420.067,
    "nivel": -6
   },
   {
    "nome": "carnaval-rua",
-   "de": 421.95,
-   "ate": 426.133,
+   "de": 420.067,
+   "ate": 425.3,
    "nivel": -6
   },
   {
+   "nome": "feira",
+   "de": 425.3,
+   "ate": 430.35,
+   "nivel": -3
+  },
+  {
    "nome": "carnaval-rua",
-   "de": 426.133,
-   "ate": 429.683,
+   "de": 430.35,
+   "ate": 433.883,
    "nivel": -9
   },
   {
    "nome": "carnaval-rua",
-   "de": 429.683,
-   "ate": 435.5,
+   "de": 433.883,
+   "ate": 439.65,
    "nivel": -5
   },
   {
    "nome": "sala",
-   "de": 435.5,
-   "ate": 443.2,
+   "de": 439.65,
+   "ate": 447.35,
    "nivel": -4
   },
   {
    "nome": "rua",
-   "de": 443.2,
-   "ate": 448.883,
+   "de": 447.35,
+   "ate": 453.033,
    "nivel": -4
   },
   {
    "nome": "carnaval-rua",
-   "de": 448.883,
-   "ate": 453.533,
+   "de": 453.033,
+   "ate": 457.683,
    "nivel": -6
   },
   {
    "nome": "carnaval-rua",
-   "de": 453.533,
-   "ate": 455.483,
+   "de": 457.683,
+   "ate": 459.633,
    "nivel": -9
   },
   {
    "nome": "espaco",
-   "de": 455.483,
-   "ate": 460.783,
+   "de": 459.633,
+   "ate": 464.933,
    "nivel": 1
   },
   {
    "nome": "deserto",
-   "de": 460.783,
-   "ate": 464.45,
+   "de": 464.933,
+   "ate": 468.6,
    "nivel": -3
   },
   {
    "nome": "espaco",
-   "de": 464.45,
-   "ate": 469.9,
+   "de": 468.6,
+   "ate": 474.05,
    "nivel": 0
   },
   {
    "nome": "praia",
-   "de": 469.9,
-   "ate": 474.15,
+   "de": 474.05,
+   "ate": 478.3,
    "nivel": 0
   },
   {
    "nome": "mata",
-   "de": 474.15,
-   "ate": 476.75,
+   "de": 478.3,
+   "ate": 480.9,
    "nivel": 0
   },
   {
    "nome": "mata",
-   "de": 476.75,
-   "ate": 480.083,
+   "de": 480.9,
+   "ate": 484.233,
    "nivel": 0
   },
   {
    "nome": "feira",
-   "de": 480.083,
-   "ate": 486.7,
+   "de": 484.233,
+   "ate": 490.85,
    "nivel": 0
   },
   {
    "nome": "rio",
-   "de": 486.7,
-   "ate": 491.317,
+   "de": 490.85,
+   "ate": 495.467,
    "nivel": -4
   },
   {
    "nome": "sala",
-   "de": 491.317,
-   "ate": 497.333,
+   "de": 495.467,
+   "ate": 501.483,
    "nivel": -3
   },
   {
    "nome": "carnaval-rua",
-   "de": 497.333,
-   "ate": 502.567,
+   "de": 501.483,
+   "ate": 506.717,
    "nivel": -7
   },
   {
    "nome": "rua",
-   "de": 502.567,
-   "ate": 507.767,
+   "de": 506.717,
+   "ate": 511.917,
    "nivel": -2
   },
   {
    "nome": "palacio",
-   "de": 507.767,
-   "ate": 516.3,
+   "de": 511.917,
+   "ate": 520.45,
    "nivel": -1
   },
   {
    "nome": "carnaval-rua",
-   "de": 516.3,
-   "ate": 527.567,
+   "de": 520.45,
+   "ate": 531.717,
    "nivel": -7
   }
  ],
@@ -1091,62 +1107,62 @@
   {
    "clima": "aprontando",
    "de": 0.15,
-   "ate": 11.35,
+   "ate": 11.433,
    "forca": [
     0.42,
     0.55
    ],
    "marcos": [
-    4.333,
-    7.017
+    4.367,
+    7.05
    ],
    "fecho": "seco"
   },
   {
    "clima": "comedia",
-   "de": 11.45,
-   "ate": 16.3,
+   "de": 11.533,
+   "ate": 16.383,
    "forca": 0.42,
    "marcos": [],
    "fecho": "nota"
   },
   {
    "clima": "samba",
-   "de": 16.4,
-   "ate": 21.517,
+   "de": 16.483,
+   "ate": 21.35,
    "forca": 0.45,
    "marcos": [
-    19.25
+    19.367
    ],
    "fecho": "seco"
   },
   {
    "clima": "misterio",
-   "de": 21.567,
-   "ate": 31.24,
+   "de": 21.4,
+   "ate": 29.513,
    "forca": [
-    0.38,
+    0.42,
     0.62
    ],
    "marcos": [
-    26.267
+    24.45
    ],
    "fecho": "seco"
   },
   {
    "clima": "curioso",
-   "de": 31.59,
-   "ate": 35.6,
+   "de": 29.863,
+   "ate": 33.717,
    "forca": 0.5,
    "marcos": [
-    32.95
+    31.067
    ],
    "fecho": "nota"
   },
   {
    "clima": "epico",
-   "de": 36.167,
-   "ate": 40.667,
+   "de": 34.283,
+   "ate": 38.783,
    "forca": 0.8,
    "marcos": [],
    "fecho": "segue",
@@ -1154,25 +1170,25 @@
   },
   {
    "clima": "curioso",
-   "de": 40.767,
-   "ate": 60.883,
+   "de": 38.883,
+   "ate": 59.0,
    "forca": [
     0.42,
     0.55
    ],
    "marcos": [
-    44.183,
-    46.883,
-    49.75,
-    54.8
+    42.3,
+    45.0,
+    47.867,
+    52.917
    ],
    "fecho": "nota",
    "semente": 2
   },
   {
    "clima": "samba",
-   "de": 60.983,
-   "ate": 65.533,
+   "de": 59.1,
+   "ate": 63.65,
    "forca": 0.38,
    "marcos": [],
    "fecho": "segue",
@@ -1180,69 +1196,69 @@
   },
   {
    "clima": "epoca",
-   "de": 65.583,
-   "ate": 80.9,
+   "de": 63.7,
+   "ate": 79.017,
    "forca": [
     0.38,
     0.5
    ],
    "marcos": [
-    70.617,
-    74.617,
-    78.033
+    68.733,
+    72.733,
+    76.15
    ],
    "fecho": "nota"
   },
   {
    "clima": "comedia",
-   "de": 81.0,
-   "ate": 91.933,
+   "de": 79.117,
+   "ate": 90.05,
    "forca": 0.44,
    "marcos": [
-    84.633,
-    87.85
+    82.75,
+    85.967
    ],
    "fecho": "nota",
    "semente": 4
   },
   {
    "clima": "aprontando",
-   "de": 92.033,
-   "ate": 107.917,
+   "de": 90.15,
+   "ate": 106.033,
    "forca": [
     0.45,
     0.52
    ],
    "marcos": [
-    96.183,
-    101.15
+    94.3,
+    99.267
    ],
    "fecho": "nota",
    "semente": 5
   },
   {
    "clima": "correria",
-   "de": 108.017,
-   "ate": 111.467,
+   "de": 106.133,
+   "ate": 109.583,
    "forca": 0.48,
    "marcos": [],
    "fecho": "seco"
   },
   {
    "clima": "epoca",
-   "de": 111.517,
-   "ate": 117.115,
+   "de": 109.633,
+   "ate": 115.232,
    "forca": 0.45,
    "marcos": [
-    114.767
+    112.883
    ],
    "fecho": "seco",
    "semente": 2
   },
   {
    "clima": "correria",
-   "de": 117.135,
-   "ate": 119.683,
+   "de": 115.252,
+   "ate": 117.8,
    "forca": 0.5,
    "marcos": [],
    "fecho": "nota",
@@ -1250,8 +1266,8 @@
   },
   {
    "clima": "samba",
-   "de": 119.783,
-   "ate": 122.92,
+   "de": 117.9,
+   "ate": 121.037,
    "forca": 0.42,
    "marcos": [],
    "fecho": "seco",
@@ -1259,8 +1275,8 @@
   },
   {
    "clima": "epoca",
-   "de": 122.967,
-   "ate": 127.017,
+   "de": 121.083,
+   "ate": 125.133,
    "forca": 0.42,
    "marcos": [],
    "fecho": "segue",
@@ -1268,22 +1284,22 @@
   },
   {
    "clima": "aprontando",
-   "de": 127.117,
-   "ate": 136.46,
+   "de": 125.233,
+   "ate": 134.577,
    "forca": [
     0.45,
     0.62
    ],
    "marcos": [
-    133.617
+    131.733
    ],
    "fecho": "seco",
    "semente": 6
   },
   {
    "clima": "samba",
-   "de": 137.667,
-   "ate": 140.95,
+   "de": 135.783,
+   "ate": 139.067,
    "forca": 0.45,
    "marcos": [],
    "fecho": "seco",
@@ -1291,34 +1307,34 @@
   },
   {
    "clima": "tecnico",
-   "de": 141.0,
-   "ate": 164.717,
+   "de": 139.117,
+   "ate": 162.833,
    "forca": [
     0.42,
     0.6
    ],
    "marcos": [
-    146.567,
-    153.167,
-    157.95
+    144.683,
+    151.3,
+    156.067
    ],
    "fecho": "nota"
   },
   {
    "clima": "aprontando",
-   "de": 164.817,
-   "ate": 173.383,
+   "de": 162.933,
+   "ate": 171.5,
    "forca": 0.45,
    "marcos": [
-    170.25
+    168.367
    ],
    "fecho": "nota",
    "semente": 7
   },
   {
    "clima": "misterio",
-   "de": 173.483,
-   "ate": 178.517,
+   "de": 171.6,
+   "ate": 176.633,
    "forca": 0.42,
    "marcos": [],
    "fecho": "segue",
@@ -1326,54 +1342,54 @@
   },
   {
    "clima": "epico",
-   "de": 178.517,
-   "ate": 193.433,
+   "de": 176.633,
+   "ate": 191.55,
    "forca": [
     0.42,
     0.55
    ],
    "marcos": [
-    182.033,
-    185.35,
-    190.083
+    180.15,
+    183.467,
+    188.2
    ],
    "fecho": "nota",
    "semente": 2
   },
   {
    "clima": "epoca",
-   "de": 193.533,
-   "ate": 214.35,
+   "de": 191.65,
+   "ate": 212.467,
    "forca": [
     0.4,
     0.58
    ],
    "marcos": [
-    198.117,
-    202.167,
-    209.067
+    196.233,
+    200.3,
+    207.183
    ],
    "fecho": "nota",
    "semente": 6
   },
   {
    "clima": "tecnico",
-   "de": 214.45,
-   "ate": 223.65,
+   "de": 212.567,
+   "ate": 221.767,
    "forca": [
     0.42,
     0.58
    ],
    "marcos": [
-    218.295
+    216.412
    ],
    "fecho": "nota",
    "semente": 2
   },
   {
    "clima": "comedia",
-   "de": 223.75,
-   "ate": 226.983,
+   "de": 221.867,
+   "ate": 225.1,
    "forca": 0.42,
    "marcos": [],
    "fecho": "nota",
@@ -1381,34 +1397,34 @@
   },
   {
    "clima": "curioso",
-   "de": 227.083,
-   "ate": 236.4,
+   "de": 225.2,
+   "ate": 234.517,
    "forca": 0.42,
    "marcos": [
-    232.35
+    230.467
    ],
    "fecho": "nota",
    "semente": 4
   },
   {
    "clima": "misterio",
-   "de": 236.5,
-   "ate": 256.817,
+   "de": 234.617,
+   "ate": 254.933,
    "forca": [
     0.38,
     0.52
    ],
    "marcos": [
-    242.117,
-    246.383
+    240.233,
+    244.5
    ],
    "fecho": "segue",
    "semente": 5
   },
   {
    "clima": "curioso",
-   "de": 256.917,
-   "ate": 260.892,
+   "de": 255.033,
+   "ate": 259.009,
    "forca": 0.45,
    "marcos": [],
    "fecho": "seco",
@@ -1416,23 +1432,23 @@
   },
   {
    "clima": "suspense",
-   "de": 261.717,
-   "ate": 282.617,
+   "de": 259.833,
+   "ate": 280.733,
    "forca": [
     0.38,
     0.7
    ],
    "marcos": [
-    265.6,
-    272.3,
-    280.133
+    263.717,
+    270.417,
+    278.25
    ],
    "fecho": "seco"
   },
   {
    "clima": "comedia",
-   "de": 282.817,
-   "ate": 286.583,
+   "de": 280.933,
+   "ate": 284.7,
    "forca": 0.42,
    "marcos": [],
    "fecho": "nota",
@@ -1440,79 +1456,79 @@
   },
   {
    "clima": "epoca",
-   "de": 286.683,
-   "ate": 306.55,
+   "de": 284.8,
+   "ate": 304.667,
    "forca": [
     0.42,
     0.6
    ],
    "marcos": [
-    289.733,
-    291.867,
-    296.417,
-    300.667
+    287.85,
+    289.983,
+    294.533,
+    298.783
    ],
    "fecho": "segue",
    "semente": 8
   },
   {
    "clima": "tensao",
-   "de": 306.65,
-   "ate": 310.9,
+   "de": 304.767,
+   "ate": 309.017,
    "forca": 0.42,
    "marcos": [],
    "fecho": "seco"
   },
   {
    "clima": "aprontando",
-   "de": 311.0,
-   "ate": 321.55,
+   "de": 309.117,
+   "ate": 319.667,
    "forca": [
     0.48,
     0.55
    ],
    "marcos": [
-    314.5,
-    315.833
+    312.617,
+    313.95
    ],
    "fecho": "nota",
    "semente": 9
   },
   {
    "clima": "epoca",
-   "de": 321.65,
-   "ate": 340.783,
+   "de": 319.767,
+   "ate": 338.9,
    "forca": [
     0.38,
     0.5
    ],
    "marcos": [
-    325.467,
-    329.017,
-    332.7
+    323.583,
+    327.133,
+    330.817
    ],
    "fecho": "nota",
    "semente": 9
   },
   {
    "clima": "curioso",
-   "de": 340.883,
-   "ate": 353.55,
+   "de": 339.0,
+   "ate": 351.667,
    "forca": [
     0.42,
     0.52
    ],
    "marcos": [
-    343.583,
-    348.75
+    341.7,
+    346.867
    ],
    "fecho": "nota",
    "semente": 7
   },
   {
    "clima": "samba",
-   "de": 353.65,
-   "ate": 358.062,
+   "de": 351.767,
+   "ate": 356.179,
    "forca": 0.42,
    "marcos": [],
    "fecho": "seco",
@@ -1520,72 +1536,72 @@
   },
   {
    "clima": "tecnico",
-   "de": 358.992,
-   "ate": 369.65,
+   "de": 357.109,
+   "ate": 367.767,
    "forca": 0.42,
    "marcos": [
-    362.15,
-    366.133
+    360.267,
+    364.25
    ],
    "fecho": "nota",
    "semente": 4
   },
   {
    "clima": "comedia",
-   "de": 369.75,
-   "ate": 377.333,
+   "de": 367.867,
+   "ate": 375.45,
    "forca": 0.44,
    "marcos": [
-    374.233
+    372.35
    ],
    "fecho": "seco",
    "semente": 9
   },
   {
    "clima": "epico",
-   "de": 377.433,
-   "ate": 391.283,
+   "de": 375.55,
+   "ate": 389.4,
    "forca": [
     0.5,
     0.6
    ],
    "marcos": [
-    380.833,
-    385.983
+    378.95,
+    384.1
    ],
    "fecho": "nota",
    "semente": 5
   },
   {
    "clima": "samba",
-   "de": 391.383,
-   "ate": 402.15,
+   "de": 389.5,
+   "ate": 400.267,
    "forca": 0.4,
    "marcos": [
-    394.9
+    393.017
    ],
    "fecho": "segue",
    "semente": 7
   },
   {
    "clima": "misterio",
-   "de": 402.25,
-   "ate": 415.317,
+   "de": 400.367,
+   "ate": 413.434,
    "forca": [
     0.4,
     0.7
    ],
    "marcos": [
-    405.35,
-    411.8
+    403.467,
+    409.917
    ],
    "fecho": "seco",
    "semente": 6
   },
   {
    "clima": "comedia",
-   "de": 416.733,
-   "ate": 421.85,
+   "de": 414.85,
+   "ate": 419.967,
    "forca": 0.42,
    "marcos": [],
    "fecho": "nota",
@@ -1593,66 +1609,83 @@
   },
   {
    "clima": "samba",
-   "de": 421.95,
-   "ate": 435.4,
+   "de": 420.067,
+   "ate": 425.25,
+   "forca": 0.42,
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 8
+  },
+  {
+   "clima": "epoca",
+   "de": 425.3,
+   "ate": 433.833,
    "forca": [
     0.42,
     0.5
    ],
    "marcos": [
-    426.133,
-    429.683
+    430.35
    ],
+   "fecho": "segue",
+   "semente": 3
+  },
+  {
+   "clima": "samba",
+   "de": 433.883,
+   "ate": 439.55,
+   "forca": 0.48,
+   "marcos": [],
    "fecho": "nota",
-   "semente": 8
+   "semente": 9
   },
   {
    "clima": "tecnico",
-   "de": 435.5,
-   "ate": 448.783,
+   "de": 439.65,
+   "ate": 452.933,
    "forca": 0.45,
    "marcos": [
-    443.2
+    447.35
    ],
    "fecho": "nota",
    "semente": 5
   },
   {
    "clima": "suspense",
-   "de": 448.883,
-   "ate": 458.162,
+   "de": 453.033,
+   "ate": 462.312,
    "forca": [
     0.4,
     0.75
    ],
    "marcos": [
-    453.533,
-    455.483
+    457.683,
+    459.633
    ],
    "fecho": "seco",
    "semente": 3
   },
   {
    "clima": "epico",
-   "de": 458.212,
-   "ate": 476.65,
+   "de": 462.362,
+   "ate": 480.8,
    "forca": [
     0.55,
     0.8
    ],
    "marcos": [
-    460.783,
-    464.45,
-    469.9,
-    474.15
+    464.933,
+    468.6,
+    474.05,
+    478.3
    ],
    "fecho": "nota",
    "semente": 9
   },
   {
    "clima": "comedia",
-   "de": 476.75,
-   "ate": 479.983,
+   "de": 480.9,
+   "ate": 484.133,
    "forca": 0.42,
    "marcos": [],
    "fecho": "nota",
@@ -1660,47 +1693,47 @@
   },
   {
    "clima": "aprontando",
-   "de": 480.083,
-   "ate": 486.65,
+   "de": 484.233,
+   "ate": 490.8,
    "forca": 0.5,
    "marcos": [
-    483.011
+    487.161
    ],
    "fecho": "seco",
    "semente": 3
   },
   {
    "clima": "misterio",
-   "de": 486.8,
-   "ate": 497.233,
+   "de": 490.95,
+   "ate": 501.383,
    "forca": 0.36,
    "marcos": [
-    491.317
+    495.467
    ],
    "fecho": "nota",
    "semente": 9
   },
   {
    "clima": "curioso",
-   "de": 497.483,
-   "ate": 522.567,
+   "de": 501.633,
+   "ate": 526.717,
    "forca": [
     0.5,
     0.55
    ],
    "marcos": [
-    502.567,
-    507.767,
-    513.317,
-    516.3
+    506.717,
+    511.917,
+    517.467,
+    520.45
    ],
    "fecho": "segue",
    "semente": 8
   },
   {
    "clima": "curioso",
-   "de": 522.667,
-   "ate": 527.417,
+   "de": 526.817,
+   "ate": 531.567,
    "forca": 0.7,
    "marcos": [],
    "fecho": "segue",
@@ -1716,47 +1749,46 @@
   },
   {
    "nome": "plop",
-   "t": 3.345,
+   "t": 3.36,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 4.413,
+   "t": 4.447,
    "nivel": 2,
    "lado": 0,
    "var": 1
   },
   {
    "nome": "papel",
-   "t": 8.895,
+   "t": 8.88,
    "nivel": 2,
    "lado": -0.4
   },
   {
    "nome": "pagina",
-   "t": 20.16,
+   "t": 19.823,
    "nivel": 3,
    "lado": 0
   },
   {
-   "nome": "ar-sobe",
-   "t": 22.365,
-   "nivel": -4,
+   "nome": "revela",
+   "t": 22.923,
+   "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
-   "nome": "baque",
-   "t": 25.38,
-   "nivel": -2,
-   "lado": 0,
-   "cena": false
+   "nome": "mola",
+   "t": 23.643,
+   "nivel": -3,
+   "lado": 0.3
   },
   {
    "nome": "baque-mesa",
-   "t": 28.24,
+   "t": 26.483,
    "nivel": -1,
    "lado": 0.35,
    "var": 0,
@@ -1764,7 +1796,7 @@
   },
   {
    "nome": "baque-mesa",
-   "t": 29.35,
+   "t": 27.523,
    "nivel": -1,
    "lado": 0.35,
    "var": 1,
@@ -1772,7 +1804,7 @@
   },
   {
    "nome": "baque-mesa",
-   "t": 30.78,
+   "t": 28.963,
    "nivel": -1,
    "lado": 0.35,
    "var": 2,
@@ -1780,42 +1812,42 @@
   },
   {
    "nome": "revela",
-   "t": 31.57,
+   "t": 29.843,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-metal",
-   "t": 35.617,
+   "t": 33.733,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 36.687,
+   "t": 34.803,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "revela",
-   "t": 39.767,
+   "t": 37.883,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-rapido",
-   "t": 44.213,
+   "t": 42.33,
    "nivel": -5,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "ar-rapido",
-   "t": 45.04,
+   "t": 43.157,
    "nivel": -5,
    "lado": 0.4,
    "var": 1,
@@ -1823,21 +1855,21 @@
   },
   {
    "nome": "pagina",
-   "t": 46.963,
+   "t": 45.08,
    "nivel": -1,
    "lado": 0,
    "var": 2
   },
   {
    "nome": "ar-passa",
-   "t": 51.605,
+   "t": 49.722,
    "nivel": -5,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 52.775,
+   "t": 50.892,
    "nivel": -5,
    "lado": 0.4,
    "var": 1,
@@ -1845,68 +1877,68 @@
   },
   {
    "nome": "ar-sobe",
-   "t": 56.465,
+   "t": 54.582,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque-mesa",
-   "t": 58.42,
+   "t": 56.537,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 62.775,
+   "t": 60.892,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "caneta-risco",
-   "t": 67.81,
+   "t": 65.927,
    "nivel": -1,
    "lado": 0
   },
   {
    "nome": "caneta-risco",
-   "t": 69.095,
+   "t": 67.212,
    "nivel": 0,
    "lado": 0,
    "var": 1
   },
   {
    "nome": "ar-passa",
-   "t": 73.36,
+   "t": 71.477,
    "nivel": -5,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 74.69,
+   "t": 72.807,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "trava",
-   "t": 78.36,
+   "t": 76.477,
    "nivel": 1,
    "lado": 0
   },
   {
    "nome": "baque-mesa",
-   "t": 85.73,
+   "t": 83.847,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "bambu",
-   "t": 93.74,
+   "t": 91.857,
    "nivel": 0,
    "lado": -0.2,
    "var": 0,
@@ -1914,7 +1946,7 @@
   },
   {
    "nome": "bambu",
-   "t": 94.02,
+   "t": 92.137,
    "nivel": 0,
    "lado": -0.5,
    "var": 1,
@@ -1922,7 +1954,7 @@
   },
   {
    "nome": "bambu",
-   "t": 94.3,
+   "t": 92.417,
    "nivel": 0,
    "lado": 0.1,
    "var": 2,
@@ -1930,7 +1962,7 @@
   },
   {
    "nome": "bambu",
-   "t": 94.58,
+   "t": 92.697,
    "nivel": 0,
    "lado": 0.3,
    "var": 0,
@@ -1938,171 +1970,171 @@
   },
   {
    "nome": "baque",
-   "t": 98.31,
+   "t": 96.427,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 102.775,
+   "t": 100.892,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-rapido",
-   "t": 103.705,
+   "t": 101.822,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 112.45,
+   "t": 110.567,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 117.085,
+   "t": 115.202,
    "nivel": -4,
    "lado": 0.4,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 122.165,
+   "t": 120.282,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "caneta-risco",
-   "t": 123.89,
+   "t": 122.007,
    "nivel": 0,
    "lado": 0
   },
   {
    "nome": "agua-splash",
-   "t": 128.115,
+   "t": 126.232,
    "nivel": 0,
    "lado": -0.4
   },
   {
    "nome": "ar-areia",
-   "t": 128.59,
+   "t": 126.707,
    "nivel": -1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "agua-splash",
-   "t": 129.435,
+   "t": 127.552,
    "nivel": -2,
    "lado": 0.4,
    "var": 1
   },
   {
    "nome": "baque-grao",
-   "t": 136.49,
+   "t": 134.607,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-metal",
-   "t": 143.5,
+   "t": 141.617,
    "nivel": -8,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 143.88,
+   "t": 141.997,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-areia",
-   "t": 147.375,
+   "t": 145.492,
    "nivel": -4,
    "lado": -0.3,
    "cena": false
   },
   {
    "nome": "ar-rapido",
-   "t": 149.25,
+   "t": 147.367,
    "nivel": -3,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 152.66,
+   "t": 150.777,
    "nivel": -2,
    "lado": 0.3,
    "cena": false
   },
   {
    "nome": "ar-sobe",
-   "t": 154.56,
+   "t": 152.677,
    "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-sobe",
-   "t": 160.65,
+   "t": 158.767,
    "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque-grao",
-   "t": 163.76,
+   "t": 161.877,
    "nivel": -7,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "mola",
-   "t": 168.49,
+   "t": 166.607,
    "nivel": -2,
    "lado": 0
   },
   {
    "nome": "ar-passa",
-   "t": 170.885,
+   "t": 169.002,
    "nivel": -4,
    "lado": 0.4,
    "cena": false
   },
   {
    "nome": "madeira-range",
-   "t": 172.135,
+   "t": 170.252,
    "nivel": 8,
    "lado": -0.2
   },
   {
    "nome": "ar-sobe",
-   "t": 178.617,
+   "t": 176.733,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 187.49,
+   "t": 185.607,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 196.665,
+   "t": 194.782,
    "nivel": -4,
    "lado": -0.4,
    "var": 0,
@@ -2110,7 +2142,7 @@
   },
   {
    "nome": "plop",
-   "t": 197.205,
+   "t": 195.322,
    "nivel": -4,
    "lado": 0.4,
    "var": 1,
@@ -2118,7 +2150,7 @@
   },
   {
    "nome": "plop",
-   "t": 197.425,
+   "t": 195.542,
    "nivel": -4,
    "lado": 0,
    "var": 2,
@@ -2126,14 +2158,14 @@
   },
   {
    "nome": "baque",
-   "t": 199.085,
+   "t": 197.202,
    "nivel": -2,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 201.43,
+   "t": 199.547,
    "nivel": -4,
    "lado": 0.2,
    "var": 1,
@@ -2141,14 +2173,14 @@
   },
   {
    "nome": "ar-rapido",
-   "t": 218.255,
+   "t": 216.372,
    "nivel": -4,
    "lado": 0.5,
    "cena": false
   },
   {
    "nome": "ar-rapido",
-   "t": 220.24,
+   "t": 218.357,
    "nivel": -4,
    "lado": 0,
    "var": 1,
@@ -2156,7 +2188,7 @@
   },
   {
    "nome": "ar-rapido",
-   "t": 221.87,
+   "t": 219.987,
    "nivel": -4,
    "lado": -0.5,
    "var": 2,
@@ -2164,194 +2196,194 @@
   },
   {
    "nome": "baque-mesa",
-   "t": 233.874,
+   "t": 231.991,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "trava",
-   "t": 240.397,
+   "t": 238.514,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 242.177,
+   "t": 240.293,
    "nivel": 2,
    "lado": -0.3
   },
   {
    "nome": "ar-sobe",
-   "t": 246.637,
+   "t": 244.754,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "papel",
-   "t": 251.817,
+   "t": 249.934,
    "nivel": 1,
    "lado": 0.3
   },
   {
    "nome": "plop",
-   "t": 258.152,
+   "t": 256.269,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 259.447,
+   "t": 257.564,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "grave-cai",
-   "t": 260.942,
+   "t": 259.059,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 267.412,
+   "t": 265.529,
    "nivel": 2,
    "lado": -0.4,
    "var": 1
   },
   {
    "nome": "pagina",
-   "t": 270.382,
+   "t": 268.499,
    "nivel": 2,
    "lado": 0.4,
    "var": 2
   },
   {
    "nome": "papel",
-   "t": 275.417,
+   "t": 273.534,
    "nivel": 1,
    "lado": 0.4,
    "var": 1
   },
   {
    "nome": "papel",
-   "t": 278.617,
+   "t": 276.734,
    "nivel": 1,
    "lado": -0.4,
    "var": 2
   },
   {
    "nome": "baque-grao",
-   "t": 280.267,
+   "t": 278.384,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 290.327,
+   "t": 288.444,
    "nivel": -3,
    "lado": 0.3,
    "cena": false
   },
   {
    "nome": "ar-sobe",
-   "t": 293.827,
+   "t": 291.944,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 295.442,
+   "t": 293.559,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque-mesa",
-   "t": 296.777,
+   "t": 294.893,
    "nivel": -1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 301.597,
+   "t": 299.714,
    "nivel": -1,
    "lado": 0,
    "var": 0
   },
   {
    "nome": "pagina",
-   "t": 301.927,
+   "t": 300.044,
    "nivel": -1,
    "lado": 0,
    "var": 1
   },
   {
    "nome": "pagina",
-   "t": 302.257,
+   "t": 300.374,
    "nivel": -1,
    "lado": 0,
    "var": 2
   },
   {
    "nome": "pagina",
-   "t": 302.587,
+   "t": 300.704,
    "nivel": -1,
    "lado": 0,
    "var": 0
   },
   {
    "nome": "ar-areia",
-   "t": 311.817,
+   "t": 309.934,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 312.522,
+   "t": 310.639,
    "nivel": -3,
    "lado": 0.2,
    "cena": false
   },
   {
    "nome": "trava",
-   "t": 313.997,
+   "t": 312.114,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 314.55,
+   "t": 312.667,
    "nivel": 1,
    "lado": -0.3,
    "var": 2
   },
   {
    "nome": "plop",
-   "t": 318.672,
+   "t": 316.789,
    "nivel": -4,
    "lado": 0.3,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 327.477,
+   "t": 325.594,
    "nivel": -3,
    "lado": -0.1,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 328.252,
+   "t": 326.369,
    "nivel": -3,
    "lado": 0.3,
    "var": 1,
@@ -2359,62 +2391,62 @@
   },
   {
    "nome": "papel",
-   "t": 335.132,
+   "t": 333.249,
    "nivel": 1,
    "lado": -0.4
   },
   {
    "nome": "papel",
-   "t": 337.977,
+   "t": 336.094,
    "nivel": 1,
    "lado": 0.4,
    "var": 1
   },
   {
    "nome": "madeira-range",
-   "t": 341.962,
+   "t": 340.079,
    "nivel": 0,
    "lado": 0,
    "var": 1
   },
   {
    "nome": "ar-rapido",
-   "t": 344.907,
+   "t": 343.024,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 351.112,
+   "t": 349.229,
    "nivel": 3,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "baque-grao",
-   "t": 358.112,
+   "t": 356.229,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 359.217,
+   "t": 357.333,
    "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque-mesa",
-   "t": 364.747,
+   "t": 362.864,
    "nivel": 1,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque-mesa",
-   "t": 368.137,
+   "t": 366.254,
    "nivel": 1,
    "lado": 0,
    "var": 1,
@@ -2422,137 +2454,151 @@
   },
   {
    "nome": "ar-metal",
-   "t": 378.957,
+   "t": 377.074,
    "nivel": -7,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 379.487,
+   "t": 377.604,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 382.842,
+   "t": 380.959,
    "nivel": 1,
    "lado": -0.4
   },
   {
    "nome": "pagina",
-   "t": 384.317,
+   "t": 382.434,
    "nivel": 1,
    "lado": 0.4,
    "var": 1
   },
   {
    "nome": "papel",
-   "t": 388.592,
+   "t": 386.709,
    "nivel": 1,
    "lado": -0.4
   },
   {
    "nome": "papel",
-   "t": 389.852,
+   "t": 387.969,
    "nivel": 1,
    "lado": 0.4,
    "var": 1
   },
   {
    "nome": "pagina",
-   "t": 393.757,
+   "t": 391.874,
    "nivel": 1,
    "lado": -0.4,
    "var": 2
   },
   {
    "nome": "baque",
-   "t": 396.867,
+   "t": 394.984,
    "nivel": -3,
    "lado": -0.3,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 399.397,
+   "t": 397.514,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 399.992,
+   "t": 398.109,
    "nivel": -3,
    "lado": 0.3,
    "cena": false
   },
   {
    "nome": "pagina",
-   "t": 404.292,
+   "t": 402.409,
    "nivel": 1,
    "lado": -0.4,
    "var": 1
   },
   {
    "nome": "baque",
-   "t": 407.507,
+   "t": 405.624,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-sobe",
-   "t": 412.887,
+   "t": 411.004,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "grave-cai",
-   "t": 415.517,
+   "t": 413.634,
    "nivel": 0,
    "lado": 0,
    "cena": false
   },
   {
-   "nome": "papel",
-   "t": 424.222,
-   "nivel": 1,
+   "nome": "pagina",
+   "t": 423.894,
+   "nivel": 2,
    "lado": 0
   },
   {
    "nome": "ar-sobe",
-   "t": 427.097,
+   "t": 426.014,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 428.922,
+   "t": 429.214,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 431.404,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 433.124,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "palmas",
-   "t": 433.627,
+   "t": 437.934,
    "nivel": -9,
    "lado": 0,
    "dur": 2.2
   },
   {
    "nome": "plop",
-   "t": 440.167,
+   "t": 444.317,
    "nivel": -4,
    "lado": -0.4,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 441.317,
+   "t": 445.467,
    "nivel": -4,
    "lado": 0.1,
    "var": 1,
@@ -2560,110 +2606,110 @@
   },
   {
    "nome": "baque",
-   "t": 442.612,
+   "t": 446.762,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-sobe",
-   "t": 443.572,
+   "t": 447.722,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "papel",
-   "t": 445.617,
+   "t": 449.767,
    "nivel": 1,
    "lado": -0.4,
    "var": 2
   },
   {
    "nome": "tensao-catraca",
-   "t": 451.772,
+   "t": 455.922,
    "nivel": -4,
    "lado": 0
   },
   {
    "nome": "pagina",
-   "t": 454.277,
+   "t": 458.427,
    "nivel": 2,
    "lado": 0
   },
   {
    "nome": "ar-metal",
-   "t": 457.712,
+   "t": 461.862,
    "nivel": -6,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "revela",
-   "t": 459.612,
+   "t": 463.762,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 460.833,
+   "t": 464.983,
    "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 472.652,
+   "t": 476.802,
    "nivel": -3,
    "lado": 0.1,
    "cena": false
   },
   {
    "nome": "revela",
-   "t": 474.617,
+   "t": 478.767,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 483.622,
+   "t": 487.772,
    "nivel": -2,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "aviso",
-   "t": 486.886,
+   "t": 491.036,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 489.926,
+   "t": 494.076,
    "nivel": -2,
    "lado": 0.4,
    "cena": false
   },
   {
    "nome": "grave-cai",
-   "t": 492.386,
+   "t": 496.536,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 503.791,
+   "t": 507.941,
    "nivel": -3,
    "lado": -0.3,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 504.771,
+   "t": 508.921,
    "nivel": -3,
    "lado": 0.3,
    "var": 1,
@@ -2671,28 +2717,28 @@
   },
   {
    "nome": "ar-sobe",
-   "t": 510.532,
+   "t": 514.682,
    "nivel": -4,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "baque",
-   "t": 512.562,
+   "t": 516.712,
    "nivel": -3,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "ar-passa",
-   "t": 513.367,
+   "t": 517.517,
    "nivel": -5,
    "lado": 0,
    "cena": false
   },
   {
    "nome": "plop",
-   "t": 521.397,
+   "t": 525.547,
    "nivel": -4,
    "lado": -0.2,
    "cena": false
@@ -2700,8 +2746,8 @@
  ],
  "silencios": [
   {
-   "de": 31.26,
-   "ate": 31.57
+   "de": 29.533,
+   "ate": 29.843
   }
  ],
  "fim": 0.7

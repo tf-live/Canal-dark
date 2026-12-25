@@ -17,3 +17,5 @@ Aprendizado:
 - `p(bloco, palavra, n)` conta a partir de 1.
 - Dois personagens ao mesmo tempo e o filme cabem em 8 GB; mais que isso, o computador derruba um deles.
 - Folha de prova pequena não basta: etiqueta cortada e conta errada (domingos da Quaresma) só apareceram no quadro grande.
+- **Vídeo publicado em um ano fala desse ano.** O roteiro do Carnaval abria com 2028 e o Tiago pediu 2027 na frente (25/12/2026). Antes de gravar, confira a data de publicação e ponha o ano dela no gancho e na capa.
+- Trocar só algumas falas: `remonta_2027.py` encaixa a fala nova e empurra o resto em passos de 1/60 s, então os planos já desenhados continuam valendo.

@@ -40,13 +40,21 @@ ABRE = tuple(round(x * FPS) / FPS for x in TEMPOS['vinheta'])
 import unicodedata, re
 def _norm(t): t = unicodedata.normalize('NFD', str(t).lower()); return re.sub(r'[^a-z0-9]', '', ''.join(c for c in t if unicodedata.category(c) != 'Mn'))
 _F = []
+_FX = SD + '/audio/palavras_fixas.json'
+if os.path.exists(_FX): ROT = '/home/claude/factory/jan3d/roteiro-carnaval-2027.json'
+class _Fixa:
+    """palavras ja medidas, sem precisar do som montado"""
+    def __init__(s): s.bl = BL; s.p = json.load(open(_FX))
+    def palavras(s, i): return [tuple(x) for x in s.p[i]]
 def fala():
+    if not _F and os.path.exists(_FX): _F.append(_Fixa())
     if not _F:
         import palco as P; _F.append(P.Fala(SD + '/audio/voz.wav', SD + '/audio/tempos.json', NAR, ROT))
     return _F[0]
 _CP = SD + '/audio/palavras.json'; _PAL = {}
 def palavras():
     """tempo medido no som de cada palavra falada, guardado em arquivo (rapido de abrir)"""
+    if not _PAL and os.path.exists(_FX): _PAL['p'] = json.load(open(_FX))
     if not _PAL:
         k = os.path.getmtime(SD + '/audio/voz.wav')
         if not os.path.exists(_CP) or os.path.getmtime(_CP) < k: F = fala(); json.dump([[(w, round(float(a), 3), round(float(b), 3)) for w, a, b in F.palavras(i)] for i in range(len(F.bl))], open(_CP, 'w'), ensure_ascii=False)
