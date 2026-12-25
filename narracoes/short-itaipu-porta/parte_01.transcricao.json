@@ -1,0 +1,767 @@
+{
+ "texto": "Em 2021, dava para atravessar este rio a pé. Neste dezembro, ele chegou 29 metros acima disso. É um prédio de 10 andares, só de água. E bem ali tem um muro gigante. Então, por que Itaipu não fecha a porta? Porque, no pior dia, chegaram 30 mil metros cúbicos. Por segundo, são 12 piscinas olímpicas, a cada segundo. Se ela trancasse tudo, o lago subiria 1 metro a cada 12 horas. E a folga era de quase 1 metro, meio dia. Por isso, ela não segura a enchente. Ela escolhe a hora. Quando precisa soltar mais água, solta de dia, para o rio não subir no escuro, com gente dormindo na beira.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.16,
+   "texto": "Em 2021, dava para atravessar este rio a pé.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.72
+    },
+    {
+     "w": "2021,",
+     "ini": 0.16,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "dava",
+     "ini": 1.22,
+     "fim": 1.54,
+     "p": 0.92
+    },
+    {
+     "w": "para",
+     "ini": 1.54,
+     "fim": 1.78,
+     "p": 0.99
+    },
+    {
+     "w": "atravessar",
+     "ini": 1.78,
+     "fim": 2.3,
+     "p": 0.99
+    },
+    {
+     "w": "este",
+     "ini": 2.3,
+     "fim": 2.5,
+     "p": 0.97
+    },
+    {
+     "w": "rio",
+     "ini": 2.5,
+     "fim": 2.8,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 2.8,
+     "fim": 2.92,
+     "p": 0.62
+    },
+    {
+     "w": "pé.",
+     "ini": 2.92,
+     "fim": 3.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.66,
+   "fim": 7.54,
+   "texto": "Neste dezembro, ele chegou 29 metros acima disso.",
+   "palavras": [
+    {
+     "w": "Neste",
+     "ini": 3.66,
+     "fim": 3.98,
+     "p": 0.98
+    },
+    {
+     "w": "dezembro,",
+     "ini": 3.98,
+     "fim": 4.62,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 4.74,
+     "fim": 4.94,
+     "p": 0.99
+    },
+    {
+     "w": "chegou",
+     "ini": 4.94,
+     "fim": 5.18,
+     "p": 1.0
+    },
+    {
+     "w": "29",
+     "ini": 5.18,
+     "fim": 6.18,
+     "p": 0.96
+    },
+    {
+     "w": "metros",
+     "ini": 6.18,
+     "fim": 6.78,
+     "p": 0.87
+    },
+    {
+     "w": "acima",
+     "ini": 6.78,
+     "fim": 7.2,
+     "p": 1.0
+    },
+    {
+     "w": "disso.",
+     "ini": 7.2,
+     "fim": 7.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.06,
+   "fim": 11.14,
+   "texto": "É um prédio de 10 andares, só de água.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 8.06,
+     "fim": 8.18,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 8.18,
+     "fim": 8.3,
+     "p": 1.0
+    },
+    {
+     "w": "prédio",
+     "ini": 8.3,
+     "fim": 8.7,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 8.7,
+     "fim": 8.86,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 8.86,
+     "fim": 9.28,
+     "p": 0.54
+    },
+    {
+     "w": "andares,",
+     "ini": 9.28,
+     "fim": 9.78,
+     "p": 0.97
+    },
+    {
+     "w": "só",
+     "ini": 10.2,
+     "fim": 10.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 10.62,
+     "fim": 10.8,
+     "p": 1.0
+    },
+    {
+     "w": "água.",
+     "ini": 10.8,
+     "fim": 11.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.62,
+   "fim": 13.76,
+   "texto": "E bem ali tem um muro gigante.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 11.62,
+     "fim": 11.72,
+     "p": 0.97
+    },
+    {
+     "w": "bem",
+     "ini": 11.72,
+     "fim": 12.02,
+     "p": 0.75
+    },
+    {
+     "w": "ali",
+     "ini": 12.02,
+     "fim": 12.28,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 12.28,
+     "fim": 12.7,
+     "p": 0.71
+    },
+    {
+     "w": "um",
+     "ini": 12.7,
+     "fim": 12.9,
+     "p": 0.99
+    },
+    {
+     "w": "muro",
+     "ini": 12.9,
+     "fim": 13.1,
+     "p": 0.99
+    },
+    {
+     "w": "gigante.",
+     "ini": 13.1,
+     "fim": 13.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 14.22,
+   "fim": 16.38,
+   "texto": "Então, por que Itaipu não fecha a porta?",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 14.22,
+     "fim": 14.52,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 14.74,
+     "fim": 14.86,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 14.86,
+     "fim": 15.0,
+     "p": 0.98
+    },
+    {
+     "w": "Itaipu",
+     "ini": 15.0,
+     "fim": 15.48,
+     "p": 0.81
+    },
+    {
+     "w": "não",
+     "ini": 15.48,
+     "fim": 15.62,
+     "p": 1.0
+    },
+    {
+     "w": "fecha",
+     "ini": 15.62,
+     "fim": 16.08,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 16.08,
+     "fim": 16.22,
+     "p": 1.0
+    },
+    {
+     "w": "porta?",
+     "ini": 16.22,
+     "fim": 16.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.94,
+   "fim": 21.28,
+   "texto": "Porque, no pior dia, chegaram 30 mil metros cúbicos.",
+   "palavras": [
+    {
+     "w": "Porque,",
+     "ini": 16.94,
+     "fim": 17.26,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 17.4,
+     "fim": 17.8,
+     "p": 0.99
+    },
+    {
+     "w": "pior",
+     "ini": 17.8,
+     "fim": 18.14,
+     "p": 1.0
+    },
+    {
+     "w": "dia,",
+     "ini": 18.14,
+     "fim": 18.56,
+     "p": 1.0
+    },
+    {
+     "w": "chegaram",
+     "ini": 18.94,
+     "fim": 19.3,
+     "p": 1.0
+    },
+    {
+     "w": "30",
+     "ini": 19.3,
+     "fim": 19.8,
+     "p": 0.99
+    },
+    {
+     "w": "mil",
+     "ini": 19.8,
+     "fim": 20.24,
+     "p": 0.84
+    },
+    {
+     "w": "metros",
+     "ini": 20.24,
+     "fim": 20.68,
+     "p": 0.98
+    },
+    {
+     "w": "cúbicos.",
+     "ini": 20.68,
+     "fim": 21.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 21.68,
+   "fim": 26.48,
+   "texto": "Por segundo, são 12 piscinas olímpicas, a cada segundo.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 21.68,
+     "fim": 21.94,
+     "p": 0.97
+    },
+    {
+     "w": "segundo,",
+     "ini": 21.94,
+     "fim": 22.48,
+     "p": 1.0
+    },
+    {
+     "w": "são",
+     "ini": 22.96,
+     "fim": 23.2,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 23.2,
+     "fim": 23.68,
+     "p": 0.97
+    },
+    {
+     "w": "piscinas",
+     "ini": 23.68,
+     "fim": 24.2,
+     "p": 0.99
+    },
+    {
+     "w": "olímpicas,",
+     "ini": 24.2,
+     "fim": 24.94,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 25.34,
+     "fim": 25.52,
+     "p": 0.98
+    },
+    {
+     "w": "cada",
+     "ini": 25.52,
+     "fim": 25.92,
+     "p": 1.0
+    },
+    {
+     "w": "segundo.",
+     "ini": 25.92,
+     "fim": 26.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.48,
+   "fim": 31.36,
+   "texto": "Se ela trancasse tudo, o lago subiria 1 metro a cada 12 horas.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 26.48,
+     "fim": 27.16,
+     "p": 0.73
+    },
+    {
+     "w": "ela",
+     "ini": 27.16,
+     "fim": 27.3,
+     "p": 0.99
+    },
+    {
+     "w": "trancasse",
+     "ini": 27.3,
+     "fim": 27.78,
+     "p": 0.94
+    },
+    {
+     "w": "tudo,",
+     "ini": 27.78,
+     "fim": 28.12,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 28.54,
+     "fim": 28.66,
+     "p": 1.0
+    },
+    {
+     "w": "lago",
+     "ini": 28.66,
+     "fim": 28.88,
+     "p": 0.98
+    },
+    {
+     "w": "subiria",
+     "ini": 28.88,
+     "fim": 29.38,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 29.38,
+     "fim": 29.7,
+     "p": 0.9
+    },
+    {
+     "w": "metro",
+     "ini": 29.7,
+     "fim": 30.06,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 30.06,
+     "fim": 30.32,
+     "p": 0.99
+    },
+    {
+     "w": "cada",
+     "ini": 30.32,
+     "fim": 30.52,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 30.52,
+     "fim": 31.02,
+     "p": 0.99
+    },
+    {
+     "w": "horas.",
+     "ini": 31.02,
+     "fim": 31.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.8,
+   "fim": 34.98,
+   "texto": "E a folga era de quase 1 metro, meio dia.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 31.8,
+     "fim": 31.94,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 31.94,
+     "fim": 32.0,
+     "p": 1.0
+    },
+    {
+     "w": "folga",
+     "ini": 32.0,
+     "fim": 32.56,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 32.56,
+     "fim": 32.84,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 32.84,
+     "fim": 32.98,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 32.98,
+     "fim": 33.18,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 33.18,
+     "fim": 33.66,
+     "p": 0.92
+    },
+    {
+     "w": "metro,",
+     "ini": 33.66,
+     "fim": 34.04,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 34.32,
+     "fim": 34.64,
+     "p": 0.93
+    },
+    {
+     "w": "dia.",
+     "ini": 34.64,
+     "fim": 34.98,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 35.36,
+   "fim": 37.32,
+   "texto": "Por isso, ela não segura a enchente.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 35.36,
+     "fim": 35.58,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 35.58,
+     "fim": 35.84,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 35.9,
+     "fim": 36.04,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 36.04,
+     "fim": 36.3,
+     "p": 1.0
+    },
+    {
+     "w": "segura",
+     "ini": 36.3,
+     "fim": 36.82,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 36.82,
+     "fim": 36.92,
+     "p": 0.97
+    },
+    {
+     "w": "enchente.",
+     "ini": 36.92,
+     "fim": 37.32,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 37.66,
+   "fim": 38.72,
+   "texto": "Ela escolhe a hora.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 37.66,
+     "fim": 37.84,
+     "p": 0.99
+    },
+    {
+     "w": "escolhe",
+     "ini": 37.84,
+     "fim": 38.44,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 38.44,
+     "fim": 38.52,
+     "p": 1.0
+    },
+    {
+     "w": "hora.",
+     "ini": 38.52,
+     "fim": 38.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.08,
+   "fim": 45.48,
+   "texto": "Quando precisa soltar mais água, solta de dia, para o rio não subir no escuro, com gente dormindo na beira.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 39.08,
+     "fim": 39.24,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 39.24,
+     "fim": 39.64,
+     "p": 0.99
+    },
+    {
+     "w": "soltar",
+     "ini": 39.64,
+     "fim": 40.06,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 40.06,
+     "fim": 40.3,
+     "p": 1.0
+    },
+    {
+     "w": "água,",
+     "ini": 40.3,
+     "fim": 40.74,
+     "p": 1.0
+    },
+    {
+     "w": "solta",
+     "ini": 41.08,
+     "fim": 41.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 41.38,
+     "fim": 41.5,
+     "p": 0.97
+    },
+    {
+     "w": "dia,",
+     "ini": 41.5,
+     "fim": 41.8,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 42.08,
+     "fim": 42.32,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 42.32,
+     "fim": 42.42,
+     "p": 1.0
+    },
+    {
+     "w": "rio",
+     "ini": 42.42,
+     "fim": 42.6,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 42.6,
+     "fim": 42.82,
+     "p": 1.0
+    },
+    {
+     "w": "subir",
+     "ini": 42.82,
+     "fim": 43.18,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 43.18,
+     "fim": 43.42,
+     "p": 0.99
+    },
+    {
+     "w": "escuro,",
+     "ini": 43.42,
+     "fim": 43.9,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 44.16,
+     "fim": 44.28,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 44.28,
+     "fim": 44.48,
+     "p": 0.78
+    },
+    {
+     "w": "dormindo",
+     "ini": 44.48,
+     "fim": 45.02,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 45.02,
+     "fim": 45.14,
+     "p": 0.99
+    },
+    {
+     "w": "beira.",
+     "ini": 45.14,
+     "fim": 45.48,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

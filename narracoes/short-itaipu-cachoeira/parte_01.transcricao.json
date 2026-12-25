@@ -1,0 +1,752 @@
+{
+ "texto": "Esta cachoeira sumiu em 14 dias, sete quedas na fronteira do Brasil com o Paraguai. Pela quantidade de água estava entre as maiores do mundo, só que os dois países brigavam por aquele pedaço. Teve até tropa na área. Aí saiu o acordo. Ninguém leva a cachoeira. Os dois repartem a energia. Em 13 de outubro de 1982 fecharam a passagem do rio, e a água começou a subir. Em 14 dias, sete quedas parou de fazer barulho. Mais de 36 mil animais saíram de barco, e cerca de 40 mil pessoas deixaram casa, roça, escola, igreja. Quem calou a cachoeira foi Itaipu. Um nome que, em Guarani, quer dizer, a pedra que canta.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.34,
+   "texto": "Esta cachoeira sumiu em 14 dias, sete quedas na fronteira do Brasil com o Paraguai.",
+   "palavras": [
+    {
+     "w": "Esta",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.7
+    },
+    {
+     "w": "cachoeira",
+     "ini": 0.28,
+     "fim": 0.88,
+     "p": 0.98
+    },
+    {
+     "w": "sumiu",
+     "ini": 0.88,
+     "fim": 1.32,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 1.32,
+     "fim": 1.52,
+     "p": 1.0
+    },
+    {
+     "w": "14",
+     "ini": 1.52,
+     "fim": 2.06,
+     "p": 0.97
+    },
+    {
+     "w": "dias,",
+     "ini": 2.06,
+     "fim": 2.6,
+     "p": 1.0
+    },
+    {
+     "w": "sete",
+     "ini": 3.18,
+     "fim": 3.72,
+     "p": 0.75
+    },
+    {
+     "w": "quedas",
+     "ini": 3.72,
+     "fim": 4.22,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 4.22,
+     "fim": 4.5,
+     "p": 0.85
+    },
+    {
+     "w": "fronteira",
+     "ini": 4.5,
+     "fim": 4.96,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 4.96,
+     "fim": 5.12,
+     "p": 1.0
+    },
+    {
+     "w": "Brasil",
+     "ini": 5.12,
+     "fim": 5.48,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 5.48,
+     "fim": 5.74,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 5.74,
+     "fim": 5.86,
+     "p": 0.95
+    },
+    {
+     "w": "Paraguai.",
+     "ini": 5.86,
+     "fim": 6.34,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 6.66,
+   "fim": 13.6,
+   "texto": "Pela quantidade de água estava entre as maiores do mundo, só que os dois países brigavam por aquele pedaço.",
+   "palavras": [
+    {
+     "w": "Pela",
+     "ini": 6.66,
+     "fim": 6.88,
+     "p": 0.99
+    },
+    {
+     "w": "quantidade",
+     "ini": 6.88,
+     "fim": 7.22,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.22,
+     "fim": 7.62,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 7.62,
+     "fim": 7.92,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 7.92,
+     "fim": 8.42,
+     "p": 0.64
+    },
+    {
+     "w": "entre",
+     "ini": 8.42,
+     "fim": 8.7,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 8.7,
+     "fim": 8.86,
+     "p": 0.99
+    },
+    {
+     "w": "maiores",
+     "ini": 8.86,
+     "fim": 9.48,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 9.48,
+     "fim": 9.76,
+     "p": 1.0
+    },
+    {
+     "w": "mundo,",
+     "ini": 9.76,
+     "fim": 10.2,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 10.64,
+     "fim": 10.84,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 10.84,
+     "fim": 10.96,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 10.96,
+     "fim": 11.14,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 11.14,
+     "fim": 11.32,
+     "p": 1.0
+    },
+    {
+     "w": "países",
+     "ini": 11.32,
+     "fim": 11.86,
+     "p": 1.0
+    },
+    {
+     "w": "brigavam",
+     "ini": 11.86,
+     "fim": 12.56,
+     "p": 0.97
+    },
+    {
+     "w": "por",
+     "ini": 12.56,
+     "fim": 12.8,
+     "p": 0.99
+    },
+    {
+     "w": "aquele",
+     "ini": 12.8,
+     "fim": 13.02,
+     "p": 1.0
+    },
+    {
+     "w": "pedaço.",
+     "ini": 13.02,
+     "fim": 13.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.86,
+   "fim": 15.22,
+   "texto": "Teve até tropa na área.",
+   "palavras": [
+    {
+     "w": "Teve",
+     "ini": 13.86,
+     "fim": 14.08,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 14.08,
+     "fim": 14.3,
+     "p": 1.0
+    },
+    {
+     "w": "tropa",
+     "ini": 14.3,
+     "fim": 14.84,
+     "p": 0.96
+    },
+    {
+     "w": "na",
+     "ini": 14.84,
+     "fim": 14.96,
+     "p": 0.99
+    },
+    {
+     "w": "área.",
+     "ini": 14.96,
+     "fim": 15.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.6,
+   "fim": 18.62,
+   "texto": "Aí saiu o acordo. Ninguém leva a cachoeira.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 15.6,
+     "fim": 15.86,
+     "p": 0.98
+    },
+    {
+     "w": "saiu",
+     "ini": 15.86,
+     "fim": 16.22,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 16.22,
+     "fim": 16.38,
+     "p": 1.0
+    },
+    {
+     "w": "acordo.",
+     "ini": 16.38,
+     "fim": 16.72,
+     "p": 1.0
+    },
+    {
+     "w": "Ninguém",
+     "ini": 17.2,
+     "fim": 17.56,
+     "p": 0.97
+    },
+    {
+     "w": "leva",
+     "ini": 17.56,
+     "fim": 18.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.02,
+     "fim": 18.18,
+     "p": 0.93
+    },
+    {
+     "w": "cachoeira.",
+     "ini": 18.18,
+     "fim": 18.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.96,
+   "fim": 20.6,
+   "texto": "Os dois repartem a energia.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 18.96,
+     "fim": 19.14,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 19.14,
+     "fim": 19.36,
+     "p": 1.0
+    },
+    {
+     "w": "repartem",
+     "ini": 19.36,
+     "fim": 20.12,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 20.12,
+     "fim": 20.26,
+     "p": 0.99
+    },
+    {
+     "w": "energia.",
+     "ini": 20.26,
+     "fim": 20.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.18,
+   "fim": 28.1,
+   "texto": "Em 13 de outubro de 1982 fecharam a passagem do rio, e a água começou a subir.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 21.18,
+     "fim": 21.36,
+     "p": 1.0
+    },
+    {
+     "w": "13",
+     "ini": 21.36,
+     "fim": 21.72,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 21.72,
+     "fim": 21.92,
+     "p": 1.0
+    },
+    {
+     "w": "outubro",
+     "ini": 21.92,
+     "fim": 22.34,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 22.34,
+     "fim": 22.56,
+     "p": 0.99
+    },
+    {
+     "w": "1982",
+     "ini": 22.56,
+     "fim": 23.7,
+     "p": 1.0
+    },
+    {
+     "w": "fecharam",
+     "ini": 23.7,
+     "fim": 25.14,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 25.14,
+     "fim": 25.24,
+     "p": 1.0
+    },
+    {
+     "w": "passagem",
+     "ini": 25.24,
+     "fim": 25.74,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 25.74,
+     "fim": 25.86,
+     "p": 1.0
+    },
+    {
+     "w": "rio,",
+     "ini": 25.86,
+     "fim": 26.06,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 26.46,
+     "fim": 26.64,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.64,
+     "fim": 26.74,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 26.74,
+     "fim": 27.1,
+     "p": 1.0
+    },
+    {
+     "w": "começou",
+     "ini": 27.1,
+     "fim": 27.54,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 27.54,
+     "fim": 27.88,
+     "p": 1.0
+    },
+    {
+     "w": "subir.",
+     "ini": 27.88,
+     "fim": 28.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.1,
+   "fim": 32.32,
+   "texto": "Em 14 dias, sete quedas parou de fazer barulho.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 28.1,
+     "fim": 28.76,
+     "p": 0.24
+    },
+    {
+     "w": "14",
+     "ini": 28.76,
+     "fim": 29.26,
+     "p": 0.98
+    },
+    {
+     "w": "dias,",
+     "ini": 29.26,
+     "fim": 29.76,
+     "p": 1.0
+    },
+    {
+     "w": "sete",
+     "ini": 30.08,
+     "fim": 30.58,
+     "p": 0.7
+    },
+    {
+     "w": "quedas",
+     "ini": 30.58,
+     "fim": 30.96,
+     "p": 0.95
+    },
+    {
+     "w": "parou",
+     "ini": 30.96,
+     "fim": 31.44,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 31.44,
+     "fim": 31.56,
+     "p": 1.0
+    },
+    {
+     "w": "fazer",
+     "ini": 31.56,
+     "fim": 31.84,
+     "p": 1.0
+    },
+    {
+     "w": "barulho.",
+     "ini": 31.84,
+     "fim": 32.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.7,
+   "fim": 41.66,
+   "texto": "Mais de 36 mil animais saíram de barco, e cerca de 40 mil pessoas deixaram casa, roça, escola, igreja.",
+   "palavras": [
+    {
+     "w": "Mais",
+     "ini": 32.7,
+     "fim": 32.88,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 32.88,
+     "fim": 33.1,
+     "p": 1.0
+    },
+    {
+     "w": "36",
+     "ini": 33.1,
+     "fim": 33.82,
+     "p": 0.94
+    },
+    {
+     "w": "mil",
+     "ini": 33.82,
+     "fim": 34.36,
+     "p": 0.98
+    },
+    {
+     "w": "animais",
+     "ini": 34.36,
+     "fim": 34.9,
+     "p": 1.0
+    },
+    {
+     "w": "saíram",
+     "ini": 34.9,
+     "fim": 35.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 35.38,
+     "fim": 35.5,
+     "p": 1.0
+    },
+    {
+     "w": "barco,",
+     "ini": 35.5,
+     "fim": 35.94,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 36.28,
+     "fim": 36.38,
+     "p": 0.99
+    },
+    {
+     "w": "cerca",
+     "ini": 36.38,
+     "fim": 36.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 36.64,
+     "fim": 36.82,
+     "p": 1.0
+    },
+    {
+     "w": "40",
+     "ini": 36.82,
+     "fim": 37.34,
+     "p": 0.96
+    },
+    {
+     "w": "mil",
+     "ini": 37.34,
+     "fim": 37.62,
+     "p": 0.99
+    },
+    {
+     "w": "pessoas",
+     "ini": 37.62,
+     "fim": 38.06,
+     "p": 1.0
+    },
+    {
+     "w": "deixaram",
+     "ini": 38.06,
+     "fim": 38.68,
+     "p": 0.98
+    },
+    {
+     "w": "casa,",
+     "ini": 38.68,
+     "fim": 39.16,
+     "p": 0.99
+    },
+    {
+     "w": "roça,",
+     "ini": 39.56,
+     "fim": 40.02,
+     "p": 0.88
+    },
+    {
+     "w": "escola,",
+     "ini": 40.24,
+     "fim": 40.7,
+     "p": 0.99
+    },
+    {
+     "w": "igreja.",
+     "ini": 41.12,
+     "fim": 41.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.18,
+   "fim": 48.48,
+   "texto": "Quem calou a cachoeira foi Itaipu. Um nome que, em Guarani, quer dizer, a pedra que canta.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 42.18,
+     "fim": 42.32,
+     "p": 1.0
+    },
+    {
+     "w": "calou",
+     "ini": 42.32,
+     "fim": 42.68,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 42.68,
+     "fim": 42.78,
+     "p": 0.99
+    },
+    {
+     "w": "cachoeira",
+     "ini": 42.78,
+     "fim": 43.3,
+     "p": 0.92
+    },
+    {
+     "w": "foi",
+     "ini": 43.3,
+     "fim": 43.66,
+     "p": 0.94
+    },
+    {
+     "w": "Itaipu.",
+     "ini": 43.66,
+     "fim": 44.36,
+     "p": 0.94
+    },
+    {
+     "w": "Um",
+     "ini": 44.7,
+     "fim": 44.86,
+     "p": 0.97
+    },
+    {
+     "w": "nome",
+     "ini": 44.86,
+     "fim": 45.18,
+     "p": 0.99
+    },
+    {
+     "w": "que,",
+     "ini": 45.18,
+     "fim": 45.42,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 45.52,
+     "fim": 45.64,
+     "p": 1.0
+    },
+    {
+     "w": "Guarani,",
+     "ini": 45.64,
+     "fim": 46.04,
+     "p": 0.86
+    },
+    {
+     "w": "quer",
+     "ini": 46.32,
+     "fim": 46.42,
+     "p": 1.0
+    },
+    {
+     "w": "dizer,",
+     "ini": 46.42,
+     "fim": 46.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 47.24,
+     "fim": 47.3,
+     "p": 0.29
+    },
+    {
+     "w": "pedra",
+     "ini": 47.3,
+     "fim": 47.82,
+     "p": 0.87
+    },
+    {
+     "w": "que",
+     "ini": 47.82,
+     "fim": 47.98,
+     "p": 1.0
+    },
+    {
+     "w": "canta.",
+     "ini": 47.98,
+     "fim": 48.48,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
