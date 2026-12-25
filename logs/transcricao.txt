@@ -1,2 +1,1 @@
-transcrito: narracoes/short-itaipu-cachoeira/parte_01.mp3
-transcrito: narracoes/short-itaipu-porta/parte_01.mp3
+transcrito: narracoes/carnaval-2027-falas/parte_01.mp3

@@ -1,0 +1,414 @@
+{
+ "texto": "Natal, 25 de dezembro, todo ano. Dia das crianças? 12 de outubro. Agora me diz, quando é o Carnaval de 2027? Em 2027, a terça de Carnaval cai em 9 de fevereiro, e o sábado ainda vem com um eclipse de brinde. E quem decide essa data não é prefeito, nem escola de samba, nem a televisão. É a Lua.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.14,
+   "texto": "Natal, 25 de dezembro, todo ano.",
+   "palavras": [
+    {
+     "w": "Natal,",
+     "ini": 0.0,
+     "fim": 0.5,
+     "p": 0.97
+    },
+    {
+     "w": "25",
+     "ini": 0.88,
+     "fim": 1.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.5,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 1.8,
+     "fim": 2.32,
+     "p": 0.92
+    },
+    {
+     "w": "todo",
+     "ini": 2.56,
+     "fim": 2.78,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 2.78,
+     "fim": 3.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.64,
+   "fim": 5.96,
+   "texto": "Dia das crianças? 12 de outubro.",
+   "palavras": [
+    {
+     "w": "Dia",
+     "ini": 3.64,
+     "fim": 3.86,
+     "p": 0.92
+    },
+    {
+     "w": "das",
+     "ini": 3.86,
+     "fim": 4.02,
+     "p": 0.99
+    },
+    {
+     "w": "crianças?",
+     "ini": 4.02,
+     "fim": 4.32,
+     "p": 0.92
+    },
+    {
+     "w": "12",
+     "ini": 4.9,
+     "fim": 5.3,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 5.3,
+     "fim": 5.5,
+     "p": 1.0
+    },
+    {
+     "w": "outubro.",
+     "ini": 5.5,
+     "fim": 5.96,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.38,
+   "fim": 9.84,
+   "texto": "Agora me diz, quando é o Carnaval de 2027?",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 6.38,
+     "fim": 6.62,
+     "p": 0.99
+    },
+    {
+     "w": "me",
+     "ini": 6.62,
+     "fim": 6.82,
+     "p": 0.9
+    },
+    {
+     "w": "diz,",
+     "ini": 6.82,
+     "fim": 7.06,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 7.52,
+     "fim": 7.74,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 7.74,
+     "fim": 8.02,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 8.02,
+     "fim": 8.1,
+     "p": 0.98
+    },
+    {
+     "w": "Carnaval",
+     "ini": 8.1,
+     "fim": 8.72,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 8.72,
+     "fim": 8.86,
+     "p": 1.0
+    },
+    {
+     "w": "2027?",
+     "ini": 8.86,
+     "fim": 9.84,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 10.54,
+   "fim": 14.98,
+   "texto": "Em 2027, a terça de Carnaval cai em 9 de fevereiro,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 10.54,
+     "fim": 10.64,
+     "p": 1.0
+    },
+    {
+     "w": "2027,",
+     "ini": 10.64,
+     "fim": 11.64,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 12.06,
+     "fim": 12.12,
+     "p": 0.99
+    },
+    {
+     "w": "terça",
+     "ini": 12.12,
+     "fim": 12.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 12.56,
+     "fim": 12.68,
+     "p": 0.99
+    },
+    {
+     "w": "Carnaval",
+     "ini": 12.68,
+     "fim": 13.28,
+     "p": 0.96
+    },
+    {
+     "w": "cai",
+     "ini": 13.28,
+     "fim": 13.54,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 13.54,
+     "fim": 13.74,
+     "p": 0.99
+    },
+    {
+     "w": "9",
+     "ini": 13.74,
+     "fim": 14.08,
+     "p": 0.59
+    },
+    {
+     "w": "de",
+     "ini": 14.08,
+     "fim": 14.32,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 14.32,
+     "fim": 14.98,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 15.24,
+   "fim": 17.92,
+   "texto": "e o sábado ainda vem com um eclipse de brinde.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 15.24,
+     "fim": 15.42,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 15.42,
+     "fim": 15.48,
+     "p": 0.99
+    },
+    {
+     "w": "sábado",
+     "ini": 15.48,
+     "fim": 16.0,
+     "p": 1.0
+    },
+    {
+     "w": "ainda",
+     "ini": 16.0,
+     "fim": 16.16,
+     "p": 0.97
+    },
+    {
+     "w": "vem",
+     "ini": 16.16,
+     "fim": 16.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 16.54,
+     "fim": 16.72,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 16.72,
+     "fim": 16.86,
+     "p": 0.85
+    },
+    {
+     "w": "eclipse",
+     "ini": 16.86,
+     "fim": 17.3,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 17.3,
+     "fim": 17.54,
+     "p": 1.0
+    },
+    {
+     "w": "brinde.",
+     "ini": 17.54,
+     "fim": 17.92,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 18.36,
+   "fim": 22.98,
+   "texto": "E quem decide essa data não é prefeito, nem escola de samba, nem a televisão.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 18.36,
+     "fim": 18.46,
+     "p": 0.94
+    },
+    {
+     "w": "quem",
+     "ini": 18.46,
+     "fim": 18.58,
+     "p": 0.99
+    },
+    {
+     "w": "decide",
+     "ini": 18.58,
+     "fim": 18.9,
+     "p": 0.96
+    },
+    {
+     "w": "essa",
+     "ini": 18.9,
+     "fim": 19.12,
+     "p": 0.96
+    },
+    {
+     "w": "data",
+     "ini": 19.12,
+     "fim": 19.46,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 19.46,
+     "fim": 19.8,
+     "p": 0.82
+    },
+    {
+     "w": "é",
+     "ini": 19.8,
+     "fim": 19.96,
+     "p": 1.0
+    },
+    {
+     "w": "prefeito,",
+     "ini": 19.96,
+     "fim": 20.58,
+     "p": 0.97
+    },
+    {
+     "w": "nem",
+     "ini": 20.76,
+     "fim": 20.96,
+     "p": 0.99
+    },
+    {
+     "w": "escola",
+     "ini": 20.96,
+     "fim": 21.3,
+     "p": 0.57
+    },
+    {
+     "w": "de",
+     "ini": 21.3,
+     "fim": 21.48,
+     "p": 1.0
+    },
+    {
+     "w": "samba,",
+     "ini": 21.48,
+     "fim": 21.96,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 22.26,
+     "fim": 22.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 22.36,
+     "fim": 22.46,
+     "p": 0.94
+    },
+    {
+     "w": "televisão.",
+     "ini": 22.46,
+     "fim": 22.98,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.4,
+   "fim": 24.12,
+   "texto": "É a Lua.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 23.4,
+     "fim": 23.58,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 23.58,
+     "fim": 23.7,
+     "p": 0.97
+    },
+    {
+     "w": "Lua.",
+     "ini": 23.7,
+     "fim": 24.12,
+     "p": 0.79
+    }
+   ]
+  }
+ ]
+}
