@@ -1,0 +1,37 @@
+# Traz efeitos e ambientes da biblioteca de sons do vidIQ (gratis) para o ramo "sons".
+# O ramo guarda so a leva da vez e e trocado a cada pedido, para o repositorio nao ficar pesado.
+# Disparado pelo Claude (workflow_dispatch). Nao gasta credito de nada.
+name: Buscar sons
+
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Arquivo do pedido, em vanhalen/pedidos/"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar
+        env:
+          PEDIDO: ${{ inputs.pedido }}
+        run: python3 scripts/sons.py "$PEDIDO" /tmp/sons
+      - name: Guardar no ramo sons
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/sons
+          git init -q -b sons
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Sons da vez"
+          git push -q --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" sons
+          echo "Guardados: $(git ls-files | wc -l) arquivos"
