@@ -1,12 +1,11 @@
 {
- "pedido": "ret11",
+ "pedido": "ret12",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
    "arquivo": "v27.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2f003-b37c-7292-8000-f58479cee48c/nkgkqbcmyplznd8uvuorq031.mp4",
-   "transcrever": true
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2f003-b37c-7292-8000-f58479cee48c/nkgkqbcmyplznd8uvuorq031.mp4"
   }
  ]
 }
