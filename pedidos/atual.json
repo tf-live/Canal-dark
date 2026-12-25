@@ -1,75 +1,41 @@
 {
- "pedido": "ep1-sons2",
+ "pedido": "ret1",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "moeda.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/53hc0v_xFSWPozkZON_zWW0d6M0jil07O96pJ1d24bk"
+   "arquivo": "N0.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/07fc8632-c212-47d0-b8fa-361d6d5b9f99.jpeg"
   },
   {
-   "arquivo": "palmas-b.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/D1rd-jRo1w-qofxSJTvLEhO-2sAJQMMdee4S1CsCWok"
+   "arquivo": "N6.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/c23ab328-c686-453b-80cb-f73a17b5df63.jpeg"
   },
   {
-   "arquivo": "vinil-a.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/qKIBJ-GsHKLl01G2DGcHRBl6QLbTdX4IALIti5FMOok"
+   "arquivo": "N7.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/98e47599-4aa8-4b9a-9471-e397a8b8cf0d.jpeg"
   },
   {
-   "arquivo": "vinil-b.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/I_9wQYBpPJ5q3JfW0MCBzx_HNr6RQX3SLcZH7vSrj0g"
+   "arquivo": "N16.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/1cc7b79c-a764-4ee2-bcdd-edb1b6b55462.jpeg"
   },
   {
-   "arquivo": "vinil-c.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/j0ykjImV39LqvGLvZ9mUKW5anuoqgiOXGtWK9JfOH9E"
+   "arquivo": "N17.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/52607442-c9e6-4bfe-a537-091f756a862a.jpeg"
   },
   {
-   "arquivo": "tosse-a.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/xpfAp0NuEuH4zr5HYBZBsp00jamtisuTsUnnVkLgk2Q"
+   "arquivo": "N14.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/43ea6088-f68c-40ce-ae04-d15952b312f4.jpeg"
   },
   {
-   "arquivo": "tosse-b.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/buZV62V0zYd90_0Q0J0WmOyfJpbrfwlyh4UynJZ-76Y"
+   "arquivo": "c01x.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/932f8efe-b90e-4941-a437-d6f6aee57943_ai-proxy:minimax:MiniMax-H3-Lite:477947567730888_f3bb802f-de9c-4bb0-adbe-a82bf2397151.mp4",
+   "transcrever": true
   },
   {
-   "arquivo": "conectou.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/QjF5wFwN3Ea1tLkcyKfrtB-mlhmZHUBRNe9ExHlfbFE"
-  },
-  {
-   "arquivo": "bolacha-3.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/HZtHUw96DfHD4oQhYL8arFL5J_IxX_E8x1k3fpM0jVQ"
-  },
-  {
-   "arquivo": "bolacha-1.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/WJQqCcoBDdc_nmG24wH-QYT1DeUHjBXJzQqhduQR5AI"
-  },
-  {
-   "arquivo": "batatinha.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/N71KxxLcmic8HKYXobNYU8gJB0KqufV5QMHE0HHChn0"
-  },
-  {
-   "arquivo": "cascalho.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/9OSZeuOmsnD6b6nAYPhaSdiiIFEMO3MTbIU_4SbHDn0"
-  },
-  {
-   "arquivo": "minerio.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/MG_oMw5btAeXSLJZusrHkmf37NrkVrkIHVnV_0wTYiM"
-  },
-  {
-   "arquivo": "baque-mesa.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/u2J-mcc1WM7vHIiCRm3XF9aQQjqFFV1FVDkLWFLM27w"
-  },
-  {
-   "arquivo": "estalo-dedo.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/3HZIP6O_AuyjIZeA-Clh_L-YUel35H-PAIk-jIZweZ8"
-  },
-  {
-   "arquivo": "brilho.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/cbY_Mt9A2IYLeFsH7AMbpsWOJ_BSTOvWba3c8I7WiJ0"
-  },
-  {
-   "arquivo": "saguao.wav",
-   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/o2YLdJQxjhEVzadKOkwzUyLTBJzUYqkcUK8pV8IcNAo"
+   "arquivo": "c05x.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/eda3b0c9-a351-4edc-a991-9c6c2da9a915_ai-proxy:minimax:MiniMax-H3-Lite:477947581468868_0991817d-b352-4819-a156-66279ed628df.mp4",
+   "transcrever": true
   }
  ]
 }
