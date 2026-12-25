@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 *.so
+vanhalen/acervo/
+vanhalen/acervo
+vanhalen/__pycache__/
