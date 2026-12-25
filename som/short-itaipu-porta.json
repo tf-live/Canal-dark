@@ -1,0 +1,348 @@
+{
+ "video": "short-itaipu-porta",
+ "canal": "dark",
+ "duracao": 48.383,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 3.17,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 3.42,
+   "de": 3.42,
+   "ate": 10.245,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 10.535,
+   "de": 10.535,
+   "ate": 15.07,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 15.34,
+   "de": 15.34,
+   "ate": 24.07,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 24.36,
+   "de": 24.36,
+   "ate": 30.94,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "tico",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/tico.wav",
+   "em": 31.13,
+   "de": 31.13,
+   "ate": 35.5,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 5
+  },
+  {
+   "quem": "polly",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/polly.wav",
+   "em": 35.79,
+   "de": 35.79,
+   "ate": 36.8,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 37.35,
+   "de": 37.35,
+   "ate": 41.28,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-porta/vozes/narrador.wav",
+   "em": 41.57,
+   "de": 41.57,
+   "ate": 47.465,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "deserto",
+   "de": 0.0,
+   "ate": 3.367,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 3.367,
+   "ate": 10.433,
+   "nivel": 2
+  },
+  {
+   "nome": "mar",
+   "de": 10.433,
+   "ate": 12.733,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 12.733,
+   "ate": 15.233,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 15.233,
+   "ate": 20.567,
+   "nivel": 2
+  },
+  {
+   "nome": "mar",
+   "de": 20.567,
+   "ate": 24.283,
+   "nivel": 0
+  },
+  {
+   "nome": "sala",
+   "de": 24.283,
+   "ate": 31.017,
+   "nivel": -4
+  },
+  {
+   "nome": "rio",
+   "de": 31.017,
+   "ate": 37.3,
+   "nivel": -2
+  },
+  {
+   "nome": "rio",
+   "de": 37.3,
+   "ate": 40.083,
+   "nivel": 2
+  },
+  {
+   "nome": "mar",
+   "de": 40.083,
+   "ate": 44.183,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 44.183,
+   "ate": 48.383,
+   "nivel": 4
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "tensao",
+   "de": 0.05,
+   "ate": 30.917,
+   "forca": [
+    0.42,
+    0.7
+   ],
+   "marcos": [
+    3.367,
+    9.183,
+    10.433,
+    12.733,
+    15.233,
+    20.567,
+    24.283
+   ],
+   "fecho": "seco",
+   "semente": 6
+  },
+  {
+   "clima": "epico",
+   "de": 38.172,
+   "ate": 44.133,
+   "forca": [
+    0.42,
+    0.62
+   ],
+   "marcos": [
+    40.083,
+    41.467
+   ],
+   "fecho": "segue",
+   "semente": 9
+  },
+  {
+   "clima": "emocao",
+   "de": 44.183,
+   "ate": 48.283,
+   "forca": [
+    0.5,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 3
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque-grao",
+   "t": 0.06,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 4.243,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 7.736,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 10.383,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 14.103,
+   "nivel": 10,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 17.54,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 19.769,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "agua-splash",
+   "t": 21.402,
+   "nivel": 2,
+   "lado": -0.2
+  },
+  {
+   "nome": "agua-splash",
+   "t": 22.402,
+   "nivel": 2,
+   "lado": 0.2
+  },
+  {
+   "nome": "agua-splash",
+   "t": 23.402,
+   "nivel": 2,
+   "lado": 0
+  },
+  {
+   "nome": "relogio",
+   "t": 24.783,
+   "nivel": 4,
+   "lado": 0.3
+  },
+  {
+   "nome": "ar-metal",
+   "t": 29.481,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 30.382,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "bonk",
+   "t": 36.82,
+   "nivel": -7,
+   "lado": 0.1
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 38.598,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 40.23,
+   "nivel": 11,
+   "lado": 0.1
+  },
+  {
+   "nome": "ar-passa",
+   "t": 44.083,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "coruja",
+   "t": 45.802,
+   "nivel": -1,
+   "lado": -0.5,
+   "longe": 0.5
+  }
+ ],
+ "silencios": [
+  {
+   "de": 30.917,
+   "ate": 31.16
+  },
+  {
+   "de": 36.77,
+   "ate": 37.382
+  }
+ ],
+ "fim": 0.5
+}

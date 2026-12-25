@@ -1,0 +1,350 @@
+{
+ "video": "short-itaipu-cachoeira",
+ "canal": "dark",
+ "duracao": 51.967,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 2.805,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 3.055,
+   "de": 3.055,
+   "ate": 9.55,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 9.8,
+   "de": 9.8,
+   "ate": 18.81,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "tico",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/tico.wav",
+   "em": 19.06,
+   "de": 19.06,
+   "ate": 20.47,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 3
+  },
+  {
+   "quem": "nino",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/nino.wav",
+   "em": 20.84,
+   "de": 20.84,
+   "ate": 24.01,
+   "jeito": "narracao",
+   "lado": 0.08,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 24.51,
+   "de": 24.51,
+   "ate": 31.01,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 31.36,
+   "de": 31.36,
+   "ate": 34.895,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 35.995,
+   "de": 35.995,
+   "ate": 44.425,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-itaipu-cachoeira/vozes/narrador.wav",
+   "em": 44.875,
+   "de": 44.875,
+   "ate": 50.74,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "mar",
+   "de": 0.0,
+   "ate": 3.05,
+   "nivel": 5
+  },
+  {
+   "nome": "museu",
+   "de": 3.05,
+   "ate": 6.033,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 6.033,
+   "ate": 9.717,
+   "nivel": 5
+  },
+  {
+   "nome": "museu",
+   "de": 9.717,
+   "ate": 12.583,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 12.583,
+   "ate": 14.0,
+   "nivel": 0
+  },
+  {
+   "nome": "biblioteca",
+   "de": 14.0,
+   "ate": 18.95,
+   "nivel": -1
+  },
+  {
+   "nome": "rio",
+   "de": 18.95,
+   "ate": 24.417,
+   "nivel": -3
+  },
+  {
+   "nome": "museu",
+   "de": 24.417,
+   "ate": 29.05,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 29.05,
+   "ate": 31.233,
+   "nivel": 3
+  },
+  {
+   "nome": "mar",
+   "de": 31.233,
+   "ate": 34.338,
+   "nivel": 6,
+   "sai": 2.2
+  },
+  {
+   "nome": "quarto",
+   "de": 34.338,
+   "ate": 35.767,
+   "nivel": -7,
+   "entra": 1.6
+  },
+  {
+   "nome": "mata",
+   "de": 35.767,
+   "ate": 39.05,
+   "nivel": 1
+  },
+  {
+   "nome": "rio",
+   "de": 39.05,
+   "ate": 44.717,
+   "nivel": -2
+  },
+  {
+   "nome": "mar",
+   "de": 44.717,
+   "ate": 47.067,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 47.067,
+   "ate": 51.967,
+   "nivel": 1
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "epoca",
+   "de": 0.05,
+   "ate": 18.83,
+   "forca": [
+    0.45,
+    0.65
+   ],
+   "marcos": [
+    3.05,
+    6.033,
+    9.717,
+    12.583,
+    14.0
+   ],
+   "fecho": "nota",
+   "semente": 2
+  },
+  {
+   "clima": "suspense",
+   "de": 24.417,
+   "ate": 35.188,
+   "forca": [
+    0.45,
+    0.85
+   ],
+   "marcos": [
+    29.05,
+    31.233
+   ],
+   "fecho": "seco",
+   "semente": 5
+  },
+  {
+   "clima": "emocao",
+   "de": 35.867,
+   "ate": 46.967,
+   "forca": [
+    0.35,
+    0.55
+   ],
+   "marcos": [
+    39.05,
+    44.717
+   ],
+   "fecho": "nota",
+   "semente": 4
+  },
+  {
+   "arquivo": "som/pedra-que-canta-2.wav",
+   "de": 49.853,
+   "ate": 51.917
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque-grao",
+   "t": 0.06,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 3.67,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 7.514,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 9.717,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 13.144,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 14.3,
+   "nivel": 0,
+   "lado": -0.2
+  },
+  {
+   "nome": "caneta",
+   "t": 14.62,
+   "nivel": -1,
+   "lado": -0.3
+  },
+  {
+   "nome": "caneta",
+   "t": 15.12,
+   "nivel": -1,
+   "lado": 0.1,
+   "var": 1
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 18.217,
+   "nivel": -4,
+   "lado": 0.2
+  },
+  {
+   "nome": "pagina",
+   "t": 24.557,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "portao",
+   "t": 27.492,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 29.993,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 44.617,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 46.276,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 35.188,
+   "ate": 35.968
+  }
+ ],
+ "fim": 0.9
+}

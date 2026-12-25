@@ -17,3 +17,12 @@ Motor próprio (C + Python) que desenha rio cheio, lago, usina, cânion, ponte, 
 3. Relógio da cena diferente da fala: a hora na tela tem de ser a mesma da narração, e hora que a fonte não diz não aparece.
 4. Legenda em cima de folha branca: escureça o pé da imagem.
 5. Névoa estourada com sol baixo: `ac=dict(ksol=1., kceu=.9, ks=.62)`.
+
+## Shorts (pasta `shorts/`)
+
+`porta.py` (por que Itaipu não fecha a porta) e `cachoeira.py` (Sete Quedas sumiu em 14 dias), em pé, 1080x1920, 60 quadros.
+
+1. `sh_voz.py` monta a voz: narração nova, 8% mais rápida, com cortes só no silêncio, e as falas dos personagens do vídeo longo.
+2. `mirante_v.py` filma um personagem por plano. `sh_base.py` tem a tela em pe, a legenda e a gravação. Cada Short aceita `tempos`, `folha`, `foto` e `render`.
+3. `som_curto.py porta|cachoeira` escreve o mapa para a mesa do VanHalen.
+4. Cuidado com a busca de palavra (`p(1, 'dez')` também acha "dezembro"): use a segunda ocorrência.
