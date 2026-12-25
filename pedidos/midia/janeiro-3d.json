@@ -1,0 +1,911 @@
+{
+ "video": "janeiro-3d",
+ "itens": [
+  {
+   "id": "sold_a",
+   "commons": "Araripe Manakin (1).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sold_b",
+   "commons": "Araripe Manakin.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sold_c",
+   "commons": "Araripe Manakin (2).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sold_ninho",
+   "commons": "Araripe Manakin (Antilophia bokermanni) on nest.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mico_a",
+   "commons": "Mico-leão-de-cara-preta-PARNA do Superagui-Gabriel-Eloi-Marchi(001).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mico_b",
+   "commons": "Mico-leão-de-cara-preta-PARNA do Superagui-Gabriel-Eloi-Marchi(002).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mico_c",
+   "commons": "Mico-leão-de-cara-preta-PARNA do Superagui-Gabriel-Eloi-Marchi(004).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_a",
+   "commons": "Ilha de Superagui.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_b",
+   "commons": "Ilha de Superagui Aérea.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_pesc",
+   "commons": "Pescadores da Ilha de Superagui.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_barco",
+   "commons": "Barco próximo ao trapiche da Ilha das Peças.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_praia",
+   "commons": "Piscinas naturais da Ilha do Superagui.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_aves",
+   "commons": "Aves Marinhas da Ilha do Superagui.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sup_sol",
+   "commons": "Superagui Island.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_a",
+   "commons": "Tolypeutes tricinctus 466118804 (cropped).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_b",
+   "commons": "Dasypodidae - Tolypeutes tricinctus.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_c",
+   "commons": "Tolypeutes tricinctus 459439190.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_bola",
+   "commons": "Brazilian three-banded armadillo (Tolypeutes tricinctus) 2, Natural History Museum, London, Mammals Gallery.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_mus",
+   "commons": "Brazilian three-banded armadillo (Tolypeutes tricinctus), Natural History Museum, London, Mammals Gallery.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "tatu_casca",
+   "commons": "Carapaça tatu-bola (Tolypeutes tricinctus).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "caat",
+   "commons": "CAATINGA bioma brasileiro.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_a",
+   "commons": "Columbina cyanopis Blue-eyed Ground Dove; Rolinha do Planalto Natural Reserve, Botumirim, Minas Gerais, Brazil 02.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_b",
+   "commons": "Columbina cyanopis Blue-eyed Ground Dove; Rolinha do Planalto Natural Reserve, Botumirim, Minas Gerais, Brazil 01.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_c",
+   "commons": "Columbina cyanopis 139861573.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_d",
+   "commons": "Columbina cyanopis 139861921.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_e",
+   "commons": "Columbina cyanopis 139861927.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_grav",
+   "commons": "Catalogueofbirds21briti 0719b.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_placa",
+   "commons": "Columbina cyanopis Natural reserve, Botumirim, Minas Gerais, Brazil.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rol_hab",
+   "commons": "Columbina cyanopis habitat, Botumirim, Minas Gerais, Brazil 01.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_a",
+   "commons": "S. flavius SP Zoo.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_b",
+   "commons": "S. flavius SP Zoo 3.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_c",
+   "commons": "Sapajus flavius 249273363.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_d",
+   "commons": "Sapajus flavius 149526615.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_e",
+   "commons": "Sapajus flavius 279195692.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_f",
+   "commons": "Sapajus flavius 455389279.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_g",
+   "commons": "Sapajus flavius 346930605.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_cana",
+   "commons": "Blond capuchin monkey foraging sugarcane..jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_estr",
+   "commons": "Sapajus flavius holding a sugarcane stalk.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_1847",
+   "commons": "Cebus flavius 1847.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_h",
+   "commons": "S. flavius SP Zoo 5.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "gal_i",
+   "commons": "S. flavius SP Zoo 4.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_cor",
+   "commons": "Historia-Naturalis-Brasiliae.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_pb",
+   "commons": "Historia Naturalis Brasiliae - Guilherme Piso - 1648.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_tit",
+   "commons": "Historia naturalis Brasiliae - index - Marcgraf - Historia Rerum Naturalium.png",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_tuc",
+   "commons": "Aracari - Historia naturalis Brasiliae.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_sapo",
+   "commons": "Toad - Historia naturalis Brasiliae.png",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_car",
+   "commons": "Historia Naturalis Brasiliae (George Marcgraf & Guilherme Piso, 1648), segunda parte, cap. XIX, p. 183.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_abac",
+   "commons": "Nana Marcgraf 1648 Historia naturalis Brasiliae 33.png",
+   "lado": 3400
+  },
+  {
+   "id": "hnb_pic",
+   "commons": "Woodpecker - Historia naturalis Brasiliae.png",
+   "lado": 3400
+  },
+  {
+   "id": "post_a",
+   "commons": "Frans Post - Brazilian Landscape with a Workers House.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "post_b",
+   "commons": "Frans Post - Paysage brésilien.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "post_c",
+   "commons": "Frans Post - Gezicht op Olinda, Brazilië.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sch_a",
+   "commons": "Die Säugthiere in Abbildungen nach der Natur, mit Beschreibungen (Plate XXXV) (8548795188).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sch_b",
+   "commons": "Die Säugthiere in Abbildungen nach der Natur, mit Beschreibungen (Plate XXX) (8547685637).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sch_c",
+   "commons": "Die Säugthiere in Abbildungen nach der Natur, mit Beschreibungen (Plate XXIII) (8547677923).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sch_d",
+   "commons": "Die Säugthiere in Abbildungen nach der Natur, mit Beschreibungen (Plate XV) (8548771942).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sch_e",
+   "commons": "Die Säugthiere in Abbildungen nach der Natur, mit Beschreibungen (Suppl., Plate XXXI.C) (8548787124).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_a",
+   "commons": "Construção de Brasília 1959-18.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_b",
+   "commons": "Construção de Brasília 1959-29.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_c",
+   "commons": "Construção de Brasília 1959-5.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_d",
+   "commons": "Construção de Brasília 1959-10.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_e",
+   "commons": "Construção de Brasília 1959-46.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_f",
+   "commons": "Construção de Brasília 1959-27.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bsb_g",
+   "commons": "Construção de Brasília 1959-38.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "jk",
+   "commons": "Presidente Juscelino Kubitschek de Oliveira (1956-1960) fora do Palácio do Catete - inaugura exposição sobre Brasília, Ministério da Educação, Rio de Janeiro, RJ.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "jk_b",
+   "commons": "Presidente Juscelino Kubitschek de Oliveira (1956-1961) fora do Palácio da Alvorada - presente no lançamento da pedra fundamental da embaixada da Tchecoslováquia, Brasília, DF.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_a",
+   "commons": "Escolas de samba na Sapucaí 39.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_b",
+   "commons": "Escolas de samba na Sapucaí 42.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_c",
+   "commons": "Escolas de samba na Sapucaí 38.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_d",
+   "commons": "Escolas de samba na Sapucaí 36.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_e",
+   "commons": "Escolas de samba na Sapucaí 37.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_f",
+   "commons": "Escolas de samba na Sapucaí 20.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "blo_a",
+   "commons": "Galo da Madrugada arrasta multidão pelas ruas do Recife (39370384915).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "blo_b",
+   "commons": "Galo da Madrugada arrasta multidão pelas ruas do Recife (39556620914).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "blo_c",
+   "commons": "Galo da Madrugada arrasta multidão pelas ruas do Recife (40267626071).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "blo_d",
+   "commons": "Galo da Madrugada arrasta multidão pelas ruas do Recife (40223278672).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bru",
+   "commons": "Bruegel, Pieter (I) - The Fight Between Carnival and Lent - Kunsthistorisches Museum GG 1016.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bru_q",
+   "commons": "Bruegel - The Fight between Carnival and Lent - detail Lady Lent.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pan_a",
+   "commons": "Olney Pancake Race 2009.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pan_b",
+   "commons": "Olney pancake race 2023.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pan_c",
+   "commons": "Pancake race London on your marks.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pan_d",
+   "commons": "Buttermilk pancakes from a recipe by Darina Allen.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pan_rua",
+   "commons": "Olney High Street and Marketplace, Pancake day.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ent_a",
+   "commons": "“Carnaval de Rua Prancha” by Jean-Baptiste Debret, engraving made in 1834.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ent_b",
+   "commons": "Games during the carnival at Rio de Janeiro.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mar_a",
+   "commons": "Mardi Gras on Canal Street, New Orleans, 1878 Leslie's Illustrated - color.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mar_b",
+   "commons": "Mardi Gras king - Rex parade, New Orleans, late 1940s.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pess",
+   "commons": "A Seder table setting.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "res_a",
+   "commons": "Giovanni Bellini - Resurrection of Christ - WGA01675.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "res_b",
+   "commons": "Follower of Hans Memling - Birth, Crucifixion, and Resurrection of Christ triptych - 1510-20.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "nic_a",
+   "commons": "Nicea.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "nic_b",
+   "commons": "First Council of Nicea by V.Surikov (1876).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "nic_c",
+   "commons": "Фреска Нікейський Вселенський Собор.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "lua_b",
+   "commons": "Worm Moon March 2025 (MAF 20250313 Full-Moon 02).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "lua_c",
+   "commons": "Full moon partially obscured by atmosphere.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "lua_v",
+   "commons": "Moon 360 animation 4k.webm",
+   "de": 0,
+   "ate": 16
+  },
+  {
+   "id": "lua_v2",
+   "commons": "Moon Essentials- Turntable (SVS5319).webm",
+   "de": 0,
+   "ate": 14
+  },
+  {
+   "id": "comp_a",
+   "commons": "Computus.png",
+   "lado": 3400
+  },
+  {
+   "id": "comp_b",
+   "commons": "Cyclus Decemnovenales.png",
+   "lado": 3400
+  },
+  {
+   "id": "terra_eq",
+   "commons": "March Equinox 2021.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "greg_a",
+   "commons": "Pope Gregory XIII portrait.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "greg_b",
+   "commons": "Scipione Pulzone (attr) Portrait of Pope Gregory XIII.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "greg_c",
+   "commons": "Lavinia Fontana - Portrait of Pope Gregory XIII.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "bicc",
+   "commons": "Biccherna Tablet - Commission for the Reform of the Calendar (Pope Gregory XIII Presiding).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rus_a",
+   "commons": "Bogolubov Krestn hod v.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rus_b",
+   "commons": "BrightTuesdayProcessionAtSergievPosad.jpeg",
+   "lado": 3400
+  },
+  {
+   "id": "ecl_a",
+   "commons": "The \"Ring of Fire\" - Annular Solar Eclipse, Mesquite, Nevada (7239346730).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ecl_b",
+   "commons": "Annular eclipse \"ring of fire\".jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ecl_par",
+   "commons": "An annular solar eclipse, as seen from La Silla (partial-solar-oct-2023).tiff",
+   "lado": 3400
+  },
+  {
+   "id": "ecl_v",
+   "commons": "Eclipse annular albuqurque 2023-10-14.30fps.crf23.3840x2160.webm"
+  },
+  {
+   "id": "ecl_v2",
+   "commons": "Solar Eclipse Animation Elements (SVS5093 - eclipseElements60fps 4-11-2023a annular diagram).webm",
+   "de": 0,
+   "ate": 24
+  },
+  {
+   "id": "chin_a",
+   "commons": "12ª Festa do Ano Novo Chinês 01.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "chin_b",
+   "commons": "12ª Festa do Ano Novo Chinês 04.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "chin_c",
+   "commons": "Dragão do Ano Novo Chinês na Liberdade (2025).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ara_a",
+   "commons": "Visao chapada araripe.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ara_b",
+   "commons": "Área de Proteção Ambiental Chapada do Araripe por Paulohenrique.fotografias (04).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ara_c",
+   "commons": "Área de Proteção Ambiental Chapada do Araripe por Paulohenrique.fotografias (01).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ara_d",
+   "commons": "Musgo encontrado na Trilha da Coruja, Chapada do Araripe.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mata_a",
+   "commons": "Trilha da figueira na Reserva Particular do Patrimônio Natural Salto Morato.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mata_b",
+   "commons": "Cachoeira Mata Atlântica - SP.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "mata_c",
+   "commons": "Mata Atlântica no Parque Natural Municipal do Trabiju.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mata_d",
+   "commons": "Caminhando na Mata Atlântica.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "est_a",
+   "commons": "Arena Castelão 1.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "est_b",
+   "commons": "Arena Castelão 4.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "est_c",
+   "commons": "Arena Castelão 3.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cer_a",
+   "commons": "Pasto do Cerrado Mineiro ao pôr do sol.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cer_b",
+   "commons": "Brasil - Minas Gerais - Chapada do Norte (9288932218).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cer_c",
+   "commons": "Serra da Canastra MG.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cer_d",
+   "commons": "Trip to Serra do Cipó (December 2024) 092.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cana",
+   "commons": "Faz S Sofia canavial 090607 REFON.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "cand_a",
+   "commons": "Os Guerreiros (Os Candangos) BSB 08 2005 37.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cand_b",
+   "commons": "Candangos, monumento localizado na Praça dos Três Poderes em Brasília. - panoramio.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cand_pb",
+   "commons": "Vistas de Brasília - Candangos (1).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mus_a",
+   "commons": "Bird-cabinet-senkenberg hg.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mus_b",
+   "commons": "Bird specimens in museum.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pc",
+   "commons": "Amiga500 system.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cel",
+   "commons": "Motorola DynaTAC 8000X.png",
+   "lado": 3400
+  },
+  {
+   "id": "cel_b",
+   "commons": "DynaTAC8000X.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "game",
+   "commons": "Nintendo-Super-Famicom-Set-FL.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "livro",
+   "commons": "Antique-books-woodward.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "mata_v",
+   "commons": "Male Puma concolor capricornensis Atlantic Forest Brazil.webm"
+  },
+  {
+   "id": "oli_a",
+   "commons": "Corrida de Bonecos Gigantes - Prévia Carnaval 2010 (4349271173).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "oli_b",
+   "commons": "Corrida de Bonecos Gigantes - Prévia Carnaval 2010 (4350018418).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "galo_a",
+   "commons": "Sobrevoo Galo da Madrugada (5515566830).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "galo_b",
+   "commons": "Carnaval do Galo em Recife.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sam_a",
+   "commons": "Carnaval na Sapucaí - Unidos de Vila Isabel 2011 0012 05.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sam_b",
+   "commons": "Carnival in Sambadrome Rio 08s 06.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sam_c",
+   "commons": "Samba schools in Sambadrome 2008 02.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "carne",
+   "commons": "Churrasco 2015 (7).JPG",
+   "lado": 3400
+  },
+  {
+   "id": "pizza",
+   "commons": "Pepperoni and chicken pesto pizza slices.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pizza_b",
+   "commons": "White slice and supreme slice.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "panq",
+   "commons": "Pancake stack with honey 2.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "sino",
+   "commons": "On bell tower at Rizopolozhensky Monastery in Suzdal.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ort_a",
+   "commons": "Paschal Candles - Annunciation, Toronto.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ort_b",
+   "commons": "Paschal Candles -2018 - Annunciation, Toronto.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "ort_ovo",
+   "commons": "Orthodox Easter eggs in Bitola.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cor_a",
+   "commons": "Tapetes de Corpus Christi de Santana de Parnaíba (01).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cor_b",
+   "commons": "Tapete de Corpus Christi em São Manuel em 2026.4.6.2026.21.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "cor_c",
+   "commons": "Tapete de Corpus Christi em São Manuel, São Paulo, 2025.19.6.25.50.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "proc",
+   "commons": "Procession with the statue of Our Lady of Sorrows through the streets of Qormi, Malta.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "pas",
+   "commons": "Easter-eggs-nest-822890-pxhere.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rio_a",
+   "commons": "Franz Josef Frühbeck Residenz Rio de Janeiro.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "rio_b",
+   "commons": "Nicolas Taunay - Vista do Outeiro da Glória.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "oc_a",
+   "commons": "Man and children watching Solar eclipse of 2019 December 26.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "oc_b",
+   "commons": "Solar eclipse watch party.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "oc_c",
+   "commons": "Nilambur Solar Eclipse Watch.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "oc_d",
+   "commons": "People watching the 2026 solar eclipse (2).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "chui_f",
+   "commons": "Farol da Barra do Chuí Santa Vitória do Palmar-RS (52097964102).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "chui_b",
+   "commons": "Farol da Barra do Chuí Santa Vitória do Palmar-RS (52098991286).jpg",
+   "lado": 3400
+  },
+  {
+   "id": "chui_p",
+   "commons": "Barra do Chuí 01.JPG",
+   "lado": 3400
+  },
+  {
+   "id": "esc_o",
+   "commons": "LOOM office workspaces.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "esc_o2",
+   "commons": "Palamuse kihelkonnakooli klassiruum.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "vat_a",
+   "commons": "St Peter's Square, Vatican City - April 2007.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "vat_b",
+   "commons": "St. Peter's Square and Basilica, Vatican (Ank Kumar) 04.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "astro",
+   "commons": "Hampton Court Astrological Clock.jpg",
+   "lado": 3400
+  },
+  {
+   "id": "lua_a",
+   "commons": "FullMoon2010.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "br",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-36,-76,7,-32&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4400&HEIGHT=4300",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "prsp",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-27,-50.5,-22.5,-45&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=1320&HEIGHT=1080",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "ne",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-11,-42.5,-2.5,-34&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=2040&HEIGHT=2040",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "mg",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-21.5,-49,-13.5,-39.5&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=2280&HEIGHT=1920",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "rs",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-34.5,-58.5,-27,-48.5&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1800",
+   "autor": "NASA Blue Marble"
+  }
+ ]
+}
