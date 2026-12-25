@@ -99,13 +99,13 @@ def varre(cam, sec, cima=None, larg=1., alt=1., torce=None, tampas=True, mat='pe
 def tubo(cam, r, lados=10, **k): return varre(cam, elipse(lados), larg=r, alt=r, **k)
 
 _nm = [0]
-def mecha(pts, larg, alt, fora, n=26, lados=16, ponta=.0, raiz=.55, sulcos=3, fundo=.16, perfil=None, mat='cabelo', cor0=None, cor1=None, giro=None, barriga=.45, semente=None, cor_borda=None):
+def mecha(pts, larg, alt, fora, n=26, lados=16, ponta=.0, raiz=.55, sulcos=3, fundo=.16, perfil=None, mat='cabelo', cor0=None, cor1=None, giro=None, barriga=.45, semente=None, cor_borda=None, liso=0.):
     """mecha de cabelo esculpida: fita grossa e arredondada que afina na ponta, com sulcos no comprimento.
-    pts = pontos do caminho; larg/alt = meia largura e meia espessura; fora = direção (ou função) que aponta para fora da cabeça"""
+    pts = pontos do caminho; larg/alt = meia largura e meia espessura; fora = direção (ou função) que aponta para fora da cabeça; liso = trecho da raiz sem sulco (0 a 1)"""
     cam = spline(pts, n); t = np.linspace(0, 1, n); f = fora(cam) if callable(fora) else fora; _nm[0] += 1; idm = _nm[0] if semente is None else semente; R = np.random.RandomState(idm)
     pf = (raiz + (1 - raiz) * ss(0, barriga, t)) * np.maximum(1 - np.clip((t - barriga) / (1 - barriga), 0, 1) ** 2.2, 0) ** .75 if perfil is None else np.interp(t, *perfil); pf = np.maximum(pf, ponta + .02)
     a = np.linspace(0, 2 * np.pi, lados, endpoint=False); fase = R.uniform(0, 6.28); up = np.clip(np.sin(a), 0, 1); on = 1 - fundo * (.5 - .5 * np.cos(sulcos * (np.cos(a) * 1.55 + R.uniform(-.2, .2)) * np.pi + fase)) * up ** .5
-    sx = np.sign(np.cos(a)) * np.abs(np.cos(a)) ** .9; sy = np.where(np.sin(a) > 0, np.abs(np.sin(a)) ** .8, -np.abs(np.sin(a)) ** .9 * .55); sec = np.stack([sx * (.92 + .08 * on), sy * on], 1)
+    sx = np.sign(np.cos(a)) * np.abs(np.cos(a)) ** .9; sy = np.where(np.sin(a) > 0, np.abs(np.sin(a)) ** .8, -np.abs(np.sin(a)) ** .9 * .55); on = on if liso <= 0 else 1 - (1 - on)[None] * ss(.35 * liso, liso, t)[:, None]; sec = np.stack(np.broadcast_arrays(sx * (.92 + .08 * on), sy * on), -1)
     m = varre(cam, sec, f, larg=larg * pf, alt=alt * pf ** .8, torce=giro, tampas=False, mat=mat); nl = lados + 1
     # fecha as pontas
     P = m.p.reshape(n, nl, 3); q = []
@@ -120,6 +120,22 @@ def mecha(pts, larg, alt, fora, n=26, lados=16, ponta=.0, raiz=.55, sulcos=3, fu
     if ((pp - pp[:-1].mean(0)) * nn).sum() < 0: m.vira()
     m.extra = dict(cam=cam); return m
 
+def folha(caminhos, centro, esp=.016, sulco=.28, solta=(.50, .82), ponta=.16, larg_ponta=.40, nu=10, nv=48, q=2.3, raiz=.55, mat='cabelo', cor0=None, cor1=None, semente=None, varia=.08, fios=3, fio_f=.10, borda=.010, desce=0.):
+    """cabelo penteado em bloco, como massinha: uma folha grossa que passa por todos os caminhos (cada um é a crista de uma mecha), com sulco entre uma crista e a vizinha.
+    Da raiz até solta[0] as mechas são coladas (o sulco tem sulco * esp de fundo); de solta[0] a solta[1] o sulco vai atravessando; daí em diante cada crista é uma ponta solta, que acaba redonda.
+    esp = espessura; ponta = trecho final que arredonda; larg_ponta = meia largura da ponta solta, em espaços entre cristas (.5 = encosta na vizinha). Os caminhos vêm em ordem, lado a lado.
+    borda = largura da beira depois da primeira e da última crista (um número, ou um para cada lado); desce = quanto essa beira afunda para encostar no couro (idem)"""
+    A = np.array([spline(np.asarray(c, float), nv) for c in caminhos]); N = len(A); _nm[0] += 1; idm = _nm[0] if semente is None else semente; R = np.random.RandomState(idm); u = np.linspace(-.5, N - .5, N * nu + 1); f = CubicSpline(np.arange(N), A, axis=0, bc_type='natural'); C = f(np.clip(u, 0, N - 1)); v = np.linspace(0, 1, nv)
+    bd = np.broadcast_to(np.asarray(borda, float), (2,)); ds = np.broadcast_to(np.asarray(desce, float), (2,))
+    for j, (k, sg) in enumerate(((0, -1.), (N - 1, 1.))):  # a beira tem largura fixa (borda), não meia distância até a vizinha, e afunda em curva até o couro
+        fo = (u < 0) if k == 0 else (u > N - 1); ac = un(f(k, 1)); nk = un(np.cross(ac, np.gradient(A[k], axis=0))); nk = -nk if (nk * (A[k] - np.asarray(centro))).sum() < 0 else nk; x = (np.abs(u[fo] - k) / .5)[:, None, None] * ss(0., .10, v)[None, :, None]; C[fo] = A[k][None] + sg * ac[None] * (x * bd[j]) - nk[None] * (x ** 2 * ds[j])  # na raiz não tem beira: ela sairia pela testa
+    n = un(np.cross(np.gradient(C, axis=0), np.gradient(C, axis=1))); n = -n if (n * (C - np.asarray(centro))).sum() < 0 else n; i = np.clip(np.round(u), 0, N - 1).astype(int); du = np.abs(u - np.round(u))[:, None]; dentro = ((u >= 0) & (u <= N - 1))[:, None]
+    s = ss(solta[0], solta[1], v[None] + R.uniform(-varia, varia, N)[i][:, None]); fim = (1 - R.uniform(0, varia, N))[i][:, None]; e = np.clip((v[None] / fim - (1 - ponta)) / ponta, 0, 1); cap = np.sqrt(np.maximum(1 - e ** 2, 0)); g0 = (1 - sulco) * (1 - s) * dentro; w = np.where(dentro, (.5 + (larg_ponta - .5) * s) * (.30 + .70 * cap), .49)
+    H = np.maximum(1 - np.minimum(du / np.maximum(w, 1e-4), 1) ** q, 0) ** (1 / q); th = esp * (raiz + (1 - raiz) * ss(0, .16, v))[None] * cap * R.uniform(1 - varia, 1 + varia, N)[i][:, None]; T = th * (g0 + (1 - g0) * H) * (1 - fio_f * (.5 - .5 * np.cos(2 * np.pi * fios * u + R.uniform(0, 6.28, N)[i]))[:, None] * ss(.0, .25, H)); T[T < esp * .02] = 0; top = C - n * (th - T)[..., None]; bot = C - n * th[..., None]
+    nt = len(u); ix = np.arange(nt * nv).reshape(nt, nv); a, b, c, d = ix[:-1, :-1], ix[1:, :-1], ix[:-1, 1:], ix[1:, 1:]; tri = np.concatenate([np.stack([a, b, c], -1).reshape(-1, 3), np.stack([b, d, c], -1).reshape(-1, 3)]); tri = tri[(T.ravel()[tri] > 0).sum(1) >= 2]; P = top.reshape(-1, 3); f = np.cross(P[tri[:, 1]] - P[tri[:, 0]], P[tri[:, 2]] - P[tri[:, 0]])
+    if (f * n.reshape(-1, 3)[tri[:, 0]]).sum() < 0: tri = tri[:, ::-1]
+    c0 = np.ones(3) if cor0 is None else np.asarray(cor0); c1 = c0 if cor1 is None else np.asarray(cor1); k = ss(.15, 1., v)[None, :, None]; cor_ = (c0 * (1 - k) + c1 * k) * R.uniform(.93, 1.07, N)[i][:, None, None] * (.80 + .20 * H)[..., None]; uv = np.stack(np.broadcast_arrays((4 * idm + (u + .5) / N * 3.9)[:, None], v[None] * 3), -1).reshape(-1, 2)
+    m = une([Malha(P, tri, uv, cor_.reshape(-1, 3), mat), Malha(bot.reshape(-1, 3), tri[:, ::-1], uv, cor_.reshape(-1, 3) * .6, mat)]); m.extra = dict(cam=A[N // 2]); return m  # cima e baixo separados: onde a folha afina, a normal de um lado não anula a do outro (saía preto)
 def iso(f, lo, hi, passo, mat='pele', cor=None, alisa=0):
     """superfície onde f(x, y, z) = 0 (negativo = dentro)"""
     from skimage.measure import marching_cubes

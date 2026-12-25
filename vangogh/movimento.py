@@ -30,7 +30,7 @@ def espelha(R):
     return dict(R, q=R['q'][:, par] * np.array([1, 1, -1, -1.]), quadril=R['quadril'] * m, tz=R['tz'][:, ::-1] * m, toe=R['toe'][:, ::-1] * m, dedos=d)
 
 # ---------------------------------------------------------------- dedos: (F, 2 mãos, 25) = 4 dedos x (abre, 3 dobras) + polegar (3 direções)
-POSES = dict(apontar=((0, 3, 2), (72, 96, 56), (75, 98, 56), (77, 96, 52), 1, ((.78, -.50, .38), (.70, -.42, -.58), (.42, -.02, -.91))), punho=((70, 94, 56), (73, 96, 56), (75, 98, 56), (76, 96, 52), 0, ((.78, -.50, .38), (.70, -.42, -.58), (.42, -.02, -.91))), aberto=((4, 8, 5), (6, 10, 6), (8, 12, 7), (8, 12, 8), 7, ((.55, -.18, .82), (.70, -.16, .70), (.76, -.14, .63))), relaxado=((18, 24, 14), (24, 30, 18), (28, 34, 20), (30, 34, 20), 3, ((.66, -.38, .65), (.80, -.40, .44), (.84, -.42, .34))), joinha=((72, 95, 55), (74, 98, 55), (76, 98, 55), (76, 96, 50), 0, ((.35, .30, .89), (.22, .40, .89), (.12, .48, .87))), festa=((-2, 2, 2), (-2, 2, 2), (-2, 2, 2), (-2, 2, 2), 13, ((.40, -.05, .91), (.52, -.02, .85), (.58, 0, .81))), espalmado=((0, 3, 2), (0, 3, 2), (0, 3, 2), (2, 4, 2), 1, ((.80, -.20, .56), (.93, -.16, .33), (.96, -.12, .25))), segurar=((56, 62, 30), (60, 66, 32), (64, 70, 34), (66, 70, 34), 0, ((.55, -.62, .56), (.62, -.76, .20), (.55, -.83, -.05))), concha=((30, 28, 16), (32, 30, 16), (34, 30, 16), (36, 30, 16), 1, ((.70, -.45, .55), (.82, -.46, .34), (.86, -.45, .24))), abraca=((10, 14, 10), (11, 15, 10), (12, 16, 10), (14, 18, 12), 1, ((.86, -.30, .40), (.95, -.24, .16), (.98, -.16, .06))))
+POSES = dict(pousada=((5, 9, 6), (6, 10, 6), (8, 12, 7), (11, 15, 9), 5, ((.52, -.84, .14), (.74, -.66, -.10), (.84, -.52, -.16))), encaixa=((38, 40, 22), (40, 42, 22), (42, 44, 24), (44, 46, 24), 0, ((.50, -.85, .10), (.72, -.68, -.12), (.82, -.54, -.18))), descansa=((10, 14, 8), (12, 17, 9), (14, 19, 10), (17, 22, 12), 1, ((.72, -.48, .50), (.86, -.50, .06), (.92, -.38, -.06))), apontar=((0, 3, 2), (72, 96, 56), (75, 98, 56), (77, 96, 52), 1, ((.78, -.50, .38), (.70, -.42, -.58), (.42, -.02, -.91))), punho=((70, 94, 56), (73, 96, 56), (75, 98, 56), (76, 96, 52), 0, ((.78, -.50, .38), (.70, -.42, -.58), (.42, -.02, -.91))), aberto=((4, 8, 5), (6, 10, 6), (8, 12, 7), (8, 12, 8), 7, ((.55, -.18, .82), (.70, -.16, .70), (.76, -.14, .63))), relaxado=((18, 24, 14), (24, 30, 18), (28, 34, 20), (30, 34, 20), 3, ((.66, -.38, .65), (.80, -.40, .44), (.84, -.42, .34))), joinha=((72, 95, 55), (74, 98, 55), (76, 98, 55), (76, 96, 50), 0, ((.35, .30, .89), (.22, .40, .89), (.12, .48, .87))), festa=((-2, 2, 2), (-2, 2, 2), (-2, 2, 2), (-2, 2, 2), 13, ((.40, -.05, .91), (.52, -.02, .85), (.58, 0, .81))), espalmado=((0, 3, 2), (0, 3, 2), (0, 3, 2), (2, 4, 2), 1, ((.80, -.20, .56), (.93, -.16, .33), (.96, -.12, .25))), segurar=((56, 62, 30), (60, 66, 32), (64, 70, 34), (66, 70, 34), 0, ((.55, -.62, .56), (.62, -.76, .20), (.55, -.83, -.05))), concha=((30, 28, 16), (32, 30, 16), (34, 30, 16), (36, 30, 16), 1, ((.70, -.45, .55), (.82, -.46, .34), (.86, -.45, .24))), abraca=((10, 14, 10), (11, 15, 10), (12, 16, 10), (14, 18, 12), 1, ((.86, -.30, .40), (.95, -.24, .16), (.98, -.16, .06))))
 def pose_mao(nome):
     P_ = POSES[nome]; o = np.zeros((2, 25)); ab = P_[4]
     for f in range(4): o[:, 4 * f] = ab * (1.5 - f); o[:, 4 * f + 1:4 * f + 4] = P_[f]
@@ -86,15 +86,15 @@ def passos(n, para=True, vel=1.):
     f = .10; k = n - 2 if para else n; o = [('rb:m_walk_stop', 4 / 60, 40 / 60, dict(espelha=(k - 1 - i) % 2 == 0, fade=f, vel=vel)) for i in range(k)]; return o + ([('rb:m_walk_stop', 4 / 60, 2.0, dict(espelha=False, fade=f, vel=vel))] if para else [])
 def corta(c, dur, ini=0.):
     a = int(ini * FPS); n = int(round(dur * FPS)) + 2; f = lambda x: x[a:a + n] if len(x[a:a + n]) == n else np.concatenate([x[a:], np.repeat(x[-1:], n - len(x[a:]), 0)]); r = Clip(f(c.q).copy(), f(c.raiz).copy(), FPS); r.dedos = f(c.dedos).copy(); return r
-def _com(c, q, raiz=None): r = Clip(continuo(qn(q)), c.raiz.copy() if raiz is None else raiz, FPS); r.dedos = getattr(c, 'dedos', None); return r
+def _com(c, q, raiz=None): r = Clip(continuo(qn(q)), c.raiz.copy() if raiz is None else raiz, FPS); r.dedos = getattr(c, 'dedos', None); r.estica = getattr(c, 'estica', None); r.encaixe = getattr(c, 'encaixe', None); return r
 
 # ---------------------------------------------------------------- corpo do boneco: medidas usadas para não atravessar
 def limpar(B, c):
     """braço e mão não atravessam tronco nem cabeça"""
-    e = B.esq; G, P = e.fk(c.q, c.raiz); rx, rz = B.tronco; ce, r = B.volume_cabeca; A.desvia(G, P, e, rx, rz, cabeca=(ce, r)); return _com(c, e.locais(G))
+    e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); rx, rz = B.tronco; ce, r = B.volume_cabeca; A.desvia(G, P, e, rx, rz, cabeca=(ce, r)); return _com(c, e.locais(G))
 def mao(B, c, lado, alvo, peso=1., cot=None, orient=None):
     """leva o punho a um ponto do mundo (3 ou F x 3), com peso no tempo; orient = rotação global da mão; cot = para onde aponta o cotovelo"""
-    e = B.esq; G, P = e.fk(c.q, c.raiz); F = len(c); t = np.broadcast_to(np.asarray(alvo, float), (F, 3)); w = np.broadcast_to(np.asarray(peso, float), (F,)); sg = 1 if lado == 'left' else -1; cot = (sg * .80, -.55, -.35) if cot is None else cot; A.ik2(G, P, e, lado + 'UpperArm', lado + 'LowerArm', lado + 'Hand', t, w, polo=qrot(G[:, I['upperChest']], np.broadcast_to(np.asarray(cot, float), (F, 3))))
+    e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); F = len(c); t = np.broadcast_to(np.asarray(alvo, float), (F, 3)); w = np.broadcast_to(np.asarray(peso, float), (F,)); sg = 1 if lado == 'left' else -1; cot = (sg * .80, -.55, -.35) if cot is None else cot; A.ik2(G, P, e, lado + 'UpperArm', lado + 'LowerArm', lado + 'Hand', t, w, polo=qrot(G[:, I['upperChest']], np.broadcast_to(np.asarray(cot, float), (F, 3))), estica=(getattr(c, 'estica', None) or {}).get(lado, 1.))
     if orient is not None: i = I[lado + 'Hand']; G[:, i] = slerp(G[:, i], np.broadcast_to(orient, (F, 4)), w)
     return _com(c, e.locais(G))
 def orienta(dedos, palma, lado, base=None):
@@ -102,15 +102,15 @@ def orienta(dedos, palma, lado, base=None):
     f = np.atleast_2d(np.asarray(dedos, float)); p = np.atleast_2d(np.asarray(palma, float)); f, p = np.broadcast_arrays(f, p); f = _nrm(f); p = _nrm(p - f * (p * f).sum(1, keepdims=True)); f0 = np.array([1. if lado == 'left' else -1., 0, 0]); p0 = np.array([0, -1., 0]); A0 = np.stack([f0, p0, np.cross(f0, p0)], 1); A1 = np.stack([f, p, np.cross(f, p)], 2); q = matq(A1 @ A0.T); return q if base is None else qmul(base, np.broadcast_to(q, base.shape))
 def no_peito(B, c, v):
     """ponto dado no quadro do peito (x para a esquerda dele, y para cima, z para a frente), em metros, a partir da base do pescoço"""
-    G, P = B.esq.fk(c.q, c.raiz); return P[:, I['neck']] + qrot(G[:, I['upperChest']], np.broadcast_to(np.asarray(v, float), (len(c), 3)))
-def peito(B, c): return B.esq.fk(c.q, c.raiz)[0][:, I['upperChest']]
+    G, P = B.esq.fk(c.q, c.raiz, getattr(c, 'estica', None)); return P[:, I['neck']] + qrot(G[:, I['upperChest']], np.broadcast_to(np.asarray(v, float), (len(c), 3)))
+def peito(B, c): return B.esq.fk(c.q, c.raiz, getattr(c, 'estica', None))[0][:, I['upperChest']]
 
 def olhar(B, c, alvo, peso=1., suave=.14, maxy=58, maxp=28, olho_antes=.09, cabeca=1., camera=None, abre=48.):
     """olho chega primeiro, a cabeça vem atrás e o pescoço divide o giro. Devolve o clipe e o olhar das pupilas (F, 2) em -1..1.
     alvo = ponto (3), F x 3 ou função do tempo. cabeca = parte do giro que a cabeça faz; a pupila completa o resto.
     camera = posição da câmera (3 ou função do tempo): o rosto nunca passa de 'abre' graus dela, para a boca de quem conversa continuar visível.
     Só o rumo lento da cabeça muda: os acenos rápidos que o ator fez continuam"""
-    e = B.esq; G, P = e.fk(c.q, c.raiz); F = len(c); T = np.arange(F) / FPS; pt = lambda a: np.array([a(t) for t in T], float) if callable(a) else np.broadcast_to(np.asarray(a, float), (F, 3)); nu = lambda a: np.array([float(a(t)) for t in T]) if callable(a) else np.full(F, float(a)); alv, w, hk = pt(alvo), nu(peso), nu(cabeca); oy = B.cab.r['olho'][1] - e.cab0[1]; oc = P[:, 5] + qrot(G[:, 5], np.array([0, oy, .15])); d = _nrm(alv - oc); f = _nrm(gf(qrot(G[:, 5], np.array([0, 0, 1.])), .30 * FPS, axis=0, mode='nearest')); ch = gf(np.unwrap(yaw_de(G[:, 3])), .25 * FPS, mode='nearest'); vai = lambda a: (a + np.pi) % (2 * np.pi) - np.pi; dy = vai(np.arctan2(d[:, 0], d[:, 2]) - ch); dp = np.arcsin(np.clip(d[:, 1], -1, 1)); my, mp = math.radians(maxy), math.radians(maxp); yh = ch + my * np.tanh(dy / my * 1.1) * hk; ph = mp * np.tanh(dp / mp * 1.1) * (.4 + .6 * hk)
+    e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); F = len(c); T = np.arange(F) / FPS; pt = lambda a: np.array([a(t) for t in T], float) if callable(a) else np.broadcast_to(np.asarray(a, float), (F, 3)); nu = lambda a: np.array([float(a(t)) for t in T]) if callable(a) else np.full(F, float(a)); alv, w, hk = pt(alvo), nu(peso), nu(cabeca); oy = B.cab.r['olho'][1] - e.cab0[1]; oc = P[:, 5] + qrot(G[:, 5], np.array([0, oy, .15])); d = _nrm(alv - oc); f = _nrm(gf(qrot(G[:, 5], np.array([0, 0, 1.])), .30 * FPS, axis=0, mode='nearest')); ch = gf(np.unwrap(yaw_de(G[:, 3])), .25 * FPS, mode='nearest'); vai = lambda a: (a + np.pi) % (2 * np.pi) - np.pi; dy = vai(np.arctan2(d[:, 0], d[:, 2]) - ch); dp = np.arcsin(np.clip(d[:, 1], -1, 1)); my, mp = math.radians(maxy), math.radians(maxp); yh = ch + my * np.tanh(dy / my * 1.1) * hk; ph = mp * np.tanh(dp / mp * 1.1) * (.4 + .6 * hk)
     if camera is not None: vc = pt(camera) - oc; yc = np.arctan2(vc[:, 0], vc[:, 2]); mc = math.radians(abre); de = vai(yh - yc); lim = np.where(np.abs(de) > mc * .6, np.sign(de) * (mc * .6 + mc * .4 * np.tanh((np.abs(de) - mc * .6) / (mc * .4))), de); yh = yc + lim
     dl = np.stack([np.sin(yh) * np.cos(ph), np.sin(ph), np.cos(yh) * np.cos(ph)], 1); q = entre(f, dl); ang = 2 * np.arccos(np.clip(q[:, 0], -1, 1)); ax = q[:, 1:] / np.maximum(np.linalg.norm(q[:, 1:], axis=1, keepdims=True), 1e-9); rv = ax * (ang * w * .92)[:, None]; k = int(olho_antes * FPS); rv = np.concatenate([np.repeat(rv[:1], k, 0), rv[:F - k]]) if k else rv; rv = gf(rv, suave * FPS, axis=0, mode='nearest'); an = np.linalg.norm(rv, axis=1); ax = rv / np.maximum(an[:, None], 1e-9)
     for n, kk in ((4, .42), (5, 1.)): G[:, n] = qn(qmul(eixo(ax, an * kk), G[:, n]))
@@ -147,7 +147,7 @@ def pernas(e, G, P, raiz, t, gq, estica=.980):
 def trava_pes(B, c, tol=.030, chao=.013, passo=.18, sobe_ponta=17., rapido=.40, folga=.014, morto=2.5):
     """o pé rola no chão como o de gente: encosta o calcanhar, assenta, e sai pela ponta. O ponto de apoio não anda nem um milímetro.
     Quando o corpo sai do lugar, o pé dá um passinho em vez de escorregar; no ar, ele nunca raspa o chão"""
-    E = B.esq; G, P = E.fk(c.q, c.raiz); F = len(c); h = int(passo * FPS); tt, gg = {}, {}; X = np.array([1., 0, 0]); Y = np.array([0, 1., 0]); cal, pon = E.sola; yq = lambda a: eixo(np.broadcast_to(Y, (len(a), 3)), a); xq = lambda a: eixo(np.broadcast_to(X, (len(a), 3)), -a); em = lambda q, p: qrot(q, np.broadcast_to(p, (len(q), 3)))
+    E = B.esq; G, P = E.fk(c.q, c.raiz, getattr(c, 'estica', None)); F = len(c); h = int(passo * FPS); tt, gg = {}, {}; X = np.array([1., 0, 0]); Y = np.array([0, 1., 0]); cal, pon = E.sola; yq = lambda a: eixo(np.broadcast_to(Y, (len(a), 3)), a); xq = lambda a: eixo(np.broadcast_to(X, (len(a), 3)), -a); em = lambda q, p: qrot(q, np.broadcast_to(p, (len(q), 3)))
     for sd, sg in LADOS:
         i = I[sd + 'Foot']; q0 = G[:, i]; t = P[:, i].copy(); f, lx = em(q0, [0, 0, 1.]), em(q0, [1., 0, 0]); yaw = np.unwrap(np.arctan2(-lx[:, 2], lx[:, 0])); pit = np.arctan2(f[:, 1], f[:, 0] * np.sin(yaw) + f[:, 2] * np.cos(yaw)); rol = qmul(qinv(qmul(yq(yaw), xq(pit))), q0); mx = math.radians(sobe_ponta); hp = t + em(q0, cal); p2 = np.where(pit > 0, mx * np.tanh(pit / mx), pit); gq = qmul(qmul(yq(yaw), xq(p2)), rol); t = hp - em(gq, cal)
         H, T = t + em(gq, cal), t + em(gq, pon); lo = np.minimum(H[:, 1], T[:, 1]); t[:, 1] += np.maximum(-lo, 0); H[:, 1] += np.maximum(-lo, 0); T[:, 1] += np.maximum(-lo, 0); vel = lambda p: np.linalg.norm(np.gradient(gf(p[:, [0, 2]], 1.5, axis=0, mode='nearest'), axis=0), axis=1) * FPS
@@ -192,7 +192,7 @@ def trava_pes(B, c, tol=.030, chao=.013, passo=.18, sobe_ponta=17., rapido=.40, 
     G, raiz = pernas(E, G, P, c.raiz, tt, gg); return _com(c, E.locais(G), raiz)
 def ponta_do_pe(B, c):
     """no fim do passo o calcanhar sobe e os dedos ficam no chão"""
-    E = B.esq; G, P = E.fk(c.q, c.raiz)
+    E = B.esq; G, P = E.fk(c.q, c.raiz, getattr(c, 'estica', None))
     for sd in ('left', 'right'):
         f = qrot(G[:, I[sd + 'Foot']], np.array([0, 0, 1.])); inc = np.degrees(np.arcsin(np.clip(-f[:, 1], -1, 1))); tp = P[:, I[sd + 'Toes']][:, 1]; k = np.clip(inc, 0, 55) * suav((.075 - tp) / .04); G[:, I[sd + 'Toes']] = qmul(G[:, I[sd + 'Foot']], eixo(np.array([1., 0, 0]), -np.radians(k)))
     return _com(c, E.locais(G))
@@ -214,12 +214,12 @@ def amacia(c, lim=100., voltas=3, juntas=('Shoulder', 'UpperArm', 'LowerArm', 'H
     return _com(c, q)
 def rosto_livre(B, c, forca=.95, folga=.050):
     """braço curto e cabeça grande: quando a captura leva a mão para a frente do rosto ou para cima da orelha, ela abre para o lado (ou desce). O gesto precisa ser lido na silhueta"""
-    e = B.esq; G, P = e.fk(c.q, c.raiz); F = len(c); hy = e.cab0[1]; ce, r = B.volume_cabeca; o = B.cab.r['olho'][1]; yc = (.745 + o) / 2 - .02 - hy; ry = (o - .745) / 2 + .105; rx = r[0] / 1.08 + .040 + folga
+    e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); F = len(c); hy = e.cab0[1]; ce, r = B.volume_cabeca; o = B.cab.r['olho'][1]; yc = (.745 + o) / 2 - .02 - hy; ry = (o - .745) / 2 + .105; rx = r[0] / 1.08 + .040 + folga
     for sd, sg in LADOS: h = P[:, I[sd + 'Hand']] + qrot(G[:, I[sd + 'Hand']], np.broadcast_to([sg * .055, 0, 0], (F, 3))); l = qrot(qinv(G[:, 5]), h - P[:, 5]); fr = suav((l[:, 2] + .10) / .10); u, v = l[:, 0] / rx, (l[:, 1] - yc) / ry; dd = np.hypot(u, v); w = fr * suav((1.02 - dd) / .22) * forca; du, dv = u + sg * .25, np.where(v > 0, v * .45, v); n = np.maximum(np.hypot(du, dv), 1e-6); alvo = l.copy(); alvo[:, 0] = du / n * rx; alvo[:, 1] = yc + dv / n * ry; nl = l + (alvo - l) * w[:, None]; mv = gf(qrot(G[:, 5], nl - l), 4.0, axis=0, mode='nearest'); A.ik2(G, P, e, sd + 'UpperArm', sd + 'LowerArm', sd + 'Hand', P[:, I[sd + 'Hand']] + mv)
     return _com(c, e.locais(G))
 def apruma(B, c, k=.55, maxg=14.):
     """cabeça grande tomba feio: tira parte do tombo lateral"""
-    e = B.esq; G, P = e.fk(c.q, c.raiz); f = qrot(G[:, 5], np.array([0, 0, 1.])); u = qrot(G[:, 5], np.array([0, 1., 0])); up = _nrm(np.array([0, 1., 0]) - f * f[:, 1:2]); a = np.arctan2((np.cross(up, u) * f).sum(1), (up * u).sum(1)); lim = math.radians(maxg); a2 = lim * np.tanh(a * k / lim); G[:, 5] = qn(qmul(eixo(f, gf(a2 - a, 2., mode='nearest')), G[:, 5])); return _com(c, e.locais(G))
+    e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); f = qrot(G[:, 5], np.array([0, 0, 1.])); u = qrot(G[:, 5], np.array([0, 1., 0])); up = _nrm(np.array([0, 1., 0]) - f * f[:, 1:2]); a = np.arctan2((np.cross(up, u) * f).sum(1), (up * u).sum(1)); lim = math.radians(maxg); a2 = lim * np.tanh(a * k / lim); G[:, 5] = qn(qmul(eixo(f, gf(a2 - a, 2., mode='nearest')), G[:, 5])); return _com(c, e.locais(G))
 def reparte_giro(c, k=.5):
     """metade do giro da mão vai para o antebraço: rádio e ulna giram juntos, o punho não torce sozinho"""
     q = c.q.copy(); F = len(q)
@@ -228,7 +228,7 @@ def reparte_giro(c, k=.5):
 def limita(B, c):
     """cotovelo, tornozelo e punho não passam do limite de cena"""
     from esqueleto import CENA
-    e = B.esq; q = c.q.copy(); F = len(q); Pq = e.fk(c.q, c.raiz)[1]
+    e = B.esq; q = c.q.copy(); F = len(q); Pq = e.fk(c.q, c.raiz, getattr(c, 'estica', None))[1]
     for sd, sg in LADOS:
         for o, d0, mx in (('LowerArm', np.array([sg, 0, 0]), CENA['cotovelo']),): i = I[sd + o]; d = qrot(q[:, i], np.broadcast_to(d0, (F, 3))); a = np.degrees(np.arccos(np.clip((d * d0).sum(1), -1, 1))); x = np.maximum(a - mx, 0); ax = _nrm(np.cross(d, np.broadcast_to(d0, d.shape))); q[:, i] = qmul(eixo(ax, np.radians(gf(x, 2., mode='nearest'))), q[:, i])
         # tornozelo: no ar a ponta do pé cai em vez de ficar puxada para a canela
@@ -240,13 +240,40 @@ def vida(B, c, seed=1, resp=1., peso=1.):
     """ninguém fica parado: respiração (12 a 16 por minuto) no peito e nos ombros e balanço lento do peso"""
     F = len(c); t = np.arange(F) / FPS; r = np.random.RandomState(seed); f = r.uniform(.21, .27); fa = r.uniform(0, 6.28); w = 2 * np.pi * f * t + fa; s = np.sin(w) + .22 * np.sin(2 * w + .6); X = np.array([1., 0, 0]); Z = np.array([0, 0, 1.]); o = dict(chest=eixo(np.broadcast_to(X, (F, 3)), np.radians(-.7 * s * resp)), upperChest=eixo(np.broadcast_to(X, (F, 3)), np.radians(-.8 * s * resp)), neck=eixo(np.broadcast_to(X, (F, 3)), np.radians(.9 * s * resp)))
     for sd, sg in LADOS: o[sd + 'Shoulder'] = eixo(np.broadcast_to(Z, (F, 3)), np.radians(sg * 1.3 * s * resp))
-    c = soma(c, o); sw = np.stack([np.sin(2 * np.pi * .13 * t + fa * 1.7) * .0050 + np.sin(2 * np.pi * .31 * t + fa) * .0014, .0012 * s, np.sin(2 * np.pi * .19 * t + fa * .6) * .0028], 1) * peso; e = B.esq; G, P = e.fk(c.q, c.raiz); pe = {sd: P[:, I[sd + 'Foot']].copy() for sd in ('left', 'right')}; gp = {sd: G[:, I[sd + 'Foot']].copy() for sd in pe}; raiz = c.raiz + sw; G, P = e.fk(c.q, raiz)
+    c = soma(c, o); sw = np.stack([np.sin(2 * np.pi * .13 * t + fa * 1.7) * .0050 + np.sin(2 * np.pi * .31 * t + fa) * .0014, .0012 * s, np.sin(2 * np.pi * .19 * t + fa * .6) * .0028], 1) * peso; e = B.esq; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); pe = {sd: P[:, I[sd + 'Foot']].copy() for sd in ('left', 'right')}; gp = {sd: G[:, I[sd + 'Foot']].copy() for sd in pe}; raiz = c.raiz + sw; G, P = e.fk(c.q, raiz)
     G, raiz = pernas(e, G, P, raiz, pe, gp); return _com(c, e.locais(G), raiz)
+def solta_maos(B, c, poupa=None, voltas=3, passo=4, limite=.0025, teto=.05):
+    """mão nenhuma entra na manga do outro braço, no corpo da roupa, na gola, no rosto ou no cabelo, e a boca da manga não entra no casaco: mede na malha vestida, de `passo` em `passo` quadros, e afasta o punho só onde precisa, sem tranco.
+    poupa = {lado: peso (F)} de quem está encaixado de propósito (braços cruzados): ali a mão volta para o lugar aos poucos"""
+    import toque as Tq
+    from scipy.ndimage import maximum_filter1d as mx
+    F = len(c); q = np.unique(np.r_[np.arange(0, F, passo), F - 1]); T = np.arange(F); G0, P0 = B.esq.fk(c.q, c.raiz, getattr(c, 'estica', None)); U = {sd: np.zeros((F, 3)) for sd, _s in LADOS}; pos = {sd: P0[:, I[sd + 'Hand']] for sd in U}; gir = {sd: G0[:, I[sd + 'Hand']] for sd in U}
+    def poe(U):
+        e = B.esq; G, P = G0.copy(), P0.copy(); es = getattr(c, 'estica', None) or {}
+        for sd in U:  # o cotovelo continua apontando para onde o ator apontou: sem desvio, a pose é a mesma
+            if np.abs(U[sd]).max() > 1e-4: a, b, h = (I[sd + o] for o in ('UpperArm', 'LowerArm', 'Hand')); A.ik2(G, P, e, sd + 'UpperArm', sd + 'LowerArm', sd + 'Hand', pos[sd] + U[sd], np.ones(F), polo=_nrm(P0[:, b] - (P0[:, a] + P0[:, h]) / 2), estica=es.get(sd, 1.)); G[:, h] = gir[sd]
+        return _com(c, e.locais(G))
+    x = c; ativo = np.ones(len(q), bool)
+    for _ in range(voltas):
+        D = {sd: np.zeros((len(q), 3)) for sd in U}
+        for k, f in enumerate(q):
+            if not ativo[k]: continue
+            if poupa is not None and min(float(poupa[sd][f]) for sd in U) > .995: continue
+            p, n = Tq.malha(B, x, int(f)); m = (Tq.maos(B, p, n), Tq.mao_cabeca(B, p, n), Tq.boca_manga(B, p, n))
+            for sd in U:
+                for fu, d, nn in (q_[sd] for q_ in m):
+                    if fu > limite: D[sd][k] += _nrm((nn * np.maximum(-d, 0)[:, None]).sum(0) + 1e-9) * min(fu - limite * .4, teto)
+        if max(np.abs(v).max() for v in D.values()) < limite * .5: break
+        for sd in U:
+            if np.abs(D[sd]).max() < 1e-4: continue
+            u = gf(D[sd], 1.2, axis=0, mode='nearest'); m_ = np.stack([np.interp(T, q, u[:, i]) for i in range(3)], 1); t = gf(np.interp(T, q, mx(np.linalg.norm(D[sd], axis=1), 3)), 4., mode='nearest'); U[sd] = U[sd] + _nrm(m_) * t[:, None] * (np.linalg.norm(m_, axis=1, keepdims=True) > 1e-5)
+        x = poe(U); ativo = mx(np.max([np.abs(v).max(1) for v in D.values()], axis=0), 9) > 0  # na volta seguinte só interessa a vizinhança de onde houve contato
+    return x if poupa is None else poe({sd: U[sd] * (1 - poupa[sd])[:, None] for sd in U})
 def acaba(B, c, pes=True, s=2.0, livre=True, seed=1, respira=1., peso=1.):
     """último passe: pés plantados, braço fora do corpo, giro repartido, vida e juntas dentro do limite"""
     if pes: c = trava_pes(B, c)
     if livre: c = rosto_livre(B, c)
-    c = reparte_giro(alisa(apruma(B, limpar(B, c)), s)); c = vida(B, c, seed, respira, peso); return ponta_do_pe(B, amacia(limita(B, c)))
+    c = reparte_giro(alisa(apruma(B, limpar(B, c)), s)); c = vida(B, c, seed, respira, peso); return ponta_do_pe(B, amacia(limita(B, solta_maos(B, c))))
 
 # ---------------------------------------------------------------- posturas feitas à mão
 def parado(B, dur, pos=(0, 0), vira=0., pes=20., afasta=1.04):
@@ -256,7 +283,49 @@ def parado(B, dur, pos=(0, 0), vira=0., pes=20., afasta=1.04):
     c = Clip(continuo(e.locais(G)), raiz, FPS); c.dedos = np.repeat(pose_mao('relaxado')[None], F, 0)
     for sd, sg in LADOS: c = mao(B, c, sd, no_peito(B, c, (sg * (B.tronco[0] + .060), -.300, .030)), 1., cot=(sg * .9, -.2, -.6), orient=orienta((sg * .10, -1., .10), (-sg, 0, -.15), sd, peito(B, c)))
     return c
-def cruza_bracos(B, c, w, folga=0.):
-    """braços cruzados como nas imagens: o esquerdo por cima, a mão direita pousada no bíceps esquerdo"""
-    rz = B.tronco[1]; F = len(c); w = np.broadcast_to(np.asarray(w, float), (F,)); z = rz + .034 + folga + .17 * (1 - w) * np.clip(w * 3, 0, 1); r = peito(B, c); pt = lambda x, y, z_: no_peito(B, c, np.stack([np.full(F, x), np.full(F, y), z_], 1)); k = B.esq.pos[I['leftUpperArm']][0] / .122
-    c = mao(B, c, 'right', pt(.034 * k, -.086, z + .034 + .022 * (k > .96)), w, cot=(-1., -.42, .12), orient=orienta((.88, .30, -.20), (-.22, .06, -1.), 'right', r)); c = mao(B, c, 'left', pt(-.018 * k, -.112, z + .070 + .018 * (k > .96)), w, cot=(1., -.42, .12), orient=orienta((-.90, .10, -.42), (.36, -.05, -1.), 'left', r)); c.dedos = mistura_mao(mistura_mao(c.dedos, 'left', 'abraca', w), 'right', 'abraca', w); return limita(B, reparte_giro(c, .35))
+def acena(B, c, lado, w, camera=None, vezes=2.2, abre=17., alto=.105, folga=.016):
+    """tchau: mão aberta ao lado do rosto, palma para a câmera, e o antebraço balança `vezes` por segundo. w (F) = peso no tempo; camera = ponto ou função do tempo, já dividido por B.escala.
+    folga = ar que sobra entre a mão e a orelha, o cabelo ou o brinco no ponto mais perto do balanço (medido na malha: se faltar, o cotovelo abre)"""
+    import toque as Tq
+    e = B.esq; F = len(c); T = np.arange(F) / FPS; w = np.broadcast_to(np.asarray(w, float), (F,)); sg = 1. if lado == 'left' else -1.; G, P = e.fk(c.q, c.raiz, getattr(c, 'estica', None)); ce, r = B.volume_cabeca; pt = np.array([camera(t) for t in T], float) if callable(camera) else np.broadcast_to(np.asarray(camera if camera is not None else P[:, 5] + qrot(G[:, 3], np.array([0, .1, 2.])), float), (F, 3))
+    a, b, h = (I[lado + o] for o in ('UpperArm', 'LowerArm', 'Hand')); m = np.maximum.accumulate(w > .80); fase = np.cumsum(m) / FPS; bal = suav(fase / .30) * suav((w - .75) / .25); th = np.radians(abre) * np.sin(2 * np.pi * vezes * fase) * bal; lx = _nrm(qrot(G[:, 3], np.array([sg, 0, 0])) * [1, 0, 1]); fr = _nrm(qrot(G[:, 3], np.array([0, 0, 1.])) * [1, 0, 1]); up = np.array([0, 1., 0])
+    arco = (lx * .10 + fr * .13) * (np.sin(np.pi * np.clip(w, 0, 1)) ** 1.0)[:, None]  # a mão sobe em curva, por fora e pela frente, em vez de cortar caminho pelo ombro
+    polo = _nrm(P[:, b] - (P[:, a] + P[:, h]) / 2) * (1 - w)[:, None] + _nrm(lx * .75 - up * .65 - fr * .15) * w[:, None]; ded = _nrm(up + lx * (np.tan(th) + .10)[:, None]); x = 0.
+    for _ in range(4):
+        q = P[:, 5] + lx * (r[0] / 1.08 + .070 + x) + up * (alto - .45 * x) + fr * (.085 + .25 * x) + lx * (.075 * np.sin(th))[:, None]; pos = P[:, h] * (1 - w)[:, None] + q * w[:, None] + arco; G2, P2 = G.copy(), P.copy(); A.ik2(G2, P2, e, lado + 'UpperArm', lado + 'LowerArm', lado + 'Hand', pos, np.ones(F), polo=polo, estica=(getattr(c, 'estica', None) or {}).get(lado, 1.)); G2[:, h] = slerp(G[:, h], orienta(ded, _nrm(pt - q), lado), w); o = _com(c, e.locais(G2)); o.dedos = mistura_mao(c.dedos, lado, 'aberto', w); o = amacia(limita(B, reparte_giro(o, .4))); k = np.flatnonzero(w > .9)
+        if not len(k): break
+        k = k[np.argsort(th[k])[:max(len(k) // 6, 1)]][::3]; falta = folga - min(Tq.folga_cabeca(B, *Tq.malha(B, o, int(f)), lado) for f in k[:6])  # os quadros em que a mão está mais perto do rosto
+        if falta < .002 or x > .09: break
+        x += falta * 1.15
+    return o
+
+CRUZA = dict(dir=(.056, -.098, .022), esq=(-.070, -.104, .010), giro_dir=((.96, .24, -.06), (-.05, .05, -1.)), giro_esq=((-.45, .0, -.89), (.89, .04, -.45)), dedos_dir='pousada', dedos_esq='encaixa', cot_dir=(-1., -.36, -.20), cot_esq=(.90, -.45, .50))
+BRACO_FINO = dict(cot_esq=(1., -.36, -.20), esq=(-.052, -.100, .020), giro_esq=((-.94, .10, -.30), (.30, -.04, -.94)), dedos_esq='descansa')  # manga curta: a mão não tem onde se encaixar, então descansa em cima do outro braço
+def _mede_cruza(B, estica, voltas=7):
+    """acerta a pose no corpo e na roupa de cada boneco, medindo na malha: a mão direita encosta na manga sem afundar; a esquerda se encaixa na dobra do outro braço
+    até sumirem os dedos (ou descansa em cima, se o braço for fino). Faz uma vez só por boneco"""
+    import toque as Tq
+    if getattr(B, '_cruza', None) and B._cruza[0] == estica: return B._cruza[1]
+    S = Tq.partes(B); fino = B.manga[1] < .045; k = {**CRUZA, **(BRACO_FINO if fino else {})}; k = {n: np.array(v, float) + [0, getattr(B, 'cruza_desce', (0., 0.))[n == 'esq'], 0] if n in ('dir', 'esq') else v for n, v in k.items()}; teto = k['dir'][1] + .014; c0 = parado(B, .05); on = {'right': np.concatenate([S['alto_left'], S['sobre'], S['tronco']]), 'left': np.concatenate([S['right'], S['sobre'], S['tronco']])}
+    for _ in range(voltas):
+        c = _cruza(B, c0, np.ones(len(c0)), 0., estica, k); p, n = Tq.malha(B, c, 0); R = qmat(peito(B, c)[0])
+        for sd, nm in (('right', 'dir'), ('left', 'esq')):
+            if sd == 'right' or fino:  # descansa: os dedos ficam encostados no pano; o mindinho da mão direita pode sumir atrás do antebraço que passa na frente
+                v = S['dedos_' + sd]; d, nn = Tq.distancia(p, n, v, on[sd]); q = float(np.percentile(d, 2 if fino else 11)); nb = _nrm(nn[d < q + .008].sum(0) @ R * [.3, 1, 1] + [0, 0, .3]); k[nm] = k[nm] + nb * np.clip(-.001 - q, -.02, .02) * .9
+                if not fino: k[nm][1] = min(k[nm][1], teto)
+            else:  # encaixa: o punho passa por cima da manga, encostado nela, e a mão mergulha na dobra do braço
+                G, P = B.esq.fk(c.q[:1], c.raiz[:1], {s_: e[:1] for s_, e in c.estica.items()}); q = float(Tq.ponto(p, n, P[0, I['leftHand']], S['right'])); k[nm][2] += np.clip(B.punho * .55 - q, -.03, .03) * .8
+    B._cruza = (estica, k); return k
+def _cruza(B, c, w, folga, estica, k):
+    """o braço direito (o de dentro) chega primeiro; o esquerdo vem pela frente e só então assenta. Para descruzar, a ordem se inverte sozinha"""
+    rx, rz = B.tronco; ro, rc, rp = B.manga; r = peito(B, c); W = dict(right=1 - (1 - w) ** 1.35, left=w ** 1.6); c = _com(c, c.q.copy()); c.estica = {sd: 1 + estica * W[sd] for sd in W}; z = rz + rc * .45 + folga
+    alvo = dict(right=np.array(k['dir']) + [0, 0, z], left=np.array(k['esq']) + [0, 0, z + 1.05 * rp]); mao_ = dict(right=orienta(*k['giro_dir'], 'right', r), left=orienta(*k['giro_esq'], 'left', r))
+    for sd, frente in (('right', .10), ('left', .15)): x = W[sd]; arco = frente * suav(x * 2.6) * (1 - x ** 2.5); c = mao(B, c, sd, no_peito(B, c, alvo[sd] + np.stack([0 * x, 0 * x, arco], 1)), x, cot=k['cot_dir' if sd == 'right' else 'cot_esq'], orient=mao_[sd])
+    c.dedos = mistura_mao(mistura_mao(c.dedos, 'left', k['dedos_esq'], W['left']), 'right', k['dedos_dir'], W['right']); c = limita(B, reparte_giro(c, .35)); c.encaixe = {sd: gf(suav((W[sd] - .82) / .18), 6., mode='nearest') if len(c) > 6 else suav((W[sd] - .82) / .18) for sd in W}; return c
+def cruza_bracos(B, c, w, folga=0., estica=.35, onde=None):
+    """braços cruzados como nas imagens do TiCo e da Polly: cotovelos baixos ao lado do corpo, o antebraço esquerdo na frente tapando o punho direito,
+    a mão esquerda encaixada na dobra do outro braço e a direita aberta, descansando em cima da manga.
+    O boneco tem braço curto: ele cresce até `estica` só nesta pose, por baixo da manga. onde = troca medidas de CRUZA (sem isso, a pose se mede sozinha em cada boneco)"""
+    d = c.dedos; c = _cruza(B, c, np.broadcast_to(np.asarray(w, float), (len(c),)), folga, estica, {**_mede_cruza(B, estica), **(onde or {})}); e = c.encaixe
+    if len(c) > 6 and min(x.min() for x in e.values()) < .9: c = limita(B, solta_maos(B, c, poupa=e))
+    c.encaixe = e; return c

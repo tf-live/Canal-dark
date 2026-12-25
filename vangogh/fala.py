@@ -35,7 +35,10 @@ def boca(arq, ini, fim, voz='narrador', fps=60, forca=1., adianta=.020):
     for i, (f, a, b, w) in enumerate(fo):
         d = b - a
         if f == 'sil':
-            if d >= .16: ks += [(a + min(.10, d * .45), F['X']), (b - min(.085, d * .40), F['X'])]
+            if d >= .16:
+                ks += [(a + min(.10, d * .45), F['X']), (b - min(.085, d * .40), F['X'])]; i0, i1 = int((a + (.05 if a > .05 else 0)) * 200), min(int((b - .07) * 200), m); s = ab[i0:i1] > .28; q = np.flatnonzero(np.diff(np.r_[0, s.astype(int), 0]))
+                for u, z in zip(q[::2], q[1::2]):  # risada, "hum", "ah": tem som mas não tem letra. A boca abre junto
+                    if z - u >= 6: k = float(ab[i0 + u:i0 + z].max()); t0, t1 = (i0 + u) / 200, (i0 + z) / 200; ks += [(max(t0 - .035, 0), F['X']), (t0 + (t1 - t0) * .35, np.array([.40 + .55 * k, .40, 0, .75, .35])), (t0 + (t1 - t0) * .70, np.array([.34 + .45 * k, .40, 0, .75, .35])), (t1 + .045, F['X'])]
             continue
         if f in Al.VOGAIS: v = vogal(i); ks += [(a + d * .30, v), (b - d * .28, v)] if d > .07 else [((a + b) / 2, v)]; continue
         v = F[FORMA[f]].copy(); q = MANDA[f]; vs = [vogal(j) for j in (viz(i, -1), viz(i, 1)) if j is not None]

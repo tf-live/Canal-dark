@@ -13,8 +13,8 @@ MOLDE = dict(hips=(0, .365, -.004), spine=(0, .425, -.008), chest=(0, .505, -.01
              Shoulder=(.038, .652, -.014), UpperArm=(.122, .650, -.012), LowerArm=(.122 + .143, .650, -.013), Hand=(.122 + .143 + .155, .650, -.012),
              UpperLeg=(.076, .335, -.004), LowerLeg=(.080, .207, .004), Foot=(.083, .082, -.014), Toes=(.086, .024, .066))
 # mão aberta, palma para baixo: posição das juntas a partir do punho (lado esquerdo)
-MAO = dict(Thumb=((.016, -.004, .020), (.034, -.008, .037), (.050, -.009, .047), (.064, -.010, .054)), Index=((.054, .001, .0205), (.074, .001, .0220), (.089, .000, .0225), (.102, -.001, .0225)), Middle=((.056, .002, .0065), (.078, .002, .0070), (.094, .001, .0070), (.108, .000, .0070)),
-           Ring=((.054, .001, -.0075), (.075, .001, -.0080), (.090, .000, -.0080), (.103, -.001, -.0080)), Little=((.050, -.001, -.0205), (.067, -.001, -.0220), (.079, -.002, -.0225), (.090, -.003, -.0225)))
+MAO = dict(Thumb=((.016, -.004, .020), (.034, -.008, .038), (.050, -.009, .049), (.064, -.010, .057)), Index=((.054, .001, .0232), (.074, .001, .0246), (.089, .000, .0252), (.102, -.001, .0254)), Middle=((.056, .002, .0077), (.078, .002, .0082), (.094, .001, .0084), (.108, .000, .0085)),
+           Ring=((.054, .001, -.0078), (.075, .001, -.0082), (.090, .000, -.0083), (.103, -.001, -.0084)), Little=((.050, -.001, -.0230), (.067, -.001, -.0244), (.079, -.002, -.0248), (.090, -.003, -.0250)))
 
 # amplitude de cada articulação, em graus, em adulto saudável. Fontes: tabela 3.5.1 do GARP (Departamento de Veteranos da Austrália),
 # tabela de valores normais da Physiopedia, estudo de amplitude do CDC (tornozelo) e tabela 1 do PMC9218764 (dedos). O animador trabalha dentro disso
@@ -87,10 +87,10 @@ class Esq:
         s.extra_n.append(nome); s.extra_p.append(s.id[pai]); s.extra_j.append(np.asarray(pos, float)); s.id[nome] = len(s.todos) + len(s.extra_n) - 1; return s.id[nome]
     @property
     def descanso(s): return np.concatenate([s.R0, np.array(s.extra_j).reshape(-1, 3)])
-    def fk(s, ql, raiz):
-        """rotações locais (F, 22, 4) + posição da bacia (F, 3) -> globais"""
-        F = len(ql); G = np.zeros((F, 22, 4)); P = np.zeros((F, 22, 3)); G[:, 0] = ql[:, 0]; P[:, 0] = raiz
-        for i in range(1, 22): p = PAIH[i]; G[:, i] = qmul(G[:, p], ql[:, i]); P[:, i] = P[:, p] + qrot(G[:, p], np.broadcast_to(s.off[i], (F, 3)))
+    def fk(s, ql, raiz, estica=None):
+        """rotações locais (F, 22, 4) + posição da bacia (F, 3) -> globais. estica = {'left': (F,), 'right': (F,)}: quanto o braço cresce em cada quadro (1 = nada)"""
+        F = len(ql); G = np.zeros((F, 22, 4)); P = np.zeros((F, 22, 3)); G[:, 0] = ql[:, 0]; P[:, 0] = raiz; k = {I[sd + j]: np.asarray(v, float)[:, None] for sd, v in (estica or {}).items() for j in ('LowerArm', 'Hand')}
+        for i in range(1, 22): p = PAIH[i]; G[:, i] = qmul(G[:, p], ql[:, i]); P[:, i] = P[:, p] + qrot(G[:, p], np.broadcast_to(s.off[i], (F, 3)) * k.get(i, 1.))
         return G, P
     def locais(s, G):
         q = G.copy()
@@ -136,7 +136,8 @@ class Esq:
         for f in DEDOS:
             q = [h + np.array(v) * [sg, 1, 1] * mk for v in MAO[f]]
             for k in range(3): a, b = q[k], q[k + 1]; ab = b - a; t = np.clip((p - a) @ ab / (ab @ ab), 0 if k else -.2, 1); d.append(np.linalg.norm(p - a - t[:, None] * ab, axis=1)); nm.append(sd + f + FAL[k])
-        d = np.array(d).T; pal = np.maximum(np.linalg.norm((p - (h + np.array([.030, 0, 0]) * [sg, 1, 1] * mk)) / (np.array([.026, .030, .030]) * mk), axis=1) - 1, 0) * .02; D_ = np.c_[d, pal]; dm = D_.min(1, keepdims=True); w = np.exp(-(D_ - dm) / (.0032 * mk)); w[w < .02] = 0; w /= w.sum(1, keepdims=True)
+        d = np.array(d).T; pal = np.maximum(np.linalg.norm((p - (h + np.array([.030, 0, 0]) * [sg, 1, 1] * mk)) / (np.array([.026, .030, .030]) * mk), axis=1) - 1, 0) * .02; D_ = np.c_[d, pal]; dm = D_.min(1, keepdims=True); df = d.reshape(N, len(DEDOS), 3).min(2); pen = np.repeat(np.exp(-(df - df.min(1, keepdims=True)) / (.0013 * mk)), 3, 1)  # dedo não puxa a pele do vizinho
+        w = np.exp(-(D_ - dm) / (.0032 * mk)); w[:, :-1] *= pen; w[w < .02] = 0; w /= w.sum(1, keepdims=True)
         for k, n in enumerate(nm): W[:, s.id[n]] += w[:, k]
         W[:, s.id[sd + 'Hand']] += w[:, -1]; return top4(W)
 def top4(W):

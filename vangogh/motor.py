@@ -18,6 +18,7 @@ for n, r in (('r_cor', C.c_void_p), ('r_prof', C.c_void_p), ('r_nor', C.c_void_p
 L.r_ssao.argtypes = [C.c_void_p] * 3 + [f32] * 3; L.r_ssao.restype = None
 L.r_aplica_ao.argtypes = [C.c_void_p, f32]; L.r_aplica_ao.restype = None
 L.r_acaba.argtypes = [C.c_void_p, C.c_void_p, C.c_int, C.c_int] + [f32] * 4 + [C.c_void_p, f32, C.c_void_p]; L.r_acaba.restype = None
+L.pano.argtypes = [C.c_int] * 2 + [C.c_void_p] * 5 + [C.c_int, C.c_void_p] * 2 + [C.c_int]; L.pano.restype = None
 L.ao_vert.argtypes = [C.c_int, C.c_void_p, C.c_void_p, C.c_int, C.c_void_p, C.c_void_p, f32, C.c_int, C.c_void_p]; L.ao_vert.restype = None
 L.tex_ret.restype = None
 
@@ -38,7 +39,7 @@ def troca(i, img, x0=0, y0=0, w=None, h=None):
     """repinta um retângulo de uma textura que já está no motor. img = textura inteira"""
     H, W = img.shape[:2]; w = W if w is None else w; h = H if h is None else h; r = np.ascontiguousarray(img[y0:y0 + h, x0:x0 + w]); L.tex_ret(i, P(r), x0, y0, w, h, r.strides[0])
 
-REL = dict(liso=0, couro=1, tecido=2, camurca=3, pele=4, fio=5, trico=6, nylon=7)
+REL = dict(liso=0, couro=1, tecido=2, camurca=3, pele=4, fio=5, trico=6, nylon=7, trico_m=8)
 def material(cor=(1, 1, 1), alfa=1., rug=.5, f0=.04, metal=0., pele=0., verniz=0., veludo=0., fio=0., emi=0., rel='liso', relevo=0., relesc=300., manchas=0., corte=0., tex=-1, dupla=0, camada=0, semluz=0, projeta=1, recebe=1, grupo=0):
     m = Mat(); c = lin(cor) if isinstance(cor, str) else cor; m.cor[:] = (*[float(x) for x in c[:3]], alfa)
     for k, v in dict(rug=rug, f0=f0, metal=metal, pele=pele, verniz=verniz, veludo=veludo, fio=fio, emi=emi, relevo=relevo, relesc=relesc, corte=corte, manchas=manchas, tex=tex, tiporel=REL[rel], dupla=dupla, camada=camada, semluz=semluz, projeta=projeta, recebe=recebe, grupo=grupo).items(): setattr(m, k, v)
@@ -51,7 +52,7 @@ def caixa_luz(dire, larg, alt, forca, cor=(1, 1, 1)):
 
 LUZES = dict(
     # estúdio escuro das imagens de referência: caixa grande na frente e no alto, enchimento suave, dois contraluzes frios
-    estudio=dict(kd=(-.42, .78, .92), kc=(1.42, 1.34, 1.29), fd=(.75, .25, .75), fc=(.34, .34, .37), r1d=(-.85, .45, -.75), r1c=(.70, .80, .98), r2d=(.90, .40, -.70), r2c=(.74, .77, .90), ceu=(.33, .34, .38), chao=(.17, .15, .145), exp=.72,
+    estudio=dict(kd=(-.40, .64, .95), kc=(1.36, 1.29, 1.24), fd=(.66, -.10, .80), fc=(.40, .395, .41), r1d=(-.85, .45, -.75), r1c=(.70, .80, .98), r2d=(.90, .40, -.70), r2c=(.74, .77, .90), ceu=(.33, .34, .38), chao=(.27, .25, .245), exp=.72,
                  cx=[((-.55, .75, .80), .50, .42, 3.2, (1, .97, .92)), ((.95, .30, .55), .22, .75, 1.3, (.92, .96, 1.)), ((-.95, .15, -.35), .16, .9, 1.7, (.85, .93, 1.)), ((.90, .25, -.55), .16, .9, 1.6, (.9, .95, 1.)), ((.05, 1., .10), .55, .35, 1.2, (1, 1, 1))]),
     # fim de tarde / rua
     dia=dict(kd=(-.55, .85, .70), kc=(2.55, 2.32, 2.0), fd=(.7, .3, .7), fc=(.42, .46, .55), r1d=(-.8, .5, -.7), r1c=(.7, .7, .7), r2d=(.85, .5, -.7), r2c=(.95, .85, .7), ceu=(.72, .80, .95), chao=(.42, .37, .32), exp=.80,

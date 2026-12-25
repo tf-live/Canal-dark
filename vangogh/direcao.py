@@ -33,7 +33,7 @@ def piscadas(n, seed=0, media=3.4, fps=FPS, evita=(), forca=()):
 class Ator:
     """um boneco em cena: clipe de movimento + olhar + expressões + falas"""
     def __init__(s, B, clip, olhar=None, caras_=((0, 'sorriso'),), falas=(), seed=1, evita_pisca=(), pisca_em=(), dedos_suave=1.2):
-        s.B, s.c = B, clip; n = s.n = len(clip); G, P = B.esq.fk(clip.q, clip.raiz); s.G, s.P = G, P; c = caras(caras_, n); r = np.random.RandomState(seed + 40); ol = np.zeros((n, 2)) if olhar is None else np.asarray(olhar, float).copy(); sac = np.zeros((n, 2)); t = 0
+        s.B, s.c = B, clip; n = s.n = len(clip); G, P = B.esq.fk(clip.q, clip.raiz, getattr(clip, 'estica', None)); s.G, s.P = G, P; c = caras(caras_, n); r = np.random.RandomState(seed + 40); ol = np.zeros((n, 2)) if olhar is None else np.asarray(olhar, float).copy(); sac = np.zeros((n, 2)); t = 0
         while t < n: d = int(r.uniform(.45, 1.6) * FPS); sac[t:t + d] = r.normal(0, [.050, .030]); t += d  # olho vivo: pequenos saltos
         s.ol = np.clip(ol + gf(sac, .8, axis=0), -1, 1); V = np.zeros((n, 5)); env = np.zeros(n)
         for t0, f in falas:
@@ -127,17 +127,27 @@ def caminho(ks):
     if len(ks) == 1: return lambda t: (V[0, :3], V[0, 3:6], V[0, 6])
     p = PchipInterpolator(T, V, axis=0); return lambda t: (lambda v: (v[:3], v[3:6], v[6]))(p(np.clip(t, T[0], T[-1])))
 class Plano:
-    def __init__(s, cen, atores, cam, dur, raiox=None, dof=(.9, 5., 1.), treme=.0025, brilho=.35, vin=.30, sat=1.10, exp=None, luz=None, nome='', extra=None):
-        """raiox = função (t) -> (linha da varredura em 0..1 da altura do quadro, força) ou None"""
-        s.cen, s.at, s.cam, s.dur, s.raiox, s.dof, s.treme, s.brilho, s.vin, s.sat, s.exp, s.luz, s.nome, s.extra = cen, atores, cam, dur, raiox, dof, treme, brilho, vin, sat, exp, luz, nome, extra
+    def __init__(s, cen, atores, cam, dur, raiox=None, dof=(.9, 5., 1.), treme=.0025, brilho=.35, vin=.30, sat=1.10, exp=None, luz=None, nome='', extra=None, ausentes=()):
+        """raiox = função (t) -> (linha da varredura em 0..1 da altura do quadro, força) ou None. ausentes = atores que estão na cena, na marca deles, e ficaram fora do desenho: o laudo do quadro confere se algum deles devia aparecer"""
+        s.ausentes = tuple(ausentes); s.cen, s.at, s.cam, s.dur, s.raiox, s.dof, s.treme, s.brilho, s.vin, s.sat, s.exp, s.luz, s.nome, s.extra = cen, atores, cam, dur, raiox, dof, treme, brilho, vin, sat, exp, luz, nome, extra
     def desenha(s, T, t):
         f = int(round(t * FPS)); T.luz(**{**dict(nome='estudio'), **(s.cen.luz if s.cen else {}), **(s.luz or {})}); o, al, fv = s.cam(t); nz = lambda k: math.sin(t * 1.3 + k) * .6 + math.sin(t * 2.7 + k * 2.1) * .4; o = np.array(o, float) + s.treme * np.array([nz(0), nz(2), 0]); T.camera(o, al, fv); lo = [a.lote(f) for a in s.at]; ex = s.extra(t, s.at) if s.extra else []; P_ = np.concatenate([l['p'][::50] for l in lo]); ce = (P_.min(0) + P_.max(0)) / 2; ra = float(np.linalg.norm(P_.max(0) - P_.min(0)) / 2) + .10; T.area_sombra(ce + [0, -.05, 0], ra); per = m.junta(lo + ex); T.projeta_sombra(per); fundo = None
         if s.cen:  # fundo a meia resolução: vai sair de foco mesmo
-            W, H = T.w, T.h; T.tamanho(W // 2, H // 2); T.camera(o, al, fv); T.desenha(s.cen.l); T.oclusao(.10, .8, .7); fundo = s._desfoca(T, np.linalg.norm(np.asarray(al) - o), W, H); T.tamanho(W, H); T.camera(o, al, fv)
+            W, H = T.w, T.h; T.tamanho(W // 2, H // 2); T.camera(o, al, fv); T.desenha(s.cen.l); T.oclusao(.10, .8, .7); fundo = s._desfoca(T, np.linalg.norm(np.asarray(al) - o), W, H); T.tamanho(W, H); T.camera(o, al, fv); s._contato(T, fundo, f)
         x = s.raiox(t) if s.raiox else None
         if x is None or x[1] <= 0: T.desenha(per); T.oclusao(); return T.acaba(fundo, s.brilho, s.vin, s.sat, exp=s.exp)
         return s._raiox(T, per, fundo, f, x)
     letreiro = None  # função (imagem, tela, tempo, atores) -> imagem
+    def _contato(s, T, fundo, f):
+        """o chão escurece onde a sola encosta: sem isso o boneco parece colado por cima do cenário"""
+        w, h = T.w // 2, T.h // 2; k = np.zeros((h, w), np.float32); an = np.linspace(0, 2 * np.pi, 28, endpoint=False)
+        for a in s.at:
+            g = int(np.clip(f, 0, a.n - 1)); e = a.B.esq
+            for sd in ('left', 'right'):
+                j = I[sd + 'Foot']; pt = np.stack([.047 * np.sin(an), np.full(28, -e.tz), .024 + .082 * np.cos(an)], 1); p = (a.P[g, j] + qrot(a.G[g, j], pt)) * a.B.escala; y = max(float(p[:, 1].min()), 0.); q = T.projeta(p * [1, 0, 1]); m1 = T.projeta(np.stack([p.mean(0) * [1, 0, 1], p.mean(0) * [1, 0, 1] + [.01, 0, 0]])); px = np.linalg.norm(m1[1, :2] - m1[0, :2]) * 50  # pontos por metro, em meia resolução
+                if q[:, 2].min() <= .05 or (q[:, 1] < 0).all() or (q[:, 1] > T.h + 200).all(): continue
+                l = np.zeros((h, w), np.uint8); cv2.fillConvexPoly(l, np.round(q[:, :2] * 8).astype(np.int32), 255, cv2.LINE_AA, 4); l = l.astype(np.float32) / 255; fo = math.exp(-y / .020); c1 = cv2.GaussianBlur(l, (0, 0), max(.007 * px, .6)); c2 = cv2.GaussianBlur(l, (0, 0), max(.034 * px, 1.6)); k = 1 - (1 - k) * (1 - fo * np.clip(.66 * c1 + .74 * c2, 0, .90))
+        if k.max() > 0: fundo[..., :3] *= (1 - cv2.resize(k, (T.w, T.h), interpolation=cv2.INTER_LINEAR))[..., None]
     def quadro(s, T, t): im = s.desenha(T, t); return s.letreiro(im, T, t, s.at) if s.letreiro else im
     def _desfoca(s, T, zf, W, H):
         """fundo fora de foco, mais longe = mais borrado"""

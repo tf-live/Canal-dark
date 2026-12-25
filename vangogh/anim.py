@@ -45,9 +45,9 @@ class Clip:
     def __init__(s, q, raiz, fps, tornoz=None, contato=None): s.q, s.raiz, s.fps, s.tornoz, s.contato = q, raiz, fps, tornoz, contato
     def __len__(s): return len(s.q)
 
-def ik2(G, P, esq, a, b, c, alvo, peso=1., polo=None):
+def ik2(G, P, esq, a, b, c, alvo, peso=1., polo=None, estica=1.):
     """leva a junta c (tornozelo/punho) ao alvo dobrando a (coxa/braco) e b (canela/antebraco), mantendo o lado do joelho/cotovelo"""
-    ia, ib, ic = I[a], I[b], I[c]; l1 = np.linalg.norm(esq.off[ib]); l2 = np.linalg.norm(esq.off[ic]); p0, p1, p2 = P[:, ia], P[:, ib], P[:, ic]; t = p2 + (alvo - p2) * np.asarray(peso).reshape(-1, 1)
+    ia, ib, ic = I[a], I[b], I[c]; es = np.asarray(estica, float).reshape(-1, 1); l1 = np.linalg.norm(esq.off[ib]) * es; l2 = np.linalg.norm(esq.off[ic]) * es; p0, p1, p2 = P[:, ia], P[:, ib], P[:, ic]; t = p2 + (alvo - p2) * np.asarray(peso).reshape(-1, 1)
     v = t - p0; d = np.linalg.norm(v, axis=1, keepdims=True); L_ = (l1 + l2) * .9985; sm = .035 * L_; dm = np.where(d > L_ - sm, L_ - sm * np.exp(-(d - (L_ - sm)) / sm), d); dm = np.maximum(dm, abs(l1 - l2) * 1.05 + 1e-4); u = v / np.maximum(d, 1e-9)
     k = p1 - p0; k = k - u * (k * u).sum(1, keepdims=True); kn = np.linalg.norm(k, axis=1, keepdims=True)
     ref = qrot(G[:, ia], np.broadcast_to([0, 0, 1.] if 'Leg' in a else [0, 0, -1.], p0.shape)); ref = ref - u * (ref * u).sum(1, keepdims=True); ref /= np.maximum(np.linalg.norm(ref, axis=1, keepdims=True), 1e-9)

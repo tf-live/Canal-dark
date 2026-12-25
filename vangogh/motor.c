@@ -10,6 +10,10 @@
 #define MAXLEV 13
 #define BANDA 24
 #define PI 3.14159265f
+// pele: quanto a luz espalha em cada cor (3), o peso da sombra em cada cor (3) e a sombra de contato (2). Medido nas imagens do Tiago com lab/ajusta_pele
+float r_pele[8]={0.47f,0.31f,0.24f,0.78f,1.0f,1.05f,0.24f,0.30f};
+// r_viva: quanto a cor forte continua forte no claro (0 = curva de cinema por canal, que desbota a pele; 1 = guarda a cor inteira). r_ao: quanto a sombra de canto escurece a luz principal
+float r_viva=0.55f, r_ao=0.45f, r_aof=0.65f;
 typedef struct{int w,h,nl;uint8_t*l[MAXLEV];int lw[MAXLEV],lh[MAXLEV];} Tex;
 static Tex TX[1024]; static int nTX=0;
 static float LIN[256]; static int pronto=0;
@@ -97,6 +101,32 @@ void pele(int n,const float*p,const float*nn,const uint16_t*j,const float*w,cons
     for(int r=0;r<3;r++) op[3*i+r]=m[r*4]*v[0]+m[r*4+1]*v[1]+m[r*4+2]*v[2]+m[r*4+3];
     float a=m[0]*u[0]+m[1]*u[1]+m[2]*u[2],b=m[4]*u[0]+m[5]*u[1]+m[6]*u[2],c=m[8]*u[0]+m[9]*u[1]+m[10]*u[2]; float l=1.f/sqrtf(a*a+b*b+c*c+1e-20f);
     on[3*i]=a*l;on[3*i+1]=b*l;on[3*i+2]=c*l;
+  }
+}
+
+// ---------------------------------------------------------------- pano: gola e peça solta que veste por cima da manga
+// grade nr x nc, colunas em anel. x entra com um palpite do lado certo do braço e sai assentado. alvo e forca = para onde cada ponto volta;
+// des = forma de descanso (dá os comprimentos); folga = distância mínima até a manga, por ponto; cap = cápsulas (a, raio a, b, raio b);
+// el = tronco em elipse (cx, cz, meia largura, meia fundura, y de baixo, y de cima)
+static inline void liga(float*x,const float*des,int i,int j,float k,float kc){
+  float*a=x+3*i,*b=x+3*j; const float*p=des+3*i,*q=des+3*j; float d[3]={b[0]-a[0],b[1]-a[1],b[2]-a[2]},e[3]={q[0]-p[0],q[1]-p[1],q[2]-p[2]};
+  float l=sqrtf(d[0]*d[0]+d[1]*d[1]+d[2]*d[2])+1e-9f,L=sqrtf(e[0]*e[0]+e[1]*e[1]+e[2]*e[2]); float c=(l-L)/l*0.5f*(l>L?k:kc); for(int m=0;m<3;m++){ a[m]+=d[m]*c; b[m]-=d[m]*c; }
+}
+void pano(int nr,int nc,float*x,const float*alvo,const float*forca,const float*des,const float*folga,int ncap,const float*cap,int nel,const float*el,int nit){
+  int N=nr*nc;
+  for(int it=0;it<nit;it++){
+    for(int i=0;i<N;i++) for(int m=0;m<3;m++) x[3*i+m]+=(alvo[3*i+m]-x[3*i+m])*forca[i];
+    for(int r=0;r<nr;r++) for(int q=0;q<nc;q++){ int c=(it&1)?nc-1-q:q,c1=(c+1)%nc,c2=(c+2)%nc; int i=r*nc+c;
+      liga(x,des,i,r*nc+c1,0.55f,0.25f); liga(x,des,i,r*nc+c2,0.20f,0.12f);
+      if(r+1<nr){ liga(x,des,i,i+nc,0.9f,0.9f); liga(x,des,i,(r+1)*nc+c1,0.25f,0.15f); liga(x,des,r*nc+c1,i+nc,0.25f,0.15f); }
+      if(r+2<nr) liga(x,des,i,i+2*nc,0.6f,0.6f); }
+    if(N<=1024){ // vinco fechado demais vira rasgo no desenho: cada ponto acompanha um pouco o caminho dos vizinhos
+      float du[3072]; for(int r=0;r<nr;r++)for(int q=0;q<nc;q++){ int i=r*nc+q,a=r*nc+(q+1)%nc,b=r*nc+(q+nc-1)%nc; for(int m=0;m<3;m++) du[3*i+m]=0.5f*((x[3*a+m]-des[3*a+m])+(x[3*b+m]-des[3*b+m]))-(x[3*i+m]-des[3*i+m]); }
+      for(int k=0;k<3*N;k++) x[k]+=du[k]*0.22f; }
+    for(int i=0;i<N;i++){ float*p=x+3*i;
+      for(int e=0;e<nel;e++){ const float*g=el+6*e; if(p[1]<g[4]||p[1]>g[5])continue; float a=(p[0]-g[0])/g[2],b=(p[2]-g[1])/g[3],q=sqrtf(a*a+b*b)+1e-9f; if(q<1){ p[0]=g[0]+(p[0]-g[0])/q; p[2]=g[1]+(p[2]-g[1])/q; } }
+      for(int c=0;c<ncap;c++){ const float*g=cap+8*c; float ab[3]={g[4]-g[0],g[5]-g[1],g[6]-g[2]},ap[3]={p[0]-g[0],p[1]-g[1],p[2]-g[2]}; float t=lim((ap[0]*ab[0]+ap[1]*ab[1]+ap[2]*ab[2])/(ab[0]*ab[0]+ab[1]*ab[1]+ab[2]*ab[2]+1e-9f),0,1);
+        float v[3]={ap[0]-ab[0]*t,ap[1]-ab[1]*t,ap[2]-ab[2]*t},d=sqrtf(v[0]*v[0]+v[1]*v[1]+v[2]*v[2])+1e-9f,R=g[3]+(g[7]-g[3])*t+folga[i*ncap+c]; if(d<R) for(int m=0;m<3;m++)p[m]+=v[m]/d*(R-d); } }
   }
 }
 
@@ -201,6 +231,7 @@ static void sombreia(const Ctx*c,const Tri*t,float px,float py,float sbuf,float 
       else if(tp==3){ SOMA(1.f,0.7f) SOMA(2.3f,1.0f) SOMA(5.1f,0.9f) }        // camurca, feltro
       else if(tp==4){ SOMA(1.f,0.35f) SOMA(0.12f,0.35f) }                     // pele
       else if(tp==6){ float f_=s; float a_=sat1(1.7f-pex*f_*2.2f); float ph=X[1]*f_*6.2832f; float cx=atan2f(X[2],X[0])*18; g[1]+=cosf(ph+sinf(cx)*1.2f)*a_*1.6f; val+=0.5f*sinf(ph+sinf(cx)*1.2f)*a_; SOMA(2.f,0.4f) } // trico
+      else if(tp==8){ float f_=s; float a_=sat1(1.7f-pex*f_*2.2f); float ph=X[0]*f_*6.2832f; float cx=atan2f(X[2],X[1]-0.645f)*9; g[0]+=cosf(ph+sinf(cx)*1.2f)*a_*1.6f; val+=0.5f*sinf(ph+sinf(cx)*1.2f)*a_; SOMA(2.f,0.4f) } // trico da manga: as carreiras dao a volta no braco
       else if(tp==7){ SOMA(1.f,1.0f) SOMA(2.1f,0.6f) SOMA(4.7f,0.35f) }       // amassado de nylon
       float dn=dot3(g,N0); float dl[3]; for(int k=0;k<3;k++) dl[k]=-(g[k]-dn*N0[k])*m->relevo; float ab=1+dot3(N0,N); if(ab>0.02f){ float kk=dot3(N,dl)/ab; for(int k=0;k<3;k++) dl[k]-=kk*(N0[k]+N[k]); } for(int k=0;k<3;k++)N[k]+=dl[k]; nrm(N);
       float md=1+m->manchas*(val-0.5f)*2; if(md<0.3f)md=0.3f; for(int k=0;k<3;k++)alb[k]*=md; rug=lim(rug+(val-0.5f)*0.10f*(m->manchas>0),0.05f,1);
@@ -210,8 +241,8 @@ static void sombreia(const Ctx*c,const Tri*t,float px,float py,float sbuf,float 
   nn[0]=N[0];nn[1]=N[1];nn[2]=N[2];
   if(m->semluz){ for(int k=0;k<3;k++)o[k]=alb[k]*(1+m->emi); goto nevoa; }
   { float ndl=dot3(N,q->kd); float sh=1; if(q->sombra&&m->recebe){ if(sbuf>=0) sh=sbuf; else sh=ndl>-0.3f?le_sombra(q,P,N,ndl,0):0; }
-    float df[3],esp[3]={0,0,0}; static const float ES[3]={0.55f,0.26f,0.16f},PO[3]={0.62f,1.0f,1.12f}; float ndf=dot3(N,q->fd); float hemi=N[1]*0.5f+0.5f; float aoa=0.12f+0.88f*ao,aof=0.35f+0.65f*ao,dk=0;
-    for(int k=0;k<3;k++){ float e=0.06f+m->pele*ES[k]; float d=sat1((ndl+e)/(1+e)); d=(k>0&&m->pele<=0)?dk:powf(d,1+e*0.6f); dk=d; float s_=m->pele>0?sh+(powf(sh+1e-5f,PO[k])-sh)*m->pele:sh; float fl=sat1((ndf+0.45f)/1.45f); float am=q->chao[k]+(q->ceu[k]-q->chao[k])*hemi; float aok=m->pele>0?powf(aoa,1-0.45f*m->pele*(k==0?1.f:k==1?0.25f:0.f)):aoa; df[k]=q->kc[k]*d*s_*(0.55f+0.45f*ao)+q->fc[k]*fl*aof+am*aok; }
+    float df[3],esp[3]={0,0,0}; const float*ES=r_pele,*PO=r_pele+3; float ndf=dot3(N,q->fd); float hemi=N[1]*0.5f+0.5f; float aoa=0.12f+0.88f*ao,aof=1-r_aof+r_aof*ao,dk=0;
+    for(int k=0;k<3;k++){ float e=0.06f+m->pele*ES[k]; float d=sat1((ndl+e)/(1+e)); d=(k>0&&m->pele<=0)?dk:powf(d,1+e*0.6f); dk=d; float s_=m->pele>0?sh+(powf(sh+1e-5f,PO[k])-sh)*m->pele:sh; float fl=sat1((ndf+0.45f)/1.45f); float am=q->chao[k]+(q->ceu[k]-q->chao[k])*hemi; float aok=m->pele>0?powf(aoa,1-r_pele[6]*m->pele*(k==0?1.f:k==1?r_pele[7]:0.f)):aoa; df[k]=q->kc[k]*d*s_*(1-r_ao+r_ao*ao)+q->fc[k]*fl*aof+am*aok; }
     // contraluz: luz de tras que contorna
     float r1=sat1(dot3(N,q->r1d)*0.8f+0.2f),r2=sat1(dot3(N,q->r2d)*0.8f+0.2f); float fr=1-nv; float bo=0.25f+0.75f*fr*fr; for(int k=0;k<3;k++) df[k]+=(q->r1c[k]*r1*r1+q->r2c[k]*r2*r2)*bo*aof;
     float a=rug*rug; if(a<0.012f)a=0.012f; float Hh[3]={V[0]+q->kd[0],V[1]+q->kd[1],V[2]+q->kd[2]}; nrm(Hh); float nh=sat1(dot3(N,Hh)),nl=sat1(ndl),vh=sat1(dot3(V,Hh));
@@ -224,7 +255,8 @@ static void sombreia(const Ctx*c,const Tri*t,float px,float py,float sbuf,float 
     if(m->verniz>0){ float D=d_ggx(nh,0.02f); float am2[3]; ambiente(q,R,0.12f,am2); float F=0.04f+0.96f*powf(1-nv,5); float sp=D*0.25f*(0.04f+0.96f*ff); if(sp>4)sp=4; for(int k=0;k<3;k++) esp[k]+=m->verniz*(q->kc[k]*sp*sh*nl+am2[k]*F*osp); }
     if(m->veludo>0){ float vl=powf(1-nv,2.6f)*m->veludo; for(int k=0;k<3;k++) df[k]+=vl*(q->ceu[k]*0.8f+q->kc[k]*0.35f*sat1(ndl*0.5f+0.5f))*aof; }
     for(int k=0;k<3;k++) o[k]=alb[k]*(1-m->metal)*df[k]+esp[k]+alb[k]*m->emi;
-    if(m->camada>0){ float mx=esp[0]>esp[1]?esp[0]:esp[1]; if(esp[2]>mx)mx=esp[2]; float na=o[3]+(1-o[3])*sat1(mx*1.2f); if(na>1e-4f) for(int k=0;k<3;k++) o[k]=(alb[k]*df[k]*o[3]+esp[k])/na; o[3]=na; }
+    if(m->camada>0){ float qd=0.18f+0.82f*suave(0.10f,0.62f,nv); for(int k=0;k<3;k++) esp[k]*=qd; // de lado a lente continua transparente, em vez de virar um disco cinza
+      float mx=esp[0]>esp[1]?esp[0]:esp[1]; if(esp[2]>mx)mx=esp[2]; float na=o[3]+(1-o[3])*sat1(mx*1.2f); if(na>1e-4f) for(int k=0;k<3;k++) o[k]=(alb[k]*df[k]*o[3]+esp[k])/na; o[3]=na; }
   }
   nevoa:
   if(q->fogmax>0){ float f=sat1((dist-q->fog0)/(q->fog1-q->fog0))*q->fogmax; for(int k=0;k<3;k++)o[k]+=(q->fogc[k]-o[k])*f; }
@@ -326,7 +358,8 @@ void r_acaba(const float*fundo,const float*bl,int wb,int hb,float fbl,float exp,
   #pragma omp parallel for schedule(static)
   for(int y=0;y<H;y++) for(int x=0;x<W;x++){ size_t i=(size_t)y*W+x; float c[3]; float a=COR[i*4+3]; for(int k=0;k<3;k++) c[k]=COR[i*4+k]+(fundo?fundo[i*4+k]*(1-a):0); if(fbl>0){ float q[3]; bil(bl,wb,hb,3,(x+.5f)*wb/W-.5f,(y+.5f)*hb/H-.5f,q); for(int k=0;k<3;k++) c[k]+=q[k]*fbl; }
     float dx=(x-W*.5f)/(W*.5f),dy=(y-H*.5f)/(H*.5f); float v=1-vin*sat1((dx*dx+dy*dy-.25f)/1.75f); float g=c[0]*.2627f+c[1]*.678f+c[2]*.0593f;
-    for(int k=0;k<3;k++){ float s=(g+(c[k]-g)*sat)*exp*v*tinta[k]; if(s<0)s=0; float t=(s*(2.51f*s+0.03f))/(s*(2.43f*s+0.59f)+0.14f); t=t+(t*t*(3-2*t)-t)*contraste; o[i*3+k]=LU[(int)(sat1(t)*4096)]; } }
+    float s3[3],mx=0; for(int k=0;k<3;k++){ float s=(g+(c[k]-g)*sat)*exp*v*tinta[k]; if(s<0)s=0; s3[k]=s; if(s>mx)mx=s; } float tm=(mx*(2.51f*mx+0.03f))/(mx*(2.43f*mx+0.59f)+0.14f); float km=mx>1e-5f?tm/mx:0;
+    for(int k=0;k<3;k++){ float s=s3[k]; float t=(s*(2.51f*s+0.03f))/(s*(2.43f*s+0.59f)+0.14f); t+=(s*km-t)*r_viva; t=t+(t*t*(3-2*t)-t)*contraste; o[i*3+k]=LU[(int)(sat1(t)*4096)]; } }
 }
 
 // ---------------------------------------------------------------- oclusao por vertice na pose de descanso (raios contra a malha)
