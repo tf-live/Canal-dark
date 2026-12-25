@@ -1,0 +1,21 @@
+{
+ "video": "itaipu-busca",
+ "itens": [
+  {"id": "vertedouro", "busca": "Itaipu spillway", "quantos": 40},
+  {"id": "vertedouro_pt", "busca": "Itaipu vertedouro aberto", "quantos": 40},
+  {"id": "usina_video", "busca": "Itaipu filetype:video", "quantos": 30},
+  {"id": "aerea", "busca": "Itaipu dam aerial", "quantos": 40},
+  {"id": "obra", "busca": "Itaipu construction 1978", "quantos": 40},
+  {"id": "sete_quedas", "busca": "Sete Quedas Guaíra", "quantos": 40},
+  {"id": "guaira_falls", "busca": "Guaíra Falls", "quantos": 40},
+  {"id": "turbina", "busca": "Itaipu turbine generator", "quantos": 30},
+  {"id": "ponte", "busca": "Ponte da Amizade Foz do Iguaçu", "quantos": 30},
+  {"id": "cataratas_cheia", "busca": "Cataratas do Iguaçu flood", "quantos": 40},
+  {"id": "cataratas_video", "busca": "Iguazu Falls filetype:video", "quantos": 30},
+  {"id": "seca", "busca": "Paraná River drought 2021", "quantos": 30},
+  {"id": "satelite", "busca": "Itaipu satellite Landsat", "quantos": 30},
+  {"id": "marco", "busca": "Marco das Três Fronteiras", "quantos": 20},
+  {"id": "cheia26", "busca": "Itaipu 2026", "quantos": 30},
+  {"id": "cde", "busca": "Ciudad del Este río Paraná", "quantos": 30}
+ ]
+}
