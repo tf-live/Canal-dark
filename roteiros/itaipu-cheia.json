@@ -1,0 +1,621 @@
+{
+ "titulo": "Dava para atravessar a pé. Agora tem 29 metros a mais",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P",
+  "nara": "tafm7ExcoJRarAhYvRDv",
+  "nino": "zJ72ys7tsUtDi2rbhNPg",
+  "teo": "7i7dgyCkKt4c16dLtwT3"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "Lax",
+  "polly": "Keren",
+  "nara": "Ester",
+  "nino": "Begonsi",
+  "teo": "David"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Na seca de 2021, teve gente atravessando o Rio Paraná a pé. De um país para o outro. Andando.",
+   "fala_voz": "Na seca de dois mil e vinte e um, teve gente atravessando o Rio Paraná a pé. De um país para o outro. Andando.",
+   "pausa": 0.4,
+   "secao": "gancho",
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Neste dezembro, o mesmo rio chegou 29 metros acima daquilo. É um prédio de dez andares. Só de água.",
+   "fala_voz": "Neste dezembro, o mesmo rio chegou vinte e nove metros acima daquilo. É um prédio de dez andares. Só de água.",
+   "pausa": 0.4,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E logo ali tem um paredão, que todo mundo jura que segura essa enchente.",
+   "fala_voz": "E logo ali tem um paredão, que todo mundo jura que segura essa enchente.",
+   "pausa": 0.9,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não segura. Ele faz outra coisa.",
+   "fala_voz": "Não segura. Ele faz outra coisa.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "teo",
+   "fala": "Vô, Itaipu é nome de quê?",
+   "fala_voz": "[curious] Vô, Itaipu é nome de quê?",
+   "pausa": 0.2,
+   "secao": "pedra",
+   "cena": 3
+  },
+  {
+   "voz": "nino",
+   "fala": "É guarani, meu filho. Quer dizer: a pedra que canta.",
+   "fala_voz": "[warmly] É guarani, meu filho. Quer dizer: a pedra que canta.",
+   "pausa": 0.7,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Era uma ilhazinha de pedra, no meio do rio. A água batia, e a pedra fazia som. Guarda essa pedra, porque ela volta no final.",
+   "fala_voz": "Era uma ilhazinha de pedra, no meio do rio. A água batia, e a pedra fazia som. Guarda essa pedra, porque ela volta no final.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até lá, três perguntas. De onde saiu tanta água? Por que Itaipu não fecha a porta? E o que ela faz, então, quando o rio vem bravo?",
+   "fala_voz": "Até lá, três perguntas. De onde saiu tanta água? Por que Itaipu não fecha a porta? E o que ela faz, então, quando o rio vem bravo?",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pode checar: é tudo verdade.",
+   "fala_voz": "Pode checar: é tudo verdade.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dezembro choveu como se alguém tivesse perdido o registro.",
+   "fala_voz": "Dezembro choveu como se alguém tivesse perdido o registro.",
+   "pausa": 0.2,
+   "secao": "chuva",
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nos primeiros vinte dias, a região que alimenta a usina recebeu, na média, mais de 350 milímetros. Teve lugar que passou de 400.",
+   "fala_voz": "Nos primeiros vinte dias, a região que alimenta a usina recebeu, na média, mais de trezentos e cinquenta milímetros. Teve lugar que passou de quatrocentos.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Milímetro parece pouco? Imagina um quadrado no chão, de um metro por um metro. Agora joga quatrocentos litros em cima.",
+   "fala_voz": "Milímetro parece pouco? Imagina um quadrado no chão, de um metro por um metro. Agora joga quatrocentos litros em cima.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Boa parte da culpa tem nome de criança: El Niño. E este, a própria Itaipu chama de muito forte.",
+   "fala_voz": "Boa parte da culpa tem nome de criança: El Niño. E este, a própria Itaipu chama de muito forte.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas o pior não estava na previsão. Na madrugada de sábado, dia 19, a chuva veio mais forte do que os modelos diziam. Em umas dez horas, o lago sentiu.",
+   "fala_voz": "Mas o pior não estava na previsão. Na madrugada de sábado, dia dezenove, a chuva veio mais forte do que os modelos diziam. Em umas dez horas, o lago sentiu.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Naquele dia, chegaram a Itaipu 30.555 metros cúbicos de água. Por segundo. E isso é a média do dia inteiro.",
+   "fala_voz": "Naquele dia, chegaram a Itaipu trinta mil, quinhentos e cinquenta e cinco metros cúbicos de água. Por segundo. E isso é a média do dia inteiro.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "tico",
+   "fala": "Tá. E quanto é isso em língua de gente?",
+   "fala_voz": "[confused] Tá. E quanto é isso em língua de gente?",
+   "pausa": 0.15,
+   "cena": 4
+  },
+  {
+   "voz": "nara",
+   "fala": "Doze piscinas olímpicas.",
+   "fala_voz": "Doze piscinas olímpicas.",
+   "pausa": 0.15,
+   "cena": 4
+  },
+  {
+   "voz": "tico",
+   "fala": "Por dia?",
+   "fala_voz": "[curious] Por dia?",
+   "pausa": 0.25,
+   "cena": 4
+  },
+  {
+   "voz": "nara",
+   "fala": "Por segundo.",
+   "fala_voz": "Por segundo.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "polly",
+   "fala": "Enquanto você fazia essa cara, passaram sessenta.",
+   "fala_voz": "[playful] Enquanto você fazia essa cara, passaram sessenta.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "É a quarta maior média diária, desde que o lago nasceu, em 1982. Acima de trinta mil, o rio só tinha passado em 1983, em 1990 e em 1997.",
+   "fala_voz": "É a quarta maior média diária, desde que o lago nasceu, em mil novecentos e oitenta e dois. Acima de trinta mil, o rio só tinha passado em oitenta e três, em noventa e em noventa e sete.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "teo",
+   "fala": "Ué, então fecha a porta! Muro não serve pra isso?",
+   "fala_voz": "[confident] Ué, então fecha a porta! Muro não serve pra isso?",
+   "pausa": 0.3,
+   "secao": "porta",
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Parece óbvio. Mas vamos por partes.",
+   "fala_voz": "Parece óbvio. Mas vamos por partes.",
+   "pausa": 0.2,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Itaipu tem vinte turbinas. Todas juntas, no máximo, engolem uns treze mil metros cúbicos por segundo. Chegaram trinta mil. Mais da metade ficou do lado de fora.",
+   "fala_voz": "Itaipu tem vinte turbinas. Todas juntas, no máximo, engolem uns treze mil metros cúbicos por segundo. Chegaram trinta mil. Mais da metade ficou do lado de fora.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "teo",
+   "fala": "Tá, então guarda no lago.",
+   "fala_voz": "[annoyed] Tá, então guarda no lago.",
+   "pausa": 0.2,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O lago é maior que toda a área urbana da capital paulista. Tem que caber, né? Por isso a gente fez a conta.",
+   "fala_voz": "O lago é maior que toda a área urbana da capital paulista. Tem que caber, né? Por isso a gente fez a conta.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "nara",
+   "fala": "Se Itaipu trancasse tudo naquele sábado, o lago subiria um metro a cada doze horas.",
+   "fala_voz": "Se Itaipu trancasse tudo naquele sábado, o lago subiria um metro a cada doze horas.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a folga que a usina abriu no lago, neste fim de ano, é de quase um metro.",
+   "fala_voz": "E a folga que a usina abriu no lago, neste fim de ano, é de quase um metro.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "tico",
+   "fala": "Pera. Então o gigante, de porta fechada, segura...",
+   "fala_voz": "[confused] Pera. Então o gigante, de porta fechada, segura...",
+   "pausa": 0.2,
+   "cena": 5
+  },
+  {
+   "voz": "polly",
+   "fala": "Meio dia.",
+   "fala_voz": "[serious] Meio dia.",
+   "pausa": 1.0,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Meio dia. Depois disso, acabou a folga.",
+   "fala_voz": "Meio dia. Depois disso, acabou a folga.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso existe a porta dos fundos. O nome dela é vertedouro.",
+   "fala_voz": "Por isso existe a porta dos fundos. O nome dela é vertedouro.",
+   "pausa": 0.3,
+   "secao": "vertedouro",
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "São catorze comportas. Cada uma tem vinte metros de largura, e mais de vinte e um de altura. É um prédio de sete andares que levanta.",
+   "fala_voz": "São catorze comportas. Cada uma tem vinte metros de largura, e mais de vinte e um de altura. É um prédio de sete andares que levanta.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "No dia 23, saíram por ali 21 milhões e 700 mil litros. Por segundo.",
+   "fala_voz": "No dia vinte e três, saíram por ali vinte e um milhões e setecentos mil litros. Por segundo.",
+   "pausa": 0.7,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "São catorze Cataratas do Iguaçu. Juntas.",
+   "fala_voz": "São catorze Cataratas do Iguaçu. Juntas.",
+   "pausa": 1.2,
+   "cena": 6
+  },
+  {
+   "voz": "tico",
+   "fala": "E essa água toda vira luz?",
+   "fala_voz": "E essa água toda vira luz?",
+   "pausa": 0.15,
+   "cena": 6
+  },
+  {
+   "voz": "nara",
+   "fala": "Não. Só vira luz a que passa na turbina.",
+   "fala_voz": "Não. Só vira luz a que passa na turbina.",
+   "pausa": 0.3,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Catorze Cataratas indo embora, e nem para encher a caixa d'água aqui de casa.",
+   "fala_voz": "[sarcastic] Catorze Cataratas indo embora, e nem para encher a caixa d'água aqui de casa.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "No fim de setembro, correu nos celulares um alerta de que Itaipu ia romper. Era mentira, e a usina desmentiu.",
+   "fala_voz": "No fim de setembro, correu nos celulares um alerta de que Itaipu ia romper. Era mentira, e a usina desmentiu.",
+   "pausa": 0.3,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Comporta aberta não é o muro pedindo socorro. É o muro trabalhando. E essa porta aguenta quase o triplo do que saiu neste mês.",
+   "fala_voz": "Comporta aberta não é o muro pedindo socorro. É o muro trabalhando. E essa porta aguenta quase o triplo do que saiu neste mês.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até aqui, parece uma briga simples: rio contra muro. Só que o maior problema nem passa pelo muro.",
+   "fala_voz": "Até aqui, parece uma briga simples: rio contra muro. Só que o maior problema nem passa pelo muro.",
+   "pausa": 0.6,
+   "secao": "remanso",
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Olha o mapa. Itaipu fica aqui, no Rio Paraná. As Cataratas ficam em outro rio, o Iguaçu. E o Iguaçu entra no Paraná depois da usina.",
+   "fala_voz": "Olha o mapa. Itaipu fica aqui, no Rio Paraná. As Cataratas ficam em outro rio, o Iguaçu. E o Iguaçu entra no Paraná depois da usina.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando ele vem cheio, o Paraná chega na esquina e não consegue passar. Então ele freia. E sobe.",
+   "fala_voz": "Quando ele vem cheio, o Paraná chega na esquina e não consegue passar. Então ele freia. E sobe.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "tico",
+   "fala": "Pera. Um rio fez engarrafamento no outro?!",
+   "fala_voz": "[shocked] Pera. Um rio fez engarrafamento no outro?!",
+   "pausa": 0.15,
+   "cena": 7
+  },
+  {
+   "voz": "nara",
+   "fala": "Fez! O nome técnico é remanso.",
+   "fala_voz": "[excited] Fez! O nome técnico é remanso.",
+   "pausa": 0.2,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nome de pousada, efeito de marginal em dia de chuva.",
+   "fala_voz": "Nome de pousada, efeito de marginal em dia de chuva.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outubro, o Iguaçu passou de dez vezes o normal, e fecharam a passarela das Cataratas.",
+   "fala_voz": "Em outubro, o Iguaçu passou de dez vezes o normal, e fecharam a passarela das Cataratas.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, em dezembro, olha a régua da Ponte da Amizade. O normal ali é uns 102 metros, contados do nível do mar. Marcou 121 e 67.",
+   "fala_voz": "Agora, em dezembro, olha a régua da Ponte da Amizade. O normal ali é uns cento e dois metros, contados do nível do mar. Marcou cento e vinte e um, e sessenta e sete.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E ficou alto. Na véspera de Natal, eram oitenta dias seguidos de cheia. A quarta mais longa desde 1983.",
+   "fala_voz": "E ficou alto. Na véspera de Natal, eram oitenta dias seguidos de cheia. A quarta mais longa desde mil novecentos e oitenta e três.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Percebe que a pergunta mudou? Não é mais quanta água o muro segura. É quem organiza esse cruzamento.",
+   "fala_voz": "Percebe que a pergunta mudou? Não é mais quanta água o muro segura. É quem organiza esse cruzamento.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas por que alguém poria um muro bem em cima desse nó? Por causa de uma briga.",
+   "fala_voz": "Mas por que alguém poria um muro bem em cima desse nó? Por causa de uma briga.",
+   "pausa": 0.4,
+   "secao": "historia",
+   "cena": 8
+  },
+  {
+   "voz": "nino",
+   "fala": "Anos sessenta. Brasil e Paraguai discutiam de quem era um pedaço da fronteira. E, dentro dele, estava Sete Quedas.",
+   "fala_voz": "Anos sessenta. Brasil e Paraguai discutiam de quem era um pedaço da fronteira. E, dentro dele, estava Sete Quedas.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sete Quedas estava entre as maiores cachoeiras do mundo, pela quantidade de água. Em 1965, o Brasil pôs tropa na área, e o clima azedou.",
+   "fala_voz": "Sete Quedas estava entre as maiores cachoeiras do mundo, pela quantidade de água. Em mil novecentos e sessenta e cinco, o Brasil pôs tropa na área, e o clima azedou.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "No ano seguinte, saiu o acordo. Ninguém levava a cachoeira. Os dois repartiam a energia daquele trecho do rio, meio a meio.",
+   "fala_voz": "No ano seguinte, saiu o acordo. Ninguém levava a cachoeira. Os dois repartiam a energia daquele trecho do rio, meio a meio.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "tico",
+   "fala": "E a cachoeira?",
+   "fala_voz": "[worried] E a cachoeira?",
+   "pausa": 0.7,
+   "cena": 8
+  },
+  {
+   "voz": "nino",
+   "fala": "A cachoeira... estava no caminho.",
+   "fala_voz": "[sad] A cachoeira... estava no caminho.",
+   "pausa": 0.8,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Subiram o paredão. Foi concreto para 210 Maracanãs, e ferro para 380 Torres Eiffel. Por uns vinte anos, foi a usina mais potente do mundo, até a China fazer uma maior.",
+   "fala_voz": "Subiram o paredão. Foi concreto para duzentos e dez Maracanãs, e ferro para trezentas e oitenta Torres Eiffel. Por uns vinte anos, foi a usina mais potente do mundo, até a China fazer uma maior.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 13 de outubro de 1982, a passagem do rio foi fechada. Sem saída, a água começou a subir.",
+   "fala_voz": "Em treze de outubro de mil novecentos e oitenta e dois, a passagem do rio foi fechada. Sem saída, a água começou a subir.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em catorze dias, Sete Quedas parou de fazer barulho.",
+   "fala_voz": "Em catorze dias, Sete Quedas parou de fazer barulho.",
+   "pausa": 2.8,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os bichos saíram de barco. Foram mais de 36 mil animais resgatados.",
+   "fala_voz": "Os bichos saíram de barco. Foram mais de trinta e seis mil animais resgatados.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E gente também teve de sair. Cerca de quarenta mil pessoas deixaram casa, roça, escola, igreja.",
+   "fala_voz": "E gente também teve de sair. Cerca de quarenta mil pessoas deixaram casa, roça, escola, igreja.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "No meio delas, famílias Avá-Guarani. O povo que fala a língua que deu nome à usina.",
+   "fala_voz": "No meio delas, famílias Avá-Guarani. O povo que fala a língua que deu nome à usina.",
+   "pausa": 1.2,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Hoje, metade da energia é de cada país. E mais de três quartos da luz do Paraguai vêm dali.",
+   "fala_voz": "Hoje, metade da energia é de cada país. E mais de três quartos da luz do Paraguai vêm dali.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então pronto: com um lago desses, acabou a preocupação com água. Certo?",
+   "fala_voz": "Então pronto: com um lago desses, acabou a preocupação com água. Certo?",
+   "pausa": 0.4,
+   "secao": "humores",
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Errado. Em 2021, faltou. A régua da ponte marcou 92 metros. É daquela seca a história de atravessar a pé.",
+   "fala_voz": "Errado. Em dois mil e vinte e um, faltou. A régua da ponte marcou noventa e dois metros. É daquela seca a história de atravessar a pé.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2026, sobrou. O muro não faz chover. E também não faz parar.",
+   "fala_voz": "Em dois mil e vinte e seis, sobrou. O muro não faz chover. E também não faz parar.",
+   "pausa": 0.8,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E quem sente primeiro é quem mora na beira.",
+   "fala_voz": "[serious] E quem sente primeiro é quem mora na beira.",
+   "pausa": 0.6,
+   "secao": "beira",
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em Ciudad del Este, no Paraguai, a água entrou nos bairros mais baixos: San Rafael, San Agustín, Remansito. No dia 22, mais de 170 famílias dali estavam em abrigos.",
+   "fala_voz": "Em Ciudad del Este, no Paraguai, a água entrou nos bairros mais baixos: San Rafael, San Agustín, Remansito. No dia vinte e dois, mais de cento e setenta famílias dali estavam em abrigos.",
+   "pausa": 0.5,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo paraguaio declarou catástrofe climática no país inteiro. São pelo menos 26 mortos. Mais de 200 mil pessoas tiveram de deixar suas casas.",
+   "fala_voz": "O governo paraguaio declarou catástrofe climática no país inteiro. São pelo menos vinte e seis mortos. Mais de duzentas mil pessoas tiveram de deixar suas casas.",
+   "pausa": 0.8,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na Argentina, quase dez mil passaram a noite de Natal longe da própria cama.",
+   "fala_voz": "Na Argentina, quase dez mil passaram a noite de Natal longe da própria cama.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nem toda essa água passou por Itaipu. O Rio Paraguai também transbordou. Mas a temporada de chuva é a mesma, e chuva não para na fronteira.",
+   "fala_voz": "Nem toda essa água passou por Itaipu. O Rio Paraguai também transbordou. Mas a temporada de chuva é a mesma, e chuva não para na fronteira.",
+   "pausa": 1.0,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então o que Itaipu faz, se não segura?",
+   "fala_voz": "Então o que Itaipu faz, se não segura?",
+   "pausa": 0.9,
+   "secao": "hora",
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela escolhe a hora.",
+   "fala_voz": "Ela escolhe a hora.",
+   "pausa": 0.8,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outubro, os técnicos baixaram o lago antes da chuva, de propósito. Assim, com o Iguaçu cheio, dava para soltar menos. A ideia era não deixar os dois rios chegarem juntos na esquina.",
+   "fala_voz": "Em outubro, os técnicos baixaram o lago antes da chuva, de propósito. Assim, com o Iguaçu cheio, dava para soltar menos. A ideia era não deixar os dois rios chegarem juntos na esquina.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em novembro, com o rio subindo, o plano foi fechar o vertedouro às seis da tarde. E abrir de novo só de manhã.",
+   "fala_voz": "Em novembro, com o rio subindo, o plano foi fechar o vertedouro às seis da tarde. E abrir de novo só de manhã.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Neste Natal, de novo. Vinha chuva prevista, do dia 26 ao dia 28. Abriram espaço no lago antes dela.",
+   "fala_voz": "Neste Natal, de novo. Vinha chuva prevista, do dia vinte e seis ao dia vinte e oito. Abriram espaço no lago antes dela.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um detalhe, no meio de um aviso técnico, que quase ninguém comentou. Quando precisam soltar mais água, eles concentram o aumento durante o dia.",
+   "fala_voz": "E tem um detalhe, no meio de um aviso técnico, que quase ninguém comentou. Quando precisam soltar mais água, eles concentram o aumento durante o dia.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "polly",
+   "fala": "Por que de dia?",
+   "fala_voz": "[curious] Por que de dia?",
+   "pausa": 1.8,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Para o rio não subir no escuro. Com gente dormindo na beira.",
+   "fala_voz": "[softly] Para o rio não subir no escuro. Com gente dormindo na beira.",
+   "pausa": 2.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra da pedra que cantava? No lugar dela, hoje tem um paredão.",
+   "fala_voz": "Lembra da pedra que cantava? No lugar dela, hoje tem um paredão.",
+   "pausa": 0.5,
+   "secao": "amanhecer",
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Hoje, quem canta ali é a água, descendo pela porta dos fundos.",
+   "fala_voz": "Hoje, quem canta ali é a água, descendo pela porta dos fundos.",
+   "pausa": 0.5,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, quando precisa cantar mais alto... ela espera amanhecer.",
+   "fala_voz": "E, quando precisa cantar mais alto... ela espera amanhecer.",
+   "pausa": 3.0,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o rio aí perto de você, como ficou? Conta aqui embaixo. Se você mora na beira, siga os avisos da Defesa Civil.",
+   "fala_voz": "E o rio aí perto de você, como ficou? Conta aqui embaixo. Se você mora na beira, siga os avisos da Defesa Civil.",
+   "pausa": 0.3,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "E se inscreve no Infinito_X, que a próxima história já está subindo.",
+   "fala_voz": "E se inscreve no Infinito Xis, que a próxima história já está subindo.",
+   "pausa": 1.5,
+   "cena": 12
+  }
+ ]
+}
