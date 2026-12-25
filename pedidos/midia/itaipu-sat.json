@@ -1,0 +1,315 @@
+{
+ "video": "itaipu-sat",
+ "itens": [
+  {
+   "id": "hs_2026-06-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-06-22&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-07-03",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-03&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-07-15",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-15&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-07-28",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-28&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-08-06",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-06&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-08-14",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-14&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-08-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-22&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-08-29",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-29&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hs_2026-09-05",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-09-05&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_S30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-06-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-06-22&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-07-03",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-03&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-07-15",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-15&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-07-28",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-07-28&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-08-06",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-06&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-08-14",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-14&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-08-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-22&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-08-29",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-29&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "hl_2026-09-05",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-09-05&BBOX=-25.72,-54.90,-25.28,-54.115&CRS=EPSG:4326&LAYERS=HLS_L30_Nadir_BRDF_Adjusted_Reflectance&WRAP=day&FORMAT=image/jpeg&WIDTH=2600&HEIGHT=1480",
+   "autor": "NASA GIBS / HLS"
+  },
+  {
+   "id": "vc_2026-12-13",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-13&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-13",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-13&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-17",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-17&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-17",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-17&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-18",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-18&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-18",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-18&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-20",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-20",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-21",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-21&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-21",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-21&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-22&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-22",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-22&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-23",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-23&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-23",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-23&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vc_2026-12-24",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-24&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vf_2026-12-24",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-24&BBOX=-26.4,-55.6,-24.6,-52.4&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1350",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vs_2021-08-20",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2021-08-20&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vs_2021-08-21",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2021-08-21&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vs_2021-08-26",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2021-08-26&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vs_2021-09-03",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2021-09-03&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "vs_2021-09-10",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2021-09-10&BBOX=-28.1,-59.9,-26.9,-57.5&CRS=EPSG:4326&LAYERS=VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1&WRAP=day&FORMAT=image/jpeg&WIDTH=2400&HEIGHT=1200",
+   "autor": "NASA GIBS / VIIRS"
+  },
+  {
+   "id": "bm",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=2880&HEIGHT=1760",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "bmn",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=BlueMarble_NextGeneration&WRAP=day&FORMAT=image/jpeg&WIDTH=2880&HEIGHT=1760",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "ch_2026-12-01",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-01&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-02",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-02&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-03",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-03&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-04",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-04&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-05",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-05&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-06",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-06&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-07",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-07&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-08",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-08&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-09",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-09&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-10",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-10&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-11",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-11&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-12",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-12&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-13",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-13&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-14",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-14&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-15",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-15&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-16",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-16&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-17",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-17&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-18",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-18&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-19",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-19&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-20",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  },
+  {
+   "id": "ch_2026-12-21",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-21&BBOX=-28.5,-60.5,-17.5,-42.5&CRS=EPSG:4326&LAYERS=IMERG_Precipitation_Rate&WRAP=day&FORMAT=image/jpeg&WIDTH=1440&HEIGHT=880",
+   "autor": "NASA GPM IMERG"
+  }
+ ]
+}
