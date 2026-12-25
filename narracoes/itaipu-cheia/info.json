@@ -1,5 +1,5 @@
 {
- "hash": "e979c73c2d623619",
+ "hash": "ee83057c2cd15bf2",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -36,8 +36,8 @@
    "voz": "nino",
    "voz_id": "zJ72ys7tsUtDi2rbhNPg",
    "modo": "com-tempos",
-   "caracteres": 61,
-   "marca": "9d2f1a875913823c"
+   "caracteres": 69,
+   "marca": "8a55b4ba89e10b43"
   },
   {
    "arquivo": "parte_04.mp3",

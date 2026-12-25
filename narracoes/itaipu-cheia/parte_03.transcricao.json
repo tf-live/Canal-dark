@@ -1,69 +1,75 @@
 {
- "texto": "Agora, ane, meu filho! Quer dizer, a pedra que canta!",
+ "texto": "É palavra Guaraní, meu filho. Quer dizer, a pedra que canta.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 4.22,
-   "texto": "Agora, ane, meu filho! Quer dizer, a pedra que canta!",
+   "fim": 4.38,
+   "texto": "É palavra Guaraní, meu filho. Quer dizer, a pedra que canta.",
    "palavras": [
     {
-     "w": "Agora,",
+     "w": "É",
      "ini": 0.0,
-     "fim": 0.44,
-     "p": 0.57
+     "fim": 0.12,
+     "p": 0.65
     },
     {
-     "w": "ane,",
-     "ini": 0.72,
-     "fim": 0.92,
-     "p": 0.24
+     "w": "palavra",
+     "ini": 0.12,
+     "fim": 0.44,
+     "p": 0.92
+    },
+    {
+     "w": "Guaraní,",
+     "ini": 0.44,
+     "fim": 1.18,
+     "p": 0.66
     },
     {
      "w": "meu",
-     "ini": 1.02,
-     "fim": 1.12,
-     "p": 0.98
+     "ini": 1.26,
+     "fim": 1.36,
+     "p": 0.97
     },
     {
-     "w": "filho!",
-     "ini": 1.12,
-     "fim": 1.52,
-     "p": 0.99
+     "w": "filho.",
+     "ini": 1.36,
+     "fim": 1.72,
+     "p": 1.0
     },
     {
      "w": "Quer",
-     "ini": 2.0,
-     "fim": 2.1,
-     "p": 0.96
+     "ini": 2.1,
+     "fim": 2.22,
+     "p": 0.98
     },
     {
      "w": "dizer,",
-     "ini": 2.1,
-     "fim": 2.48,
+     "ini": 2.22,
+     "fim": 2.62,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 2.82,
-     "fim": 2.92,
-     "p": 0.82
+     "ini": 2.98,
+     "fim": 3.08,
+     "p": 0.85
     },
     {
      "w": "pedra",
-     "ini": 2.92,
-     "fim": 3.48,
-     "p": 0.92
+     "ini": 3.08,
+     "fim": 3.64,
+     "p": 0.91
     },
     {
      "w": "que",
-     "ini": 3.48,
-     "fim": 3.64,
-     "p": 0.99
+     "ini": 3.64,
+     "fim": 3.8,
+     "p": 1.0
     },
     {
-     "w": "canta!",
-     "ini": 3.64,
-     "fim": 4.22,
+     "w": "canta.",
+     "ini": 3.8,
+     "fim": 4.38,
      "p": 0.99
     }
    ]
