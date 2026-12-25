@@ -28,3 +28,12 @@ Testado em 22/12/2026: vídeo e thumbnail chegaram na biblioteca do vidIQ.
 - Uma vez só: no YouTube Studio, Configurações > Canal > Configurações avançadas > "não destinado a crianças" (o vidIQ não tem essa opção).
 - Legenda .srt: o envio pelo vidIQ não inclui. Se quiser, ele sobe no Studio.
 - Thumbnail personalizada só entra com o canal verificado no YouTube.
+
+## Vídeo relacionado nos Shorts (só pelo YouTube Studio)
+
+O vidIQ e a API do YouTube não têm esse campo. O Tiago pediu (25/12/2026) que esse passo seja feito por aqui, sem sobrar para ele.
+
+1. Depois de publicar ou programar o Short, abrir `https://studio.youtube.com/video/<ID>/edit` no navegador na nuvem. Funciona com o Short ainda programado.
+2. Se pedir login do Google, usar o cartão de login do navegador (ele digita, ninguém vê a senha). Conta do canal Infinito_X.
+3. Clicar em **Vídeo relacionado**, escolher o vídeo longo da mesma história (precisa estar público) e **Salvar**.
+4. Não mexer em mais nada. O Studio na nuvem mostra as datas em UTC: 21h de Brasília aparece como o dia seguinte.
