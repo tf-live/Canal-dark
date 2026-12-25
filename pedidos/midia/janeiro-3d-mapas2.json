@@ -1,0 +1,15 @@
+{
+ "video": "janeiro-3d-mapas2",
+ "itens": [
+  {
+   "id": "prsp2",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-28,-54,-21,-41&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3120&HEIGHT=1680",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "mg2",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-22,-51,-12,-36&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3600&HEIGHT=2400",
+   "autor": "NASA Blue Marble"
+  }
+ ]
+}
