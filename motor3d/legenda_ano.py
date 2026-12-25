@@ -21,6 +21,7 @@ def quebra(ws, maxi=46, maxp=12):
                 else: c += 3.
                 if _norm(f) in LIGA: c += 9.
                 if re.match(r'^[0-9]', f) and re.match(r'^[a-z]', T[j]): c += 6.
+            if j < n and re.match(r'^[0-9]', T[j]) and re.match(r'(?i)^(s[ée]culos?|dias?|anos?|n[úu]mero|em|uns|umas|s[óo])$', f): c += 9.   # 'seculo 20' anda junto
             if j - i == 1 and L < 14: c += 6.
             if best[i] + c < best[j]: best[j] = best[i] + c; ant[j] = i
     o = []; j = n

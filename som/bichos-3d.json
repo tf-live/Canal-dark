@@ -1,0 +1,2649 @@
+{
+ "video": "bichos-3d",
+ "canal": "dark",
+ "duracao": 550.113,
+ "semente": 21,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 8.59,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 9.693,
+   "de": 8.873,
+   "ate": 16.833,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 18.425,
+   "de": 17.005,
+   "ate": 19.22,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 26.021,
+   "de": 19.351,
+   "ate": 31.393,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 40.16,
+   "de": 31.79,
+   "ate": 34.99,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 43.78,
+   "de": 34.99,
+   "ate": 41.816,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_01.mp3",
+   "em": 50.977,
+   "de": 42.087,
+   "ate": 53.795,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "biologo",
+   "arquivo": "narracoes/bichos-sumidos/parte_02.mp3",
+   "em": 63.07,
+   "de": 0.0,
+   "ate": 5.934,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_03.mp3",
+   "em": 69.57,
+   "de": 0.0,
+   "ate": 9.575,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_03.mp3",
+   "em": 79.486,
+   "de": 9.816,
+   "ate": 20.461,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_03.mp3",
+   "em": 90.608,
+   "de": 20.598,
+   "ate": 31.864,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_03.mp3",
+   "em": 103.529,
+   "de": 32.259,
+   "ate": 35.578,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_03.mp3",
+   "em": 107.219,
+   "de": 35.949,
+   "ate": 47.06,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "caicara",
+   "arquivo": "narracoes/bichos-sumidos/parte_04.mp3",
+   "em": 118.33,
+   "de": 0.0,
+   "ate": 5.063,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 123.95,
+   "de": 0.0,
+   "ate": 13.261,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 137.513,
+   "de": 13.543,
+   "ate": 25.863,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 150.327,
+   "de": 26.057,
+   "ate": 36.41,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 161.23,
+   "de": 36.74,
+   "ate": 44.436,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 170.862,
+   "de": 44.792,
+   "ate": 47.167,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 173.925,
+   "de": 47.395,
+   "ate": 57.741,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 184.919,
+   "de": 57.929,
+   "ate": 63.839,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 191.493,
+   "de": 64.043,
+   "ate": 70.604,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_05.mp3",
+   "em": 198.91,
+   "de": 70.78,
+   "ate": 75.178,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 22
+  },
+  {
+   "quem": "biologa",
+   "arquivo": "narracoes/bichos-sumidos/parte_06.mp3",
+   "em": 203.693,
+   "de": 0.0,
+   "ate": 2.9,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_07.mp3",
+   "em": 207.159,
+   "de": 0.006,
+   "ate": 8.82,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "torcedor",
+   "arquivo": "narracoes/bichos-sumidos/parte_08.mp3",
+   "em": 215.973,
+   "de": 0.0,
+   "ate": 5.32,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 221.673,
+   "de": 0.0,
+   "ate": 9.649,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 231.836,
+   "de": 9.863,
+   "ate": 15.694,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 239.642,
+   "de": 16.129,
+   "ate": 19.005,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 242.822,
+   "de": 19.289,
+   "ate": 26.589,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 250.422,
+   "de": 26.789,
+   "ate": 36.596,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 260.562,
+   "de": 36.749,
+   "ate": 40.906,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 265.193,
+   "de": 41.08,
+   "ate": 50.668,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_09.mp3",
+   "em": 275.206,
+   "de": 50.793,
+   "ate": 55.252,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "ornitologo",
+   "arquivo": "narracoes/bichos-sumidos/parte_10.mp3",
+   "em": 280.18,
+   "de": 0.067,
+   "ate": 3.721,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_11.mp3",
+   "em": 284.673,
+   "de": 0.0,
+   "ate": 10.054,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_11.mp3",
+   "em": 295.47,
+   "de": 10.377,
+   "ate": 22.563,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_11.mp3",
+   "em": 308.193,
+   "de": 22.84,
+   "ate": 34.264,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_11.mp3",
+   "em": 321.582,
+   "de": 34.769,
+   "ate": 39.282,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_11.mp3",
+   "em": 326.689,
+   "de": 39.416,
+   "ate": 53.6,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "marcgrave",
+   "arquivo": "narracoes/bichos-sumidos/parte_12.mp3",
+   "em": 341.373,
+   "de": 0.0,
+   "ate": 5.2,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_13.mp3",
+   "em": 347.073,
+   "de": 0.0,
+   "ate": 13.06,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_13.mp3",
+   "em": 360.63,
+   "de": 13.257,
+   "ate": 24.281,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_13.mp3",
+   "em": 372.065,
+   "de": 24.512,
+   "ate": 40.203,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_13.mp3",
+   "em": 388.244,
+   "de": 40.431,
+   "ate": 51.28,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "cientista_a",
+   "arquivo": "narracoes/bichos-sumidos/parte_14.mp3",
+   "em": 399.433,
+   "de": 0.0,
+   "ate": 3.426,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_15.mp3",
+   "em": 403.463,
+   "de": 0.0,
+   "ate": 6.5,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "cientista_b",
+   "arquivo": "narracoes/bichos-sumidos/parte_16.mp3",
+   "em": 409.963,
+   "de": 0.0,
+   "ate": 4.72,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 415.183,
+   "de": 0.0,
+   "ate": 14.823,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 430.791,
+   "de": 14.958,
+   "ate": 26.859,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 443.039,
+   "de": 27.026,
+   "ate": 34.969,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 452.857,
+   "de": 35.144,
+   "ate": 43.789,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 461.87,
+   "de": 43.977,
+   "ate": 54.577,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_17.mp3",
+   "em": 473.138,
+   "de": 54.785,
+   "ate": 68.74,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "candango",
+   "arquivo": "narracoes/bichos-sumidos/parte_18.mp3",
+   "em": 487.093,
+   "de": 0.0,
+   "ate": 4.868,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_19.mp3",
+   "em": 492.823,
+   "de": 0.0,
+   "ate": 12.917,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_19.mp3",
+   "em": 506.299,
+   "de": 13.176,
+   "ate": 20.254,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_19.mp3",
+   "em": 514.353,
+   "de": 20.52,
+   "ate": 34.423,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_19.mp3",
+   "em": 528.671,
+   "de": 34.458,
+   "ate": 41.094,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/bichos-sumidos/parte_19.mp3",
+   "em": 535.903,
+   "de": 41.23,
+   "ate": 47.76,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "biblioteca",
+   "de": 0,
+   "ate": 4.233,
+   "nivel": 2
+  },
+  {
+   "nome": "museu",
+   "de": 4.233,
+   "ate": 7.667,
+   "nivel": -2
+  },
+  {
+   "nome": "mata",
+   "de": 7.667,
+   "ate": 9.667,
+   "nivel": 3
+  },
+  {
+   "nome": "deserto",
+   "de": 9.667,
+   "ate": 11.65,
+   "nivel": -4
+  },
+  {
+   "nome": "floresta",
+   "de": 11.65,
+   "ate": 15.5,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 15.5,
+   "ate": 21.417,
+   "nivel": 1
+  },
+  {
+   "nome": "espaco",
+   "de": 21.417,
+   "ate": 25.917,
+   "nivel": 0
+  },
+  {
+   "nome": "deserto",
+   "de": 25.917,
+   "ate": 31.05,
+   "nivel": -4
+  },
+  {
+   "nome": "mata",
+   "de": 31.05,
+   "ate": 32.967,
+   "nivel": 1
+  },
+  {
+   "nome": "noite",
+   "de": 32.967,
+   "ate": 38.967,
+   "nivel": -3
+  },
+  {
+   "nome": "mata",
+   "de": 38.967,
+   "ate": 43.717,
+   "nivel": 0
+  },
+  {
+   "nome": "caatinga",
+   "de": 43.717,
+   "ate": 46.617,
+   "nivel": -2
+  },
+  {
+   "nome": "nascente",
+   "de": 46.617,
+   "ate": 53.767,
+   "nivel": 2
+  },
+  {
+   "nome": "caatinga",
+   "de": 53.767,
+   "ate": 58.933,
+   "nivel": -3
+  },
+  {
+   "nome": "nascente",
+   "de": 58.933,
+   "ate": 69.45,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 69.45,
+   "ate": 75.467,
+   "nivel": 0
+  },
+  {
+   "nome": "caatinga",
+   "de": 75.467,
+   "ate": 79.317,
+   "nivel": -3
+  },
+  {
+   "nome": "nascente",
+   "de": 79.317,
+   "ate": 81.767,
+   "nivel": 3
+  },
+  {
+   "nome": "nascente",
+   "de": 81.767,
+   "ate": 83.445,
+   "nivel": 3,
+   "sai": 1.2
+  },
+  {
+   "nome": "deserto",
+   "de": 83.445,
+   "ate": 85.433,
+   "nivel": 0,
+   "entra": 0.9
+  },
+  {
+   "nome": "fazenda",
+   "de": 85.433,
+   "ate": 90.45,
+   "nivel": 1
+  },
+  {
+   "nome": "nascente",
+   "de": 90.45,
+   "ate": 95.733,
+   "nivel": 0
+  },
+  {
+   "nome": "deserto",
+   "de": 95.733,
+   "ate": 102.317,
+   "nivel": -3
+  },
+  {
+   "nome": "floresta",
+   "de": 102.317,
+   "ate": 107.117,
+   "nivel": 1
+  },
+  {
+   "nome": "mar",
+   "de": 107.117,
+   "ate": 114.133,
+   "nivel": -4
+  },
+  {
+   "nome": "praia",
+   "de": 114.133,
+   "ate": 123.8,
+   "nivel": 2
+  },
+  {
+   "nome": "floresta",
+   "de": 123.8,
+   "ate": 131.5,
+   "nivel": 0
+  },
+  {
+   "nome": "praia",
+   "de": 131.5,
+   "ate": 137.367,
+   "nivel": 0
+  },
+  {
+   "nome": "escritorio",
+   "de": 137.367,
+   "ate": 144.217,
+   "nivel": 1
+  },
+  {
+   "nome": "deserto",
+   "de": 144.217,
+   "ate": 150.15,
+   "nivel": -3
+  },
+  {
+   "nome": "floresta",
+   "de": 150.15,
+   "ate": 155.433,
+   "nivel": 1
+  },
+  {
+   "nome": "sala",
+   "de": 155.433,
+   "ate": 161.083,
+   "nivel": -4
+  },
+  {
+   "nome": "mata",
+   "de": 161.083,
+   "ate": 164.083,
+   "nivel": 0
+  },
+  {
+   "nome": "museu",
+   "de": 164.083,
+   "ate": 169.6,
+   "nivel": 0
+  },
+  {
+   "nome": "caatinga",
+   "de": 169.6,
+   "ate": 176.433,
+   "nivel": 1
+  },
+  {
+   "nome": "museu",
+   "de": 176.433,
+   "ate": 184.75,
+   "nivel": -1
+  },
+  {
+   "nome": "caatinga",
+   "de": 184.75,
+   "ate": 198.8,
+   "nivel": 1
+  },
+  {
+   "nome": "caatinga",
+   "de": 198.8,
+   "ate": 207.033,
+   "nivel": 1
+  },
+  {
+   "nome": "rua",
+   "de": 207.033,
+   "ate": 210.467,
+   "nivel": 0
+  },
+  {
+   "nome": "estadio",
+   "de": 210.467,
+   "ate": 224.5,
+   "nivel": 0
+  },
+  {
+   "nome": "caatinga",
+   "de": 224.5,
+   "ate": 231.7,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 231.7,
+   "ate": 238.4,
+   "nivel": -2
+  },
+  {
+   "nome": "cerrado",
+   "de": 238.4,
+   "ate": 250.367,
+   "nivel": 1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 250.367,
+   "ate": 257.133,
+   "nivel": 0
+  },
+  {
+   "nome": "museu",
+   "de": 257.133,
+   "ate": 260.417,
+   "nivel": 0
+  },
+  {
+   "nome": "biblioteca",
+   "de": 260.417,
+   "ate": 265.033,
+   "nivel": -1
+  },
+  {
+   "nome": "deserto",
+   "de": 265.033,
+   "ate": 272.433,
+   "nivel": -3
+  },
+  {
+   "nome": "cerrado",
+   "de": 272.433,
+   "ate": 295.3,
+   "nivel": 1
+  },
+  {
+   "nome": "sala",
+   "de": 295.3,
+   "ate": 301.467,
+   "nivel": -4
+  },
+  {
+   "nome": "cerrado",
+   "de": 301.467,
+   "ate": 313.4,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 313.4,
+   "ate": 320.417,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 320.417,
+   "ate": 322.767,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 322.767,
+   "ate": 326.55,
+   "nivel": -1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 326.55,
+   "ate": 335.55,
+   "nivel": 0
+  },
+  {
+   "nome": "praia",
+   "de": 335.55,
+   "ate": 344.6,
+   "nivel": -1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 344.6,
+   "ate": 357.35,
+   "nivel": 0
+  },
+  {
+   "nome": "museu",
+   "de": 357.35,
+   "ate": 360.5,
+   "nivel": 0
+  },
+  {
+   "nome": "biblioteca",
+   "de": 360.5,
+   "ate": 374.383,
+   "nivel": -2
+  },
+  {
+   "nome": "fazenda",
+   "de": 374.383,
+   "ate": 382.3,
+   "nivel": 0
+  },
+  {
+   "nome": "mata",
+   "de": 382.3,
+   "ate": 385.217,
+   "nivel": 1
+  },
+  {
+   "nome": "deserto",
+   "de": 385.217,
+   "ate": 388.1,
+   "nivel": -3
+  },
+  {
+   "nome": "mata",
+   "de": 388.1,
+   "ate": 399.4,
+   "nivel": 1
+  },
+  {
+   "nome": "museu",
+   "de": 399.4,
+   "ate": 403.267,
+   "nivel": -1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 403.267,
+   "ate": 410.65,
+   "nivel": -1
+  },
+  {
+   "nome": "museu",
+   "de": 410.65,
+   "ate": 415.033,
+   "nivel": -1
+  },
+  {
+   "nome": "mata",
+   "de": 415.033,
+   "ate": 416.9,
+   "nivel": 1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 416.9,
+   "ate": 425.1,
+   "nivel": -1
+  },
+  {
+   "nome": "mata",
+   "de": 425.1,
+   "ate": 430.667,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 430.667,
+   "ate": 435.5,
+   "nivel": -4
+  },
+  {
+   "nome": "mata",
+   "de": 435.5,
+   "ate": 446.2,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 446.2,
+   "ate": 449.868,
+   "nivel": 1,
+   "sai": 1.4
+  },
+  {
+   "nome": "deserto",
+   "de": 449.868,
+   "ate": 452.367,
+   "nivel": -1,
+   "entra": 1.2
+  },
+  {
+   "nome": "cerrado",
+   "de": 452.367,
+   "ate": 455.917,
+   "nivel": 0
+  },
+  {
+   "nome": "obra",
+   "de": 455.917,
+   "ate": 466.85,
+   "nivel": 1
+  },
+  {
+   "nome": "obra",
+   "de": 466.85,
+   "ate": 473.0,
+   "nivel": -1
+  },
+  {
+   "nome": "laboratorio",
+   "de": 473.0,
+   "ate": 480.833,
+   "nivel": -1
+  },
+  {
+   "nome": "evento",
+   "de": 480.833,
+   "ate": 483.95,
+   "nivel": 0
+  },
+  {
+   "nome": "obra",
+   "de": 483.95,
+   "ate": 492.567,
+   "nivel": 1
+  },
+  {
+   "nome": "noite",
+   "de": 492.567,
+   "ate": 498.533,
+   "nivel": 3
+  },
+  {
+   "nome": "quarto",
+   "de": 498.533,
+   "ate": 500.767,
+   "nivel": 0
+  },
+  {
+   "nome": "rua",
+   "de": 500.767,
+   "ate": 502.5,
+   "nivel": -1
+  },
+  {
+   "nome": "cerrado",
+   "de": 502.5,
+   "ate": 506.15,
+   "nivel": 0
+  },
+  {
+   "nome": "mata",
+   "de": 506.15,
+   "ate": 510.917,
+   "nivel": 1
+  },
+  {
+   "nome": "noite",
+   "de": 510.917,
+   "ate": 514.1,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 514.1,
+   "ate": 528.5,
+   "nivel": 0
+  },
+  {
+   "nome": "deserto",
+   "de": 528.5,
+   "ate": 532.433,
+   "nivel": -4
+  },
+  {
+   "nome": "floresta",
+   "de": 532.433,
+   "ate": 535.75,
+   "nivel": 1
+  },
+  {
+   "nome": "mata",
+   "de": 535.75,
+   "ate": 550.117,
+   "nivel": 0
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.15,
+   "ate": 7.64,
+   "forca": [
+    0.3,
+    0.6
+   ],
+   "marcos": [
+    2.75,
+    4.233
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 7.717,
+   "ate": 20.86,
+   "forca": [
+    0.5,
+    0.6
+   ],
+   "marcos": [
+    9.667,
+    15.5
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epico",
+   "de": 21.417,
+   "ate": 25.917,
+   "forca": 0.8,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "curioso",
+   "de": 26.017,
+   "ate": 38.917,
+   "forca": [
+    0.42,
+    0.55
+   ],
+   "marcos": [
+    31.05,
+    32.967
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "aprontando",
+   "de": 39.017,
+   "ate": 50.667,
+   "forca": 0.45,
+   "marcos": [
+    43.717
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 50.767,
+   "ate": 62.21,
+   "forca": [
+    0.35,
+    0.6
+   ],
+   "marcos": [
+    53.767,
+    58.933
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "comedia",
+   "de": 63.033,
+   "ate": 69.35,
+   "forca": 0.42,
+   "marcos": [
+    67.2
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 69.45,
+   "ate": 82.795,
+   "forca": [
+    0.45,
+    0.55
+   ],
+   "marcos": [
+    75.467,
+    79.317
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 85.433,
+   "ate": 95.633,
+   "forca": 0.38,
+   "marcos": [
+    90.45
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 95.733,
+   "ate": 102.217,
+   "forca": 0.4,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "aprontando",
+   "de": 102.367,
+   "ate": 118.667,
+   "forca": 0.45,
+   "marcos": [
+    107.117,
+    114.133
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "comedia",
+   "de": 118.767,
+   "ate": 123.75,
+   "forca": 0.42,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 123.8,
+   "ate": 137.267,
+   "forca": [
+    0.4,
+    0.55
+   ],
+   "marcos": [
+    128.233,
+    131.5
+   ],
+   "fecho": "nota",
+   "semente": 3
+  },
+  {
+   "clima": "tecnico",
+   "de": 137.367,
+   "ate": 150.05,
+   "forca": [
+    0.45,
+    0.6
+   ],
+   "marcos": [
+    144.217
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "emocao",
+   "de": 150.15,
+   "ate": 160.983,
+   "forca": [
+    0.3,
+    0.45
+   ],
+   "marcos": [
+    155.433
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 161.083,
+   "ate": 168.02,
+   "forca": 0.45,
+   "marcos": [
+    164.23
+   ],
+   "fecho": "seco",
+   "semente": 5
+  },
+  {
+   "clima": "aprontando",
+   "de": 169.65,
+   "ate": 184.65,
+   "forca": 0.48,
+   "marcos": [
+    173.867,
+    176.433
+   ],
+   "fecho": "nota",
+   "semente": 4
+  },
+  {
+   "clima": "tensao",
+   "de": 184.75,
+   "ate": 197.14,
+   "forca": [
+    0.35,
+    0.6
+   ],
+   "marcos": [
+    188.167,
+    191.367,
+    193.933
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 202.205,
+   "ate": 206.983,
+   "forca": 0.55,
+   "marcos": [
+    203.617
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "samba",
+   "de": 207.083,
+   "ate": 224.503,
+   "forca": [
+    0.5,
+    0.7
+   ],
+   "marcos": [
+    210.467,
+    216.65
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 224.6,
+   "ate": 231.6,
+   "forca": 0.3,
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 2
+  },
+  {
+   "clima": "misterio",
+   "de": 231.7,
+   "ate": 238.3,
+   "forca": 0.5,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "aprontando",
+   "de": 238.45,
+   "ate": 250.267,
+   "forca": 0.45,
+   "marcos": [
+    242.75,
+    247.433
+   ],
+   "fecho": "nota",
+   "semente": 7
+  },
+  {
+   "clima": "misterio",
+   "de": 250.367,
+   "ate": 263.918,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    257.133,
+    260.417
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 265.033,
+   "ate": 276.267,
+   "forca": 0.45,
+   "marcos": [
+    272.433
+   ],
+   "fecho": "seco",
+   "semente": 8
+  },
+  {
+   "clima": "suspense",
+   "de": 279.967,
+   "ate": 288.883,
+   "forca": [
+    0.3,
+    0.6
+   ],
+   "marcos": [
+    284.5
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 288.953,
+   "ate": 295.2,
+   "forca": 0.55,
+   "marcos": [
+    291.233
+   ],
+   "fecho": "nota",
+   "semente": 3
+  },
+  {
+   "clima": "suspense",
+   "de": 295.3,
+   "ate": 301.367,
+   "forca": 0.42,
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 301.467,
+   "ate": 313.3,
+   "forca": [
+    0.42,
+    0.55
+   ],
+   "marcos": [
+    304.0,
+    308.033
+   ],
+   "fecho": "nota",
+   "semente": 9
+  },
+  {
+   "clima": "misterio",
+   "de": 313.4,
+   "ate": 322.717,
+   "forca": [
+    0.4,
+    0.65
+   ],
+   "marcos": [
+    320.417
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 322.767,
+   "ate": 357.25,
+   "forca": [
+    0.42,
+    0.6
+   ],
+   "marcos": [
+    326.55,
+    330.867,
+    335.55,
+    341.167,
+    346.867,
+    354.383
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 357.35,
+   "ate": 368.918,
+   "forca": [
+    0.35,
+    0.6
+   ],
+   "marcos": [
+    360.5,
+    365.067
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 371.833,
+   "ate": 382.2,
+   "forca": [
+    0.35,
+    0.5
+   ],
+   "marcos": [
+    374.383
+   ],
+   "fecho": "segue",
+   "semente": 6
+  },
+  {
+   "clima": "epico",
+   "de": 382.3,
+   "ate": 393.3,
+   "forca": [
+    0.45,
+    0.6
+   ],
+   "marcos": [
+    385.217,
+    388.1
+   ],
+   "fecho": "nota",
+   "semente": 4
+  },
+  {
+   "clima": "comedia",
+   "de": 393.4,
+   "ate": 403.167,
+   "forca": 0.42,
+   "marcos": [
+    399.4
+   ],
+   "fecho": "nota",
+   "semente": 2
+  },
+  {
+   "clima": "suspense",
+   "de": 403.267,
+   "ate": 409.373,
+   "forca": [
+    0.4,
+    0.7
+   ],
+   "marcos": [
+    404.838
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 409.643,
+   "ate": 416.85,
+   "forca": [
+    0.55,
+    0.65
+   ],
+   "marcos": [
+    410.65
+   ],
+   "fecho": "nota",
+   "semente": 6
+  },
+  {
+   "clima": "tecnico",
+   "de": 416.9,
+   "ate": 425.0,
+   "forca": 0.45,
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 3
+  },
+  {
+   "clima": "epico",
+   "de": 425.1,
+   "ate": 435.4,
+   "forca": [
+    0.5,
+    0.75
+   ],
+   "marcos": [
+    430.667
+   ],
+   "fecho": "nota",
+   "semente": 7
+  },
+  {
+   "clima": "emocao",
+   "de": 435.5,
+   "ate": 452.267,
+   "forca": [
+    0.3,
+    0.45
+   ],
+   "marcos": [
+    442.85,
+    446.2
+   ],
+   "fecho": "nota",
+   "semente": 5
+  },
+  {
+   "clima": "epoca",
+   "de": 452.567,
+   "ate": 480.733,
+   "forca": [
+    0.35,
+    0.5
+   ],
+   "marcos": [
+    455.917,
+    466.85,
+    471.083,
+    473.0
+   ],
+   "fecho": "segue",
+   "semente": 2
+  },
+  {
+   "clima": "samba",
+   "de": 480.833,
+   "ate": 492.467,
+   "forca": 0.4,
+   "marcos": [
+    483.95,
+    487.7
+   ],
+   "fecho": "seco",
+   "semente": 2
+  },
+  {
+   "clima": "misterio",
+   "de": 492.567,
+   "ate": 499.927,
+   "forca": [
+    0.35,
+    0.5
+   ],
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 8
+  },
+  {
+   "clima": "emocao",
+   "de": 500.767,
+   "ate": 514.25,
+   "forca": [
+    0.3,
+    0.6
+   ],
+   "marcos": [
+    502.5,
+    506.15,
+    510.917
+   ],
+   "fecho": "nota",
+   "semente": 8
+  },
+  {
+   "clima": "curioso",
+   "de": 514.25,
+   "ate": 545.113,
+   "forca": [
+    0.5,
+    0.55
+   ],
+   "marcos": [
+    516.983,
+    528.5,
+    535.75
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 545.213,
+   "ate": 549.963,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "caneta-risco",
+   "t": 0.22,
+   "nivel": -1,
+   "lado": -0.1
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 1.05,
+   "nivel": -2,
+   "lado": 0.1,
+   "var": 1
+  },
+  {
+   "nome": "pagina",
+   "t": 2.8,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 4.383,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 7.687,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 9.717,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-metal",
+   "t": 20.867,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 21.937,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 25.017,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 26.755,
+   "nivel": -5,
+   "lado": 0.4,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 27.075,
+   "nivel": -5,
+   "lado": -0.1,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 27.395,
+   "nivel": -5,
+   "lado": 0.2,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 27.715,
+   "nivel": -5,
+   "lado": 0.1,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 28.035,
+   "nivel": -5,
+   "lado": 0.5,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 31.675,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 33.67,
+   "nivel": -7,
+   "lado": -0.6,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 33.97,
+   "nivel": -7,
+   "lado": -0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 34.27,
+   "nivel": -7,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 34.57,
+   "nivel": -7,
+   "lado": 0.3,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 35.775,
+   "nivel": -5,
+   "lado": 0.6,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 40.47,
+   "nivel": -1,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 43.767,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "asas",
+   "t": 59.635,
+   "nivel": 0,
+   "lado": 0.3
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 64.953,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 65.19,
+   "nivel": -5,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 75.517,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-areia",
+   "t": 82.645,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 87.25,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 91.38,
+   "nivel": -7,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 95.783,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 103.865,
+   "nivel": -1,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 107.55,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 110.52,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 126.505,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 130.0,
+   "nivel": -5,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 141.17,
+   "nivel": 6,
+   "lado": -0.5
+  },
+  {
+   "nome": "botao",
+   "t": 142.12,
+   "nivel": 4,
+   "lado": 0
+  },
+  {
+   "nome": "tecla",
+   "t": 143.365,
+   "nivel": 4,
+   "lado": 0.5
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 145.835,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 147.16,
+   "nivel": -4,
+   "lado": 0.2,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 150.965,
+   "nivel": -6,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 151.99,
+   "nivel": -6,
+   "lado": -0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 156.97,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 161.425,
+   "nivel": -6,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 161.725,
+   "nivel": -6,
+   "lado": 0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 168.14,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 171.175,
+   "nivel": -1,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 177.96,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "ar-passa",
+   "t": 189.945,
+   "nivel": -2,
+   "lado": 0.5,
+   "cena": false
+  },
+  {
+   "nome": "ar-areia",
+   "t": 195.125,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 197.17,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 202.155,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 210.558,
+   "nivel": -5,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 226.733,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 234.948,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 236.978,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 239.988,
+   "nivel": -1,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 244.763,
+   "nivel": -6,
+   "lado": 0.1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 245.853,
+   "nivel": -6,
+   "lado": 0.2,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 248.763,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 253.228,
+   "nivel": -3,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 263.948,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 265.083,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 272.913,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 279.003,
+   "nivel": 6,
+   "lado": 0.1
+  },
+  {
+   "nome": "botao",
+   "t": 286.638,
+   "nivel": 6,
+   "lado": -0.2,
+   "var": 1
+  },
+  {
+   "nome": "asas",
+   "t": 288.973,
+   "nivel": -1,
+   "lado": 0.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 295.993,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 301.587,
+   "nivel": -8,
+   "lado": -0.5,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 301.797,
+   "nivel": -8,
+   "lado": -0.1,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 302.007,
+   "nivel": -8,
+   "lado": 0.3,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 302.217,
+   "nivel": -8,
+   "lado": 0.6,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 313.5,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 318.083,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 321.893,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 322.917,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 324.197,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 326.63,
+   "nivel": 0,
+   "lado": -0.3
+  },
+  {
+   "nome": "pagina",
+   "t": 330.987,
+   "nivel": -3,
+   "lado": -0.5,
+   "var": 0
+  },
+  {
+   "nome": "pagina",
+   "t": 331.287,
+   "nivel": -3,
+   "lado": -0.2,
+   "var": 1
+  },
+  {
+   "nome": "pagina",
+   "t": 331.587,
+   "nivel": -3,
+   "lado": 0.2,
+   "var": 2
+  },
+  {
+   "nome": "pagina",
+   "t": 331.887,
+   "nivel": -3,
+   "lado": 0.5,
+   "var": 0
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 334.092,
+   "nivel": -1,
+   "lado": 0
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 345.632,
+   "nivel": 1,
+   "lado": 0.3
+  },
+  {
+   "nome": "pagina",
+   "t": 346.917,
+   "nivel": -1,
+   "lado": 0
+  },
+  {
+   "nome": "baque",
+   "t": 347.157,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 354.532,
+   "nivel": 0,
+   "lado": 0.3,
+   "var": 1
+  },
+  {
+   "nome": "ar-areia",
+   "t": 361.763,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta",
+   "t": 366.968,
+   "nivel": -2,
+   "lado": -0.5,
+   "var": 0
+  },
+  {
+   "nome": "caneta",
+   "t": 367.268,
+   "nivel": -2,
+   "lado": -0.2,
+   "var": 1
+  },
+  {
+   "nome": "caneta",
+   "t": 367.568,
+   "nivel": -2,
+   "lado": 0.2,
+   "var": 2
+  },
+  {
+   "nome": "caneta",
+   "t": 367.868,
+   "nivel": -2,
+   "lado": 0.5,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 368.948,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 372.638,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 374.483,
+   "nivel": 2,
+   "lado": 0
+  },
+  {
+   "nome": "ar-fino",
+   "t": 383.398,
+   "nivel": -6,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 385.267,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 388.358,
+   "nivel": -2,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 396.353,
+   "nivel": -4,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 404.438,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 409.623,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 417.04,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "papel",
+   "t": 418.588,
+   "nivel": 0,
+   "lado": 0,
+   "var": 1
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 420.687,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 430.947,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 434.222,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-areia",
+   "t": 449.468,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "camera",
+   "t": 455.977,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 458.317,
+   "nivel": -4,
+   "lado": -0.5,
+   "longe": 0.5
+  },
+  {
+   "nome": "plop",
+   "t": 468.322,
+   "nivel": -5,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 469.262,
+   "nivel": -5,
+   "lado": -0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 471.263,
+   "nivel": -7,
+   "lado": -0.5,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 471.563,
+   "nivel": -7,
+   "lado": -0.2,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 471.863,
+   "nivel": -7,
+   "lado": 0.2,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 472.163,
+   "nivel": -7,
+   "lado": 0.5,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta",
+   "t": 474.547,
+   "nivel": 0,
+   "lado": -0.3
+  },
+  {
+   "nome": "camera",
+   "t": 480.883,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "camera",
+   "t": 484.0,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1
+  },
+  {
+   "nome": "interruptor",
+   "t": 492.667,
+   "nivel": 8,
+   "lado": 0
+  },
+  {
+   "nome": "coruja",
+   "t": 495.167,
+   "nivel": -2,
+   "lado": 0.5,
+   "longe": 0.5
+  },
+  {
+   "nome": "baque-grao",
+   "t": 499.957,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 514.12,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 517.028,
+   "nivel": -6,
+   "lado": -0.6,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 518.507,
+   "nivel": -6,
+   "lado": -0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 520.428,
+   "nivel": -6,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 522.223,
+   "nivel": -6,
+   "lado": 0.3,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 523.747,
+   "nivel": -6,
+   "lado": 0.6,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 526.783,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 528.55,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 532.483,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 543.547,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 500.737,
+   "ate": 500.747
+  }
+ ],
+ "fim": 0.7
+}
