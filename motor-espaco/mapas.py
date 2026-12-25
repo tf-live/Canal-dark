@@ -37,7 +37,7 @@ class Mapa:
         for _, P in linhas('states', s.res, s.caixa): # emenda a ponta da divisa ate a costa
             for e in (P[0], P[-1]):
                 q = K - e; k = int(np.argmin((q ** 2).sum(1))); f = K[k]
-                if (q[k] ** 2).sum() < .45 ** 2: g = e + (f - e) * 1.15; (xa, xb), (ya, yb) = s.xy([e[0], g[0]], [e[1], g[1]]); cv2.line(d, (int(xa * esc), int(ya * esc)), (int(xb * esc), int(yb * esc)), 255, 4)
+                if (q[k] ** 2).sum() < .45 ** 2: g = f + (f - e) / max(1e-6, float(np.hypot(*(f - e)))) * .06; (xa, xb), (ya, yb) = s.xy([e[0], g[0]], [e[1], g[1]]); cv2.line(d, (int(xa * esc), int(ya * esc)), (int(xb * esc), int(yb * esc)), 255, 4); fx, fy = s.xy(f[0], f[1]); cv2.circle(d, (int(fx * esc), int(fy * esc)), 7, 255, -1)
         livre = ((t > 127) & (d < 90)).astype(np.uint8); o = []
         for lo, la in sementes:
             x, y = s.xy(lo, la); m = livre.copy(); ms = np.zeros((m.shape[0] + 2, m.shape[1] + 2), np.uint8); cv2.floodFill(m, ms, (int(x * esc), int(y * esc)), 2, 0, 0, 4); q = cv2.dilate((m == 2).astype(np.uint8) * 255, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (7, 7))); q = np.minimum(q, t); o.append(cv2.resize(q, (s.w, s.h), interpolation=cv2.INTER_AREA))
