@@ -1,0 +1,322 @@
+{
+ "texto": "Sete quedas estavam entre as maiores cachoeiras do mundo pela quantidade de água. Em 1965, o Brasil pôs tropa na área e o clima azedou. No ano seguinte, saiu o acordo. Ninguém levava a cachoeira. Os dois repartiam a energia daquele trecho do rio meio a meio.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.04,
+   "texto": "Sete quedas estavam entre as maiores cachoeiras do mundo pela quantidade de água.",
+   "palavras": [
+    {
+     "w": "Sete",
+     "ini": 0.0,
+     "fim": 0.36,
+     "p": 0.91
+    },
+    {
+     "w": "quedas",
+     "ini": 0.36,
+     "fim": 0.88,
+     "p": 0.87
+    },
+    {
+     "w": "estavam",
+     "ini": 0.88,
+     "fim": 1.2,
+     "p": 0.54
+    },
+    {
+     "w": "entre",
+     "ini": 1.2,
+     "fim": 1.48,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 1.48,
+     "fim": 1.66,
+     "p": 0.99
+    },
+    {
+     "w": "maiores",
+     "ini": 1.66,
+     "fim": 2.24,
+     "p": 1.0
+    },
+    {
+     "w": "cachoeiras",
+     "ini": 2.24,
+     "fim": 2.88,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 2.88,
+     "fim": 3.1,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 3.1,
+     "fim": 3.54,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 3.54,
+     "fim": 3.9,
+     "p": 0.86
+    },
+    {
+     "w": "quantidade",
+     "ini": 3.9,
+     "fim": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.34,
+     "fim": 4.74,
+     "p": 1.0
+    },
+    {
+     "w": "água.",
+     "ini": 4.74,
+     "fim": 5.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.56,
+   "fim": 11.36,
+   "texto": "Em 1965, o Brasil pôs tropa na área e o clima azedou.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 5.56,
+     "fim": 5.76,
+     "p": 1.0
+    },
+    {
+     "w": "1965,",
+     "ini": 5.76,
+     "fim": 7.04,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.92,
+     "fim": 8.0,
+     "p": 1.0
+    },
+    {
+     "w": "Brasil",
+     "ini": 8.0,
+     "fim": 8.28,
+     "p": 1.0
+    },
+    {
+     "w": "pôs",
+     "ini": 8.28,
+     "fim": 8.68,
+     "p": 0.95
+    },
+    {
+     "w": "tropa",
+     "ini": 8.68,
+     "fim": 9.08,
+     "p": 0.93
+    },
+    {
+     "w": "na",
+     "ini": 9.08,
+     "fim": 9.18,
+     "p": 1.0
+    },
+    {
+     "w": "área",
+     "ini": 9.18,
+     "fim": 9.5,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 9.5,
+     "fim": 10.0,
+     "p": 0.39
+    },
+    {
+     "w": "o",
+     "ini": 10.0,
+     "fim": 10.06,
+     "p": 0.98
+    },
+    {
+     "w": "clima",
+     "ini": 10.06,
+     "fim": 10.56,
+     "p": 1.0
+    },
+    {
+     "w": "azedou.",
+     "ini": 10.56,
+     "fim": 11.36,
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 11.86,
+   "fim": 13.7,
+   "texto": "No ano seguinte, saiu o acordo.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 11.86,
+     "fim": 12.04,
+     "p": 0.97
+    },
+    {
+     "w": "ano",
+     "ini": 12.04,
+     "fim": 12.12,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 12.12,
+     "fim": 12.46,
+     "p": 1.0
+    },
+    {
+     "w": "saiu",
+     "ini": 12.92,
+     "fim": 13.22,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 13.22,
+     "fim": 13.34,
+     "p": 1.0
+    },
+    {
+     "w": "acordo.",
+     "ini": 13.34,
+     "fim": 13.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.24,
+   "fim": 15.84,
+   "texto": "Ninguém levava a cachoeira.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 14.24,
+     "fim": 14.66,
+     "p": 0.98
+    },
+    {
+     "w": "levava",
+     "ini": 14.66,
+     "fim": 15.2,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 15.2,
+     "fim": 15.34,
+     "p": 0.97
+    },
+    {
+     "w": "cachoeira.",
+     "ini": 15.34,
+     "fim": 15.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.26,
+   "fim": 20.12,
+   "texto": "Os dois repartiam a energia daquele trecho do rio meio a meio.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 16.26,
+     "fim": 16.42,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 16.42,
+     "fim": 16.62,
+     "p": 1.0
+    },
+    {
+     "w": "repartiam",
+     "ini": 16.62,
+     "fim": 17.34,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 17.34,
+     "fim": 17.48,
+     "p": 0.99
+    },
+    {
+     "w": "energia",
+     "ini": 17.48,
+     "fim": 17.9,
+     "p": 1.0
+    },
+    {
+     "w": "daquele",
+     "ini": 17.9,
+     "fim": 18.28,
+     "p": 1.0
+    },
+    {
+     "w": "trecho",
+     "ini": 18.28,
+     "fim": 18.72,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 18.72,
+     "fim": 18.84,
+     "p": 0.99
+    },
+    {
+     "w": "rio",
+     "ini": 18.84,
+     "fim": 19.16,
+     "p": 0.84
+    },
+    {
+     "w": "meio",
+     "ini": 19.16,
+     "fim": 19.7,
+     "p": 0.84
+    },
+    {
+     "w": "a",
+     "ini": 19.7,
+     "fim": 19.88,
+     "p": 0.96
+    },
+    {
+     "w": "meio.",
+     "ini": 19.88,
+     "fim": 20.12,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "texto": "Ué, então fecha a porta. Muro não serve pra isso?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.14,
+   "texto": "Ué, então fecha a porta. Muro não serve pra isso?",
+   "palavras": [
+    {
+     "w": "Ué,",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.9
+    },
+    {
+     "w": "então",
+     "ini": 0.64,
+     "fim": 0.74,
+     "p": 1.0
+    },
+    {
+     "w": "fecha",
+     "ini": 0.74,
+     "fim": 1.12,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 1.12,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "porta.",
+     "ini": 1.22,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "Muro",
+     "ini": 1.92,
+     "fim": 2.26,
+     "p": 0.69
+    },
+    {
+     "w": "não",
+     "ini": 2.26,
+     "fim": 2.4,
+     "p": 0.98
+    },
+    {
+     "w": "serve",
+     "ini": 2.4,
+     "fim": 2.66,
+     "p": 1.0
+    },
+    {
+     "w": "pra",
+     "ini": 2.66,
+     "fim": 2.88,
+     "p": 0.48
+    },
+    {
+     "w": "isso?",
+     "ini": 2.88,
+     "fim": 3.14,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "texto": "12 piscinas olímpicas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.78,
+   "texto": "12 piscinas olímpicas.",
+   "palavras": [
+    {
+     "w": "12",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.5
+    },
+    {
+     "w": "piscinas",
+     "ini": 0.44,
+     "fim": 1.02,
+     "p": 0.82
+    },
+    {
+     "w": "olímpicas.",
+     "ini": 1.02,
+     "fim": 1.78,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

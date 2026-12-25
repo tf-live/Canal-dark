@@ -1,0 +1,388 @@
+{
+ "texto": "Na seca de 2021, teve gente atravessando o Rio Paraná a pé, de um país para o outro, andando. Neste dezembro, o mesmo rio chegou 29 metros acima daquilo. É um prédio de dez andares, só de água. E logo ali tem um paredão, que todo mundo jura que segura essa enchente. Não segura, ele faz outra coisa.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.24,
+   "texto": "Na seca de 2021, teve gente atravessando o Rio Paraná a pé, de um país para o outro, andando.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.95
+    },
+    {
+     "w": "seca",
+     "ini": 0.14,
+     "fim": 0.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 0.48,
+     "fim": 0.62,
+     "p": 1.0
+    },
+    {
+     "w": "2021,",
+     "ini": 0.62,
+     "fim": 1.46,
+     "p": 1.0
+    },
+    {
+     "w": "teve",
+     "ini": 1.76,
+     "fim": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 2.02,
+     "fim": 2.34,
+     "p": 1.0
+    },
+    {
+     "w": "atravessando",
+     "ini": 2.34,
+     "fim": 3.0,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 3.0,
+     "fim": 3.14,
+     "p": 0.98
+    },
+    {
+     "w": "Rio",
+     "ini": 3.14,
+     "fim": 3.26,
+     "p": 0.73
+    },
+    {
+     "w": "Paraná",
+     "ini": 3.26,
+     "fim": 3.84,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 3.84,
+     "fim": 4.06,
+     "p": 0.67
+    },
+    {
+     "w": "pé,",
+     "ini": 4.06,
+     "fim": 4.44,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.82,
+     "fim": 5.08,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 5.08,
+     "fim": 5.18,
+     "p": 1.0
+    },
+    {
+     "w": "país",
+     "ini": 5.18,
+     "fim": 5.54,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 5.54,
+     "fim": 5.9,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 5.9,
+     "fim": 6.02,
+     "p": 0.92
+    },
+    {
+     "w": "outro,",
+     "ini": 6.02,
+     "fim": 6.32,
+     "p": 1.0
+    },
+    {
+     "w": "andando.",
+     "ini": 6.64,
+     "fim": 7.24,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 7.94,
+   "fim": 12.94,
+   "texto": "Neste dezembro, o mesmo rio chegou 29 metros acima daquilo.",
+   "palavras": [
+    {
+     "w": "Neste",
+     "ini": 7.94,
+     "fim": 8.28,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 8.28,
+     "fim": 8.9,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 9.14,
+     "fim": 9.28,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 9.28,
+     "fim": 9.6,
+     "p": 1.0
+    },
+    {
+     "w": "rio",
+     "ini": 9.6,
+     "fim": 10.0,
+     "p": 0.8
+    },
+    {
+     "w": "chegou",
+     "ini": 10.0,
+     "fim": 10.26,
+     "p": 1.0
+    },
+    {
+     "w": "29",
+     "ini": 10.26,
+     "fim": 11.2,
+     "p": 0.97
+    },
+    {
+     "w": "metros",
+     "ini": 11.2,
+     "fim": 11.84,
+     "p": 0.92
+    },
+    {
+     "w": "acima",
+     "ini": 11.84,
+     "fim": 12.44,
+     "p": 1.0
+    },
+    {
+     "w": "daquilo.",
+     "ini": 12.44,
+     "fim": 12.94,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 13.34,
+   "fim": 16.36,
+   "texto": "É um prédio de dez andares, só de água.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 13.34,
+     "fim": 13.46,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 13.46,
+     "fim": 13.56,
+     "p": 1.0
+    },
+    {
+     "w": "prédio",
+     "ini": 13.56,
+     "fim": 13.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.94,
+     "fim": 14.08,
+     "p": 1.0
+    },
+    {
+     "w": "dez",
+     "ini": 14.08,
+     "fim": 14.52,
+     "p": 0.51
+    },
+    {
+     "w": "andares,",
+     "ini": 14.52,
+     "fim": 15.04,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 15.46,
+     "fim": 15.82,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 15.82,
+     "fim": 16.0,
+     "p": 1.0
+    },
+    {
+     "w": "água.",
+     "ini": 16.0,
+     "fim": 16.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.88,
+   "fim": 21.1,
+   "texto": "E logo ali tem um paredão, que todo mundo jura que segura essa enchente.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 16.88,
+     "fim": 16.96,
+     "p": 0.97
+    },
+    {
+     "w": "logo",
+     "ini": 16.96,
+     "fim": 17.12,
+     "p": 0.95
+    },
+    {
+     "w": "ali",
+     "ini": 17.12,
+     "fim": 17.4,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 17.4,
+     "fim": 17.6,
+     "p": 0.96
+    },
+    {
+     "w": "um",
+     "ini": 17.6,
+     "fim": 17.78,
+     "p": 0.99
+    },
+    {
+     "w": "paredão,",
+     "ini": 17.78,
+     "fim": 18.22,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 18.46,
+     "fim": 18.56,
+     "p": 0.99
+    },
+    {
+     "w": "todo",
+     "ini": 18.56,
+     "fim": 18.92,
+     "p": 1.0
+    },
+    {
+     "w": "mundo",
+     "ini": 18.92,
+     "fim": 19.26,
+     "p": 0.98
+    },
+    {
+     "w": "jura",
+     "ini": 19.26,
+     "fim": 19.8,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 19.8,
+     "fim": 19.98,
+     "p": 1.0
+    },
+    {
+     "w": "segura",
+     "ini": 19.98,
+     "fim": 20.5,
+     "p": 0.93
+    },
+    {
+     "w": "essa",
+     "ini": 20.5,
+     "fim": 20.64,
+     "p": 0.79
+    },
+    {
+     "w": "enchente.",
+     "ini": 20.64,
+     "fim": 21.1,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.68,
+   "fim": 23.68,
+   "texto": "Não segura, ele faz outra coisa.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 21.68,
+     "fim": 21.84,
+     "p": 0.95
+    },
+    {
+     "w": "segura,",
+     "ini": 21.84,
+     "fim": 22.36,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 22.72,
+     "fim": 22.84,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 22.84,
+     "fim": 23.02,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 23.02,
+     "fim": 23.3,
+     "p": 1.0
+    },
+    {
+     "w": "coisa.",
+     "ini": 23.3,
+     "fim": 23.68,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

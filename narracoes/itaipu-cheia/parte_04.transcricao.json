@@ -1,0 +1,1226 @@
+{
+ "texto": "Era uma ilhazinha de pedra no meio do rio. A água batia e a pedra fazia som. Guarda essa pedra, porque ela volta no final. Até lá, três perguntas. De onde saiu tanta água? Por que Itaipu não fecha a porta? E o que ela faz, então, quando o rio vem bravo? Pode checar, é tudo verdade. Dezembro choveu como se alguém tivesse perdido o registro. Nos primeiros 20 dias, a região que alimenta a usina recebeu na média mais de 350 milímetros. Teve lugar que passou de 400. Milímetro parece pouco? Imagina um quadrado no chão de 1 metro por 1 metro. Agora joga 400 litros em cima. Boa parte da culpa tem nome de criança, El Ninho. E este, a própria Itaipu chama de muito forte. Mas o pior não estava na previsão. Na madrugada de sábado, dia 19, a chuva veio mais forte do que os modelos diziam. Em umas 10 horas, o lago sentiu. Naquele dia, chegaram a Itaipu 30.555 metros cúbicos de água, por segundo. E isso é a média do dia inteiro.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.66,
+   "texto": "Era uma ilhazinha de pedra no meio do rio.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.67
+    },
+    {
+     "w": "uma",
+     "ini": 0.16,
+     "fim": 0.34,
+     "p": 1.0
+    },
+    {
+     "w": "ilhazinha",
+     "ini": 0.34,
+     "fim": 0.9,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 0.9,
+     "fim": 1.06,
+     "p": 1.0
+    },
+    {
+     "w": "pedra",
+     "ini": 1.06,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 1.6,
+     "fim": 1.92,
+     "p": 0.81
+    },
+    {
+     "w": "meio",
+     "ini": 1.92,
+     "fim": 2.24,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 2.24,
+     "fim": 2.44,
+     "p": 0.99
+    },
+    {
+     "w": "rio.",
+     "ini": 2.44,
+     "fim": 2.66,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 3.14,
+   "fim": 5.82,
+   "texto": "A água batia e a pedra fazia som.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 3.14,
+     "fim": 3.32,
+     "p": 0.97
+    },
+    {
+     "w": "água",
+     "ini": 3.32,
+     "fim": 3.54,
+     "p": 0.99
+    },
+    {
+     "w": "batia",
+     "ini": 3.54,
+     "fim": 4.14,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 4.14,
+     "fim": 4.54,
+     "p": 0.76
+    },
+    {
+     "w": "a",
+     "ini": 4.54,
+     "fim": 4.64,
+     "p": 1.0
+    },
+    {
+     "w": "pedra",
+     "ini": 4.64,
+     "fim": 5.1,
+     "p": 1.0
+    },
+    {
+     "w": "fazia",
+     "ini": 5.1,
+     "fim": 5.5,
+     "p": 0.99
+    },
+    {
+     "w": "som.",
+     "ini": 5.5,
+     "fim": 5.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.28,
+   "fim": 8.72,
+   "texto": "Guarda essa pedra, porque ela volta no final.",
+   "palavras": [
+    {
+     "w": "Guarda",
+     "ini": 6.28,
+     "fim": 6.72,
+     "p": 0.96
+    },
+    {
+     "w": "essa",
+     "ini": 6.72,
+     "fim": 6.86,
+     "p": 0.96
+    },
+    {
+     "w": "pedra,",
+     "ini": 6.86,
+     "fim": 7.34,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 7.46,
+     "fim": 7.76,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 7.76,
+     "fim": 7.92,
+     "p": 1.0
+    },
+    {
+     "w": "volta",
+     "ini": 7.92,
+     "fim": 8.32,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 8.32,
+     "fim": 8.48,
+     "p": 0.99
+    },
+    {
+     "w": "final.",
+     "ini": 8.48,
+     "fim": 8.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.26,
+   "fim": 10.92,
+   "texto": "Até lá, três perguntas.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 9.26,
+     "fim": 9.48,
+     "p": 0.98
+    },
+    {
+     "w": "lá,",
+     "ini": 9.48,
+     "fim": 9.7,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 9.96,
+     "fim": 10.22,
+     "p": 0.8
+    },
+    {
+     "w": "perguntas.",
+     "ini": 10.22,
+     "fim": 10.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.44,
+   "fim": 13.08,
+   "texto": "De onde saiu tanta água?",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 11.44,
+     "fim": 11.56,
+     "p": 0.54
+    },
+    {
+     "w": "onde",
+     "ini": 11.56,
+     "fim": 11.72,
+     "p": 1.0
+    },
+    {
+     "w": "saiu",
+     "ini": 11.72,
+     "fim": 12.16,
+     "p": 0.99
+    },
+    {
+     "w": "tanta",
+     "ini": 12.16,
+     "fim": 12.52,
+     "p": 1.0
+    },
+    {
+     "w": "água?",
+     "ini": 12.52,
+     "fim": 13.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.56,
+   "fim": 15.58,
+   "texto": "Por que Itaipu não fecha a porta?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 13.56,
+     "fim": 13.68,
+     "p": 0.88
+    },
+    {
+     "w": "que",
+     "ini": 13.68,
+     "fim": 13.88,
+     "p": 0.96
+    },
+    {
+     "w": "Itaipu",
+     "ini": 13.88,
+     "fim": 14.46,
+     "p": 0.87
+    },
+    {
+     "w": "não",
+     "ini": 14.46,
+     "fim": 14.66,
+     "p": 1.0
+    },
+    {
+     "w": "fecha",
+     "ini": 14.66,
+     "fim": 15.14,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 15.14,
+     "fim": 15.34,
+     "p": 0.99
+    },
+    {
+     "w": "porta?",
+     "ini": 15.34,
+     "fim": 15.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.1,
+   "fim": 18.7,
+   "texto": "E o que ela faz, então, quando o rio vem bravo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 16.1,
+     "fim": 16.24,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 16.24,
+     "fim": 16.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 16.28,
+     "fim": 16.38,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 16.38,
+     "fim": 16.5,
+     "p": 0.99
+    },
+    {
+     "w": "faz,",
+     "ini": 16.5,
+     "fim": 16.86,
+     "p": 1.0
+    },
+    {
+     "w": "então,",
+     "ini": 16.92,
+     "fim": 17.24,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 17.46,
+     "fim": 17.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 17.66,
+     "fim": 17.86,
+     "p": 1.0
+    },
+    {
+     "w": "rio",
+     "ini": 17.86,
+     "fim": 18.0,
+     "p": 0.97
+    },
+    {
+     "w": "vem",
+     "ini": 18.0,
+     "fim": 18.18,
+     "p": 0.99
+    },
+    {
+     "w": "bravo?",
+     "ini": 18.18,
+     "fim": 18.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.24,
+   "fim": 21.2,
+   "texto": "Pode checar, é tudo verdade.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 19.24,
+     "fim": 19.5,
+     "p": 0.99
+    },
+    {
+     "w": "checar,",
+     "ini": 19.5,
+     "fim": 19.88,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 20.32,
+     "fim": 20.42,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 20.42,
+     "fim": 20.78,
+     "p": 0.99
+    },
+    {
+     "w": "verdade.",
+     "ini": 20.78,
+     "fim": 21.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.92,
+   "fim": 25.36,
+   "texto": "Dezembro choveu como se alguém tivesse perdido o registro.",
+   "palavras": [
+    {
+     "w": "Dezembro",
+     "ini": 21.92,
+     "fim": 22.48,
+     "p": 0.89
+    },
+    {
+     "w": "choveu",
+     "ini": 22.48,
+     "fim": 23.0,
+     "p": 0.78
+    },
+    {
+     "w": "como",
+     "ini": 23.0,
+     "fim": 23.16,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 23.16,
+     "fim": 23.32,
+     "p": 1.0
+    },
+    {
+     "w": "alguém",
+     "ini": 23.32,
+     "fim": 23.56,
+     "p": 1.0
+    },
+    {
+     "w": "tivesse",
+     "ini": 23.56,
+     "fim": 23.88,
+     "p": 0.98
+    },
+    {
+     "w": "perdido",
+     "ini": 23.88,
+     "fim": 24.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 24.66,
+     "fim": 24.78,
+     "p": 0.89
+    },
+    {
+     "w": "registro.",
+     "ini": 24.78,
+     "fim": 25.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.36,
+   "fim": 32.96,
+   "texto": "Nos primeiros 20 dias, a região que alimenta a usina recebeu na média mais de 350 milímetros.",
+   "palavras": [
+    {
+     "w": "Nos",
+     "ini": 25.36,
+     "fim": 25.78,
+     "p": 0.43
+    },
+    {
+     "w": "primeiros",
+     "ini": 25.78,
+     "fim": 26.2,
+     "p": 0.98
+    },
+    {
+     "w": "20",
+     "ini": 26.2,
+     "fim": 26.58,
+     "p": 0.96
+    },
+    {
+     "w": "dias,",
+     "ini": 26.58,
+     "fim": 27.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 27.4,
+     "fim": 27.48,
+     "p": 0.99
+    },
+    {
+     "w": "região",
+     "ini": 27.48,
+     "fim": 27.78,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 27.78,
+     "fim": 27.98,
+     "p": 0.99
+    },
+    {
+     "w": "alimenta",
+     "ini": 27.98,
+     "fim": 28.54,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 28.54,
+     "fim": 28.6,
+     "p": 0.98
+    },
+    {
+     "w": "usina",
+     "ini": 28.6,
+     "fim": 28.98,
+     "p": 0.97
+    },
+    {
+     "w": "recebeu",
+     "ini": 28.98,
+     "fim": 29.68,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 29.68,
+     "fim": 29.8,
+     "p": 0.58
+    },
+    {
+     "w": "média",
+     "ini": 29.8,
+     "fim": 30.18,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 30.18,
+     "fim": 30.7,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 30.7,
+     "fim": 30.94,
+     "p": 1.0
+    },
+    {
+     "w": "350",
+     "ini": 30.94,
+     "fim": 31.66,
+     "p": 0.98
+    },
+    {
+     "w": "milímetros.",
+     "ini": 31.66,
+     "fim": 32.96,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 33.4,
+   "fim": 35.28,
+   "texto": "Teve lugar que passou de 400.",
+   "palavras": [
+    {
+     "w": "Teve",
+     "ini": 33.4,
+     "fim": 33.62,
+     "p": 0.97
+    },
+    {
+     "w": "lugar",
+     "ini": 33.62,
+     "fim": 33.94,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 33.94,
+     "fim": 34.18,
+     "p": 0.98
+    },
+    {
+     "w": "passou",
+     "ini": 34.18,
+     "fim": 34.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 34.56,
+     "fim": 34.7,
+     "p": 0.99
+    },
+    {
+     "w": "400.",
+     "ini": 34.7,
+     "fim": 35.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 36.18,
+   "fim": 37.6,
+   "texto": "Milímetro parece pouco?",
+   "palavras": [
+    {
+     "w": "Milímetro",
+     "ini": 36.18,
+     "fim": 36.78,
+     "p": 0.91
+    },
+    {
+     "w": "parece",
+     "ini": 36.78,
+     "fim": 37.16,
+     "p": 0.58
+    },
+    {
+     "w": "pouco?",
+     "ini": 37.16,
+     "fim": 37.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.08,
+   "fim": 41.4,
+   "texto": "Imagina um quadrado no chão de 1 metro por 1 metro.",
+   "palavras": [
+    {
+     "w": "Imagina",
+     "ini": 38.08,
+     "fim": 38.54,
+     "p": 0.94
+    },
+    {
+     "w": "um",
+     "ini": 38.54,
+     "fim": 38.68,
+     "p": 0.97
+    },
+    {
+     "w": "quadrado",
+     "ini": 38.68,
+     "fim": 39.2,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 39.2,
+     "fim": 39.4,
+     "p": 0.98
+    },
+    {
+     "w": "chão",
+     "ini": 39.4,
+     "fim": 39.74,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 39.74,
+     "fim": 40.04,
+     "p": 0.93
+    },
+    {
+     "w": "1",
+     "ini": 40.04,
+     "fim": 40.26,
+     "p": 0.8
+    },
+    {
+     "w": "metro",
+     "ini": 40.26,
+     "fim": 40.58,
+     "p": 0.8
+    },
+    {
+     "w": "por",
+     "ini": 40.58,
+     "fim": 40.9,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 40.9,
+     "fim": 41.08,
+     "p": 0.96
+    },
+    {
+     "w": "metro.",
+     "ini": 41.08,
+     "fim": 41.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.76,
+   "fim": 44.48,
+   "texto": "Agora joga 400 litros em cima.",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 41.76,
+     "fim": 42.1,
+     "p": 0.99
+    },
+    {
+     "w": "joga",
+     "ini": 42.1,
+     "fim": 42.5,
+     "p": 0.77
+    },
+    {
+     "w": "400",
+     "ini": 42.5,
+     "fim": 43.14,
+     "p": 0.98
+    },
+    {
+     "w": "litros",
+     "ini": 43.14,
+     "fim": 43.94,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 43.94,
+     "fim": 44.16,
+     "p": 0.99
+    },
+    {
+     "w": "cima.",
+     "ini": 44.16,
+     "fim": 44.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.88,
+   "fim": 48.36,
+   "texto": "Boa parte da culpa tem nome de criança, El Ninho.",
+   "palavras": [
+    {
+     "w": "Boa",
+     "ini": 44.88,
+     "fim": 45.24,
+     "p": 0.99
+    },
+    {
+     "w": "parte",
+     "ini": 45.24,
+     "fim": 45.54,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 45.54,
+     "fim": 45.72,
+     "p": 0.99
+    },
+    {
+     "w": "culpa",
+     "ini": 45.72,
+     "fim": 46.04,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 46.04,
+     "fim": 46.36,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 46.36,
+     "fim": 46.64,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 46.64,
+     "fim": 46.8,
+     "p": 1.0
+    },
+    {
+     "w": "criança,",
+     "ini": 46.8,
+     "fim": 47.16,
+     "p": 1.0
+    },
+    {
+     "w": "El",
+     "ini": 47.7,
+     "fim": 47.94,
+     "p": 0.62
+    },
+    {
+     "w": "Ninho.",
+     "ini": 47.94,
+     "fim": 48.36,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 48.78,
+   "fim": 52.22,
+   "texto": "E este, a própria Itaipu chama de muito forte.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 48.78,
+     "fim": 48.98,
+     "p": 0.91
+    },
+    {
+     "w": "este,",
+     "ini": 48.98,
+     "fim": 49.24,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 49.5,
+     "fim": 49.6,
+     "p": 0.98
+    },
+    {
+     "w": "própria",
+     "ini": 49.6,
+     "fim": 50.02,
+     "p": 1.0
+    },
+    {
+     "w": "Itaipu",
+     "ini": 50.02,
+     "fim": 50.6,
+     "p": 0.85
+    },
+    {
+     "w": "chama",
+     "ini": 50.6,
+     "fim": 50.98,
+     "p": 0.77
+    },
+    {
+     "w": "de",
+     "ini": 50.98,
+     "fim": 51.2,
+     "p": 0.9
+    },
+    {
+     "w": "muito",
+     "ini": 51.2,
+     "fim": 51.68,
+     "p": 0.3
+    },
+    {
+     "w": "forte.",
+     "ini": 51.68,
+     "fim": 52.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 52.64,
+   "fim": 54.82,
+   "texto": "Mas o pior não estava na previsão.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 52.64,
+     "fim": 52.88,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 52.88,
+     "fim": 53.02,
+     "p": 0.97
+    },
+    {
+     "w": "pior",
+     "ini": 53.02,
+     "fim": 53.26,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 53.26,
+     "fim": 53.68,
+     "p": 0.61
+    },
+    {
+     "w": "estava",
+     "ini": 53.68,
+     "fim": 54.12,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 54.12,
+     "fim": 54.3,
+     "p": 1.0
+    },
+    {
+     "w": "previsão.",
+     "ini": 54.3,
+     "fim": 54.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.82,
+   "fim": 60.64,
+   "texto": "Na madrugada de sábado, dia 19, a chuva veio mais forte do que os modelos diziam.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 54.82,
+     "fim": 55.3,
+     "p": 0.91
+    },
+    {
+     "w": "madrugada",
+     "ini": 55.3,
+     "fim": 55.8,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 55.8,
+     "fim": 55.96,
+     "p": 1.0
+    },
+    {
+     "w": "sábado,",
+     "ini": 55.96,
+     "fim": 56.48,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 56.72,
+     "fim": 56.82,
+     "p": 0.99
+    },
+    {
+     "w": "19,",
+     "ini": 56.82,
+     "fim": 57.34,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 57.86,
+     "fim": 57.92,
+     "p": 1.0
+    },
+    {
+     "w": "chuva",
+     "ini": 57.92,
+     "fim": 58.22,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 58.22,
+     "fim": 58.44,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 58.44,
+     "fim": 58.78,
+     "p": 1.0
+    },
+    {
+     "w": "forte",
+     "ini": 58.78,
+     "fim": 59.3,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 59.3,
+     "fim": 59.48,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 59.48,
+     "fim": 59.58,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 59.58,
+     "fim": 59.7,
+     "p": 1.0
+    },
+    {
+     "w": "modelos",
+     "ini": 59.7,
+     "fim": 60.18,
+     "p": 0.99
+    },
+    {
+     "w": "diziam.",
+     "ini": 60.18,
+     "fim": 60.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 60.98,
+   "fim": 63.46,
+   "texto": "Em umas 10 horas, o lago sentiu.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 60.98,
+     "fim": 61.12,
+     "p": 0.99
+    },
+    {
+     "w": "umas",
+     "ini": 61.12,
+     "fim": 61.34,
+     "p": 0.99
+    },
+    {
+     "w": "10",
+     "ini": 61.34,
+     "fim": 61.72,
+     "p": 0.64
+    },
+    {
+     "w": "horas,",
+     "ini": 61.72,
+     "fim": 62.16,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 62.56,
+     "fim": 62.62,
+     "p": 1.0
+    },
+    {
+     "w": "lago",
+     "ini": 62.62,
+     "fim": 62.96,
+     "p": 0.92
+    },
+    {
+     "w": "sentiu.",
+     "ini": 62.96,
+     "fim": 63.46,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 63.84,
+   "fim": 71.34,
+   "texto": "Naquele dia, chegaram a Itaipu 30.555 metros cúbicos de água, por segundo.",
+   "palavras": [
+    {
+     "w": "Naquele",
+     "ini": 63.84,
+     "fim": 64.16,
+     "p": 0.99
+    },
+    {
+     "w": "dia,",
+     "ini": 64.16,
+     "fim": 64.54,
+     "p": 1.0
+    },
+    {
+     "w": "chegaram",
+     "ini": 64.88,
+     "fim": 65.28,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 65.28,
+     "fim": 65.38,
+     "p": 0.72
+    },
+    {
+     "w": "Itaipu",
+     "ini": 65.38,
+     "fim": 65.88,
+     "p": 0.88
+    },
+    {
+     "w": "30",
+     "ini": 65.88,
+     "fim": 66.44,
+     "p": 0.86
+    },
+    {
+     "w": ".555",
+     "ini": 66.44,
+     "fim": 68.46,
+     "p": 0.97
+    },
+    {
+     "w": "metros",
+     "ini": 68.46,
+     "fim": 68.84,
+     "p": 0.66
+    },
+    {
+     "w": "cúbicos",
+     "ini": 68.84,
+     "fim": 69.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 69.62,
+     "fim": 69.84,
+     "p": 1.0
+    },
+    {
+     "w": "água,",
+     "ini": 69.84,
+     "fim": 70.18,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 70.44,
+     "fim": 70.7,
+     "p": 1.0
+    },
+    {
+     "w": "segundo.",
+     "ini": 70.7,
+     "fim": 71.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 71.84,
+   "fim": 74.04,
+   "texto": "E isso é a média do dia inteiro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 71.84,
+     "fim": 72.0,
+     "p": 0.66
+    },
+    {
+     "w": "isso",
+     "ini": 72.0,
+     "fim": 72.28,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 72.28,
+     "fim": 72.56,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 72.56,
+     "fim": 72.66,
+     "p": 0.96
+    },
+    {
+     "w": "média",
+     "ini": 72.66,
+     "fim": 73.04,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 73.04,
+     "fim": 73.28,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 73.28,
+     "fim": 73.58,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro.",
+     "ini": 73.58,
+     "fim": 74.04,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

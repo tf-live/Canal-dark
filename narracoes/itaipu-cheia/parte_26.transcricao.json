@@ -1,0 +1,140 @@
+{
+ "texto": "Anos 60. Brasil e Paraguai discutiam de quem era um pedaço da fronteira, e dentro dele estava sete quedas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.94,
+   "texto": "Anos 60.",
+   "palavras": [
+    {
+     "w": "Anos",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.69
+    },
+    {
+     "w": "60.",
+     "ini": 0.38,
+     "fim": 0.94,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 1.5,
+   "fim": 7.86,
+   "texto": "Brasil e Paraguai discutiam de quem era um pedaço da fronteira, e dentro dele estava",
+   "palavras": [
+    {
+     "w": "Brasil",
+     "ini": 1.5,
+     "fim": 2.04,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 2.04,
+     "fim": 2.18,
+     "p": 1.0
+    },
+    {
+     "w": "Paraguai",
+     "ini": 2.18,
+     "fim": 2.76,
+     "p": 0.96
+    },
+    {
+     "w": "discutiam",
+     "ini": 2.76,
+     "fim": 3.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.48,
+     "fim": 3.64,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 3.64,
+     "fim": 3.96,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 3.96,
+     "fim": 4.26,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 4.26,
+     "fim": 4.36,
+     "p": 0.99
+    },
+    {
+     "w": "pedaço",
+     "ini": 4.36,
+     "fim": 4.82,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 4.82,
+     "fim": 4.94,
+     "p": 1.0
+    },
+    {
+     "w": "fronteira,",
+     "ini": 4.94,
+     "fim": 5.6,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 5.94,
+     "fim": 6.26,
+     "p": 0.99
+    },
+    {
+     "w": "dentro",
+     "ini": 6.26,
+     "fim": 6.8,
+     "p": 0.63
+    },
+    {
+     "w": "dele",
+     "ini": 6.8,
+     "fim": 7.24,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 7.24,
+     "fim": 7.86,
+     "p": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 7.86,
+   "fim": 8.9,
+   "texto": "sete quedas.",
+   "palavras": [
+    {
+     "w": "sete",
+     "ini": 7.86,
+     "fim": 8.4,
+     "p": 0.87
+    },
+    {
+     "w": "quedas.",
+     "ini": 8.4,
+     "fim": 8.9,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

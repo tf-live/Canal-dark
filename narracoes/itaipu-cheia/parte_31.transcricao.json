@@ -1,0 +1,36 @@
+{
+ "texto": "Porque é de dia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.94,
+   "texto": "Porque é de dia.",
+   "palavras": [
+    {
+     "w": "Porque",
+     "ini": 0.0,
+     "fim": 0.36,
+     "p": 0.42
+    },
+    {
+     "w": "é",
+     "ini": 0.36,
+     "fim": 0.56,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 0.56,
+     "fim": 0.62,
+     "p": 0.69
+    },
+    {
+     "w": "dia.",
+     "ini": 0.62,
+     "fim": 0.94,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

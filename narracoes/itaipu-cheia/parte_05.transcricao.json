@@ -1,0 +1,66 @@
+{
+ "texto": "Tá. E quanto é isso em língua de gente?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.86,
+   "texto": "Tá. E quanto é isso em língua de gente?",
+   "palavras": [
+    {
+     "w": "Tá.",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.53
+    },
+    {
+     "w": "E",
+     "ini": 0.86,
+     "fim": 1.02,
+     "p": 0.97
+    },
+    {
+     "w": "quanto",
+     "ini": 1.02,
+     "fim": 1.5,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.5,
+     "fim": 1.72,
+     "p": 0.98
+    },
+    {
+     "w": "isso",
+     "ini": 1.72,
+     "fim": 1.98,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 1.98,
+     "fim": 2.16,
+     "p": 0.71
+    },
+    {
+     "w": "língua",
+     "ini": 2.16,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 2.48,
+     "fim": 2.62,
+     "p": 0.95
+    },
+    {
+     "w": "gente?",
+     "ini": 2.62,
+     "fim": 2.86,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

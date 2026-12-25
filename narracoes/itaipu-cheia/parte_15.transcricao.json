@@ -1,0 +1,108 @@
+{
+ "texto": "Se o Taipur trancasse tudo naquele sábado, o lago subiria 1 metro a cada 12 horas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.86,
+   "texto": "Se o Taipur trancasse tudo naquele sábado, o lago subiria 1 metro a cada 12 horas.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 0.22,
+     "fim": 0.42,
+     "p": 0.16
+    },
+    {
+     "w": "Taipur",
+     "ini": 0.42,
+     "fim": 0.72,
+     "p": 0.68
+    },
+    {
+     "w": "trancasse",
+     "ini": 0.72,
+     "fim": 1.18,
+     "p": 0.91
+    },
+    {
+     "w": "tudo",
+     "ini": 1.18,
+     "fim": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "naquele",
+     "ini": 1.62,
+     "fim": 2.04,
+     "p": 0.99
+    },
+    {
+     "w": "sábado,",
+     "ini": 2.04,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 2.94,
+     "fim": 3.0,
+     "p": 0.99
+    },
+    {
+     "w": "lago",
+     "ini": 3.0,
+     "fim": 3.28,
+     "p": 0.7
+    },
+    {
+     "w": "subiria",
+     "ini": 3.28,
+     "fim": 3.8,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 3.8,
+     "fim": 4.16,
+     "p": 0.84
+    },
+    {
+     "w": "metro",
+     "ini": 4.16,
+     "fim": 4.52,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 4.52,
+     "fim": 4.76,
+     "p": 0.98
+    },
+    {
+     "w": "cada",
+     "ini": 4.76,
+     "fim": 4.98,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 4.98,
+     "fim": 5.52,
+     "p": 1.0
+    },
+    {
+     "w": "horas.",
+     "ini": 5.52,
+     "fim": 5.86,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

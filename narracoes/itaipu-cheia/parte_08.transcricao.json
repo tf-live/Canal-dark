@@ -1,0 +1,24 @@
+{
+ "texto": "por segundo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.66,
+   "texto": "por segundo.",
+   "palavras": [
+    {
+     "w": "por",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.87
+    },
+    {
+     "w": "segundo.",
+     "ini": 0.26,
+     "fim": 0.66,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

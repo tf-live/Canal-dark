@@ -1,0 +1,158 @@
+{
+ "texto": "O Lago é maior que toda área urbana da capital paulista. Tem que caber, né? Por isso, a gente fez a conta.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.4,
+   "texto": "O Lago é maior que toda área urbana da capital paulista.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.71
+    },
+    {
+     "w": "Lago",
+     "ini": 0.12,
+     "fim": 0.46,
+     "p": 0.75
+    },
+    {
+     "w": "é",
+     "ini": 0.46,
+     "fim": 0.58,
+     "p": 0.99
+    },
+    {
+     "w": "maior",
+     "ini": 0.58,
+     "fim": 0.84,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 0.84,
+     "fim": 1.02,
+     "p": 0.98
+    },
+    {
+     "w": "toda",
+     "ini": 1.02,
+     "fim": 1.46,
+     "p": 0.98
+    },
+    {
+     "w": "área",
+     "ini": 1.46,
+     "fim": 1.92,
+     "p": 0.53
+    },
+    {
+     "w": "urbana",
+     "ini": 1.92,
+     "fim": 2.42,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 2.42,
+     "fim": 2.5,
+     "p": 0.99
+    },
+    {
+     "w": "capital",
+     "ini": 2.5,
+     "fim": 2.86,
+     "p": 0.85
+    },
+    {
+     "w": "paulista.",
+     "ini": 2.86,
+     "fim": 3.4,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 3.78,
+   "fim": 4.76,
+   "texto": "Tem que caber, né?",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 3.78,
+     "fim": 4.04,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 4.04,
+     "fim": 4.16,
+     "p": 1.0
+    },
+    {
+     "w": "caber,",
+     "ini": 4.16,
+     "fim": 4.62,
+     "p": 0.99
+    },
+    {
+     "w": "né?",
+     "ini": 4.68,
+     "fim": 4.76,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 5.2,
+   "fim": 6.74,
+   "texto": "Por isso, a gente fez a conta.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 5.2,
+     "fim": 5.36,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 5.36,
+     "fim": 5.66,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 5.82,
+     "fim": 5.94,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 5.94,
+     "fim": 6.1,
+     "p": 1.0
+    },
+    {
+     "w": "fez",
+     "ini": 6.1,
+     "fim": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 6.34,
+     "fim": 6.46,
+     "p": 0.99
+    },
+    {
+     "w": "conta.",
+     "ini": 6.46,
+     "fim": 6.74,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

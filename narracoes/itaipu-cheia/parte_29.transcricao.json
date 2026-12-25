@@ -1,0 +1,42 @@
+{
+ "texto": "A cachoeira estava no caminho.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.74,
+   "texto": "A cachoeira estava no caminho.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.6
+    },
+    {
+     "w": "cachoeira",
+     "ini": 0.44,
+     "fim": 1.26,
+     "p": 0.91
+    },
+    {
+     "w": "estava",
+     "ini": 1.26,
+     "fim": 2.18,
+     "p": 0.89
+    },
+    {
+     "w": "no",
+     "ini": 2.18,
+     "fim": 2.46,
+     "p": 0.99
+    },
+    {
+     "w": "caminho.",
+     "ini": 2.46,
+     "fim": 2.74,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

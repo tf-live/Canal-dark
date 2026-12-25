@@ -1,0 +1,72 @@
+{
+ "texto": "Não, só vir a luz a que passa na turbina.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.1,
+   "texto": "Não, só vir a luz a que passa na turbina.",
+   "palavras": [
+    {
+     "w": "Não,",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.83
+    },
+    {
+     "w": "só",
+     "ini": 0.66,
+     "fim": 0.88,
+     "p": 0.98
+    },
+    {
+     "w": "vir",
+     "ini": 0.88,
+     "fim": 1.14,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 1.14,
+     "fim": 1.26,
+     "p": 0.48
+    },
+    {
+     "w": "luz",
+     "ini": 1.26,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 1.54,
+     "fim": 1.88,
+     "p": 0.86
+    },
+    {
+     "w": "que",
+     "ini": 1.88,
+     "fim": 1.98,
+     "p": 1.0
+    },
+    {
+     "w": "passa",
+     "ini": 1.98,
+     "fim": 2.38,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 2.38,
+     "fim": 2.54,
+     "p": 0.99
+    },
+    {
+     "w": "turbina.",
+     "ini": 2.54,
+     "fim": 3.1,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

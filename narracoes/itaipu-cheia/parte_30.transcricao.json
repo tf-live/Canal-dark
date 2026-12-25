@@ -1,0 +1,2483 @@
+{
+ "texto": "Subiram o paredão. Foi concreto para 210 maracanãs e ferro para 380 torres Eiffel. Por uns 20 anos, foi a usina mais potente do mundo, até a China fazer uma maior. Em 13 de outubro de 1982, a passagem do rio foi fechada. Sem saída, a água começou a subir. Em 14 dias, sete quedas parou de fazer barulho. Os bichos saíram de barco. Foram mais de 36 mil animais resgatados. E gente também teve de sair. Cerca de 40 mil pessoas deixaram casa, roça, escola e igreja. No meio delas, famílias Hava Guarani, o povo que fala a língua que deu nome à usina. Hoje, metade da energia é de cada país. E mais de três quartos da luz do Paraguai vem dali. Então pronto. Com um lago desses, acabou a preocupação com água, certo? Errado. Em 2021, faltou. A régua da ponte marcou 92 metros. É daquela seca a história de atravessar a pé. Em 2026, sobrou. O muro não faz chover e também não faz parar. E quem sente primeiro é quem mora na beira. Em Ciudad del Este, no Paraguai, a água entrou nos bairros mais baixos. San Rafael, San Agustín, Remancito. No dia 22, mais de 170 famílias dali estavam em abrigos. O governo Paraguai declarou catástrofe climática no país inteiro. São pelo menos 26 mortos. Mais de 200 mil pessoas tiveram de deixar suas casas. Na Argentina, quase 10 mil passaram a noite de natal longe da própria cama. Nem toda essa água passou por Itaipu. O rio Paraguai também transbordou. Mas a temporada de chuva é a mesma. E chuva não para na fronteira. Então o que Itaipu faz se não segura? Ela escolhe a hora. Em outubro, os técnicos baixaram o lago antes da chuva. De propósito. Assim, com o iguaço cheio, dava para soltar menos. A ideia era não deixar os dois rios chegarem juntos na esquina. Em novembro, com o rio subindo, o plano foi fechar o vertedor às 6 da tarde e abrir de novo só de manhã. Neste natal, de novo. Vinha chuva prevista, do dia 26 ao dia 28. Abriram o espaço no lago antes dela. E tem um detalhe no meio de um aviso técnico que quase ninguém comentou. Quando precisam soltar mais água, eles concentram o aumento durante o dia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.76,
+   "texto": "Subiram o paredão. Foi concreto para 210 maracanãs e ferro para 380 torres Eiffel.",
+   "palavras": [
+    {
+     "w": "Subiram",
+     "ini": 0.0,
+     "fim": 0.54,
+     "p": 0.59
+    },
+    {
+     "w": "o",
+     "ini": 0.54,
+     "fim": 0.74,
+     "p": 0.97
+    },
+    {
+     "w": "paredão.",
+     "ini": 0.74,
+     "fim": 1.16,
+     "p": 0.93
+    },
+    {
+     "w": "Foi",
+     "ini": 1.44,
+     "fim": 1.74,
+     "p": 0.99
+    },
+    {
+     "w": "concreto",
+     "ini": 1.74,
+     "fim": 2.28,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 2.28,
+     "fim": 2.58,
+     "p": 1.0
+    },
+    {
+     "w": "210",
+     "ini": 2.58,
+     "fim": 3.2,
+     "p": 0.96
+    },
+    {
+     "w": "maracanãs",
+     "ini": 3.2,
+     "fim": 4.72,
+     "p": 0.82
+    },
+    {
+     "w": "e",
+     "ini": 4.72,
+     "fim": 4.84,
+     "p": 0.64
+    },
+    {
+     "w": "ferro",
+     "ini": 4.84,
+     "fim": 5.32,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 5.32,
+     "fim": 5.56,
+     "p": 0.98
+    },
+    {
+     "w": "380",
+     "ini": 5.56,
+     "fim": 6.8,
+     "p": 0.98
+    },
+    {
+     "w": "torres",
+     "ini": 6.8,
+     "fim": 7.36,
+     "p": 0.88
+    },
+    {
+     "w": "Eiffel.",
+     "ini": 7.36,
+     "fim": 7.76,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 8.24,
+   "fim": 13.72,
+   "texto": "Por uns 20 anos, foi a usina mais potente do mundo, até a China fazer uma maior.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 8.24,
+     "fim": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "uns",
+     "ini": 8.4,
+     "fim": 8.6,
+     "p": 0.99
+    },
+    {
+     "w": "20",
+     "ini": 8.6,
+     "fim": 8.98,
+     "p": 0.98
+    },
+    {
+     "w": "anos,",
+     "ini": 8.98,
+     "fim": 9.4,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 9.7,
+     "fim": 9.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 9.78,
+     "fim": 9.92,
+     "p": 0.98
+    },
+    {
+     "w": "usina",
+     "ini": 9.92,
+     "fim": 10.24,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 10.24,
+     "fim": 10.66,
+     "p": 1.0
+    },
+    {
+     "w": "potente",
+     "ini": 10.66,
+     "fim": 11.2,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 11.2,
+     "fim": 11.44,
+     "p": 1.0
+    },
+    {
+     "w": "mundo,",
+     "ini": 11.44,
+     "fim": 11.82,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 12.06,
+     "fim": 12.42,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 12.42,
+     "fim": 12.7,
+     "p": 0.97
+    },
+    {
+     "w": "China",
+     "ini": 12.7,
+     "fim": 12.88,
+     "p": 0.99
+    },
+    {
+     "w": "fazer",
+     "ini": 12.88,
+     "fim": 13.2,
+     "p": 0.82
+    },
+    {
+     "w": "uma",
+     "ini": 13.2,
+     "fim": 13.4,
+     "p": 0.98
+    },
+    {
+     "w": "maior.",
+     "ini": 13.4,
+     "fim": 13.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.24,
+   "fim": 22.32,
+   "texto": "Em 13 de outubro de 1982, a passagem do rio foi fechada. Sem saída, a água começou a subir.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 14.24,
+     "fim": 14.38,
+     "p": 1.0
+    },
+    {
+     "w": "13",
+     "ini": 14.38,
+     "fim": 14.76,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 14.76,
+     "fim": 14.96,
+     "p": 1.0
+    },
+    {
+     "w": "outubro",
+     "ini": 14.96,
+     "fim": 15.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.42,
+     "fim": 15.64,
+     "p": 0.99
+    },
+    {
+     "w": "1982,",
+     "ini": 15.64,
+     "fim": 16.7,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 17.68,
+     "fim": 17.74,
+     "p": 0.99
+    },
+    {
+     "w": "passagem",
+     "ini": 17.74,
+     "fim": 18.3,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 18.3,
+     "fim": 18.4,
+     "p": 0.99
+    },
+    {
+     "w": "rio",
+     "ini": 18.4,
+     "fim": 18.64,
+     "p": 0.76
+    },
+    {
+     "w": "foi",
+     "ini": 18.64,
+     "fim": 18.86,
+     "p": 1.0
+    },
+    {
+     "w": "fechada.",
+     "ini": 18.86,
+     "fim": 19.42,
+     "p": 1.0
+    },
+    {
+     "w": "Sem",
+     "ini": 19.9,
+     "fim": 20.12,
+     "p": 0.99
+    },
+    {
+     "w": "saída,",
+     "ini": 20.12,
+     "fim": 20.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.02,
+     "fim": 21.1,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 21.1,
+     "fim": 21.4,
+     "p": 1.0
+    },
+    {
+     "w": "começou",
+     "ini": 21.4,
+     "fim": 21.94,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 21.94,
+     "fim": 22.06,
+     "p": 1.0
+    },
+    {
+     "w": "subir.",
+     "ini": 22.06,
+     "fim": 22.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.0,
+   "fim": 28.7,
+   "texto": "Em 14 dias, sete quedas parou de fazer barulho. Os bichos saíram de barco.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 23.0,
+     "fim": 23.12,
+     "p": 1.0
+    },
+    {
+     "w": "14",
+     "ini": 23.12,
+     "fim": 23.56,
+     "p": 0.99
+    },
+    {
+     "w": "dias,",
+     "ini": 23.56,
+     "fim": 24.02,
+     "p": 0.99
+    },
+    {
+     "w": "sete",
+     "ini": 24.52,
+     "fim": 24.9,
+     "p": 0.75
+    },
+    {
+     "w": "quedas",
+     "ini": 24.9,
+     "fim": 25.24,
+     "p": 0.97
+    },
+    {
+     "w": "parou",
+     "ini": 25.24,
+     "fim": 25.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 25.68,
+     "fim": 25.82,
+     "p": 0.99
+    },
+    {
+     "w": "fazer",
+     "ini": 25.82,
+     "fim": 26.14,
+     "p": 1.0
+    },
+    {
+     "w": "barulho.",
+     "ini": 26.14,
+     "fim": 26.58,
+     "p": 1.0
+    },
+    {
+     "w": "Os",
+     "ini": 27.04,
+     "fim": 27.24,
+     "p": 0.99
+    },
+    {
+     "w": "bichos",
+     "ini": 27.24,
+     "fim": 27.66,
+     "p": 0.98
+    },
+    {
+     "w": "saíram",
+     "ini": 27.66,
+     "fim": 28.14,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 28.14,
+     "fim": 28.3,
+     "p": 1.0
+    },
+    {
+     "w": "barco.",
+     "ini": 28.3,
+     "fim": 28.7,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 28.7,
+   "fim": 34.32,
+   "texto": "Foram mais de 36 mil animais resgatados. E gente também teve de sair.",
+   "palavras": [
+    {
+     "w": "Foram",
+     "ini": 28.7,
+     "fim": 29.32,
+     "p": 0.59
+    },
+    {
+     "w": "mais",
+     "ini": 29.32,
+     "fim": 29.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 29.56,
+     "fim": 29.74,
+     "p": 1.0
+    },
+    {
+     "w": "36",
+     "ini": 29.74,
+     "fim": 30.56,
+     "p": 0.97
+    },
+    {
+     "w": "mil",
+     "ini": 30.56,
+     "fim": 31.0,
+     "p": 0.96
+    },
+    {
+     "w": "animais",
+     "ini": 31.0,
+     "fim": 31.54,
+     "p": 1.0
+    },
+    {
+     "w": "resgatados.",
+     "ini": 31.54,
+     "fim": 32.24,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 32.7,
+     "fim": 32.9,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 32.9,
+     "fim": 33.2,
+     "p": 0.95
+    },
+    {
+     "w": "também",
+     "ini": 33.2,
+     "fim": 33.62,
+     "p": 0.98
+    },
+    {
+     "w": "teve",
+     "ini": 33.62,
+     "fim": 33.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.92,
+     "fim": 34.06,
+     "p": 1.0
+    },
+    {
+     "w": "sair.",
+     "ini": 34.06,
+     "fim": 34.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.78,
+   "fim": 40.0,
+   "texto": "Cerca de 40 mil pessoas deixaram casa, roça, escola e igreja.",
+   "palavras": [
+    {
+     "w": "Cerca",
+     "ini": 34.78,
+     "fim": 35.08,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 35.08,
+     "fim": 35.24,
+     "p": 0.99
+    },
+    {
+     "w": "40",
+     "ini": 35.24,
+     "fim": 35.62,
+     "p": 0.94
+    },
+    {
+     "w": "mil",
+     "ini": 35.62,
+     "fim": 36.1,
+     "p": 0.99
+    },
+    {
+     "w": "pessoas",
+     "ini": 36.1,
+     "fim": 36.56,
+     "p": 1.0
+    },
+    {
+     "w": "deixaram",
+     "ini": 36.56,
+     "fim": 37.1,
+     "p": 0.99
+    },
+    {
+     "w": "casa,",
+     "ini": 37.1,
+     "fim": 37.52,
+     "p": 0.99
+    },
+    {
+     "w": "roça,",
+     "ini": 38.02,
+     "fim": 38.4,
+     "p": 0.86
+    },
+    {
+     "w": "escola",
+     "ini": 38.62,
+     "fim": 39.1,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 39.1,
+     "fim": 39.54,
+     "p": 0.67
+    },
+    {
+     "w": "igreja.",
+     "ini": 39.54,
+     "fim": 40.0,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 40.42,
+   "fim": 45.66,
+   "texto": "No meio delas, famílias Hava Guarani, o povo que fala a língua que deu nome à usina.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 40.42,
+     "fim": 40.6,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 40.6,
+     "fim": 40.74,
+     "p": 1.0
+    },
+    {
+     "w": "delas,",
+     "ini": 40.74,
+     "fim": 41.16,
+     "p": 1.0
+    },
+    {
+     "w": "famílias",
+     "ini": 41.5,
+     "fim": 41.94,
+     "p": 0.84
+    },
+    {
+     "w": "Hava",
+     "ini": 41.94,
+     "fim": 42.26,
+     "p": 0.4
+    },
+    {
+     "w": "Guarani,",
+     "ini": 42.26,
+     "fim": 42.76,
+     "p": 0.69
+    },
+    {
+     "w": "o",
+     "ini": 43.18,
+     "fim": 43.36,
+     "p": 0.99
+    },
+    {
+     "w": "povo",
+     "ini": 43.36,
+     "fim": 43.64,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 43.64,
+     "fim": 43.86,
+     "p": 1.0
+    },
+    {
+     "w": "fala",
+     "ini": 43.86,
+     "fim": 44.12,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 44.12,
+     "fim": 44.32,
+     "p": 0.98
+    },
+    {
+     "w": "língua",
+     "ini": 44.32,
+     "fim": 44.62,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 44.62,
+     "fim": 44.78,
+     "p": 1.0
+    },
+    {
+     "w": "deu",
+     "ini": 44.78,
+     "fim": 44.92,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 44.92,
+     "fim": 45.22,
+     "p": 0.91
+    },
+    {
+     "w": "à",
+     "ini": 45.22,
+     "fim": 45.32,
+     "p": 0.71
+    },
+    {
+     "w": "usina.",
+     "ini": 45.32,
+     "fim": 45.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.1,
+   "fim": 52.34,
+   "texto": "Hoje, metade da energia é de cada país. E mais de três quartos da luz do Paraguai vem dali.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 46.1,
+     "fim": 46.4,
+     "p": 1.0
+    },
+    {
+     "w": "metade",
+     "ini": 46.72,
+     "fim": 47.18,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 47.18,
+     "fim": 47.36,
+     "p": 1.0
+    },
+    {
+     "w": "energia",
+     "ini": 47.36,
+     "fim": 47.8,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 47.8,
+     "fim": 48.1,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 48.1,
+     "fim": 48.2,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 48.2,
+     "fim": 48.52,
+     "p": 1.0
+    },
+    {
+     "w": "país.",
+     "ini": 48.52,
+     "fim": 48.9,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 49.36,
+     "fim": 49.52,
+     "p": 0.94
+    },
+    {
+     "w": "mais",
+     "ini": 49.52,
+     "fim": 49.68,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 49.68,
+     "fim": 49.86,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 49.86,
+     "fim": 50.16,
+     "p": 0.75
+    },
+    {
+     "w": "quartos",
+     "ini": 50.16,
+     "fim": 50.72,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 50.72,
+     "fim": 50.88,
+     "p": 0.99
+    },
+    {
+     "w": "luz",
+     "ini": 50.88,
+     "fim": 51.1,
+     "p": 0.81
+    },
+    {
+     "w": "do",
+     "ini": 51.1,
+     "fim": 51.22,
+     "p": 0.99
+    },
+    {
+     "w": "Paraguai",
+     "ini": 51.22,
+     "fim": 51.76,
+     "p": 0.95
+    },
+    {
+     "w": "vem",
+     "ini": 51.76,
+     "fim": 52.08,
+     "p": 0.67
+    },
+    {
+     "w": "dali.",
+     "ini": 52.08,
+     "fim": 52.34,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 52.78,
+   "fim": 57.24,
+   "texto": "Então pronto. Com um lago desses, acabou a preocupação com água, certo?",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 52.78,
+     "fim": 53.1,
+     "p": 0.99
+    },
+    {
+     "w": "pronto.",
+     "ini": 53.1,
+     "fim": 53.36,
+     "p": 0.84
+    },
+    {
+     "w": "Com",
+     "ini": 53.84,
+     "fim": 54.02,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 54.02,
+     "fim": 54.18,
+     "p": 0.82
+    },
+    {
+     "w": "lago",
+     "ini": 54.18,
+     "fim": 54.34,
+     "p": 0.98
+    },
+    {
+     "w": "desses,",
+     "ini": 54.34,
+     "fim": 54.7,
+     "p": 0.98
+    },
+    {
+     "w": "acabou",
+     "ini": 55.06,
+     "fim": 55.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 55.46,
+     "fim": 55.74,
+     "p": 0.98
+    },
+    {
+     "w": "preocupação",
+     "ini": 55.74,
+     "fim": 56.22,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 56.22,
+     "fim": 56.38,
+     "p": 1.0
+    },
+    {
+     "w": "água,",
+     "ini": 56.38,
+     "fim": 56.68,
+     "p": 0.92
+    },
+    {
+     "w": "certo?",
+     "ini": 56.98,
+     "fim": 57.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 57.24,
+   "fim": 66.72,
+   "texto": "Errado. Em 2021, faltou. A régua da ponte marcou 92 metros. É daquela seca a história de atravessar a pé.",
+   "palavras": [
+    {
+     "w": "Errado.",
+     "ini": 57.24,
+     "fim": 58.46,
+     "p": 0.6
+    },
+    {
+     "w": "Em",
+     "ini": 58.88,
+     "fim": 59.08,
+     "p": 0.98
+    },
+    {
+     "w": "2021,",
+     "ini": 59.08,
+     "fim": 59.76,
+     "p": 0.99
+    },
+    {
+     "w": "faltou.",
+     "ini": 60.2,
+     "fim": 60.72,
+     "p": 1.0
+    },
+    {
+     "w": "A",
+     "ini": 61.12,
+     "fim": 61.3,
+     "p": 0.99
+    },
+    {
+     "w": "régua",
+     "ini": 61.3,
+     "fim": 61.62,
+     "p": 0.93
+    },
+    {
+     "w": "da",
+     "ini": 61.62,
+     "fim": 61.76,
+     "p": 0.99
+    },
+    {
+     "w": "ponte",
+     "ini": 61.76,
+     "fim": 62.12,
+     "p": 0.98
+    },
+    {
+     "w": "marcou",
+     "ini": 62.12,
+     "fim": 62.56,
+     "p": 0.99
+    },
+    {
+     "w": "92",
+     "ini": 62.56,
+     "fim": 63.22,
+     "p": 0.99
+    },
+    {
+     "w": "metros.",
+     "ini": 63.22,
+     "fim": 63.9,
+     "p": 0.87
+    },
+    {
+     "w": "É",
+     "ini": 64.4,
+     "fim": 64.52,
+     "p": 0.98
+    },
+    {
+     "w": "daquela",
+     "ini": 64.52,
+     "fim": 64.76,
+     "p": 0.99
+    },
+    {
+     "w": "seca",
+     "ini": 64.76,
+     "fim": 65.28,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 65.28,
+     "fim": 65.4,
+     "p": 0.97
+    },
+    {
+     "w": "história",
+     "ini": 65.4,
+     "fim": 65.7,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 65.7,
+     "fim": 65.88,
+     "p": 1.0
+    },
+    {
+     "w": "atravessar",
+     "ini": 65.88,
+     "fim": 66.4,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 66.4,
+     "fim": 66.52,
+     "p": 0.97
+    },
+    {
+     "w": "pé.",
+     "ini": 66.52,
+     "fim": 66.72,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.12,
+   "fim": 75.84,
+   "texto": "Em 2026, sobrou. O muro não faz chover e também não faz parar. E quem sente primeiro é quem mora na beira.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 67.12,
+     "fim": 67.3,
+     "p": 0.99
+    },
+    {
+     "w": "2026,",
+     "ini": 67.3,
+     "fim": 68.2,
+     "p": 0.93
+    },
+    {
+     "w": "sobrou.",
+     "ini": 68.48,
+     "fim": 69.02,
+     "p": 0.97
+    },
+    {
+     "w": "O",
+     "ini": 69.44,
+     "fim": 69.58,
+     "p": 0.98
+    },
+    {
+     "w": "muro",
+     "ini": 69.58,
+     "fim": 69.94,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 69.94,
+     "fim": 70.3,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 70.3,
+     "fim": 70.68,
+     "p": 1.0
+    },
+    {
+     "w": "chover",
+     "ini": 70.68,
+     "fim": 71.06,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 71.06,
+     "fim": 71.62,
+     "p": 0.54
+    },
+    {
+     "w": "também",
+     "ini": 71.62,
+     "fim": 71.96,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 71.96,
+     "fim": 72.16,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 72.16,
+     "fim": 72.44,
+     "p": 1.0
+    },
+    {
+     "w": "parar.",
+     "ini": 72.44,
+     "fim": 72.76,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 73.32,
+     "fim": 73.4,
+     "p": 0.98
+    },
+    {
+     "w": "quem",
+     "ini": 73.4,
+     "fim": 73.56,
+     "p": 0.99
+    },
+    {
+     "w": "sente",
+     "ini": 73.56,
+     "fim": 73.88,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 73.88,
+     "fim": 74.4,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 74.4,
+     "fim": 74.88,
+     "p": 0.72
+    },
+    {
+     "w": "quem",
+     "ini": 74.88,
+     "fim": 75.02,
+     "p": 0.98
+    },
+    {
+     "w": "mora",
+     "ini": 75.02,
+     "fim": 75.38,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 75.38,
+     "fim": 75.48,
+     "p": 0.99
+    },
+    {
+     "w": "beira.",
+     "ini": 75.48,
+     "fim": 75.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 76.36,
+   "fim": 80.66,
+   "texto": "Em Ciudad del Este, no Paraguai, a água entrou nos bairros mais baixos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 76.36,
+     "fim": 76.58,
+     "p": 0.99
+    },
+    {
+     "w": "Ciudad",
+     "ini": 76.58,
+     "fim": 76.98,
+     "p": 0.89
+    },
+    {
+     "w": "del",
+     "ini": 76.98,
+     "fim": 77.22,
+     "p": 0.42
+    },
+    {
+     "w": "Este,",
+     "ini": 77.22,
+     "fim": 77.5,
+     "p": 0.88
+    },
+    {
+     "w": "no",
+     "ini": 77.66,
+     "fim": 77.74,
+     "p": 0.98
+    },
+    {
+     "w": "Paraguai,",
+     "ini": 77.74,
+     "fim": 78.26,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 78.54,
+     "fim": 78.64,
+     "p": 0.99
+    },
+    {
+     "w": "água",
+     "ini": 78.64,
+     "fim": 78.84,
+     "p": 0.99
+    },
+    {
+     "w": "entrou",
+     "ini": 78.84,
+     "fim": 79.2,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 79.2,
+     "fim": 79.4,
+     "p": 0.98
+    },
+    {
+     "w": "bairros",
+     "ini": 79.4,
+     "fim": 79.78,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 79.78,
+     "fim": 80.14,
+     "p": 1.0
+    },
+    {
+     "w": "baixos.",
+     "ini": 80.14,
+     "fim": 80.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 80.66,
+   "fim": 89.18,
+   "texto": "San Rafael, San Agustín, Remancito. No dia 22, mais de 170 famílias dali estavam em abrigos.",
+   "palavras": [
+    {
+     "w": "San",
+     "ini": 80.66,
+     "fim": 81.26,
+     "p": 0.51
+    },
+    {
+     "w": "Rafael,",
+     "ini": 81.26,
+     "fim": 81.7,
+     "p": 0.97
+    },
+    {
+     "w": "San",
+     "ini": 82.08,
+     "fim": 82.34,
+     "p": 0.99
+    },
+    {
+     "w": "Agustín,",
+     "ini": 82.34,
+     "fim": 82.88,
+     "p": 0.91
+    },
+    {
+     "w": "Remancito.",
+     "ini": 83.26,
+     "fim": 83.92,
+     "p": 0.76
+    },
+    {
+     "w": "No",
+     "ini": 84.32,
+     "fim": 84.5,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 84.5,
+     "fim": 84.68,
+     "p": 1.0
+    },
+    {
+     "w": "22,",
+     "ini": 84.68,
+     "fim": 85.18,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 85.68,
+     "fim": 85.8,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 85.8,
+     "fim": 85.98,
+     "p": 1.0
+    },
+    {
+     "w": "170",
+     "ini": 85.98,
+     "fim": 86.72,
+     "p": 0.98
+    },
+    {
+     "w": "famílias",
+     "ini": 86.72,
+     "fim": 87.5,
+     "p": 0.99
+    },
+    {
+     "w": "dali",
+     "ini": 87.5,
+     "fim": 87.78,
+     "p": 0.99
+    },
+    {
+     "w": "estavam",
+     "ini": 87.78,
+     "fim": 88.32,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 88.32,
+     "fim": 88.56,
+     "p": 1.0
+    },
+    {
+     "w": "abrigos.",
+     "ini": 88.56,
+     "fim": 89.18,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 89.54,
+   "fim": 96.1,
+   "texto": "O governo Paraguai declarou catástrofe climática no país inteiro. São pelo menos 26 mortos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 89.54,
+     "fim": 89.66,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 89.66,
+     "fim": 89.98,
+     "p": 0.91
+    },
+    {
+     "w": "Paraguai",
+     "ini": 89.98,
+     "fim": 90.6,
+     "p": 0.75
+    },
+    {
+     "w": "declarou",
+     "ini": 90.6,
+     "fim": 91.08,
+     "p": 0.96
+    },
+    {
+     "w": "catástrofe",
+     "ini": 91.08,
+     "fim": 91.84,
+     "p": 0.97
+    },
+    {
+     "w": "climática",
+     "ini": 91.84,
+     "fim": 92.42,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 92.42,
+     "fim": 92.62,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 92.62,
+     "fim": 92.96,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro.",
+     "ini": 92.96,
+     "fim": 93.52,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 93.98,
+     "fim": 94.18,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 94.18,
+     "fim": 94.34,
+     "p": 0.94
+    },
+    {
+     "w": "menos",
+     "ini": 94.34,
+     "fim": 94.7,
+     "p": 1.0
+    },
+    {
+     "w": "26",
+     "ini": 94.7,
+     "fim": 95.5,
+     "p": 0.99
+    },
+    {
+     "w": "mortos.",
+     "ini": 95.5,
+     "fim": 96.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 96.54,
+   "fim": 104.14,
+   "texto": "Mais de 200 mil pessoas tiveram de deixar suas casas. Na Argentina, quase 10 mil passaram a noite de natal",
+   "palavras": [
+    {
+     "w": "Mais",
+     "ini": 96.54,
+     "fim": 96.78,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 96.78,
+     "fim": 96.96,
+     "p": 1.0
+    },
+    {
+     "w": "200",
+     "ini": 96.96,
+     "fim": 97.46,
+     "p": 0.91
+    },
+    {
+     "w": "mil",
+     "ini": 97.46,
+     "fim": 97.96,
+     "p": 0.99
+    },
+    {
+     "w": "pessoas",
+     "ini": 97.96,
+     "fim": 98.54,
+     "p": 1.0
+    },
+    {
+     "w": "tiveram",
+     "ini": 98.54,
+     "fim": 99.06,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 99.06,
+     "fim": 99.16,
+     "p": 1.0
+    },
+    {
+     "w": "deixar",
+     "ini": 99.16,
+     "fim": 99.54,
+     "p": 1.0
+    },
+    {
+     "w": "suas",
+     "ini": 99.54,
+     "fim": 99.82,
+     "p": 0.96
+    },
+    {
+     "w": "casas.",
+     "ini": 99.82,
+     "fim": 100.26,
+     "p": 1.0
+    },
+    {
+     "w": "Na",
+     "ini": 100.74,
+     "fim": 100.82,
+     "p": 0.98
+    },
+    {
+     "w": "Argentina,",
+     "ini": 100.82,
+     "fim": 101.28,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 101.76,
+     "fim": 101.88,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 101.88,
+     "fim": 102.32,
+     "p": 0.96
+    },
+    {
+     "w": "mil",
+     "ini": 102.32,
+     "fim": 102.68,
+     "p": 0.98
+    },
+    {
+     "w": "passaram",
+     "ini": 102.68,
+     "fim": 103.16,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 103.16,
+     "fim": 103.3,
+     "p": 0.41
+    },
+    {
+     "w": "noite",
+     "ini": 103.3,
+     "fim": 103.54,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 103.54,
+     "fim": 103.72,
+     "p": 0.99
+    },
+    {
+     "w": "natal",
+     "ini": 103.72,
+     "fim": 104.14,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 104.14,
+   "fim": 110.58,
+   "texto": "longe da própria cama. Nem toda essa água passou por Itaipu. O rio Paraguai também transbordou.",
+   "palavras": [
+    {
+     "w": "longe",
+     "ini": 104.14,
+     "fim": 104.58,
+     "p": 0.53
+    },
+    {
+     "w": "da",
+     "ini": 104.58,
+     "fim": 104.82,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 104.82,
+     "fim": 105.2,
+     "p": 1.0
+    },
+    {
+     "w": "cama.",
+     "ini": 105.2,
+     "fim": 105.68,
+     "p": 1.0
+    },
+    {
+     "w": "Nem",
+     "ini": 106.06,
+     "fim": 106.3,
+     "p": 0.96
+    },
+    {
+     "w": "toda",
+     "ini": 106.3,
+     "fim": 106.56,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 106.56,
+     "fim": 106.86,
+     "p": 0.98
+    },
+    {
+     "w": "água",
+     "ini": 106.86,
+     "fim": 107.14,
+     "p": 0.99
+    },
+    {
+     "w": "passou",
+     "ini": 107.14,
+     "fim": 107.54,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 107.54,
+     "fim": 107.76,
+     "p": 0.99
+    },
+    {
+     "w": "Itaipu.",
+     "ini": 107.76,
+     "fim": 108.16,
+     "p": 0.95
+    },
+    {
+     "w": "O",
+     "ini": 108.48,
+     "fim": 108.68,
+     "p": 0.99
+    },
+    {
+     "w": "rio",
+     "ini": 108.68,
+     "fim": 108.86,
+     "p": 0.79
+    },
+    {
+     "w": "Paraguai",
+     "ini": 108.86,
+     "fim": 109.42,
+     "p": 0.95
+    },
+    {
+     "w": "também",
+     "ini": 109.42,
+     "fim": 109.84,
+     "p": 0.99
+    },
+    {
+     "w": "transbordou.",
+     "ini": 109.84,
+     "fim": 110.58,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 110.96,
+   "fim": 118.1,
+   "texto": "Mas a temporada de chuva é a mesma. E chuva não para na fronteira. Então o que Itaipu faz se não segura?",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 110.96,
+     "fim": 111.12,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 111.12,
+     "fim": 111.26,
+     "p": 0.98
+    },
+    {
+     "w": "temporada",
+     "ini": 111.26,
+     "fim": 111.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 111.54,
+     "fim": 111.84,
+     "p": 1.0
+    },
+    {
+     "w": "chuva",
+     "ini": 111.84,
+     "fim": 112.28,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 112.28,
+     "fim": 112.44,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 112.44,
+     "fim": 112.52,
+     "p": 1.0
+    },
+    {
+     "w": "mesma.",
+     "ini": 112.52,
+     "fim": 112.84,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 113.18,
+     "fim": 113.34,
+     "p": 0.98
+    },
+    {
+     "w": "chuva",
+     "ini": 113.34,
+     "fim": 113.78,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 113.78,
+     "fim": 114.06,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 114.06,
+     "fim": 114.44,
+     "p": 0.96
+    },
+    {
+     "w": "na",
+     "ini": 114.44,
+     "fim": 114.58,
+     "p": 0.99
+    },
+    {
+     "w": "fronteira.",
+     "ini": 114.58,
+     "fim": 115.08,
+     "p": 0.98
+    },
+    {
+     "w": "Então",
+     "ini": 115.42,
+     "fim": 115.78,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 115.78,
+     "fim": 116.14,
+     "p": 0.43
+    },
+    {
+     "w": "que",
+     "ini": 116.14,
+     "fim": 116.28,
+     "p": 1.0
+    },
+    {
+     "w": "Itaipu",
+     "ini": 116.28,
+     "fim": 116.76,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 116.76,
+     "fim": 117.1,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 117.1,
+     "fim": 117.46,
+     "p": 0.92
+    },
+    {
+     "w": "não",
+     "ini": 117.46,
+     "fim": 117.6,
+     "p": 1.0
+    },
+    {
+     "w": "segura?",
+     "ini": 117.6,
+     "fim": 118.1,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 118.58,
+   "fim": 124.7,
+   "texto": "Ela escolhe a hora. Em outubro, os técnicos baixaram o lago antes da chuva. De propósito.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 118.58,
+     "fim": 118.74,
+     "p": 0.98
+    },
+    {
+     "w": "escolhe",
+     "ini": 118.74,
+     "fim": 119.36,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 119.36,
+     "fim": 119.46,
+     "p": 1.0
+    },
+    {
+     "w": "hora.",
+     "ini": 119.46,
+     "fim": 119.68,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 120.08,
+     "fim": 120.22,
+     "p": 0.99
+    },
+    {
+     "w": "outubro,",
+     "ini": 120.22,
+     "fim": 120.72,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 120.98,
+     "fim": 121.06,
+     "p": 0.99
+    },
+    {
+     "w": "técnicos",
+     "ini": 121.06,
+     "fim": 121.46,
+     "p": 0.99
+    },
+    {
+     "w": "baixaram",
+     "ini": 121.46,
+     "fim": 122.12,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 122.12,
+     "fim": 122.32,
+     "p": 1.0
+    },
+    {
+     "w": "lago",
+     "ini": 122.32,
+     "fim": 122.56,
+     "p": 0.98
+    },
+    {
+     "w": "antes",
+     "ini": 122.56,
+     "fim": 123.06,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 123.06,
+     "fim": 123.26,
+     "p": 1.0
+    },
+    {
+     "w": "chuva.",
+     "ini": 123.26,
+     "fim": 123.68,
+     "p": 1.0
+    },
+    {
+     "w": "De",
+     "ini": 123.9,
+     "fim": 124.04,
+     "p": 0.97
+    },
+    {
+     "w": "propósito.",
+     "ini": 124.04,
+     "fim": 124.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 125.0,
+   "fim": 131.12,
+   "texto": "Assim, com o iguaço cheio, dava para soltar menos. A ideia era não deixar os dois rios",
+   "palavras": [
+    {
+     "w": "Assim,",
+     "ini": 125.0,
+     "fim": 125.34,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 125.66,
+     "fim": 125.78,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 125.78,
+     "fim": 125.88,
+     "p": 0.89
+    },
+    {
+     "w": "iguaço",
+     "ini": 125.88,
+     "fim": 126.24,
+     "p": 0.62
+    },
+    {
+     "w": "cheio,",
+     "ini": 126.24,
+     "fim": 126.8,
+     "p": 1.0
+    },
+    {
+     "w": "dava",
+     "ini": 127.0,
+     "fim": 127.22,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 127.22,
+     "fim": 127.42,
+     "p": 0.98
+    },
+    {
+     "w": "soltar",
+     "ini": 127.42,
+     "fim": 127.82,
+     "p": 0.99
+    },
+    {
+     "w": "menos.",
+     "ini": 127.82,
+     "fim": 128.26,
+     "p": 0.99
+    },
+    {
+     "w": "A",
+     "ini": 128.8,
+     "fim": 128.94,
+     "p": 0.99
+    },
+    {
+     "w": "ideia",
+     "ini": 128.94,
+     "fim": 129.26,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 129.26,
+     "fim": 129.58,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 129.58,
+     "fim": 129.9,
+     "p": 0.99
+    },
+    {
+     "w": "deixar",
+     "ini": 129.9,
+     "fim": 130.28,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 130.28,
+     "fim": 130.52,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 130.52,
+     "fim": 130.74,
+     "p": 0.97
+    },
+    {
+     "w": "rios",
+     "ini": 130.74,
+     "fim": 131.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 131.12,
+   "fim": 136.5,
+   "texto": "chegarem juntos na esquina. Em novembro, com o rio subindo, o plano foi fechar o vertedor",
+   "palavras": [
+    {
+     "w": "chegarem",
+     "ini": 131.12,
+     "fim": 131.58,
+     "p": 0.9
+    },
+    {
+     "w": "juntos",
+     "ini": 131.58,
+     "fim": 131.98,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 131.98,
+     "fim": 132.2,
+     "p": 1.0
+    },
+    {
+     "w": "esquina.",
+     "ini": 132.2,
+     "fim": 132.6,
+     "p": 1.0
+    },
+    {
+     "w": "Em",
+     "ini": 133.0,
+     "fim": 133.14,
+     "p": 1.0
+    },
+    {
+     "w": "novembro,",
+     "ini": 133.14,
+     "fim": 133.66,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 133.82,
+     "fim": 133.92,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 133.92,
+     "fim": 134.04,
+     "p": 0.99
+    },
+    {
+     "w": "rio",
+     "ini": 134.04,
+     "fim": 134.16,
+     "p": 0.97
+    },
+    {
+     "w": "subindo,",
+     "ini": 134.16,
+     "fim": 134.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 134.94,
+     "fim": 135.04,
+     "p": 1.0
+    },
+    {
+     "w": "plano",
+     "ini": 135.04,
+     "fim": 135.26,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 135.26,
+     "fim": 135.48,
+     "p": 1.0
+    },
+    {
+     "w": "fechar",
+     "ini": 135.48,
+     "fim": 135.9,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 135.9,
+     "fim": 136.0,
+     "p": 0.99
+    },
+    {
+     "w": "vertedor",
+     "ini": 136.0,
+     "fim": 136.5,
+     "p": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 136.5,
+   "fim": 143.18,
+   "texto": "às 6 da tarde e abrir de novo só de manhã. Neste natal, de novo. Vinha chuva prevista,",
+   "palavras": [
+    {
+     "w": "às",
+     "ini": 136.5,
+     "fim": 136.72,
+     "p": 0.01
+    },
+    {
+     "w": "6",
+     "ini": 136.72,
+     "fim": 137.02,
+     "p": 0.62
+    },
+    {
+     "w": "da",
+     "ini": 137.02,
+     "fim": 137.22,
+     "p": 0.78
+    },
+    {
+     "w": "tarde",
+     "ini": 137.22,
+     "fim": 137.58,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 137.58,
+     "fim": 138.02,
+     "p": 0.71
+    },
+    {
+     "w": "abrir",
+     "ini": 138.02,
+     "fim": 138.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 138.26,
+     "fim": 138.46,
+     "p": 0.99
+    },
+    {
+     "w": "novo",
+     "ini": 138.46,
+     "fim": 138.78,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 138.78,
+     "fim": 139.16,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 139.16,
+     "fim": 139.28,
+     "p": 1.0
+    },
+    {
+     "w": "manhã.",
+     "ini": 139.28,
+     "fim": 139.64,
+     "p": 0.99
+    },
+    {
+     "w": "Neste",
+     "ini": 140.0,
+     "fim": 140.34,
+     "p": 0.98
+    },
+    {
+     "w": "natal,",
+     "ini": 140.34,
+     "fim": 140.82,
+     "p": 0.73
+    },
+    {
+     "w": "de",
+     "ini": 141.08,
+     "fim": 141.18,
+     "p": 0.99
+    },
+    {
+     "w": "novo.",
+     "ini": 141.18,
+     "fim": 141.5,
+     "p": 1.0
+    },
+    {
+     "w": "Vinha",
+     "ini": 141.88,
+     "fim": 142.16,
+     "p": 0.81
+    },
+    {
+     "w": "chuva",
+     "ini": 142.16,
+     "fim": 142.54,
+     "p": 0.94
+    },
+    {
+     "w": "prevista,",
+     "ini": 142.54,
+     "fim": 143.18,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 143.4,
+   "fim": 150.28,
+   "texto": "do dia 26 ao dia 28. Abriram o espaço no lago antes dela. E tem um detalhe no meio de um",
+   "palavras": [
+    {
+     "w": "do",
+     "ini": 143.4,
+     "fim": 143.5,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 143.5,
+     "fim": 143.7,
+     "p": 1.0
+    },
+    {
+     "w": "26",
+     "ini": 143.7,
+     "fim": 144.32,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 144.32,
+     "fim": 144.72,
+     "p": 0.97
+    },
+    {
+     "w": "dia",
+     "ini": 144.72,
+     "fim": 144.94,
+     "p": 0.99
+    },
+    {
+     "w": "28.",
+     "ini": 144.94,
+     "fim": 145.5,
+     "p": 1.0
+    },
+    {
+     "w": "Abriram",
+     "ini": 145.98,
+     "fim": 146.42,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 146.42,
+     "fim": 146.52,
+     "p": 0.41
+    },
+    {
+     "w": "espaço",
+     "ini": 146.52,
+     "fim": 146.84,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 146.84,
+     "fim": 147.1,
+     "p": 0.99
+    },
+    {
+     "w": "lago",
+     "ini": 147.1,
+     "fim": 147.42,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 147.42,
+     "fim": 147.92,
+     "p": 0.99
+    },
+    {
+     "w": "dela.",
+     "ini": 147.92,
+     "fim": 148.28,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 148.7,
+     "fim": 148.82,
+     "p": 0.96
+    },
+    {
+     "w": "tem",
+     "ini": 148.82,
+     "fim": 148.94,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 148.94,
+     "fim": 149.06,
+     "p": 1.0
+    },
+    {
+     "w": "detalhe",
+     "ini": 149.06,
+     "fim": 149.58,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 149.58,
+     "fim": 149.76,
+     "p": 0.71
+    },
+    {
+     "w": "meio",
+     "ini": 149.76,
+     "fim": 150.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 150.04,
+     "fim": 150.18,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 150.18,
+     "fim": 150.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 150.28,
+   "fim": 155.22,
+   "texto": "aviso técnico que quase ninguém comentou. Quando precisam soltar mais água,",
+   "palavras": [
+    {
+     "w": "aviso",
+     "ini": 150.28,
+     "fim": 150.58,
+     "p": 0.99
+    },
+    {
+     "w": "técnico",
+     "ini": 150.58,
+     "fim": 151.16,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 151.16,
+     "fim": 151.36,
+     "p": 0.98
+    },
+    {
+     "w": "quase",
+     "ini": 151.36,
+     "fim": 151.76,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 151.76,
+     "fim": 152.18,
+     "p": 1.0
+    },
+    {
+     "w": "comentou.",
+     "ini": 152.18,
+     "fim": 152.9,
+     "p": 1.0
+    },
+    {
+     "w": "Quando",
+     "ini": 153.28,
+     "fim": 153.44,
+     "p": 0.99
+    },
+    {
+     "w": "precisam",
+     "ini": 153.44,
+     "fim": 154.08,
+     "p": 1.0
+    },
+    {
+     "w": "soltar",
+     "ini": 154.08,
+     "fim": 154.46,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 154.46,
+     "fim": 154.8,
+     "p": 1.0
+    },
+    {
+     "w": "água,",
+     "ini": 154.8,
+     "fim": 155.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 155.52,
+   "fim": 157.94,
+   "texto": "eles concentram o aumento durante o dia.",
+   "palavras": [
+    {
+     "w": "eles",
+     "ini": 155.52,
+     "fim": 155.64,
+     "p": 0.99
+    },
+    {
+     "w": "concentram",
+     "ini": 155.64,
+     "fim": 156.44,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 156.44,
+     "fim": 156.58,
+     "p": 0.94
+    },
+    {
+     "w": "aumento",
+     "ini": 156.58,
+     "fim": 156.9,
+     "p": 1.0
+    },
+    {
+     "w": "durante",
+     "ini": 156.9,
+     "fim": 157.46,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 157.46,
+     "fim": 157.64,
+     "p": 1.0
+    },
+    {
+     "w": "dia.",
+     "ini": 157.64,
+     "fim": 157.94,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

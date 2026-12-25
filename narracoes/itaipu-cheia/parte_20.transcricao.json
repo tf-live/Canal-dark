@@ -1,0 +1,48 @@
+{
+ "texto": "E essa água toda vira luz?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.9,
+   "texto": "E essa água toda vira luz?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.78
+    },
+    {
+     "w": "essa",
+     "ini": 0.18,
+     "fim": 0.42,
+     "p": 0.93
+    },
+    {
+     "w": "água",
+     "ini": 0.42,
+     "fim": 0.7,
+     "p": 0.99
+    },
+    {
+     "w": "toda",
+     "ini": 0.7,
+     "fim": 1.16,
+     "p": 1.0
+    },
+    {
+     "w": "vira",
+     "ini": 1.16,
+     "fim": 1.68,
+     "p": 0.98
+    },
+    {
+     "w": "luz?",
+     "ini": 1.68,
+     "fim": 1.9,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "texto": "Pera, então o gigante de porta fechada segura...",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.08,
+   "texto": "Pera, então o gigante de porta fechada segura...",
+   "palavras": [
+    {
+     "w": "Pera,",
+     "ini": 0.0,
+     "fim": 0.3,
+     "p": 0.86
+    },
+    {
+     "w": "então",
+     "ini": 0.66,
+     "fim": 0.94,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 0.94,
+     "fim": 1.18,
+     "p": 0.62
+    },
+    {
+     "w": "gigante",
+     "ini": 1.18,
+     "fim": 1.78,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.78,
+     "fim": 2.08,
+     "p": 0.9
+    },
+    {
+     "w": "porta",
+     "ini": 2.08,
+     "fim": 2.36,
+     "p": 0.98
+    },
+    {
+     "w": "fechada",
+     "ini": 2.36,
+     "fim": 3.08,
+     "p": 1.0
+    },
+    {
+     "w": "segura...",
+     "ini": 3.08,
+     "fim": 4.08,
+     "p": 0.79
+    }
+   ]
+  }
+ ]
+}

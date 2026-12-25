@@ -1,0 +1,554 @@
+{
+ "texto": "Para o rio não subir no escuro, com gente dormindo na beira. Lembra da pedra que cantava? No lugar dela, hoje tem um paredão. Hoje, quem canta ali é a água, descendo pela porta dos fundos. E quando precisa cantar mais alto, ela espera amanhecer. E o rio aí perto de você, como ficou? Conta aqui embaixo. Se você mora na beira, siga os avisos da Defesa Civil E se inscreve no Infinito X, que a próxima história já está subindo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.78,
+   "texto": "Para o rio não subir no escuro, com gente dormindo na beira.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.37
+    },
+    {
+     "w": "o",
+     "ini": 0.28,
+     "fim": 0.4,
+     "p": 1.0
+    },
+    {
+     "w": "rio",
+     "ini": 0.4,
+     "fim": 0.52,
+     "p": 0.91
+    },
+    {
+     "w": "não",
+     "ini": 0.52,
+     "fim": 0.72,
+     "p": 0.95
+    },
+    {
+     "w": "subir",
+     "ini": 0.72,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 1.08,
+     "fim": 1.34,
+     "p": 0.99
+    },
+    {
+     "w": "escuro,",
+     "ini": 1.34,
+     "fim": 1.8,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 2.3,
+     "fim": 2.56,
+     "p": 0.9
+    },
+    {
+     "w": "gente",
+     "ini": 2.56,
+     "fim": 2.78,
+     "p": 0.79
+    },
+    {
+     "w": "dormindo",
+     "ini": 2.78,
+     "fim": 3.24,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 3.24,
+     "fim": 3.46,
+     "p": 0.98
+    },
+    {
+     "w": "beira.",
+     "ini": 3.46,
+     "fim": 3.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.4,
+   "fim": 5.82,
+   "texto": "Lembra da pedra que cantava?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 4.4,
+     "fim": 4.7,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 4.7,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "pedra",
+     "ini": 4.86,
+     "fim": 5.22,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 5.22,
+     "fim": 5.34,
+     "p": 1.0
+    },
+    {
+     "w": "cantava?",
+     "ini": 5.34,
+     "fim": 5.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.34,
+   "fim": 8.44,
+   "texto": "No lugar dela, hoje tem um paredão.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 6.34,
+     "fim": 6.5,
+     "p": 0.98
+    },
+    {
+     "w": "lugar",
+     "ini": 6.5,
+     "fim": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "dela,",
+     "ini": 6.74,
+     "fim": 7.1,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 7.48,
+     "fim": 7.64,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 7.64,
+     "fim": 7.82,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 7.82,
+     "fim": 8.0,
+     "p": 1.0
+    },
+    {
+     "w": "paredão.",
+     "ini": 8.0,
+     "fim": 8.44,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 9.0,
+   "fim": 13.22,
+   "texto": "Hoje, quem canta ali é a água, descendo pela porta dos fundos.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 9.0,
+     "fim": 9.32,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 9.68,
+     "fim": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "canta",
+     "ini": 9.74,
+     "fim": 10.08,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 10.08,
+     "fim": 10.36,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 10.36,
+     "fim": 10.66,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 10.66,
+     "fim": 10.8,
+     "p": 0.98
+    },
+    {
+     "w": "água,",
+     "ini": 10.8,
+     "fim": 11.12,
+     "p": 0.98
+    },
+    {
+     "w": "descendo",
+     "ini": 11.42,
+     "fim": 11.96,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 11.96,
+     "fim": 12.18,
+     "p": 1.0
+    },
+    {
+     "w": "porta",
+     "ini": 12.18,
+     "fim": 12.5,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 12.5,
+     "fim": 12.74,
+     "p": 1.0
+    },
+    {
+     "w": "fundos.",
+     "ini": 12.74,
+     "fim": 13.22,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 13.62,
+   "fim": 17.42,
+   "texto": "E quando precisa cantar mais alto, ela espera amanhecer.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 13.62,
+     "fim": 13.88,
+     "p": 0.98
+    },
+    {
+     "w": "quando",
+     "ini": 13.88,
+     "fim": 14.32,
+     "p": 0.41
+    },
+    {
+     "w": "precisa",
+     "ini": 14.32,
+     "fim": 14.74,
+     "p": 0.98
+    },
+    {
+     "w": "cantar",
+     "ini": 14.74,
+     "fim": 15.14,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 15.14,
+     "fim": 15.36,
+     "p": 1.0
+    },
+    {
+     "w": "alto,",
+     "ini": 15.36,
+     "fim": 15.76,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 16.32,
+     "fim": 16.5,
+     "p": 0.99
+    },
+    {
+     "w": "espera",
+     "ini": 16.5,
+     "fim": 16.84,
+     "p": 0.99
+    },
+    {
+     "w": "amanhecer.",
+     "ini": 16.84,
+     "fim": 17.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.3,
+   "fim": 20.6,
+   "texto": "E o rio aí perto de você, como ficou?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 18.3,
+     "fim": 18.56,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 18.56,
+     "fim": 18.66,
+     "p": 0.99
+    },
+    {
+     "w": "rio",
+     "ini": 18.66,
+     "fim": 18.86,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 18.86,
+     "fim": 19.04,
+     "p": 0.75
+    },
+    {
+     "w": "perto",
+     "ini": 19.04,
+     "fim": 19.36,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 19.36,
+     "fim": 19.52,
+     "p": 1.0
+    },
+    {
+     "w": "você,",
+     "ini": 19.52,
+     "fim": 19.84,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 20.14,
+     "fim": 20.34,
+     "p": 1.0
+    },
+    {
+     "w": "ficou?",
+     "ini": 20.34,
+     "fim": 20.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.08,
+   "fim": 21.8,
+   "texto": "Conta aqui embaixo.",
+   "palavras": [
+    {
+     "w": "Conta",
+     "ini": 21.08,
+     "fim": 21.34,
+     "p": 0.98
+    },
+    {
+     "w": "aqui",
+     "ini": 21.34,
+     "fim": 21.48,
+     "p": 0.97
+    },
+    {
+     "w": "embaixo.",
+     "ini": 21.48,
+     "fim": 21.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.3,
+   "fim": 25.6,
+   "texto": "Se você mora na beira, siga os avisos da Defesa Civil",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 22.3,
+     "fim": 22.44,
+     "p": 1.0
+    },
+    {
+     "w": "você",
+     "ini": 22.44,
+     "fim": 22.68,
+     "p": 1.0
+    },
+    {
+     "w": "mora",
+     "ini": 22.68,
+     "fim": 23.06,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 23.06,
+     "fim": 23.16,
+     "p": 1.0
+    },
+    {
+     "w": "beira,",
+     "ini": 23.16,
+     "fim": 23.52,
+     "p": 1.0
+    },
+    {
+     "w": "siga",
+     "ini": 23.9,
+     "fim": 24.14,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 24.14,
+     "fim": 24.26,
+     "p": 0.99
+    },
+    {
+     "w": "avisos",
+     "ini": 24.26,
+     "fim": 24.72,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 24.72,
+     "fim": 24.88,
+     "p": 1.0
+    },
+    {
+     "w": "Defesa",
+     "ini": 24.88,
+     "fim": 25.3,
+     "p": 0.75
+    },
+    {
+     "w": "Civil",
+     "ini": 25.3,
+     "fim": 25.6,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 25.6,
+   "fim": 30.06,
+   "texto": "E se inscreve no Infinito X, que a próxima história já está subindo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 25.6,
+     "fim": 26.12,
+     "p": 0.28
+    },
+    {
+     "w": "se",
+     "ini": 26.12,
+     "fim": 26.22,
+     "p": 1.0
+    },
+    {
+     "w": "inscreve",
+     "ini": 26.22,
+     "fim": 26.7,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 26.7,
+     "fim": 26.8,
+     "p": 0.99
+    },
+    {
+     "w": "Infinito",
+     "ini": 26.8,
+     "fim": 27.22,
+     "p": 0.79
+    },
+    {
+     "w": "X,",
+     "ini": 27.22,
+     "fim": 27.42,
+     "p": 0.78
+    },
+    {
+     "w": "que",
+     "ini": 27.7,
+     "fim": 27.86,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 27.86,
+     "fim": 27.94,
+     "p": 1.0
+    },
+    {
+     "w": "próxima",
+     "ini": 27.94,
+     "fim": 28.26,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 28.26,
+     "fim": 28.82,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 28.82,
+     "fim": 29.22,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 29.22,
+     "fim": 29.54,
+     "p": 0.99
+    },
+    {
+     "w": "subindo.",
+     "ini": 29.54,
+     "fim": 30.06,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

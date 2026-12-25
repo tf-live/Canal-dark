@@ -1,0 +1,42 @@
+{
+ "texto": "Tá, então guarda no lago.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.78,
+   "texto": "Tá, então guarda no lago.",
+   "palavras": [
+    {
+     "w": "Tá,",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.83
+    },
+    {
+     "w": "então",
+     "ini": 0.62,
+     "fim": 0.84,
+     "p": 0.99
+    },
+    {
+     "w": "guarda",
+     "ini": 0.84,
+     "fim": 1.32,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 1.32,
+     "fim": 1.42,
+     "p": 0.95
+    },
+    {
+     "w": "lago.",
+     "ini": 1.42,
+     "fim": 1.78,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

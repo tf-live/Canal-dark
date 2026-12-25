@@ -1,0 +1,719 @@
+{
+ "texto": "Nome de pousada, efeito de marginal em dia de chuva. Em outubro, o Iguaçu passou de dez vezes o normal e fecharam a passarela das cataratas. Agora, em dezembro, olha a régua da ponte da amizade. O normal ali é uns 102 metros, contados do nível do mar. Marcou 121,67 e ficou alto. Na véspera de Natal eram 80 dias seguidos de cheia, a quarta mais longa desde 1983. Percebe que a pergunta mudou? Não é mais quanta água o muro segura. É quem organiza esse cruzamento. Mas por que alguém poria um muro bem em cima desse nó? Por causa de uma briga.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.56,
+   "texto": "Nome de pousada, efeito de marginal em dia de chuva.",
+   "palavras": [
+    {
+     "w": "Nome",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 0.28,
+     "fim": 0.44,
+     "p": 0.99
+    },
+    {
+     "w": "pousada,",
+     "ini": 0.44,
+     "fim": 1.0,
+     "p": 0.97
+    },
+    {
+     "w": "efeito",
+     "ini": 1.36,
+     "fim": 1.8,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 1.8,
+     "fim": 1.98,
+     "p": 0.87
+    },
+    {
+     "w": "marginal",
+     "ini": 1.98,
+     "fim": 2.54,
+     "p": 0.87
+    },
+    {
+     "w": "em",
+     "ini": 2.54,
+     "fim": 2.82,
+     "p": 0.94
+    },
+    {
+     "w": "dia",
+     "ini": 2.82,
+     "fim": 2.96,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 2.96,
+     "fim": 3.12,
+     "p": 0.99
+    },
+    {
+     "w": "chuva.",
+     "ini": 3.12,
+     "fim": 3.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.04,
+   "fim": 9.9,
+   "texto": "Em outubro, o Iguaçu passou de dez vezes o normal e fecharam a passarela das cataratas.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 4.04,
+     "fim": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "outubro,",
+     "ini": 4.18,
+     "fim": 4.74,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 4.9,
+     "fim": 5.0,
+     "p": 0.99
+    },
+    {
+     "w": "Iguaçu",
+     "ini": 5.0,
+     "fim": 5.38,
+     "p": 0.76
+    },
+    {
+     "w": "passou",
+     "ini": 5.38,
+     "fim": 5.7,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 5.7,
+     "fim": 5.92,
+     "p": 0.99
+    },
+    {
+     "w": "dez",
+     "ini": 5.92,
+     "fim": 6.36,
+     "p": 0.7
+    },
+    {
+     "w": "vezes",
+     "ini": 6.36,
+     "fim": 6.82,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 6.82,
+     "fim": 7.02,
+     "p": 0.99
+    },
+    {
+     "w": "normal",
+     "ini": 7.02,
+     "fim": 7.32,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 7.32,
+     "fim": 7.84,
+     "p": 0.73
+    },
+    {
+     "w": "fecharam",
+     "ini": 7.84,
+     "fim": 8.42,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 8.42,
+     "fim": 8.5,
+     "p": 0.99
+    },
+    {
+     "w": "passarela",
+     "ini": 8.5,
+     "fim": 9.04,
+     "p": 0.95
+    },
+    {
+     "w": "das",
+     "ini": 9.04,
+     "fim": 9.2,
+     "p": 0.99
+    },
+    {
+     "w": "cataratas.",
+     "ini": 9.2,
+     "fim": 9.9,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 10.26,
+   "fim": 13.54,
+   "texto": "Agora, em dezembro, olha a régua da ponte da amizade.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 10.26,
+     "fim": 10.64,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 10.84,
+     "fim": 10.88,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 10.88,
+     "fim": 11.42,
+     "p": 0.98
+    },
+    {
+     "w": "olha",
+     "ini": 11.7,
+     "fim": 11.94,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 11.94,
+     "fim": 12.1,
+     "p": 0.99
+    },
+    {
+     "w": "régua",
+     "ini": 12.1,
+     "fim": 12.44,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 12.44,
+     "fim": 12.6,
+     "p": 0.99
+    },
+    {
+     "w": "ponte",
+     "ini": 12.6,
+     "fim": 12.92,
+     "p": 0.82
+    },
+    {
+     "w": "da",
+     "ini": 12.92,
+     "fim": 13.06,
+     "p": 0.99
+    },
+    {
+     "w": "amizade.",
+     "ini": 13.06,
+     "fim": 13.54,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 13.94,
+   "fim": 17.76,
+   "texto": "O normal ali é uns 102 metros, contados do nível do mar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.94,
+     "fim": 14.06,
+     "p": 0.99
+    },
+    {
+     "w": "normal",
+     "ini": 14.06,
+     "fim": 14.38,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 14.38,
+     "fim": 14.72,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 14.72,
+     "fim": 14.96,
+     "p": 0.94
+    },
+    {
+     "w": "uns",
+     "ini": 14.96,
+     "fim": 15.12,
+     "p": 0.82
+    },
+    {
+     "w": "102",
+     "ini": 15.12,
+     "fim": 15.58,
+     "p": 0.98
+    },
+    {
+     "w": "metros,",
+     "ini": 15.58,
+     "fim": 16.18,
+     "p": 0.88
+    },
+    {
+     "w": "contados",
+     "ini": 16.5,
+     "fim": 16.9,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 16.9,
+     "fim": 17.14,
+     "p": 0.96
+    },
+    {
+     "w": "nível",
+     "ini": 17.14,
+     "fim": 17.38,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 17.38,
+     "fim": 17.54,
+     "p": 1.0
+    },
+    {
+     "w": "mar.",
+     "ini": 17.54,
+     "fim": 17.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.18,
+   "fim": 22.66,
+   "texto": "Marcou 121,67 e ficou alto.",
+   "palavras": [
+    {
+     "w": "Marcou",
+     "ini": 18.18,
+     "fim": 18.56,
+     "p": 0.75
+    },
+    {
+     "w": "121",
+     "ini": 18.56,
+     "fim": 19.88,
+     "p": 0.98
+    },
+    {
+     "w": ",67",
+     "ini": 19.88,
+     "fim": 20.82,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 20.82,
+     "fim": 21.94,
+     "p": 0.49
+    },
+    {
+     "w": "ficou",
+     "ini": 21.94,
+     "fim": 22.24,
+     "p": 1.0
+    },
+    {
+     "w": "alto.",
+     "ini": 22.24,
+     "fim": 22.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.1,
+   "fim": 27.08,
+   "texto": "Na véspera de Natal eram 80 dias seguidos de cheia,",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 23.1,
+     "fim": 23.24,
+     "p": 0.99
+    },
+    {
+     "w": "véspera",
+     "ini": 23.24,
+     "fim": 23.82,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 23.82,
+     "fim": 23.92,
+     "p": 0.99
+    },
+    {
+     "w": "Natal",
+     "ini": 23.92,
+     "fim": 24.34,
+     "p": 0.88
+    },
+    {
+     "w": "eram",
+     "ini": 24.34,
+     "fim": 24.7,
+     "p": 0.55
+    },
+    {
+     "w": "80",
+     "ini": 24.7,
+     "fim": 25.34,
+     "p": 0.92
+    },
+    {
+     "w": "dias",
+     "ini": 25.34,
+     "fim": 25.8,
+     "p": 0.97
+    },
+    {
+     "w": "seguidos",
+     "ini": 25.8,
+     "fim": 26.44,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 26.44,
+     "fim": 26.64,
+     "p": 1.0
+    },
+    {
+     "w": "cheia,",
+     "ini": 26.64,
+     "fim": 27.08,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 27.08,
+   "fim": 30.64,
+   "texto": "a quarta mais longa desde 1983.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 27.08,
+     "fim": 27.54,
+     "p": 0.53
+    },
+    {
+     "w": "quarta",
+     "ini": 27.54,
+     "fim": 27.96,
+     "p": 0.97
+    },
+    {
+     "w": "mais",
+     "ini": 27.96,
+     "fim": 28.36,
+     "p": 0.94
+    },
+    {
+     "w": "longa",
+     "ini": 28.36,
+     "fim": 28.88,
+     "p": 0.99
+    },
+    {
+     "w": "desde",
+     "ini": 28.88,
+     "fim": 29.26,
+     "p": 0.92
+    },
+    {
+     "w": "1983.",
+     "ini": 29.26,
+     "fim": 30.64,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 31.78,
+   "fim": 33.16,
+   "texto": "Percebe que a pergunta mudou?",
+   "palavras": [
+    {
+     "w": "Percebe",
+     "ini": 31.78,
+     "fim": 32.26,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 32.26,
+     "fim": 32.38,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 32.38,
+     "fim": 32.44,
+     "p": 0.99
+    },
+    {
+     "w": "pergunta",
+     "ini": 32.44,
+     "fim": 32.76,
+     "p": 1.0
+    },
+    {
+     "w": "mudou?",
+     "ini": 32.76,
+     "fim": 33.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 33.6,
+   "fim": 36.0,
+   "texto": "Não é mais quanta água o muro segura.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 33.6,
+     "fim": 33.7,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 33.7,
+     "fim": 33.82,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 33.82,
+     "fim": 34.08,
+     "p": 1.0
+    },
+    {
+     "w": "quanta",
+     "ini": 34.08,
+     "fim": 34.76,
+     "p": 0.83
+    },
+    {
+     "w": "água",
+     "ini": 34.76,
+     "fim": 35.14,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 35.14,
+     "fim": 35.34,
+     "p": 0.99
+    },
+    {
+     "w": "muro",
+     "ini": 35.34,
+     "fim": 35.54,
+     "p": 0.98
+    },
+    {
+     "w": "segura.",
+     "ini": 35.54,
+     "fim": 36.0,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 36.36,
+   "fim": 38.36,
+   "texto": "É quem organiza esse cruzamento.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 36.36,
+     "fim": 36.5,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 36.5,
+     "fim": 36.84,
+     "p": 0.99
+    },
+    {
+     "w": "organiza",
+     "ini": 36.84,
+     "fim": 37.68,
+     "p": 0.97
+    },
+    {
+     "w": "esse",
+     "ini": 37.68,
+     "fim": 37.8,
+     "p": 0.93
+    },
+    {
+     "w": "cruzamento.",
+     "ini": 37.8,
+     "fim": 38.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.84,
+   "fim": 42.16,
+   "texto": "Mas por que alguém poria um muro bem em cima desse nó?",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 38.84,
+     "fim": 39.12,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 39.12,
+     "fim": 39.5,
+     "p": 0.5
+    },
+    {
+     "w": "que",
+     "ini": 39.5,
+     "fim": 39.66,
+     "p": 0.98
+    },
+    {
+     "w": "alguém",
+     "ini": 39.66,
+     "fim": 39.94,
+     "p": 0.99
+    },
+    {
+     "w": "poria",
+     "ini": 39.94,
+     "fim": 40.4,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 40.4,
+     "fim": 40.52,
+     "p": 0.95
+    },
+    {
+     "w": "muro",
+     "ini": 40.52,
+     "fim": 40.86,
+     "p": 1.0
+    },
+    {
+     "w": "bem",
+     "ini": 40.86,
+     "fim": 41.14,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 41.14,
+     "fim": 41.44,
+     "p": 0.95
+    },
+    {
+     "w": "cima",
+     "ini": 41.44,
+     "fim": 41.7,
+     "p": 1.0
+    },
+    {
+     "w": "desse",
+     "ini": 41.7,
+     "fim": 41.92,
+     "p": 0.96
+    },
+    {
+     "w": "nó?",
+     "ini": 41.92,
+     "fim": 42.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.66,
+   "fim": 43.8,
+   "texto": "Por causa de uma briga.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 42.66,
+     "fim": 42.86,
+     "p": 0.99
+    },
+    {
+     "w": "causa",
+     "ini": 42.86,
+     "fim": 43.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 43.12,
+     "fim": 43.32,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 43.32,
+     "fim": 43.44,
+     "p": 1.0
+    },
+    {
+     "w": "briga.",
+     "ini": 43.44,
+     "fim": 43.8,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

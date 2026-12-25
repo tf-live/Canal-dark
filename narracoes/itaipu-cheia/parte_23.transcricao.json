@@ -1,0 +1,54 @@
+{
+ "texto": "Pera, um rio fez engarrafamento no outro?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.58,
+   "texto": "Pera, um rio fez engarrafamento no outro?",
+   "palavras": [
+    {
+     "w": "Pera,",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.84
+    },
+    {
+     "w": "um",
+     "ini": 0.72,
+     "fim": 0.88,
+     "p": 0.97
+    },
+    {
+     "w": "rio",
+     "ini": 0.88,
+     "fim": 1.18,
+     "p": 0.87
+    },
+    {
+     "w": "fez",
+     "ini": 1.18,
+     "fim": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": "engarrafamento",
+     "ini": 1.38,
+     "fim": 2.04,
+     "p": 0.91
+    },
+    {
+     "w": "no",
+     "ini": 2.04,
+     "fim": 2.22,
+     "p": 0.98
+    },
+    {
+     "w": "outro?",
+     "ini": 2.22,
+     "fim": 2.58,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "texto": "E a folga que a usina abriu no lago neste fim de ano é de quase 1 metro.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.6,
+   "texto": "E a folga que a usina abriu no lago neste fim de ano é de quase 1 metro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.84
+    },
+    {
+     "w": "a",
+     "ini": 0.14,
+     "fim": 0.2,
+     "p": 1.0
+    },
+    {
+     "w": "folga",
+     "ini": 0.2,
+     "fim": 0.7,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 0.7,
+     "fim": 0.84,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 0.84,
+     "fim": 0.9,
+     "p": 0.86
+    },
+    {
+     "w": "usina",
+     "ini": 0.9,
+     "fim": 1.22,
+     "p": 0.81
+    },
+    {
+     "w": "abriu",
+     "ini": 1.22,
+     "fim": 1.54,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 1.54,
+     "fim": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "lago",
+     "ini": 1.62,
+     "fim": 2.02,
+     "p": 0.95
+    },
+    {
+     "w": "neste",
+     "ini": 2.02,
+     "fim": 2.24,
+     "p": 0.95
+    },
+    {
+     "w": "fim",
+     "ini": 2.24,
+     "fim": 2.48,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 2.48,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "ano",
+     "ini": 2.64,
+     "fim": 2.96,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 2.96,
+     "fim": 3.24,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 3.24,
+     "fim": 3.36,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 3.36,
+     "fim": 3.68,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 3.68,
+     "fim": 4.2,
+     "p": 0.71
+    },
+    {
+     "w": "metro.",
+     "ini": 4.2,
+     "fim": 4.6,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}

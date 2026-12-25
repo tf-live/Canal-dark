@@ -1,0 +1,30 @@
+{
+ "texto": "E a cachoeira?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.18,
+   "texto": "E a cachoeira?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.71
+    },
+    {
+     "w": "a",
+     "ini": 0.44,
+     "fim": 0.54,
+     "p": 0.97
+    },
+    {
+     "w": "cachoeira?",
+     "ini": 0.54,
+     "fim": 1.18,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

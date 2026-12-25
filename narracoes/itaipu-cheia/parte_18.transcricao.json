@@ -1,0 +1,24 @@
+{
+ "texto": "Meio dia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.78,
+   "texto": "Meio dia.",
+   "palavras": [
+    {
+     "w": "Meio",
+     "ini": 0.0,
+     "fim": 0.5,
+     "p": 0.88
+    },
+    {
+     "w": "dia.",
+     "ini": 0.5,
+     "fim": 0.78,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}

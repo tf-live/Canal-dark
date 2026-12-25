@@ -1,0 +1,48 @@
+{
+ "texto": "Fez! O nome técnico é Remanso!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.94,
+   "texto": "Fez! O nome técnico é Remanso!",
+   "palavras": [
+    {
+     "w": "Fez!",
+     "ini": 0.0,
+     "fim": 0.66,
+     "p": 0.62
+    },
+    {
+     "w": "O",
+     "ini": 0.86,
+     "fim": 1.06,
+     "p": 0.95
+    },
+    {
+     "w": "nome",
+     "ini": 1.06,
+     "fim": 1.24,
+     "p": 0.93
+    },
+    {
+     "w": "técnico",
+     "ini": 1.24,
+     "fim": 1.94,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.94,
+     "fim": 2.1,
+     "p": 0.99
+    },
+    {
+     "w": "Remanso!",
+     "ini": 2.1,
+     "fim": 2.94,
+     "p": 0.69
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "texto": "Parece óbvio, mas vamos por partes. E Taipu tem 20 turbinas. Todas juntas, no máximo, engolem uns 13 mil metros cúbicos por segundo. Chegaram 30 mil, mais da metade ficou do lado de fora.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.68,
+   "texto": "Parece óbvio, mas vamos por partes.",
+   "palavras": [
+    {
+     "w": "Parece",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.88
+    },
+    {
+     "w": "óbvio,",
+     "ini": 0.4,
+     "fim": 0.94,
+     "p": 0.98
+    },
+    {
+     "w": "mas",
+     "ini": 1.28,
+     "fim": 1.58,
+     "p": 1.0
+    },
+    {
+     "w": "vamos",
+     "ini": 1.58,
+     "fim": 2.04,
+     "p": 0.97
+    },
+    {
+     "w": "por",
+     "ini": 2.04,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "partes.",
+     "ini": 2.26,
+     "fim": 2.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.28,
+   "fim": 5.14,
+   "texto": "E Taipu tem 20 turbinas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 3.28,
+     "fim": 3.38,
+     "p": 0.67
+    },
+    {
+     "w": "Taipu",
+     "ini": 3.38,
+     "fim": 3.8,
+     "p": 0.77
+    },
+    {
+     "w": "tem",
+     "ini": 3.8,
+     "fim": 4.06,
+     "p": 0.98
+    },
+    {
+     "w": "20",
+     "ini": 4.06,
+     "fim": 4.44,
+     "p": 0.93
+    },
+    {
+     "w": "turbinas.",
+     "ini": 4.44,
+     "fim": 5.14,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 5.56,
+   "fim": 10.46,
+   "texto": "Todas juntas, no máximo, engolem uns 13 mil metros cúbicos por segundo.",
+   "palavras": [
+    {
+     "w": "Todas",
+     "ini": 5.56,
+     "fim": 5.92,
+     "p": 1.0
+    },
+    {
+     "w": "juntas,",
+     "ini": 5.92,
+     "fim": 6.5,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 6.64,
+     "fim": 6.74,
+     "p": 0.98
+    },
+    {
+     "w": "máximo,",
+     "ini": 6.74,
+     "fim": 7.24,
+     "p": 1.0
+    },
+    {
+     "w": "engolem",
+     "ini": 7.6,
+     "fim": 8.0,
+     "p": 0.95
+    },
+    {
+     "w": "uns",
+     "ini": 8.0,
+     "fim": 8.22,
+     "p": 0.99
+    },
+    {
+     "w": "13",
+     "ini": 8.22,
+     "fim": 8.62,
+     "p": 0.98
+    },
+    {
+     "w": "mil",
+     "ini": 8.62,
+     "fim": 8.9,
+     "p": 0.84
+    },
+    {
+     "w": "metros",
+     "ini": 8.9,
+     "fim": 9.24,
+     "p": 0.95
+    },
+    {
+     "w": "cúbicos",
+     "ini": 9.24,
+     "fim": 9.78,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 9.78,
+     "fim": 10.04,
+     "p": 0.98
+    },
+    {
+     "w": "segundo.",
+     "ini": 10.04,
+     "fim": 10.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.96,
+   "fim": 14.96,
+   "texto": "Chegaram 30 mil, mais da metade ficou do lado de fora.",
+   "palavras": [
+    {
+     "w": "Chegaram",
+     "ini": 10.96,
+     "fim": 11.48,
+     "p": 0.97
+    },
+    {
+     "w": "30",
+     "ini": 11.48,
+     "fim": 11.94,
+     "p": 0.98
+    },
+    {
+     "w": "mil,",
+     "ini": 11.94,
+     "fim": 12.34,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 12.8,
+     "fim": 13.1,
+     "p": 0.77
+    },
+    {
+     "w": "da",
+     "ini": 13.1,
+     "fim": 13.26,
+     "p": 0.99
+    },
+    {
+     "w": "metade",
+     "ini": 13.26,
+     "fim": 13.82,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 13.82,
+     "fim": 14.12,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 14.12,
+     "fim": 14.28,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 14.28,
+     "fim": 14.5,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 14.5,
+     "fim": 14.66,
+     "p": 1.0
+    },
+    {
+     "w": "fora.",
+     "ini": 14.66,
+     "fim": 14.96,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
