@@ -15,8 +15,8 @@ def simbolo(h):
     fita = Image.new('L', (W, H), 0); df = ImageDraw.Draw(fita); r = H * .092
     for px, py in pts: df.ellipse((px - r, py - r, px + r, py + r), fill=255)  # carimbo de bolinhas: a fita sai lisa
     f = ImageFont.truetype(FONTE, int(H * 1.18)); xis = Image.new('L', (W, H), 0); d = ImageDraw.Draw(xis); bb = d.textbbox((0, 0), 'X', font=f); d.text((W - (bb[2] - bb[0]) - bb[0] - S, (H - (bb[3] - bb[1])) // 2 - bb[1]), 'X', font=f, fill=255)
-    tudo = ImageChops.lighter(fita, xis); borda = tudo.filter(ImageFilter.MaxFilter(2 * (S + 1) + 1)); im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im.paste(Image.new('RGB', (W, H), (16, 22, 40)), mask=borda)
-    im.paste(_grad(W, H, (250, 252, 255), (120, 134, 156), (196, 206, 220)), mask=fita); im.paste(Image.new('RGB', (W, H), (16, 22, 40)), mask=xis.filter(ImageFilter.MaxFilter(2 * S + 1))); im.paste(_grad(W, H, (120, 214, 255), (10, 92, 230), (30, 150, 255)), mask=xis); return im.resize((W // S, H // S), Image.LANCZOS)
+    tudo = ImageChops.lighter(fita, xis); borda = tudo.filter(ImageFilter.MaxFilter(2 * (2 * S + 1) + 1)); im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); im.paste(Image.new('RGB', (W, H), (16, 22, 40)), mask=borda)
+    im.paste(_grad(W, H, (255, 255, 255), (150, 164, 186), (226, 232, 242)), mask=fita); im.paste(Image.new('RGB', (W, H), (16, 22, 40)), mask=xis.filter(ImageFilter.MaxFilter(2 * S + 1))); im.paste(_grad(W, H, (120, 214, 255), (10, 92, 230), (30, 150, 255)), mask=xis); return im.resize((W // S, H // S), Image.LANCZOS)
 def placa(saida, W=768, H=144, texto='TF'):
     S = 4; im = Image.new('RGBA', (W * S, H * S), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle((2 * S, 2 * S, W * S - 2 * S, H * S - 2 * S), H * S * .46, fill=(214, 164, 72, 255), outline=(120, 86, 30, 255), width=3 * S)
     f = ImageFont.truetype(FONTE, int(H * S * .74)); bb = d.textbbox((0, 0), texto, font=f); tw, th = bb[2] - bb[0], bb[3] - bb[1]; sb = simbolo(int(H * .64)); sb = sb.resize((sb.size[0] * S, sb.size[1] * S), Image.LANCZOS); vao = int(H * S * .30); x = (W * S - (tw + vao + sb.size[0])) // 2

@@ -62,8 +62,17 @@ O Tiago comparou e achou o TiCo e a Polly diferentes das imagens dele, principal
 
 - **Boca, nariz, olhos, sobrancelha, barba, orelha, brinco e óculos**: posição e tamanho tirados da imagem, ponto por ponto.
 - **Cabelo**: as mechas do TiCo e da Polly são riscadas em cima da imagem (`cabelo.da_imagem`, listas `LEQUE_TICO`, `TOPETE`, `FRANJA`, `ROLOS`, `SOLTAS`). O topete e o cabelo preso dos lados são uma folha grossa com sulcos, como massinha (`malha.folha`), em vez de tubos soltos.
+- **Topete do TiCo, refeito inteiro** (era liso, com riscos finos e contorno de capacete; o Doutor Bugiganga travou). Agora:
+  - sete mechas grossas riscadas na imagem, em degrau (`telha`), cada uma acabando numa **língua de ponta redonda que sai do contorno** num lugar diferente (`propria`, `solto`, `meia`);
+  - atrás delas, oito mechas que a imagem de frente não mostra (a de contorno rodada para trás, `roda_x`), para o topete ter volume de lado e de cima;
+  - **a capa acompanha a folha por baixo** (`vol_da_folha`): sem isso o topete alto ficava oco e de lado virava barbatana;
+  - a nuca e os lados são **uma folha só**, penteada para trás (`escorre`), que nasce por baixo do topete e fecha a risca. Eram mechas avulsas: de trás pareciam telhas, com a capa lisa aparecendo entre elas;
+  - perto do contorno a profundidade do ponto vem **dada à mão** (`(x, y, None, z)`): ali um ponto de imagem a mais muda a profundidade em centímetros e a mecha saía em zigue-zague. O ponto mais alto do topete fica em cima da testa, não no meio da cabeça.
+  - cada mecha tem as **próprias colunas de malha**: entre uma e a vizinha só existe ligação (o degrau) enquanto estão coladas. Quando sobrava metade dos triângulos de ligação depois de elas se separarem, aparecia um leque riscado no vão, como um pente. O lado de baixo só é desenhado onde a mecha solta e tem espessura.
 - **Cor da pele**: a curva de cor desbotava a pele no claro. Agora a cor forte continua forte (`r_viva` em `motor.c`) e o tom da pele dos seis foi acertado pelos pontos medidos nas imagens.
-- **Pescoço**: fica na sombra embaixo do queixo. No TiCo a gola da camiseta sobe até o queixo, como na imagem.
+- **Pescoço**: fica na sombra embaixo do queixo (no TiCo, `cor_pescoco` acertado pelo ponto medido na imagem).
+- **Barba e sobrancelha do TiCo**: a barba é em anel (bigode, cavanhaque e faixa do queixo), com a bochecha limpa e rosada, pela tabela `LIM_BARBA['curta']` medida na imagem; o Téo continua com a cheia (`tipo='cheia'`). A sobrancelha é quase reta, com a ponta de dentro alta e grossa.
+- **Brincos da Polly**: argolas mais finas e de ouro claro (`ouro_claro`).
 
 A comparação se faz com `semelhanca.py` (lado a lado, contorno por cima da imagem, cor nos mesmos pontos). Ela procura as duas imagens em `referencia/tico.png` e `referencia/polly.png`. **As imagens ainda não estão no repositório**: se faltarem, peça ao Tiago.
 
@@ -73,10 +82,18 @@ A comparação se faz com `semelhanca.py` (lado a lado, contorno por cima da ima
 
 O Tiago mandou trocar os óculos pretos das imagens: o TiCo agora usa um modelo próprio, de acetato verde-oliva fumê, aro grosso e redondo, com uma plaquinha dourada em cada haste onde se lê TF e o símbolo do canal Infinito_X (`Rp.oculos(..., mat='acetato', placa=True)` em `personagens.py`). É desenho próprio, não cópia de óculos de marca. Nos óculos, portanto, **não** vale comparar com a imagem de referência. O preto antigo continua disponível: `Rp.oculos(c, grossa=1.16)`.
 
+Acabamento pedido pelo Doutor Bugiganga:
+
+- **Peça transparente não vira mancha**: aro, ponte e charneira entram um no outro, e o acetato mostrava a emenda escura. Agora, em cada camada transparente, só aparece a peça que está mais perto (`motor.c`, passada das camadas).
+- **Apoio e sombra**: plaquetas do aro até a pele, dos dois lados do nariz; a pele escurece de leve onde o acetato encosta (`boneco.py`) e a armação agora faz sombra macia no rosto (`projeta=1`).
+- **Haste**: sobe, apoia em cima da orelha e desce por trás dela, com a ponta arredondada. Antes acabava espetada na frente da orelha.
+- **Plaquinha**: o infinito ganhou contorno escuro mais grosso, para ler de longe (`faz_placa.py`).
+
 ## O que ainda falta para ficar igual às imagens do Tiago
 
-- **TiCo**: a jaqueta dele é mais gorda que a minha, e o topete da imagem tem mais pontas soltas e gomos mais grossos. De lado, o olho de longe passa do contorno do rosto.
-- **Polly**: os fios soltos do coque e o brilho do couro da jaqueta.
+- **TiCo**: no topete da imagem os gomos são mais gordos e mais foscos (massinha), têm larguras diferentes e no meio sobem mais em pé (uns 47 graus, contra uns 23 no boneco); os três gomos do alto, do lado da ponta, são maiores. Na têmpora, de frente, ainda aparece uma faixa castanha lisa junto do rosto, onde a imagem tem grisalho. O cavanhaque da imagem é uma linha fina em arco; o meu tem canto vivo e barra mais grossa. A jaqueta dele é mais gorda que a minha e a estampa dela é mais discreta. De lado, o olho de longe passa do contorno do rosto.
+- **Polly**: os fios soltos do coque (mais finos e mais bagunçados na imagem), o nariz mais marcado e o brilho do couro da jaqueta.
+- **Braços cruzados dos dois**: na imagem os antebraços ficam deitados, com uma mão escondida e a outra pousada no braço; os meus fazem um X com as duas mãos à mostra.
 - **Parede do cenário de teste**: a da imagem é mais escura.
 
 ## De onde vêm os movimentos

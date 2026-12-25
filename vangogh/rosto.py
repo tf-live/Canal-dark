@@ -57,16 +57,17 @@ class Rosto:
         for y0 in (1.066, 1.084): t = np.linspace(-1, 1, 40); L_.append((.082 * t, y0 + .005 * np.cos(t * 3) - .010 * t ** 2, 5))
         for x, y, w in L_: p = np.stack(px(x, y, N), 1); cv2.polylines(m, [np.round(p * 16).astype(np.int32)], False, 1., w, cv2.LINE_AA, 4)
         m = np.clip(cv2.GaussianBlur(m, (0, 0), 2.2) * f, 0, 1)[..., None]; im[:] = im * (1 - m * .62) + np.array(c, np.float32) * m * .62
-    @staticmethod
-    def regiao_barba(x, y, tipo='curta'):
-        """onde nasce a barba curta (0..1): contorno do maxilar, cavanhaque, bigode e mosca"""
-        # medido em cima da imagem do TiCo: queixo limpo e largo em volta da boca, bigode grosso encostado no lábio, mosca pequena
-        ax = np.abs(x); g = lambda a, b, v: ss(a, b, v); lim_ = np.interp(ax, [0, .030, .050, .060, .068, .078, .092, .110, .132, .160, .184, .198, .212], [.7685, .7695, .7735, .7815, .7950, .8120, .8135, .8235, .8380, .8600, .8840, .9120, .9330]); q = g(lim_ + .007, lim_ - .009, y) * g(.228, .212, ax)
+    # onde a barba começa, de cima para baixo, em cada distância do meio do rosto: (distância, altura)
+    LIM_BARBA = dict(curta=([0, .030, .050, .060, .068, .076, .090, .105, .119, .128, .135, .142, .150, .157, .164, .1715, .179, .186, .198, .212], [.7575, .7650, .7750, .7830, .7910, .7955, .7942, .7960, .7996, .8032, .8060, .8096, .8151, .8206, .8260, .8361, .8516, .8634, .8900, .9200]),  # medido na imagem do TiCo: bochecha limpa e faixa estreita no maxilar, que sobe até a costeleta
+                     cheia=([0, .030, .050, .060, .068, .078, .092, .110, .132, .160, .184, .198, .212], [.7685, .7695, .7735, .7815, .7950, .8120, .8135, .8235, .8380, .8600, .8840, .9120, .9330]))  # barba que sobe pela bochecha (Téo)
+    def regiao_barba(s, x, y):
+        """onde nasce a barba (0..1): contorno do maxilar, cavanhaque, bigode e mosca. barba=dict(tipo='curta' ou 'cheia')"""
+        tp = (s.k.get('barba') or {}).get('tipo', 'curta'); ax = np.abs(x); g = lambda a, b, v: ss(a, b, v); lim_ = np.interp(ax, *s.LIM_BARBA[tp]); q = g(lim_ + .007, lim_ - .009, y) * (g(.228, .212, ax) if tp == 'cheia' else g(.244, .186, ax))  # na curta a barba some aos poucos para trás, sem linha reta no perfil
         yb = np.interp(ax, [0, .010, .035, .058, .072, .084], [.8350, .8360, .8365, .8325, .8260, .8180]); h = np.interp(ax, [0, .0045, .010, .045, .066, .084], [0, .002, .0082, .0100, .0102, .004]); b = g(1.15, .75, np.abs(y - yb) / np.maximum(h, 1e-4)) * (ax < .085); an = g(1.1, .8, np.abs(ax - .0745) / .0100) * (y < .832) * (y > .784); w = np.interp(y, [.7755, .7800, .7860, .7920], [.004, .0075, .0145, .0178]); mo = g(1.15, .75, ax / w) * g(.7950, .7915, y) * g(.7740, .7780, y); return np.clip(np.maximum.reduce([q, b, an, mo]), 0, 1), b, mo
-    def _barba(s, im, X, Y, cor='#30261f', cor2='#87715f', densa=1., comp=1., fio=9500, tinta=.36, cinza=0.):
-        q, b, mo = s.regiao_barba(X, Y); q = cv2.GaussianBlur(q.astype(np.float32), (0, 0), 5); im[:] = im * (1 - q[..., None] * tinta) + (H8(cor) * .45 + H8(s.k['pele']) * .42) * q[..., None] * tinta; r = np.random.RandomState(12); n = 0; c1, c2 = H8(cor), H8(cor2); P = []
+    def _barba(s, im, X, Y, cor='#30261f', cor2='#87715f', densa=1., comp=1., fio=9500, tinta=.36, cinza=0., fundo=.45, bigode=0., **_):
+        q, b, mo = s.regiao_barba(X, Y); q = cv2.GaussianBlur((q * (1 - bigode * b)).astype(np.float32), (0, 0), 5); im[:] = im * (1 - q[..., None] * tinta) + (H8(cor) * fundo + H8(s.k['pele']) * (.87 - fundo)) * q[..., None] * tinta; r = np.random.RandomState(12); n = 0; c1, c2 = H8(cor), H8(cor2); P = []
         while n < fio:
-            x = r.uniform(-.228, .228, 20000); y = r.uniform(.742, .930, 20000); p, bb, mm = s.regiao_barba(x, y); k = r.rand(20000) < p ** 1.2; x, y, bb = x[k], y[k], bb[k]; P.append(np.stack([x, y, bb], 1)); n += len(x)
+            x = r.uniform(-.228, .228, 20000); y = r.uniform(.742, .930, 20000); p, bb, mm = s.regiao_barba(x, y); k = r.rand(20000) < p ** 1.2 * (1 - bigode * .6 * bb); x, y, bb = x[k], y[k], bb[k]; P.append(np.stack([x, y, bb], 1)); n += len(x)
         P = np.concatenate(P)[:fio]; o = np.argsort(-P[:, 1]); P = P[o]
         Z = 3; ya, yc = int(px(0, .934, N)[1]), int(px(0, .741, N)[1]); g_ = cv2.resize(im[ya:yc], None, fx=Z, fy=Z, interpolation=cv2.INTER_LINEAR)  # traço no triplo do tamanho, para o fio sair fino e macio
         for x, y, bb in P:

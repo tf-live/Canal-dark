@@ -19,7 +19,7 @@ def materiais(pele='#f0c0a5', k=None):
         cabelo=dict(cor=b, rug=.46, f0=.036, fio=.34, rel='fio', relevo=.10, relesc=5., manchas=.12), pelo=dict(cor=b, rug=.6, f0=.03),
         nylon=dict(cor=b, rug=.60, f0=.036, veludo=.16, rel='nylon', relevo=.030, relesc=150., manchas=.06), malha=dict(cor=b, rug=.82, f0=.03, veludo=.35, rel='tecido', relevo=.16, relesc=900., manchas=.10), tecido=dict(cor=b, rug=.80, f0=.03, veludo=.25, rel='tecido', relevo=.16, relesc=900., manchas=.10), jeans=dict(cor=b, rug=.74, f0=.03, veludo=.35, rel='tecido', relevo=.22, relesc=800., manchas=.22), trico=dict(cor=b, rug=.88, f0=.03, veludo=.5, rel='trico', relevo=.55, relesc=150., manchas=.22), trico_m=dict(cor=b, rug=.88, f0=.03, veludo=.5, rel='trico_m', relevo=.55, relesc=150., manchas=.22),
         couro=dict(cor=b, rug=.50, f0=.046, verniz=.02, rel='couro', relevo=.035, relesc=420., manchas=.07), couro_tenis=dict(cor=b, rug=.48, f0=.045, rel='couro', relevo=.07, relesc=600., manchas=.05), camurca=dict(cor=b, rug=.92, f0=.03, veludo=.40, rel='camurca', relevo=.10, relesc=520., manchas=.20), sola=dict(cor=b, rug=.70, f0=.04), cadarco=dict(cor=b, rug=.85, f0=.03, rel='tecido', relevo=.3, relesc=1200.), borracha=dict(cor=b, rug=.52, f0=.04), linha=dict(cor=b, rug=.8, f0=.03),
-        metal=dict(cor='#c9c4bb', rug=.34, metal=1.), aco=dict(cor=b, rug=.34, f0=.06, metal=.35, verniz=.2), latao=dict(cor='#d2ab70', rug=.34, metal=1., emi=.08), ouro=dict(cor='#e39a36', rug=.20, metal=1., emi=.03), tela=dict(cor=b, rug=.10, f0=.05, verniz=.8), armacao=dict(cor=b, rug=.62, f0=.030, projeta=0), acetato=dict(cor=b, alfa=.965, rug=.16, f0=.05, verniz=.55, camada=2, projeta=0), placa=dict(cor=b, rug=.30, metal=.80, emi=.10, corte=.5, projeta=0, tex='placa_tf.png'), lente=dict(cor=(.9, .95, 1.), alfa=.010, rug=.05, f0=.030, verniz=.14, camada=1, projeta=0), brilho=dict(cor=b, rug=.35, f0=.05, verniz=.35))
+        metal=dict(cor='#c9c4bb', rug=.34, metal=1.), aco=dict(cor=b, rug=.34, f0=.06, metal=.35, verniz=.2), latao=dict(cor='#d2ab70', rug=.34, metal=1., emi=.08), ouro=dict(cor='#e39a36', rug=.20, metal=1., emi=.03), ouro_claro=dict(cor='#f0a840', rug=.12, metal=1., emi=.05), tela=dict(cor=b, rug=.10, f0=.05, verniz=.8), armacao=dict(cor=b, rug=.62, f0=.030, projeta=0), acetato=dict(cor=b, alfa=.965, rug=.16, f0=.05, verniz=.55, camada=2, projeta=1), placa=dict(cor=b, rug=.30, metal=.80, emi=.10, corte=.5, projeta=0, tex='placa_tf.png'), lente=dict(cor=(.9, .95, 1.), alfa=.010, rug=.05, f0=.030, verniz=.14, camada=1, projeta=0), brilho=dict(cor=b, rug=.35, f0=.05, verniz=.35))
     for n, v in (k or {}).items(): d[n] = {**d.get(n, dict(cor=b)), **v}
     return d
 
@@ -40,7 +40,8 @@ class Boneco:
         nf = sum(len(x.p) for x in ps); ps = [x for x in ps] + mv; s.partes = ps
         # ---- tudo num bloco só
         o = np.cumsum([0] + [len(x.p) for x in ps]); s.ini = o; s.nf = nf; f = lambda a: np.ascontiguousarray(a, np.float32); s.p = f(np.concatenate([x.p for x in ps])); s.n = f(np.concatenate([x.n for x in ps])); s.uv = f(np.concatenate([x.uv for x in ps])); s.tri = np.ascontiguousarray(np.concatenate([x.tri + o[i] for i, x in enumerate(ps)]), np.int32); s.j = np.ascontiguousarray(np.concatenate([x.j for x in ps]), np.uint16); s.w = f(np.concatenate([x.w for x in ps])); s.nm = list(dict.fromkeys(x.mat for x in ps)); s.tm = np.concatenate([np.full(len(x.tri), s.nm.index(x.mat)) for x in ps]).astype(np.int32)
-        op = np.array([md_.get('camada', 0) == 0 and md_.get('projeta', 1) != 0 for md_ in (materiais(pele, mats).get(n, {}) for n in s.nm)]); nt = sum(len(x.tri) for x in ps[:len(ps) - len(mv)]); ao = m.oclui(s.p, s.n, s.tri[op[s.tm] & (np.arange(len(s.tri)) < nt)], .13, 56)  # sobrancelha e cílio se mexem: a sombra deles não pode ficar gravada na pele
+        op = np.array([(md_.get('camada', 0) == 0 and md_.get('projeta', 1) != 0) or n in ('acetato',) for n, md_ in ((n, materiais(pele, mats).get(n, {})) for n in s.nm)]);  # a armação de acetato não faz sombra dura, mas escurece de leve a pele onde encosta (nariz, sobrancelha)
+        nt = sum(len(x.tri) for x in ps[:len(ps) - len(mv)]); ao = m.oclui(s.p, s.n, s.tri[op[s.tm] & (np.arange(len(s.tri)) < nt)], .13, 56)  # sobrancelha e cílio se mexem: a sombra deles não pode ficar gravada na pele
         # a sombra gravada nasce na pose em T: na axila ela ficaria preta e serrilhada quando o braço muda de lugar. As sombras de verdade cuidam dali
         pn = np.zeros(len(s.p), bool)
         for i, x in enumerate(ps):
@@ -48,6 +49,11 @@ class Boneco:
         dS = np.minimum(*(np.linalg.norm(s.p - esq.J[I[sd + 'UpperArm']], axis=1) for sd in ('left', 'right'))); ao = np.where(pn, ao, np.maximum(ao, .56 * (1 - ss(.060, .110, dS))))
         # emenda de pele (pescoço no colo): as duas malhas entram uma na outra e cada uma escureceria a ponta da outra. Na faixa da emenda, as duas usam a mesma sombra
         pel = np.concatenate([np.full(len(x.p), x.mat == 'pele') for x in ps])
+        # óculos de acetato: a pele escurece de leve onde eles encostam (plaquetas no nariz, haste na orelha). Sem isso parecem soltos na frente do rosto
+        ac = np.concatenate([np.full(len(x.p), x.mat == 'acetato') for x in ps])
+        if ac.any():
+            from scipy.spatial import cKDTree
+            ao[pel] = ao[pel] * (.66 + .34 * ss(.0015, .0130, cKDTree(s.p[ac]).query(s.p[pel])[0]))
         for i, x in enumerate(ps):
             if 'emenda' in x.extra:
                 y0, y1, rm = x.extra['emenda']; q = s.p - [0, 0, -.013]; k = np.flatnonzero((np.hypot(q[:, 0], q[:, 2]) < rm) & (q[:, 1] > y0 - .03) & (q[:, 1] < y1 + .03) & pel); NA, NY = 24, 28; ia = ((np.arctan2(q[k, 0], q[k, 2]) / (2 * np.pi) + .5) * NA).astype(int) % NA; iy = np.clip(((q[k, 1] - y0 + .03) / (y1 - y0 + .06) * NY).astype(int), 0, NY - 1); g_ = np.full((NA, NY), np.nan)

@@ -329,12 +329,16 @@ int r_quadro(const Quadro*q,int nv,const float*p,const float*n,const float*uv,co
         for(int j=0;j<k;j++){ if(!c[j])continue; float r[4],nn[3]; const Tri*t=TR+ids[j]; float sb=-1; if(q->sombra){ if(ids[j]==id0) sb=SB2[i]; else { float z=1/(t->za*(x+.5f)+t->zb*(y+.5f)+t->zc); if(fabsf(z-PROF[i])<z*0.006f) sb=SB2[i]; } } sombreia(&cx,t,x+0.5f,y+0.5f,sb,r,nn); float w=c[j]*inv; for(int d=0;d<3;d++)o[d]+=(r[d]<0?0:r[d]>8?8:r[d])*w; o[3]+=w; if(w>best){best=w;N[0]=nn[0];N[1]=nn[1];N[2]=nn[2];gr=M[t->mat].grupo;} }
         GRP[i]=gr; memcpy(COR+i*4,o,16); PROF[i]=zm; memcpy(NOR+i*3,N,12); }
     int e=BN[b],e1=BN[b+1]; while(e<e1&&M[TR[BI[e]].mat].camada==0)e++;
-    if(e<e1){ float*tmp=calloc(cnt*4,4); while(e<e1){ int cam=M[TR[BI[e]].mat].camada; int mx0=W,mx1=-1,my0=by1,my1=by0-1;
+    if(e<e1){ float*tmp=calloc(cnt*4,4); float*zn=calloc(cnt*NS,4); while(e<e1){ int cam=M[TR[BI[e]].mat].camada; int mx0=W,mx1=-1,my0=by1,my1=by0-1; int ea=e;
+        // 1a passada: em cada amostra, a peca desta camada que esta mais perto. So ela aparece: aro, ponte e charneira que entram um no outro nao viram mancha escura
         for(;e<e1&&M[TR[BI[e]].mat].camada==cam;e++){ const Tri*t=TR+BI[e]; int ya=t->y0>by0?t->y0:by0,yb=t->y1<by1-1?t->y1:by1-1;
-          for(int y=ya;y<=yb;y++) for(int x=t->x0;x<=t->x1;x++){ int cv=0; for(int s=0;s<NS;s++){ float px=x+PS[s][0],py=y+PS[s][1]; if(t->a[0]*px+t->b[0]*py+t->c[0]<0||t->a[1]*px+t->b[1]*py+t->c[1]<0||t->a[2]*px+t->b[2]*py+t->c[2]<=0)continue; float z=t->za*px+t->zb*py+t->zc; if(z>=Z[s][(size_t)y*W+x]*0.9998f)cv++; }
+          for(int y=ya;y<=yb;y++) for(int x=t->x0;x<=t->x1;x++) for(int s=0;s<NS;s++){ float px=x+PS[s][0],py=y+PS[s][1]; if(t->a[0]*px+t->b[0]*py+t->c[0]<0||t->a[1]*px+t->b[1]*py+t->c[1]<0||t->a[2]*px+t->b[2]*py+t->c[2]<=0)continue; float z=t->za*px+t->zb*py+t->zc; float*g=zn+((size_t)(y-by0)*W+x)*NS+s; if(z>*g)*g=z; } }
+        for(int q2=ea;q2<e;q2++){ const Tri*t=TR+BI[q2]; int ya=t->y0>by0?t->y0:by0,yb=t->y1<by1-1?t->y1:by1-1;
+          for(int y=ya;y<=yb;y++) for(int x=t->x0;x<=t->x1;x++){ int cv=0; for(int s=0;s<NS;s++){ float px=x+PS[s][0],py=y+PS[s][1]; if(t->a[0]*px+t->b[0]*py+t->c[0]<0||t->a[1]*px+t->b[1]*py+t->c[1]<0||t->a[2]*px+t->b[2]*py+t->c[2]<=0)continue; float z=t->za*px+t->zb*py+t->zc; if(z>=Z[s][(size_t)y*W+x]*0.9998f&&z>=zn[((size_t)(y-by0)*W+x)*NS+s]*0.99985f)cv++; }
             if(!cv)continue; float r[4],nn[3]; sombreia(&cx,t,x+0.5f,y+0.5f,-1,r,nn); float a=sat1(r[3])*cv*inv; if(a<=0.002f)continue; float*g=tmp+((size_t)(y-by0)*W+x)*4; g[0]+=r[0]*a;g[1]+=r[1]*a;g[2]+=r[2]*a;g[3]+=a; if(x<mx0)mx0=x; if(x>mx1)mx1=x; if(y<my0)my0=y; if(y>my1)my1=y; } }
-        for(int y=my0;y<=my1;y++)for(int x=mx0;x<=mx1;x++){ float*g=tmp+((size_t)(y-by0)*W+x)*4; if(g[3]<=0)continue; float a=g[3]>1?1:g[3],f=a/g[3]; float*d=COR+((size_t)y*W+x)*4; for(int k=0;k<3;k++)d[k]=d[k]*(1-a)+g[k]*f; d[3]=d[3]+(1-d[3])*a; g[0]=g[1]=g[2]=g[3]=0; } }
-      free(tmp); }
+        for(int y=my0;y<=my1;y++)for(int x=mx0;x<=mx1;x++){ float*g=tmp+((size_t)(y-by0)*W+x)*4; if(g[3]<=0)continue; float a=g[3]>1?1:g[3],f=a/g[3]; float*d=COR+((size_t)y*W+x)*4; for(int k=0;k<3;k++)d[k]=d[k]*(1-a)+g[k]*f; d[3]=d[3]+(1-d[3])*a; g[0]=g[1]=g[2]=g[3]=0; }
+        memset(zn,0,cnt*NS*4); }
+      free(tmp); free(zn); }
   }
   TM[3]+=tk()-t0; return nTR;
 }
