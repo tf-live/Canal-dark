@@ -1,0 +1,25 @@
+{
+ "video": "janeiro-3d-mapas",
+ "itens": [
+  {
+   "id": "br2",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-40,-96,10,-8&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4576&HEIGHT=2600",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "ne2",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-13,-47,-0.5,-29&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3960&HEIGHT=2750",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "eu",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=25,-15,62,50&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3900&HEIGHT=2220",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "mundo",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-58,-180,76,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4320&HEIGHT=1608",
+   "autor": "NASA Blue Marble"
+  }
+ ]
+}

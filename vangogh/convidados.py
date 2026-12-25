@@ -36,6 +36,9 @@ def tiara_lua(cab, alt=43., cor='#e7e4d8', ouro='#f3c95a', tam=.060, estrelas=Tr
         for gg, h, r in ((-34, .034, .021), (-17, .024, .014), (31, .030, .018), (48, .022, .013)):
             b = cab.casca(gg, float(np.interp(abs(gg), g[g >= 0], a[g >= 0])), .040); k = b + np.array([0, h, .004]); o.append(M.varre(np.array([b, k - [0, r * .5, 0]]), M.elipse(8), np.array([0, 0, 1.]), larg=.0014, alt=.0014, mat='aco', cor=Hx(cor))); th = np.arange(10) * PI / 5 + PI / 2; rr = np.where(np.arange(10) % 2, r * .46, r); pe = np.stack([k[0] + rr * np.cos(th), k[1] + rr * np.sin(th), np.full(10, k[2])], 1); G = np.stack([np.repeat([k + [0, 0, .006]], 10, 0), pe + [0, 0, .001], pe - [0, 0, .001], np.repeat([k - [0, 0, .006]], 10, 0)]); s_ = M.grade(G, True, mat='brilho', cor=Hx(ouro)); o.append(s_.fora(k))
     return o
+def folgada(o, esq, d=.013):
+    """barra da camisa por fora da calça: abre o pano embaixo, para a calça não furar"""
+    m = o[0]; y0 = float(_tronco_y(esq, .352)); y1 = float(_tronco_y(esq, .455)); k = ss(y1, y0 + .012, m.p[:, 1]); q = (m.p - [0, 0, -.012]) * [1, 0, 1]; n = un(q + 1e-9); m.p = m.p + n * (d * k * (1 + 1.0 * np.abs(n[:, 0]) ** 1.5))[:, None]; m.renormaliza(); return o
 # ---------------------------------------------------------------- tronco
 CAPA = dict(papa=[(.545, .212, .150), (.575, .207, .143), (.610, .194, .130), (.645, .165, .110), (.672, .118, .088), (.694, .074, .072), (.706, .064, .065)], gola=[(.618, .150, .115), (.632, .148, .112), (.655, .124, .098), (.676, .098, .087), (.698, .080, .077), (.716, .066, .066)])
 def capinha(esq, tab='papa', cor='#a3201f', forro='#e9e2d6', mat='camurca', borda='#e8dfcf', recorte=.0, semente=3, amassa=1.):
@@ -63,8 +66,8 @@ def cruz_peito(esq, s, y=.545, ouro='ouro'):
     p = s(0., y, .013); o = [M.varre(np.array([p + [0, -.022, 0], p + [0, .020, 0]]), M.elipse(10), np.array([0, 0, 1.]), larg=.0046, alt=.0032, mat=ouro), M.varre(np.array([p + [-.014, .005, 0], p + [.014, .005, 0]]), M.elipse(10), np.array([0, 0, 1.]), larg=.0046, alt=.0032, mat=ouro)]
     for sg in (1, -1): c = np.array([s(sg * v, w, .0075) for v, w in zip(np.linspace(.0, .62, 16), np.linspace(y + .022, .680, 16))]); o.append(M.tubo(c, .0018, 8, mat=ouro))
     return [acerta(x, esq) for x in o]
-def camisa(esq, cor='#d9cfae', manga=.120, gola=True, mat='tecido', aberta=.16, sexo='m', semente=2, estampa=None, botoes='#e9e2cf', longa=False, folga=1.10):
-    L_ = Pc._comp_braco(esq) - .030 if longa else manga; o = Rp.camiseta(esq, mat, cor, sexo=sexo, folga=folga, hem=.352, gola=None if gola else 'careca', manga=L_, semente=semente, estampa=estampa); o += Pc.gola_camisa(esq, cor, mat, aberta) if gola else []; s = Pc.superf(esq, [(y, w * folga, d * folga) for y, w, d in Rp.CORPO[sexo]])
+def camisa(esq, cor='#d9cfae', manga=.120, gola=True, mat='tecido', aberta=.16, sexo='m', semente=2, estampa=None, botoes='#e9e2cf', longa=False, folga=1.10, barra=.013):
+    L_ = Pc._comp_braco(esq) - .030 if longa else manga; o = Rp.camiseta(esq, mat, cor, sexo=sexo, folga=folga, hem=.352, gola=None if gola else 'careca', manga=L_, semente=semente, estampa=estampa); folgada(o, esq, barra) if manga else None; o += Pc.gola_camisa(esq, cor, mat, aberta) if gola else []; s = Pc.superf(esq, [(y, w * folga, d * folga) for y, w, d in Rp.CORPO[sexo]])
     if not manga: lim = float(_tronco_y(esq, .7295)) - .030; [setattr(x, 'p', np.c_[x.p[:, 0], np.maximum(x.p[:, 1], lim), x.p[:, 2]]) for x in o[-2:]]   # colarinho curto, por baixo do paletó
     if botoes:
         for y in (.40, .45, .50, .55, .60): o.append(acerta(Pc.botao(s(0., y, .0035), [0, 0, 1], .0046, botoes, furos=False), esq))
@@ -102,13 +105,13 @@ def _tico(pecas, cabelo=None, nome='TiCo', pescoco=(.44, .66, .72)):
 @functools.lru_cache(None)
 def tico_praia():
     """TiCo de caiçara: chapéu de palha e camisa clara"""
-    return _tico(lambda e, c: camisa(e, '#cfd9d2', .115, semente=4)[0] + Rp.calca(e, 'jeans', Hx('#4a5a63'), barra=.10, folga=1.0, semente=1, dobra=False) + Rp.tenis(e, cor='#6b5a45', cadarco='#4a3d30') + chapeu(c), lambda c: K.raspado(c, '#2b1e17')[0])
+    return _tico(lambda e, c: camisa(e, '#cfd9d2', .115, semente=4)[0] + Rp.calca(e, 'jeans', Hx('#4a5a63'), barra=.10, folga=1.0, semente=1, dobra=False, cintura=.374) + Rp.tenis(e, cor='#6b5a45', cadarco='#4a3d30') + chapeu(c), lambda c: K.raspado(c, '#2b1e17')[0])
 @functools.lru_cache(None)
 def tico_folia():
     """TiCo folião: camiseta amarela e colar de flores"""
-    return _tico(lambda e, c: Rp.camiseta(e, 'malha', '#f0b429', folga=1.08, hem=.350, manga=.105, cor_gola='#1f8a5b') + Rp.bracos(e) + colar_flores(e) + Rp.calca(e, 'jeans', Hx('#34507c'), barra=.10, folga=.99, semente=1, dobra=False) + Rp.tenis(e, cor='#e8e4da', cadarco='#ff4f81', listra='#ff4f81') + Rp.relogio(e))
+    return _tico(lambda e, c: folgada(Rp.camiseta(e, 'malha', '#f0b429', folga=1.08, hem=.350, manga=.105, cor_gola='#1f8a5b'), e) + Rp.bracos(e) + colar_flores(e) + Rp.calca(e, 'jeans', Hx('#34507c'), barra=.10, folga=.99, semente=1, dobra=False, cintura=.374) + Rp.tenis(e, cor='#e8e4da', cadarco='#ff4f81', listra='#ff4f81') + Rp.relogio(e))
 def _polly(pecas, extra=None):
-    B = Pe.polly(); e = B.esq; c = B.cab; cab, sol = K.coque(c); pc = Rp.maos(e, gordo=.95) + pecas(e, c) + Rp.argola(c, e, mat='ouro_claro', r=.0204, g=.0053, x=.190, alto=.0205, vira=.50) + [Rp.anel_dedo(e)] + cab; return _monta('Polly', E.Esq(dict(ombro=.90, quadril=.98, braco=.97, mao=.93), dict(neck=(0, .686, -.014), head=(0, .747, -.006))), c, B.rosto, pc, sol, escala=.955, pele='#f4c0a2', pescoco=.92, orelha_alta=.022)
+    B = Pe.polly(); e = E.Esq(dict(ombro=.90, quadril=.98, braco=.97, mao=.93), dict(neck=(0, .686, -.014), head=(0, .747, -.006))); c = B.cab; cab, sol = K.coque(c); pc = Rp.maos(e, gordo=.95) + pecas(e, c) + Rp.argola(c, e, mat='ouro_claro', r=.0204, g=.0053, x=.190, alto=.0205, vira=.50) + [Rp.anel_dedo(e)] + cab; return _monta('Polly', e, c, B.rosto, pc, sol, escala=.955, pele='#f4c0a2', pescoco=.92, orelha_alta=.022)
 @functools.lru_cache(None)
 def polly_jaleco(): return _polly(lambda e, c: Rp.camiseta(e, 'malha', '#5a3d6e', sexo='f', folga=1.03, hem=.36, amassa=.7, gola='careca') + Pc.jaleco(e, '#d4d5d2', sexo='f') + Rp.calca(e, 'couro', Hx('#31221a'), folga=.95, barra=.086, dobra=False, amassa=.26, semente=2, cinto=dict(cor='#2e1c13')) + Rp.bota(e, cano=.102))
 @functools.lru_cache(None)
@@ -122,8 +125,9 @@ def polly_lua():
 @functools.lru_cache(None)
 def teo_marcgrave():
     """Téo de naturalista do século 17: chapelão, gibão preto e gola branca de linho"""
-    B = Pe.teo(); e, c = B.esq, B.cab; cab = K.raspado(c)[0]; pc = Rp.maos(e, gordo=1.06) + Rp.calca(e, 'tecido', Hx('#2b2723'), folga=1.10, barra=.112, semente=9, dobra=False) + Rp.bota(e, cor='#2f241c', sola='#1c1510', cano=.124) + batina(e, '#2a2831', mat='camurca', semente=4, hem=.300, botoes='#c79a45', faixa='#3a2a1c')[0] + capinha(e, 'gola', '#ece7db', '#c9c2b2', 'tecido', '#ffffff', semente=2, amassa=.7) + chapeu(c, alt=19, copa=.055, topo=.90, aba=.120, cai=-.006, vira=.030, tomba=-6, cor='#1e1c1f', fita='#8d6a2f', mat='camurca', palha=False, redondo=6.0, fita_h=.034) + cab
-    return _monta('Téo', E.Esq(dict(perna=1.06, tronco=1.05, ombro=1.10, braco=1.07, mao=1.08, quadril=1.05)), c, B.rosto, pc, (), escala=1.0, pele='#c09777', pescoco=1.08)
+    B = Pe.teo(); c = B.cab; e = E.Esq(dict(perna=1.06, tronco=1.05, ombro=1.10, braco=1.07, mao=1.08, quadril=1.05));   # esqueleto novo: osso solto de outra roupa nao pode sobrar aqui
+    cab = K.raspado(c)[0]; pc = Rp.maos(e, gordo=1.06) + Rp.calca(e, 'tecido', Hx('#2b2723'), folga=1.10, barra=.112, semente=9, dobra=False, cintura=.374) + Rp.bota(e, cor='#2f241c', sola='#1c1510', cano=.124) + batina(e, '#2a2831', mat='camurca', semente=4, hem=.300, botoes='#c79a45', faixa='#3a2a1c')[0] + capinha(e, 'gola', '#ece7db', '#c9c2b2', 'tecido', '#ffffff', semente=2, amassa=.7) + chapeu(c, alt=19, copa=.055, topo=.90, aba=.120, cai=-.006, vira=.030, tomba=-6, cor='#1e1c1f', fita='#8d6a2f', mat='camurca', palha=False, redondo=6.0, fita_h=.034) + cab
+    return _monta('Téo', e, c, B.rosto, pc, (), escala=1.0, pele='#c09777', pescoco=1.08)
 @functools.lru_cache(None)
 def nino_bispo():
     """Vô Nino de bispo do ano 325: túnica crua e estola"""
@@ -135,25 +139,25 @@ SB = lambda cor, g=1., e=0.: dict(p=((.0520, 1.0100 + e), (.0750, 1.0205 + e), (
 @functools.lru_cache(None)
 def biologo():
     """biólogo de campo: cabelo cacheado curto, cavanhaque, colete e camisa verde"""
-    pele = '#b07f5c'; e = E.Esq(dict(ombro=1.0, perna=1.02)); c, r = _homem(pele, SB('#1c110b', .95), barba=dict(cor='#1c120c', cor2='#3e2a1c', tinta=.55, comp=.45, fio=8000, fundo=.55, n=1800, bigode=.5)); cab, _ = K.cachos(c, '#1d120c', '#50331f', n=330, vol=.42, tam=.70, semente=8); pc = Rp.maos(e) + camisa(e, '#8fa58a', .118, semente=2)[0] + colete(e) + Rp.calca(e, 'tecido', Hx('#8a7a58'), folga=1.05, barra=.10, semente=6, dobra=False) + Rp.bota(e, cor='#5a4030', sola='#2a2019') + cab; return _monta('Biólogo', e, c, r, pc, pele=pele)
+    pele = '#b07f5c'; e = E.Esq(dict(ombro=1.0, perna=1.02)); c, r = _homem(pele, SB('#1c110b', .95), barba=dict(cor='#1c120c', cor2='#3e2a1c', tinta=.55, comp=.45, fio=8000, fundo=.55, n=1800, bigode=.5)); cab, _ = K.cachos(c, '#1d120c', '#50331f', n=330, vol=.42, tam=.70, semente=8); pc = Rp.maos(e) + camisa(e, '#8fa58a', .118, semente=2, barra=.0)[0] + colete(e) + Rp.calca(e, 'tecido', Hx('#8a7a58'), folga=1.05, barra=.10, semente=6, dobra=False, cintura=.374) + Rp.bota(e, cor='#5a4030', sola='#2a2019') + cab; return _monta('Biólogo', e, c, r, pc, pele=pele)
 @functools.lru_cache(None)
 def ornitologo():
     """observador de aves: chapéu de aba mole, barba grisalha e binóculo no peito"""
-    pele = '#dba98a'; e = E.Esq(dict(ombro=1.03, tronco=1.02)); c, r = _homem(pele, SB('#5b4b3f', 1.05), barba=dict(cor='#5f5148', cor2='#b5aaa0', comp=1.2, fio=8000, tinta=.35, tipo='cheia'), rugas=.35, nariz=(0., .876, .0260, .0245), olho=dict(cima='#10180f', meio='#33472f', baixo='#8fa77a')); ca, s = camisa(e, '#b9a878', .118, semente=7); pc = Rp.maos(e, gordo=1.03) + ca + binoculo(e, s) + Rp.calca(e, 'tecido', Hx('#5d5a45'), folga=1.05, barra=.10, semente=3, dobra=False) + Rp.bota(e, cor='#4f3a2a', sola='#241b15') + chapeu(c, alt=21, copa=.006, topo=.95, aba=.070, cai=.034, tomba=-4, cor='#7d7a58', fita='#5b583d', mat='tecido', palha=False, redondo=3.0, fita_h=.020) + K.raspado(c, '#5a4a3f')[0]; return _monta('Ornitólogo', e, c, r, pc, pele=pele, orelha=1.05)
+    pele = '#dba98a'; e = E.Esq(dict(ombro=1.03, tronco=1.02)); c, r = _homem(pele, SB('#5b4b3f', 1.05), barba=dict(cor='#5f5148', cor2='#b5aaa0', comp=1.2, fio=8000, tinta=.35, tipo='cheia'), rugas=.35, nariz=(0., .876, .0260, .0245), olho=dict(cima='#10180f', meio='#33472f', baixo='#8fa77a')); ca, s = camisa(e, '#b9a878', .118, semente=7); pc = Rp.maos(e, gordo=1.03) + ca + binoculo(e, s) + Rp.calca(e, 'tecido', Hx('#5d5a45'), folga=1.05, barra=.10, semente=3, dobra=False, cintura=.374) + Rp.bota(e, cor='#4f3a2a', sola='#241b15') + chapeu(c, alt=21, copa=.006, topo=.95, aba=.070, cai=.034, tomba=-4, cor='#7d7a58', fita='#5b583d', mat='tecido', palha=False, redondo=3.0, fita_h=.020) + K.raspado(c, '#5a4a3f')[0]; return _monta('Ornitólogo', e, c, r, pc, pele=pele, orelha=1.05)
 @functools.lru_cache(None)
 def torcedor():
     """torcedor: camisa amarela com gola verde, rosto pintado"""
     pele = '#7d5139'; e = E.Esq(dict(ombro=1.06, tronco=1.02, braco=1.02)); c, r = _homem(pele, SB('#140c08', 1.05), nariz=(0., .8740, .0290, .0215), blush='#8c3f2e', labio='#8a4436', olho=dict(cima='#0e0704', meio='#34190d', baixo='#8a552f'))
     def faixa(m): an = np.abs(np.arctan2(m.p[:, 0], m.p[:, 2] + .012)); return m.pinta(Hx('#1f8a4c'), ss(1.36, 1.42, an) * ss(1.80, 1.74, an))
-    pc = Rp.maos(e, gordo=1.04) + Rp.camiseta(e, 'malha', '#f2c21f', folga=1.10, hem=.348, manga=.108, cor_gola='#1f8a4c', estampa=faixa) + Rp.bracos(e) + Rp.calca(e, 'jeans', Hx('#2b4a8a'), folga=1.04, barra=.10, semente=5, dobra=False) + Rp.tenis(e, cor='#e8e4da', cadarco='#2f8f55') + K.cachos(c, '#120a06', '#3a2417', n=520, vol=.24, tam=.50, semente=12)[0]; return _monta('Torcedor', e, c, r, pc, pele=pele, orelha=1.02, mats=dict(pele=dict(pele=.6), rosto=dict(pele=.6)))
+    pc = Rp.maos(e, gordo=1.04) + folgada(Rp.camiseta(e, 'malha', '#f2c21f', folga=1.10, hem=.348, manga=.108, cor_gola='#1f8a4c', estampa=faixa), e) + Rp.bracos(e) + Rp.calca(e, 'jeans', Hx('#2b4a8a'), folga=1.04, barra=.10, semente=5, dobra=False, cintura=.374) + Rp.tenis(e, cor='#e8e4da', cadarco='#2f8f55') + K.cachos(c, '#120a06', '#3a2417', n=520, vol=.24, tam=.50, semente=12)[0]; return _monta('Torcedor', e, c, r, pc, pele=pele, orelha=1.02, mats=dict(pele=dict(pele=.6), rosto=dict(pele=.6)))
 @functools.lru_cache(None)
 def chefe():
     """o chefe: careca dos lados grisalhos, bigode, paletó e gravata"""
-    pele = '#e3b196'; e = E.Esq(dict(ombro=1.06, quadril=1.05)); c, r = _homem(pele, SB('#3a2a20', 1.25, -.002), rugas=.45, nariz=(0., .876, .0285, .0260), topo=.95, boca=dict(y=.8170, w=.0410)); cab, sol = K.calvo(c, '#5b4a3e', '#8b7868', '#40332a', fios=4); ca, s = camisa(e, '#dfe4ea', manga=0., folga=1.02, aberta=.05, botoes=None, semente=9); pc = Rp.maos(e, gordo=1.05) + ca + gravata(e, s) + Pc.jaleco(e, '#39405a', sexo='m', canetas=None, hem=.305, cracha=False, semente=6) + Rp.calca(e, 'tecido', Hx('#2f3548'), folga=1.05, barra=.092, semente=3, dobra=False) + Rp.tenis(e, cor='#241a14', sola='#15100c', cadarco='#1a130e', mat='couro') + cab + K.bigode(c, '#4a3a2f', '#6d5a4b', larg=.066); return _monta('Chefe', e, c, r, pc, sol, pele=pele, orelha=1.06)
+    pele = '#e3b196'; e = E.Esq(dict(ombro=1.06, quadril=1.05)); c, r = _homem(pele, SB('#3a2a20', 1.25, -.002), rugas=.45, nariz=(0., .876, .0285, .0260), topo=.95, boca=dict(y=.8170, w=.0410)); cab, sol = K.calvo(c, '#5b4a3e', '#8b7868', '#40332a', fios=4); ca, s = camisa(e, '#dfe4ea', manga=0., folga=1.02, aberta=.05, botoes=None, semente=9); pc = Rp.maos(e, gordo=1.05) + ca + gravata(e, s) + Pc.jaleco(e, '#39405a', sexo='m', canetas=None, hem=.305, cracha=False, semente=6) + Rp.calca(e, 'tecido', Hx('#2f3548'), folga=1.05, barra=.092, semente=3, dobra=False, cintura=.374) + Rp.tenis(e, cor='#241a14', sola='#15100c', cadarco='#1a130e', mat='couro') + cab + K.bigode(c, '#4a3a2f', '#6d5a4b', larg=.066); return _monta('Chefe', e, c, r, pc, sol, pele=pele, orelha=1.06)
 @functools.lru_cache(None)
 def candango():
     """o trabalhador que ergueu Brasília: chapéu de palha, lenço e camisa de brim"""
-    pele = '#a06a48'; e = E.Esq(dict(ombro=1.05, braco=1.02)); c, r = _homem(pele, SB('#1a100a', 1.05), nariz=(0., .8755, .0270, .0230), rugas=.25, blush='#a5513a', labio='#9a5240'); ca, s = camisa(e, '#7f93a6', .120, mat='jeans', semente=6, botoes='#d8d2c0'); pc = Rp.maos(e, gordo=1.06) + ca + lenco(e) + Rp.calca(e, 'jeans', Hx('#6b5a44'), folga=1.06, barra=.10, semente=8, dobra=False) + Rp.bota(e, cor='#4a3424', sola='#231912') + chapeu(c, alt=20, aba=.088, cai=.004, vira=.026, cor='#c9a35c', fita='#3b2a1d') + K.raspado(c, '#160e09')[0] + K.bigode(c, '#1d130d', '#35241a', larg=.060, y=.8480); return _monta('Candango', e, c, r, pc, pele=pele, orelha=1.02)
+    pele = '#a06a48'; e = E.Esq(dict(ombro=1.05, braco=1.02)); c, r = _homem(pele, SB('#1a100a', 1.05), nariz=(0., .8755, .0270, .0230), rugas=.25, blush='#a5513a', labio='#9a5240'); ca, s = camisa(e, '#7f93a6', .120, mat='jeans', semente=6, botoes='#d8d2c0'); pc = Rp.maos(e, gordo=1.06) + ca + lenco(e) + Rp.calca(e, 'jeans', Hx('#6b5a44'), folga=1.06, barra=.10, semente=8, dobra=False, cintura=.374) + Rp.bota(e, cor='#4a3424', sola='#231912') + chapeu(c, alt=20, aba=.088, cai=.004, vira=.026, cor='#c9a35c', fita='#3b2a1d') + K.raspado(c, '#160e09')[0] + K.bigode(c, '#1d130d', '#35241a', larg=.060, y=.8480); return _monta('Candango', e, c, r, pc, pele=pele, orelha=1.02)
 @functools.lru_cache(None)
 def papa():
     """Gregório XIII: batina branca, capa curta e gorro vermelhos, barba branca"""
