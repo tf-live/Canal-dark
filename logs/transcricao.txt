@@ -1,2 +1,3 @@
-transcrito: narracoes/starship-16/parte_01.mp3
-transcrito: narracoes/starship-16/parte_09.mp3
+transcrito: narracoes/short-starship-luz/parte_01.mp3
+transcrito: narracoes/short-starship-perna/parte_01.mp3
+transcrito: narracoes/short-starship-videogame/parte_01.mp3

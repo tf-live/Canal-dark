@@ -1,0 +1,773 @@
+{
+ "texto": "Segunda-feira, 21 de dezembro, os nove estados do Nordeste filmando a mesma luz no céu. E não era ove, nem cometa, nem trenou. Era um foguete, a Starship passando a mais de 200 quilômetros de altura. No chão, já era noite, mas lá em cima ainda batia sol. Aí, o gás que ela soltava acendeu no escuro, feito um leque. E sabe onde essa luz foi parar? 22 horas depois, ela despencou do espaço, de barriga, em cima do Texas. E foi agarrada no ar por dois braços de aço. Um prédio de 17 andares. Pego no ar. Então, se aparecer luz estranha no céu, filma. Vai que ela está indo fazer história.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.6,
+   "texto": "Segunda-feira, 21 de dezembro, os nove estados do Nordeste filmando a mesma luz no céu.",
+   "palavras": [
+    {
+     "w": "Segunda",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.9
+    },
+    {
+     "w": "-feira,",
+     "ini": 0.38,
+     "fim": 0.84,
+     "p": 0.94
+    },
+    {
+     "w": "21",
+     "ini": 1.1,
+     "fim": 1.46,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 1.46,
+     "fim": 1.88,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 1.88,
+     "fim": 2.38,
+     "p": 0.92
+    },
+    {
+     "w": "os",
+     "ini": 2.78,
+     "fim": 2.96,
+     "p": 0.95
+    },
+    {
+     "w": "nove",
+     "ini": 2.96,
+     "fim": 3.28,
+     "p": 0.76
+    },
+    {
+     "w": "estados",
+     "ini": 3.28,
+     "fim": 3.74,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 3.74,
+     "fim": 3.94,
+     "p": 0.99
+    },
+    {
+     "w": "Nordeste",
+     "ini": 3.94,
+     "fim": 4.48,
+     "p": 0.91
+    },
+    {
+     "w": "filmando",
+     "ini": 4.48,
+     "fim": 5.1,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 5.1,
+     "fim": 5.24,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 5.24,
+     "fim": 5.68,
+     "p": 1.0
+    },
+    {
+     "w": "luz",
+     "ini": 5.68,
+     "fim": 6.12,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 6.12,
+     "fim": 6.3,
+     "p": 0.98
+    },
+    {
+     "w": "céu.",
+     "ini": 6.3,
+     "fim": 6.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.02,
+   "fim": 9.88,
+   "texto": "E não era ove, nem cometa, nem trenou.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 7.02,
+     "fim": 7.18,
+     "p": 0.93
+    },
+    {
+     "w": "não",
+     "ini": 7.18,
+     "fim": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 7.3,
+     "fim": 7.48,
+     "p": 0.99
+    },
+    {
+     "w": "ove,",
+     "ini": 7.48,
+     "fim": 7.84,
+     "p": 0.28
+    },
+    {
+     "w": "nem",
+     "ini": 8.0,
+     "fim": 8.36,
+     "p": 0.99
+    },
+    {
+     "w": "cometa,",
+     "ini": 8.36,
+     "fim": 8.88,
+     "p": 0.95
+    },
+    {
+     "w": "nem",
+     "ini": 9.24,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "trenou.",
+     "ini": 9.42,
+     "fim": 9.88,
+     "p": 0.56
+    }
+   ]
+  },
+  {
+   "ini": 10.32,
+   "fim": 15.52,
+   "texto": "Era um foguete, a Starship passando a mais de 200 quilômetros de altura.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 10.32,
+     "fim": 10.48,
+     "p": 0.96
+    },
+    {
+     "w": "um",
+     "ini": 10.48,
+     "fim": 10.62,
+     "p": 0.97
+    },
+    {
+     "w": "foguete,",
+     "ini": 10.62,
+     "fim": 11.36,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 11.78,
+     "fim": 11.88,
+     "p": 0.96
+    },
+    {
+     "w": "Starship",
+     "ini": 11.88,
+     "fim": 12.58,
+     "p": 0.97
+    },
+    {
+     "w": "passando",
+     "ini": 12.58,
+     "fim": 13.22,
+     "p": 0.74
+    },
+    {
+     "w": "a",
+     "ini": 13.22,
+     "fim": 13.3,
+     "p": 0.94
+    },
+    {
+     "w": "mais",
+     "ini": 13.3,
+     "fim": 13.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.52,
+     "fim": 13.68,
+     "p": 1.0
+    },
+    {
+     "w": "200",
+     "ini": 13.68,
+     "fim": 14.24,
+     "p": 0.91
+    },
+    {
+     "w": "quilômetros",
+     "ini": 14.24,
+     "fim": 14.98,
+     "p": 0.82
+    },
+    {
+     "w": "de",
+     "ini": 14.98,
+     "fim": 15.16,
+     "p": 0.99
+    },
+    {
+     "w": "altura.",
+     "ini": 15.16,
+     "fim": 15.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.96,
+   "fim": 20.14,
+   "texto": "No chão, já era noite, mas lá em cima ainda batia sol.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 15.96,
+     "fim": 16.1,
+     "p": 0.99
+    },
+    {
+     "w": "chão,",
+     "ini": 16.1,
+     "fim": 16.46,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 16.6,
+     "fim": 16.84,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 16.84,
+     "fim": 17.0,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 17.0,
+     "fim": 17.36,
+     "p": 0.9
+    },
+    {
+     "w": "mas",
+     "ini": 17.68,
+     "fim": 17.92,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 17.92,
+     "fim": 18.14,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 18.14,
+     "fim": 18.3,
+     "p": 1.0
+    },
+    {
+     "w": "cima",
+     "ini": 18.3,
+     "fim": 18.68,
+     "p": 1.0
+    },
+    {
+     "w": "ainda",
+     "ini": 18.68,
+     "fim": 19.2,
+     "p": 0.4
+    },
+    {
+     "w": "batia",
+     "ini": 19.2,
+     "fim": 19.74,
+     "p": 0.97
+    },
+    {
+     "w": "sol.",
+     "ini": 19.74,
+     "fim": 20.14,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 20.58,
+   "fim": 24.68,
+   "texto": "Aí, o gás que ela soltava acendeu no escuro, feito um leque.",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 20.58,
+     "fim": 20.84,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 21.16,
+     "fim": 21.24,
+     "p": 1.0
+    },
+    {
+     "w": "gás",
+     "ini": 21.24,
+     "fim": 21.52,
+     "p": 0.83
+    },
+    {
+     "w": "que",
+     "ini": 21.52,
+     "fim": 21.64,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 21.64,
+     "fim": 21.74,
+     "p": 0.97
+    },
+    {
+     "w": "soltava",
+     "ini": 21.74,
+     "fim": 22.28,
+     "p": 0.99
+    },
+    {
+     "w": "acendeu",
+     "ini": 22.28,
+     "fim": 22.9,
+     "p": 0.79
+    },
+    {
+     "w": "no",
+     "ini": 22.9,
+     "fim": 23.14,
+     "p": 0.98
+    },
+    {
+     "w": "escuro,",
+     "ini": 23.14,
+     "fim": 23.64,
+     "p": 0.99
+    },
+    {
+     "w": "feito",
+     "ini": 23.84,
+     "fim": 24.04,
+     "p": 0.85
+    },
+    {
+     "w": "um",
+     "ini": 24.04,
+     "fim": 24.28,
+     "p": 0.99
+    },
+    {
+     "w": "leque.",
+     "ini": 24.28,
+     "fim": 24.68,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 25.0,
+   "fim": 26.54,
+   "texto": "E sabe onde essa luz foi parar?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 25.0,
+     "fim": 25.22,
+     "p": 0.97
+    },
+    {
+     "w": "sabe",
+     "ini": 25.22,
+     "fim": 25.46,
+     "p": 0.97
+    },
+    {
+     "w": "onde",
+     "ini": 25.46,
+     "fim": 25.68,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 25.68,
+     "fim": 25.88,
+     "p": 0.99
+    },
+    {
+     "w": "luz",
+     "ini": 25.88,
+     "fim": 26.12,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 26.12,
+     "fim": 26.28,
+     "p": 1.0
+    },
+    {
+     "w": "parar?",
+     "ini": 26.28,
+     "fim": 26.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.54,
+   "fim": 32.6,
+   "texto": "22 horas depois, ela despencou do espaço, de barriga, em cima do Texas.",
+   "palavras": [
+    {
+     "w": "22",
+     "ini": 26.54,
+     "fim": 27.52,
+     "p": 0.43
+    },
+    {
+     "w": "horas",
+     "ini": 27.52,
+     "fim": 27.96,
+     "p": 0.92
+    },
+    {
+     "w": "depois,",
+     "ini": 27.96,
+     "fim": 28.4,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 28.72,
+     "fim": 28.92,
+     "p": 0.98
+    },
+    {
+     "w": "despencou",
+     "ini": 28.92,
+     "fim": 29.76,
+     "p": 0.78
+    },
+    {
+     "w": "do",
+     "ini": 29.76,
+     "fim": 29.9,
+     "p": 0.98
+    },
+    {
+     "w": "espaço,",
+     "ini": 29.9,
+     "fim": 30.26,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.68,
+     "fim": 30.76,
+     "p": 1.0
+    },
+    {
+     "w": "barriga,",
+     "ini": 30.76,
+     "fim": 31.34,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 31.52,
+     "fim": 31.62,
+     "p": 0.99
+    },
+    {
+     "w": "cima",
+     "ini": 31.62,
+     "fim": 32.04,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 32.04,
+     "fim": 32.2,
+     "p": 0.97
+    },
+    {
+     "w": "Texas.",
+     "ini": 32.2,
+     "fim": 32.6,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 33.18,
+   "fim": 36.16,
+   "texto": "E foi agarrada no ar por dois braços de aço.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 33.18,
+     "fim": 33.26,
+     "p": 0.82
+    },
+    {
+     "w": "foi",
+     "ini": 33.26,
+     "fim": 33.38,
+     "p": 1.0
+    },
+    {
+     "w": "agarrada",
+     "ini": 33.38,
+     "fim": 34.0,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 34.0,
+     "fim": 34.2,
+     "p": 0.99
+    },
+    {
+     "w": "ar",
+     "ini": 34.2,
+     "fim": 34.4,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 34.4,
+     "fim": 34.62,
+     "p": 0.95
+    },
+    {
+     "w": "dois",
+     "ini": 34.62,
+     "fim": 34.98,
+     "p": 0.89
+    },
+    {
+     "w": "braços",
+     "ini": 34.98,
+     "fim": 35.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 35.56,
+     "fim": 35.78,
+     "p": 0.99
+    },
+    {
+     "w": "aço.",
+     "ini": 35.78,
+     "fim": 36.16,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 36.5,
+   "fim": 38.56,
+   "texto": "Um prédio de 17 andares.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 36.5,
+     "fim": 36.6,
+     "p": 0.98
+    },
+    {
+     "w": "prédio",
+     "ini": 36.6,
+     "fim": 37.08,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 37.08,
+     "fim": 37.22,
+     "p": 1.0
+    },
+    {
+     "w": "17",
+     "ini": 37.22,
+     "fim": 38.0,
+     "p": 0.97
+    },
+    {
+     "w": "andares.",
+     "ini": 38.0,
+     "fim": 38.56,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 39.02,
+   "fim": 39.7,
+   "texto": "Pego no ar.",
+   "palavras": [
+    {
+     "w": "Pego",
+     "ini": 39.02,
+     "fim": 39.3,
+     "p": 0.83
+    },
+    {
+     "w": "no",
+     "ini": 39.3,
+     "fim": 39.42,
+     "p": 0.99
+    },
+    {
+     "w": "ar.",
+     "ini": 39.42,
+     "fim": 39.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.1,
+   "fim": 43.46,
+   "texto": "Então, se aparecer luz estranha no céu, filma.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 40.1,
+     "fim": 40.44,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 40.74,
+     "fim": 40.88,
+     "p": 1.0
+    },
+    {
+     "w": "aparecer",
+     "ini": 40.88,
+     "fim": 41.34,
+     "p": 1.0
+    },
+    {
+     "w": "luz",
+     "ini": 41.34,
+     "fim": 41.66,
+     "p": 0.93
+    },
+    {
+     "w": "estranha",
+     "ini": 41.66,
+     "fim": 42.24,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 42.24,
+     "fim": 42.34,
+     "p": 0.99
+    },
+    {
+     "w": "céu,",
+     "ini": 42.34,
+     "fim": 42.62,
+     "p": 1.0
+    },
+    {
+     "w": "filma.",
+     "ini": 43.14,
+     "fim": 43.46,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 43.76,
+   "fim": 45.36,
+   "texto": "Vai que ela está indo fazer história.",
+   "palavras": [
+    {
+     "w": "Vai",
+     "ini": 43.76,
+     "fim": 44.08,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 44.08,
+     "fim": 44.22,
+     "p": 0.96
+    },
+    {
+     "w": "ela",
+     "ini": 44.22,
+     "fim": 44.32,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 44.32,
+     "fim": 44.52,
+     "p": 0.97
+    },
+    {
+     "w": "indo",
+     "ini": 44.52,
+     "fim": 44.74,
+     "p": 1.0
+    },
+    {
+     "w": "fazer",
+     "ini": 44.74,
+     "fim": 45.0,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 45.0,
+     "fim": 45.36,
+     "p": 0.9
+    }
+   ]
+  }
+ ]
+}

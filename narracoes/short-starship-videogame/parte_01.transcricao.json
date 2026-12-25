@@ -1,0 +1,579 @@
+{
+ "texto": "Esse foguete quase se jogou no chão, e a gente só descobriu por causa de um videogame, outubro de 2024. A SpaceX tenta pela primeira vez pegar no ar um foguete de 24 andares. E pega. De primeira foi aquela festa. Só que dias depois, Willow Munch posta um vídeo dele jogando o diabolo, e pelo jeito esquece que dava pra ouvir a reunião no fundo. E na reunião, um engenheiro soltou essa. Um segundo. E do lado de fora, todo mundo batendo palma.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.84,
+   "texto": "Esse foguete quase se jogou no chão, e a gente só descobriu por causa de um videogame,",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.33
+    },
+    {
+     "w": "foguete",
+     "ini": 0.24,
+     "fim": 0.72,
+     "p": 0.96
+    },
+    {
+     "w": "quase",
+     "ini": 0.72,
+     "fim": 1.24,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 1.24,
+     "fim": 1.52,
+     "p": 0.99
+    },
+    {
+     "w": "jogou",
+     "ini": 1.52,
+     "fim": 1.88,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 1.88,
+     "fim": 2.0,
+     "p": 0.99
+    },
+    {
+     "w": "chão,",
+     "ini": 2.0,
+     "fim": 2.38,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 2.68,
+     "fim": 2.92,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 2.92,
+     "fim": 3.02,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 3.02,
+     "fim": 3.22,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 3.22,
+     "fim": 3.66,
+     "p": 0.99
+    },
+    {
+     "w": "descobriu",
+     "ini": 3.66,
+     "fim": 4.36,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 4.36,
+     "fim": 4.56,
+     "p": 0.98
+    },
+    {
+     "w": "causa",
+     "ini": 4.56,
+     "fim": 4.82,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.82,
+     "fim": 5.02,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 5.02,
+     "fim": 5.12,
+     "p": 1.0
+    },
+    {
+     "w": "videogame,",
+     "ini": 5.12,
+     "fim": 5.84,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 6.24,
+   "fim": 8.04,
+   "texto": "outubro de 2024.",
+   "palavras": [
+    {
+     "w": "outubro",
+     "ini": 6.24,
+     "fim": 6.96,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 6.96,
+     "fim": 7.12,
+     "p": 1.0
+    },
+    {
+     "w": "2024.",
+     "ini": 7.12,
+     "fim": 8.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.7,
+   "fim": 14.18,
+   "texto": "A SpaceX tenta pela primeira vez pegar no ar um foguete de 24 andares.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 8.7,
+     "fim": 8.82,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 8.82,
+     "fim": 9.28,
+     "p": 0.91
+    },
+    {
+     "w": "tenta",
+     "ini": 9.28,
+     "fim": 9.96,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 9.96,
+     "fim": 10.18,
+     "p": 0.93
+    },
+    {
+     "w": "primeira",
+     "ini": 10.18,
+     "fim": 10.68,
+     "p": 1.0
+    },
+    {
+     "w": "vez",
+     "ini": 10.68,
+     "fim": 11.08,
+     "p": 1.0
+    },
+    {
+     "w": "pegar",
+     "ini": 11.08,
+     "fim": 11.64,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 11.64,
+     "fim": 11.96,
+     "p": 0.99
+    },
+    {
+     "w": "ar",
+     "ini": 11.96,
+     "fim": 12.14,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 12.14,
+     "fim": 12.28,
+     "p": 0.99
+    },
+    {
+     "w": "foguete",
+     "ini": 12.28,
+     "fim": 12.72,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 12.72,
+     "fim": 12.9,
+     "p": 1.0
+    },
+    {
+     "w": "24",
+     "ini": 12.9,
+     "fim": 13.64,
+     "p": 0.97
+    },
+    {
+     "w": "andares.",
+     "ini": 13.64,
+     "fim": 14.18,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 14.7,
+   "fim": 15.44,
+   "texto": "E pega.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 14.7,
+     "fim": 14.9,
+     "p": 0.96
+    },
+    {
+     "w": "pega.",
+     "ini": 14.9,
+     "fim": 15.44,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 15.82,
+   "fim": 18.3,
+   "texto": "De primeira foi aquela festa.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 15.82,
+     "fim": 16.04,
+     "p": 0.95
+    },
+    {
+     "w": "primeira",
+     "ini": 16.04,
+     "fim": 16.7,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 16.7,
+     "fim": 17.28,
+     "p": 0.29
+    },
+    {
+     "w": "aquela",
+     "ini": 17.28,
+     "fim": 17.78,
+     "p": 0.97
+    },
+    {
+     "w": "festa.",
+     "ini": 17.78,
+     "fim": 18.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.74,
+   "fim": 23.28,
+   "texto": "Só que dias depois, Willow Munch posta um vídeo dele jogando o diabolo,",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 18.74,
+     "fim": 18.96,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 18.96,
+     "fim": 19.16,
+     "p": 1.0
+    },
+    {
+     "w": "dias",
+     "ini": 19.16,
+     "fim": 19.6,
+     "p": 0.67
+    },
+    {
+     "w": "depois,",
+     "ini": 19.6,
+     "fim": 20.0,
+     "p": 1.0
+    },
+    {
+     "w": "Willow",
+     "ini": 20.38,
+     "fim": 20.72,
+     "p": 0.33
+    },
+    {
+     "w": "Munch",
+     "ini": 20.72,
+     "fim": 20.98,
+     "p": 0.28
+    },
+    {
+     "w": "posta",
+     "ini": 20.98,
+     "fim": 21.5,
+     "p": 0.86
+    },
+    {
+     "w": "um",
+     "ini": 21.5,
+     "fim": 21.58,
+     "p": 0.99
+    },
+    {
+     "w": "vídeo",
+     "ini": 21.58,
+     "fim": 21.96,
+     "p": 0.98
+    },
+    {
+     "w": "dele",
+     "ini": 21.96,
+     "fim": 22.2,
+     "p": 0.98
+    },
+    {
+     "w": "jogando",
+     "ini": 22.2,
+     "fim": 22.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 22.66,
+     "fim": 22.86,
+     "p": 0.35
+    },
+    {
+     "w": "diabolo,",
+     "ini": 22.86,
+     "fim": 23.28,
+     "p": 0.47
+    }
+   ]
+  },
+  {
+   "ini": 23.8,
+   "fim": 27.52,
+   "texto": "e pelo jeito esquece que dava pra ouvir a reunião no fundo.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 23.8,
+     "fim": 23.92,
+     "p": 0.96
+    },
+    {
+     "w": "pelo",
+     "ini": 23.92,
+     "fim": 24.26,
+     "p": 0.75
+    },
+    {
+     "w": "jeito",
+     "ini": 24.26,
+     "fim": 24.66,
+     "p": 0.99
+    },
+    {
+     "w": "esquece",
+     "ini": 24.66,
+     "fim": 25.6,
+     "p": 0.81
+    },
+    {
+     "w": "que",
+     "ini": 25.6,
+     "fim": 25.76,
+     "p": 0.98
+    },
+    {
+     "w": "dava",
+     "ini": 25.76,
+     "fim": 25.98,
+     "p": 0.99
+    },
+    {
+     "w": "pra",
+     "ini": 25.98,
+     "fim": 26.16,
+     "p": 0.85
+    },
+    {
+     "w": "ouvir",
+     "ini": 26.16,
+     "fim": 26.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.58,
+     "fim": 26.66,
+     "p": 0.99
+    },
+    {
+     "w": "reunião",
+     "ini": 26.66,
+     "fim": 27.0,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 27.0,
+     "fim": 27.2,
+     "p": 0.99
+    },
+    {
+     "w": "fundo.",
+     "ini": 27.2,
+     "fim": 27.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.52,
+   "fim": 30.62,
+   "texto": "E na reunião, um engenheiro soltou essa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 27.52,
+     "fim": 28.06,
+     "p": 0.58
+    },
+    {
+     "w": "na",
+     "ini": 28.06,
+     "fim": 28.3,
+     "p": 0.65
+    },
+    {
+     "w": "reunião,",
+     "ini": 28.3,
+     "fim": 28.8,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 29.14,
+     "fim": 29.26,
+     "p": 0.97
+    },
+    {
+     "w": "engenheiro",
+     "ini": 29.26,
+     "fim": 29.82,
+     "p": 0.99
+    },
+    {
+     "w": "soltou",
+     "ini": 29.82,
+     "fim": 30.32,
+     "p": 0.99
+    },
+    {
+     "w": "essa.",
+     "ini": 30.32,
+     "fim": 30.62,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 31.08,
+   "fim": 31.48,
+   "texto": "Um segundo.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 31.08,
+     "fim": 31.18,
+     "p": 0.98
+    },
+    {
+     "w": "segundo.",
+     "ini": 31.18,
+     "fim": 31.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.04,
+   "fim": 34.74,
+   "texto": "E do lado de fora, todo mundo batendo palma.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 32.04,
+     "fim": 32.16,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 32.16,
+     "fim": 32.32,
+     "p": 0.78
+    },
+    {
+     "w": "lado",
+     "ini": 32.32,
+     "fim": 32.54,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 32.54,
+     "fim": 32.68,
+     "p": 1.0
+    },
+    {
+     "w": "fora,",
+     "ini": 32.68,
+     "fim": 32.98,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 33.3,
+     "fim": 33.48,
+     "p": 0.95
+    },
+    {
+     "w": "mundo",
+     "ini": 33.48,
+     "fim": 33.86,
+     "p": 0.98
+    },
+    {
+     "w": "batendo",
+     "ini": 33.86,
+     "fim": 34.28,
+     "p": 1.0
+    },
+    {
+     "w": "palma.",
+     "ini": 34.28,
+     "fim": 34.74,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}
