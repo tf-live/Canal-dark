@@ -4,3 +4,5 @@ __pycache__/
 vanhalen/acervo/
 vanhalen/acervo
 vanhalen/__pycache__/
+saida/
+*.sons.json

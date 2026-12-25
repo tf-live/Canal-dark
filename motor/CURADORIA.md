@@ -2,7 +2,9 @@
 
 1. **Texto**: `ortografia.py` sem erro no roteiro, legendas, destaques, títulos, descrições e thumbs.
 2. **Fatos**: tudo conferido em fonte (datas, idades, números). Na dúvida, sai do roteiro.
-3. **Imagens**: uma por uma (lugar certo, sem marca/logo, licença livre, crédito na tela e na descrição).
+3. **Imagens**: uma por uma (lugar certo, sem marca/logo, licença livre ou de imprensa, crédito só na descrição).
+   **Tela limpa, sempre** (regra do Tiago, 25/12/2026): nada de crédito, fonte, "imagem real" ou "animação" escrito no vídeo,
+   a não ser que ele peça.
    Thumb: só foto domínio público, CC0 ou CC BY; nada importante no canto de baixo à direita (o YouTube põe a duração ali).
 4. **Voz**: transcrição (whisper, feita na fábrica) comparada com o roteiro; nenhuma marcação lida em voz alta.
 5. **Sincronia** das legendas com a voz conferida.

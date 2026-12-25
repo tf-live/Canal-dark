@@ -1,0 +1,2675 @@
+{
+ "video": "itaipu-cheia",
+ "canal": "dark",
+ "duracao": 581.212,
+ "semente": 12,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 7.509,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_01.mp3",
+   "em": 8.821,
+   "de": 7.941,
+   "ate": 16.563,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_01.mp3",
+   "em": 17.871,
+   "de": 16.831,
+   "ate": 21.341,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_01.mp3",
+   "em": 23.296,
+   "de": 21.596,
+   "ate": 23.933,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/itaipu-cheia/parte_02.mp3",
+   "em": 31.02,
+   "de": 0.0,
+   "ate": 2.447,
+   "jeito": "narracao",
+   "lado": -0.1,
+   "cena": 4
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/itaipu-cheia/parte_03.mp3",
+   "em": 33.643,
+   "de": 0.0,
+   "ate": 4.56,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 38.983,
+   "de": 0.0,
+   "ate": 9.021,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 48.42,
+   "de": 9.237,
+   "ate": 18.876,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 58.461,
+   "de": 19.258,
+   "ate": 21.642,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 61.782,
+   "de": 21.819,
+   "ate": 25.526,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 65.631,
+   "de": 25.628,
+   "ate": 36.039,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 76.334,
+   "de": 36.271,
+   "ate": 44.664,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 85.067,
+   "de": 44.884,
+   "ate": 52.464,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 93.055,
+   "de": 52.672,
+   "ate": 63.665,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_04.mp3",
+   "em": 104.438,
+   "de": 63.815,
+   "ate": 74.352,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_05.mp3",
+   "em": 115.215,
+   "de": 0.029,
+   "ate": 3.259,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 15
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/itaipu-cheia/parte_06.mp3",
+   "em": 118.696,
+   "de": 0.0,
+   "ate": 2.16,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 16
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_07.mp3",
+   "em": 121.053,
+   "de": 0.047,
+   "ate": 0.935,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 17
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/itaipu-cheia/parte_08.mp3",
+   "em": 122.262,
+   "de": 0.046,
+   "ate": 1.178,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 18
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/itaipu-cheia/parte_09.mp3",
+   "em": 123.79,
+   "de": 0.0,
+   "ate": 3.6,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_10.mp3",
+   "em": 128.07,
+   "de": 0.0,
+   "ate": 12.88,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/itaipu-cheia/parte_11.mp3",
+   "em": 141.85,
+   "de": 0.0,
+   "ate": 3.407,
+   "jeito": "narracao",
+   "lado": -0.1,
+   "cena": 21
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_12.mp3",
+   "em": 145.554,
+   "de": 0.044,
+   "ate": 3.036,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 22
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_12.mp3",
+   "em": 148.637,
+   "de": 3.257,
+   "ate": 15.244,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/itaipu-cheia/parte_13.mp3",
+   "em": 161.106,
+   "de": 0.046,
+   "ate": 2.0,
+   "jeito": "narracao",
+   "lado": -0.1,
+   "cena": 24
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_14.mp3",
+   "em": 163.34,
+   "de": 0.0,
+   "ate": 7.006,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/itaipu-cheia/parte_15.mp3",
+   "em": 170.86,
+   "de": 0.0,
+   "ate": 6.24,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_16.mp3",
+   "em": 177.58,
+   "de": 0.0,
+   "ate": 4.96,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_17.mp3",
+   "em": 182.985,
+   "de": 0.045,
+   "ate": 4.207,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 28
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/itaipu-cheia/parte_18.mp3",
+   "em": 187.26,
+   "de": 0.04,
+   "ate": 1.28,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_19.mp3",
+   "em": 189.34,
+   "de": 0.0,
+   "ate": 3.281,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_19.mp3",
+   "em": 193.64,
+   "de": 3.5,
+   "ate": 8.147,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_19.mp3",
+   "em": 198.587,
+   "de": 8.347,
+   "ate": 17.52,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_19.mp3",
+   "em": 208.276,
+   "de": 17.736,
+   "ate": 24.999,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_19.mp3",
+   "em": 216.224,
+   "de": 25.184,
+   "ate": 28.658,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_20.mp3",
+   "em": 221.04,
+   "de": 0.0,
+   "ate": 2.344,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 35
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/itaipu-cheia/parte_21.mp3",
+   "em": 223.67,
+   "de": 0.0,
+   "ate": 3.357,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 227.26,
+   "de": 0.0,
+   "ate": 4.844,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 232.777,
+   "de": 5.417,
+   "ate": 12.817,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 240.505,
+   "de": 13.085,
+   "ate": 21.368,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 249.843,
+   "de": 21.703,
+   "ate": 28.874,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 257.396,
+   "de": 29.136,
+   "ate": 38.95,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_22.mp3",
+   "em": 267.803,
+   "de": 39.183,
+   "ate": 45.704,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_23.mp3",
+   "em": 274.838,
+   "de": 0.058,
+   "ate": 2.895,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 43
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/itaipu-cheia/parte_24.mp3",
+   "em": 277.81,
+   "de": 0.0,
+   "ate": 3.2,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 44
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 281.29,
+   "de": 0.0,
+   "ate": 3.76,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 285.572,
+   "de": 4.022,
+   "ate": 10.093,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 292.035,
+   "de": 10.285,
+   "ate": 21.669,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 303.927,
+   "de": 21.817,
+   "ate": 31.613,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 314.4,
+   "de": 31.87,
+   "ate": 38.642,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_25.mp3",
+   "em": 322.257,
+   "de": 38.867,
+   "ate": 44.015,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/itaipu-cheia/parte_26.mp3",
+   "em": 327.95,
+   "de": 0.0,
+   "ate": 9.12,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_27.mp3",
+   "em": 337.55,
+   "de": 0.0,
+   "ate": 11.582,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_27.mp3",
+   "em": 349.234,
+   "de": 11.854,
+   "ate": 20.364,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/itaipu-cheia/parte_28.mp3",
+   "em": 357.96,
+   "de": 0.02,
+   "ate": 1.534,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 54
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/itaipu-cheia/parte_29.mp3",
+   "em": 360.034,
+   "de": 0.034,
+   "ate": 3.2,
+   "jeito": "narracao",
+   "lado": 0.1,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 364.08,
+   "de": 0.0,
+   "ate": 13.967,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 378.565,
+   "de": 14.205,
+   "ate": 22.69,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 387.735,
+   "de": 22.955,
+   "ate": 26.78,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 394.523,
+   "de": 27.023,
+   "ate": 32.543,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 400.561,
+   "de": 32.701,
+   "ate": 40.222,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 60
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 408.696,
+   "de": 40.416,
+   "ate": 45.849,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 415.457,
+   "de": 46.057,
+   "ate": 52.577,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 422.983,
+   "de": 52.823,
+   "ate": 57.577,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 427.912,
+   "de": 57.832,
+   "ate": 66.932,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 437.525,
+   "de": 67.125,
+   "ate": 73.048,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 444.79,
+   "de": 73.257,
+   "ate": 76.053,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 448.405,
+   "de": 76.392,
+   "ate": 89.408,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 67
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 461.995,
+   "de": 89.522,
+   "ate": 100.533,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 473.917,
+   "de": 100.684,
+   "ate": 105.881,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 479.829,
+   "de": 106.076,
+   "ate": 115.271,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 490.389,
+   "de": 115.456,
+   "ate": 118.328,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 494.05,
+   "de": 118.537,
+   "ate": 119.893,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 496.042,
+   "de": 120.049,
+   "ate": 132.799,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 509.29,
+   "de": 132.977,
+   "ate": 139.783,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 516.601,
+   "de": 139.968,
+   "ate": 148.478,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_30.mp3",
+   "em": 525.61,
+   "de": 148.657,
+   "ate": 158.149,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/itaipu-cheia/parte_31.mp3",
+   "em": 535.393,
+   "de": 0.0,
+   "ate": 1.437,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 77
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 538.617,
+   "de": 0.064,
+   "ate": 4.021,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 545.05,
+   "de": 4.417,
+   "ate": 8.672,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 549.83,
+   "de": 8.977,
+   "ate": 13.425,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 554.741,
+   "de": 13.628,
+   "ate": 17.716,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 562.059,
+   "de": 18.426,
+   "ate": 25.872,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/itaipu-cheia/parte_32.mp3",
+   "em": 569.875,
+   "de": 25.982,
+   "ate": 30.285,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "deserto",
+   "de": 0,
+   "ate": 8.783,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 8.783,
+   "ate": 22.983,
+   "nivel": 3
+  },
+  {
+   "nome": "mar",
+   "de": 22.983,
+   "ate": 26.533,
+   "nivel": 0
+  },
+  {
+   "nome": "espaco",
+   "de": 26.533,
+   "ate": 31.033,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 31.033,
+   "ate": 38.633,
+   "nivel": 0
+  },
+  {
+   "nome": "nascente",
+   "de": 38.633,
+   "ate": 48.317,
+   "nivel": 2
+  },
+  {
+   "nome": "sala",
+   "de": 48.317,
+   "ate": 58.367,
+   "nivel": -4
+  },
+  {
+   "nome": "rio",
+   "de": 58.367,
+   "ate": 61.483,
+   "nivel": 0
+  },
+  {
+   "nome": "chuva",
+   "de": 61.483,
+   "ate": 62.9,
+   "nivel": 4
+  },
+  {
+   "nome": "chuva",
+   "de": 62.9,
+   "ate": 65.567,
+   "nivel": -4
+  },
+  {
+   "nome": "chuva",
+   "de": 65.567,
+   "ate": 76.267,
+   "nivel": -3
+  },
+  {
+   "nome": "sala",
+   "de": 76.267,
+   "ate": 85.067,
+   "nivel": -4
+  },
+  {
+   "nome": "rio",
+   "de": 82.448,
+   "ate": 85.067,
+   "nivel": 4,
+   "entra": 0.12
+  },
+  {
+   "nome": "mar",
+   "de": 85.067,
+   "ate": 92.95,
+   "nivel": -4
+  },
+  {
+   "nome": "tempestade",
+   "de": 92.95,
+   "ate": 101.283,
+   "nivel": 4
+  },
+  {
+   "nome": "chuva",
+   "de": 101.283,
+   "ate": 104.35,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 104.35,
+   "ate": 115.117,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 115.117,
+   "ate": 118.617,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 118.617,
+   "ate": 121.0,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 121.0,
+   "ate": 122.117,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 122.117,
+   "ate": 123.9,
+   "nivel": 3
+  },
+  {
+   "nome": "rio",
+   "de": 123.9,
+   "ate": 127.867,
+   "nivel": 0
+  },
+  {
+   "nome": "museu",
+   "de": 127.867,
+   "ate": 141.583,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 141.583,
+   "ate": 145.367,
+   "nivel": 0
+  },
+  {
+   "nome": "cerrado",
+   "de": 145.367,
+   "ate": 148.567,
+   "nivel": 0
+  },
+  {
+   "nome": "servidor",
+   "de": 148.567,
+   "ate": 156.267,
+   "nivel": 3
+  },
+  {
+   "nome": "sala",
+   "de": 156.267,
+   "ate": 160.933,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 160.933,
+   "ate": 163.233,
+   "nivel": 0
+  },
+  {
+   "nome": "deserto",
+   "de": 163.233,
+   "ate": 168.467,
+   "nivel": -2
+  },
+  {
+   "nome": "biblioteca",
+   "de": 168.467,
+   "ate": 170.667,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 170.667,
+   "ate": 173.483,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 173.483,
+   "ate": 182.817,
+   "nivel": -4
+  },
+  {
+   "nome": "rio",
+   "de": 182.817,
+   "ate": 189.117,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 189.117,
+   "ate": 193.383,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 193.383,
+   "ate": 198.517,
+   "nivel": -2
+  },
+  {
+   "nome": "cerrado",
+   "de": 198.517,
+   "ate": 205.1,
+   "nivel": 1
+  },
+  {
+   "nome": "mar",
+   "de": 205.1,
+   "ate": 208.05,
+   "nivel": 4
+  },
+  {
+   "nome": "mar",
+   "de": 208.05,
+   "ate": 215.967,
+   "nivel": 1
+  },
+  {
+   "nome": "mar",
+   "de": 215.967,
+   "ate": 220.483,
+   "nivel": -2
+  },
+  {
+   "nome": "rio",
+   "de": 220.483,
+   "ate": 227.217,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 227.217,
+   "ate": 229.567,
+   "nivel": 4
+  },
+  {
+   "nome": "fazenda",
+   "de": 229.567,
+   "ate": 232.6,
+   "nivel": 3
+  },
+  {
+   "nome": "quarto",
+   "de": 232.6,
+   "ate": 240.383,
+   "nivel": -2
+  },
+  {
+   "nome": "mar",
+   "de": 240.383,
+   "ate": 245.167,
+   "nivel": 3
+  },
+  {
+   "nome": "mar",
+   "de": 245.167,
+   "ate": 249.6,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 249.6,
+   "ate": 257.267,
+   "nivel": 1
+  },
+  {
+   "nome": "deserto",
+   "de": 257.267,
+   "ate": 267.717,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 267.717,
+   "ate": 274.667,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 274.667,
+   "ate": 281.167,
+   "nivel": 0
+  },
+  {
+   "nome": "nascente",
+   "de": 281.167,
+   "ate": 282.55,
+   "nivel": 4
+  },
+  {
+   "nome": "transito",
+   "de": 282.55,
+   "ate": 285.483,
+   "nivel": 6
+  },
+  {
+   "nome": "mar",
+   "de": 285.483,
+   "ate": 291.917,
+   "nivel": 5
+  },
+  {
+   "nome": "rio",
+   "de": 291.917,
+   "ate": 314.333,
+   "nivel": 1
+  },
+  {
+   "nome": "rio",
+   "de": 314.333,
+   "ate": 322.0,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 322.0,
+   "ate": 327.7,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 327.7,
+   "ate": 331.933,
+   "nivel": -1
+  },
+  {
+   "nome": "museu",
+   "de": 331.933,
+   "ate": 337.35,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 337.35,
+   "ate": 343.05,
+   "nivel": 4
+  },
+  {
+   "nome": "mar",
+   "de": 343.05,
+   "ate": 349.15,
+   "nivel": -1
+  },
+  {
+   "nome": "biblioteca",
+   "de": 349.15,
+   "ate": 358.017,
+   "nivel": -1
+  },
+  {
+   "nome": "rio",
+   "de": 358.017,
+   "ate": 363.733,
+   "nivel": -3
+  },
+  {
+   "nome": "obra",
+   "de": 363.733,
+   "ate": 372.233,
+   "nivel": 3
+  },
+  {
+   "nome": "servidor",
+   "de": 372.233,
+   "ate": 378.567,
+   "nivel": 3
+  },
+  {
+   "nome": "museu",
+   "de": 378.567,
+   "ate": 384.167,
+   "nivel": -3
+  },
+  {
+   "nome": "rio",
+   "de": 384.167,
+   "ate": 387.617,
+   "nivel": 2
+  },
+  {
+   "nome": "mar",
+   "de": 387.617,
+   "ate": 390.839,
+   "nivel": 6,
+   "sai": 2.6
+  },
+  {
+   "nome": "quarto",
+   "de": 390.839,
+   "ate": 394.317,
+   "nivel": -7,
+   "entra": 1.8
+  },
+  {
+   "nome": "mata",
+   "de": 394.317,
+   "ate": 400.467,
+   "nivel": 1
+  },
+  {
+   "nome": "rio",
+   "de": 400.467,
+   "ate": 408.517,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 408.517,
+   "ate": 415.017,
+   "nivel": 0
+  },
+  {
+   "nome": "servidor",
+   "de": 415.017,
+   "ate": 422.633,
+   "nivel": -2
+  },
+  {
+   "nome": "praia",
+   "de": 422.633,
+   "ate": 427.883,
+   "nivel": 0
+  },
+  {
+   "nome": "deserto",
+   "de": 427.883,
+   "ate": 437.483,
+   "nivel": 3
+  },
+  {
+   "nome": "rio",
+   "de": 437.483,
+   "ate": 439.75,
+   "nivel": 3
+  },
+  {
+   "nome": "tempestade",
+   "de": 439.75,
+   "ate": 444.483,
+   "nivel": -1
+  },
+  {
+   "nome": "chuva",
+   "de": 444.483,
+   "ate": 448.283,
+   "nivel": 2
+  },
+  {
+   "nome": "rio",
+   "de": 448.283,
+   "ate": 461.783,
+   "nivel": -1
+  },
+  {
+   "nome": "chuva-janela",
+   "de": 461.783,
+   "ate": 466.317,
+   "nivel": -1
+  },
+  {
+   "nome": "chuva",
+   "de": 466.317,
+   "ate": 473.55,
+   "nivel": -2
+  },
+  {
+   "nome": "deserto",
+   "de": 473.55,
+   "ate": 479.667,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 479.667,
+   "ate": 490.0,
+   "nivel": -2
+  },
+  {
+   "nome": "rio",
+   "de": 490.0,
+   "ate": 493.467,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 493.467,
+   "ate": 495.767,
+   "nivel": 4
+  },
+  {
+   "nome": "sala",
+   "de": 495.767,
+   "ate": 509.2,
+   "nivel": -4
+  },
+  {
+   "nome": "mar",
+   "de": 509.2,
+   "ate": 514.133,
+   "nivel": 3,
+   "sai": 1.6
+  },
+  {
+   "nome": "mata",
+   "de": 514.133,
+   "ate": 516.567,
+   "nivel": 3
+  },
+  {
+   "nome": "mar",
+   "de": 515.033,
+   "ate": 516.567,
+   "nivel": 1,
+   "entra": 1.2
+  },
+  {
+   "nome": "chuva-janela",
+   "de": 516.567,
+   "ate": 522.517,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 522.517,
+   "ate": 525.467,
+   "nivel": -3
+  },
+  {
+   "nome": "escritorio",
+   "de": 525.467,
+   "ate": 530.15,
+   "nivel": -2
+  },
+  {
+   "nome": "mata",
+   "de": 530.15,
+   "ate": 535.35,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 535.35,
+   "ate": 537.583,
+   "nivel": 1
+  },
+  {
+   "nome": "noite",
+   "de": 537.583,
+   "ate": 544.667,
+   "nivel": 5
+  },
+  {
+   "nome": "rio",
+   "de": 537.583,
+   "ate": 544.667,
+   "nivel": -6
+  },
+  {
+   "nome": "nascente",
+   "de": 544.667,
+   "ate": 546.917,
+   "nivel": 3
+  },
+  {
+   "nome": "rio",
+   "de": 546.917,
+   "ate": 549.7,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 549.7,
+   "ate": 554.65,
+   "nivel": 4
+  },
+  {
+   "nome": "mata",
+   "de": 554.65,
+   "ate": 561.667,
+   "nivel": 4
+  },
+  {
+   "nome": "mar",
+   "de": 557.932,
+   "ate": 561.667,
+   "nivel": 2,
+   "entra": 2.2
+  },
+  {
+   "nome": "rio",
+   "de": 561.667,
+   "ate": 569.733,
+   "nivel": 0
+  },
+  {
+   "nome": "rio",
+   "de": 569.733,
+   "ate": 581.217,
+   "nivel": -5
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.15,
+   "ate": 22.63,
+   "forca": [
+    0.35,
+    0.75
+   ],
+   "marcos": [
+    5.65,
+    8.783,
+    14.15,
+    17.8
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 26.533,
+   "ate": 31.033,
+   "forca": 0.8,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "curioso",
+   "de": 31.133,
+   "ate": 38.433,
+   "forca": 0.42,
+   "marcos": [
+    35.65
+   ],
+   "fecho": "nota"
+  },
+  {
+   "arquivo": "som/pedra-que-canta.wav",
+   "de": 38.533,
+   "ate": 49.017,
+   "nivel": 1,
+   "sai": 0.9
+  },
+  {
+   "clima": "curioso",
+   "de": 48.417,
+   "ate": 61.383,
+   "forca": [
+    0.5,
+    0.75
+   ],
+   "marcos": [
+    50.598,
+    52.728,
+    55.293,
+    58.367
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "aprontando",
+   "de": 61.483,
+   "ate": 64.113,
+   "forca": 0.55,
+   "marcos": [
+    62.9
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 65.567,
+   "ate": 92.85,
+   "forca": [
+    0.45,
+    0.62
+   ],
+   "marcos": [
+    76.267,
+    85.067
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 92.95,
+   "ate": 115.067,
+   "forca": [
+    0.45,
+    0.9
+   ],
+   "marcos": [
+    101.283,
+    104.35,
+    112.267
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 127.867,
+   "ate": 141.483,
+   "forca": [
+    0.45,
+    0.6
+   ],
+   "marcos": [
+    134.465
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 145.367,
+   "ate": 160.833,
+   "forca": [
+    0.42,
+    0.68
+   ],
+   "marcos": [
+    148.567,
+    156.267
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 163.233,
+   "ate": 170.667,
+   "forca": 0.5,
+   "marcos": [
+    168.467
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 170.667,
+   "ate": 182.767,
+   "forca": [
+    0.4,
+    0.7
+   ],
+   "marcos": [
+    173.483,
+    177.467
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 189.167,
+   "ate": 193.383,
+   "forca": [
+    0.5,
+    0.75
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 193.383,
+   "ate": 208.05,
+   "forca": [
+    0.5,
+    0.8
+   ],
+   "marcos": [
+    197.205,
+    198.517,
+    200.45,
+    205.1
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "epico",
+   "de": 208.05,
+   "ate": 220.39,
+   "forca": [
+    0.55,
+    0.66
+   ],
+   "marcos": [
+    215.967
+   ],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "comedia",
+   "de": 227.217,
+   "ate": 232.5,
+   "forca": 0.42,
+   "marcos": [
+    229.567
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 232.6,
+   "ate": 237.984,
+   "forca": 0.5,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 238.544,
+   "ate": 249.5,
+   "forca": [
+    0.42,
+    0.7
+   ],
+   "marcos": [
+    240.383,
+    245.167
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 249.6,
+   "ate": 257.267,
+   "forca": [
+    0.4,
+    0.6
+   ],
+   "marcos": [
+    253.767
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 257.267,
+   "ate": 274.617,
+   "forca": [
+    0.45,
+    0.75
+   ],
+   "marcos": [
+    261.094,
+    264.174,
+    267.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "samba",
+   "de": 281.167,
+   "ate": 282.535,
+   "forca": 0.6,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 285.483,
+   "ate": 314.333,
+   "forca": [
+    0.45,
+    0.75
+   ],
+   "marcos": [
+    289.233,
+    291.917,
+    295.5,
+    299.979,
+    303.833
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 314.333,
+   "ate": 321.9,
+   "forca": 0.5,
+   "marcos": [
+    319.204
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 322.0,
+   "ate": 357.817,
+   "forca": [
+    0.42,
+    0.62
+   ],
+   "marcos": [
+    327.7,
+    331.933,
+    337.35,
+    343.05,
+    349.15
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epico",
+   "de": 363.733,
+   "ate": 378.467,
+   "forca": [
+    0.6,
+    0.92
+   ],
+   "marcos": [
+    365.533,
+    372.233
+   ],
+   "fecho": "nota",
+   "semente": 5
+  },
+  {
+   "clima": "suspense",
+   "de": 378.567,
+   "ate": 387.567,
+   "forca": [
+    0.45,
+    0.85
+   ],
+   "marcos": [
+    384.167
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 394.317,
+   "ate": 414.817,
+   "forca": [
+    0.3,
+    0.52
+   ],
+   "marcos": [
+    400.467,
+    408.517
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 415.017,
+   "ate": 427.783,
+   "forca": 0.45,
+   "marcos": [
+    422.633
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 427.883,
+   "ate": 437.483,
+   "forca": 0.45,
+   "marcos": [
+    431.017
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 437.483,
+   "ate": 444.333,
+   "forca": [
+    0.5,
+    0.7
+   ],
+   "marcos": [
+    439.75
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "emocao",
+   "de": 444.783,
+   "ate": 489.7,
+   "forca": [
+    0.22,
+    0.42
+   ],
+   "marcos": [
+    448.283,
+    456.267,
+    461.783,
+    466.317,
+    473.55,
+    479.667
+   ],
+   "fecho": "nota",
+   "semente": 2
+  },
+  {
+   "clima": "misterio",
+   "de": 490.1,
+   "ate": 493.323,
+   "forca": 0.45,
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 494.127,
+   "ate": 495.717,
+   "forca": 0.55,
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 8
+  },
+  {
+   "clima": "curioso",
+   "de": 495.767,
+   "ate": 525.367,
+   "forca": [
+    0.42,
+    0.62
+   ],
+   "marcos": [
+    500.9,
+    509.2,
+    514.133,
+    516.567,
+    522.517
+   ],
+   "fecho": "nota",
+   "semente": 4
+  },
+  {
+   "clima": "misterio",
+   "de": 525.467,
+   "ate": 535.25,
+   "forca": [
+    0.38,
+    0.6
+   ],
+   "marcos": [
+    530.15
+   ],
+   "fecho": "seco"
+  },
+  {
+   "arquivo": "som/pedra-que-canta-2.wav",
+   "de": 544.417,
+   "ate": 549.217,
+   "nivel": 1,
+   "sai": 0.9
+  },
+  {
+   "clima": "emocao",
+   "de": 548.117,
+   "ate": 554.393,
+   "forca": [
+    0.4,
+    0.6
+   ],
+   "marcos": [
+    549.7
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "epico",
+   "de": 554.75,
+   "ate": 561.867,
+   "forca": [
+    0.45,
+    0.95
+   ],
+   "marcos": [
+    558.032
+   ],
+   "fecho": "nota",
+   "semente": 9
+  },
+  {
+   "clima": "curioso",
+   "de": 562.067,
+   "ate": 576.212,
+   "forca": 0.52,
+   "marcos": [
+    569.733
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 576.312,
+   "ate": 581.062,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "ar-sobe",
+   "t": 10.825,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 16.965,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 23.37,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-metal",
+   "t": 25.983,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 27.053,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 30.133,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "agua-splash",
+   "t": 42.523,
+   "nivel": -5,
+   "lado": -0.2
+  },
+  {
+   "nome": "agua-splash",
+   "t": 43.383,
+   "nivel": -8,
+   "lado": 0.2
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 50.498,
+   "nivel": -3,
+   "lado": -0.5,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 50.858,
+   "nivel": -4,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 52.628,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 52.988,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 55.193,
+   "nivel": -3,
+   "lado": 0.5,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 55.553,
+   "nivel": -4,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 59.838,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tensao-catraca",
+   "t": 62.95,
+   "nivel": -4,
+   "lado": 0
+  },
+  {
+   "nome": "mola",
+   "t": 64.073,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "agua-splash",
+   "t": 64.143,
+   "nivel": 0,
+   "lado": 0.3
+  },
+  {
+   "nome": "bonk",
+   "t": 65.093,
+   "nivel": -3,
+   "lado": 0.5
+  },
+  {
+   "nome": "ar-passa",
+   "t": 70.563,
+   "nivel": -4,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 74.558,
+   "nivel": -4,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 87.223,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 91.443,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trovao",
+   "t": 94.03,
+   "nivel": 4,
+   "lado": -0.4
+  },
+  {
+   "nome": "trovao",
+   "t": 95.43,
+   "nivel": 5,
+   "lado": 0.3
+  },
+  {
+   "nome": "trovao",
+   "t": 99.533,
+   "nivel": 7,
+   "lado": 0
+  },
+  {
+   "nome": "trovao",
+   "t": 100.863,
+   "nivel": 6,
+   "lado": 0.2
+  },
+  {
+   "nome": "relogio",
+   "t": 101.583,
+   "nivel": 4,
+   "lado": -0.5
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 106.423,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 111.143,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 112.367,
+   "nivel": 4,
+   "lado": 0
+  },
+  {
+   "nome": "agua-splash",
+   "t": 119.917,
+   "nivel": 3,
+   "lado": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 119.947,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "agua-splash",
+   "t": 122.667,
+   "nivel": 3,
+   "lado": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 122.697,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "agua-splash",
+   "t": 123.667,
+   "nivel": 3,
+   "lado": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 123.697,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 128.817,
+   "nivel": -2,
+   "lado": 0.6,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 137.405,
+   "nivel": -2,
+   "lado": -0.6,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 138.74,
+   "nivel": -2,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 139.785,
+   "nivel": -2,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 153.47,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 158.16,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 168.527,
+   "nivel": -2,
+   "lado": -0.1
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 168.987,
+   "nivel": -2,
+   "lado": -0.1
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 169.537,
+   "nivel": -2,
+   "lado": -0.1
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 170.037,
+   "nivel": -2,
+   "lado": -0.1
+  },
+  {
+   "nome": "relogio",
+   "t": 173.883,
+   "nivel": 6,
+   "lado": 0.4
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 177.685,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 189.34,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 191.51,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 197.155,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 198.715,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 201.27,
+   "nivel": 3,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 203.125,
+   "nivel": 0,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 206.58,
+   "nivel": 9,
+   "lado": 0.1
+  },
+  {
+   "nome": "grave-cai",
+   "t": 206.98,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 210.1,
+   "nivel": -2,
+   "lado": 0.1,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 210.63,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 216.017,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 218.759,
+   "nivel": -10,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "apito-desce",
+   "t": 230.614,
+   "nivel": -7,
+   "lado": 0.1
+  },
+  {
+   "nome": "bonk",
+   "t": 231.134,
+   "nivel": -5,
+   "lado": 0.1
+  },
+  {
+   "nome": "celular-vibra",
+   "t": 233.59,
+   "nivel": 0,
+   "lado": 0.1
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 238.024,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 245.317,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 246.384,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 253.867,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 258.379,
+   "nivel": -3,
+   "lado": 0.1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 261.044,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 268.029,
+   "nivel": -5,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 272.7,
+   "nivel": 2,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 273.595,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "vinil-para",
+   "t": 282.495,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 289.934,
+   "nivel": 9,
+   "lado": 0.2
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 299.779,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 302.809,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 305.59,
+   "nivel": -3,
+   "lado": -0.2
+  },
+  {
+   "nome": "pagina",
+   "t": 305.99,
+   "nivel": -3,
+   "lado": 0.1
+  },
+  {
+   "nome": "pagina",
+   "t": 306.39,
+   "nivel": -3,
+   "lado": 0.3
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 318.139,
+   "nivel": 1,
+   "lado": 0
+  },
+  {
+   "nome": "baque",
+   "t": 319.064,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 349.23,
+   "nivel": 0,
+   "lado": -0.3
+  },
+  {
+   "nome": "caneta",
+   "t": 349.87,
+   "nivel": -1,
+   "lado": -0.4
+  },
+  {
+   "nome": "caneta",
+   "t": 350.47,
+   "nivel": -1,
+   "lado": -0.1,
+   "var": 1
+  },
+  {
+   "nome": "ar-passa",
+   "t": 353.894,
+   "nivel": -5,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 356.839,
+   "nivel": -3,
+   "lado": 0.3
+  },
+  {
+   "nome": "baque-grao",
+   "t": 364.033,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 366.564,
+   "nivel": -1,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 369.564,
+   "nivel": -1,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 378.727,
+   "nivel": 0,
+   "lado": 0
+  },
+  {
+   "nome": "portao",
+   "t": 383.129,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 437.783,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 494.057,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 504.857,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "portao",
+   "t": 511.707,
+   "nivel": 12,
+   "lado": 0
+  },
+  {
+   "nome": "pagina",
+   "t": 516.667,
+   "nivel": -2,
+   "lado": -0.3
+  },
+  {
+   "nome": "pagina",
+   "t": 516.917,
+   "nivel": -3,
+   "lado": 0.3,
+   "var": 1
+  },
+  {
+   "nome": "papel",
+   "t": 525.527,
+   "nivel": -1,
+   "lado": 0
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 528.272,
+   "nivel": 0,
+   "lado": -0.1
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 532.997,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "coruja",
+   "t": 538.783,
+   "nivel": 1,
+   "lado": -0.5,
+   "longe": 0.5
+  },
+  {
+   "nome": "ar-metal",
+   "t": 557.282,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 557.982,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 569.783,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 22.6,
+   "ate": 23.37
+  },
+  {
+   "de": 188.4,
+   "ate": 189.31
+  },
+  {
+   "de": 493.333,
+   "ate": 494.077
+  }
+ ],
+ "fim": 0.7
+}
