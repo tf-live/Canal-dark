@@ -4,6 +4,7 @@ python vanhalen/laudo.py pasta-de-saida [video.mp4]      exame completo (usa as 
 python vanhalen/laudo.py --so-medir video.mp4            mede volume, pico e duracao de um video qualquer, sem julgar
 
 Cada achado tem lugar (tempo), o que esta errado, o que a pessoa ouve, conserto e peso: trava (volta) ou ajuste (melhora)."""
+import hashlib
 import json
 import os
 import subprocess
@@ -89,10 +90,10 @@ def vozes(l, P, mapa, mesa, base):
         J = 700
         for p in range(0, max(1, k - J), 350):
             c0, c1 = z[p:p + J], y[p:p + J]
-            if c0.std() < 3:
+            if c0.std() < 3 or tem[p:p + J].mean() < .4:
                 continue
             c = np.corrcoef(c0, c1)[0, 1]
-            if c < .55:
+            if c < (.4 if e["sala"] or e["jeito"] != "narracao" else .55):
                 l.acha("trava", _t(e["em"] + p / 1000), f"a fala de {e['quem']} nao bate com a gravacao (semelhanca {c:.2f})", "repete, volta ou muda de lugar", "conferir cortes e emendas da voz")
                 break
         fim = np.flatnonzero(tem)
@@ -169,8 +170,9 @@ def cama(l, P, mapa, mesa):
     ent = [a[k] for a in mapa.get("ambientes", []) for k in ("de", "ate")]
     y = P["voz"] + P["trilha"]
     for t in ent:
-        i, j = max(0, int((t - .4) * SR)), int((t + .4) * SR)
-        y[i:j] += P["ambiente"][i:j] if j - i > 9 and i < len(y) else 0
+        i, j = max(0, int((t - .4) * SR)), min(len(y), int((t + .4) * SR))
+        if j - i > 999:
+            y[i:j] += P["ambiente"][i:j] * np.minimum(1, np.hanning(j - i) * 4)[:, None].astype(np.float32)
     h = filtra(y.mean(1), ("hp", 17500, .7), ("hp", 17500, .7), ("hp", 17500, .7), ("hp", 17500, .7))
     m = np.abs(h[: len(h) // 24 * 24]).reshape(-1, 24).max(1)
     viz = np.maximum.reduce([np.roll(m, s) for s in (-60, -45, -30, -20, -12, 12, 20, 30, 45, 60)])
@@ -288,11 +290,16 @@ def examina(pasta, video=None):
         l.acha("trava", "mapa", a, "fala cortada", "corrigir o mapa")
     l.nao += ["se a trilha e bonita: isso e ouvido de gente", "se o som combina com a imagem quadro a quadro, a nao ser pelos tempos do mapa"]
     ver = "VOLTA" if any(q["peso"] == "trava" for q in l.L) else "LIBERADO"
-    return dict(veredito=ver, medidas=l.M, achados=l.L, nao_conferido=l.nao)
+    arq = video or os.path.join(pasta, "final.wav")
+    h = hashlib.sha256()
+    with open(arq, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""):
+            h.update(b)
+    return dict(veredito=ver, arquivo=os.path.basename(arq), sha256=h.hexdigest(), medidas=l.M, achados=l.L, nao_conferido=l.nao)
 
 
 def texto(d):
-    s = [f"# Laudo de som: {d['veredito']}", ""] + [f"- {k.replace('_', ' ')}: {v}" for k, v in d["medidas"].items()] + [""]
+    s = [f"# Laudo de som: {d['veredito']}", "", f"Arquivo: {d['arquivo']}", ""] + [f"- {k.replace('_', ' ')}: {v}" for k, v in d["medidas"].items()] + [""]
     if d["achados"]:
         s += ["| nº | onde | o que está errado | o que se ouve | conserto | peso |", "|---|---|---|---|---|---|"]
         s += [f"| {i} | {q['onde']} | {q['o_que']} | {q['o_que_se_ouve']} | {q['conserto']} | {q['peso']} |" for i, q in enumerate(sorted(d["achados"], key=lambda q: q["peso"] != "trava"), 1)]

@@ -7,11 +7,13 @@ Testado em 22/12/2026: vídeo e thumbnail chegaram na biblioteca do vidIQ.
 
 ## Passo a passo (cada vídeo)
 
-1. **Curadoria completa** antes de tudo (regra do canal).
+1. **Curadoria completa** antes de tudo (regra do canal), com o **laudo de som LIBERADO** em cima do MP4 final:
+   `python3 vanhalen/laudo.py saida/<video> <arquivo.mp4>`. Sem ele, o `enviar_vidiq.py` recusa o vídeo.
 2. **Vídeo → vidIQ**
    - `vidiq_video_upload` com `localFile = {path: "/tmp/envio/<nome>.mp4", sizeBytes: <bytes exatos>, contentType: "video/mp4"}`.
    - Salvar o `command` devolvido EXATAMENTE (decodificar o JSON) num arquivo, por exemplo `comando.sh`. Vale 1 hora.
-   - `python3 motor/enviar_vidiq.py --video <arquivo.mp4> --cmd comando.sh`
+   - `python3 motor/enviar_vidiq.py --video <arquivo.mp4> --cmd comando.sh --laudo saida/<video>/laudo.json`
+     (vídeo que já estava pronto em 25/12/2026: `--pronto-antes "<nome>"` no lugar do laudo)
    - `vidiq_video_upload` com o `uploadId` até `status: "ready"`.
    - Nome do arquivo sem espaço (ex.: `ano-445-dias.mp4`). Arquivo até 4000 MB (vai em partes de 90 MB).
 3. **Thumbnail → vidIQ** (JPEG até 2 MB)

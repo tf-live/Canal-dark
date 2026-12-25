@@ -19,3 +19,7 @@
     rótulos e ícones sem cobrir rosto, legenda ou um ao outro; folhas de contato do MP4 final conferidas.
 11. **Anos na tela**: o selo de ano fica o bloco inteiro; se o bloco fala de mais de um ano (ou de algo que
     se repete até hoje), usar o ano como texto na cena, só no trecho certo.
+12. **Som pela mesa do VanHalen** (`vanhalen/LEIA-ME.md`), em todo vídeo feito a partir de 25/12/2026, longo ou curto,
+    do canal Dark e do Zé Banana: narração, ambiente, trilha, efeitos e final saem da mesa, e o laudo tem de dizer **LIBERADO**
+    em cima do MP4 que vai ser enviado. Vídeo que já estava pronto nessa data não muda. O áudio não precisa do sim do Tiago;
+    publicar continua precisando.

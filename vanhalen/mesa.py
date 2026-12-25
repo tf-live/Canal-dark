@@ -53,24 +53,33 @@ def _jeito(x, j, sala, molhado):
 def monta_voz(mapa, base, dur, rel):
     """cada pessoa ganha uma correcao de timbre so dela, medida em todas as falas juntas"""
     pista = np.zeros((int(dur * SR), 2), np.float32)
-    crus, grupo = [], {}
+    cru, grupo = {}, {}
     for v in mapa.get("vozes", []):
-        j = v.get("jeito", "narracao")
-        if j not in JEITOS:
-            raise ValueError(f"jeito de voz desconhecido: {j}")
-        x = le(os.path.join(base, v["arquivo"]), mono=True)
-        x = x[int(v.get("de", 0) * SR): int(v["ate"] * SR) if v.get("ate") else None]
-        crus.append(x)
-        grupo.setdefault(v.get("quem", "narrador"), []).append(x)
+        if v.get("jeito", "narracao") not in JEITOS:
+            raise ValueError(f"jeito de voz desconhecido: {v['jeito']}")
+        ch = (v.get("quem", "narrador"), v["arquivo"])
+        if ch not in cru:
+            x = le(os.path.join(base, v["arquivo"]), mono=True)
+            if v.get("limpa", v["arquivo"].lower().endswith((".mp4", ".mov"))):
+                x = V.so_fala(V.tira_ruido(x))
+            cru[ch] = x
+            grupo.setdefault(ch[0], []).append(x)
     curva = {}
     for q, L in grupo.items():
         y = V.filtra(np.concatenate(L), ("hp", 72, .54), ("hp", 72, 1.31))
         curva[q] = V.curva(V.iguala(y)[0])
+    # o arquivo inteiro passa junto pela cadeia: a diferenca de emocao entre uma cena e outra continua viva
+    pronta, medida = {}, {}
+    for ch, x in cru.items():
+        medida[ch] = {}
+        pronta[ch] = V.trata(x, eq=curva[ch[0]], relato=medida[ch])
     falas = []
-    for v, x in zip(mapa.get("vozes", []), crus):
+    for v in mapa.get("vozes", []):
         j, q, t = v.get("jeito", "narracao"), v.get("quem", "narrador"), float(v["em"])
-        d = {}
-        y = V.trata(x, eq=curva[q], relato=d)
+        ch = (q, v["arquivo"])
+        d = medida[ch]
+        x = pronta[ch][int(v.get("de", 0) * SR): int(v["ate"] * SR) if v.get("ate") else None]
+        y = beiras(x, .004, .03)
         lug = _lugar_em(mapa, t + .1)
         sala = v.get("sala", LUGARES[lug]["sala"] if j in ("cena", "clipe") and lug else None)
         molhado = v.get("molhado")
@@ -172,6 +181,9 @@ def mixa(mapa, base, saida=None):
             lug = _lugar_em(mapa, e["t"] + .01)
             sala = LUGARES[lug]["sala"] if lug and e.get("cena", True) else None
         fx.poe(efe, e["nome"], float(e["t"]), e.get("nivel", 0), e.get("lado", 0), sala=sala, **k)
+    for e in mapa.get("som_direto", []):   # barulho de verdade que ja esta no clipe e vale a pena manter
+        x = le(os.path.join(base, e["arquivo"]))[int(e.get("de", 0) * SR): int(e["ate"] * SR) if e.get("ate") else None]
+        poe(efe, beiras(x, .01, .05), e["em"], float(lin(e.get("nivel", 0) - 12)))
     rel["efeitos"] = fx.feitos
     # 5. quem abre espaco para quem
     k = len(fala)
@@ -200,19 +212,36 @@ def mixa(mapa, base, saida=None):
     _, q = silaba(voz, cama, mapa.get("silaba", 9.))
     trilha, amb, efe = (aplica_ms(p, -q * w) for p, w in ((trilha, 1.), (amb, 1.), (efe, .8)))
     rel["silaba"] = dict(cedeu_mais_de_3dB=round(float((q > 3).mean() * 100), 1))
-    # 8. final
-    soma = voz + trilha + amb + efe
-    _, c = compressor(soma, lufs(soma) + 2, 1.5, 35, 280, 10, maximo=2.5)
+    # 8. final: a mesa inteira respira com a historia (mais baixa no misterio, mais aberta no auge)
+    onda = np.zeros(k)
+    for t in propria:
+        f = t.get("forca", .5)
+        a, b = f if isinstance(f, (list, tuple)) else (f, f)
+        i, j = int(t["de"] * 1000), min(k, int(t["ate"] * 1000))
+        if j > i:
+            onda[i:j] = (np.linspace(a, b, j - i) - .55) * mapa.get("respiro", 4.)
+    j = np.hanning(1601)
+    onda = np.convolve(np.pad(onda, 800, "edge"), j / j.sum(), "valid")
+    pistas = dict(voz=voz, trilha=trilha, ambiente=amb, efeitos=efe)
+    del voz, trilha, amb, efe, cama
+    soma = pistas["voz"] + pistas["trilha"]
+    soma += pistas["ambiente"]
+    soma += pistas["efeitos"]
+    _, c = compressor(soma, lufs(soma) + 3, 1.4, 35, 280, 10, maximo=1.5)
+    curva = onda - c[:k] if len(c) >= k else onda[: len(c)] - c
     ganho = ALVO - lufs(soma)
-    for _ in range(4):
-        y, lim = limitador(aplica_ms(soma, ganho - c), TETO)
+    for _ in range(5):
+        y, lim = limitador(aplica_ms(soma, ganho + curva), TETO)
         erro = ALVO - lufs(y)
         if abs(erro) < .05:
             break
         ganho += erro
+    del soma
     fim = int(.012 * SR)
     y[-fim:] *= np.linspace(1, 0, fim, dtype=np.float32)[:, None]
-    P = {p: aplica_ms(x, ganho - c) for p, x in (("voz", voz), ("trilha", trilha), ("ambiente", amb), ("efeitos", efe))}
+    P = {}
+    for p in list(pistas):
+        P[p] = aplica_ms(pistas.pop(p), ganho + curva)
     P["final"] = y
     rel["final"] = dict(lufs=round(lufs(y), 2), lra=round(lra(y), 1), pico=round(pico_real(y), 2), limitador=round(lim, 1), ganho=round(float(ganho), 1))
     if saida:

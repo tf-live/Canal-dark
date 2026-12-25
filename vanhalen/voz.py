@@ -3,6 +3,7 @@ Vale para a narracao do ElevenLabs e para a fala que vem dentro do clipe (Ze Ban
 import numpy as np
 
 from base import (SR, aplica_ms, ataque_solta, beiras, compressor, convolve, curva_fir, db, filtra, lin, limitador, lufs, rms_ms)
+from scipy.ndimage import uniform_filter
 from scipy.signal import firwin, sosfilt
 
 # faixas de um terco de oitava
@@ -69,8 +70,8 @@ def frases(x, pausa=.28, piso=-34.):
     return [(max(0, a - 15) / 1000, min(len(r), b + 40) / 1000) for a, b in L if b - a > 60]
 
 
-def iguala(x, alvo=TRABALHO, forca=.55, maximo=9.):
-    """aproxima o volume das frases sem achatar a emocao (corrige metade da diferenca)"""
+def iguala(x, alvo=TRABALHO, forca=.8, solto=1.6, maximo=9.):
+    """aproxima o volume das frases sem achatar a emocao: ate 1,6 dB de diferenca e interpretacao e fica como esta"""
     F = frases(x)
     if not F:
         return x, []
@@ -83,7 +84,8 @@ def iguala(x, alvo=TRABALHO, forca=.55, maximo=9.):
     longas = [n for a, b, n in L if b - a > .8] or [n for *_, n in L]
     base = float(np.median(longas))
     for i, (a, b, n) in enumerate(L):
-        k = np.clip((alvo - base) + (base - n) * (forca if b - a > .8 else forca * .6), -30, 30)
+        d = float(np.sign(base - n) * max(0., abs(base - n) - solto))
+        k = np.clip((alvo - base) + d * (forca if b - a > .8 else forca * .6), -30, 30)
         k = np.clip(k, alvo - base - maximo, alvo - base + maximo)
         z = L[i + 1][0] if i + 1 < len(L) else len(x) / SR
         g[int((0 if i == 0 else a) * 1000):int(z * 1000) + 1] = k
@@ -122,6 +124,38 @@ def brilho(x, falta):
     return x + a * float(lin(min(falta, 10) - 34))
 
 
+def tira_ruido(x, maximo=12.):
+    """voz que veio dentro de um clipe: baixa o ruido parado (ar, chiado) que existe entre as palavras"""
+    n, h = 2048, 512
+    if len(x) < n * 6:
+        return x
+    w = np.hanning(n + 1)[:-1]
+    y = np.pad(x, n)
+    k = (len(y) - n) // h + 1
+    S = np.fft.rfft(np.lib.stride_tricks.sliding_window_view(y, n)[::h][:k] * w, axis=1)
+    m = np.abs(S)
+    r = np.percentile(m, 8, axis=0)
+    r = np.convolve(np.pad(r, 4, "edge"), np.ones(9) / 9, "valid") * 2.2
+    g = np.clip((m - r) / (m + 1e-12), lin(-maximo), 1)
+    g = uniform_filter(g, (3, 7))
+    o = np.fft.irfft(S * g, axis=1) * w
+    z = np.zeros((k - 1) * h + n)
+    for i in range(k):
+        z[i * h:i * h + n] += o[i]
+    z /= 1.5
+    return z[n:n + len(x)].astype(np.float32)
+
+
+def so_fala(x, margem=.09, maximo=30.):
+    """voz de clipe: fora das frases quase some tudo (clique, passo, pano). Esses sons a mesa refaz no lugar certo"""
+    k = len(x) // 48 + 1
+    g = np.ones(k)
+    for a, b in frases(x):
+        g[max(0, int((a - margem) * 1000)):int((b + margem * 1.6) * 1000)] = 0
+    j = np.hanning(81)
+    return aplica_ms(x, -maximo * np.convolve(np.pad(g, 40, "edge"), j / j.sum(), "valid"))
+
+
 def gira(x):
     """a onda da voz costuma ter picos para um lado so. Um giro de fase deixa os dois lados iguais: mesmo som, pico menor."""
     f = 200.
@@ -148,7 +182,7 @@ def trata(x, eq=None, relato=None):
     x = gira(x)
     n = rms_ms(x)
     n = n[n > np.percentile(n, 95) - 30]
-    x, c1 = compressor(x, float(np.percentile(n, 55)), 2., 22, 240, 8)
+    x, c1 = compressor(x, float(np.percentile(n, 62)), 1.6, 25, 260, 8)
     n = rms_ms(x, 3)
     x, c2 = compressor(x, float(np.percentile(n[n > np.percentile(n, 95) - 30], 90)), 4., 1.5, 60, 4)
     q = np.tanh(filtra(x, ("bp", 260, .4)) * 5).astype(np.float32) / 5   # corpo: um pouco de harmonico no medio grave

@@ -55,15 +55,30 @@ def req(metodo, caminho, corpo=None, params=None, timeout=240):
         raise ErroAPI(e.code, e.read().decode("utf-8", "replace"))
 
 
+# Qualidade do arquivo da voz: 192 kbps e o melhor MP3 da ElevenLabs e vale a partir do plano Creator.
+# Se um dia o plano nao permitir, cai sozinho para 128. Nao entra na marca das narracoes: nada e regravado por isso.
+FORMATOS = ("mp3_44100_192", "mp3_44100_128")
+
+
 def tts(texto, voz_id, cfg):
-    """Gera a fala. Tenta com marcacao de tempo por caractere; se o modelo nao aceitar, gera sem."""
+    """Gera a fala na melhor qualidade que o plano permite."""
+    for formato in FORMATOS:
+        try:
+            return _tts(texto, voz_id, cfg, {"output_format": formato})
+        except ErroAPI as e:
+            if formato == FORMATOS[-1] or "format" not in str(e).lower():
+                raise
+            print(f"A ElevenLabs recusou {formato}; tentando {FORMATOS[-1]}.")
+
+
+def _tts(texto, voz_id, cfg, params):
+    """Tenta com marcacao de tempo por caractere; se o modelo nao aceitar, gera sem."""
     corpo = {
         "text": texto,
         "model_id": cfg.get("modelo", "eleven_v4"),
         "voice_settings": {"stability": cfg.get("estabilidade", 0.5),
                            "similarity_boost": cfg.get("similaridade", 0.8)},
     }
-    params = {"output_format": "mp3_44100_128"}
     try:
         r = req("POST", f"/v1/text-to-speech/{voz_id}/with-timestamps", corpo, params)
         audio = base64.b64decode(r["audio_base64"])

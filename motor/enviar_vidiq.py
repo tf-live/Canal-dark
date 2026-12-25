@@ -5,12 +5,14 @@ Deixa o video (em partes de ate 90 MB) e/ou a thumbnail no ramo privado "envios"
 dispara o workflow "Enviar video ao vidIQ" e espera ele terminar.
 
 Uso:
-  python3 motor/enviar_vidiq.py --video final.mp4 --cmd comando.sh
+  python3 motor/enviar_vidiq.py --video final.mp4 --cmd comando.sh --laudo saida/<video>/laudo.json
   python3 motor/enviar_vidiq.py --thumb thumb.jpg --img-url "https://mcp.vidiq.com/mcp/uploads/images/..."
   (os dois juntos tambem funcionam)
 
 --cmd: arquivo com o comando EXATO que o vidiq_video_upload(localFile) devolveu,
        pedido com path=/tmp/envio/<nome do video> e sizeBytes = tamanho do arquivo.
+--laudo: laudo de som do VanHalen (vanhalen/laudo.py) deste mesmo arquivo. Sem LIBERADO o video nao sai.
+--pronto-antes: so para video que ja estava pronto em 25/12/2026, antes da mesa de som. Diga qual.
 """
 import argparse, base64, glob, hashlib, json, os, shlex, shutil, subprocess, sys, tempfile, time
 
@@ -23,6 +25,22 @@ def sh(*a, **kw):
     return subprocess.run(a, check=True, text=True, capture_output=True, **kw).stdout.strip()
 
 
+def confere_som(a, nome, sha):
+    """regra do Tiago (25/12/2026): todo video novo passa pelo VanHalen; os que ja estavam prontos ficam como estao"""
+    if a.pronto_antes:
+        print(f"som: {nome} ja estava pronto antes da mesa ({a.pronto_antes})")
+        return
+    if not a.laudo:
+        sys.exit("Falta o laudo de som: rode vanhalen/laudo.py neste arquivo e passe --laudo. "
+                 "Se o video ja estava pronto em 25/12/2026, use --pronto-antes.")
+    d = json.load(open(a.laudo, encoding="utf-8"))
+    if d.get("veredito") != "LIBERADO":
+        sys.exit(f"O laudo de som diz {d.get('veredito')}. Veja {a.laudo} e volte para a mesa.")
+    if d.get("sha256") != sha:
+        sys.exit(f"O laudo e de outro arquivo ({d.get('arquivo')}). Rode o laudo no video que vai ser enviado.")
+    print("som: LIBERADO pelo laudo,", ", ".join(f"{k} {v}" for k, v in list(d["medidas"].items())[:3]))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--video")
@@ -31,6 +49,8 @@ def main():
     ap.add_argument("--img-url")
     ap.add_argument("--clone", default=CLONE)
     ap.add_argument("--seco", action="store_true", help="prepara e confere, sem enviar")
+    ap.add_argument("--laudo", help="laudo.json do som, feito em cima deste mesmo arquivo")
+    ap.add_argument("--pronto-antes", help="video que ja estava pronto em 25/12/2026: diga qual")
     a = ap.parse_args()
     if not (a.video and a.cmd) and not (a.thumb and a.img_url):
         sys.exit("Passe --video com --cmd, e/ou --thumb com --img-url")
@@ -58,6 +78,7 @@ def main():
                 open(os.path.join(tmp, p), "wb").write(bloco)
                 partes.append(p)
                 n += 1
+        confere_som(a, nome, h.hexdigest())
         json.dump({"arquivo": nome, "tamanho": tam, "sha256": h.hexdigest(), "partes": partes},
                   open(os.path.join(tmp, "manifesto.json"), "w"), indent=1)
         entradas.update(arquivo=nome, cmd_b64=base64.b64encode(cmd.encode()).decode())

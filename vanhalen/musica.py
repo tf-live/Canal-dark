@@ -261,12 +261,15 @@ def epico(F, C, tom, fo):
         F.n(t, "baixo_longo", g, d * 1.03, .5 + .4 * f)
         F.ac(t, "cellos_longo", [g + 12, g + 19 if g < 34 else g + 12], d * 1.03, .4 + .4 * f)
         F.ac(t, "violas_longo", v, d * 1.03, .35 + .4 * f)
-        F.ac(t, "violinos_longo", w[1:], d * 1.03, .35 + .4 * f)
+        F.ac(t, "violinos_longo", w[1:], d * 1.03, .28 + .35 * f)
         F.ac(t, "trombone_longo", [m - 12 for m in v[:2]], d, .3 + .35 * f)
         F.n(t, "tuba_longo", g + 12 if g < 34 else g, d, .3 + .35 * f)
         m = mel[i % len(mel)]
         if m is not None:
-            F.n(t, "trompa_longo", cola(grau(tom, MENOR, m), h, tom), d * .98, .45 + .4 * f)
+            mm = cola(grau(tom, MENOR, m), h, tom)
+            F.n(t, "trompa_longo", mm, d * .98, .5 + .4 * f)
+            if f > .55:
+                F.n(t, "violinos_longo", mm + 12, d * .98, .4 + .4 * f)
         for q, x in ((0, .8), (2.5, .5), (3, .6)):
             if q < c["nb"]:
                 F.n(t + q * b, "timpano", min(max(g + 12, 41), 56), 1.6, x * (.5 + .5 * f))
@@ -296,9 +299,9 @@ def emocao(F, C, tom, fo):
             if q < c["nb"]:
                 F.n(t + q * b, "piano", v[m] + (12 if v[m] < 70 else 0), b * 3, .38 + .2 * f)
         F.n(t, "cellos_longo", g if g > 35 else g + 12, d * 1.05, .2 + .3 * f)
-        F.ac(t, "violas_longo", pd[:2], d * 1.05, .16 + .28 * f)
+        F.ac(t, "violas_longo", pd[:2], d * 1.05, .14 + .22 * f)
         if f > .45:
-            F.ac(t, "violinos_longo", v[1:], d * 1.05, .14 + .3 * f)
+            F.ac(t, "violinos_longo", v[1:], d * 1.05, .12 + .22 * f)
         if f > .5 and i % 4 in (1, 2):
             F.n(t + b, "oboe_longo" if i % 8 < 4 else "flauta_longo", v[-1] if v[-1] > 70 else v[-1] + 12, b * 2.8, .4)
         if i % 4 == 0:
