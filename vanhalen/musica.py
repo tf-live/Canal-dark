@@ -551,7 +551,7 @@ def compoe(trechos, dur, canal="dark", semente=1, relato=None):
     """trechos: [{clima, de, ate, forca (numero ou [comeco, fim]), marcos, fecho, assina, tom, bpm}]. Devolve a trilha estereo.
     fecho: 'segue' (a ultima nota soa e some), 'seco' (corta no instante), 'nota' (termina no acorde de repouso)."""
     banda = Banda(semente)
-    total = np.zeros((int(dur * SR), 2), np.float32)
+    total = np.zeros((int(round(dur * SR)), 2), np.float32)
     info = []
     for k, s in enumerate(trechos):
         de, ate = float(s["de"]), float(min(s["ate"], dur))

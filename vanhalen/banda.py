@@ -65,7 +65,7 @@ class Banda:
 
     def toca(self, eventos, dur, humano=1.):
         """devolve (seco, molhado), estereo, com dur segundos"""
-        n = int(dur * SR)
+        n = int(round(dur * SR))
         grupos = {}
         for e in eventos:
             grupos.setdefault(e[1], []).append(e)

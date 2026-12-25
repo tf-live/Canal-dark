@@ -161,6 +161,12 @@ def cama(l, P, mapa, mesa):
     l.M["primeiro_segundo"] = f"{n1:.0f} LUFS"
     if n1 < -34:
         l.acha("trava" if n1 < -45 else "ajuste", "0:00", f"o primeiro segundo tem so {n1:.0f} LUFS", "a pessoa passa o dedo antes do som comecar", "voz, efeito ou trilha ja no primeiro instante")
+    f = float(np.median(r[-130:-40])) if len(r) > 400 else -99
+    if f > -36 and mapa.get("fim", 1) > .1:
+        l.acha("ajuste", _t(dur), f"o som ainda esta em {f:.0f} dB quando o video acaba", "parece que cortaram o fim", "alongar o video ou deixar a trilha terminar antes")
+    c = mesa.get("silaba", {}).get("cedeu_mais_de_1dB", 0)
+    if c > 8:
+        l.acha("ajuste", "trilha", f"a protecao de silaba agiu em {c:.0f}% do tempo", "a trilha treme no ritmo da fala", "abaixar a trilha ou o ambiente 2 dB em vez de depender dela")
     # estereo que some em mono
     k = int(dur)
     y = x[: k * SR].reshape(k, SR, 2)

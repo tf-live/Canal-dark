@@ -21,8 +21,8 @@ from efeitos import Efeitos  # noqa: E402
 from musica import compoe  # noqa: E402
 
 ALVO, TETO = -14., -1.5     # volume final em LUFS e pico real maximo em dBTP
-FOLGA_TRILHA = 15.          # quantos dB a trilha fica abaixo da fala
-AMBIENTE = -6.              # do volume cru do lugar (-24 LUFS) ate o lugar dele na mesa
+FOLGA_TRILHA = 17.          # quantos dB a trilha fica abaixo da fala
+AMBIENTE = -8.              # do volume cru do lugar (-24 LUFS) ate o lugar dele na mesa
 JEITOS = {"narracao", "cena", "clipe", "telefone", "radio", "pensamento", "alto-falante"}
 
 
@@ -52,7 +52,7 @@ def _jeito(x, j, sala, molhado):
 
 def monta_voz(mapa, base, dur, rel):
     """cada pessoa ganha uma correcao de timbre so dela, medida em todas as falas juntas"""
-    pista = np.zeros((int(dur * SR), 2), np.float32)
+    pista = np.zeros((int(round(dur * SR)), 2), np.float32)
     cru, grupo = {}, {}
     for v in mapa.get("vozes", []):
         if v.get("jeito", "narracao") not in JEITOS:
@@ -129,12 +129,14 @@ def abre_espaco(cama, reduz, corpo=.8, brilho=.7):
     return aplica_ms(lo, reduz * corpo) + aplica_ms(mid, reduz) + aplica_ms(hi, reduz * brilho)
 
 
-def silaba(voz, cama, alvo=9., teto=6.):
-    """ultima protecao: se um toque da cama cai em cima de uma palavra, so aquele instante cede"""
+def silaba(voz, cama, alvo=7., teto=5.):
+    """ultima protecao, para uso raro: um toque da cama em cima de uma silaba forte cede so naquele instante.
+    Se agisse o tempo todo, a trilha tremeria no ritmo da fala."""
     f = (("hp", 350, .7), ("lp", 4200, .7))
-    a, b = rms_ms(filtra(voz, *f), 25), rms_ms(filtra(cama, *f), 25)
-    q = np.where(a > -38, np.clip(alvo - (a - b), 0, teto), 0.)
-    q = ataque_solta(np.maximum.reduce([np.roll(q, -k) for k in (0, 10, 20, 30)]), 9, 90, 0.)
+    a, b = rms_ms(filtra(voz, *f), 45), rms_ms(filtra(cama, *f), 45)
+    forte = a > np.percentile(a[a > -45], 90) - 11 if (a > -45).any() else a > 0
+    q = np.where(forte, np.clip(alvo - (a - b), 0, teto), 0.)
+    q = ataque_solta(np.maximum.reduce([np.roll(q, -k) for k in (0, 15, 30, 45)]), 18, 220, 0.)
     return aplica_ms(cama, -q), q
 
 
@@ -209,9 +211,9 @@ def mixa(mapa, base, saida=None):
             efe = aplica_ms(efe, -60 * g)
     # 7. silaba por silaba
     cama = trilha + amb + efe
-    _, q = silaba(voz, cama, mapa.get("silaba", 9.))
+    _, q = silaba(voz, cama, mapa.get("silaba", 7.))
     trilha, amb, efe = (aplica_ms(p, -q * w) for p, w in ((trilha, 1.), (amb, 1.), (efe, .8)))
-    rel["silaba"] = dict(cedeu_mais_de_3dB=round(float((q > 3).mean() * 100), 1))
+    rel["silaba"] = dict(cedeu_mais_de_1dB=round(float((q > 1).mean() * 100), 1))
     # 8. final: a mesa inteira respira com a historia (mais baixa no misterio, mais aberta no auge)
     onda = np.zeros(k)
     for t in propria:
@@ -237,11 +239,15 @@ def mixa(mapa, base, saida=None):
             break
         ganho += erro
     del soma
-    fim = int(.012 * SR)
-    y[-fim:] *= np.linspace(1, 0, fim, dtype=np.float32)[:, None]
+    # o fim some em vez de ser cortado. Em Short que emenda no comeco, use "fim": 0.05
+    ult = max([b for v in rel["vozes"] for _, b in v["frases"]] or [0.])
+    fim = max(int(.012 * SR), int(min(mapa.get("fim", .7), max(0., dur - ult - .05)) * SR))
+    some = (np.cos(np.linspace(0, np.pi / 2, fim)) ** 2).astype(np.float32)[:, None]
+    y[-fim:] *= some
     P = {}
     for p in list(pistas):
         P[p] = aplica_ms(pistas.pop(p), ganho + curva)
+        P[p][-fim:] *= some
     P["final"] = y
     rel["final"] = dict(lufs=round(lufs(y), 2), lra=round(lra(y), 1), pico=round(pico_real(y), 2), limitador=round(lim, 1), ganho=round(float(ganho), 1))
     if saida:

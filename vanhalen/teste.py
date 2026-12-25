@@ -28,6 +28,7 @@ def mapa_de_prova():
     m["trilha"] = [dict(clima="curioso", de=0, ate=b, forca=[.4, .7], marcos=[a], fecho="seco"), dict(clima="emocao", de=C[3]["ate"], ate=d, forca=.5, fecho="nota")]
     m["efeitos"] = [dict(nome="baque", t=a, cena=False), dict(nome="camera", t=C[3]["ate"] + .5, var=1, nivel=3)] + [dict(nome="passo-folhas", t=round(C[2]["em"] + 3 + k * .52, 2), nivel=2, lado=-.3 + .1 * k) for k in range(5)]
     m["raiz"] = RAIZ
+    m["duracao"] = round(m["duracao"] * 24) / 24 + 1 / 24 - 1e-7   # duracao quebrada, como a de um video de 24 quadros
     return m
 
 

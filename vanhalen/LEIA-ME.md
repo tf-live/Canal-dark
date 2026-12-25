@@ -41,6 +41,7 @@ Um vídeo de 11 minutos leva uns 3 minutos de mesa, 1 de laudo e 4 GB de memóri
 | `trilha` | `forca` de 0 a 1, ou começo e fim. `marcos`: cortes em que a música tem de virar, o compasso cai neles. `fecho`: segue, seco (corta no instante) ou nota (repouso). `assina`: true na abertura, "fim" no encerramento. Música pronta: `{"arquivo": "x.mp3", "de": 0, "ate": 30}` |
 | `efeitos` | `t` é o quadro do contato (o VanGogh manda a tabela). `var` fixa a variação: o mesmo botão tem sempre o mesmo som. `cena: false` para impacto que não pertence ao lugar |
 | `silencios` | Tira a trilha e abaixa o lugar. `total: true` apaga tudo, só de propósito |
+| `fim` | Segundos em que o som some no fim (0,7). Short que emenda no começo: `0.05` |
 | `som_direto` | Barulho do próprio clipe que vale manter: `{"arquivo", "em", "de", "ate", "nivel"}` |
 
 **Climas**: curioso (base do canal), misterio, suspense, tensao, epico, emocao, epoca, espaco, tecnico, samba, comedia, aprontando, correria.

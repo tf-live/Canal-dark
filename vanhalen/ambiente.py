@@ -123,7 +123,7 @@ class Ares:
     def faz(self, lugar, dur, soltos=None):
         """dur segundos do lugar, estereo, em -24 LUFS mais o acerto do lugar. soltos: funcao que toca os sons avulsos"""
         d = LUGARES[lugar]
-        n = int(dur * SR)
+        n = int(round(dur * SR))
         y = np.zeros((n, 2), np.float32)
         for nome, g in d["c"]:
             m = self._mono(nome)
