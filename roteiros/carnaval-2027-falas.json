@@ -1,0 +1,23 @@
+{
+ "titulo": "Carnaval: falas novas com 2027",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Natal? 25 de dezembro, todo ano. Dia das Crianças? 12 de outubro. Agora me diz: quando é o Carnaval de 2027?",
+   "fala_voz": "Natal? Vinte e cinco de dezembro, todo ano. Dia das Crianças? Doze de outubro. Agora me diz: quando é o Carnaval de dois mil e vinte e sete?",
+   "secao": "abertura"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2027, a terça de Carnaval cai em 9 de fevereiro. E o sábado ainda vem com um eclipse de brinde! E quem decide essa data não é prefeito, nem escola de samba, nem a televisão. É a Lua.",
+   "fala_voz": "Em dois mil e vinte e sete, a terça de Carnaval cai em nove de fevereiro. E o sábado ainda vem com um eclipse de brinde! E quem decide essa data não é prefeito, nem escola de samba, nem a televisão. É a Lua."
+  }
+ ]
+}
