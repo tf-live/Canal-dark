@@ -152,6 +152,11 @@ def cama(l, P, mapa, mesa):
     for a, b in zip(e[::2], e[1::2]):
         if b - a > 140:
             l.acha("trava" if b - a > 450 else "ajuste", _t(a / 1000), f"{(b - a) / 1000:.2f} s de silencio digital", "parece que o video travou", "ligar um ambiente nesse trecho, mesmo que so o ar da sala")
+    t = 0.
+    for a, b in sorted((a["de"], a["ate"]) for a in mapa.get("ambientes", [])) + [(dur, dur)]:
+        if a - t > .5 and not total[int(t * 1000) + 100:int(a * 1000) - 100].all():
+            l.acha("ajuste", _t(t), f"{a - t:.1f} s sem nenhum lugar por baixo", "o som fica solto, sem ar", "ligar um ambiente, mesmo baixinho")
+        t = max(t, b)
     n1 = float(np.max(nivel_curto(x[: int(1.0 * SR)], .4)))
     l.M["primeiro_segundo"] = f"{n1:.0f} LUFS"
     if n1 < -34:

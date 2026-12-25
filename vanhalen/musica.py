@@ -518,10 +518,10 @@ def assinatura(F, t, canal="dark", fim=False, b=.42):
     Canal Dark: sobe e para fora do repouso. Ze Banana: sobe, erra uma nota (ele sempre erra) e conserta no fim."""
     T = CASA["menor" if canal == "dark" else "maior"]
     if canal == "dark":
-        L = [7, 12, 10, 15, 12 if fim else 14]
+        L = [7, 12, 10, 14, 12] if fim else [7, 12, 10, 15, 14]
         for k, n in enumerate(L):
             u = t + k * b
-            d = 3.5 if k == 4 else b * 2
+            d = 3.5 if k == 4 else b * (.9 if k < 3 else .55)   # a penultima sai de cena antes da ultima, para nao embolar
             F.n(u, "vibrafone", T + n + 12, d, .62 if k == 4 else .5)
             F.n(u, "piano", T + n + 12, d, .5)
             F.n(u, "harpa", T + n, d, .5)

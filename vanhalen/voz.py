@@ -8,7 +8,8 @@ from scipy.signal import firwin, sosfilt
 
 # faixas de um terco de oitava
 F3 = np.array([63, 80, 100, 125, 160, 200, 250, 315, 400, 500, 630, 800, 1000, 1250, 1600, 2000, 2500, 3150, 4000, 5000, 6300, 8000, 10000, 12500, 16000.])
-# espectro medio da fala (media de homens e mulheres, estudo de Byrne e outros, 1994), em dB, e o acerto de narracao:
+# espectro medio da fala (media de homens e mulheres, na linha do estudo de Byrne e outros, 1994; valores digitados de memoria,
+# nao conferidos na tabela original), em dB, e o acerto de narracao:
 # um pouco menos de caixa em 250 a 500 Hz e um pouco mais de clareza em 2 a 5 kHz
 FALA = np.array([38.6, 43.5, 54.4, 57.7, 56.8, 60.2, 60.3, 59., 62.1, 62.1, 60.5, 56.8, 53.7, 53., 52., 48.7, 48.1, 46.8, 45.6, 44.5, 44.3, 43.7, 43.4, 41.3, 40.7])
 NARRA = np.interp(np.log(F3), np.log([63, 200, 315, 450, 800, 1600, 2500, 4000, 6300, 16000]), [0, 0, -1, -1, 0, .5, 1.5, 1.5, 0, 0])
