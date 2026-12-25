@@ -7,7 +7,7 @@ Cada item do pedido tem "id" e:
   "commons": nome do arquivo no Wikimedia Commons (a licenca e lida e conferida na hora), ou
   "busca": palavras para procurar no Commons ("quantos" = limite): devolve so uma folha de miniaturas numeradas, ou
   "url": endereco direto num site da NASA/NOAA (obra do governo dos EUA), com "autor" escrito no pedido.
-Opcoes: "de"/"ate" (segundos, corta o video), "lado" (maior lado da foto), "recorte" [x0, y0, x1, y1] em fracao.
+Opcoes: "inteiro" (video original, sem a copia leve), "de"/"ate" (segundos, corta o video), "lado" (maior lado da foto), "recorte" [x0, y0, x1, y1] em fracao.
 
 So aceita dominio publico, CC0, CC BY e CC BY-SA. Grava creditos.json (autor, licenca, link) e relatorio.json.
 Arquivo final sempre abaixo de 95 MB (limite do GitHub)."""
@@ -217,7 +217,7 @@ def main():
                 mime = "video/mp4" if url.lower().endswith((".mp4", ".mov", ".webm")) else "image/jpeg"
                 cred = {"titulo": it.get("titulo", os.path.basename(url)), "autor": it["autor"],
                         "licenca": "Dominio publico (governo dos EUA)", "pagina": it.get("pagina", url)}
-            if "commons" in it and mime.startswith("video"):
+            if "commons" in it and mime.startswith("video") and not it.get("inteiro"):  # "inteiro": pega o arquivo original
                 leve = versao_leve(cred["titulo"])
                 if leve:
                     url = leve[0]
