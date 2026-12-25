@@ -1,0 +1,47 @@
+{
+ "titulo": "Short: a cachoeira que sumiu em 14 dias",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Esta cachoeira sumiu em catorze dias.",
+   "fala_voz": "Esta cachoeira sumiu em catorze dias."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sete Quedas, na fronteira do Brasil com o Paraguai. Pela quantidade de água, estava entre as maiores do mundo.",
+   "fala_voz": "Sete Quedas, na fronteira do Brasil com o Paraguai. Pela quantidade de água, estava entre as maiores do mundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que os dois países brigavam por aquele pedaço. Teve até tropa na área. Aí saiu o acordo: ninguém leva a cachoeira. Os dois repartem a energia.",
+   "fala_voz": "Só que os dois países brigavam por aquele pedaço. Teve até tropa na área. Aí saiu o acordo: ninguém leva a cachoeira. Os dois repartem a energia."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 13 de outubro de 1982, fecharam a passagem do rio. E a água começou a subir.",
+   "fala_voz": "Em treze de outubro de mil novecentos e oitenta e dois, fecharam a passagem do rio. E a água começou a subir."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em catorze dias, Sete Quedas parou de fazer barulho.",
+   "fala_voz": "Em catorze dias, Sete Quedas parou de fazer barulho."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mais de 36 mil animais saíram de barco. E cerca de 40 mil pessoas deixaram casa, roça, escola, igreja.",
+   "fala_voz": "Mais de trinta e seis mil animais saíram de barco. E cerca de quarenta mil pessoas deixaram casa, roça, escola, igreja."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem calou a cachoeira foi Itaipu. Um nome que, em guarani, quer dizer: a pedra que canta.",
+   "fala_voz": "Quem calou a cachoeira foi Itaipu. Um nome que, em guarani, quer dizer: a pedra que canta."
+  }
+ ]
+}

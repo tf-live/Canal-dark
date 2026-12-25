@@ -1,0 +1,47 @@
+{
+ "titulo": "Short: por que Itaipu não fecha a porta",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "elenco_nomes": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Em 2021, dava para atravessar este rio a pé.",
+   "fala_voz": "Em dois mil e vinte e um, dava para atravessar este rio a pé."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Neste dezembro, ele chegou 29 metros acima disso. É um prédio de dez andares. Só de água.",
+   "fala_voz": "Neste dezembro, ele chegou vinte e nove metros acima disso. É um prédio de dez andares. Só de água."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E bem ali tem um muro gigante. Então por que Itaipu não fecha a porta?",
+   "fala_voz": "E bem ali tem um muro gigante. Então por que Itaipu não fecha a porta?"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque, no pior dia, chegaram 30 mil metros cúbicos. Por segundo. São doze piscinas olímpicas. A cada segundo.",
+   "fala_voz": "Porque, no pior dia, chegaram trinta mil metros cúbicos. Por segundo. São doze piscinas olímpicas. A cada segundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se ela trancasse tudo, o lago subiria um metro a cada doze horas. E a folga era de quase um metro.",
+   "fala_voz": "Se ela trancasse tudo, o lago subiria um metro a cada doze horas. E a folga era de quase um metro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Meio dia. Por isso ela não segura a enchente. Ela escolhe a hora.",
+   "fala_voz": "Meio dia. Por isso ela não segura a enchente. Ela escolhe a hora."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando precisa soltar mais água, solta de dia. Para o rio não subir no escuro, com gente dormindo na beira.",
+   "fala_voz": "Quando precisa soltar mais água, solta de dia. Para o rio não subir no escuro, com gente dormindo na beira."
+  }
+ ]
+}

@@ -99,10 +99,12 @@ def main():
     remoto = sh("git", "-C", a.clone, "remote", "get-url", "origin")
     sh("git", "init", "-q", cwd=tmp)
     sh("git", "checkout", "-q", "--orphan", "envios", cwd=tmp)
+    for k, v in (("core.compression", "0"), ("pack.compression", "0"), ("core.bigFileThreshold", "1m"), ("pack.window", "0"), ("http.postBuffer", "524288000")):
+        sh("git", "config", k, v, cwd=tmp)  # video ja e comprimido: sem isso o git perde minutos tentando apertar
     sh("git", "add", "-A", cwd=tmp)
     sh("git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com",
        "commit", "-q", "-m", "Envio da vez", cwd=tmp)
-    subprocess.run(["git", "-c", "push.negotiate=true", "push", "-q", "-f", remoto, "envios"],
+    subprocess.run(["git", "push", "-q", "-f", remoto, "envios"],
                    cwd=tmp, check=True, capture_output=True, text=True)
     print("ramo envios atualizado")
 
