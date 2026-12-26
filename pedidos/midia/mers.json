@@ -1,0 +1,21 @@
+{
+ "video": "mers",
+ "itens": [
+  {"id": "m_virus",    "commons": "MERS Virus Particles (43761510372).jpg", "lado": 1920},
+  {"id": "m_camelo",   "commons": "Camelus dromedarius portrait.jpg", "lado": 1920},
+  {"id": "m_camelo2",  "commons": "Un groupe de dromadaire dans le desert tunisien.jpg", "lado": 1920},
+  {"id": "m_urumqi",   "commons": "Urumqi street scene.jpg", "lado": 1920},
+  {"id": "m_oms",      "commons": "World Health Organization Headquarters and Flag.jpg", "lado": 1920},
+  {"id": "m_morcego",  "commons": "Molossus molossus 104459301.jpg", "lado": 1920},
+  {"id": "m_morcego2", "commons": "Molossus molossus 104458537.jpg", "lado": 1920},
+  {"id": "m_morcego3", "commons": "Molossus molossus 104459290.jpg", "lado": 1920},
+  {"id": "m_ceara",    "commons": "Mar2024. Fortaleza, Ceará, Brazil. 05.jpg", "lado": 1920},
+  {"id": "m_coreia",   "commons": "Foreign Press Center Korea MERS Press Confrenece 06 (18203171554).jpg", "lado": 1920},
+  {"id": "m_coreia2",  "commons": "Foreign Press Center Korea MERS Press Confrenece 01 (18820545302).jpg", "lado": 1920},
+  {"id": "m_jida",     "commons": "King fahad Hospital jeddah - panoramio.jpg", "lado": 1920},
+  {"id": "m_hosp",     "commons": "A ward of King Fahad Hospital Jeddah.jpg", "lado": 1920},
+  {"id": "m_uti",      "commons": "Clinicians in Intensive Care Unit.jpg", "lado": 1920},
+  {"id": "m_lab",      "commons": "Influenza virus research.jpg", "lado": 1920},
+  {"id": "m_cazaq",    "commons": "Camel observed during field research in Kazakhstan.jpg", "lado": 1920}
+ ]
+}
