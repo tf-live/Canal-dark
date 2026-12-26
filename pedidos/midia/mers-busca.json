@@ -1,0 +1,17 @@
+{
+ "video": "mers",
+ "itens": [
+  {"id": "virus",    "busca": "MERS coronavirus particles electron micrograph", "quantos": 40},
+  {"id": "camelo",   "busca": "dromedary camel Saudi Arabia", "quantos": 40},
+  {"id": "mercado",  "busca": "camel market Middle East", "quantos": 30},
+  {"id": "urumqi",   "busca": "Urumqi Xinjiang city", "quantos": 40},
+  {"id": "oms",      "busca": "World Health Organization headquarters Geneva", "quantos": 30},
+  {"id": "morcego",  "busca": "Molossus molossus bat", "quantos": 30},
+  {"id": "morcego2", "busca": "Molossidae bat Brazil", "quantos": 30},
+  {"id": "coreia",   "busca": "MERS South Korea 2015", "quantos": 30},
+  {"id": "jida",     "busca": "Jeddah Saudi Arabia hospital", "quantos": 30},
+  {"id": "lab",      "busca": "biosafety level 3 laboratory researcher", "quantos": 30},
+  {"id": "uti",      "busca": "intensive care unit hospital ward", "quantos": 30},
+  {"id": "cazaq",    "busca": "camels Kazakhstan steppe", "quantos": 30}
+ ]
+}
