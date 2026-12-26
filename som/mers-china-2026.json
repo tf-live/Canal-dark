@@ -1330,13 +1330,13 @@
    "nome": "estudio",
    "de": 0,
    "ate": 18.383,
-   "nivel": -2
+   "nivel": -7
   },
   {
    "nome": "rua",
    "de": 18.383,
    "ate": 26.417,
-   "nivel": -5
+   "nivel": -7
   },
   {
    "nome": "espaco",
@@ -1366,7 +1366,7 @@
    "nome": "rua",
    "de": 54.683,
    "ate": 64.083,
-   "nivel": -6
+   "nivel": -10
   },
   {
    "nome": "deserto",
@@ -2042,7 +2042,7 @@
   {
    "nome": "baque-grao",
    "t": 12.793,
-   "nivel": -2,
+   "nivel": -8,
    "lado": 0.3,
    "cena": false
   },
@@ -2098,7 +2098,7 @@
   {
    "nome": "baque-mesa",
    "t": 61.151,
-   "nivel": -2,
+   "nivel": -8,
    "lado": 0.3,
    "var": 1,
    "cena": false
