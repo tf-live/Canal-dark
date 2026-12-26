@@ -1,0 +1,44 @@
+{
+ "titulo": "Short: um em cada vinte brasileiros",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Um El Niño já matou um em cada vinte brasileiros.",
+   "fala_voz": "Um El Niño já matou um em cada vinte brasileiros."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi a seca de 1877. Três anos. Perto de 500 mil mortos.",
+   "fala_voz": "Foi a seca de mil oitocentos e setenta e sete. Três anos. Perto de quinhentos mil mortos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O povo do sertão foi a pé pra Fortaleza. Lá, veio a varíola. Num dia só, o cemitério recebeu 1.004 corpos.",
+   "fala_voz": "O povo do sertão foi a pé pra Fortaleza. Lá, veio a varíola. Num dia só, o cemitério recebeu mil e quatro corpos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que a seca não matou sozinha. Faltou aviso, comida guardada, vacina no braço.",
+   "fala_voz": "Só que a seca não matou sozinha. Faltou aviso, comida guardada, vacina no braço."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O El Niño de agora, diz a ONU, é o mais forte da medição moderna. Mas esse a gente viu chegar: tem boia no Pacífico medindo a água.",
+   "fala_voz": "O El Niño de agora, diz a Ônu, é o mais forte da medição moderna. Mas esse a gente viu chegar: tem boia no Pacífico medindo a água."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o risco na sua área? A Defesa Civil avisa, de graça: manda o seu CEP, por SMS, pro 40199.",
+   "fala_voz": "E o risco na sua área? A Defesa Civil avisa, de graça: manda o seu cep, por ésse eme ésse, pro quatro, zero, um, nove, nove."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1877, ninguém teve essa chance.",
+   "fala_voz": "Em mil oitocentos e setenta e sete, ninguém teve essa chance."
+  }
+ ]
+}
