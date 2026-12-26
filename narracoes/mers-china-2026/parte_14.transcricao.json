@@ -1,0 +1,30 @@
+{
+ "texto": "Então, ele espalha.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.6,
+   "texto": "Então, ele espalha.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.7
+    },
+    {
+     "w": "ele",
+     "ini": 0.68,
+     "fim": 0.94,
+     "p": 0.99
+    },
+    {
+     "w": "espalha.",
+     "ini": 0.94,
+     "fim": 1.6,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "texto": "E isso, ó! E isso é vigilância funcionando. É notícia boa, não ruim!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.78,
+   "texto": "E isso, ó! E isso é vigilância funcionando.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.35
+    },
+    {
+     "w": "isso,",
+     "ini": 0.18,
+     "fim": 0.58,
+     "p": 0.96
+    },
+    {
+     "w": "ó!",
+     "ini": 0.66,
+     "fim": 0.72,
+     "p": 0.49
+    },
+    {
+     "w": "E",
+     "ini": 1.06,
+     "fim": 1.14,
+     "p": 0.29
+    },
+    {
+     "w": "isso",
+     "ini": 1.14,
+     "fim": 1.34,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 1.34,
+     "fim": 1.48,
+     "p": 0.91
+    },
+    {
+     "w": "vigilância",
+     "ini": 1.48,
+     "fim": 1.96,
+     "p": 0.96
+    },
+    {
+     "w": "funcionando.",
+     "ini": 1.96,
+     "fim": 2.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.0,
+   "fim": 4.78,
+   "texto": "É notícia boa, não ruim!",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 3.0,
+     "fim": 3.16,
+     "p": 0.93
+    },
+    {
+     "w": "notícia",
+     "ini": 3.16,
+     "fim": 3.54,
+     "p": 0.99
+    },
+    {
+     "w": "boa,",
+     "ini": 3.54,
+     "fim": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 4.34,
+     "fim": 4.48,
+     "p": 0.99
+    },
+    {
+     "w": "ruim!",
+     "ini": 4.48,
+     "fim": 4.78,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

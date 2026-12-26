@@ -1,0 +1,54 @@
+{
+ "texto": "e o dono dos vírus. Descobriram também.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.48,
+   "texto": "e o dono dos vírus. Descobriram também.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 0.18,
+     "fim": 0.26,
+     "p": 0.98
+    },
+    {
+     "w": "dono",
+     "ini": 0.26,
+     "fim": 0.6,
+     "p": 0.94
+    },
+    {
+     "w": "dos",
+     "ini": 0.6,
+     "fim": 0.76,
+     "p": 0.97
+    },
+    {
+     "w": "vírus.",
+     "ini": 0.76,
+     "fim": 1.24,
+     "p": 0.94
+    },
+    {
+     "w": "Descobriram",
+     "ini": 1.64,
+     "fim": 2.2,
+     "p": 0.93
+    },
+    {
+     "w": "também.",
+     "ini": 2.2,
+     "fim": 2.48,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

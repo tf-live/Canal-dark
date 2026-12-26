@@ -1,0 +1,30 @@
+{
+ "texto": "No meu telhado?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.02,
+   "texto": "No meu telhado?",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.37
+    },
+    {
+     "w": "meu",
+     "ini": 0.18,
+     "fim": 0.36,
+     "p": 0.99
+    },
+    {
+     "w": "telhado?",
+     "ini": 0.36,
+     "fim": 1.02,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "texto": "Mas tem um número nessa conta que não fecha.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.88,
+   "texto": "Mas tem um número nessa conta que não fecha.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.64
+    },
+    {
+     "w": "tem",
+     "ini": 0.18,
+     "fim": 0.48,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 0.48,
+     "fim": 0.66,
+     "p": 0.97
+    },
+    {
+     "w": "número",
+     "ini": 0.66,
+     "fim": 1.02,
+     "p": 1.0
+    },
+    {
+     "w": "nessa",
+     "ini": 1.02,
+     "fim": 1.26,
+     "p": 0.88
+    },
+    {
+     "w": "conta",
+     "ini": 1.26,
+     "fim": 1.82,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 1.82,
+     "fim": 2.04,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 2.04,
+     "fim": 2.28,
+     "p": 1.0
+    },
+    {
+     "w": "fecha.",
+     "ini": 2.28,
+     "fim": 2.88,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

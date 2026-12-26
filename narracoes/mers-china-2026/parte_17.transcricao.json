@@ -1,0 +1,478 @@
+{
+ "texto": "Para e pensa no que isso significa. A parte de cima do nosso aparelho respiratório é a que espirra, tose e fala. É de lá que o vírus sai para o mundo. E é justamente ali que esse vírus tem dificuldade de se instalar. Para ele chegar no fundo do seu pulmão, precisa de muito vírus, muito perto, por muito tempo. Tipo, um quarto de hospital com um doente grávito sendo do lado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.64,
+   "texto": "Para e pensa no que isso significa. A parte de cima do nosso aparelho respiratório é a que espirra,",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.53
+    },
+    {
+     "w": "e",
+     "ini": 0.34,
+     "fim": 0.68,
+     "p": 0.88
+    },
+    {
+     "w": "pensa",
+     "ini": 0.68,
+     "fim": 1.14,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 1.14,
+     "fim": 1.32,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 1.32,
+     "fim": 1.5,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 1.5,
+     "fim": 1.7,
+     "p": 1.0
+    },
+    {
+     "w": "significa.",
+     "ini": 1.7,
+     "fim": 2.3,
+     "p": 1.0
+    },
+    {
+     "w": "A",
+     "ini": 2.92,
+     "fim": 3.06,
+     "p": 0.99
+    },
+    {
+     "w": "parte",
+     "ini": 3.06,
+     "fim": 3.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.3,
+     "fim": 3.48,
+     "p": 1.0
+    },
+    {
+     "w": "cima",
+     "ini": 3.48,
+     "fim": 3.88,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 3.88,
+     "fim": 4.08,
+     "p": 0.99
+    },
+    {
+     "w": "nosso",
+     "ini": 4.08,
+     "fim": 4.26,
+     "p": 1.0
+    },
+    {
+     "w": "aparelho",
+     "ini": 4.26,
+     "fim": 4.72,
+     "p": 1.0
+    },
+    {
+     "w": "respiratório",
+     "ini": 4.72,
+     "fim": 5.46,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 5.46,
+     "fim": 5.8,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 5.8,
+     "fim": 5.92,
+     "p": 0.91
+    },
+    {
+     "w": "que",
+     "ini": 5.92,
+     "fim": 6.04,
+     "p": 0.98
+    },
+    {
+     "w": "espirra,",
+     "ini": 6.04,
+     "fim": 6.64,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 6.98,
+   "fim": 10.42,
+   "texto": "tose e fala. É de lá que o vírus sai para o mundo.",
+   "palavras": [
+    {
+     "w": "tose",
+     "ini": 6.98,
+     "fim": 7.32,
+     "p": 0.66
+    },
+    {
+     "w": "e",
+     "ini": 7.32,
+     "fim": 7.64,
+     "p": 0.96
+    },
+    {
+     "w": "fala.",
+     "ini": 7.64,
+     "fim": 7.96,
+     "p": 1.0
+    },
+    {
+     "w": "É",
+     "ini": 8.5,
+     "fim": 8.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 8.62,
+     "fim": 8.74,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 8.74,
+     "fim": 9.06,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 9.06,
+     "fim": 9.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 9.28,
+     "fim": 9.4,
+     "p": 0.95
+    },
+    {
+     "w": "vírus",
+     "ini": 9.4,
+     "fim": 9.64,
+     "p": 1.0
+    },
+    {
+     "w": "sai",
+     "ini": 9.64,
+     "fim": 9.92,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 9.92,
+     "fim": 10.08,
+     "p": 0.77
+    },
+    {
+     "w": "o",
+     "ini": 10.08,
+     "fim": 10.12,
+     "p": 1.0
+    },
+    {
+     "w": "mundo.",
+     "ini": 10.12,
+     "fim": 10.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.9,
+   "fim": 14.72,
+   "texto": "E é justamente ali que esse vírus tem dificuldade de se instalar.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.9,
+     "fim": 10.94,
+     "p": 0.55
+    },
+    {
+     "w": "é",
+     "ini": 10.94,
+     "fim": 11.04,
+     "p": 0.97
+    },
+    {
+     "w": "justamente",
+     "ini": 11.04,
+     "fim": 11.5,
+     "p": 1.0
+    },
+    {
+     "w": "ali",
+     "ini": 11.5,
+     "fim": 12.1,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 12.1,
+     "fim": 12.52,
+     "p": 0.98
+    },
+    {
+     "w": "esse",
+     "ini": 12.52,
+     "fim": 12.7,
+     "p": 0.98
+    },
+    {
+     "w": "vírus",
+     "ini": 12.7,
+     "fim": 13.02,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 13.02,
+     "fim": 13.18,
+     "p": 1.0
+    },
+    {
+     "w": "dificuldade",
+     "ini": 13.18,
+     "fim": 14.0,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 14.0,
+     "fim": 14.24,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 14.24,
+     "fim": 14.34,
+     "p": 1.0
+    },
+    {
+     "w": "instalar.",
+     "ini": 14.34,
+     "fim": 14.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.2,
+   "fim": 21.58,
+   "texto": "Para ele chegar no fundo do seu pulmão, precisa de muito vírus, muito perto, por muito tempo.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 15.2,
+     "fim": 15.34,
+     "p": 0.91
+    },
+    {
+     "w": "ele",
+     "ini": 15.34,
+     "fim": 15.46,
+     "p": 0.99
+    },
+    {
+     "w": "chegar",
+     "ini": 15.46,
+     "fim": 15.72,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 15.72,
+     "fim": 15.96,
+     "p": 1.0
+    },
+    {
+     "w": "fundo",
+     "ini": 15.96,
+     "fim": 16.4,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 16.4,
+     "fim": 16.58,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 16.58,
+     "fim": 16.74,
+     "p": 1.0
+    },
+    {
+     "w": "pulmão,",
+     "ini": 16.74,
+     "fim": 17.14,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 17.32,
+     "fim": 17.7,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 17.7,
+     "fim": 17.94,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 17.94,
+     "fim": 18.42,
+     "p": 0.9
+    },
+    {
+     "w": "vírus,",
+     "ini": 18.42,
+     "fim": 19.04,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 19.24,
+     "fim": 19.76,
+     "p": 0.99
+    },
+    {
+     "w": "perto,",
+     "ini": 19.76,
+     "fim": 20.18,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 20.5,
+     "fim": 20.66,
+     "p": 1.0
+    },
+    {
+     "w": "muito",
+     "ini": 20.66,
+     "fim": 21.14,
+     "p": 1.0
+    },
+    {
+     "w": "tempo.",
+     "ini": 21.14,
+     "fim": 21.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.02,
+   "fim": 26.0,
+   "texto": "Tipo, um quarto de hospital com um doente grávito sendo do lado.",
+   "palavras": [
+    {
+     "w": "Tipo,",
+     "ini": 22.02,
+     "fim": 22.44,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 22.68,
+     "fim": 22.72,
+     "p": 0.73
+    },
+    {
+     "w": "quarto",
+     "ini": 22.72,
+     "fim": 23.14,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.14,
+     "fim": 23.32,
+     "p": 0.99
+    },
+    {
+     "w": "hospital",
+     "ini": 23.32,
+     "fim": 23.78,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 23.78,
+     "fim": 24.12,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 24.12,
+     "fim": 24.26,
+     "p": 0.79
+    },
+    {
+     "w": "doente",
+     "ini": 24.26,
+     "fim": 24.56,
+     "p": 0.86
+    },
+    {
+     "w": "grávito",
+     "ini": 24.56,
+     "fim": 25.22,
+     "p": 0.97
+    },
+    {
+     "w": "sendo",
+     "ini": 25.22,
+     "fim": 25.56,
+     "p": 0.23
+    },
+    {
+     "w": "do",
+     "ini": 25.56,
+     "fim": 25.72,
+     "p": 1.0
+    },
+    {
+     "w": "lado.",
+     "ini": 25.72,
+     "fim": 26.0,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

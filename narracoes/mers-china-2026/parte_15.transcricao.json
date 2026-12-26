@@ -1,0 +1,397 @@
+{
+ "texto": "Espalha, mas repara onde? Hospital, hospital, hospital. E é aqui que essa história vira. Todo vírus precisa de uma fechadura para entrar na nossa célula, uma proteína na superfície dela. A fechadura da Covid tem nome, a CE2. A do MERS é outra, chama DPP4. E o DPP4 da gente está pro vírus no lugar errado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.96,
+   "texto": "Espalha, mas repara onde?",
+   "palavras": [
+    {
+     "w": "Espalha,",
+     "ini": 0.0,
+     "fim": 0.62,
+     "p": 0.91
+    },
+    {
+     "w": "mas",
+     "ini": 1.04,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "repara",
+     "ini": 1.22,
+     "fim": 1.62,
+     "p": 0.9
+    },
+    {
+     "w": "onde?",
+     "ini": 1.62,
+     "fim": 1.96,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 2.48,
+   "fim": 5.34,
+   "texto": "Hospital, hospital, hospital.",
+   "palavras": [
+    {
+     "w": "Hospital,",
+     "ini": 2.48,
+     "fim": 3.06,
+     "p": 0.85
+    },
+    {
+     "w": "hospital,",
+     "ini": 3.56,
+     "fim": 4.18,
+     "p": 0.93
+    },
+    {
+     "w": "hospital.",
+     "ini": 4.78,
+     "fim": 5.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.84,
+   "fim": 7.74,
+   "texto": "E é aqui que essa história vira.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 5.84,
+     "fim": 6.08,
+     "p": 0.87
+    },
+    {
+     "w": "é",
+     "ini": 6.08,
+     "fim": 6.18,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 6.18,
+     "fim": 6.5,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 6.5,
+     "fim": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 6.74,
+     "fim": 6.9,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 6.9,
+     "fim": 7.3,
+     "p": 1.0
+    },
+    {
+     "w": "vira.",
+     "ini": 7.3,
+     "fim": 7.74,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 8.14,
+   "fim": 11.82,
+   "texto": "Todo vírus precisa de uma fechadura para entrar na nossa célula,",
+   "palavras": [
+    {
+     "w": "Todo",
+     "ini": 8.14,
+     "fim": 8.32,
+     "p": 0.99
+    },
+    {
+     "w": "vírus",
+     "ini": 8.32,
+     "fim": 8.8,
+     "p": 0.98
+    },
+    {
+     "w": "precisa",
+     "ini": 8.8,
+     "fim": 9.2,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 9.2,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 9.42,
+     "fim": 9.54,
+     "p": 1.0
+    },
+    {
+     "w": "fechadura",
+     "ini": 9.54,
+     "fim": 10.18,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 10.18,
+     "fim": 10.54,
+     "p": 0.87
+    },
+    {
+     "w": "entrar",
+     "ini": 10.54,
+     "fim": 10.9,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 10.9,
+     "fim": 11.08,
+     "p": 0.99
+    },
+    {
+     "w": "nossa",
+     "ini": 11.08,
+     "fim": 11.28,
+     "p": 1.0
+    },
+    {
+     "w": "célula,",
+     "ini": 11.28,
+     "fim": 11.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 12.2,
+   "fim": 14.22,
+   "texto": "uma proteína na superfície dela.",
+   "palavras": [
+    {
+     "w": "uma",
+     "ini": 12.2,
+     "fim": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "proteína",
+     "ini": 12.38,
+     "fim": 13.04,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 13.04,
+     "fim": 13.24,
+     "p": 1.0
+    },
+    {
+     "w": "superfície",
+     "ini": 13.24,
+     "fim": 13.94,
+     "p": 0.99
+    },
+    {
+     "w": "dela.",
+     "ini": 13.94,
+     "fim": 14.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.68,
+   "fim": 17.96,
+   "texto": "A fechadura da Covid tem nome, a CE2.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 14.68,
+     "fim": 14.8,
+     "p": 1.0
+    },
+    {
+     "w": "fechadura",
+     "ini": 14.8,
+     "fim": 15.22,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 15.22,
+     "fim": 15.44,
+     "p": 0.99
+    },
+    {
+     "w": "Covid",
+     "ini": 15.44,
+     "fim": 15.76,
+     "p": 0.42
+    },
+    {
+     "w": "tem",
+     "ini": 15.76,
+     "fim": 16.14,
+     "p": 0.99
+    },
+    {
+     "w": "nome,",
+     "ini": 16.14,
+     "fim": 16.52,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 16.94,
+     "fim": 17.02,
+     "p": 0.48
+    },
+    {
+     "w": "CE2.",
+     "ini": 17.02,
+     "fim": 17.96,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 18.62,
+   "fim": 21.66,
+   "texto": "A do MERS é outra, chama DPP4.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 18.62,
+     "fim": 18.72,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 18.72,
+     "fim": 18.86,
+     "p": 0.78
+    },
+    {
+     "w": "MERS",
+     "ini": 18.86,
+     "fim": 19.14,
+     "p": 0.65
+    },
+    {
+     "w": "é",
+     "ini": 19.14,
+     "fim": 19.42,
+     "p": 0.93
+    },
+    {
+     "w": "outra,",
+     "ini": 19.42,
+     "fim": 19.76,
+     "p": 1.0
+    },
+    {
+     "w": "chama",
+     "ini": 20.14,
+     "fim": 20.4,
+     "p": 0.95
+    },
+    {
+     "w": "DPP4.",
+     "ini": 20.4,
+     "fim": 21.66,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 22.08,
+   "fim": 26.04,
+   "texto": "E o DPP4 da gente está pro vírus no lugar errado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.08,
+     "fim": 22.26,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 22.26,
+     "fim": 22.32,
+     "p": 0.99
+    },
+    {
+     "w": "DPP4",
+     "ini": 22.32,
+     "fim": 23.22,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 23.22,
+     "fim": 23.38,
+     "p": 0.91
+    },
+    {
+     "w": "gente",
+     "ini": 23.38,
+     "fim": 23.74,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 23.74,
+     "fim": 24.24,
+     "p": 0.99
+    },
+    {
+     "w": "pro",
+     "ini": 24.24,
+     "fim": 24.58,
+     "p": 0.46
+    },
+    {
+     "w": "vírus",
+     "ini": 24.58,
+     "fim": 25.12,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 25.12,
+     "fim": 25.42,
+     "p": 0.62
+    },
+    {
+     "w": "lugar",
+     "ini": 25.42,
+     "fim": 25.68,
+     "p": 1.0
+    },
+    {
+     "w": "errado.",
+     "ini": 25.68,
+     "fim": 26.04,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1214 @@
+{
+ "texto": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de urunte? Existe uma pista. Uma só. Leeram o genoma do vírus da mulher que morreu. Ele é 99,87% idêntico a um vírus achado em Camelo, no Cazaquistão, em dezembro de 2025. O Cazaquistão faz fronteira com Xinjiang. Mas aquele Camelo estava uns 3 mil quilômetros de urunte. E, parecido, não é prova de origem. A OMS fala isso com todas as letras. No dia 23 de dezembro, o grupo de especialistas em vírus da OMS se reuniu. A China apresentou os resultados de laboratório. Um integrante do grupo, da Arabia Saudita, que é de onde vem a maior parte dos casos do mundo, contou a experiência de lá. E a OMS chamou um especialista do Cazaquistão para falar do MERS nos Camelos de lá. No dia 24 saiu o comunicado. A conclusão, por enquanto, a fonte da infecção continua desconhecida. E tem uma frase da OMS que eu acho que resume tudo. Como ninguém sabe de onde veio, não dá para descartar que existe alguma transmissão passando despercebida.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.8,
+   "texto": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de urunte?",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 0.76,
+     "fim": 0.86,
+     "p": 0.98
+    },
+    {
+     "w": "pergunta",
+     "ini": 0.86,
+     "fim": 1.2,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 1.2,
+     "fim": 1.46,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 1.46,
+     "fim": 1.78,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 1.78,
+     "fim": 2.18,
+     "p": 0.99
+    },
+    {
+     "w": "atrás.",
+     "ini": 2.18,
+     "fim": 2.5,
+     "p": 0.99
+    },
+    {
+     "w": "De",
+     "ini": 3.22,
+     "fim": 3.34,
+     "p": 0.9
+    },
+    {
+     "w": "onde",
+     "ini": 3.34,
+     "fim": 3.54,
+     "p": 1.0
+    },
+    {
+     "w": "saíram",
+     "ini": 3.54,
+     "fim": 4.16,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 4.16,
+     "fim": 4.42,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 4.42,
+     "fim": 4.7,
+     "p": 0.66
+    },
+    {
+     "w": "casos",
+     "ini": 4.7,
+     "fim": 5.24,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 5.24,
+     "fim": 5.48,
+     "p": 1.0
+    },
+    {
+     "w": "urunte?",
+     "ini": 5.48,
+     "fim": 5.8,
+     "p": 0.43
+    }
+   ]
+  },
+  {
+   "ini": 6.44,
+   "fim": 8.46,
+   "texto": "Existe uma pista. Uma só.",
+   "palavras": [
+    {
+     "w": "Existe",
+     "ini": 6.44,
+     "fim": 6.84,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 6.84,
+     "fim": 7.0,
+     "p": 1.0
+    },
+    {
+     "w": "pista.",
+     "ini": 7.0,
+     "fim": 7.38,
+     "p": 1.0
+    },
+    {
+     "w": "Uma",
+     "ini": 7.9,
+     "fim": 8.14,
+     "p": 0.97
+    },
+    {
+     "w": "só.",
+     "ini": 8.14,
+     "fim": 8.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.98,
+   "fim": 11.52,
+   "texto": "Leeram o genoma do vírus da mulher que morreu.",
+   "palavras": [
+    {
+     "w": "Leeram",
+     "ini": 8.98,
+     "fim": 9.4,
+     "p": 0.5
+    },
+    {
+     "w": "o",
+     "ini": 9.4,
+     "fim": 9.52,
+     "p": 0.55
+    },
+    {
+     "w": "genoma",
+     "ini": 9.52,
+     "fim": 9.88,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 9.88,
+     "fim": 10.12,
+     "p": 0.99
+    },
+    {
+     "w": "vírus",
+     "ini": 10.12,
+     "fim": 10.44,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 10.44,
+     "fim": 10.6,
+     "p": 1.0
+    },
+    {
+     "w": "mulher",
+     "ini": 10.6,
+     "fim": 10.9,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 10.9,
+     "fim": 11.12,
+     "p": 0.99
+    },
+    {
+     "w": "morreu.",
+     "ini": 11.12,
+     "fim": 11.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.9,
+   "fim": 20.84,
+   "texto": "Ele é 99,87% idêntico a um vírus achado em Camelo, no Cazaquistão, em dezembro de 2025.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 11.9,
+     "fim": 12.12,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 12.12,
+     "fim": 12.26,
+     "p": 1.0
+    },
+    {
+     "w": "99",
+     "ini": 12.26,
+     "fim": 12.86,
+     "p": 0.97
+    },
+    {
+     "w": ",87",
+     "ini": 12.86,
+     "fim": 14.28,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 14.28,
+     "fim": 15.04,
+     "p": 0.92
+    },
+    {
+     "w": "idêntico",
+     "ini": 15.04,
+     "fim": 15.98,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 15.98,
+     "fim": 16.36,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 16.36,
+     "fim": 16.52,
+     "p": 1.0
+    },
+    {
+     "w": "vírus",
+     "ini": 16.52,
+     "fim": 16.78,
+     "p": 1.0
+    },
+    {
+     "w": "achado",
+     "ini": 16.78,
+     "fim": 17.24,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 17.24,
+     "fim": 17.38,
+     "p": 0.99
+    },
+    {
+     "w": "Camelo,",
+     "ini": 17.38,
+     "fim": 17.9,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 18.02,
+     "fim": 18.1,
+     "p": 0.99
+    },
+    {
+     "w": "Cazaquistão,",
+     "ini": 18.1,
+     "fim": 18.82,
+     "p": 0.69
+    },
+    {
+     "w": "em",
+     "ini": 19.14,
+     "fim": 19.22,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 19.22,
+     "fim": 19.78,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 19.78,
+     "fim": 19.94,
+     "p": 1.0
+    },
+    {
+     "w": "2025.",
+     "ini": 19.94,
+     "fim": 20.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 21.38,
+   "fim": 23.76,
+   "texto": "O Cazaquistão faz fronteira com Xinjiang.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 21.38,
+     "fim": 21.54,
+     "p": 0.99
+    },
+    {
+     "w": "Cazaquistão",
+     "ini": 21.54,
+     "fim": 22.18,
+     "p": 0.97
+    },
+    {
+     "w": "faz",
+     "ini": 22.18,
+     "fim": 22.46,
+     "p": 0.99
+    },
+    {
+     "w": "fronteira",
+     "ini": 22.46,
+     "fim": 23.02,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 23.02,
+     "fim": 23.22,
+     "p": 0.99
+    },
+    {
+     "w": "Xinjiang.",
+     "ini": 23.22,
+     "fim": 23.76,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 24.16,
+   "fim": 27.9,
+   "texto": "Mas aquele Camelo estava uns 3 mil quilômetros de urunte.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 24.16,
+     "fim": 24.42,
+     "p": 0.98
+    },
+    {
+     "w": "aquele",
+     "ini": 24.42,
+     "fim": 24.68,
+     "p": 0.93
+    },
+    {
+     "w": "Camelo",
+     "ini": 24.68,
+     "fim": 25.2,
+     "p": 0.91
+    },
+    {
+     "w": "estava",
+     "ini": 25.2,
+     "fim": 25.5,
+     "p": 0.98
+    },
+    {
+     "w": "uns",
+     "ini": 25.5,
+     "fim": 25.8,
+     "p": 0.7
+    },
+    {
+     "w": "3",
+     "ini": 25.8,
+     "fim": 26.18,
+     "p": 0.78
+    },
+    {
+     "w": "mil",
+     "ini": 26.18,
+     "fim": 26.56,
+     "p": 0.56
+    },
+    {
+     "w": "quilômetros",
+     "ini": 26.56,
+     "fim": 27.3,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 27.3,
+     "fim": 27.54,
+     "p": 0.99
+    },
+    {
+     "w": "urunte.",
+     "ini": 27.54,
+     "fim": 27.9,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 27.9,
+   "fim": 33.76,
+   "texto": "E, parecido, não é prova de origem. A OMS fala isso com todas as letras.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 27.9,
+     "fim": 28.46,
+     "p": 0.39
+    },
+    {
+     "w": "parecido,",
+     "ini": 28.62,
+     "fim": 29.2,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 29.46,
+     "fim": 29.58,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 29.58,
+     "fim": 29.74,
+     "p": 1.0
+    },
+    {
+     "w": "prova",
+     "ini": 29.74,
+     "fim": 30.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.0,
+     "fim": 30.18,
+     "p": 1.0
+    },
+    {
+     "w": "origem.",
+     "ini": 30.18,
+     "fim": 30.58,
+     "p": 1.0
+    },
+    {
+     "w": "A",
+     "ini": 30.96,
+     "fim": 31.1,
+     "p": 0.96
+    },
+    {
+     "w": "OMS",
+     "ini": 31.1,
+     "fim": 31.46,
+     "p": 0.98
+    },
+    {
+     "w": "fala",
+     "ini": 31.46,
+     "fim": 32.0,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 32.0,
+     "fim": 32.38,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 32.38,
+     "fim": 32.62,
+     "p": 1.0
+    },
+    {
+     "w": "todas",
+     "ini": 32.62,
+     "fim": 33.08,
+     "p": 0.97
+    },
+    {
+     "w": "as",
+     "ini": 33.08,
+     "fim": 33.4,
+     "p": 1.0
+    },
+    {
+     "w": "letras.",
+     "ini": 33.4,
+     "fim": 33.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 34.36,
+   "fim": 39.62,
+   "texto": "No dia 23 de dezembro, o grupo de especialistas em vírus da OMS se reuniu.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 34.36,
+     "fim": 34.5,
+     "p": 0.94
+    },
+    {
+     "w": "dia",
+     "ini": 34.5,
+     "fim": 34.7,
+     "p": 1.0
+    },
+    {
+     "w": "23",
+     "ini": 34.7,
+     "fim": 35.1,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 35.1,
+     "fim": 35.6,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 35.6,
+     "fim": 36.12,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 36.36,
+     "fim": 36.44,
+     "p": 0.99
+    },
+    {
+     "w": "grupo",
+     "ini": 36.44,
+     "fim": 36.66,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 36.66,
+     "fim": 36.84,
+     "p": 1.0
+    },
+    {
+     "w": "especialistas",
+     "ini": 36.84,
+     "fim": 37.5,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 37.5,
+     "fim": 37.76,
+     "p": 0.99
+    },
+    {
+     "w": "vírus",
+     "ini": 37.76,
+     "fim": 38.12,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 38.12,
+     "fim": 38.3,
+     "p": 1.0
+    },
+    {
+     "w": "OMS",
+     "ini": 38.3,
+     "fim": 38.76,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 38.76,
+     "fim": 39.18,
+     "p": 1.0
+    },
+    {
+     "w": "reuniu.",
+     "ini": 39.18,
+     "fim": 39.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 40.0,
+   "fim": 42.64,
+   "texto": "A China apresentou os resultados de laboratório.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 40.0,
+     "fim": 40.14,
+     "p": 0.94
+    },
+    {
+     "w": "China",
+     "ini": 40.14,
+     "fim": 40.44,
+     "p": 0.99
+    },
+    {
+     "w": "apresentou",
+     "ini": 40.44,
+     "fim": 41.06,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 41.06,
+     "fim": 41.2,
+     "p": 0.99
+    },
+    {
+     "w": "resultados",
+     "ini": 41.2,
+     "fim": 41.7,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 41.7,
+     "fim": 42.0,
+     "p": 1.0
+    },
+    {
+     "w": "laboratório.",
+     "ini": 42.0,
+     "fim": 42.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.0,
+   "fim": 48.3,
+   "texto": "Um integrante do grupo, da Arabia Saudita, que é de onde vem a maior parte dos casos do mundo,",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 43.0,
+     "fim": 43.14,
+     "p": 0.97
+    },
+    {
+     "w": "integrante",
+     "ini": 43.14,
+     "fim": 43.62,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 43.62,
+     "fim": 43.78,
+     "p": 1.0
+    },
+    {
+     "w": "grupo,",
+     "ini": 43.78,
+     "fim": 44.12,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 44.34,
+     "fim": 44.46,
+     "p": 0.99
+    },
+    {
+     "w": "Arabia",
+     "ini": 44.46,
+     "fim": 44.72,
+     "p": 0.28
+    },
+    {
+     "w": "Saudita,",
+     "ini": 44.72,
+     "fim": 45.34,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 45.6,
+     "fim": 45.64,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 45.64,
+     "fim": 45.74,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 45.74,
+     "fim": 45.82,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 45.82,
+     "fim": 45.92,
+     "p": 1.0
+    },
+    {
+     "w": "vem",
+     "ini": 45.92,
+     "fim": 46.2,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 46.2,
+     "fim": 46.3,
+     "p": 1.0
+    },
+    {
+     "w": "maior",
+     "ini": 46.3,
+     "fim": 46.62,
+     "p": 1.0
+    },
+    {
+     "w": "parte",
+     "ini": 46.62,
+     "fim": 47.08,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 47.08,
+     "fim": 47.34,
+     "p": 1.0
+    },
+    {
+     "w": "casos",
+     "ini": 47.34,
+     "fim": 47.62,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 47.62,
+     "fim": 47.9,
+     "p": 0.99
+    },
+    {
+     "w": "mundo,",
+     "ini": 47.9,
+     "fim": 48.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.62,
+   "fim": 53.4,
+   "texto": "contou a experiência de lá. E a OMS chamou um especialista do Cazaquistão",
+   "palavras": [
+    {
+     "w": "contou",
+     "ini": 48.62,
+     "fim": 49.04,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 49.04,
+     "fim": 49.16,
+     "p": 0.99
+    },
+    {
+     "w": "experiência",
+     "ini": 49.16,
+     "fim": 49.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 49.66,
+     "fim": 49.88,
+     "p": 1.0
+    },
+    {
+     "w": "lá.",
+     "ini": 49.88,
+     "fim": 50.06,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 50.42,
+     "fim": 50.58,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 50.58,
+     "fim": 50.66,
+     "p": 0.95
+    },
+    {
+     "w": "OMS",
+     "ini": 50.66,
+     "fim": 51.14,
+     "p": 1.0
+    },
+    {
+     "w": "chamou",
+     "ini": 51.14,
+     "fim": 51.72,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 51.72,
+     "fim": 51.86,
+     "p": 0.97
+    },
+    {
+     "w": "especialista",
+     "ini": 51.86,
+     "fim": 52.56,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 52.56,
+     "fim": 52.7,
+     "p": 0.99
+    },
+    {
+     "w": "Cazaquistão",
+     "ini": 52.7,
+     "fim": 53.4,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 53.4,
+   "fim": 58.58,
+   "texto": "para falar do MERS nos Camelos de lá. No dia 24 saiu o comunicado.",
+   "palavras": [
+    {
+     "w": "para",
+     "ini": 53.4,
+     "fim": 53.74,
+     "p": 0.83
+    },
+    {
+     "w": "falar",
+     "ini": 53.74,
+     "fim": 53.98,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 53.98,
+     "fim": 54.18,
+     "p": 0.99
+    },
+    {
+     "w": "MERS",
+     "ini": 54.18,
+     "fim": 54.54,
+     "p": 0.82
+    },
+    {
+     "w": "nos",
+     "ini": 54.54,
+     "fim": 54.78,
+     "p": 0.97
+    },
+    {
+     "w": "Camelos",
+     "ini": 54.78,
+     "fim": 55.32,
+     "p": 0.66
+    },
+    {
+     "w": "de",
+     "ini": 55.32,
+     "fim": 55.42,
+     "p": 0.95
+    },
+    {
+     "w": "lá.",
+     "ini": 55.42,
+     "fim": 55.62,
+     "p": 0.54
+    },
+    {
+     "w": "No",
+     "ini": 56.02,
+     "fim": 56.16,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 56.16,
+     "fim": 56.36,
+     "p": 1.0
+    },
+    {
+     "w": "24",
+     "ini": 56.36,
+     "fim": 57.0,
+     "p": 0.99
+    },
+    {
+     "w": "saiu",
+     "ini": 57.0,
+     "fim": 57.88,
+     "p": 0.69
+    },
+    {
+     "w": "o",
+     "ini": 57.88,
+     "fim": 58.0,
+     "p": 0.91
+    },
+    {
+     "w": "comunicado.",
+     "ini": 58.0,
+     "fim": 58.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 59.04,
+   "fim": 63.78,
+   "texto": "A conclusão, por enquanto, a fonte da infecção continua desconhecida.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 59.04,
+     "fim": 59.12,
+     "p": 0.97
+    },
+    {
+     "w": "conclusão,",
+     "ini": 59.12,
+     "fim": 59.72,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 59.96,
+     "fim": 60.04,
+     "p": 1.0
+    },
+    {
+     "w": "enquanto,",
+     "ini": 60.04,
+     "fim": 60.38,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 60.94,
+     "fim": 61.02,
+     "p": 0.95
+    },
+    {
+     "w": "fonte",
+     "ini": 61.02,
+     "fim": 61.44,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 61.44,
+     "fim": 61.62,
+     "p": 1.0
+    },
+    {
+     "w": "infecção",
+     "ini": 61.62,
+     "fim": 62.14,
+     "p": 0.99
+    },
+    {
+     "w": "continua",
+     "ini": 62.14,
+     "fim": 62.96,
+     "p": 0.99
+    },
+    {
+     "w": "desconhecida.",
+     "ini": 62.96,
+     "fim": 63.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.32,
+   "fim": 67.48,
+   "texto": "E tem uma frase da OMS que eu acho que resume tudo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 64.32,
+     "fim": 64.36,
+     "p": 0.87
+    },
+    {
+     "w": "tem",
+     "ini": 64.36,
+     "fim": 64.5,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 64.5,
+     "fim": 64.68,
+     "p": 1.0
+    },
+    {
+     "w": "frase",
+     "ini": 64.68,
+     "fim": 65.08,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 65.08,
+     "fim": 65.26,
+     "p": 0.99
+    },
+    {
+     "w": "OMS",
+     "ini": 65.26,
+     "fim": 65.62,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 65.62,
+     "fim": 66.16,
+     "p": 0.77
+    },
+    {
+     "w": "eu",
+     "ini": 66.16,
+     "fim": 66.26,
+     "p": 0.96
+    },
+    {
+     "w": "acho",
+     "ini": 66.26,
+     "fim": 66.44,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 66.44,
+     "fim": 66.62,
+     "p": 1.0
+    },
+    {
+     "w": "resume",
+     "ini": 66.62,
+     "fim": 66.98,
+     "p": 0.94
+    },
+    {
+     "w": "tudo.",
+     "ini": 66.98,
+     "fim": 67.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 68.02,
+   "fim": 74.26,
+   "texto": "Como ninguém sabe de onde veio, não dá para descartar que existe alguma transmissão passando despercebida.",
+   "palavras": [
+    {
+     "w": "Como",
+     "ini": 68.02,
+     "fim": 68.22,
+     "p": 0.85
+    },
+    {
+     "w": "ninguém",
+     "ini": 68.22,
+     "fim": 68.56,
+     "p": 1.0
+    },
+    {
+     "w": "sabe",
+     "ini": 68.56,
+     "fim": 69.08,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 69.08,
+     "fim": 69.28,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 69.28,
+     "fim": 69.38,
+     "p": 1.0
+    },
+    {
+     "w": "veio,",
+     "ini": 69.38,
+     "fim": 69.76,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 70.14,
+     "fim": 70.32,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 70.32,
+     "fim": 70.58,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 70.58,
+     "fim": 70.74,
+     "p": 0.84
+    },
+    {
+     "w": "descartar",
+     "ini": 70.74,
+     "fim": 71.36,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 71.36,
+     "fim": 71.5,
+     "p": 1.0
+    },
+    {
+     "w": "existe",
+     "ini": 71.5,
+     "fim": 71.76,
+     "p": 0.49
+    },
+    {
+     "w": "alguma",
+     "ini": 71.76,
+     "fim": 72.2,
+     "p": 1.0
+    },
+    {
+     "w": "transmissão",
+     "ini": 72.2,
+     "fim": 72.94,
+     "p": 0.99
+    },
+    {
+     "w": "passando",
+     "ini": 72.94,
+     "fim": 73.48,
+     "p": 1.0
+    },
+    {
+     "w": "despercebida.",
+     "ini": 73.48,
+     "fim": 74.26,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "texto": "Ah, por isso lá é só um resfriado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.3,
+   "texto": "Ah, por isso lá é só um resfriado.",
+   "palavras": [
+    {
+     "w": "Ah,",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.67
+    },
+    {
+     "w": "por",
+     "ini": 0.64,
+     "fim": 0.82,
+     "p": 0.98
+    },
+    {
+     "w": "isso",
+     "ini": 0.82,
+     "fim": 1.06,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 1.06,
+     "fim": 1.28,
+     "p": 0.85
+    },
+    {
+     "w": "é",
+     "ini": 1.28,
+     "fim": 1.44,
+     "p": 0.81
+    },
+    {
+     "w": "só",
+     "ini": 1.44,
+     "fim": 1.62,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 1.62,
+     "fim": 1.7,
+     "p": 0.98
+    },
+    {
+     "w": "resfriado.",
+     "ini": 1.7,
+     "fim": 2.3,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

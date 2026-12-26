@@ -1,0 +1,91 @@
+{
+ "texto": "E quando ele chega lá no fundo, não é resfriado. É pneumonia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.16,
+   "texto": "E quando ele chega lá no fundo, não é resfriado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.44
+    },
+    {
+     "w": "quando",
+     "ini": 0.12,
+     "fim": 0.32,
+     "p": 0.95
+    },
+    {
+     "w": "ele",
+     "ini": 0.32,
+     "fim": 0.5,
+     "p": 0.93
+    },
+    {
+     "w": "chega",
+     "ini": 0.5,
+     "fim": 0.8,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 0.8,
+     "fim": 1.12,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 1.12,
+     "fim": 1.28,
+     "p": 0.99
+    },
+    {
+     "w": "fundo,",
+     "ini": 1.28,
+     "fim": 1.76,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 2.04,
+     "fim": 2.28,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 2.28,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "resfriado.",
+     "ini": 2.48,
+     "fim": 3.16,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 3.48,
+   "fim": 3.88,
+   "texto": "É pneumonia.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 3.48,
+     "fim": 3.6,
+     "p": 0.95
+    },
+    {
+     "w": "pneumonia.",
+     "ini": 3.6,
+     "fim": 3.88,
+     "p": 0.46
+    }
+   ]
+  }
+ ]
+}

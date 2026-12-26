@@ -1,0 +1,273 @@
+{
+ "texto": "E os pesquisadores que mapearam essa fechadura acham o seguinte, é daí que vem tudo. Mata muito porque vai fundo, contagia pouco porque vai fundo. E agora, volta para o camelo. No camelo, essa fechadura fica em cima, no nariz.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.46,
+   "texto": "E os pesquisadores que mapearam essa fechadura acham o seguinte, é daí que vem tudo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.42
+    },
+    {
+     "w": "os",
+     "ini": 0.12,
+     "fim": 0.2,
+     "p": 0.99
+    },
+    {
+     "w": "pesquisadores",
+     "ini": 0.2,
+     "fim": 0.8,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 0.8,
+     "fim": 1.1,
+     "p": 0.99
+    },
+    {
+     "w": "mapearam",
+     "ini": 1.1,
+     "fim": 1.68,
+     "p": 0.97
+    },
+    {
+     "w": "essa",
+     "ini": 1.68,
+     "fim": 1.9,
+     "p": 0.94
+    },
+    {
+     "w": "fechadura",
+     "ini": 1.9,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "acham",
+     "ini": 2.48,
+     "fim": 3.1,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 3.1,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 3.2,
+     "fim": 3.44,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 4.22,
+     "fim": 4.34,
+     "p": 0.86
+    },
+    {
+     "w": "daí",
+     "ini": 4.34,
+     "fim": 4.68,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 4.68,
+     "fim": 4.9,
+     "p": 1.0
+    },
+    {
+     "w": "vem",
+     "ini": 4.9,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "tudo.",
+     "ini": 5.06,
+     "fim": 5.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.08,
+   "fim": 10.36,
+   "texto": "Mata muito porque vai fundo, contagia pouco porque vai fundo.",
+   "palavras": [
+    {
+     "w": "Mata",
+     "ini": 6.08,
+     "fim": 6.36,
+     "p": 0.88
+    },
+    {
+     "w": "muito",
+     "ini": 6.36,
+     "fim": 6.74,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 6.74,
+     "fim": 7.18,
+     "p": 0.89
+    },
+    {
+     "w": "vai",
+     "ini": 7.18,
+     "fim": 7.44,
+     "p": 0.99
+    },
+    {
+     "w": "fundo,",
+     "ini": 7.44,
+     "fim": 7.86,
+     "p": 1.0
+    },
+    {
+     "w": "contagia",
+     "ini": 8.36,
+     "fim": 8.82,
+     "p": 0.91
+    },
+    {
+     "w": "pouco",
+     "ini": 8.82,
+     "fim": 9.24,
+     "p": 0.96
+    },
+    {
+     "w": "porque",
+     "ini": 9.24,
+     "fim": 9.7,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 9.7,
+     "fim": 9.94,
+     "p": 1.0
+    },
+    {
+     "w": "fundo.",
+     "ini": 9.94,
+     "fim": 10.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.92,
+   "fim": 12.48,
+   "texto": "E agora, volta para o camelo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.92,
+     "fim": 10.96,
+     "p": 0.74
+    },
+    {
+     "w": "agora,",
+     "ini": 10.96,
+     "fim": 11.28,
+     "p": 0.86
+    },
+    {
+     "w": "volta",
+     "ini": 11.58,
+     "fim": 11.8,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 11.8,
+     "fim": 12.04,
+     "p": 0.77
+    },
+    {
+     "w": "o",
+     "ini": 12.04,
+     "fim": 12.08,
+     "p": 1.0
+    },
+    {
+     "w": "camelo.",
+     "ini": 12.08,
+     "fim": 12.48,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 12.92,
+   "fim": 16.38,
+   "texto": "No camelo, essa fechadura fica em cima, no nariz.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 12.92,
+     "fim": 13.04,
+     "p": 0.99
+    },
+    {
+     "w": "camelo,",
+     "ini": 13.04,
+     "fim": 13.58,
+     "p": 0.98
+    },
+    {
+     "w": "essa",
+     "ini": 13.8,
+     "fim": 13.94,
+     "p": 0.99
+    },
+    {
+     "w": "fechadura",
+     "ini": 13.94,
+     "fim": 14.48,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 14.48,
+     "fim": 14.74,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 14.74,
+     "fim": 14.96,
+     "p": 1.0
+    },
+    {
+     "w": "cima,",
+     "ini": 14.96,
+     "fim": 15.36,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 15.72,
+     "fim": 15.86,
+     "p": 1.0
+    },
+    {
+     "w": "nariz.",
+     "ini": 15.86,
+     "fim": 16.38,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

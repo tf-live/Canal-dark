@@ -1,0 +1,48 @@
+{
+ "texto": "Então ele está do nosso lado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.62,
+   "texto": "Então ele está do nosso lado.",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.72
+    },
+    {
+     "w": "ele",
+     "ini": 0.32,
+     "fim": 0.72,
+     "p": 0.45
+    },
+    {
+     "w": "está",
+     "ini": 0.72,
+     "fim": 0.9,
+     "p": 0.74
+    },
+    {
+     "w": "do",
+     "ini": 0.9,
+     "fim": 1.02,
+     "p": 0.97
+    },
+    {
+     "w": "nosso",
+     "ini": 1.02,
+     "fim": 1.2,
+     "p": 1.0
+    },
+    {
+     "w": "lado.",
+     "ini": 1.2,
+     "fim": 1.62,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

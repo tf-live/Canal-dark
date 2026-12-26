@@ -1,0 +1,18 @@
+{
+ "texto": "Ufa!",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.48,
+   "texto": "Ufa!",
+   "palavras": [
+    {
+     "w": "Ufa!",
+     "ini": 0.0,
+     "fim": 0.48,
+     "p": 0.64
+    }
+   ]
+  }
+ ]
+}

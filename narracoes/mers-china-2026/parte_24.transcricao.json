@@ -1,0 +1,42 @@
+{
+ "texto": "Espera! Que morcego é esse?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.0,
+   "texto": "Espera! Que morcego é esse?",
+   "palavras": [
+    {
+     "w": "Espera!",
+     "ini": 0.0,
+     "fim": 0.58,
+     "p": 0.67
+    },
+    {
+     "w": "Que",
+     "ini": 0.9,
+     "fim": 1.06,
+     "p": 0.94
+    },
+    {
+     "w": "morcego",
+     "ini": 1.06,
+     "fim": 1.58,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.58,
+     "fim": 1.7,
+     "p": 0.99
+    },
+    {
+     "w": "esse?",
+     "ini": 1.7,
+     "fim": 2.0,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

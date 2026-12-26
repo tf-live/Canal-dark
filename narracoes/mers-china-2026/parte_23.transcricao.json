@@ -1,0 +1,542 @@
+{
+ "texto": "Mas tem uma coisa que mora aqui. E isso quase ninguém contou. Janeiro de 2025. Pesquisadores de São Paulo e do Ceará, junto com a Universidade de Hong Kong, publicam um estudo. Eles tinham recolhido em 2022 e 2023 423 amostras de morcego no Ceará. 16 espécies diferentes. Em cinco desses morcegos, apareceram 7 coronavírus distintos. E um deles é da mesma turma do MERS. É o primeiro genoma de um parente do MERS montado na América do Sul.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.52,
+   "texto": "Mas tem uma coisa que mora aqui. E isso quase ninguém contou.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.49
+    },
+    {
+     "w": "tem",
+     "ini": 0.24,
+     "fim": 0.46,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 0.46,
+     "fim": 0.66,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 0.66,
+     "fim": 1.1,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.1,
+     "fim": 1.38,
+     "p": 1.0
+    },
+    {
+     "w": "mora",
+     "ini": 1.38,
+     "fim": 1.64,
+     "p": 0.99
+    },
+    {
+     "w": "aqui.",
+     "ini": 1.64,
+     "fim": 1.88,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 2.38,
+     "fim": 2.54,
+     "p": 0.89
+    },
+    {
+     "w": "isso",
+     "ini": 2.54,
+     "fim": 2.84,
+     "p": 0.98
+    },
+    {
+     "w": "quase",
+     "ini": 2.84,
+     "fim": 3.36,
+     "p": 0.78
+    },
+    {
+     "w": "ninguém",
+     "ini": 3.36,
+     "fim": 3.94,
+     "p": 0.99
+    },
+    {
+     "w": "contou.",
+     "ini": 3.94,
+     "fim": 4.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.32,
+   "fim": 6.84,
+   "texto": "Janeiro de 2025.",
+   "palavras": [
+    {
+     "w": "Janeiro",
+     "ini": 5.32,
+     "fim": 5.76,
+     "p": 0.2
+    },
+    {
+     "w": "de",
+     "ini": 5.76,
+     "fim": 6.1,
+     "p": 0.97
+    },
+    {
+     "w": "2025.",
+     "ini": 6.1,
+     "fim": 6.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.7,
+   "fim": 13.7,
+   "texto": "Pesquisadores de São Paulo e do Ceará, junto com a Universidade de Hong Kong, publicam um estudo.",
+   "palavras": [
+    {
+     "w": "Pesquisadores",
+     "ini": 7.7,
+     "fim": 8.3,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 8.3,
+     "fim": 8.6,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 8.6,
+     "fim": 8.8,
+     "p": 0.96
+    },
+    {
+     "w": "Paulo",
+     "ini": 8.8,
+     "fim": 9.28,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 9.28,
+     "fim": 9.4,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 9.4,
+     "fim": 9.52,
+     "p": 0.97
+    },
+    {
+     "w": "Ceará,",
+     "ini": 9.52,
+     "fim": 9.92,
+     "p": 0.84
+    },
+    {
+     "w": "junto",
+     "ini": 10.38,
+     "fim": 10.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 10.54,
+     "fim": 10.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 10.82,
+     "fim": 10.94,
+     "p": 1.0
+    },
+    {
+     "w": "Universidade",
+     "ini": 10.94,
+     "fim": 11.62,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 11.62,
+     "fim": 11.8,
+     "p": 1.0
+    },
+    {
+     "w": "Hong",
+     "ini": 11.8,
+     "fim": 12.02,
+     "p": 0.99
+    },
+    {
+     "w": "Kong,",
+     "ini": 12.02,
+     "fim": 12.38,
+     "p": 0.93
+    },
+    {
+     "w": "publicam",
+     "ini": 12.7,
+     "fim": 13.14,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 13.14,
+     "fim": 13.3,
+     "p": 1.0
+    },
+    {
+     "w": "estudo.",
+     "ini": 13.3,
+     "fim": 13.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.1,
+   "fim": 17.5,
+   "texto": "Eles tinham recolhido em 2022 e 2023",
+   "palavras": [
+    {
+     "w": "Eles",
+     "ini": 14.1,
+     "fim": 14.3,
+     "p": 0.99
+    },
+    {
+     "w": "tinham",
+     "ini": 14.3,
+     "fim": 14.56,
+     "p": 1.0
+    },
+    {
+     "w": "recolhido",
+     "ini": 14.56,
+     "fim": 15.18,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 15.18,
+     "fim": 15.34,
+     "p": 0.6
+    },
+    {
+     "w": "2022",
+     "ini": 15.34,
+     "fim": 16.08,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 16.08,
+     "fim": 16.62,
+     "p": 0.99
+    },
+    {
+     "w": "2023",
+     "ini": 16.62,
+     "fim": 17.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.66,
+   "fim": 21.52,
+   "texto": "423 amostras de morcego no Ceará.",
+   "palavras": [
+    {
+     "w": "423",
+     "ini": 18.66,
+     "fim": 19.46,
+     "p": 0.8
+    },
+    {
+     "w": "amostras",
+     "ini": 19.46,
+     "fim": 20.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 20.26,
+     "fim": 20.42,
+     "p": 1.0
+    },
+    {
+     "w": "morcego",
+     "ini": 20.42,
+     "fim": 21.02,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 21.02,
+     "fim": 21.14,
+     "p": 0.97
+    },
+    {
+     "w": "Ceará.",
+     "ini": 21.14,
+     "fim": 21.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.9,
+   "fim": 23.72,
+   "texto": "16 espécies diferentes.",
+   "palavras": [
+    {
+     "w": "16",
+     "ini": 21.9,
+     "fim": 22.6,
+     "p": 0.91
+    },
+    {
+     "w": "espécies",
+     "ini": 22.6,
+     "fim": 23.34,
+     "p": 0.99
+    },
+    {
+     "w": "diferentes.",
+     "ini": 23.34,
+     "fim": 23.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.42,
+   "fim": 28.52,
+   "texto": "Em cinco desses morcegos, apareceram 7 coronavírus distintos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 24.42,
+     "fim": 24.62,
+     "p": 0.99
+    },
+    {
+     "w": "cinco",
+     "ini": 24.62,
+     "fim": 25.08,
+     "p": 0.64
+    },
+    {
+     "w": "desses",
+     "ini": 25.08,
+     "fim": 25.32,
+     "p": 0.99
+    },
+    {
+     "w": "morcegos,",
+     "ini": 25.32,
+     "fim": 25.94,
+     "p": 1.0
+    },
+    {
+     "w": "apareceram",
+     "ini": 26.08,
+     "fim": 26.74,
+     "p": 0.99
+    },
+    {
+     "w": "7",
+     "ini": 26.74,
+     "fim": 27.26,
+     "p": 0.58
+    },
+    {
+     "w": "coronavírus",
+     "ini": 27.26,
+     "fim": 28.04,
+     "p": 0.92
+    },
+    {
+     "w": "distintos.",
+     "ini": 28.04,
+     "fim": 28.52,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 28.52,
+   "fim": 31.78,
+   "texto": "E um deles é da mesma turma do MERS.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 28.52,
+     "fim": 29.38,
+     "p": 0.43
+    },
+    {
+     "w": "um",
+     "ini": 29.38,
+     "fim": 29.52,
+     "p": 0.99
+    },
+    {
+     "w": "deles",
+     "ini": 29.52,
+     "fim": 29.82,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 29.82,
+     "fim": 30.26,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 30.26,
+     "fim": 30.4,
+     "p": 0.99
+    },
+    {
+     "w": "mesma",
+     "ini": 30.4,
+     "fim": 30.88,
+     "p": 1.0
+    },
+    {
+     "w": "turma",
+     "ini": 30.88,
+     "fim": 31.4,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 31.4,
+     "fim": 31.52,
+     "p": 0.99
+    },
+    {
+     "w": "MERS.",
+     "ini": 31.52,
+     "fim": 31.78,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 32.18,
+   "fim": 36.62,
+   "texto": "É o primeiro genoma de um parente do MERS montado na América do Sul.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 32.18,
+     "fim": 32.42,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 32.42,
+     "fim": 32.52,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 32.52,
+     "fim": 33.02,
+     "p": 1.0
+    },
+    {
+     "w": "genoma",
+     "ini": 33.02,
+     "fim": 33.64,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 33.64,
+     "fim": 33.82,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 33.82,
+     "fim": 33.9,
+     "p": 1.0
+    },
+    {
+     "w": "parente",
+     "ini": 33.9,
+     "fim": 34.5,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 34.5,
+     "fim": 34.56,
+     "p": 0.99
+    },
+    {
+     "w": "MERS",
+     "ini": 34.56,
+     "fim": 34.94,
+     "p": 0.99
+    },
+    {
+     "w": "montado",
+     "ini": 34.94,
+     "fim": 35.64,
+     "p": 0.9
+    },
+    {
+     "w": "na",
+     "ini": 35.64,
+     "fim": 35.8,
+     "p": 1.0
+    },
+    {
+     "w": "América",
+     "ini": 35.8,
+     "fim": 36.16,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 36.16,
+     "fim": 36.4,
+     "p": 0.99
+    },
+    {
+     "w": "Sul.",
+     "ini": 36.4,
+     "fim": 36.62,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "texto": "tanto que o apelido pegou. Gripe do cabelo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.48,
+   "texto": "tanto que o apelido pegou.",
+   "palavras": [
+    {
+     "w": "tanto",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.75
+    },
+    {
+     "w": "que",
+     "ini": 0.26,
+     "fim": 0.52,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 0.52,
+     "fim": 0.6,
+     "p": 0.99
+    },
+    {
+     "w": "apelido",
+     "ini": 0.6,
+     "fim": 1.02,
+     "p": 0.99
+    },
+    {
+     "w": "pegou.",
+     "ini": 1.02,
+     "fim": 1.48,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 1.82,
+   "fim": 2.98,
+   "texto": "Gripe do cabelo.",
+   "palavras": [
+    {
+     "w": "Gripe",
+     "ini": 1.82,
+     "fim": 2.32,
+     "p": 0.7
+    },
+    {
+     "w": "do",
+     "ini": 2.32,
+     "fim": 2.46,
+     "p": 0.98
+    },
+    {
+     "w": "cabelo.",
+     "ini": 2.46,
+     "fim": 2.98,
+     "p": 0.83
+    }
+   ]
+  }
+ ]
+}

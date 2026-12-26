@@ -1,0 +1,54 @@
+{
+ "texto": "Espera aí, o vírus matou e parou?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.7,
+   "texto": "Espera aí, o vírus matou e parou?",
+   "palavras": [
+    {
+     "w": "Espera",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.62
+    },
+    {
+     "w": "aí,",
+     "ini": 0.26,
+     "fim": 0.38,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 0.84,
+     "fim": 0.94,
+     "p": 1.0
+    },
+    {
+     "w": "vírus",
+     "ini": 0.94,
+     "fim": 1.3,
+     "p": 0.98
+    },
+    {
+     "w": "matou",
+     "ini": 1.3,
+     "fim": 1.96,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 1.96,
+     "fim": 2.3,
+     "p": 0.98
+    },
+    {
+     "w": "parou?",
+     "ini": 2.3,
+     "fim": 2.7,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

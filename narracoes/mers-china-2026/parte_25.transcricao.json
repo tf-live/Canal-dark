@@ -1,0 +1,190 @@
+{
+ "texto": "Molossos-molossos. Morcego-incetívoro. Aquele pequenininho que mora em forro de telhado no Nordeste. Não é vampiro, não bebe sangue. Ele come inseto, mosquito, inclusive.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.58,
+   "texto": "Molossos-molossos.",
+   "palavras": [
+    {
+     "w": "Molossos",
+     "ini": 0.0,
+     "fim": 0.74,
+     "p": 0.69
+    },
+    {
+     "w": "-molossos.",
+     "ini": 0.74,
+     "fim": 1.58,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 1.86,
+   "fim": 3.66,
+   "texto": "Morcego-incetívoro.",
+   "palavras": [
+    {
+     "w": "Morcego",
+     "ini": 1.86,
+     "fim": 2.46,
+     "p": 0.77
+    },
+    {
+     "w": "-incetívoro.",
+     "ini": 2.46,
+     "fim": 3.66,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 3.66,
+   "fim": 6.88,
+   "texto": "Aquele pequenininho que mora em forro de telhado no Nordeste.",
+   "palavras": [
+    {
+     "w": "Aquele",
+     "ini": 3.66,
+     "fim": 3.96,
+     "p": 0.97
+    },
+    {
+     "w": "pequenininho",
+     "ini": 3.96,
+     "fim": 4.78,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 4.78,
+     "fim": 4.94,
+     "p": 0.98
+    },
+    {
+     "w": "mora",
+     "ini": 4.94,
+     "fim": 5.26,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 5.26,
+     "fim": 5.28,
+     "p": 0.99
+    },
+    {
+     "w": "forro",
+     "ini": 5.28,
+     "fim": 5.64,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 5.64,
+     "fim": 5.76,
+     "p": 0.9
+    },
+    {
+     "w": "telhado",
+     "ini": 5.76,
+     "fim": 6.16,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 6.16,
+     "fim": 6.3,
+     "p": 0.98
+    },
+    {
+     "w": "Nordeste.",
+     "ini": 6.3,
+     "fim": 6.88,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 7.24,
+   "fim": 9.48,
+   "texto": "Não é vampiro, não bebe sangue.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 7.24,
+     "fim": 7.44,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 7.44,
+     "fim": 7.58,
+     "p": 1.0
+    },
+    {
+     "w": "vampiro,",
+     "ini": 7.58,
+     "fim": 8.06,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 8.36,
+     "fim": 8.46,
+     "p": 0.99
+    },
+    {
+     "w": "bebe",
+     "ini": 8.46,
+     "fim": 8.78,
+     "p": 0.99
+    },
+    {
+     "w": "sangue.",
+     "ini": 8.78,
+     "fim": 9.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.62,
+   "fim": 11.8,
+   "texto": "Ele come inseto, mosquito, inclusive.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 9.62,
+     "fim": 9.7,
+     "p": 0.99
+    },
+    {
+     "w": "come",
+     "ini": 9.7,
+     "fim": 9.94,
+     "p": 0.99
+    },
+    {
+     "w": "inseto,",
+     "ini": 9.94,
+     "fim": 10.62,
+     "p": 0.95
+    },
+    {
+     "w": "mosquito,",
+     "ini": 10.92,
+     "fim": 11.34,
+     "p": 0.82
+    },
+    {
+     "w": "inclusive.",
+     "ini": 11.52,
+     "fim": 11.8,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,694 @@
+{
+ "texto": "Na gente é outra história. Do primeiro caso, até 20 de dezembro deste ano, o mundo contou 2.649 casos confirmados e 967 mortes. Isso dá perto de 37% dos casos notificados. Entre os coronavírus que já chegaram na gente, esse é o mais letal que a gente conhece. E olha que a OEM esse avisa. Esses 37% provavelmente estão superestimados, porque caso leve, escapa da conta. 27 países já notificaram casos. A maioria esmagadora na Península Arábica. E até hoje, 14 anos depois, não existe vacina aprovada nem remédio que ataque o vírus. Tem vacina em teste, nenhuma aprovada.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.9,
+   "texto": "Na gente é outra história.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.54
+    },
+    {
+     "w": "gente",
+     "ini": 0.22,
+     "fim": 0.68,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 0.68,
+     "fim": 1.12,
+     "p": 0.64
+    },
+    {
+     "w": "outra",
+     "ini": 1.12,
+     "fim": 1.44,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 1.44,
+     "fim": 1.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 2.38,
+   "fim": 9.7,
+   "texto": "Do primeiro caso, até 20 de dezembro deste ano, o mundo contou 2.649 casos confirmados",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 2.38,
+     "fim": 2.52,
+     "p": 0.89
+    },
+    {
+     "w": "primeiro",
+     "ini": 2.52,
+     "fim": 2.8,
+     "p": 0.99
+    },
+    {
+     "w": "caso,",
+     "ini": 2.8,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 3.3,
+     "fim": 3.5,
+     "p": 0.99
+    },
+    {
+     "w": "20",
+     "ini": 3.5,
+     "fim": 3.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.9,
+     "fim": 4.14,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 4.14,
+     "fim": 4.58,
+     "p": 0.96
+    },
+    {
+     "w": "deste",
+     "ini": 4.58,
+     "fim": 4.9,
+     "p": 0.93
+    },
+    {
+     "w": "ano,",
+     "ini": 4.9,
+     "fim": 5.22,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 5.54,
+     "fim": 5.62,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 5.62,
+     "fim": 5.78,
+     "p": 0.99
+    },
+    {
+     "w": "contou",
+     "ini": 5.78,
+     "fim": 6.2,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 6.2,
+     "fim": 6.7,
+     "p": 0.7
+    },
+    {
+     "w": ".649",
+     "ini": 6.7,
+     "fim": 8.28,
+     "p": 0.97
+    },
+    {
+     "w": "casos",
+     "ini": 8.28,
+     "fim": 8.94,
+     "p": 0.99
+    },
+    {
+     "w": "confirmados",
+     "ini": 8.94,
+     "fim": 9.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.7,
+   "fim": 12.76,
+   "texto": "e 967 mortes.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 9.7,
+     "fim": 10.24,
+     "p": 0.73
+    },
+    {
+     "w": "967",
+     "ini": 10.24,
+     "fim": 11.54,
+     "p": 0.76
+    },
+    {
+     "w": "mortes.",
+     "ini": 11.54,
+     "fim": 12.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.22,
+   "fim": 16.84,
+   "texto": "Isso dá perto de 37% dos casos notificados.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 13.22,
+     "fim": 13.52,
+     "p": 0.99
+    },
+    {
+     "w": "dá",
+     "ini": 13.52,
+     "fim": 13.74,
+     "p": 0.98
+    },
+    {
+     "w": "perto",
+     "ini": 13.74,
+     "fim": 13.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 13.98,
+     "fim": 14.18,
+     "p": 1.0
+    },
+    {
+     "w": "37",
+     "ini": 14.18,
+     "fim": 14.9,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 14.9,
+     "fim": 15.46,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 15.46,
+     "fim": 15.78,
+     "p": 0.99
+    },
+    {
+     "w": "casos",
+     "ini": 15.78,
+     "fim": 16.08,
+     "p": 1.0
+    },
+    {
+     "w": "notificados.",
+     "ini": 16.08,
+     "fim": 16.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.3,
+   "fim": 22.62,
+   "texto": "Entre os coronavírus que já chegaram na gente, esse é o mais letal que a gente conhece.",
+   "palavras": [
+    {
+     "w": "Entre",
+     "ini": 17.3,
+     "fim": 17.54,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 17.54,
+     "fim": 17.7,
+     "p": 0.99
+    },
+    {
+     "w": "coronavírus",
+     "ini": 17.7,
+     "fim": 18.34,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 18.34,
+     "fim": 18.54,
+     "p": 0.92
+    },
+    {
+     "w": "já",
+     "ini": 18.54,
+     "fim": 18.78,
+     "p": 1.0
+    },
+    {
+     "w": "chegaram",
+     "ini": 18.78,
+     "fim": 19.32,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 19.32,
+     "fim": 19.44,
+     "p": 0.99
+    },
+    {
+     "w": "gente,",
+     "ini": 19.44,
+     "fim": 19.78,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 20.16,
+     "fim": 20.44,
+     "p": 0.92
+    },
+    {
+     "w": "é",
+     "ini": 20.44,
+     "fim": 20.72,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 20.72,
+     "fim": 20.86,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 20.86,
+     "fim": 21.14,
+     "p": 1.0
+    },
+    {
+     "w": "letal",
+     "ini": 21.14,
+     "fim": 21.68,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 21.68,
+     "fim": 21.84,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.84,
+     "fim": 21.92,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 21.92,
+     "fim": 22.06,
+     "p": 1.0
+    },
+    {
+     "w": "conhece.",
+     "ini": 22.06,
+     "fim": 22.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.96,
+   "fim": 24.74,
+   "texto": "E olha que a OEM esse avisa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.96,
+     "fim": 23.12,
+     "p": 0.93
+    },
+    {
+     "w": "olha",
+     "ini": 23.12,
+     "fim": 23.32,
+     "p": 0.95
+    },
+    {
+     "w": "que",
+     "ini": 23.32,
+     "fim": 23.5,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 23.5,
+     "fim": 23.6,
+     "p": 0.97
+    },
+    {
+     "w": "OEM",
+     "ini": 23.6,
+     "fim": 23.94,
+     "p": 0.85
+    },
+    {
+     "w": "esse",
+     "ini": 23.94,
+     "fim": 24.28,
+     "p": 0.65
+    },
+    {
+     "w": "avisa.",
+     "ini": 24.28,
+     "fim": 24.74,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 24.74,
+   "fim": 31.68,
+   "texto": "Esses 37% provavelmente estão superestimados, porque caso leve, escapa da conta.",
+   "palavras": [
+    {
+     "w": "Esses",
+     "ini": 24.74,
+     "fim": 25.38,
+     "p": 0.58
+    },
+    {
+     "w": "37",
+     "ini": 25.38,
+     "fim": 26.0,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 26.0,
+     "fim": 26.48,
+     "p": 0.94
+    },
+    {
+     "w": "provavelmente",
+     "ini": 26.48,
+     "fim": 27.6,
+     "p": 1.0
+    },
+    {
+     "w": "estão",
+     "ini": 27.6,
+     "fim": 27.9,
+     "p": 1.0
+    },
+    {
+     "w": "superestimados,",
+     "ini": 27.9,
+     "fim": 29.1,
+     "p": 0.97
+    },
+    {
+     "w": "porque",
+     "ini": 29.34,
+     "fim": 29.64,
+     "p": 0.99
+    },
+    {
+     "w": "caso",
+     "ini": 29.64,
+     "fim": 30.0,
+     "p": 0.99
+    },
+    {
+     "w": "leve,",
+     "ini": 30.0,
+     "fim": 30.36,
+     "p": 1.0
+    },
+    {
+     "w": "escapa",
+     "ini": 30.76,
+     "fim": 31.26,
+     "p": 0.96
+    },
+    {
+     "w": "da",
+     "ini": 31.26,
+     "fim": 31.34,
+     "p": 0.98
+    },
+    {
+     "w": "conta.",
+     "ini": 31.34,
+     "fim": 31.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.2,
+   "fim": 34.64,
+   "texto": "27 países já notificaram casos.",
+   "palavras": [
+    {
+     "w": "27",
+     "ini": 32.2,
+     "fim": 32.82,
+     "p": 0.95
+    },
+    {
+     "w": "países",
+     "ini": 32.82,
+     "fim": 33.42,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 33.42,
+     "fim": 33.7,
+     "p": 1.0
+    },
+    {
+     "w": "notificaram",
+     "ini": 33.7,
+     "fim": 34.28,
+     "p": 0.98
+    },
+    {
+     "w": "casos.",
+     "ini": 34.28,
+     "fim": 34.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.14,
+   "fim": 37.66,
+   "texto": "A maioria esmagadora na Península Arábica.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 35.14,
+     "fim": 35.2,
+     "p": 0.99
+    },
+    {
+     "w": "maioria",
+     "ini": 35.2,
+     "fim": 35.54,
+     "p": 0.99
+    },
+    {
+     "w": "esmagadora",
+     "ini": 35.54,
+     "fim": 36.42,
+     "p": 0.87
+    },
+    {
+     "w": "na",
+     "ini": 36.42,
+     "fim": 36.64,
+     "p": 0.98
+    },
+    {
+     "w": "Península",
+     "ini": 36.64,
+     "fim": 37.14,
+     "p": 0.94
+    },
+    {
+     "w": "Arábica.",
+     "ini": 37.14,
+     "fim": 37.66,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 38.04,
+   "fim": 44.16,
+   "texto": "E até hoje, 14 anos depois, não existe vacina aprovada nem remédio que ataque o vírus.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 38.04,
+     "fim": 38.08,
+     "p": 0.87
+    },
+    {
+     "w": "até",
+     "ini": 38.08,
+     "fim": 38.26,
+     "p": 0.92
+    },
+    {
+     "w": "hoje,",
+     "ini": 38.26,
+     "fim": 38.62,
+     "p": 1.0
+    },
+    {
+     "w": "14",
+     "ini": 38.88,
+     "fim": 39.36,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 39.36,
+     "fim": 39.72,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 39.72,
+     "fim": 40.16,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 40.58,
+     "fim": 40.72,
+     "p": 1.0
+    },
+    {
+     "w": "existe",
+     "ini": 40.72,
+     "fim": 41.1,
+     "p": 1.0
+    },
+    {
+     "w": "vacina",
+     "ini": 41.1,
+     "fim": 41.62,
+     "p": 1.0
+    },
+    {
+     "w": "aprovada",
+     "ini": 41.62,
+     "fim": 42.28,
+     "p": 1.0
+    },
+    {
+     "w": "nem",
+     "ini": 42.28,
+     "fim": 42.66,
+     "p": 0.87
+    },
+    {
+     "w": "remédio",
+     "ini": 42.66,
+     "fim": 43.26,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 43.26,
+     "fim": 43.38,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 43.38,
+     "fim": 43.62,
+     "p": 0.72
+    },
+    {
+     "w": "o",
+     "ini": 43.62,
+     "fim": 43.82,
+     "p": 0.99
+    },
+    {
+     "w": "vírus.",
+     "ini": 43.82,
+     "fim": 44.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.58,
+   "fim": 47.38,
+   "texto": "Tem vacina em teste, nenhuma aprovada.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 44.58,
+     "fim": 44.7,
+     "p": 0.85
+    },
+    {
+     "w": "vacina",
+     "ini": 44.7,
+     "fim": 45.14,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 45.14,
+     "fim": 45.22,
+     "p": 1.0
+    },
+    {
+     "w": "teste,",
+     "ini": 45.22,
+     "fim": 45.68,
+     "p": 0.99
+    },
+    {
+     "w": "nenhuma",
+     "ini": 46.04,
+     "fim": 46.48,
+     "p": 0.98
+    },
+    {
+     "w": "aprovada.",
+     "ini": 46.48,
+     "fim": 47.38,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

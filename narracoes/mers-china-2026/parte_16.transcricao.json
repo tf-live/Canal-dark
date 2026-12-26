@@ -1,0 +1,121 @@
+{
+ "texto": "ele quase não aparece no nariz e na garganta. Ele mora lá embaixo, no fim do pulmão.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.94,
+   "texto": "ele quase não aparece no nariz e na garganta.",
+   "palavras": [
+    {
+     "w": "ele",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.6
+    },
+    {
+     "w": "quase",
+     "ini": 0.18,
+     "fim": 0.54,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 0.54,
+     "fim": 0.92,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 0.92,
+     "fim": 1.36,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 1.36,
+     "fim": 1.68,
+     "p": 0.97
+    },
+    {
+     "w": "nariz",
+     "ini": 1.68,
+     "fim": 2.14,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 2.14,
+     "fim": 2.26,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 2.26,
+     "fim": 2.36,
+     "p": 0.98
+    },
+    {
+     "w": "garganta.",
+     "ini": 2.36,
+     "fim": 2.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.18,
+   "fim": 5.92,
+   "texto": "Ele mora lá embaixo, no fim do pulmão.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 3.18,
+     "fim": 3.5,
+     "p": 0.95
+    },
+    {
+     "w": "mora",
+     "ini": 3.5,
+     "fim": 3.86,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 3.86,
+     "fim": 4.08,
+     "p": 0.99
+    },
+    {
+     "w": "embaixo,",
+     "ini": 4.08,
+     "fim": 4.66,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 4.94,
+     "fim": 5.02,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 5.02,
+     "fim": 5.36,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 5.36,
+     "fim": 5.48,
+     "p": 0.99
+    },
+    {
+     "w": "pulmão.",
+     "ini": 5.48,
+     "fim": 5.92,
+     "p": 0.84
+    }
+   ]
+  }
+ ]
+}
