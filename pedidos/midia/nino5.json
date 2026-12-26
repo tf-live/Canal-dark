@@ -1,0 +1,11 @@
+{
+ "video": "nino5",
+ "itens": [
+  {"id": "m_coremas_a", "commons": "Açude Coremas (Fevereiro de 2017).jpg"},
+  {"id": "m_coremas_b", "commons": "Açude Coremas (Fevereiro de 2017) 2.jpg"},
+  {"id": "b_capa1", "busca": "cracked earth drought", "quantos": 14},
+  {"id": "b_capa2", "busca": "solo rachado seca", "quantos": 14},
+  {"id": "b_capa3", "busca": "boat dry lake bed drought", "quantos": 14},
+  {"id": "b_capa4", "busca": "terra rachada sertão", "quantos": 14}
+ ]
+}
