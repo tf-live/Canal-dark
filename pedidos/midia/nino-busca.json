@@ -1,0 +1,400 @@
+{
+ "video": "nino-busca",
+ "itens": [
+  {
+   "id": "b_seca1",
+   "busca": "Grande Seca 1877 Ceará",
+   "quantos": 14
+  },
+  {
+   "id": "b_seca2",
+   "busca": "seca 1877 retirantes",
+   "quantos": 14
+  },
+  {
+   "id": "b_correa",
+   "busca": "Joaquim Antônio Corrêa fotografia seca",
+   "quantos": 14
+  },
+  {
+   "id": "b_besouro",
+   "busca": "O Besouro 1878 Bordalo Pinheiro",
+   "quantos": 14
+  },
+  {
+   "id": "b_fort1",
+   "busca": "Fortaleza século XIX",
+   "quantos": 14
+  },
+  {
+   "id": "b_fort2",
+   "busca": "Fortaleza Ceará 1880",
+   "quantos": 14
+  },
+  {
+   "id": "b_caat1",
+   "busca": "caatinga seca sertão",
+   "quantos": 14
+  },
+  {
+   "id": "b_caat2",
+   "busca": "açude seco Ceará",
+   "quantos": 14
+  },
+  {
+   "id": "b_caat3",
+   "busca": "drought cracked earth Brazil sertão",
+   "quantos": 14
+  },
+  {
+   "id": "b_gado",
+   "busca": "gado morto seca",
+   "quantos": 14
+  },
+  {
+   "id": "b_saojose",
+   "busca": "São José imagem igreja Ceará",
+   "quantos": 14
+  },
+  {
+   "id": "b_variola",
+   "busca": "smallpox vaccination 19th century engraving",
+   "quantos": 14
+  },
+  {
+   "id": "b_senado",
+   "busca": "Senado do Império Rio de Janeiro",
+   "quantos": 14
+  },
+  {
+   "id": "b_sinimbu",
+   "busca": "Cansanção de Sinimbu",
+   "quantos": 14
+  },
+  {
+   "id": "b_pedro",
+   "busca": "Pedro II 1876 fotografia",
+   "quantos": 14
+  },
+  {
+   "id": "b_vapor",
+   "busca": "navio a vapor porto século XIX Brasil",
+   "quantos": 14
+  },
+  {
+   "id": "b_cafe",
+   "busca": "Marc Ferrez café fazenda colheita",
+   "quantos": 14
+  },
+  {
+   "id": "b_seringal",
+   "busca": "seringueiros Amazônia borracha 1900",
+   "quantos": 14
+  },
+  {
+   "id": "b_india",
+   "busca": "famine India 1877",
+   "quantos": 14
+  },
+  {
+   "id": "b_india2",
+   "busca": "Madras famine 1877 engraving Illustrated London News",
+   "quantos": 14
+  },
+  {
+   "id": "b_china",
+   "busca": "famine China 1878 illustration",
+   "quantos": 14
+  },
+  {
+   "id": "b_walker",
+   "busca": "Gilbert Walker meteorologist",
+   "quantos": 14
+  },
+  {
+   "id": "b_imd",
+   "busca": "India Meteorological Department Simla observatory",
+   "quantos": 14
+  },
+  {
+   "id": "b_calc",
+   "busca": "human computers clerks calculating office 1900",
+   "quantos": 14
+  },
+  {
+   "id": "b_bjerknes",
+   "busca": "Jacob Bjerknes",
+   "quantos": 14
+  },
+  {
+   "id": "b_paita",
+   "busca": "Paita Peru",
+   "quantos": 14
+  },
+  {
+   "id": "b_pesca",
+   "busca": "pescadores Peru caballito de totora",
+   "quantos": 14
+  },
+  {
+   "id": "b_pesca2",
+   "busca": "Peruvian fishermen boats Pacific",
+   "quantos": 14
+  },
+  {
+   "id": "b_carrillo",
+   "busca": "Camilo Carrillo marino peruano",
+   "quantos": 14
+  },
+  {
+   "id": "b_boia",
+   "busca": "TAO buoy NOAA",
+   "quantos": 14
+  },
+  {
+   "id": "b_boia2",
+   "busca": "ATLAS mooring buoy equatorial Pacific",
+   "quantos": 14
+  },
+  {
+   "id": "b_navio",
+   "busca": "NOAA ship Ka'imimoana",
+   "quantos": 14
+  },
+  {
+   "id": "b_nino1",
+   "busca": "El Niño sea surface temperature anomaly",
+   "quantos": 14
+  },
+  {
+   "id": "b_nino2",
+   "busca": "El Niño 1997 TOPEX",
+   "quantos": 14
+  },
+  {
+   "id": "b_chichon",
+   "busca": "El Chichón 1982 eruption",
+   "quantos": 14
+  },
+  {
+   "id": "b_tornado",
+   "busca": "tornado Rio Grande do Sul",
+   "quantos": 14
+  },
+  {
+   "id": "b_tornado2",
+   "busca": "tornado Brasil destruição",
+   "quantos": 14
+  },
+  {
+   "id": "b_tupa",
+   "busca": "Tupanciretã",
+   "quantos": 14
+  },
+  {
+   "id": "b_enchente",
+   "busca": "enchente Rio Grande do Sul 2024",
+   "quantos": 14
+  },
+  {
+   "id": "b_rionegro",
+   "busca": "seca Rio Negro Manaus 2023",
+   "quantos": 14
+  },
+  {
+   "id": "b_riocalor",
+   "busca": "Rio de Janeiro calor praia verão",
+   "quantos": 14
+  },
+  {
+   "id": "b_termo",
+   "busca": "termômetro de rua 40 graus",
+   "quantos": 14
+  },
+  {
+   "id": "b_cisterna",
+   "busca": "cisterna semiárido",
+   "quantos": 14
+  },
+  {
+   "id": "b_cedro",
+   "busca": "Açude do Cedro Quixadá",
+   "quantos": 14
+  },
+  {
+   "id": "b_castanhao",
+   "busca": "Açude Castanhão",
+   "quantos": 14
+  },
+  {
+   "id": "b_transp",
+   "busca": "transposição rio São Francisco canal",
+   "quantos": 14
+  },
+  {
+   "id": "b_dcivil",
+   "busca": "Defesa Civil alerta celular",
+   "quantos": 14
+  },
+  {
+   "id": "b_omm",
+   "busca": "World Meteorological Organization headquarters Geneva",
+   "quantos": 14
+  },
+  {
+   "id": "b_sopa",
+   "busca": "bowl of soup top view",
+   "quantos": 14
+  },
+  {
+   "id": "b_tele",
+   "busca": "telegraph office 19th century",
+   "quantos": 14
+  },
+  {
+   "id": "b_cemit",
+   "busca": "cemitério Fortaleza São João Batista",
+   "quantos": 14
+  },
+  {
+   "id": "b_teofilo",
+   "busca": "Rodolfo Teófilo",
+   "quantos": 14
+  },
+  {
+   "id": "pac_o_base",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "pac_l_base",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "as_base",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-58,-85,15,-30&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=1320&HEIGHT=1752",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "ce_base",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-8.2,-41.6,-2.4,-37.0&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=2320",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "an_o_20260615",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-06-15&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20260615",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-06-15&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20260815",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-15&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20260815",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-08-15&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20260919",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-09-19&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20260919",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-09-19&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20261020",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-10-20&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20261020",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-10-20&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20261120",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-11-20&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20261120",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-11-20&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20261220",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20261220",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20151201",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2015-12-01&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20151201",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2015-12-01&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_o_20251220",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2025-12-20&BBOX=-52,110,52,180&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1120&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_l_20251220",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2025-12-20&BBOX=-52,-180,52,-65&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=1840&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "an_unico_20261220",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-20&BBOX=-52,110,52,295&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry,GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WRAP=day&FORMAT=image/jpeg&WIDTH=2960&HEIGHT=1664",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "sul_cor_20261119",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-11-19&BBOX=-36,-62,-22,-44&CRS=EPSG:4326&LAYERS=VIIRS_SNPP_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2160&HEIGHT=1680",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "sul_cor_20261120",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-11-20&BBOX=-36,-62,-22,-44&CRS=EPSG:4326&LAYERS=VIIRS_SNPP_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2160&HEIGHT=1680",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "sul_geo_20261120",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-11-20T06:00:00Z&BBOX=-36,-62,-22,-44&CRS=EPSG:4326&LAYERS=GOES-East_ABI_GeoColor&WRAP=day&FORMAT=image/jpeg&WIDTH=2160&HEIGHT=1680",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "br_cor_20261223",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2026-12-23&BBOX=-34,-74,6,-34&CRS=EPSG:4326&LAYERS=VIIRS_SNPP_CorrectedReflectance_TrueColor&WRAP=day&FORMAT=image/jpeg&WIDTH=1920&HEIGHT=1920",
+   "autor": "NASA Worldview"
+  },
+  {
+   "id": "crw_atual",
+   "url": "https://coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/png/ct5km_ssta_v3.1_global_current.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "ospo_1224",
+   "url": "https://www.ospo.noaa.gov/data/sst/anomaly/2026/anomnight.12.24.2026.gif",
+   "autor": "NOAA OSPO"
+  }
+ ]
+}
