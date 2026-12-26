@@ -1,155 +1,155 @@
 {
- "texto": "É sério, não é o mesmo que grave. A OMS não recomenda a restrição de viagem nem de comércio com a China. E a China está revendo, nos hospitais de Urumti, os casos de peneumonia. Pra ver se escapou alguém. Uma coisa só mudaria o jogo de verdade, se esse vírus aprendesse a morar no nariz. Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem alcança. E para. Olha de novo o número. 367 pessoas foram rastreadas em volta desses três doentes. Até 16 de dezembro, 281 já tinham fechado os 14 dias. Nenhum caso novo. E isso não é sorte. É metade biologia e metade gente trabalhando. Alguém ligando para o contato no dia 1, no dia 2, até o dia 14. No Brasil, quem liga é a vigilância epidemiológica do município e do estado. E quem faz o exame é o laboratório estadual, o Lassem. Foi de um deles, no Ceará, que saíram as amostras do morcego com o primo do MERS. A mesma ciência que descobre o vírus é a que segura ele.",
+ "texto": "É sério, não é o mesmo que grave. A OMS não recomenda a restrição de viagem nem de comércio com a China. E a China está revendo, nos hospitais de Urumti, os casos de peneumonia, para ver se escapou alguém. Uma coisa só mudaria o jogo de verdade, se esse vírus aprendesse a morar no nariz. Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem alcança. E para. Olha de novo o número. 367 pessoas foram rastreadas em volta desses três doentes. 281 delas já tinham fechado os 14 dias, até 16 de dezembro. Nenhum caso novo. E isso não é sorte. É metade biologia e metade gente trabalhando. Alguém ligando para o contato no dia 1, no dia 2, até o dia 14. No Brasil, quem liga é a vigilância epidemiológica do município e do estado. E quem faz o exame é o laboratório estadual, o Lassen. Foi de um deles, no Ceará, que saíram as amostras do morcego com o primo do MESS. A mesma ciência que descobre o vírus é a que segura ele.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 6.42,
-   "texto": "É sério, não é o mesmo que grave. A OMS não recomenda a restrição de viagem nem de",
+   "fim": 7.42,
+   "texto": "É sério, não é o mesmo que grave. A OMS não recomenda a restrição de viagem nem de comércio com a China.",
    "palavras": [
     {
      "w": "É",
      "ini": 0.0,
-     "fim": 0.16,
-     "p": 0.72
+     "fim": 0.14,
+     "p": 0.83
     },
     {
      "w": "sério,",
-     "ini": 0.16,
-     "fim": 0.62,
+     "ini": 0.14,
+     "fim": 0.56,
      "p": 0.99
     },
     {
      "w": "não",
-     "ini": 0.88,
-     "fim": 1.06,
+     "ini": 0.8,
+     "fim": 1.0,
      "p": 0.99
     },
     {
      "w": "é",
-     "ini": 1.06,
-     "fim": 1.3,
+     "ini": 1.0,
+     "fim": 1.22,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 1.3,
-     "fim": 1.4,
+     "ini": 1.22,
+     "fim": 1.32,
      "p": 1.0
     },
     {
      "w": "mesmo",
-     "ini": 1.4,
-     "fim": 1.66,
+     "ini": 1.32,
+     "fim": 1.54,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 1.66,
-     "fim": 1.86,
+     "ini": 1.54,
+     "fim": 1.74,
      "p": 1.0
     },
     {
      "w": "grave.",
-     "ini": 1.86,
-     "fim": 2.3,
+     "ini": 1.74,
+     "fim": 2.12,
      "p": 0.99
     },
     {
      "w": "A",
-     "ini": 2.74,
-     "fim": 2.9,
-     "p": 0.98
+     "ini": 2.58,
+     "fim": 2.76,
+     "p": 0.99
     },
     {
      "w": "OMS",
-     "ini": 2.9,
-     "fim": 3.44,
-     "p": 0.98
+     "ini": 2.76,
+     "fim": 3.28,
+     "p": 0.97
     },
     {
      "w": "não",
-     "ini": 3.44,
-     "fim": 4.1,
+     "ini": 3.28,
+     "fim": 3.96,
      "p": 0.99
     },
     {
      "w": "recomenda",
-     "ini": 4.1,
-     "fim": 4.7,
-     "p": 0.97
+     "ini": 3.96,
+     "fim": 4.58,
+     "p": 0.98
     },
     {
      "w": "a",
-     "ini": 4.7,
-     "fim": 4.78,
-     "p": 0.78
+     "ini": 4.58,
+     "fim": 4.66,
+     "p": 0.61
     },
     {
      "w": "restrição",
-     "ini": 4.78,
+     "ini": 4.66,
+     "fim": 5.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 5.16,
      "fim": 5.28,
      "p": 1.0
     },
     {
-     "w": "de",
-     "ini": 5.28,
-     "fim": 5.42,
-     "p": 1.0
-    },
-    {
      "w": "viagem",
-     "ini": 5.42,
-     "fim": 5.92,
+     "ini": 5.28,
+     "fim": 5.78,
      "p": 1.0
     },
     {
      "w": "nem",
-     "ini": 5.92,
-     "fim": 6.24,
-     "p": 0.84
+     "ini": 5.78,
+     "fim": 6.18,
+     "p": 0.81
     },
     {
      "w": "de",
-     "ini": 6.24,
-     "fim": 6.42,
+     "ini": 6.18,
+     "fim": 6.36,
+     "p": 0.99
+    },
+    {
+     "w": "comércio",
+     "ini": 6.36,
+     "fim": 6.88,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 6.88,
+     "fim": 7.06,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 7.06,
+     "fim": 7.16,
+     "p": 0.99
+    },
+    {
+     "w": "China.",
+     "ini": 7.16,
+     "fim": 7.42,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 6.42,
-   "fim": 12.22,
-   "texto": "comércio com a China. E a China está revendo, nos hospitais de Urumti, os casos de peneumonia.",
+   "ini": 7.92,
+   "fim": 13.72,
+   "texto": "E a China está revendo, nos hospitais de Urumti, os casos de peneumonia, para ver se escapou alguém.",
    "palavras": [
     {
-     "w": "comércio",
-     "ini": 6.42,
-     "fim": 6.96,
-     "p": 0.98
-    },
-    {
-     "w": "com",
-     "ini": 6.96,
-     "fim": 7.12,
-     "p": 1.0
-    },
-    {
-     "w": "a",
-     "ini": 7.12,
-     "fim": 7.24,
-     "p": 0.99
-    },
-    {
-     "w": "China.",
-     "ini": 7.24,
-     "fim": 7.52,
-     "p": 0.98
-    },
-    {
      "w": "E",
-     "ini": 7.98,
+     "ini": 7.92,
      "fim": 8.04,
-     "p": 0.95
+     "p": 0.96
     },
     {
      "w": "a",
@@ -160,272 +160,272 @@
     {
      "w": "China",
      "ini": 8.12,
-     "fim": 8.42,
+     "fim": 8.4,
      "p": 1.0
     },
     {
      "w": "está",
-     "ini": 8.42,
-     "fim": 8.66,
+     "ini": 8.4,
+     "fim": 8.64,
      "p": 0.99
     },
     {
      "w": "revendo,",
-     "ini": 8.66,
-     "fim": 9.26,
-     "p": 0.95
+     "ini": 8.64,
+     "fim": 9.2,
+     "p": 0.96
     },
     {
      "w": "nos",
-     "ini": 9.42,
-     "fim": 9.56,
+     "ini": 9.36,
+     "fim": 9.48,
      "p": 1.0
     },
     {
      "w": "hospitais",
-     "ini": 9.56,
-     "fim": 10.06,
-     "p": 0.98
+     "ini": 9.48,
+     "fim": 9.96,
+     "p": 0.97
     },
     {
      "w": "de",
-     "ini": 10.06,
-     "fim": 10.26,
+     "ini": 9.96,
+     "fim": 10.14,
      "p": 1.0
     },
     {
      "w": "Urumti,",
-     "ini": 10.26,
-     "fim": 10.72,
-     "p": 0.41
+     "ini": 10.14,
+     "fim": 10.56,
+     "p": 0.42
     },
     {
      "w": "os",
-     "ini": 11.0,
-     "fim": 11.18,
+     "ini": 10.84,
+     "fim": 11.0,
      "p": 0.98
     },
     {
      "w": "casos",
-     "ini": 11.18,
-     "fim": 11.46,
-     "p": 0.99
-    },
-    {
-     "w": "de",
-     "ini": 11.46,
-     "fim": 11.66,
+     "ini": 11.0,
+     "fim": 11.3,
      "p": 1.0
     },
     {
-     "w": "peneumonia.",
-     "ini": 11.66,
-     "fim": 12.22,
-     "p": 0.5
-    }
-   ]
-  },
-  {
-   "ini": 12.6,
-   "fim": 18.96,
-   "texto": "Pra ver se escapou alguém. Uma coisa só mudaria o jogo de verdade, se esse vírus aprendesse",
-   "palavras": [
+     "w": "de",
+     "ini": 11.3,
+     "fim": 11.48,
+     "p": 1.0
+    },
     {
-     "w": "Pra",
-     "ini": 12.6,
-     "fim": 12.82,
-     "p": 0.42
+     "w": "peneumonia,",
+     "ini": 11.48,
+     "fim": 12.08,
+     "p": 0.54
+    },
+    {
+     "w": "para",
+     "ini": 12.52,
+     "fim": 12.68,
+     "p": 0.71
     },
     {
      "w": "ver",
-     "ini": 12.82,
-     "fim": 13.04,
-     "p": 0.99
+     "ini": 12.68,
+     "fim": 12.9,
+     "p": 1.0
     },
     {
      "w": "se",
-     "ini": 13.04,
-     "fim": 13.16,
+     "ini": 12.9,
+     "fim": 13.06,
      "p": 1.0
     },
     {
      "w": "escapou",
-     "ini": 13.16,
-     "fim": 13.54,
-     "p": 0.99
-    },
-    {
-     "w": "alguém.",
-     "ini": 13.54,
-     "fim": 13.8,
-     "p": 1.0
-    },
-    {
-     "w": "Uma",
-     "ini": 14.34,
-     "fim": 14.54,
-     "p": 0.97
-    },
-    {
-     "w": "coisa",
-     "ini": 14.54,
-     "fim": 15.06,
-     "p": 1.0
-    },
-    {
-     "w": "só",
-     "ini": 15.06,
-     "fim": 15.52,
-     "p": 0.97
-    },
-    {
-     "w": "mudaria",
-     "ini": 15.52,
-     "fim": 15.96,
-     "p": 0.93
-    },
-    {
-     "w": "o",
-     "ini": 15.96,
-     "fim": 16.14,
-     "p": 1.0
-    },
-    {
-     "w": "jogo",
-     "ini": 16.14,
-     "fim": 16.36,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 16.36,
-     "fim": 16.64,
+     "ini": 13.06,
+     "fim": 13.46,
      "p": 0.98
     },
     {
-     "w": "verdade,",
-     "ini": 16.64,
-     "fim": 17.08,
+     "w": "alguém.",
+     "ini": 13.46,
+     "fim": 13.72,
      "p": 1.0
-    },
-    {
-     "w": "se",
-     "ini": 17.58,
-     "fim": 17.78,
-     "p": 0.99
-    },
-    {
-     "w": "esse",
-     "ini": 17.78,
-     "fim": 17.98,
-     "p": 0.99
-    },
-    {
-     "w": "vírus",
-     "ini": 17.98,
-     "fim": 18.36,
-     "p": 1.0
-    },
-    {
-     "w": "aprendesse",
-     "ini": 18.36,
-     "fim": 18.96,
-     "p": 0.99
     }
    ]
   },
   {
-   "ini": 18.96,
-   "fim": 24.32,
-   "texto": "a morar no nariz. Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem",
+   "ini": 14.2,
+   "fim": 19.96,
+   "texto": "Uma coisa só mudaria o jogo de verdade, se esse vírus aprendesse a morar no nariz.",
    "palavras": [
     {
+     "w": "Uma",
+     "ini": 14.2,
+     "fim": 14.44,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 14.44,
+     "fim": 14.88,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 14.88,
+     "fim": 15.36,
+     "p": 1.0
+    },
+    {
+     "w": "mudaria",
+     "ini": 15.36,
+     "fim": 15.8,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 15.8,
+     "fim": 15.96,
+     "p": 1.0
+    },
+    {
+     "w": "jogo",
+     "ini": 15.96,
+     "fim": 16.2,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 16.2,
+     "fim": 16.4,
+     "p": 0.99
+    },
+    {
+     "w": "verdade,",
+     "ini": 16.4,
+     "fim": 16.84,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 17.34,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "esse",
+     "ini": 17.56,
+     "fim": 17.76,
+     "p": 0.98
+    },
+    {
+     "w": "vírus",
+     "ini": 17.76,
+     "fim": 18.08,
+     "p": 0.99
+    },
+    {
+     "w": "aprendesse",
+     "ini": 18.08,
+     "fim": 18.78,
+     "p": 0.99
+    },
+    {
      "w": "a",
-     "ini": 18.96,
-     "fim": 19.08,
+     "ini": 18.78,
+     "fim": 18.9,
      "p": 1.0
     },
     {
      "w": "morar",
-     "ini": 19.08,
-     "fim": 19.52,
+     "ini": 18.9,
+     "fim": 19.34,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 19.52,
-     "fim": 19.72,
-     "p": 0.99
-    },
-    {
-     "w": "nariz.",
-     "ini": 19.72,
-     "fim": 20.16,
+     "ini": 19.34,
+     "fim": 19.5,
      "p": 1.0
     },
     {
+     "w": "nariz.",
+     "ini": 19.5,
+     "fim": 19.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.32,
+   "fim": 25.64,
+   "texto": "Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem alcança. E para.",
+   "palavras": [
+    {
      "w": "Enquanto",
-     "ini": 20.54,
-     "fim": 20.88,
+     "ini": 20.32,
+     "fim": 20.72,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 20.88,
-     "fim": 20.98,
-     "p": 1.0
+     "ini": 20.72,
+     "fim": 20.82,
+     "p": 0.99
     },
     {
      "w": "fechadura",
-     "ini": 20.98,
-     "fim": 21.34,
+     "ini": 20.82,
+     "fim": 21.2,
      "p": 0.99
     },
     {
      "w": "dele",
-     "ini": 21.34,
-     "fim": 21.64,
+     "ini": 21.2,
+     "fim": 21.52,
      "p": 1.0
     },
     {
      "w": "continuar",
-     "ini": 21.64,
-     "fim": 22.12,
+     "ini": 21.52,
+     "fim": 22.08,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 22.12,
-     "fim": 22.36,
+     "ini": 22.08,
+     "fim": 22.3,
      "p": 0.99
     },
     {
      "w": "fim",
-     "ini": 22.36,
-     "fim": 22.66,
+     "ini": 22.3,
+     "fim": 22.62,
      "p": 1.0
     },
     {
      "w": "do",
-     "ini": 22.66,
-     "fim": 22.82,
-     "p": 1.0
+     "ini": 22.62,
+     "fim": 22.76,
+     "p": 0.99
     },
     {
      "w": "pulmão,",
-     "ini": 22.82,
+     "ini": 22.76,
      "fim": 23.2,
-     "p": 0.98
+     "p": 1.0
     },
     {
      "w": "ele",
-     "ini": 23.52,
-     "fim": 23.7,
+     "ini": 23.5,
+     "fim": 23.66,
      "p": 0.99
     },
     {
      "w": "mata",
-     "ini": 23.7,
+     "ini": 23.66,
      "fim": 24.1,
      "p": 0.99
     },
@@ -433,721 +433,748 @@
      "w": "quem",
      "ini": 24.1,
      "fim": 24.32,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 24.32,
-   "fim": 31.76,
-   "texto": "alcança. E para. Olha de novo o número. 367 pessoas foram rastreadas em volta desses",
-   "palavras": [
+     "p": 0.99
+    },
     {
      "w": "alcança.",
      "ini": 24.32,
      "fim": 24.88,
-     "p": 0.79
+     "p": 0.99
     },
     {
      "w": "E",
-     "ini": 25.22,
+     "ini": 25.26,
      "fim": 25.42,
-     "p": 0.95
+     "p": 0.98
     },
     {
      "w": "para.",
      "ini": 25.42,
-     "fim": 25.66,
-     "p": 0.9
-    },
+     "fim": 25.64,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 25.64,
+   "fim": 27.26,
+   "texto": "Olha de novo o número.",
+   "palavras": [
     {
      "w": "Olha",
-     "ini": 26.18,
-     "fim": 26.38,
-     "p": 0.93
+     "ini": 25.64,
+     "fim": 26.36,
+     "p": 0.81
     },
     {
      "w": "de",
-     "ini": 26.38,
-     "fim": 26.54,
+     "ini": 26.36,
+     "fim": 26.56,
      "p": 0.98
     },
     {
      "w": "novo",
-     "ini": 26.54,
-     "fim": 26.72,
+     "ini": 26.56,
+     "fim": 26.82,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 26.72,
-     "fim": 26.94,
-     "p": 0.97
+     "ini": 26.82,
+     "fim": 27.04,
+     "p": 0.99
     },
     {
      "w": "número.",
-     "ini": 26.94,
-     "fim": 27.18,
+     "ini": 27.04,
+     "fim": 27.26,
      "p": 1.0
-    },
+    }
+   ]
+  },
+  {
+   "ini": 28.62,
+   "fim": 32.62,
+   "texto": "367 pessoas foram rastreadas em volta desses três doentes.",
+   "palavras": [
     {
      "w": "367",
-     "ini": 28.58,
-     "fim": 29.26,
-     "p": 0.92
+     "ini": 28.62,
+     "fim": 29.3,
+     "p": 0.93
     },
     {
      "w": "pessoas",
-     "ini": 29.26,
-     "fim": 29.72,
+     "ini": 29.3,
+     "fim": 29.78,
      "p": 1.0
     },
     {
      "w": "foram",
-     "ini": 29.72,
-     "fim": 30.06,
+     "ini": 29.78,
+     "fim": 30.1,
      "p": 1.0
     },
     {
      "w": "rastreadas",
-     "ini": 30.06,
-     "fim": 30.98,
+     "ini": 30.1,
+     "fim": 30.92,
      "p": 0.82
     },
     {
      "w": "em",
-     "ini": 30.98,
-     "fim": 31.24,
-     "p": 0.92
+     "ini": 30.92,
+     "fim": 31.18,
+     "p": 0.98
     },
     {
      "w": "volta",
-     "ini": 31.24,
-     "fim": 31.44,
+     "ini": 31.18,
+     "fim": 31.36,
      "p": 1.0
     },
     {
      "w": "desses",
-     "ini": 31.44,
-     "fim": 31.76,
+     "ini": 31.36,
+     "fim": 31.7,
+     "p": 0.97
+    },
+    {
+     "w": "três",
+     "ini": 31.7,
+     "fim": 32.14,
+     "p": 0.68
+    },
+    {
+     "w": "doentes.",
+     "ini": 32.14,
+     "fim": 32.62,
      "p": 0.98
     }
    ]
   },
   {
-   "ini": 31.76,
-   "fim": 38.42,
-   "texto": "três doentes. Até 16 de dezembro, 281 já tinham fechado os 14 dias.",
+   "ini": 33.66,
+   "fim": 38.78,
+   "texto": "281 delas já tinham fechado os 14 dias, até 16 de dezembro.",
    "palavras": [
     {
-     "w": "três",
-     "ini": 31.76,
-     "fim": 32.2,
-     "p": 0.64
-    },
-    {
-     "w": "doentes.",
-     "ini": 32.2,
-     "fim": 32.68,
-     "p": 0.96
-    },
-    {
-     "w": "Até",
-     "ini": 33.16,
-     "fim": 33.4,
-     "p": 1.0
-    },
-    {
-     "w": "16",
-     "ini": 33.4,
-     "fim": 33.92,
-     "p": 0.97
-    },
-    {
-     "w": "de",
-     "ini": 33.92,
-     "fim": 34.18,
-     "p": 1.0
-    },
-    {
-     "w": "dezembro,",
-     "ini": 34.18,
-     "fim": 34.64,
-     "p": 0.96
-    },
-    {
      "w": "281",
-     "ini": 34.98,
-     "fim": 36.28,
-     "p": 0.97
+     "ini": 33.66,
+     "fim": 34.34,
+     "p": 0.96
+    },
+    {
+     "w": "delas",
+     "ini": 34.34,
+     "fim": 34.86,
+     "p": 0.99
     },
     {
      "w": "já",
-     "ini": 36.28,
-     "fim": 36.66,
-     "p": 0.98
+     "ini": 34.86,
+     "fim": 35.18,
+     "p": 1.0
     },
     {
      "w": "tinham",
-     "ini": 36.66,
-     "fim": 36.9,
+     "ini": 35.18,
+     "fim": 35.46,
      "p": 1.0
     },
     {
      "w": "fechado",
-     "ini": 36.9,
-     "fim": 37.5,
-     "p": 0.94
+     "ini": 35.46,
+     "fim": 35.92,
+     "p": 0.9
     },
     {
      "w": "os",
-     "ini": 37.5,
-     "fim": 37.68,
-     "p": 0.98
+     "ini": 35.92,
+     "fim": 36.12,
+     "p": 0.95
     },
     {
      "w": "14",
-     "ini": 37.68,
-     "fim": 37.98,
-     "p": 0.99
-    },
-    {
-     "w": "dias.",
-     "ini": 37.98,
-     "fim": 38.42,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 38.82,
-   "fim": 45.24,
-   "texto": "Nenhum caso novo. E isso não é sorte. É metade biologia e metade gente trabalhando.",
-   "palavras": [
-    {
-     "w": "Nenhum",
-     "ini": 38.82,
-     "fim": 39.38,
-     "p": 0.92
-    },
-    {
-     "w": "caso",
-     "ini": 39.38,
-     "fim": 39.74,
+     "ini": 36.12,
+     "fim": 36.48,
      "p": 1.0
     },
     {
-     "w": "novo.",
-     "ini": 39.74,
-     "fim": 40.1,
-     "p": 1.0
-    },
-    {
-     "w": "E",
-     "ini": 40.6,
-     "fim": 40.72,
-     "p": 0.84
-    },
-    {
-     "w": "isso",
-     "ini": 40.72,
-     "fim": 40.94,
-     "p": 1.0
-    },
-    {
-     "w": "não",
-     "ini": 40.94,
-     "fim": 41.16,
-     "p": 0.99
-    },
-    {
-     "w": "é",
-     "ini": 41.16,
-     "fim": 41.38,
-     "p": 1.0
-    },
-    {
-     "w": "sorte.",
-     "ini": 41.38,
-     "fim": 41.78,
-     "p": 0.98
-    },
-    {
-     "w": "É",
-     "ini": 42.18,
-     "fim": 42.3,
-     "p": 0.97
-    },
-    {
-     "w": "metade",
-     "ini": 42.3,
-     "fim": 42.7,
-     "p": 1.0
-    },
-    {
-     "w": "biologia",
-     "ini": 42.7,
-     "fim": 43.32,
-     "p": 0.99
-    },
-    {
-     "w": "e",
-     "ini": 43.32,
-     "fim": 43.72,
-     "p": 0.89
-    },
-    {
-     "w": "metade",
-     "ini": 43.72,
-     "fim": 44.18,
-     "p": 1.0
-    },
-    {
-     "w": "gente",
-     "ini": 44.18,
-     "fim": 44.56,
-     "p": 0.94
-    },
-    {
-     "w": "trabalhando.",
-     "ini": 44.56,
-     "fim": 45.24,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 45.58,
-   "fim": 52.26,
-   "texto": "Alguém ligando para o contato no dia 1, no dia 2, até o dia 14. No Brasil, quem liga é a",
-   "palavras": [
-    {
-     "w": "Alguém",
-     "ini": 45.58,
-     "fim": 45.9,
-     "p": 0.99
-    },
-    {
-     "w": "ligando",
-     "ini": 45.9,
-     "fim": 46.3,
-     "p": 0.99
-    },
-    {
-     "w": "para",
-     "ini": 46.3,
-     "fim": 46.48,
-     "p": 0.79
-    },
-    {
-     "w": "o",
-     "ini": 46.48,
-     "fim": 46.52,
-     "p": 0.98
-    },
-    {
-     "w": "contato",
-     "ini": 46.52,
-     "fim": 46.94,
-     "p": 1.0
-    },
-    {
-     "w": "no",
-     "ini": 46.94,
-     "fim": 47.14,
-     "p": 0.98
-    },
-    {
-     "w": "dia",
-     "ini": 47.14,
-     "fim": 47.32,
-     "p": 1.0
-    },
-    {
-     "w": "1,",
-     "ini": 47.32,
-     "fim": 47.58,
-     "p": 0.91
-    },
-    {
-     "w": "no",
-     "ini": 47.9,
-     "fim": 48.02,
-     "p": 0.98
-    },
-    {
-     "w": "dia",
-     "ini": 48.02,
-     "fim": 48.16,
-     "p": 1.0
-    },
-    {
-     "w": "2,",
-     "ini": 48.16,
-     "fim": 48.52,
+     "w": "dias,",
+     "ini": 36.48,
+     "fim": 36.94,
      "p": 1.0
     },
     {
      "w": "até",
-     "ini": 48.86,
-     "fim": 49.26,
+     "ini": 37.2,
+     "fim": 37.44,
      "p": 1.0
     },
     {
-     "w": "o",
-     "ini": 49.26,
-     "fim": 49.4,
+     "w": "16",
+     "ini": 37.44,
+     "fim": 38.08,
      "p": 0.98
     },
     {
-     "w": "dia",
-     "ini": 49.4,
-     "fim": 49.52,
+     "w": "de",
+     "ini": 38.08,
+     "fim": 38.32,
      "p": 1.0
     },
     {
-     "w": "14.",
-     "ini": 49.52,
-     "fim": 49.96,
-     "p": 1.0
-    },
-    {
-     "w": "No",
-     "ini": 50.54,
-     "fim": 50.74,
-     "p": 0.98
-    },
-    {
-     "w": "Brasil,",
-     "ini": 50.74,
-     "fim": 51.08,
-     "p": 0.99
-    },
-    {
-     "w": "quem",
-     "ini": 51.38,
-     "fim": 51.54,
-     "p": 0.99
-    },
-    {
-     "w": "liga",
-     "ini": 51.54,
-     "fim": 51.9,
-     "p": 1.0
-    },
-    {
-     "w": "é",
-     "ini": 51.9,
-     "fim": 52.16,
-     "p": 0.99
-    },
-    {
-     "w": "a",
-     "ini": 52.16,
-     "fim": 52.26,
-     "p": 1.0
+     "w": "dezembro.",
+     "ini": 38.32,
+     "fim": 38.78,
+     "p": 0.96
     }
    ]
   },
   {
-   "ini": 52.26,
-   "fim": 57.82,
-   "texto": "vigilância epidemiológica do município e do estado. E quem faz o exame é o laboratório",
+   "ini": 39.06,
+   "fim": 42.1,
+   "texto": "Nenhum caso novo. E isso não é sorte.",
    "palavras": [
     {
-     "w": "vigilância",
-     "ini": 52.26,
-     "fim": 52.9,
-     "p": 0.88
+     "w": "Nenhum",
+     "ini": 39.06,
+     "fim": 39.6,
+     "p": 0.89
     },
     {
-     "w": "epidemiológica",
-     "ini": 52.9,
-     "fim": 53.94,
+     "w": "caso",
+     "ini": 39.6,
+     "fim": 40.0,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 40.0,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "E",
+     "ini": 40.84,
+     "fim": 40.96,
+     "p": 0.87
+    },
+    {
+     "w": "isso",
+     "ini": 40.96,
+     "fim": 41.2,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 41.2,
+     "fim": 41.48,
      "p": 0.99
     },
     {
-     "w": "do",
-     "ini": 53.94,
-     "fim": 54.16,
-     "p": 0.64
+     "w": "é",
+     "ini": 41.48,
+     "fim": 41.7,
+     "p": 1.0
     },
     {
-     "w": "município",
-     "ini": 54.16,
-     "fim": 54.92,
+     "w": "sorte.",
+     "ini": 41.7,
+     "fim": 42.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.46,
+   "fim": 45.6,
+   "texto": "É metade biologia e metade gente trabalhando.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 42.46,
+     "fim": 42.56,
+     "p": 0.98
+    },
+    {
+     "w": "metade",
+     "ini": 42.56,
+     "fim": 42.98,
+     "p": 1.0
+    },
+    {
+     "w": "biologia",
+     "ini": 42.98,
+     "fim": 43.6,
      "p": 0.99
     },
     {
      "w": "e",
-     "ini": 54.92,
-     "fim": 55.06,
+     "ini": 43.6,
+     "fim": 44.0,
+     "p": 0.93
+    },
+    {
+     "w": "metade",
+     "ini": 44.0,
+     "fim": 44.44,
      "p": 1.0
     },
     {
-     "w": "do",
-     "ini": 55.06,
-     "fim": 55.16,
+     "w": "gente",
+     "ini": 44.44,
+     "fim": 44.84,
+     "p": 0.97
+    },
+    {
+     "w": "trabalhando.",
+     "ini": 44.84,
+     "fim": 45.6,
      "p": 1.0
-    },
-    {
-     "w": "estado.",
-     "ini": 55.16,
-     "fim": 55.48,
-     "p": 0.73
-    },
-    {
-     "w": "E",
-     "ini": 55.92,
-     "fim": 55.96,
-     "p": 0.81
-    },
-    {
-     "w": "quem",
-     "ini": 55.96,
-     "fim": 56.08,
-     "p": 0.98
-    },
-    {
-     "w": "faz",
-     "ini": 56.08,
-     "fim": 56.42,
-     "p": 1.0
-    },
-    {
-     "w": "o",
-     "ini": 56.42,
-     "fim": 56.56,
-     "p": 0.99
-    },
-    {
-     "w": "exame",
-     "ini": 56.56,
-     "fim": 56.96,
-     "p": 0.99
-    },
-    {
-     "w": "é",
-     "ini": 56.96,
-     "fim": 57.18,
-     "p": 0.94
-    },
-    {
-     "w": "o",
-     "ini": 57.18,
-     "fim": 57.24,
-     "p": 0.99
-    },
-    {
-     "w": "laboratório",
-     "ini": 57.24,
-     "fim": 57.82,
-     "p": 0.96
     }
    ]
   },
   {
-   "ini": 58.34,
-   "fim": 63.64,
-   "texto": "estadual, o Lassem. Foi de um deles, no Ceará, que saíram as amostras do morcego com o",
+   "ini": 45.94,
+   "fim": 50.28,
+   "texto": "Alguém ligando para o contato no dia 1, no dia 2, até o dia 14.",
    "palavras": [
     {
-     "w": "estadual,",
-     "ini": 58.21,
-     "fim": 58.46,
+     "w": "Alguém",
+     "ini": 45.94,
+     "fim": 46.22,
      "p": 0.99
+    },
+    {
+     "w": "ligando",
+     "ini": 46.22,
+     "fim": 46.6,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 46.6,
+     "fim": 46.76,
+     "p": 0.81
     },
     {
      "w": "o",
-     "ini": 58.62,
-     "fim": 58.76,
-     "p": 0.99
+     "ini": 46.76,
+     "fim": 46.82,
+     "p": 0.98
     },
     {
-     "w": "Lassem.",
-     "ini": 58.76,
-     "fim": 59.26,
-     "p": 0.67
-    },
-    {
-     "w": "Foi",
-     "ini": 59.56,
-     "fim": 59.72,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 59.72,
-     "fim": 59.9,
-     "p": 1.0
-    },
-    {
-     "w": "um",
-     "ini": 59.9,
-     "fim": 60.02,
-     "p": 1.0
-    },
-    {
-     "w": "deles,",
-     "ini": 60.02,
-     "fim": 60.36,
+     "w": "contato",
+     "ini": 46.82,
+     "fim": 47.2,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 60.56,
-     "fim": 60.66,
+     "ini": 47.2,
+     "fim": 47.38,
      "p": 0.98
     },
     {
-     "w": "Ceará,",
-     "ini": 60.66,
-     "fim": 61.04,
-     "p": 0.89
-    },
-    {
-     "w": "que",
-     "ini": 61.36,
-     "fim": 61.44,
+     "w": "dia",
+     "ini": 47.38,
+     "fim": 47.58,
      "p": 1.0
     },
     {
-     "w": "saíram",
-     "ini": 61.44,
-     "fim": 61.88,
-     "p": 1.0
-    },
-    {
-     "w": "as",
-     "ini": 61.88,
-     "fim": 62.02,
-     "p": 0.98
-    },
-    {
-     "w": "amostras",
-     "ini": 62.02,
-     "fim": 62.58,
-     "p": 1.0
-    },
-    {
-     "w": "do",
-     "ini": 62.58,
-     "fim": 62.7,
-     "p": 0.99
-    },
-    {
-     "w": "morcego",
-     "ini": 62.7,
-     "fim": 63.32,
+     "w": "1,",
+     "ini": 47.58,
+     "fim": 47.84,
      "p": 0.92
     },
     {
-     "w": "com",
-     "ini": 63.32,
-     "fim": 63.52,
+     "w": "no",
+     "ini": 48.08,
+     "fim": 48.26,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 48.26,
+     "fim": 48.4,
+     "p": 1.0
+    },
+    {
+     "w": "2,",
+     "ini": 48.4,
+     "fim": 48.72,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 49.06,
+     "fim": 49.48,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 63.52,
-     "fim": 63.64,
-     "p": 0.99
+     "ini": 49.48,
+     "fim": 49.66,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 49.66,
+     "fim": 49.82,
+     "p": 1.0
+    },
+    {
+     "w": "14.",
+     "ini": 49.82,
+     "fim": 50.28,
+     "p": 1.0
     }
    ]
   },
   {
-   "ini": 63.64,
-   "fim": 68.58,
-   "texto": "primo do MERS. A mesma ciência que descobre o vírus é a que segura ele.",
+   "ini": 50.8,
+   "fim": 55.72,
+   "texto": "No Brasil, quem liga é a vigilância epidemiológica do município e do estado.",
    "palavras": [
     {
-     "w": "primo",
-     "ini": 63.64,
-     "fim": 63.96,
-     "p": 0.66
+     "w": "No",
+     "ini": 50.72,
+     "fim": 51.0,
+     "p": 0.58
+    },
+    {
+     "w": "Brasil,",
+     "ini": 51.0,
+     "fim": 51.34,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 51.7,
+     "fim": 51.86,
+     "p": 0.99
+    },
+    {
+     "w": "liga",
+     "ini": 51.86,
+     "fim": 52.26,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 52.26,
+     "fim": 52.44,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 52.44,
+     "fim": 52.52,
+     "p": 1.0
+    },
+    {
+     "w": "vigilância",
+     "ini": 52.52,
+     "fim": 53.08,
+     "p": 0.97
+    },
+    {
+     "w": "epidemiológica",
+     "ini": 53.08,
+     "fim": 54.18,
+     "p": 0.99
     },
     {
      "w": "do",
-     "ini": 63.96,
-     "fim": 64.14,
-     "p": 0.91
+     "ini": 54.18,
+     "fim": 54.42,
+     "p": 0.56
     },
     {
-     "w": "MERS.",
-     "ini": 64.14,
-     "fim": 64.42,
-     "p": 0.7
-    },
-    {
-     "w": "A",
-     "ini": 64.86,
-     "fim": 65.04,
+     "w": "município",
+     "ini": 54.42,
+     "fim": 55.08,
      "p": 0.99
     },
     {
-     "w": "mesma",
-     "ini": 65.04,
-     "fim": 65.4,
+     "w": "e",
+     "ini": 55.08,
+     "fim": 55.28,
      "p": 1.0
     },
     {
-     "w": "ciência",
-     "ini": 65.4,
-     "fim": 65.96,
+     "w": "do",
+     "ini": 55.28,
+     "fim": 55.38,
      "p": 0.99
     },
     {
-     "w": "que",
-     "ini": 65.96,
-     "fim": 66.14,
+     "w": "estado.",
+     "ini": 55.38,
+     "fim": 55.72,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 56.18,
+   "fim": 59.5,
+   "texto": "E quem faz o exame é o laboratório estadual, o Lassen.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 56.18,
+     "fim": 56.2,
+     "p": 0.95
+    },
+    {
+     "w": "quem",
+     "ini": 56.2,
+     "fim": 56.34,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 56.34,
+     "fim": 56.66,
      "p": 1.0
     },
     {
-     "w": "descobre",
-     "ini": 66.14,
-     "fim": 66.72,
+     "w": "o",
+     "ini": 56.66,
+     "fim": 56.82,
+     "p": 1.0
+    },
+    {
+     "w": "exame",
+     "ini": 56.82,
+     "fim": 57.2,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 57.2,
+     "fim": 57.46,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 57.46,
+     "fim": 57.54,
+     "p": 1.0
+    },
+    {
+     "w": "laboratório",
+     "ini": 57.54,
+     "fim": 58.16,
+     "p": 0.95
+    },
+    {
+     "w": "estadual,",
+     "ini": 58.16,
+     "fim": 58.82,
      "p": 0.98
     },
     {
      "w": "o",
-     "ini": 66.72,
-     "fim": 66.76,
+     "ini": 59.04,
+     "fim": 59.08,
      "p": 0.99
     },
     {
-     "w": "vírus",
-     "ini": 66.76,
-     "fim": 67.18,
+     "w": "Lassen.",
+     "ini": 59.08,
+     "fim": 59.5,
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "ini": 59.82,
+   "fim": 64.72,
+   "texto": "Foi de um deles, no Ceará, que saíram as amostras do morcego com o primo do MESS.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 59.82,
+     "fim": 60.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 60.0,
+     "fim": 60.16,
      "p": 0.98
     },
     {
+     "w": "um",
+     "ini": 60.16,
+     "fim": 60.28,
+     "p": 1.0
+    },
+    {
+     "w": "deles,",
+     "ini": 60.28,
+     "fim": 60.62,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 60.8,
+     "fim": 60.9,
+     "p": 0.97
+    },
+    {
+     "w": "Ceará,",
+     "ini": 60.9,
+     "fim": 61.34,
+     "p": 0.87
+    },
+    {
+     "w": "que",
+     "ini": 61.66,
+     "fim": 61.74,
+     "p": 1.0
+    },
+    {
+     "w": "saíram",
+     "ini": 61.74,
+     "fim": 62.2,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 62.2,
+     "fim": 62.34,
+     "p": 0.98
+    },
+    {
+     "w": "amostras",
+     "ini": 62.34,
+     "fim": 62.86,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 62.86,
+     "fim": 63.0,
+     "p": 0.99
+    },
+    {
+     "w": "morcego",
+     "ini": 63.0,
+     "fim": 63.6,
+     "p": 0.88
+    },
+    {
+     "w": "com",
+     "ini": 63.6,
+     "fim": 63.8,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 63.8,
+     "fim": 63.9,
+     "p": 1.0
+    },
+    {
+     "w": "primo",
+     "ini": 63.9,
+     "fim": 64.22,
+     "p": 0.69
+    },
+    {
+     "w": "do",
+     "ini": 64.22,
+     "fim": 64.4,
+     "p": 0.92
+    },
+    {
+     "w": "MESS.",
+     "ini": 64.4,
+     "fim": 64.72,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 65.14,
+   "fim": 68.8,
+   "texto": "A mesma ciência que descobre o vírus é a que segura ele.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 65.14,
+     "fim": 65.26,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 65.26,
+     "fim": 65.64,
+     "p": 1.0
+    },
+    {
+     "w": "ciência",
+     "ini": 65.64,
+     "fim": 66.18,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 66.18,
+     "fim": 66.34,
+     "p": 1.0
+    },
+    {
+     "w": "descobre",
+     "ini": 66.34,
+     "fim": 66.92,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 66.92,
+     "fim": 66.98,
+     "p": 1.0
+    },
+    {
+     "w": "vírus",
+     "ini": 66.98,
+     "fim": 67.4,
+     "p": 0.99
+    },
+    {
      "w": "é",
-     "ini": 67.18,
-     "fim": 67.52,
+     "ini": 67.4,
+     "fim": 67.74,
      "p": 0.96
     },
     {
      "w": "a",
-     "ini": 67.52,
-     "fim": 67.6,
-     "p": 0.96
+     "ini": 67.74,
+     "fim": 67.82,
+     "p": 0.97
     },
     {
      "w": "que",
-     "ini": 67.6,
-     "fim": 67.72,
+     "ini": 67.82,
+     "fim": 67.94,
      "p": 1.0
     },
     {
      "w": "segura",
-     "ini": 67.72,
-     "fim": 68.3,
+     "ini": 67.94,
+     "fim": 68.52,
      "p": 0.99
     },
     {
      "w": "ele.",
-     "ini": 68.3,
-     "fim": 68.58,
+     "ini": 68.52,
+     "fim": 68.8,
      "p": 1.0
     }
    ]

@@ -1,161 +1,155 @@
 {
- "texto": "E por isso, o Camelo passa para o outro Camelo o dia inteiro, sem ninguém notar. A diferença entre um resfriado de Camelo e uma pneumonia humana é o andar do prédio. Agora, a pergunta que você já deve estar fazendo. E o Brasil, nisso tudo? São 27 países, diz a OMS, que já notificaram pelo menos um caso de MERS. Mais de 9 em cada 10 casos vieram da Península Arábica. E a Arábia Saudita, sozinha, notificou 84% de todos eles. E aqui no Brasil, até hoje, nenhum caso confirmado.",
+ "texto": "E por isso, o camelo passa pro outro camelo o dia inteiro, sem ninguém notar. A diferença entre um resfriado de camelo e uma pneumonia humana é o andar do prédio. Agora, a pergunta que você já deve estar fazendo. E o Brasil, nisso tudo? São 27 países, diz a OMS, que já notificaram pelo menos um caso de MERS. Mais de 9 em cada 10 casos vieram da Península Arábica. E a Arábia Saudita, sozinha, notificou 84% de todos os casos do mundo. E aqui no Brasil, até hoje, nenhum caso confirmado.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 4.88,
-   "texto": "E por isso, o Camelo passa para o outro Camelo o dia inteiro, sem ninguém notar.",
+   "fim": 4.9,
+   "texto": "E por isso, o camelo passa pro outro camelo o dia inteiro, sem ninguém notar.",
    "palavras": [
     {
      "w": "E",
      "ini": 0.0,
      "fim": 0.14,
-     "p": 0.4
+     "p": 0.71
     },
     {
      "w": "por",
      "ini": 0.14,
-     "fim": 0.32,
-     "p": 0.84
+     "fim": 0.3,
+     "p": 0.77
     },
     {
      "w": "isso,",
-     "ini": 0.32,
-     "fim": 0.64,
+     "ini": 0.3,
+     "fim": 0.56,
      "p": 1.0
     },
     {
      "w": "o",
-     "ini": 0.72,
-     "fim": 0.82,
+     "ini": 0.76,
+     "fim": 0.76,
      "p": 0.99
     },
     {
-     "w": "Camelo",
-     "ini": 0.82,
-     "fim": 1.12,
-     "p": 0.68
+     "w": "camelo",
+     "ini": 0.76,
+     "fim": 1.04,
+     "p": 0.67
     },
     {
      "w": "passa",
-     "ini": 1.12,
-     "fim": 1.46,
+     "ini": 1.04,
+     "fim": 1.36,
      "p": 1.0
     },
     {
-     "w": "para",
-     "ini": 1.46,
-     "fim": 1.7,
-     "p": 0.56
-    },
-    {
-     "w": "o",
-     "ini": 1.7,
-     "fim": 1.82,
-     "p": 0.96
+     "w": "pro",
+     "ini": 1.36,
+     "fim": 1.6,
+     "p": 0.38
     },
     {
      "w": "outro",
-     "ini": 1.82,
-     "fim": 2.08,
+     "ini": 1.6,
+     "fim": 1.96,
      "p": 1.0
     },
     {
-     "w": "Camelo",
-     "ini": 2.08,
-     "fim": 2.56,
+     "w": "camelo",
+     "ini": 1.96,
+     "fim": 2.46,
      "p": 0.97
     },
     {
      "w": "o",
-     "ini": 2.56,
-     "fim": 2.76,
-     "p": 0.96
+     "ini": 2.46,
+     "fim": 2.68,
+     "p": 0.98
     },
     {
      "w": "dia",
-     "ini": 2.76,
-     "fim": 3.12,
-     "p": 1.0
+     "ini": 2.68,
+     "fim": 3.04,
+     "p": 0.98
     },
     {
      "w": "inteiro,",
-     "ini": 3.12,
-     "fim": 3.66,
+     "ini": 3.04,
+     "fim": 3.58,
      "p": 1.0
     },
     {
      "w": "sem",
-     "ini": 3.86,
-     "fim": 4.16,
-     "p": 0.99
+     "ini": 3.76,
+     "fim": 4.08,
+     "p": 1.0
     },
     {
      "w": "ninguém",
-     "ini": 4.16,
-     "fim": 4.5,
+     "ini": 4.08,
+     "fim": 4.46,
      "p": 0.99
     },
     {
      "w": "notar.",
-     "ini": 4.5,
-     "fim": 4.88,
-     "p": 1.0
+     "ini": 4.46,
+     "fim": 4.9,
+     "p": 0.99
     }
    ]
   },
   {
    "ini": 5.42,
-   "fim": 10.72,
-   "texto": "A diferença entre um resfriado de Camelo e uma pneumonia humana é o andar do prédio.",
+   "fim": 10.68,
+   "texto": "A diferença entre um resfriado de camelo e uma pneumonia humana é o andar do prédio.",
    "palavras": [
     {
      "w": "A",
      "ini": 5.42,
      "fim": 5.54,
-     "p": 0.98
+     "p": 0.99
     },
     {
      "w": "diferença",
      "ini": 5.54,
-     "fim": 5.86,
+     "fim": 5.9,
      "p": 1.0
     },
     {
      "w": "entre",
-     "ini": 5.86,
-     "fim": 6.3,
+     "ini": 5.9,
+     "fim": 6.32,
      "p": 1.0
     },
     {
      "w": "um",
-     "ini": 6.3,
-     "fim": 6.42,
+     "ini": 6.32,
+     "fim": 6.46,
      "p": 0.99
     },
     {
      "w": "resfriado",
-     "ini": 6.42,
+     "ini": 6.46,
      "fim": 7.0,
      "p": 0.98
     },
     {
      "w": "de",
      "ini": 7.0,
-     "fim": 7.16,
-     "p": 0.99
+     "fim": 7.14,
+     "p": 1.0
     },
     {
-     "w": "Camelo",
-     "ini": 7.16,
-     "fim": 7.64,
-     "p": 0.97
+     "w": "camelo",
+     "ini": 7.14,
+     "fim": 7.62,
+     "p": 0.87
     },
     {
      "w": "e",
-     "ini": 7.64,
+     "ini": 7.62,
      "fim": 7.86,
-     "p": 0.96
+     "p": 0.98
     },
     {
      "w": "uma",
@@ -166,445 +160,463 @@
     {
      "w": "pneumonia",
      "ini": 8.02,
-     "fim": 8.42,
-     "p": 0.53
+     "fim": 8.52,
+     "p": 0.28
     },
     {
      "w": "humana",
-     "ini": 8.42,
-     "fim": 9.36,
-     "p": 0.98
+     "ini": 8.52,
+     "fim": 9.52,
+     "p": 0.99
     },
     {
      "w": "é",
-     "ini": 9.36,
-     "fim": 9.62,
-     "p": 0.96
+     "ini": 9.52,
+     "fim": 9.7,
+     "p": 0.94
     },
     {
      "w": "o",
-     "ini": 9.62,
-     "fim": 9.72,
-     "p": 0.98
+     "ini": 9.7,
+     "fim": 9.82,
+     "p": 0.99
     },
     {
      "w": "andar",
-     "ini": 9.72,
-     "fim": 10.04,
+     "ini": 9.82,
+     "fim": 10.06,
      "p": 0.99
     },
     {
      "w": "do",
-     "ini": 10.04,
-     "fim": 10.28,
+     "ini": 10.06,
+     "fim": 10.26,
      "p": 0.99
     },
     {
      "w": "prédio.",
-     "ini": 10.28,
-     "fim": 10.72,
+     "ini": 10.26,
+     "fim": 10.68,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 11.22,
-   "fim": 14.28,
+   "ini": 11.2,
+   "fim": 14.22,
    "texto": "Agora, a pergunta que você já deve estar fazendo.",
    "palavras": [
     {
      "w": "Agora,",
-     "ini": 11.22,
+     "ini": 11.2,
      "fim": 11.54,
      "p": 0.99
     },
     {
      "w": "a",
-     "ini": 11.94,
-     "fim": 12.04,
-     "p": 0.93
+     "ini": 11.86,
+     "fim": 11.96,
+     "p": 0.99
     },
     {
      "w": "pergunta",
-     "ini": 12.04,
-     "fim": 12.38,
+     "ini": 11.96,
+     "fim": 12.32,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 12.38,
-     "fim": 12.66,
-     "p": 0.98
+     "ini": 12.32,
+     "fim": 12.56,
+     "p": 0.96
     },
     {
      "w": "você",
-     "ini": 12.66,
-     "fim": 12.86,
+     "ini": 12.56,
+     "fim": 12.8,
      "p": 1.0
     },
     {
      "w": "já",
-     "ini": 12.86,
-     "fim": 13.18,
+     "ini": 12.8,
+     "fim": 13.1,
      "p": 1.0
     },
     {
      "w": "deve",
-     "ini": 13.18,
-     "fim": 13.56,
+     "ini": 13.1,
+     "fim": 13.52,
      "p": 1.0
     },
     {
      "w": "estar",
-     "ini": 13.56,
-     "fim": 13.82,
+     "ini": 13.52,
+     "fim": 13.76,
      "p": 0.99
     },
     {
      "w": "fazendo.",
-     "ini": 13.82,
-     "fim": 14.28,
+     "ini": 13.76,
+     "fim": 14.22,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 14.86,
-   "fim": 16.1,
+   "ini": 14.76,
+   "fim": 16.02,
    "texto": "E o Brasil, nisso tudo?",
    "palavras": [
     {
      "w": "E",
-     "ini": 14.86,
-     "fim": 15.0,
-     "p": 0.95
+     "ini": 14.76,
+     "fim": 14.92,
+     "p": 0.97
     },
     {
      "w": "o",
-     "ini": 15.0,
-     "fim": 15.08,
-     "p": 1.0
+     "ini": 14.92,
+     "fim": 15.0,
+     "p": 0.99
     },
     {
      "w": "Brasil,",
-     "ini": 15.08,
-     "fim": 15.46,
+     "ini": 15.0,
+     "fim": 15.4,
      "p": 0.99
     },
     {
      "w": "nisso",
-     "ini": 15.58,
-     "fim": 15.74,
+     "ini": 15.48,
+     "fim": 15.66,
      "p": 0.98
     },
     {
      "w": "tudo?",
-     "ini": 15.74,
-     "fim": 16.1,
+     "ini": 15.66,
+     "fim": 16.02,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 16.68,
-   "fim": 22.78,
+   "ini": 16.64,
+   "fim": 22.9,
    "texto": "São 27 países, diz a OMS, que já notificaram pelo menos um caso de MERS.",
    "palavras": [
     {
      "w": "São",
-     "ini": 16.68,
-     "fim": 16.88,
-     "p": 0.97
+     "ini": 16.64,
+     "fim": 16.86,
+     "p": 0.94
     },
     {
      "w": "27",
-     "ini": 16.88,
-     "fim": 17.62,
-     "p": 0.92
+     "ini": 16.86,
+     "fim": 17.7,
+     "p": 0.91
     },
     {
      "w": "países,",
-     "ini": 17.62,
-     "fim": 18.24,
+     "ini": 17.7,
+     "fim": 18.36,
      "p": 1.0
     },
     {
      "w": "diz",
-     "ini": 18.7,
-     "fim": 18.8,
-     "p": 0.97
+     "ini": 18.84,
+     "fim": 19.0,
+     "p": 0.98
     },
     {
      "w": "a",
-     "ini": 18.8,
-     "fim": 19.0,
+     "ini": 19.0,
+     "fim": 19.18,
      "p": 0.97
     },
     {
      "w": "OMS,",
-     "ini": 19.0,
-     "fim": 19.34,
-     "p": 0.96
+     "ini": 19.18,
+     "fim": 19.52,
+     "p": 0.97
     },
     {
      "w": "que",
-     "ini": 19.92,
-     "fim": 20.06,
+     "ini": 20.1,
+     "fim": 20.2,
      "p": 1.0
     },
     {
      "w": "já",
-     "ini": 20.06,
-     "fim": 20.3,
+     "ini": 20.2,
+     "fim": 20.46,
      "p": 1.0
     },
     {
      "w": "notificaram",
-     "ini": 20.3,
-     "fim": 20.96,
+     "ini": 20.46,
+     "fim": 21.1,
      "p": 0.99
     },
     {
      "w": "pelo",
-     "ini": 20.96,
-     "fim": 21.14,
-     "p": 0.94
+     "ini": 21.1,
+     "fim": 21.3,
+     "p": 0.93
     },
     {
      "w": "menos",
-     "ini": 21.14,
-     "fim": 21.46,
+     "ini": 21.3,
+     "fim": 21.66,
      "p": 1.0
     },
     {
      "w": "um",
-     "ini": 21.46,
-     "fim": 21.92,
-     "p": 0.62
+     "ini": 21.66,
+     "fim": 22.06,
+     "p": 0.67
     },
     {
      "w": "caso",
-     "ini": 21.92,
-     "fim": 22.3,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 22.3,
+     "ini": 22.06,
      "fim": 22.46,
      "p": 1.0
     },
     {
-     "w": "MERS.",
+     "w": "de",
      "ini": 22.46,
-     "fim": 22.78,
-     "p": 0.36
+     "fim": 22.64,
+     "p": 1.0
+    },
+    {
+     "w": "MERS.",
+     "ini": 22.64,
+     "fim": 22.9,
+     "p": 0.68
     }
    ]
   },
   {
-   "ini": 23.18,
-   "fim": 27.34,
+   "ini": 23.36,
+   "fim": 27.56,
    "texto": "Mais de 9 em cada 10 casos vieram da Península Arábica.",
    "palavras": [
     {
      "w": "Mais",
-     "ini": 23.18,
-     "fim": 23.46,
-     "p": 0.97
+     "ini": 23.36,
+     "fim": 23.66,
+     "p": 0.96
     },
     {
      "w": "de",
-     "ini": 23.46,
-     "fim": 23.66,
+     "ini": 23.66,
+     "fim": 23.86,
      "p": 1.0
     },
     {
      "w": "9",
-     "ini": 23.66,
-     "fim": 24.04,
-     "p": 0.76
+     "ini": 23.86,
+     "fim": 24.26,
+     "p": 0.78
     },
     {
      "w": "em",
-     "ini": 24.04,
-     "fim": 24.32,
-     "p": 0.89
+     "ini": 24.26,
+     "fim": 24.54,
+     "p": 0.88
     },
     {
      "w": "cada",
-     "ini": 24.32,
-     "fim": 24.58,
+     "ini": 24.54,
+     "fim": 24.76,
      "p": 1.0
     },
     {
      "w": "10",
-     "ini": 24.58,
-     "fim": 25.0,
+     "ini": 24.76,
+     "fim": 25.18,
      "p": 0.97
     },
     {
      "w": "casos",
-     "ini": 25.0,
-     "fim": 25.5,
+     "ini": 25.18,
+     "fim": 25.64,
      "p": 1.0
     },
     {
      "w": "vieram",
-     "ini": 25.5,
-     "fim": 26.1,
-     "p": 0.97
+     "ini": 25.64,
+     "fim": 26.34,
+     "p": 0.98
     },
     {
      "w": "da",
-     "ini": 26.1,
-     "fim": 26.22,
+     "ini": 26.34,
+     "fim": 26.48,
      "p": 1.0
     },
     {
      "w": "Península",
-     "ini": 26.22,
-     "fim": 26.78,
-     "p": 0.96
+     "ini": 26.48,
+     "fim": 27.02,
+     "p": 0.94
     },
     {
      "w": "Arábica.",
-     "ini": 26.78,
-     "fim": 27.34,
-     "p": 0.75
+     "ini": 27.02,
+     "fim": 27.56,
+     "p": 0.73
     }
    ]
   },
   {
-   "ini": 27.34,
-   "fim": 32.9,
-   "texto": "E a Arábia Saudita, sozinha, notificou 84% de todos eles.",
+   "ini": 27.56,
+   "fim": 34.28,
+   "texto": "E a Arábia Saudita, sozinha, notificou 84% de todos os casos do mundo.",
    "palavras": [
     {
      "w": "E",
-     "ini": 27.34,
-     "fim": 27.78,
-     "p": 0.17
+     "ini": 27.56,
+     "fim": 28.02,
+     "p": 0.39
     },
     {
      "w": "a",
-     "ini": 27.78,
-     "fim": 27.88,
-     "p": 0.99
+     "ini": 28.02,
+     "fim": 28.12,
+     "p": 0.98
     },
     {
      "w": "Arábia",
-     "ini": 27.88,
-     "fim": 28.18,
-     "p": 0.73
+     "ini": 28.12,
+     "fim": 28.46,
+     "p": 0.71
     },
     {
      "w": "Saudita,",
-     "ini": 28.18,
-     "fim": 28.74,
-     "p": 0.97
+     "ini": 28.46,
+     "fim": 29.06,
+     "p": 0.96
     },
     {
      "w": "sozinha,",
-     "ini": 28.74,
-     "fim": 29.44,
+     "ini": 29.16,
+     "fim": 29.82,
      "p": 1.0
     },
     {
      "w": "notificou",
-     "ini": 29.66,
-     "fim": 30.24,
+     "ini": 30.14,
+     "fim": 30.7,
      "p": 1.0
     },
     {
      "w": "84",
-     "ini": 30.24,
-     "fim": 30.94,
-     "p": 0.91
+     "ini": 30.7,
+     "fim": 31.44,
+     "p": 0.89
     },
     {
      "w": "%",
-     "ini": 30.94,
-     "fim": 31.78,
-     "p": 0.98
+     "ini": 31.44,
+     "fim": 32.3,
+     "p": 0.99
     },
     {
      "w": "de",
-     "ini": 31.78,
-     "fim": 32.08,
+     "ini": 32.3,
+     "fim": 32.62,
      "p": 1.0
     },
     {
      "w": "todos",
-     "ini": 32.08,
-     "fim": 32.5,
+     "ini": 32.62,
+     "fim": 33.04,
      "p": 1.0
     },
     {
-     "w": "eles.",
-     "ini": 32.5,
-     "fim": 32.9,
+     "w": "os",
+     "ini": 33.04,
+     "fim": 33.34,
+     "p": 0.99
+    },
+    {
+     "w": "casos",
+     "ini": 33.34,
+     "fim": 33.6,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 33.6,
+     "fim": 33.86,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 33.86,
+     "fim": 34.28,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 33.48,
-   "fim": 37.36,
+   "ini": 34.86,
+   "fim": 38.6,
    "texto": "E aqui no Brasil, até hoje, nenhum caso confirmado.",
    "palavras": [
     {
      "w": "E",
-     "ini": 33.48,
-     "fim": 33.64,
-     "p": 0.81
+     "ini": 34.86,
+     "fim": 34.94,
+     "p": 0.95
     },
     {
      "w": "aqui",
-     "ini": 33.64,
-     "fim": 33.82,
-     "p": 0.87
+     "ini": 34.94,
+     "fim": 35.12,
+     "p": 0.89
     },
     {
      "w": "no",
-     "ini": 33.82,
-     "fim": 33.96,
-     "p": 0.91
+     "ini": 35.12,
+     "fim": 35.24,
+     "p": 0.95
     },
     {
      "w": "Brasil,",
-     "ini": 33.96,
-     "fim": 34.32,
+     "ini": 35.24,
+     "fim": 35.6,
      "p": 1.0
     },
     {
      "w": "até",
-     "ini": 34.66,
-     "fim": 35.06,
+     "ini": 35.96,
+     "fim": 36.3,
      "p": 1.0
     },
     {
      "w": "hoje,",
-     "ini": 35.06,
-     "fim": 35.44,
+     "ini": 36.3,
+     "fim": 36.68,
      "p": 1.0
     },
     {
      "w": "nenhum",
-     "ini": 35.78,
-     "fim": 36.22,
-     "p": 0.95
+     "ini": 37.06,
+     "fim": 37.42,
+     "p": 0.99
     },
     {
      "w": "caso",
-     "ini": 36.22,
-     "fim": 36.64,
+     "ini": 37.42,
+     "fim": 37.9,
      "p": 1.0
     },
     {
      "w": "confirmado.",
-     "ini": 36.64,
-     "fim": 37.36,
+     "ini": 37.9,
+     "fim": 38.6,
      "p": 1.0
     }
    ]

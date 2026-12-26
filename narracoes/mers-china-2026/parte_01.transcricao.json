@@ -1,985 +1,1059 @@
 {
- "texto": "De cada 10 pessoas que esse vírus infecta, quase 4 morrem. Ele circula desde 2012, 14 anos, e nunca virou pandemia, nenhuma vez. As duas coisas têm a mesma explicação, uma só, e eu só entendi ela esse mês, por causa de 3 pessoas numa cidade da China. 2 de dezembro de 2026. Em um hospital de Urumqi, no noroeste da China, morre uma mulher de 79 anos, falência de múltiplos órgãos. O exame apontou um coronavírus, não da COVID, o outro. 16 dias depois, a China avisa a organização mundial da saúde. Não era um caso, era um 3. E aí vem a parte esquisita. Nenhum dos 3 tinha viajado, nenhum tinha chegado perto de um camelo, e eles não se conheciam. 3 pessoas na mesma cidade com o mesmo vírus de camelo, e nenhum camelo na história. Esse vírus se chama MERS, e sim, acendeu alerta no mundo inteiro.",
+ "texto": "De cada 10 pessoas diagnosticadas com esse vírus, quase 4 morrem. Ele circula desde 2012, 14 anos, e nunca virou pandemia, nenhuma vez. As duas coisas têm a mesma explicação, uma só. E eu só entendi ela agora, em dezembro de 2026, por causa de 3 pessoas numa cidade da China. 2 de dezembro de 2026. Num hospital de Urúnti, no noroeste da China, morre uma mulher de 79 anos. Falência de múltiplos órgãos. O exame apontou um coronavírus. Não o da Covid, o outro. 16 dias depois, a China avisa a Organização Mundial da Saúde. Não era um caso, eram três. E aí vem a parte esquisita. Nenhum dos três tinha viajado, nenhum tinha chegado perto de um camelo, e eles não se conheciam. Três pessoas na mesma cidade com o mesmo vírus de camelo. E nenhum camelo na história. Esse vírus se chama MERS. E sim, acendeu a alerta no mundo inteiro.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 4.14,
-   "texto": "De cada 10 pessoas que esse vírus infecta, quase 4 morrem.",
+   "fim": 4.7,
+   "texto": "De cada 10 pessoas diagnosticadas com esse vírus, quase 4 morrem.",
    "palavras": [
     {
      "w": "De",
      "ini": 0.0,
-     "fim": 0.14,
-     "p": 0.54
+     "fim": 0.16,
+     "p": 0.37
     },
     {
      "w": "cada",
-     "ini": 0.14,
-     "fim": 0.32,
+     "ini": 0.16,
+     "fim": 0.36,
      "p": 1.0
     },
     {
      "w": "10",
-     "ini": 0.32,
-     "fim": 0.76,
-     "p": 0.63
+     "ini": 0.36,
+     "fim": 0.78,
+     "p": 0.64
     },
     {
      "w": "pessoas",
-     "ini": 0.76,
-     "fim": 1.28,
+     "ini": 0.78,
+     "fim": 1.26,
      "p": 0.99
     },
     {
-     "w": "que",
-     "ini": 1.28,
-     "fim": 1.52,
+     "w": "diagnosticadas",
+     "ini": 1.26,
+     "fim": 2.2,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 2.2,
+     "fim": 2.4,
      "p": 0.99
     },
     {
      "w": "esse",
-     "ini": 1.52,
-     "fim": 1.66,
-     "p": 0.92
+     "ini": 2.4,
+     "fim": 2.54,
+     "p": 0.91
     },
     {
-     "w": "vírus",
-     "ini": 1.66,
-     "fim": 1.88,
+     "w": "vírus,",
+     "ini": 2.54,
+     "fim": 2.96,
      "p": 0.99
     },
     {
-     "w": "infecta,",
-     "ini": 1.88,
-     "fim": 2.56,
-     "p": 0.98
-    },
-    {
      "w": "quase",
-     "ini": 2.8,
-     "fim": 3.06,
+     "ini": 3.28,
+     "fim": 3.54,
      "p": 1.0
     },
     {
      "w": "4",
-     "ini": 3.06,
-     "fim": 3.64,
-     "p": 0.86
+     "ini": 3.54,
+     "fim": 4.16,
+     "p": 0.88
     },
     {
      "w": "morrem.",
-     "ini": 3.64,
-     "fim": 4.14,
+     "ini": 4.16,
+     "fim": 4.7,
      "p": 0.98
     }
    ]
   },
   {
-   "ini": 4.56,
-   "fim": 11.18,
+   "ini": 5.18,
+   "fim": 11.94,
    "texto": "Ele circula desde 2012, 14 anos, e nunca virou pandemia, nenhuma vez.",
    "palavras": [
     {
      "w": "Ele",
-     "ini": 4.56,
-     "fim": 4.74,
-     "p": 0.96
+     "ini": 5.18,
+     "fim": 5.36,
+     "p": 0.92
     },
     {
      "w": "circula",
-     "ini": 4.74,
-     "fim": 5.24,
+     "ini": 5.36,
+     "fim": 5.88,
      "p": 0.99
     },
     {
      "w": "desde",
-     "ini": 5.24,
-     "fim": 5.52,
+     "ini": 5.88,
+     "fim": 6.22,
      "p": 1.0
     },
     {
      "w": "2012,",
-     "ini": 5.52,
-     "fim": 6.32,
+     "ini": 6.22,
+     "fim": 7.12,
      "p": 1.0
     },
     {
      "w": "14",
-     "ini": 7.0,
-     "fim": 7.54,
+     "ini": 7.7,
+     "fim": 8.2,
      "p": 0.98
     },
     {
      "w": "anos,",
-     "ini": 7.54,
-     "fim": 8.02,
-     "p": 0.99
+     "ini": 8.2,
+     "fim": 8.66,
+     "p": 1.0
     },
     {
      "w": "e",
-     "ini": 8.56,
-     "fim": 8.7,
+     "ini": 9.18,
+     "fim": 9.36,
      "p": 0.98
     },
     {
      "w": "nunca",
-     "ini": 8.7,
-     "fim": 9.12,
+     "ini": 9.36,
+     "fim": 9.76,
      "p": 0.99
     },
     {
      "w": "virou",
-     "ini": 9.12,
-     "fim": 9.48,
+     "ini": 9.76,
+     "fim": 10.16,
      "p": 0.99
     },
     {
      "w": "pandemia,",
-     "ini": 9.48,
-     "fim": 9.96,
+     "ini": 10.16,
+     "fim": 10.66,
      "p": 0.99
     },
     {
      "w": "nenhuma",
-     "ini": 10.32,
-     "fim": 10.68,
-     "p": 0.99
+     "ini": 11.0,
+     "fim": 11.38,
+     "p": 0.97
     },
     {
      "w": "vez.",
-     "ini": 10.68,
-     "fim": 11.18,
+     "ini": 11.38,
+     "fim": 11.94,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 11.78,
-   "fim": 17.82,
-   "texto": "As duas coisas têm a mesma explicação, uma só, e eu só entendi ela esse mês, por",
+   "ini": 12.52,
+   "fim": 15.64,
+   "texto": "As duas coisas têm a mesma explicação, uma só.",
    "palavras": [
     {
      "w": "As",
-     "ini": 11.78,
-     "fim": 11.96,
-     "p": 0.98
+     "ini": 12.52,
+     "fim": 12.7,
+     "p": 0.97
     },
     {
      "w": "duas",
-     "ini": 11.96,
-     "fim": 12.16,
-     "p": 0.96
+     "ini": 12.7,
+     "fim": 12.88,
+     "p": 0.95
     },
     {
      "w": "coisas",
-     "ini": 12.16,
-     "fim": 12.7,
+     "ini": 12.88,
+     "fim": 13.36,
      "p": 1.0
     },
     {
      "w": "têm",
-     "ini": 12.7,
-     "fim": 12.96,
-     "p": 0.84
+     "ini": 13.36,
+     "fim": 13.64,
+     "p": 0.87
     },
     {
      "w": "a",
-     "ini": 12.96,
-     "fim": 13.06,
+     "ini": 13.64,
+     "fim": 13.76,
      "p": 1.0
     },
     {
      "w": "mesma",
-     "ini": 13.06,
-     "fim": 13.38,
+     "ini": 13.76,
+     "fim": 14.08,
      "p": 0.99
     },
     {
      "w": "explicação,",
-     "ini": 13.38,
-     "fim": 13.98,
-     "p": 1.0
-    },
-    {
-     "w": "uma",
-     "ini": 14.46,
+     "ini": 14.08,
      "fim": 14.68,
      "p": 0.99
     },
     {
-     "w": "só,",
-     "ini": 14.68,
-     "fim": 14.96,
-     "p": 1.0
-    },
-    {
-     "w": "e",
-     "ini": 15.38,
-     "fim": 15.52,
+     "w": "uma",
+     "ini": 15.14,
+     "fim": 15.36,
      "p": 0.99
     },
     {
+     "w": "só.",
+     "ini": 15.36,
+     "fim": 15.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.08,
+   "fim": 22.44,
+   "texto": "E eu só entendi ela agora, em dezembro de 2026, por causa de 3 pessoas numa cidade da",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 16.08,
+     "fim": 16.2,
+     "p": 0.84
+    },
+    {
      "w": "eu",
-     "ini": 15.52,
-     "fim": 15.62,
+     "ini": 16.2,
+     "fim": 16.28,
      "p": 0.99
     },
     {
      "w": "só",
-     "ini": 15.62,
-     "fim": 15.88,
-     "p": 0.99
+     "ini": 16.28,
+     "fim": 16.42,
+     "p": 1.0
     },
     {
      "w": "entendi",
-     "ini": 15.88,
-     "fim": 16.26,
-     "p": 1.0
+     "ini": 16.42,
+     "fim": 16.78,
+     "p": 0.99
     },
     {
      "w": "ela",
-     "ini": 16.26,
-     "fim": 16.62,
-     "p": 0.97
+     "ini": 16.78,
+     "fim": 17.02,
+     "p": 0.98
     },
     {
-     "w": "esse",
-     "ini": 16.62,
-     "fim": 17.04,
-     "p": 0.86
+     "w": "agora,",
+     "ini": 17.02,
+     "fim": 17.48,
+     "p": 0.98
     },
     {
-     "w": "mês,",
-     "ini": 17.04,
-     "fim": 17.34,
+     "w": "em",
+     "ini": 17.76,
+     "fim": 17.84,
      "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 17.84,
+     "fim": 18.44,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 18.44,
+     "fim": 18.6,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 18.6,
+     "fim": 19.52,
+     "p": 0.91
     },
     {
      "w": "por",
-     "ini": 17.66,
-     "fim": 17.82,
+     "ini": 19.92,
+     "fim": 20.06,
      "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 17.82,
-   "fim": 20.4,
-   "texto": "causa de 3 pessoas numa cidade da China.",
-   "palavras": [
+    },
     {
      "w": "causa",
-     "ini": 17.82,
-     "fim": 18.0,
+     "ini": 20.06,
+     "fim": 20.26,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 18.0,
-     "fim": 18.24,
+     "ini": 20.26,
+     "fim": 20.5,
      "p": 1.0
     },
     {
      "w": "3",
-     "ini": 18.24,
-     "fim": 18.56,
-     "p": 0.77
+     "ini": 20.5,
+     "fim": 20.84,
+     "p": 0.7
     },
     {
      "w": "pessoas",
-     "ini": 18.56,
-     "fim": 19.12,
+     "ini": 20.84,
+     "fim": 21.4,
      "p": 1.0
     },
     {
      "w": "numa",
-     "ini": 19.12,
-     "fim": 19.46,
-     "p": 0.82
+     "ini": 21.4,
+     "fim": 21.78,
+     "p": 0.78
     },
     {
      "w": "cidade",
-     "ini": 19.46,
-     "fim": 19.9,
+     "ini": 21.78,
+     "fim": 22.24,
      "p": 1.0
     },
     {
      "w": "da",
-     "ini": 19.9,
-     "fim": 20.1,
-     "p": 0.99
-    },
-    {
-     "w": "China.",
-     "ini": 20.1,
-     "fim": 20.4,
+     "ini": 22.24,
+     "fim": 22.44,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 21.02,
-   "fim": 23.2,
+   "ini": 22.44,
+   "fim": 22.76,
+   "texto": "China.",
+   "palavras": [
+    {
+     "w": "China.",
+     "ini": 22.44,
+     "fim": 22.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.32,
+   "fim": 25.52,
    "texto": "2 de dezembro de 2026.",
    "palavras": [
     {
      "w": "2",
-     "ini": 21.02,
-     "fim": 21.3,
-     "p": 0.91
+     "ini": 23.32,
+     "fim": 23.64,
+     "p": 0.68
     },
     {
      "w": "de",
-     "ini": 21.3,
-     "fim": 21.54,
-     "p": 0.99
+     "ini": 23.64,
+     "fim": 23.84,
+     "p": 0.97
     },
     {
      "w": "dezembro",
-     "ini": 21.54,
-     "fim": 22.08,
-     "p": 0.95
+     "ini": 23.84,
+     "fim": 24.42,
+     "p": 0.98
     },
     {
      "w": "de",
-     "ini": 22.08,
-     "fim": 22.24,
-     "p": 0.99
+     "ini": 24.42,
+     "fim": 24.58,
+     "p": 1.0
     },
     {
      "w": "2026.",
-     "ini": 22.24,
-     "fim": 23.2,
-     "p": 0.93
+     "ini": 24.58,
+     "fim": 25.52,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 23.2,
-   "fim": 29.14,
-   "texto": "Em um hospital de Urumqi, no noroeste da China, morre uma mulher de 79 anos,",
+   "ini": 26.2,
+   "fim": 31.4,
+   "texto": "Num hospital de Urúnti, no noroeste da China, morre uma mulher de 79 anos.",
    "palavras": [
     {
-     "w": "Em",
-     "ini": 23.2,
-     "fim": 24.04,
-     "p": 0.05
-    },
-    {
-     "w": "um",
-     "ini": 24.04,
-     "fim": 24.04,
-     "p": 0.12
+     "w": "Num",
+     "ini": 26.04,
+     "fim": 26.36,
+     "p": 0.03
     },
     {
      "w": "hospital",
-     "ini": 24.04,
-     "fim": 24.4,
-     "p": 0.92
+     "ini": 26.36,
+     "fim": 26.74,
+     "p": 0.87
     },
     {
      "w": "de",
-     "ini": 24.4,
-     "fim": 24.78,
-     "p": 0.98
+     "ini": 26.74,
+     "fim": 27.06,
+     "p": 0.99
     },
     {
-     "w": "Urumqi,",
-     "ini": 24.78,
-     "fim": 25.3,
-     "p": 0.47
+     "w": "Urúnti,",
+     "ini": 27.06,
+     "fim": 27.6,
+     "p": 0.48
     },
     {
      "w": "no",
-     "ini": 25.58,
-     "fim": 25.64,
-     "p": 0.96
+     "ini": 27.82,
+     "fim": 27.88,
+     "p": 0.98
     },
     {
      "w": "noroeste",
-     "ini": 25.64,
-     "fim": 26.14,
+     "ini": 27.88,
+     "fim": 28.4,
      "p": 0.92
     },
     {
      "w": "da",
-     "ini": 26.14,
-     "fim": 26.32,
+     "ini": 28.4,
+     "fim": 28.56,
      "p": 0.99
     },
     {
      "w": "China,",
-     "ini": 26.32,
-     "fim": 26.62,
+     "ini": 28.56,
+     "fim": 28.86,
      "p": 1.0
     },
     {
      "w": "morre",
-     "ini": 26.96,
-     "fim": 27.28,
-     "p": 0.97
+     "ini": 29.2,
+     "fim": 29.52,
+     "p": 0.98
     },
     {
      "w": "uma",
-     "ini": 27.28,
-     "fim": 27.42,
+     "ini": 29.52,
+     "fim": 29.66,
      "p": 1.0
     },
     {
      "w": "mulher",
-     "ini": 27.42,
-     "fim": 27.76,
+     "ini": 29.66,
+     "fim": 29.98,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 27.76,
-     "fim": 27.96,
+     "ini": 29.98,
+     "fim": 30.18,
      "p": 1.0
     },
     {
      "w": "79",
-     "ini": 27.96,
-     "fim": 28.5,
-     "p": 0.98
+     "ini": 30.18,
+     "fim": 30.74,
+     "p": 0.97
     },
     {
-     "w": "anos,",
-     "ini": 28.5,
-     "fim": 29.14,
+     "w": "anos.",
+     "ini": 30.74,
+     "fim": 31.4,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 29.62,
-   "fim": 35.92,
-   "texto": "falência de múltiplos órgãos. O exame apontou um coronavírus, não da COVID, o outro.",
+   "ini": 31.82,
+   "fim": 33.64,
+   "texto": "Falência de múltiplos órgãos.",
    "palavras": [
     {
-     "w": "falência",
-     "ini": 29.62,
-     "fim": 30.16,
+     "w": "Falência",
+     "ini": 31.82,
+     "fim": 32.42,
      "p": 0.98
     },
     {
      "w": "de",
-     "ini": 30.16,
-     "fim": 30.38,
+     "ini": 32.42,
+     "fim": 32.62,
      "p": 1.0
     },
     {
      "w": "múltiplos",
-     "ini": 30.38,
-     "fim": 30.98,
+     "ini": 32.62,
+     "fim": 33.22,
      "p": 0.99
     },
     {
      "w": "órgãos.",
-     "ini": 30.98,
-     "fim": 31.44,
+     "ini": 33.22,
+     "fim": 33.64,
      "p": 0.99
-    },
+    }
+   ]
+  },
+  {
+   "ini": 34.14,
+   "fim": 36.06,
+   "texto": "O exame apontou um coronavírus.",
+   "palavras": [
     {
      "w": "O",
-     "ini": 31.9,
-     "fim": 32.02,
-     "p": 0.96
+     "ini": 34.14,
+     "fim": 34.3,
+     "p": 0.97
     },
     {
      "w": "exame",
-     "ini": 32.02,
-     "fim": 32.34,
-     "p": 0.99
+     "ini": 34.3,
+     "fim": 34.62,
+     "p": 0.97
     },
     {
      "w": "apontou",
-     "ini": 32.34,
-     "fim": 32.86,
-     "p": 0.99
+     "ini": 34.62,
+     "fim": 35.14,
+     "p": 1.0
     },
     {
      "w": "um",
-     "ini": 32.86,
-     "fim": 33.04,
-     "p": 0.98
+     "ini": 35.14,
+     "fim": 35.34,
+     "p": 0.99
     },
     {
-     "w": "coronavírus,",
-     "ini": 33.04,
-     "fim": 33.78,
-     "p": 0.95
-    },
-    {
-     "w": "não",
-     "ini": 34.26,
-     "fim": 34.5,
+     "w": "coronavírus.",
+     "ini": 35.34,
+     "fim": 36.06,
      "p": 0.96
-    },
+    }
+   ]
+  },
+  {
+   "ini": 36.52,
+   "fim": 38.14,
+   "texto": "Não o da Covid, o outro.",
+   "palavras": [
     {
-     "w": "da",
-     "ini": 34.5,
-     "fim": 34.68,
-     "p": 0.86
-    },
-    {
-     "w": "COVID,",
-     "ini": 34.68,
-     "fim": 34.92,
-     "p": 0.26
+     "w": "Não",
+     "ini": 36.52,
+     "fim": 36.78,
+     "p": 0.97
     },
     {
      "w": "o",
-     "ini": 35.42,
-     "fim": 35.66,
-     "p": 0.96
+     "ini": 36.78,
+     "fim": 36.92,
+     "p": 0.87
+    },
+    {
+     "w": "da",
+     "ini": 36.92,
+     "fim": 36.98,
+     "p": 1.0
+    },
+    {
+     "w": "Covid,",
+     "ini": 36.98,
+     "fim": 37.22,
+     "p": 0.37
+    },
+    {
+     "w": "o",
+     "ini": 37.66,
+     "fim": 37.88,
+     "p": 0.98
     },
     {
      "w": "outro.",
-     "ini": 35.66,
-     "fim": 35.92,
+     "ini": 37.88,
+     "fim": 38.14,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 36.44,
-   "fim": 43.06,
-   "texto": "16 dias depois, a China avisa a organização mundial da saúde. Não era um caso, era um 3.",
+   "ini": 38.66,
+   "fim": 42.92,
+   "texto": "16 dias depois, a China avisa a Organização Mundial da Saúde.",
    "palavras": [
     {
      "w": "16",
-     "ini": 36.44,
-     "fim": 36.96,
-     "p": 0.72
+     "ini": 38.66,
+     "fim": 39.14,
+     "p": 0.69
     },
     {
      "w": "dias",
-     "ini": 36.96,
-     "fim": 37.36,
+     "ini": 39.14,
+     "fim": 39.5,
      "p": 1.0
     },
     {
      "w": "depois,",
-     "ini": 37.36,
-     "fim": 37.68,
+     "ini": 39.5,
+     "fim": 39.84,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 38.2,
-     "fim": 38.32,
+     "ini": 40.32,
+     "fim": 40.38,
      "p": 0.99
     },
     {
      "w": "China",
-     "ini": 38.32,
-     "fim": 38.58,
+     "ini": 40.38,
+     "fim": 40.66,
      "p": 0.99
     },
     {
      "w": "avisa",
-     "ini": 38.58,
-     "fim": 39.08,
-     "p": 0.96
-    },
-    {
-     "w": "a",
-     "ini": 39.08,
-     "fim": 39.22,
-     "p": 0.9
-    },
-    {
-     "w": "organização",
-     "ini": 39.22,
-     "fim": 39.88,
-     "p": 0.9
-    },
-    {
-     "w": "mundial",
-     "ini": 39.88,
-     "fim": 40.14,
-     "p": 0.99
-    },
-    {
-     "w": "da",
-     "ini": 40.14,
-     "fim": 40.42,
-     "p": 1.0
-    },
-    {
-     "w": "saúde.",
-     "ini": 40.42,
-     "fim": 40.82,
-     "p": 0.97
-    },
-    {
-     "w": "Não",
-     "ini": 41.22,
-     "fim": 41.46,
+     "ini": 40.66,
+     "fim": 41.14,
      "p": 0.98
     },
     {
+     "w": "a",
+     "ini": 41.14,
+     "fim": 41.28,
+     "p": 0.94
+    },
+    {
+     "w": "Organização",
+     "ini": 41.28,
+     "fim": 41.84,
+     "p": 0.73
+    },
+    {
+     "w": "Mundial",
+     "ini": 41.84,
+     "fim": 42.32,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 42.32,
+     "fim": 42.5,
+     "p": 0.99
+    },
+    {
+     "w": "Saúde.",
+     "ini": 42.5,
+     "fim": 42.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 43.28,
+   "fim": 45.14,
+   "texto": "Não era um caso, eram três.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 43.28,
+     "fim": 43.58,
+     "p": 0.99
+    },
+    {
      "w": "era",
-     "ini": 41.46,
-     "fim": 41.72,
-     "p": 0.91
+     "ini": 43.58,
+     "fim": 43.82,
+     "p": 0.77
     },
     {
      "w": "um",
-     "ini": 41.72,
-     "fim": 41.84,
+     "ini": 43.82,
+     "fim": 43.94,
      "p": 1.0
     },
     {
      "w": "caso,",
-     "ini": 41.84,
-     "fim": 42.06,
+     "ini": 43.94,
+     "fim": 44.14,
      "p": 1.0
     },
     {
-     "w": "era",
-     "ini": 42.5,
-     "fim": 42.68,
-     "p": 0.31
+     "w": "eram",
+     "ini": 44.58,
+     "fim": 44.78,
+     "p": 0.78
     },
     {
-     "w": "um",
-     "ini": 42.68,
-     "fim": 42.78,
-     "p": 0.99
-    },
-    {
-     "w": "3.",
-     "ini": 42.78,
-     "fim": 43.06,
-     "p": 0.33
+     "w": "três.",
+     "ini": 44.78,
+     "fim": 45.14,
+     "p": 0.81
     }
    ]
   },
   {
-   "ini": 43.7,
-   "fim": 49.8,
-   "texto": "E aí vem a parte esquisita. Nenhum dos 3 tinha viajado, nenhum tinha chegado perto de um",
+   "ini": 45.76,
+   "fim": 47.32,
+   "texto": "E aí vem a parte esquisita.",
    "palavras": [
     {
      "w": "E",
-     "ini": 43.7,
-     "fim": 43.88,
-     "p": 0.88
-    },
-    {
-     "w": "aí",
-     "ini": 43.88,
-     "fim": 44.12,
+     "ini": 45.76,
+     "fim": 45.92,
      "p": 0.96
     },
     {
+     "w": "aí",
+     "ini": 45.92,
+     "fim": 46.16,
+     "p": 0.98
+    },
+    {
      "w": "vem",
-     "ini": 44.12,
-     "fim": 44.34,
-     "p": 0.94
+     "ini": 46.16,
+     "fim": 46.36,
+     "p": 0.91
     },
     {
      "w": "a",
-     "ini": 44.34,
-     "fim": 44.46,
+     "ini": 46.36,
+     "fim": 46.5,
      "p": 0.99
     },
     {
      "w": "parte",
-     "ini": 44.46,
-     "fim": 44.72,
+     "ini": 46.5,
+     "fim": 46.74,
      "p": 1.0
     },
     {
      "w": "esquisita.",
-     "ini": 44.72,
-     "fim": 45.34,
-     "p": 0.97
-    },
+     "ini": 46.74,
+     "fim": 47.32,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 47.84,
+   "fim": 53.16,
+   "texto": "Nenhum dos três tinha viajado, nenhum tinha chegado perto de um camelo, e eles não",
+   "palavras": [
     {
      "w": "Nenhum",
-     "ini": 45.76,
-     "fim": 46.18,
-     "p": 0.88
+     "ini": 47.84,
+     "fim": 48.24,
+     "p": 0.91
     },
     {
      "w": "dos",
-     "ini": 46.18,
-     "fim": 46.36,
+     "ini": 48.24,
+     "fim": 48.4,
      "p": 1.0
     },
     {
-     "w": "3",
-     "ini": 46.36,
-     "fim": 46.68,
-     "p": 0.58
+     "w": "três",
+     "ini": 48.4,
+     "fim": 48.74,
+     "p": 0.98
     },
     {
      "w": "tinha",
-     "ini": 46.68,
-     "fim": 47.0,
-     "p": 0.97
+     "ini": 48.74,
+     "fim": 49.02,
+     "p": 0.95
     },
     {
      "w": "viajado,",
-     "ini": 47.0,
-     "fim": 47.62,
+     "ini": 49.02,
+     "fim": 49.62,
      "p": 0.99
     },
     {
      "w": "nenhum",
-     "ini": 47.96,
-     "fim": 48.32,
+     "ini": 49.94,
+     "fim": 50.26,
      "p": 0.97
     },
     {
      "w": "tinha",
-     "ini": 48.32,
-     "fim": 48.7,
+     "ini": 50.26,
+     "fim": 50.62,
      "p": 0.99
     },
     {
      "w": "chegado",
-     "ini": 48.7,
-     "fim": 49.1,
+     "ini": 50.62,
+     "fim": 51.04,
      "p": 1.0
     },
     {
      "w": "perto",
-     "ini": 49.1,
-     "fim": 49.5,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 49.5,
-     "fim": 49.7,
-     "p": 1.0
-    },
-    {
-     "w": "um",
-     "ini": 49.7,
-     "fim": 49.8,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 49.8,
-   "fim": 56.72,
-   "texto": "camelo, e eles não se conheciam. 3 pessoas na mesma cidade com o mesmo vírus de camelo,",
-   "palavras": [
-    {
-     "w": "camelo,",
-     "ini": 49.8,
-     "fim": 50.24,
-     "p": 0.57
-    },
-    {
-     "w": "e",
-     "ini": 50.48,
-     "fim": 50.7,
-     "p": 0.98
-    },
-    {
-     "w": "eles",
-     "ini": 50.7,
-     "fim": 50.92,
-     "p": 1.0
-    },
-    {
-     "w": "não",
-     "ini": 50.92,
-     "fim": 51.22,
-     "p": 1.0
-    },
-    {
-     "w": "se",
-     "ini": 51.22,
+     "ini": 51.04,
      "fim": 51.42,
      "p": 1.0
     },
     {
-     "w": "conheciam.",
-     "ini": 51.42,
-     "fim": 52.08,
-     "p": 0.99
-    },
-    {
-     "w": "3",
-     "ini": 52.42,
-     "fim": 52.66,
-     "p": 0.03
-    },
-    {
-     "w": "pessoas",
-     "ini": 52.66,
-     "fim": 53.22,
-     "p": 1.0
-    },
-    {
-     "w": "na",
-     "ini": 53.22,
-     "fim": 53.74,
-     "p": 0.7
-    },
-    {
-     "w": "mesma",
-     "ini": 53.74,
-     "fim": 54.12,
-     "p": 1.0
-    },
-    {
-     "w": "cidade",
-     "ini": 54.12,
-     "fim": 54.68,
-     "p": 1.0
-    },
-    {
-     "w": "com",
-     "ini": 54.68,
-     "fim": 55.16,
-     "p": 0.89
-    },
-    {
-     "w": "o",
-     "ini": 55.16,
-     "fim": 55.4,
-     "p": 0.97
-    },
-    {
-     "w": "mesmo",
-     "ini": 55.4,
-     "fim": 55.64,
-     "p": 1.0
-    },
-    {
-     "w": "vírus",
-     "ini": 55.64,
-     "fim": 56.14,
-     "p": 0.98
-    },
-    {
      "w": "de",
-     "ini": 56.14,
-     "fim": 56.26,
+     "ini": 51.42,
+     "fim": 51.64,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 51.64,
+     "fim": 51.74,
      "p": 1.0
     },
     {
      "w": "camelo,",
-     "ini": 56.26,
-     "fim": 56.72,
-     "p": 0.96
+     "ini": 51.74,
+     "fim": 52.16,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 52.44,
+     "fim": 52.6,
+     "p": 0.99
+    },
+    {
+     "w": "eles",
+     "ini": 52.6,
+     "fim": 52.84,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 52.84,
+     "fim": 53.16,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 57.08,
-   "fim": 64.46,
-   "texto": "e nenhum camelo na história. Esse vírus se chama MERS, e sim, acendeu alerta no mundo inteiro.",
+   "ini": 53.16,
+   "fim": 54.04,
+   "texto": "se conheciam.",
    "palavras": [
     {
-     "w": "e",
-     "ini": 57.08,
-     "fim": 57.18,
+     "w": "se",
+     "ini": 53.16,
+     "fim": 53.36,
+     "p": 1.0
+    },
+    {
+     "w": "conheciam.",
+     "ini": 53.36,
+     "fim": 54.04,
      "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.04,
+   "fim": 58.84,
+   "texto": "Três pessoas na mesma cidade com o mesmo vírus de camelo.",
+   "palavras": [
+    {
+     "w": "Três",
+     "ini": 54.04,
+     "fim": 54.76,
+     "p": 0.65
     },
     {
-     "w": "nenhum",
-     "ini": 57.18,
-     "fim": 57.6,
-     "p": 0.96
-    },
-    {
-     "w": "camelo",
-     "ini": 57.6,
-     "fim": 58.28,
-     "p": 0.93
+     "w": "pessoas",
+     "ini": 54.76,
+     "fim": 55.18,
+     "p": 1.0
     },
     {
      "w": "na",
-     "ini": 58.28,
-     "fim": 58.42,
+     "ini": 55.18,
+     "fim": 55.68,
+     "p": 0.61
+    },
+    {
+     "w": "mesma",
+     "ini": 55.68,
+     "fim": 56.02,
+     "p": 1.0
+    },
+    {
+     "w": "cidade",
+     "ini": 56.02,
+     "fim": 56.6,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 56.6,
+     "fim": 57.04,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 57.04,
+     "fim": 57.28,
+     "p": 0.95
+    },
+    {
+     "w": "mesmo",
+     "ini": 57.28,
+     "fim": 57.54,
+     "p": 1.0
+    },
+    {
+     "w": "vírus",
+     "ini": 57.54,
+     "fim": 58.1,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 58.1,
+     "fim": 58.24,
+     "p": 1.0
+    },
+    {
+     "w": "camelo.",
+     "ini": 58.24,
+     "fim": 58.84,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 59.12,
+   "fim": 60.88,
+   "texto": "E nenhum camelo na história.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 59.12,
+     "fim": 59.32,
+     "p": 0.94
+    },
+    {
+     "w": "nenhum",
+     "ini": 59.32,
+     "fim": 59.76,
+     "p": 0.87
+    },
+    {
+     "w": "camelo",
+     "ini": 59.76,
+     "fim": 60.36,
+     "p": 0.92
+    },
+    {
+     "w": "na",
+     "ini": 60.36,
+     "fim": 60.5,
      "p": 1.0
     },
     {
      "w": "história.",
-     "ini": 58.42,
-     "fim": 58.78,
+     "ini": 60.5,
+     "fim": 60.88,
      "p": 0.99
-    },
+    }
+   ]
+  },
+  {
+   "ini": 61.56,
+   "fim": 63.28,
+   "texto": "Esse vírus se chama MERS.",
+   "palavras": [
     {
      "w": "Esse",
-     "ini": 59.38,
-     "fim": 59.58,
+     "ini": 61.56,
+     "fim": 61.74,
      "p": 0.96
     },
     {
      "w": "vírus",
-     "ini": 59.58,
-     "fim": 60.1,
+     "ini": 61.74,
+     "fim": 62.22,
      "p": 1.0
     },
     {
      "w": "se",
-     "ini": 60.1,
-     "fim": 60.38,
-     "p": 0.99
-    },
-    {
-     "w": "chama",
-     "ini": 60.38,
-     "fim": 60.7,
+     "ini": 62.22,
+     "fim": 62.5,
      "p": 1.0
     },
     {
-     "w": "MERS,",
-     "ini": 60.7,
-     "fim": 61.24,
-     "p": 0.7
+     "w": "chama",
+     "ini": 62.5,
+     "fim": 62.78,
+     "p": 1.0
     },
     {
-     "w": "e",
-     "ini": 61.66,
-     "fim": 61.9,
+     "w": "MERS.",
+     "ini": 62.78,
+     "fim": 63.28,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 63.74,
+   "fim": 66.42,
+   "texto": "E sim, acendeu a alerta no mundo inteiro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 63.74,
+     "fim": 63.92,
      "p": 0.99
     },
     {
      "w": "sim,",
-     "ini": 61.9,
-     "fim": 62.08,
-     "p": 0.96
+     "ini": 63.92,
+     "fim": 64.08,
+     "p": 0.9
     },
     {
      "w": "acendeu",
-     "ini": 62.46,
-     "fim": 62.98,
-     "p": 0.91
+     "ini": 64.48,
+     "fim": 64.96,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 64.96,
+     "fim": 65.16,
+     "p": 0.37
     },
     {
      "w": "alerta",
-     "ini": 62.98,
-     "fim": 63.6,
-     "p": 0.65
-    },
-    {
-     "w": "no",
-     "ini": 63.6,
-     "fim": 63.72,
+     "ini": 65.16,
+     "fim": 65.56,
      "p": 0.98
     },
     {
+     "w": "no",
+     "ini": 65.56,
+     "fim": 65.7,
+     "p": 0.95
+    },
+    {
      "w": "mundo",
-     "ini": 63.72,
-     "fim": 64.08,
+     "ini": 65.7,
+     "fim": 66.06,
      "p": 1.0
     },
     {
      "w": "inteiro.",
-     "ini": 64.08,
-     "fim": 64.46,
+     "ini": 66.06,
+     "fim": 66.42,
      "p": 1.0
     }
    ]
