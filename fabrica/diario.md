@@ -58,7 +58,7 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - Imagem: globo com o calor do mar medido (NASA MUR e NOAA CRW, de abril a 25/12/2026), 31 planos, TiCo e Dra. Nara em pé com a fala do longo.
 - Exame 2: VOLTA nos dois (1 trava no "menino", 4 no "vinte") → LIBERADO às 19:13, e de novo às 19:20 só para o dedo do celular. Som: LIBERADO nos dois, −14,0 LUFS.
 - 19:22 publicado **HLiJI3xLktE** ("El Niño 2026: por que ele se chama MENINO?"). **Q3TruJJUeA4** ("El Niño 2026: o de 1877 matou 1 em cada 20 brasileiros") programado para as 21h do mesmo dia.
-- "Vídeo relacionado" (o único link clicável de um Short) só se liga no YouTube Studio, com o Tiago entrando na conta dele.
+- 19:33 "Vídeo relacionado" (o link clicável do Short para o longo) ligado nos dois, no YouTube Studio pelo navegador na nuvem. Quem digita a senha é o Tiago, e a conta é a do canal, não a pessoal: na primeira tentativa entrou a errada. No Studio de lá a hora aparece em UTC: 27/12 0h é 26/12 21h em Brasília.
 
 ### Lições destes Shorts
 
