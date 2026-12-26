@@ -20,8 +20,8 @@
  "cenas": [
   {
    "voz": "narrador",
-   "fala": "De cada dez pessoas que esse vírus infecta, quase quatro morrem.",
-   "fala_voz": "De cada dez pessoas que esse vírus infecta, quase quatro morrem.",
+   "fala": "De cada dez pessoas diagnosticadas com esse vírus, quase quatro morrem.",
+   "fala_voz": "De cada dez pessoas diagnosticadas com esse vírus, quase quatro morrem.",
    "pausa": 0.7,
    "cena": 1,
    "secao": "abre"
@@ -49,8 +49,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "E eu só entendi ela esse mês, por causa de três pessoas numa cidade da China.",
-   "fala_voz": "E eu só entendi ela esse mês, por causa de três pessoas numa cidade da China.",
+   "fala": "E eu só entendi ela agora, em dezembro de 2026, por causa de três pessoas numa cidade da China.",
+   "fala_voz": "E eu só entendi ela agora, em dezembro de dois mil e vinte e seis, por causa de três pessoas numa cidade da China.",
    "pausa": 1.0,
    "cena": 1
   },
@@ -347,15 +347,15 @@
   },
   {
    "voz": "narrador",
-   "fala": "Vinte e sete países já notificaram casos. A maioria esmagadora na Península Arábica.",
-   "fala_voz": "Vinte e sete países já notificaram casos. A maioria esmagadora na Península Arábica.",
+   "fala": "E olha onde esses casos acontecem: em volta de camelo, e dentro de hospital.",
+   "fala_voz": "E olha onde esses casos acontecem: em volta de camelo, e dentro de hospital.",
    "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
-   "fala": "E até hoje, catorze anos depois, não existe vacina aprovada nem remédio que ataque o vírus.",
-   "fala_voz": "E até hoje, catorze anos depois, não existe vacina aprovada nem remédio que ataque o vírus.",
+   "fala": "E até hoje, catorze anos depois, não existe remédio que ataque esse vírus.",
+   "fala_voz": "E até hoje, catorze anos depois, não existe remédio que ataque esse vírus.",
    "pausa": 0.5,
    "cena": 5
   },
@@ -418,8 +418,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "E dezesseis mil novecentas e noventa e três pessoas, em quarentena de catorze dias.",
-   "fala_voz": "E dezesseis mil novecentas e noventa e três pessoas, em quarentena de catorze dias.",
+   "fala": "E quase 17 mil pessoas, em quarentena de catorze dias.",
+   "fala_voz": "E quase dezessete mil pessoas, em quarentena de catorze dias.",
    "pausa": 0.6,
    "cena": 6
   },
@@ -432,15 +432,15 @@
   },
   {
    "voz": "narrador",
-   "fala": "E dos 186 casos daquele surto, 185 foram na Coreia. E um na China.",
-   "fala_voz": "E dos cento e oitenta e seis casos daquele surto, cento e oitenta e cinco foram na Coreia. E um na China.",
+   "fala": "E desses 186, cento e oitenta e cinco foram na Coreia. Um foi na China.",
+   "fala_voz": "E desses cento e oitenta e seis, cento e oitenta e cinco foram na Coreia. Um foi na China.",
    "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
-   "fala": "Era o único caso que a China tinha. Por isso agora se diz: o primeiro desde 2015.",
-   "fala_voz": "Era o único caso que a China tinha. Por isso agora se diz: o primeiro desde dois mil e quinze.",
+   "fala": "Era o único caso que a China tinha. Por isso as manchetes dizem: os primeiros casos na China desde 2015.",
+   "fala_voz": "Era o único caso que a China tinha. Por isso as manchetes dizem: os primeiros casos na China desde dois mil e quinze.",
    "pausa": 0.8,
    "cena": 6
   },
@@ -609,8 +609,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita sozinha notificou 84% de todos eles.",
-   "fala_voz": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita sozinha notificou oitenta e quatro por cento de todos eles.",
+   "fala": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita, sozinha, notificou 84% de todos os casos do mundo.",
+   "fala_voz": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita, sozinha, notificou oitenta e quatro por cento de todos os casos do mundo.",
    "pausa": 0.5,
    "cena": 8
   },
@@ -742,8 +742,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de Urumqi?",
-   "fala_voz": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de Urumqi?",
+   "fala": "E aquela pergunta que ficou lá atrás: de onde saíram os três casos de Urumqi?",
+   "fala_voz": "E aquela pergunta que ficou lá atrás: de onde saíram os três casos de Urumqi?",
    "pausa": 0.5,
    "cena": 9,
    "secao": "fonte"
@@ -869,7 +869,7 @@
   },
   {
    "voz": "narrador",
-   "fala": "Olha de novo o número. Trezentas e sessenta e sete pessoas foram rastreadas, em volta desses três doentes.",
+   "fala": "Olha de novo o número. 367 pessoas foram rastreadas, em volta desses três doentes.",
    "fala_voz": "Olha de novo o número. Trezentas e sessenta e sete pessoas foram rastreadas, em volta desses três doentes.",
    "pausa": 0.5,
    "cena": 10,
@@ -877,8 +877,8 @@
   },
   {
    "voz": "narrador",
-   "fala": "Até 16 de dezembro, duzentas e oitenta e uma já tinham fechado os catorze dias.",
-   "fala_voz": "Até dezesseis de dezembro, duzentas e oitenta e uma já tinham fechado os catorze dias.",
+   "fala": "281 delas já tinham fechado os catorze dias, até 16 de dezembro.",
+   "fala_voz": "Duzentas e oitenta e uma delas já tinham fechado os catorze dias, até dezesseis de dezembro.",
    "pausa": 0.4,
    "cena": 10
   },
