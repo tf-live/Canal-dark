@@ -1,0 +1,561 @@
+{
+ "video": "short-nino-vinte",
+ "canal": "dark",
+ "duracao": 47.217,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 3.435,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "tico",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/tico.wav",
+   "em": 3.585,
+   "de": 3.585,
+   "ate": 6.195,
+   "jeito": "narracao",
+   "lado": -0.08,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 6.465,
+   "de": 6.465,
+   "ate": 12.235,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 12.545,
+   "de": 12.545,
+   "ate": 20.235,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 20.845,
+   "de": 20.845,
+   "ate": 25.97,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 26.32,
+   "de": 26.32,
+   "ate": 34.19,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 34.56,
+   "de": 34.56,
+   "ate": 41.94,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-nino-vinte/vozes/narrador.wav",
+   "em": 42.41,
+   "de": 42.41,
+   "ate": 45.995,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "caatinga",
+   "de": 0.0,
+   "ate": 3.517,
+   "nivel": 1
+  },
+  {
+   "nome": "caatinga",
+   "de": 3.517,
+   "ate": 6.383,
+   "nivel": -2
+  },
+  {
+   "nome": "deserto",
+   "de": 6.383,
+   "ate": 10.167,
+   "nivel": 2
+  },
+  {
+   "nome": "noite",
+   "de": 10.167,
+   "ate": 12.45,
+   "nivel": 0
+  },
+  {
+   "nome": "caatinga",
+   "de": 12.45,
+   "ate": 14.933,
+   "nivel": 0
+  },
+  {
+   "nome": "noite",
+   "de": 14.933,
+   "ate": 16.65,
+   "nivel": -1
+  },
+  {
+   "nome": "noite",
+   "de": 16.65,
+   "ate": 20.783,
+   "nivel": -2
+  },
+  {
+   "nome": "deserto",
+   "de": 20.783,
+   "ate": 26.233,
+   "nivel": 0
+  },
+  {
+   "nome": "mar",
+   "de": 26.233,
+   "ate": 31.967,
+   "nivel": -1
+  },
+  {
+   "nome": "mar",
+   "de": 31.967,
+   "ate": 34.483,
+   "nivel": 3
+  },
+  {
+   "nome": "rua",
+   "de": 34.483,
+   "ate": 35.733,
+   "nivel": -6
+  },
+  {
+   "nome": "quarto",
+   "de": 35.733,
+   "ate": 42.317,
+   "nivel": 2
+  },
+  {
+   "nome": "deserto",
+   "de": 42.317,
+   "ate": 47.217,
+   "nivel": 1
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "suspense",
+   "de": 0.05,
+   "ate": 3.457,
+   "forca": [
+    0.5,
+    0.72
+   ],
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "emocao",
+   "de": 6.403,
+   "ate": 16.35,
+   "forca": [
+    0.42,
+    0.6
+   ],
+   "marcos": [
+    9.2,
+    10.167,
+    12.45,
+    14.933
+   ],
+   "fecho": "seco",
+   "semente": 2
+  },
+  {
+   "clima": "tensao",
+   "de": 20.783,
+   "ate": 26.173,
+   "forca": [
+    0.4,
+    0.62
+   ],
+   "marcos": [
+    22.773
+   ],
+   "fecho": "seco",
+   "semente": 4
+  },
+  {
+   "clima": "epico",
+   "de": 26.233,
+   "ate": 34.423,
+   "forca": [
+    0.45,
+    0.68
+   ],
+   "marcos": [
+    30.35,
+    31.967
+   ],
+   "fecho": "seco",
+   "semente": 6
+  },
+  {
+   "clima": "tecnico",
+   "de": 34.483,
+   "ate": 42.067,
+   "forca": [
+    0.38,
+    0.5
+   ],
+   "marcos": [
+    35.733
+   ],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "emocao",
+   "de": 42.337,
+   "ate": 47.117,
+   "forca": [
+    0.45,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 5
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque-grao",
+   "t": 0.06,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 0.927,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 1.447,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-areia",
+   "t": 6.363,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 7.187,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 9.231,
+   "nivel": -5,
+   "lado": -0.1,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 9.471,
+   "nivel": -5,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 9.711,
+   "nivel": -5,
+   "lado": 0.1,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 10.182,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "cascalho",
+   "t": 12.55,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "passo-cascalho",
+   "t": 13.888,
+   "nivel": 0,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "passo-cascalho",
+   "t": 14.308,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "passo-cascalho",
+   "t": 14.512,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "tensao-vidro",
+   "t": 15.694,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 18.76,
+   "nivel": -9,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 22.988,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 23.428,
+   "nivel": -1,
+   "lado": 0.25,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 23.613,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 24.313,
+   "nivel": -1,
+   "lado": 0.25,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 24.72,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 25.24,
+   "nivel": -1,
+   "lado": 0.25,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 26.483,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 28.83,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 30.47,
+   "nivel": 1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 30.85,
+   "nivel": 1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 31.23,
+   "nivel": 1,
+   "lado": -0.3,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "agua-splash",
+   "t": 32.147,
+   "nivel": -3,
+   "lado": 0.1,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 34.433,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "celular-vibra",
+   "t": 35.899,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 37.194,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 38.157,
+   "nivel": -3,
+   "lado": 0,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 39.002,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 40.078,
+   "nivel": -1,
+   "lado": 0,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 40.541,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 40.782,
+   "nivel": -1,
+   "lado": 0,
+   "var": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 41.157,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 41.453,
+   "nivel": -1,
+   "lado": 0,
+   "var": 3,
+   "cena": false
+  },
+  {
+   "nome": "conectou",
+   "t": 41.991,
+   "nivel": -7,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 42.552,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-metal",
+   "t": 44.798,
+   "nivel": -9,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 3.517,
+   "ate": 6.363
+  },
+  {
+   "de": 16.45,
+   "ate": 20.763
+  }
+ ],
+ "fim": 0.9
+}
