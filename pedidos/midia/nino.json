@@ -1,0 +1,258 @@
+{
+ "video": "nino",
+ "itens": [
+  {
+   "id": "m_besouro",
+   "commons": "O Besouro, Nº1, 6 de Abril de 1878, capa.jpg"
+  },
+  {
+   "id": "m_bjerknes",
+   "commons": "Jacob bjerknes headshot.jpg"
+  },
+  {
+   "id": "m_boia_a",
+   "commons": "Ship1258 - Flickr - NOAA Photo Library.jpg"
+  },
+  {
+   "id": "m_boia_b",
+   "commons": "NOAAS Ka imimoana (R 333) servicing Atlas buoy.jpg"
+  },
+  {
+   "id": "m_boia_c",
+   "commons": "Ship1273 - Flickr - NOAA Photo Library.jpg"
+  },
+  {
+   "id": "m_mar",
+   "commons": "NOAA buoy (Wea04312 9627120059).jpg"
+  },
+  {
+   "id": "m_seca_a",
+   "commons": "Auge da Seca III.JPG"
+  },
+  {
+   "id": "m_seca_b",
+   "commons": "Auge da Seca.JPG"
+  },
+  {
+   "id": "m_seca_c",
+   "commons": "Auge da Seca II.JPG"
+  },
+  {
+   "id": "m_seca_d",
+   "commons": "Dry land in Ceará.jpg"
+  },
+  {
+   "id": "m_seca_e",
+   "commons": "Dry weir in Santa Quitéria, Ceará.jpg"
+  },
+  {
+   "id": "m_acude_a",
+   "commons": "Açude Castanhão - CE - panoramio (16).jpg"
+  },
+  {
+   "id": "m_acude_b",
+   "commons": "Vertedouro açude castanhão.jpg"
+  },
+  {
+   "id": "m_acude_c",
+   "commons": "Açude Castanhão - CE - panoramio (24).jpg"
+  },
+  {
+   "id": "m_china",
+   "commons": "Famine Victims Selling Their Children from The Famine in China, Illustrations by a Native Artist (1878).jpg"
+  },
+  {
+   "id": "m_cisterna",
+   "commons": "Plantação no semiárido (16077580847).jpg"
+  },
+  {
+   "id": "m_fort_a",
+   "commons": "John Benjamin Stone, the revolution at Ceara Brazil 16th Feb 1892 prepared for bombarding (firing out) of the Governor’s Palace.png"
+  },
+  {
+   "id": "m_fort_b",
+   "commons": "Estação ferroviária João Felipe 04.jpg"
+  },
+  {
+   "id": "m_india_a",
+   "commons": "Famine in India Natives Waiting for Relief in Bangalore.jpg"
+  },
+  {
+   "id": "m_india_b",
+   "commons": "Bellary Zilla,Great Famine of 1876–78..jpg"
+  },
+  {
+   "id": "m_omm",
+   "commons": "Organisation Météorologique Mondiale Siège.jpg"
+  },
+  {
+   "id": "m_omm_b",
+   "commons": "Organisation météorologique mondiale Genève-01.jpg"
+  },
+  {
+   "id": "m_paita_a",
+   "commons": "1827 - Puerto de Paita, Piura, Perú.jpg"
+  },
+  {
+   "id": "m_paita_b",
+   "commons": "Telegraphic Determination of Longitude of Paita from Admiralty Chart No 1335, Published 1841 (cropped).jpg"
+  },
+  {
+   "id": "m_pedro",
+   "commons": "Pedro II of Brazil - Brady-Handy.jpg"
+  },
+  {
+   "id": "m_rionegro",
+   "commons": "Amazonia - Rio Negro - Manaus - Seca - Floresta Amazonica - Brasil (5166408697).jpg"
+  },
+  {
+   "id": "m_saojose",
+   "commons": "Igreja matriz de Aquiraz 10.jpg"
+  },
+  {
+   "id": "m_senado_a",
+   "commons": "Grandjean de Montigny - Paço do Senado, sala de sessões ordinárias e solenes, Rio de Janeiro.jpg"
+  },
+  {
+   "id": "m_senado_b",
+   "commons": "Grandjean de Montigny - Paço do Senado (desenho F).jpg"
+  },
+  {
+   "id": "m_sinimbu",
+   "commons": "Viscount of sinimbu 1874.JPG"
+  },
+  {
+   "id": "m_sopa",
+   "commons": "Lentil soup in a bowl, top view.jpg"
+  },
+  {
+   "id": "m_vacina",
+   "commons": "The cow pock.jpg"
+  },
+  {
+   "id": "s_walker",
+   "busca": "Gilbert Thomas Walker",
+   "quantos": 14
+  },
+  {
+   "id": "s_cemit",
+   "busca": "Cemitério São João Batista Fortaleza",
+   "quantos": 14
+  },
+  {
+   "id": "s_retir",
+   "busca": "retirantes seca Ceará 1878",
+   "quantos": 14
+  },
+  {
+   "id": "s_retir2",
+   "busca": "Secca do Ceará 1877",
+   "quantos": 14
+  },
+  {
+   "id": "s_cedro",
+   "busca": "Açude Cedro Quixadá",
+   "quantos": 14
+  },
+  {
+   "id": "s_totora",
+   "busca": "caballito de totora Huanchaco",
+   "quantos": 14
+  },
+  {
+   "id": "s_praia",
+   "busca": "Ipanema praia lotada verão",
+   "quantos": 14
+  },
+  {
+   "id": "s_erradic",
+   "busca": "smallpox eradication 1980",
+   "quantos": 14
+  },
+  {
+   "id": "s_virus",
+   "busca": "variola virus electron micrograph",
+   "quantos": 14
+  },
+  {
+   "id": "s_tempest",
+   "busca": "supercell storm cloud shelf cloud Brazil",
+   "quantos": 14
+  },
+  {
+   "id": "s_fortal",
+   "busca": "Fortaleza Ceará 1900 praça fotografia",
+   "quantos": 14
+  },
+  {
+   "id": "s_nino82",
+   "busca": "El Niño 1982 1983 sea surface temperature",
+   "quantos": 14
+  },
+  {
+   "id": "s_estrada",
+   "busca": "rodovia sertão Ceará",
+   "quantos": 14
+  },
+  {
+   "id": "s_chuvasul",
+   "busca": "enchente Rio Grande do Sul rio Taquari",
+   "quantos": 14
+  },
+  {
+   "id": "s_calc",
+   "busca": "ledger handwritten meteorological observations 1900",
+   "quantos": 14
+  },
+  {
+   "id": "crw_20260615",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20260615.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crwb_20260615",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20260615.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crw_20260815",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20260815.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crwb_20260815",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20260815.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crw_20261015",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261015.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crwb_20261015",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261015.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crw_20261120",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261120.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crwb_20261120",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261120.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crw_20251224",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2025/ct5km_ssta_v3.1_global_20251224.png",
+   "autor": "NOAA Coral Reef Watch"
+  },
+  {
+   "id": "crwb_20251224",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2025/ct5km_ssta_v3.1_global_20251224.png",
+   "autor": "NOAA Coral Reef Watch"
+  }
+ ]
+}
