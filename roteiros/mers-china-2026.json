@@ -1,0 +1,956 @@
+{
+ "titulo": "A gripe do camelo voltou: 3 casos, 1 morte e nenhum camelo",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P",
+  "nara": "tafm7ExcoJRarAhYvRDv",
+  "nino": "zJ72ys7tsUtDi2rbhNPg",
+  "teo": "7i7dgyCkKt4c16dLtwT3"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly",
+  "nara": "Dra. Nara",
+  "nino": "Vô Nino",
+  "teo": "Téo"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "De cada dez pessoas que esse vírus infecta, quase quatro morrem.",
+   "fala_voz": "De cada dez pessoas que esse vírus infecta, quase quatro morrem.",
+   "pausa": 0.7,
+   "cena": 1,
+   "secao": "abre"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele circula desde 2012. Catorze anos.",
+   "fala_voz": "Ele circula desde dois mil e doze. Catorze anos.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E nunca virou pandemia. Nenhuma vez.",
+   "fala_voz": "E nunca virou pandemia. Nenhuma vez.",
+   "pausa": 0.9,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "As duas coisas têm a mesma explicação. Uma só.",
+   "fala_voz": "As duas coisas têm a mesma explicação. Uma só.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E eu só entendi ela esse mês, por causa de três pessoas numa cidade da China.",
+   "fala_voz": "E eu só entendi ela esse mês, por causa de três pessoas numa cidade da China.",
+   "pausa": 1.0,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "2 de dezembro de 2026. Num hospital de Urumqi, no noroeste da China, morre uma mulher de 79 anos.",
+   "fala_voz": "Dois de dezembro de dois mil e vinte e seis. Num hospital de Urumqi, no noroeste da China, morre uma mulher de setenta e nove anos.",
+   "pausa": 0.5,
+   "cena": 2,
+   "secao": "tres"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Falência de múltiplos órgãos. O exame apontou um coronavírus. Não o da Covid. O outro.",
+   "fala_voz": "Falência de múltiplos órgãos. O exame apontou um coronavírus. Não o da Covid. O outro.",
+   "pausa": 0.7,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dezesseis dias depois, a China avisa a Organização Mundial da Saúde: não era um caso. Eram três.",
+   "fala_voz": "Dezesseis dias depois, a China avisa a Organização Mundial da Saúde: não era um caso. Eram três.",
+   "pausa": 0.6,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aí vem a parte esquisita. Nenhum dos três tinha viajado. Nenhum tinha chegado perto de um camelo.",
+   "fala_voz": "E aí vem a parte esquisita. Nenhum dos três tinha viajado. Nenhum tinha chegado perto de um camelo.",
+   "pausa": 0.4,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "E eles não se conheciam.",
+   "fala_voz": "E eles não se conheciam.",
+   "pausa": 0.8,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Três pessoas, na mesma cidade, com o mesmo vírus de camelo. E nenhum camelo na história.",
+   "fala_voz": "Três pessoas, na mesma cidade, com o mesmo vírus de camelo. E nenhum camelo na história.",
+   "pausa": 1.0,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Esse vírus se chama MERS. E sim, acendeu o alerta no mundo inteiro.",
+   "fala_voz": "Esse vírus se chama Mérs. E sim, acendeu o alerta no mundo inteiro.",
+   "pausa": 0.5,
+   "cena": 3,
+   "secao": "aposta"
+  },
+  {
+   "voz": "tico",
+   "fala": "Peraí, quase quatro em cada dez? Como é que isso não virou pandemia?",
+   "fala_voz": "Peraí, quase quatro em cada dez? Como é que isso não virou pandemia?",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque o que faz ele matar tanto é, exatamente, o que faz ele contagiar tão pouco.",
+   "fala_voz": "Porque o que faz ele matar tanto é, exatamente, o que faz ele contagiar tão pouco.",
+   "pausa": 0.7,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "E é a coisa mais interessante que eu li esse ano.",
+   "fala_voz": "E é a coisa mais interessante que eu li esse ano.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem mais. Esse vírus já tem um parente morando no Brasil. Num bicho que talvez esteja no telhado da sua casa agora.",
+   "fala_voz": "Tem mais. Esse vírus já tem um parente morando no Brasil. Num bicho que talvez esteja no telhado da sua casa agora.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "polly",
+   "fala": "No MEU telhado?",
+   "fala_voz": "No MEU telhado?",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Calma que eu explico. Tudo com o que a OMS confirmou, o que ela ainda não sabe, e a data de cada número.",
+   "fala_voz": "Calma que eu explico. Tudo com o que a ó eme ésse confirmou, o que ela ainda não sabe, e a data de cada número.",
+   "pausa": 0.8,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Urumqi é a capital de Xinjiang, lá no noroeste da China.",
+   "fala_voz": "Urumqi é a capital de Xinjiang, lá no noroeste da China.",
+   "pausa": 0.5,
+   "cena": 4,
+   "secao": "cidade"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os três doentes foram internados em novembro, em hospitais da cidade.",
+   "fala_voz": "Os três doentes foram internados em novembro, em hospitais da cidade.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um homem de 54 anos, com pneumonia nos dois pulmões. Ele se recuperou.",
+   "fala_voz": "Um homem de cinquenta e quatro anos, com pneumonia nos dois pulmões. Ele se recuperou.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma mulher de 83 anos, que melhorou mas seguiu internada.",
+   "fala_voz": "Uma mulher de oitenta e três anos, que melhorou mas seguiu internada.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a mulher de 79, que foi pra UTI no fim de novembro. Ela morreu em 2 de dezembro.",
+   "fala_voz": "E a mulher de setenta e nove, que foi pra ú tê í no fim de novembro. Ela morreu em dois de dezembro.",
+   "pausa": 0.7,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Todos os três tinham mais de 50 anos e doença crônica. Nenhum deles trabalhava em saúde.",
+   "fala_voz": "Todos os três tinham mais de cinquenta anos e doença crônica. Nenhum deles trabalhava em saúde.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "As duas mulheres foram parar no mesmo hospital. Mas em andares diferentes, com equipes diferentes.",
+   "fala_voz": "As duas mulheres foram parar no mesmo hospital. Mas em andares diferentes, com equipes diferentes.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aí começou o trabalho de formiga. A China rastreou 367 contatos.",
+   "fala_voz": "Aí começou o trabalho de formiga. A China rastreou trezentos e sessenta e sete contatos.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cento e vinte e quatro deles de contato próximo. E 81 desses eram profissionais de saúde.",
+   "fala_voz": "Cento e vinte e quatro deles de contato próximo. E oitenta e um desses eram profissionais de saúde.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até 16 de dezembro, 281 pessoas já tinham cumprido os 14 dias de observação.",
+   "fala_voz": "Até dezesseis de dezembro, duzentas e oitenta e uma pessoas já tinham cumprido os catorze dias de observação.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nenhum caso novo. Nenhum.",
+   "fala_voz": "Nenhum caso novo. Nenhum.",
+   "pausa": 0.9,
+   "cena": 4
+  },
+  {
+   "voz": "teo",
+   "fala": "Peraí. O vírus matou e parou?",
+   "fala_voz": "Peraí. O vírus matou e parou?",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Parou. E é isso que esse vídeo vai explicar.",
+   "fala_voz": "Parou. E é isso que esse vídeo vai explicar.",
+   "pausa": 0.8,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra entender, a gente precisa voltar catorze anos.",
+   "fala_voz": "Pra entender, a gente precisa voltar catorze anos.",
+   "pausa": 0.5,
+   "cena": 5,
+   "secao": "dono"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Junho de 2012, cidade de Jidá, na Arábia Saudita. Um homem de 60 anos morre com os pulmões falhando.",
+   "fala_voz": "Junho de dois mil e doze, cidade de Jidá, na Arábia Saudita. Um homem de sessenta anos morre com os pulmões falhando.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um virologista egípcio que trabalhava no hospital, Ali Mohamed Zaki, isola um coronavírus que ninguém tinha visto.",
+   "fala_voz": "Um virologista egípcio que trabalhava no hospital, Ali Mohamed Zaki, isola um coronavírus que ninguém tinha visto.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E faz uma coisa que mudou tudo: em setembro, ele escreve numa lista de e-mails de médicos do mundo inteiro, a ProMED.",
+   "fala_voz": "E faz uma coisa que mudou tudo: em setembro, ele escreve numa lista de ê-mails de médicos do mundo inteiro, a Prô-méd.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um e-mail. Foi assim que o mundo ficou sabendo.",
+   "fala_voz": "Um ê-mail. Foi assim que o mundo ficou sabendo.",
+   "pausa": 0.7,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois descobriram que os primeiros casos conhecidos tinham sido meses antes, na Jordânia, e ninguém tinha percebido.",
+   "fala_voz": "Depois descobriram que os primeiros casos conhecidos tinham sido meses antes, na Jordânia, e ninguém tinha percebido.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "nino",
+   "fala": "E o dono do vírus, descobriram também.",
+   "fala_voz": "E o dono do vírus, descobriram também.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O dromedário. O camelo de uma corcova só.",
+   "fala_voz": "O dromedário. O camelo de uma corcova só.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Oriente Médio, mais de 90% dos camelos adultos já tiveram esse vírus. Em algum momento da vida.",
+   "fala_voz": "No Oriente Médio, mais de noventa por cento dos camelos adultos já tiveram esse vírus. Em algum momento da vida.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no camelo é um resfriado. Escorre o nariz do bicho e passa.",
+   "fala_voz": "E no camelo é um resfriado. Escorre o nariz do bicho e passa.",
+   "pausa": 0.8,
+   "cena": 5
+  },
+  {
+   "voz": "nino",
+   "fala": "Tanto que o apelido pegou: gripe do camelo.",
+   "fala_voz": "Tanto que o apelido pegou: gripe do camelo.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na gente é outra história. Do primeiro caso até 20 de dezembro deste ano, o mundo contou 2.649 casos confirmados.",
+   "fala_voz": "Na gente é outra história. Do primeiro caso até vinte de dezembro deste ano, o mundo contou dois mil, seiscentos e quarenta e nove casos confirmados.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E 967 mortes. Isso dá perto de 37% dos casos notificados.",
+   "fala_voz": "E novecentas e sessenta e sete mortes. Isso dá perto de trinta e sete por cento dos casos notificados.",
+   "pausa": 0.7,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Entre os coronavírus que já chegaram na gente, esse é o mais letal que a gente conhece.",
+   "fala_voz": "Entre os coronavírus que já chegaram na gente, esse é o mais letal que a gente conhece.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E olha que a OMS avisa: esses 37% provavelmente estão superestimados, porque caso leve escapa da conta.",
+   "fala_voz": "E olha que a ó eme ésse avisa: esses trinta e sete por cento provavelmente estão superestimados, porque caso leve escapa da conta.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Vinte e sete países já notificaram casos. A maioria esmagadora na Península Arábica.",
+   "fala_voz": "Vinte e sete países já notificaram casos. A maioria esmagadora na Península Arábica.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E até hoje, catorze anos depois, não existe vacina aprovada nem remédio que ataque o vírus.",
+   "fala_voz": "E até hoje, catorze anos depois, não existe vacina aprovada nem remédio que ataque o vírus.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem vacina em teste. Nenhuma aprovada.",
+   "fala_voz": "Tem vacina em teste. Nenhuma aprovada.",
+   "pausa": 0.8,
+   "cena": 5
+  },
+  {
+   "voz": "nara",
+   "fala": "Mas tem um número nessa conta que não fecha.",
+   "fala_voz": "Mas tem um número nessa conta que não fecha.",
+   "pausa": 0.7,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Dra. Nara tá certa. Se esse vírus mata quase quatro em cada dez, por que ele não tomou o mundo?",
+   "fala_voz": "A doutora Nara tá certa. Se esse vírus mata quase quatro em cada dez, por que ele não tomou o mundo?",
+   "pausa": 0.5,
+   "cena": 6,
+   "secao": "coreia"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque ele já tentou. E quase conseguiu.",
+   "fala_voz": "Porque ele já tentou. E quase conseguiu.",
+   "pausa": 0.7,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Maio de 2015. Um homem volta pra Coreia do Sul, depois de uma viagem pelo Oriente Médio.",
+   "fala_voz": "Maio de dois mil e quinze. Um homem volta pra Coreia do Sul, depois de uma viagem pelo Oriente Médio.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele adoece, procura atendimento, não acham nada, ele troca de hospital. E de novo. E de novo.",
+   "fala_voz": "Ele adoece, procura atendimento, não acham nada, ele troca de hospital. E de novo. E de novo.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só no dia 20 de maio alguém pensou em MERS, e pediu o exame.",
+   "fala_voz": "Só no dia vinte de maio alguém pensou em Mérs, e pediu o exame.",
+   "pausa": 0.7,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "O resultado daquele mês e meio: 186 casos e 38 mortes.",
+   "fala_voz": "O resultado daquele mês e meio: cento e oitenta e seis casos e trinta e oito mortes.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E dezesseis mil novecentas e noventa e três pessoas, em quarentena de catorze dias.",
+   "fala_voz": "E dezesseis mil novecentas e noventa e três pessoas, em quarentena de catorze dias.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tudo isso a partir de um viajante. Um.",
+   "fala_voz": "Tudo isso a partir de um viajante. Um.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E dos 186 casos daquele surto, 185 foram na Coreia. E um na China.",
+   "fala_voz": "E dos cento e oitenta e seis casos daquele surto, cento e oitenta e cinco foram na Coreia. E um na China.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Era o único caso que a China tinha. Por isso agora se diz: o primeiro desde 2015.",
+   "fala_voz": "Era o único caso que a China tinha. Por isso agora se diz: o primeiro desde dois mil e quinze.",
+   "pausa": 0.8,
+   "cena": 6
+  },
+  {
+   "voz": "teo",
+   "fala": "Então ele espalha!",
+   "fala_voz": "Então ele espalha!",
+   "pausa": 0.4,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Espalha. Mas repara onde: hospital, hospital, hospital.",
+   "fala_voz": "Espalha. Mas repara onde: hospital, hospital, hospital.",
+   "pausa": 0.7,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E é aqui que essa história vira.",
+   "fala_voz": "E é aqui que essa história vira.",
+   "pausa": 0.9,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Todo vírus precisa de uma fechadura pra entrar na nossa célula. Uma proteína na superfície dela.",
+   "fala_voz": "Todo vírus precisa de uma fechadura pra entrar na nossa célula. Uma proteína na superfície dela.",
+   "pausa": 0.5,
+   "cena": 7,
+   "secao": "porta"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A fechadura da Covid tem nome: ACE2.",
+   "fala_voz": "A fechadura da Covid tem nome: a cê ê dois.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A do MERS é outra. Chama DPP4.",
+   "fala_voz": "A do Mérs é outra. Chama dê pê pê quatro.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o DPP4 da gente está, pro vírus, no lugar errado.",
+   "fala_voz": "E o dê pê pê quatro da gente está, pro vírus, no lugar errado.",
+   "pausa": 0.8,
+   "cena": 7
+  },
+  {
+   "voz": "nara",
+   "fala": "Ele quase não aparece no nariz e na garganta. Ele mora lá embaixo, no fim do pulmão.",
+   "fala_voz": "Ele quase não aparece no nariz e na garganta. Ele mora lá embaixo, no fim do pulmão.",
+   "pausa": 0.7,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Para e pensa no que isso significa.",
+   "fala_voz": "Para e pensa no que isso significa.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A parte de cima do nosso aparelho respiratório é a que espirra, tosse e fala. É de lá que vírus sai pro mundo.",
+   "fala_voz": "A parte de cima do nosso aparelho respiratório é a que espirra, tosse e fala. É de lá que vírus sai pro mundo.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E é justamente ali que esse vírus tem dificuldade de se instalar.",
+   "fala_voz": "E é justamente ali que esse vírus tem dificuldade de se instalar.",
+   "pausa": 0.7,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra ele chegar no fundo do seu pulmão, precisa de muito vírus, muito perto, por muito tempo.",
+   "fala_voz": "Pra ele chegar no fundo do seu pulmão, precisa de muito vírus, muito perto, por muito tempo.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tipo um quarto de hospital, com um doente grave tossindo do lado.",
+   "fala_voz": "Tipo um quarto de hospital, com um doente grave tossindo do lado.",
+   "pausa": 0.8,
+   "cena": 7
+  },
+  {
+   "voz": "nara",
+   "fala": "E quando ele chega lá no fundo, não é resfriado. É pneumonia.",
+   "fala_voz": "E quando ele chega lá no fundo, não é resfriado. É pneumonia.",
+   "pausa": 0.7,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os pesquisadores que mapearam essa fechadura acham o seguinte: é daí que vem tudo.",
+   "fala_voz": "E os pesquisadores que mapearam essa fechadura acham o seguinte: é daí que vem tudo.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mata muito porque vai fundo. Contagia pouco porque vai fundo.",
+   "fala_voz": "Mata muito porque vai fundo. Contagia pouco porque vai fundo.",
+   "pausa": 0.9,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora volta pro camelo.",
+   "fala_voz": "E agora volta pro camelo.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "No camelo, essa fechadura fica em cima. No nariz.",
+   "fala_voz": "No camelo, essa fechadura fica em cima. No nariz.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "tico",
+   "fala": "Ah! Por isso lá é só um resfriado.",
+   "fala_voz": "Ah! Por isso lá é só um resfriado.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E por isso o camelo passa pro outro camelo o dia inteiro, sem ninguém notar.",
+   "fala_voz": "E por isso o camelo passa pro outro camelo o dia inteiro, sem ninguém notar.",
+   "pausa": 0.7,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A diferença entre um resfriado de camelo e uma pneumonia humana, é o andar do prédio.",
+   "fala_voz": "A diferença entre um resfriado de camelo e uma pneumonia humana, é o andar do prédio.",
+   "pausa": 1.0,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, a pergunta que você já deve estar fazendo. E o Brasil nisso tudo?",
+   "fala_voz": "Agora, a pergunta que você já deve estar fazendo. E o Brasil nisso tudo?",
+   "pausa": 0.5,
+   "cena": 8,
+   "secao": "aqui"
+  },
+  {
+   "voz": "narrador",
+   "fala": "São 27 países, diz a OMS, que já notificaram pelo menos um caso de MERS.",
+   "fala_voz": "São vinte e sete países, diz a ó eme ésse, que já notificaram pelo menos um caso de Mérs.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita sozinha notificou 84% de todos eles.",
+   "fala_voz": "Mais de nove em cada dez casos vieram da Península Arábica. E a Arábia Saudita sozinha notificou oitenta e quatro por cento de todos eles.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aqui no Brasil, até hoje, nenhum caso confirmado.",
+   "fala_voz": "E aqui no Brasil, até hoje, nenhum caso confirmado.",
+   "pausa": 0.8,
+   "cena": 8
+  },
+  {
+   "voz": "tico",
+   "fala": "Ufa.",
+   "fala_voz": "Ufa.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas tem uma coisa que mora aqui. E isso quase ninguém contou.",
+   "fala_voz": "Mas tem uma coisa que mora aqui. E isso quase ninguém contou.",
+   "pausa": 0.7,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Janeiro de 2025. Pesquisadores de São Paulo e do Ceará, junto com a Universidade de Hong Kong, publicam um estudo.",
+   "fala_voz": "Janeiro de dois mil e vinte e cinco. Pesquisadores de São Paulo e do Ceará, junto com a Universidade de Hong Kong, publicam um estudo.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Eles tinham recolhido, em 2022 e 2023, 423 amostras de morcego no Ceará. Dezesseis espécies diferentes.",
+   "fala_voz": "Eles tinham recolhido, em dois mil e vinte e dois e dois mil e vinte e três, quatrocentas e vinte e três amostras de morcego no Ceará. Dezesseis espécies diferentes.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em cinco desses morcegos apareceram sete coronavírus distintos.",
+   "fala_voz": "Em cinco desses morcegos apareceram sete coronavírus distintos.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E um deles é da mesma turma do MERS. É o primeiro genoma de um parente do MERS, montado na América do Sul.",
+   "fala_voz": "E um deles é da mesma turma do Mérs. É o primeiro genoma de um parente do Mérs, montado na América do Sul.",
+   "pausa": 0.9,
+   "cena": 8
+  },
+  {
+   "voz": "polly",
+   "fala": "Espera. Que morcego é esse?",
+   "fala_voz": "Espera. Que morcego é esse?",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Molossus molossus. Morcego insetívoro. Aquele pequenininho que mora em forro de telhado no Nordeste.",
+   "fala_voz": "Molossus molossus. Morcego insetívoro. Aquele pequenininho que mora em forro de telhado no Nordeste.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não é vampiro, não bebe sangue. Ele come inseto. Mosquito, inclusive.",
+   "fala_voz": "Não é vampiro, não bebe sangue. Ele come inseto. Mosquito, inclusive.",
+   "pausa": 0.7,
+   "cena": 8
+  },
+  {
+   "voz": "polly",
+   "fala": "Então ele tá do nosso lado.",
+   "fala_voz": "Então ele tá do nosso lado.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tá. E antes que apareça gente querendo caçar morcego por causa desse vídeo: não faz isso.",
+   "fala_voz": "Tá. E antes que apareça gente querendo caçar morcego por causa desse vídeo: não faz isso.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O manual dos centros de zoonoses manda fechar a entrada, com gente treinada, depois que eles saem pra caçar. Vassoura e veneno só pioram.",
+   "fala_voz": "O manual dos centros de zoonoses manda fechar a entrada, com gente treinada, depois que eles saem pra caçar. Vassoura e veneno só pioram.",
+   "pausa": 0.8,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o achado, em si, não quer dizer que esse primo infecta gente. Ninguém disse isso.",
+   "fala_voz": "E o achado, em si, não quer dizer que esse primo infecta gente. Ninguém disse isso.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E primo é força de expressão: o genoma dele bate uns 72% com o do MERS.",
+   "fala_voz": "E primo é força de expressão: o genoma dele bate uns setenta e dois por cento com o do Mérs.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que eles viram foi um pedaço da proteína de encaixe. Um pedaço que sugere alguma capacidade de se ligar.",
+   "fala_voz": "O que eles viram foi um pedaço da proteína de encaixe. Um pedaço que sugere alguma capacidade de se ligar.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então levaram a pergunta pra um laboratório de alta segurança, em Hong Kong. Esse vírus consegue entrar numa célula humana?",
+   "fala_voz": "Então levaram a pergunta pra um laboratório de alta segurança, em Hong Kong. Esse vírus consegue entrar numa célula humana?",
+   "pausa": 0.8,
+   "cena": 8
+  },
+  {
+   "voz": "nara",
+   "fala": "E isso, ó, isso é vigilância funcionando. É notícia boa, não ruim.",
+   "fala_voz": "E isso, ó, isso é vigilância funcionando. É notícia boa, não ruim.",
+   "pausa": 0.9,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de Urumqi?",
+   "fala_voz": "Agora, a pergunta que ficou lá atrás. De onde saíram os três casos de Urumqi?",
+   "pausa": 0.5,
+   "cena": 9,
+   "secao": "fonte"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Existe uma pista. Uma só.",
+   "fala_voz": "Existe uma pista. Uma só.",
+   "pausa": 0.7,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Leram o genoma do vírus da mulher que morreu. Ele é 99,87% idêntico a um vírus achado em camelo no Cazaquistão, em dezembro de 2025.",
+   "fala_voz": "Leram o genoma do vírus da mulher que morreu. Ele é noventa e nove vírgula oitenta e sete por cento idêntico a um vírus achado em camelo no Cazaquistão, em dezembro de dois mil e vinte e cinco.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Cazaquistão faz fronteira com Xinjiang. Mas aquele camelo estava a uns três mil quilômetros de Urumqi.",
+   "fala_voz": "O Cazaquistão faz fronteira com Xinjiang. Mas aquele camelo estava a uns três mil quilômetros de Urumqi.",
+   "pausa": 0.7,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E parecido não é prova de origem. A OMS fala isso com todas as letras.",
+   "fala_voz": "E parecido não é prova de origem. A ó eme ésse fala isso com todas as letras.",
+   "pausa": 0.8,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "No dia 23 de dezembro, o grupo de especialistas em vírus da OMS se reuniu.",
+   "fala_voz": "No dia vinte e três de dezembro, o grupo de especialistas em vírus da ó eme ésse se reuniu.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A China apresentou os resultados de laboratório.",
+   "fala_voz": "A China apresentou os resultados de laboratório.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um integrante do grupo, da Arábia Saudita, que é de onde vem a maior parte dos casos do mundo, contou a experiência de lá.",
+   "fala_voz": "Um integrante do grupo, da Arábia Saudita, que é de onde vem a maior parte dos casos do mundo, contou a experiência de lá.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a OMS chamou um especialista do Cazaquistão, pra falar do MERS nos camelos de lá.",
+   "fala_voz": "E a ó eme ésse chamou um especialista do Cazaquistão, pra falar do Mérs nos camelos de lá.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "No dia 24 saiu o comunicado. A conclusão, por enquanto: a fonte da infecção continua desconhecida.",
+   "fala_voz": "No dia vinte e quatro saiu o comunicado. A conclusão, por enquanto: a fonte da infecção continua desconhecida.",
+   "pausa": 0.8,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem uma frase da OMS que eu acho que resume tudo.",
+   "fala_voz": "E tem uma frase da ó eme ésse que eu acho que resume tudo.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Como ninguém sabe de onde veio, não dá pra descartar que exista alguma transmissão passando despercebida.",
+   "fala_voz": "Como ninguém sabe de onde veio, não dá pra descartar que exista alguma transmissão passando despercebida.",
+   "pausa": 0.8,
+   "cena": 9
+  },
+  {
+   "voz": "teo",
+   "fala": "Ué. Então é grave.",
+   "fala_voz": "Ué. Então é grave.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "É sério. Não é o mesmo que grave.",
+   "fala_voz": "É sério. Não é o mesmo que grave.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A OMS não recomenda restrição de viagem, nem de comércio com a China.",
+   "fala_voz": "A ó eme ésse não recomenda restrição de viagem, nem de comércio com a China.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a China está revendo, nos hospitais de Urumqi, os casos de pneumonia. Pra ver se escapou alguém.",
+   "fala_voz": "E a China está revendo, nos hospitais de Urumqi, os casos de pneumonia. Pra ver se escapou alguém.",
+   "pausa": 0.7,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma coisa só mudaria o jogo de verdade: se esse vírus aprendesse a morar no nariz.",
+   "fala_voz": "Uma coisa só mudaria o jogo de verdade: se esse vírus aprendesse a morar no nariz.",
+   "pausa": 0.8,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem alcança. E para.",
+   "fala_voz": "Enquanto a fechadura dele continuar no fim do pulmão, ele mata quem alcança. E para.",
+   "pausa": 1.0,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Olha de novo o número. Trezentas e sessenta e sete pessoas foram rastreadas, em volta desses três doentes.",
+   "fala_voz": "Olha de novo o número. Trezentas e sessenta e sete pessoas foram rastreadas, em volta desses três doentes.",
+   "pausa": 0.5,
+   "cena": 10,
+   "secao": "volta"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até 16 de dezembro, duzentas e oitenta e uma já tinham fechado os catorze dias.",
+   "fala_voz": "Até dezesseis de dezembro, duzentas e oitenta e uma já tinham fechado os catorze dias.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nenhum caso novo.",
+   "fala_voz": "Nenhum caso novo.",
+   "pausa": 0.8,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E isso não é sorte. É metade biologia e metade gente trabalhando.",
+   "fala_voz": "E isso não é sorte. É metade biologia e metade gente trabalhando.",
+   "pausa": 0.5,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Alguém ligando pro contato no dia um. No dia dois. Até o dia catorze.",
+   "fala_voz": "Alguém ligando pro contato no dia um. No dia dois. Até o dia catorze.",
+   "pausa": 0.7,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Brasil, quem liga é a vigilância epidemiológica, do município e do estado.",
+   "fala_voz": "No Brasil, quem liga é a vigilância epidemiológica, do município e do estado.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E quem faz o exame é o laboratório estadual, o Lacen.",
+   "fala_voz": "E quem faz o exame é o laboratório estadual, o Lácen.",
+   "pausa": 0.5,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi de um deles, no Ceará, que saíram as amostras do morcego com o primo do MERS.",
+   "fala_voz": "Foi de um deles, no Ceará, que saíram as amostras do morcego com o primo do Mérs.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "A mesma ciência que descobre o vírus é a que segura ele.",
+   "fala_voz": "A mesma ciência que descobre o vírus é a que segura ele.",
+   "pausa": 0.9,
+   "cena": 10
+  },
+  {
+   "voz": "nino",
+   "fala": "Pode checar: é tudo verdade.",
+   "fala_voz": "Pode checar: é tudo verdade.",
+   "pausa": 0.7,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Esses números são os que a OMS tinha publicado, até 26 de dezembro de 2026. Se mudar, eu volto aqui nos comentários pra avisar.",
+   "fala_voz": "Esses números são os que a ó eme ésse tinha publicado, até vinte e seis de dezembro de dois mil e vinte e seis. Se mudar, eu volto aqui nos comentários pra avisar.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Me conta uma coisa: você já tinha ouvido falar em gripe do camelo? E se inscreve, que de cinco em cinco dias tem história nova por aqui.",
+   "fala_voz": "Me conta uma coisa: você já tinha ouvido falar em gripe do camelo? E se inscreve, que de cinco em cinco dias tem história nova por aqui.",
+   "pausa": 0.4,
+   "cena": 10
+  }
+ ]
+}
