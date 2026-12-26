@@ -1,0 +1,18 @@
+{
+ "video": "mers",
+ "itens": [
+  {"id": "v1", "commons": "MERS Virus Particles (43761510372).jpg"},
+  {"id": "virusb",   "busca": "coronavirus electron micrograph NIAID", "quantos": 40},
+  {"id": "virusc",   "busca": "MERS-CoV", "quantos": 40},
+  {"id": "camelob",  "busca": "dromedary camel head portrait", "quantos": 40},
+  {"id": "cameloc",  "busca": "camelus dromedarius", "quantos": 40},
+  {"id": "morcegob", "busca": "Molossus bat", "quantos": 40},
+  {"id": "morcegoc", "busca": "free-tailed bat roost", "quantos": 40},
+  {"id": "ceara",    "busca": "Fortaleza Ceará", "quantos": 30},
+  {"id": "swab",     "busca": "laboratory technician pipette samples", "quantos": 30},
+  {"id": "cazaqb",   "busca": "Kazakhstan camel", "quantos": 30},
+  {"id": "xinjiang", "busca": "Xinjiang street scene", "quantos": 30},
+  {"id": "hk",       "busca": "University of Hong Kong campus", "quantos": 20},
+  {"id": "mundo",    "busca": "Arabian Peninsula satellite", "quantos": 20}
+ ]
+}
