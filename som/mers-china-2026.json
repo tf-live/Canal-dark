@@ -1,0 +1,2541 @@
+{
+ "video": "mers-china-2026",
+ "canal": "dark",
+ "duracao": 798.899,
+ "semente": 57,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 4.882,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 6.442,
+   "de": 5.182,
+   "ate": 9.039,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 10.816,
+   "de": 9.216,
+   "ate": 12.195,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 14.717,
+   "de": 12.497,
+   "ate": 15.834,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 18.583,
+   "de": 16.063,
+   "ate": 23.39,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 31.13,
+   "de": 23.39,
+   "ate": 31.68,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 39.99,
+   "de": 31.87,
+   "ate": 38.368,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 47.33,
+   "de": 38.59,
+   "ate": 45.537,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 54.876,
+   "de": 45.776,
+   "ate": 52.338,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 61.91,
+   "de": 52.45,
+   "ate": 54.202,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 64.318,
+   "de": 54.458,
+   "ate": 61.279,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_01.mp3",
+   "em": 72.849,
+   "de": 61.529,
+   "ate": 66.72,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/mers-china-2026/parte_02.mp3",
+   "em": 78.54,
+   "de": 0.0,
+   "ate": 4.16,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_03.mp3",
+   "em": 83.216,
+   "de": 0.036,
+   "ate": 6.421,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_03.mp3",
+   "em": 90.337,
+   "de": 6.697,
+   "ate": 9.622,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_03.mp3",
+   "em": 93.7,
+   "de": 9.94,
+   "ate": 18.207,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/mers-china-2026/parte_04.mp3",
+   "em": 102.58,
+   "de": 0.0,
+   "ate": 1.36,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 104.42,
+   "de": 0.0,
+   "ate": 7.678,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 113.366,
+   "de": 8.086,
+   "ate": 12.446,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 118.07,
+   "de": 12.69,
+   "ate": 16.796,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 122.569,
+   "de": 16.989,
+   "ate": 22.386,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 128.196,
+   "de": 22.616,
+   "ate": 26.769,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 132.603,
+   "de": 26.943,
+   "ate": 33.437,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 22
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 139.822,
+   "de": 33.702,
+   "ate": 39.98,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 146.649,
+   "de": 40.269,
+   "ate": 46.338,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 153.285,
+   "de": 46.505,
+   "ate": 52.99,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 160.09,
+   "de": 52.99,
+   "ate": 59.167,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 166.596,
+   "de": 59.396,
+   "ate": 66.231,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_05.mp3",
+   "em": 174.07,
+   "de": 66.35,
+   "ate": 68.769,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/mers-china-2026/parte_06.mp3",
+   "em": 177.5,
+   "de": 0.0,
+   "ate": 2.914,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 180.983,
+   "de": 0.043,
+   "ate": 2.943,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 185.255,
+   "de": 3.215,
+   "ate": 6.654,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 189.123,
+   "de": 6.863,
+   "ate": 15.129,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 197.857,
+   "de": 15.257,
+   "ate": 22.745,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 205.807,
+   "de": 22.867,
+   "ate": 30.876,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 214.307,
+   "de": 31.107,
+   "ate": 34.183,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_07.mp3",
+   "em": 218.05,
+   "de": 34.27,
+   "ate": 41.799,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 36
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/mers-china-2026/parte_08.mp3",
+   "em": 226.3,
+   "de": 0.0,
+   "ate": 2.88,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_09.mp3",
+   "em": 229.66,
+   "de": 0.0,
+   "ate": 3.243,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_09.mp3",
+   "em": 233.284,
+   "de": 3.624,
+   "ate": 10.941,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_09.mp3",
+   "em": 241.144,
+   "de": 11.184,
+   "ate": 15.555,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/mers-china-2026/parte_10.mp3",
+   "em": 246.44,
+   "de": 0.0,
+   "ate": 3.253,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 250.4,
+   "de": 0.0,
+   "ate": 10.139,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 260.987,
+   "de": 10.227,
+   "ate": 17.369,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 268.912,
+   "de": 17.572,
+   "ate": 23.093,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 275.041,
+   "de": 23.261,
+   "ate": 32.31,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 284.589,
+   "de": 32.509,
+   "ate": 37.683,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 290.137,
+   "de": 37.817,
+   "ate": 43.409,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_11.mp3",
+   "em": 296.079,
+   "de": 43.579,
+   "ate": 46.428,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/mers-china-2026/parte_12.mp3",
+   "em": 299.86,
+   "de": 0.0,
+   "ate": 3.12,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 304.46,
+   "de": 0.0,
+   "ate": 6.288,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 311.256,
+   "de": 6.536,
+   "ate": 9.518,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 315.088,
+   "de": 10.148,
+   "ate": 16.375,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 321.729,
+   "de": 16.609,
+   "ate": 23.622,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 329.157,
+   "de": 23.817,
+   "ate": 28.51,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 334.389,
+   "de": 28.749,
+   "ate": 34.677,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 340.764,
+   "de": 34.824,
+   "ate": 39.624,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 346.121,
+   "de": 39.781,
+   "ate": 43.243,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 350.037,
+   "de": 43.497,
+   "ate": 49.194,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_13.mp3",
+   "em": 356.256,
+   "de": 49.416,
+   "ate": 57.034,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/mers-china-2026/parte_14.mp3",
+   "em": 364.84,
+   "de": 0.0,
+   "ate": 1.816,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 60
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 367.16,
+   "de": 0.0,
+   "ate": 5.66,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 373.339,
+   "de": 5.879,
+   "ate": 7.862,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 376.791,
+   "de": 8.131,
+   "ate": 14.45,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 383.633,
+   "de": 14.673,
+   "ate": 18.425,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 387.853,
+   "de": 18.593,
+   "ate": 21.913,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_15.mp3",
+   "em": 391.757,
+   "de": 22.097,
+   "ate": 26.368,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/mers-china-2026/parte_16.mp3",
+   "em": 396.94,
+   "de": 0.0,
+   "ate": 6.131,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 67
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_17.mp3",
+   "em": 403.88,
+   "de": 0.0,
+   "ate": 2.606,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_17.mp3",
+   "em": 406.92,
+   "de": 2.92,
+   "ate": 10.645,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_17.mp3",
+   "em": 415.117,
+   "de": 10.817,
+   "ate": 15.018,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_17.mp3",
+   "em": 419.892,
+   "de": 15.212,
+   "ate": 21.84,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_17.mp3",
+   "em": 426.785,
+   "de": 22.005,
+   "ate": 26.261,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/mers-china-2026/parte_18.mp3",
+   "em": 431.98,
+   "de": 0.0,
+   "ate": 4.615,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_19.mp3",
+   "em": 437.4,
+   "de": 0.0,
+   "ate": 5.777,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_19.mp3",
+   "em": 443.631,
+   "de": 5.971,
+   "ate": 10.592,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_19.mp3",
+   "em": 449.176,
+   "de": 10.856,
+   "ate": 12.669,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_19.mp3",
+   "em": 451.309,
+   "de": 12.889,
+   "ate": 16.64,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 77
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/mers-china-2026/parte_20.mp3",
+   "em": 455.74,
+   "de": 0.0,
+   "ate": 2.56,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 458.78,
+   "de": 0.0,
+   "ate": 5.117,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 464.422,
+   "de": 5.422,
+   "ate": 10.894,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 471.622,
+   "de": 11.202,
+   "ate": 16.249,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 477.205,
+   "de": 16.605,
+   "ate": 23.226,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 484.27,
+   "de": 23.39,
+   "ate": 34.528,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_21.mp3",
+   "em": 496.126,
+   "de": 34.786,
+   "ate": 38.799,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 84
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/mers-china-2026/parte_22.mp3",
+   "em": 501.02,
+   "de": 0.0,
+   "ate": 0.893,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 85
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_23.mp3",
+   "em": 502.48,
+   "de": 0.0,
+   "ate": 4.763,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 86
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_23.mp3",
+   "em": 508.077,
+   "de": 5.337,
+   "ate": 13.911,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 87
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_23.mp3",
+   "em": 517.159,
+   "de": 14.079,
+   "ate": 24.285,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 88
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_23.mp3",
+   "em": 527.809,
+   "de": 24.429,
+   "ate": 29.054,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 89
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_23.mp3",
+   "em": 532.902,
+   "de": 29.182,
+   "ate": 36.88,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 90
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/mers-china-2026/parte_24.mp3",
+   "em": 541.58,
+   "de": 0.0,
+   "ate": 2.32,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 91
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_25.mp3",
+   "em": 544.38,
+   "de": 0.0,
+   "ate": 7.093,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 92
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_25.mp3",
+   "em": 552.047,
+   "de": 7.247,
+   "ate": 12.216,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 93
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/mers-china-2026/parte_26.mp3",
+   "em": 557.82,
+   "de": 0.0,
+   "ate": 1.92,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 94
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 560.32,
+   "de": 0.0,
+   "ate": 6.206,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 95
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 566.847,
+   "de": 6.427,
+   "ate": 15.63,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 96
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 576.722,
+   "de": 15.822,
+   "ate": 20.926,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 97
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 582.217,
+   "de": 21.137,
+   "ate": 26.954,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 98
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 588.554,
+   "de": 27.134,
+   "ate": 33.992,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 99
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_27.mp3",
+   "em": 595.754,
+   "de": 34.154,
+   "ate": 41.957,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 100
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/mers-china-2026/parte_28.mp3",
+   "em": 604.48,
+   "de": 0.0,
+   "ate": 5.12,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 101
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 611.28,
+   "de": 0.0,
+   "ate": 5.551,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 102
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 617.165,
+   "de": 5.865,
+   "ate": 8.13,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 103
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 620.133,
+   "de": 8.373,
+   "ate": 20.514,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 104
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 633.035,
+   "de": 20.755,
+   "ate": 27.518,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 105
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 640.482,
+   "de": 27.702,
+   "ate": 33.631,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 106
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 647.218,
+   "de": 33.918,
+   "ate": 39.239,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 107
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 652.797,
+   "de": 39.417,
+   "ate": 42.321,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 108
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 656.1,
+   "de": 42.52,
+   "ate": 49.508,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 109
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 663.606,
+   "de": 49.726,
+   "ate": 55.262,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 110
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 669.659,
+   "de": 55.519,
+   "ate": 63.513,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 111
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 678.481,
+   "de": 63.781,
+   "ate": 67.297,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 112
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_29.mp3",
+   "em": 682.554,
+   "de": 67.594,
+   "ate": 74.078,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 113
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/mers-china-2026/parte_30.mp3",
+   "em": 690.0,
+   "de": 0.0,
+   "ate": 1.92,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 114
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 692.4,
+   "de": 0.0,
+   "ate": 2.393,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 115
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 695.408,
+   "de": 2.608,
+   "ate": 7.651,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 116
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 700.797,
+   "de": 7.897,
+   "ate": 13.979,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 117
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 707.386,
+   "de": 14.186,
+   "ate": 20.177,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 118
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 714.145,
+   "de": 20.345,
+   "ate": 25.896,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 119
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 721.197,
+   "de": 26.177,
+   "ate": 32.954,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 120
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 728.222,
+   "de": 33.022,
+   "ate": 38.951,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 121
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 734.438,
+   "de": 39.038,
+   "ate": 40.627,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 122
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 736.795,
+   "de": 40.755,
+   "ate": 45.819,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 123
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 742.335,
+   "de": 45.915,
+   "ate": 50.646,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 124
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 747.742,
+   "de": 50.862,
+   "ate": 55.982,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 125
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 753.309,
+   "de": 56.069,
+   "ate": 59.732,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 126
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 757.516,
+   "de": 59.816,
+   "ate": 65.007,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 127
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_31.mp3",
+   "em": 763.359,
+   "de": 65.099,
+   "ate": 68.998,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 128
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/mers-china-2026/parte_32.mp3",
+   "em": 768.28,
+   "de": 0.0,
+   "ate": 2.56,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 129
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_33.mp3",
+   "em": 771.62,
+   "de": 0.0,
+   "ate": 9.406,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 130
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/mers-china-2026/parte_33.mp3",
+   "em": 781.455,
+   "de": 9.715,
+   "ate": 18.16,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 131
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "estudio",
+   "de": 0,
+   "ate": 18.383,
+   "nivel": -2
+  },
+  {
+   "nome": "rua",
+   "de": 18.383,
+   "ate": 26.417,
+   "nivel": -5
+  },
+  {
+   "nome": "espaco",
+   "de": 26.417,
+   "ate": 30.917,
+   "nivel": 0
+  },
+  {
+   "nome": "rua",
+   "de": 30.917,
+   "ate": 39.917,
+   "nivel": -4
+  },
+  {
+   "nome": "laboratorio",
+   "de": 39.917,
+   "ate": 47.217,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 47.217,
+   "ate": 54.683,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 54.683,
+   "ate": 64.083,
+   "nivel": -6
+  },
+  {
+   "nome": "deserto",
+   "de": 64.083,
+   "ate": 72.667,
+   "nivel": -4
+  },
+  {
+   "nome": "laboratorio",
+   "de": 72.667,
+   "ate": 78.317,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 78.317,
+   "ate": 93.517,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 93.517,
+   "ate": 104.217,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 104.217,
+   "ate": 113.183,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 113.183,
+   "ate": 117.85,
+   "nivel": -3
+  },
+  {
+   "nome": "sala",
+   "de": 117.85,
+   "ate": 122.367,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 122.367,
+   "ate": 139.633,
+   "nivel": -3
+  },
+  {
+   "nome": "sala",
+   "de": 139.633,
+   "ate": 153.083,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 153.083,
+   "ate": 177.283,
+   "nivel": -3
+  },
+  {
+   "nome": "sala",
+   "de": 177.283,
+   "ate": 180.783,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 180.783,
+   "ate": 189.05,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 189.05,
+   "ate": 197.633,
+   "nivel": -5
+  },
+  {
+   "nome": "laboratorio",
+   "de": 197.633,
+   "ate": 205.567,
+   "nivel": -3
+  },
+  {
+   "nome": "escritorio",
+   "de": 205.567,
+   "ate": 217.967,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 217.967,
+   "ate": 229.467,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 229.467,
+   "ate": 250.2,
+   "nivel": -2
+  },
+  {
+   "nome": "estudio",
+   "de": 250.2,
+   "ate": 284.383,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 284.383,
+   "ate": 289.917,
+   "nivel": -4
+  },
+  {
+   "nome": "laboratorio",
+   "de": 289.917,
+   "ate": 304.267,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 304.267,
+   "ate": 311.033,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 311.033,
+   "ate": 321.517,
+   "nivel": -4
+  },
+  {
+   "nome": "sala",
+   "de": 321.517,
+   "ate": 329.083,
+   "nivel": -3
+  },
+  {
+   "nome": "laboratorio",
+   "de": 329.083,
+   "ate": 334.183,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 334.183,
+   "ate": 345.933,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 345.933,
+   "ate": 366.967,
+   "nivel": -4
+  },
+  {
+   "nome": "sala",
+   "de": 366.967,
+   "ate": 373.133,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 373.133,
+   "ate": 376.567,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 376.567,
+   "ate": 403.533,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 403.533,
+   "ate": 426.617,
+   "nivel": -3
+  },
+  {
+   "nome": "sala",
+   "de": 426.617,
+   "ate": 437.2,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 437.2,
+   "ate": 448.95,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 448.95,
+   "ate": 458.633,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 458.633,
+   "ate": 471.45,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 471.45,
+   "ate": 477.067,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 477.067,
+   "ate": 495.933,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 495.933,
+   "ate": 502.283,
+   "nivel": -4
+  },
+  {
+   "nome": "noite",
+   "de": 502.283,
+   "ate": 507.933,
+   "nivel": -4
+  },
+  {
+   "nome": "laboratorio",
+   "de": 507.933,
+   "ate": 516.917,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 516.917,
+   "ate": 527.617,
+   "nivel": -4
+  },
+  {
+   "nome": "noite",
+   "de": 527.617,
+   "ate": 544.183,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 544.183,
+   "ate": 560.117,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 560.117,
+   "ate": 576.483,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 576.483,
+   "ate": 588.283,
+   "nivel": -3
+  },
+  {
+   "nome": "laboratorio",
+   "de": 588.283,
+   "ate": 609.983,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 609.983,
+   "ate": 616.967,
+   "nivel": -5
+  },
+  {
+   "nome": "estudio",
+   "de": 616.967,
+   "ate": 632.833,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 632.833,
+   "ate": 640.283,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 640.283,
+   "ate": 647.05,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 647.05,
+   "ate": 655.883,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 655.883,
+   "ate": 669.483,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 669.483,
+   "ate": 692.2,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 692.2,
+   "ate": 695.183,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 695.183,
+   "ate": 700.567,
+   "nivel": -4
+  },
+  {
+   "nome": "sala",
+   "de": 700.567,
+   "ate": 707.183,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 707.183,
+   "ate": 721.017,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 721.017,
+   "ate": 742.083,
+   "nivel": -3
+  },
+  {
+   "nome": "laboratorio",
+   "de": 742.083,
+   "ate": 747.583,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 747.583,
+   "ate": 757.333,
+   "nivel": -4
+  },
+  {
+   "nome": "noite",
+   "de": 757.333,
+   "ate": 771.417,
+   "nivel": -3
+  },
+  {
+   "nome": "estudio",
+   "de": 771.417,
+   "ate": 781.25,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 781.25,
+   "ate": 798.9,
+   "nivel": -4
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.15,
+   "ate": 17.983,
+   "forca": [
+    0.24,
+    0.42
+   ],
+   "marcos": [
+    6.233,
+    10.583
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "espaco",
+   "de": 26.417,
+   "ate": 30.917,
+   "forca": [
+    0.6,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 31.117,
+   "ate": 72.367,
+   "forca": [
+    0.24,
+    0.42
+   ],
+   "marcos": [
+    47.217,
+    54.683
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 72.667,
+   "ate": 112.883,
+   "forca": [
+    0.3,
+    0.48
+   ],
+   "marcos": [
+    83.033,
+    93.517
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 113.183,
+   "ate": 152.833,
+   "forca": [
+    0.26,
+    0.46
+   ],
+   "marcos": [
+    122.367,
+    139.633
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tecnico",
+   "de": 153.083,
+   "ate": 180.533,
+   "forca": [
+    0.3,
+    0.54
+   ],
+   "marcos": [
+    166.383
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 180.783,
+   "ate": 229.217,
+   "forca": [
+    0.26,
+    0.46
+   ],
+   "marcos": [
+    197.633,
+    205.567
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 229.467,
+   "ate": 249.95,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    233.083
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 250.2,
+   "ate": 304.017,
+   "forca": [
+    0.3,
+    0.56
+   ],
+   "marcos": [
+    260.783,
+    268.817
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 304.267,
+   "ate": 333.933,
+   "forca": [
+    0.28,
+    0.54
+   ],
+   "marcos": [
+    311.033,
+    321.517
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 334.183,
+   "ate": 376.367,
+   "forca": [
+    0.34,
+    0.62
+   ],
+   "marcos": [
+    345.933,
+    364.617
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 376.567,
+   "ate": 436.95,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    383.433,
+    391.567,
+    406.717
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 437.2,
+   "ate": 471.2,
+   "forca": [
+    0.3,
+    0.54
+   ],
+   "marcos": [
+    448.95,
+    458.633
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 471.45,
+   "ate": 502.033,
+   "forca": [
+    0.26,
+    0.46
+   ],
+   "marcos": [
+    495.933
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 502.283,
+   "ate": 559.867,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    516.917,
+    527.617
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tecnico",
+   "de": 560.117,
+   "ate": 609.733,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    581.95,
+    588.283
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 609.983,
+   "ate": 646.8,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    619.983,
+    632.833
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 647.05,
+   "ate": 691.95,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    669.483
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "epico",
+   "de": 692.2,
+   "ate": 720.817,
+   "forca": [
+    0.34,
+    0.62
+   ],
+   "marcos": [
+    707.183
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 721.017,
+   "ate": 798.299,
+   "forca": [
+    0.3,
+    0.58
+   ],
+   "marcos": [
+    736.583,
+    747.583,
+    768.067
+   ],
+   "fecho": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque",
+   "t": 4.757,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 6.333,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 7.64,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 12.793,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 14.717,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 17.312,
+   "nivel": -3,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 31.14,
+   "nivel": 1,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 46.24,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 47.4,
+   "nivel": -3,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 53.635,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 58.569,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 61.151,
+   "nivel": -2,
+   "lado": 0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 63.168,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 113.533,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 115.271,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 123.2,
+   "nivel": -3,
+   "lado": -0.35,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 128.8,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 133.28,
+   "nivel": -2,
+   "lado": 0.35,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 156.582,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 168.46,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 174.14,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 189.2,
+   "nivel": 0,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 209.413,
+   "nivel": -3,
+   "lado": 0.25,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 214.28,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 234.84,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 256.409,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 256.519,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 264.642,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 293.448,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 315.16,
+   "nivel": 0,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 325.032,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 327.114,
+   "nivel": -2,
+   "lado": 0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 336.7,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 339.58,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 340.98,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 348.97,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 373.233,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 385.86,
+   "nivel": -4,
+   "lado": -0.35,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 389.633,
+   "nivel": -3,
+   "lado": 0.35,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 391.717,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 411.599,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 436.227,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 443.68,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 445.96,
+   "nivel": -2,
+   "lado": 0.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 449.05,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 468.877,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 477.367,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 491.174,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 498.813,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 508.08,
+   "nivel": 0,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 522.64,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 528.37,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 585.23,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 620.183,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 626.32,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 633.133,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 641.88,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 647.2,
+   "nivel": 0,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 692.625,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 707.333,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 719.143,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 721.267,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 728.26,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 738.447,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 744.337,
+   "nivel": -4,
+   "lado": -0.35,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 745.366,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 746.737,
+   "nivel": -3,
+   "lado": 0.35,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 781.45,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 10.133,
+   "ate": 11.253
+  },
+  {
+   "de": 63.678,
+   "ate": 64.26
+  },
+  {
+   "de": 173.7,
+   "ate": 174.14
+  },
+  {
+   "de": 348.55,
+   "ate": 348.99
+  },
+  {
+   "de": 435.807,
+   "ate": 436.227
+  },
+  {
+   "de": 468.457,
+   "ate": 468.877
+  },
+  {
+   "de": 498.423,
+   "ate": 498.813
+  },
+  {
+   "de": 718.803,
+   "ate": 719.143
+  },
+  {
+   "de": 720.667,
+   "ate": 721.067
+  }
+ ],
+ "fim": 0.7
+}

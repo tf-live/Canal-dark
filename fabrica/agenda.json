@@ -8,7 +8,7 @@
   {
    "dia": "2026-12-26",
    "tema": "El Niño de 1877 e o de 2026",
-   "estado": "agendado",
+   "estado": "publicado",
    "arquivo": "roteiros/el-nino-1877.json",
    "youtube": "ZJCMPmrOqPY",
    "nota": "pedido do Tiago em 25/12; agendado 26/12 11h"
@@ -55,6 +55,14 @@
    "dia": "2027-01-20",
    "tema": null,
    "estado": "pauta"
+  },
+  {
+   "dia": "2026-12-26",
+   "tema": "MERS na China: mata 37% e nunca virou pandemia",
+   "estado": "em_producao",
+   "arquivo": "roteiros/mers-china-2026.json",
+   "youtube": null,
+   "nota": "antecipado pelo Tiago de 28/12 para 26/12, por causa do pico de busca"
   }
  ],
  "shorts": [
@@ -81,5 +89,9 @@
   "polvo",
   "Starship voo 16",
   "Itaipu e a cheia do Paraná"
- ]
+ ],
+ "proximo": {
+  "dia": "2026-12-31",
+  "nota": "cinco dias depois do MERS; tema a escolher pelo que estiver em alta"
+ }
 }
