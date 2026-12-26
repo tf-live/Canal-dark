@@ -73,3 +73,24 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 26. Mistura de cor passa pelo cinza. No globo, mistura-se a temperatura e só no fim se pinta.
 27. Voz 8% mais rápida, para caber, ficou corrida. Ritmo gravado, e corta-se texto.
 28. Daqui, `gh workflow run` falha (GraphQL bloqueado): `gh api -X POST repos/tf-live/canal-dark/actions/workflows/<arquivo>/dispatches -f ref=main -f 'inputs[...]=...'` funciona.
+
+## 26/12/2026 — MERS na China (publicado)
+
+- **No ar:** https://youtu.be/bVUvrz-9hDA · 13min18 (798,900 s) · público às 20:41, pela fábrica.
+- **Pedido:** o Tiago antecipou de 28/12 para 26/12 "pela complexidade do tema", e pediu roteiro completo e rico, sem termo de I.A.
+- **Roteiro:** 132 blocos, 1.912 palavras faladas, 0 falha de fôlego, 0 jargão de I.A., 0 trecho igual às duas bases (Vestígios Desconhecidos, em português, e Jose Vizner, em espanhol).
+- **Três ângulos só nossos:** a fechadura DPP4 no fundo do pulmão (explica os 37% e a falta de pandemia na mesma frase), o primo cearense no *Molossus molossus* (Unifesp + Lacen-CE + HKU, jan/2025) e as 367 pessoas acompanhadas como vigilância funcionando.
+- **Exames:** 2 no roteiro e 5 no vídeo pronto. Sete voltas ao todo. O exame 7 liberou sem trava, com 6 ajustes pequenos; antes de subir corrigi o capítulo 5:04 → 5:05.
+- **Som:** LIBERADO em todas as rodadas — −14,0 LUFS, pico real −1,5 dBFS, LRA 2,8 LU.
+- **Elenco:** TiCo 3 planos, Polly 3, Téo 3, Vô Nino 3. A Dra. Nara saiu do 3D (manga oca) e ficou só em voz sobre gráfico; o modelo foi consertado em `vangogh/roupa.py` (commit 5bf9be7) e ela volta em 3D no próximo.
+- **Motor guardado em** `motor-mers/`, com o `LEIA-ME.md` e as lições.
+
+### Lições novas
+1. **Apagar só o `.mp4` não refaz nada.** O `toon_n.py filma` retoma dos pedaços em `*.partes/`. Apague as pastas também e **confira a data do arquivo renderizado** antes de dizer que um conserto 3D entrou.
+2. **Cena em que o defeito não pode aparecer não é teste.** Testar a manga numa cena em que as mãos estão fora do quadro não testa nada.
+3. **Conte os planos do personagem antes de dizer que o defeito sumiu.** A Dra. Nara tinha quatro cenas 3D, não duas.
+4. **Retirar não é consertar.** O boneco só foi tirado do filme; o conserto do modelo é outra coisa, e precisa do seu próprio exame.
+5. **Mapa com movimento se confere no ÚLTIMO quadro**, não no primeiro: o `Mapa` recebe graus, o `MapaSat` por baixo recebe pixels.
+6. **Não corte em cima da mesma foto** com recorte e brilho diferentes: parece defeito de codificação.
+7. **Capítulo é miniatura.** O segundo do capítulo vira a imagem que aparece na barra: confira o que está na tela naquele quadro.
+8. **Dois planos novos nascidos na mesma rodada se medem com a mesma régua.** A folga até a tarja foi aplicada num e esquecida no outro.

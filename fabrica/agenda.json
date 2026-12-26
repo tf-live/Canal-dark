@@ -1,115 +1,114 @@
 {
- "canal": "Infinito_X",
- "fuso": "America/Sao_Paulo",
- "hora_do_video": "11:00",
- "passo_dias": 5,
- "observacao": "Vídeo longo de 5 em 5 dias, às 11h de Brasília. Cada item: dia, tema, estado (pauta, em_producao, agendado, publicado), id do YouTube quando houver.",
- "videos": [
-  {
-   "dia": "2026-12-26",
-   "tema": "El Niño de 1877 e o de 2026",
-   "estado": "publicado",
-   "arquivo": "roteiros/el-nino-1877.json",
-   "youtube": "ZJCMPmrOqPY",
-   "nota": "pedido do Tiago em 25/12; agendado 26/12 11h"
-  },
-  {
-   "dia": "2026-12-27",
-   "tema": "O ano que teve 445 dias",
-   "estado": "agendado",
-   "youtube": "vksvPDAUIsI",
-   "nota": "agendado antes da fábrica"
-  },
-  {
-   "dia": "2026-12-28",
-   "tema": "MERS na China (pedido do Tiago em 26/12)",
-   "estado": "pauta",
-   "nota": "tema de saúde: só com dado confirmado da OMS, sem tom de pânico e sem conselho médico"
-  },
-  {
-   "dia": "2027-01-01",
-   "tema": "2027: o que já tem data marcada",
-   "estado": "pauta",
-   "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data"
-  },
-  {
-   "dia": "2027-01-05",
-   "tema": "5 bichos que a ciência demorou séculos pra achar",
-   "estado": "agendado",
-   "youtube": "Lzuzf_C-jmM",
-   "nota": "agendado antes da fábrica"
-  },
-  {
-   "dia": "2027-01-10",
-   "tema": "Por que o Carnaval muda de data todo ano",
-   "estado": "agendado",
-   "youtube": "mM7YkyE5ZEo",
-   "nota": "agendado antes da fábrica"
-  },
-  {
-   "dia": "2027-01-15",
-   "tema": null,
-   "estado": "pauta"
-  },
-  {
-   "dia": "2027-01-20",
-   "tema": null,
-   "estado": "pauta"
-  },
-  {
-   "dia": "2026-12-26",
-   "tema": "MERS na China: mata 37% e nunca virou pandemia",
-   "estado": "em_producao",
-   "arquivo": "roteiros/mers-china-2026.json",
-   "youtube": null,
-   "nota": "antecipado pelo Tiago de 28/12 para 26/12, por causa do pico de busca"
+  "canal": "Infinito_X",
+  "fuso": "America/Sao_Paulo",
+  "hora_do_video": "11:00",
+  "passo_dias": 5,
+  "observacao": "Vídeo longo de 5 em 5 dias, às 11h de Brasília. Cada item: dia, tema, estado (pauta, em_producao, agendado, publicado), id do YouTube quando houver.",
+  "videos": [
+    {
+      "dia": "2026-12-26",
+      "tema": "El Niño de 1877 e o de 2026",
+      "estado": "publicado",
+      "arquivo": "roteiros/el-nino-1877.json",
+      "youtube": "ZJCMPmrOqPY",
+      "nota": "pedido do Tiago em 25/12; agendado 26/12 11h"
+    },
+    {
+      "dia": "2026-12-27",
+      "tema": "O ano que teve 445 dias",
+      "estado": "agendado",
+      "youtube": "vksvPDAUIsI",
+      "nota": "agendado antes da fábrica"
+    },
+    {
+      "dia": "2027-01-01",
+      "tema": "2027: o que já tem data marcada",
+      "estado": "pauta",
+      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data"
+    },
+    {
+      "dia": "2027-01-05",
+      "tema": "5 bichos que a ciência demorou séculos pra achar",
+      "estado": "agendado",
+      "youtube": "Lzuzf_C-jmM",
+      "nota": "agendado antes da fábrica"
+    },
+    {
+      "dia": "2027-01-10",
+      "tema": "Por que o Carnaval muda de data todo ano",
+      "estado": "agendado",
+      "youtube": "mM7YkyE5ZEo",
+      "nota": "agendado antes da fábrica"
+    },
+    {
+      "dia": "2027-01-15",
+      "tema": null,
+      "estado": "pauta"
+    },
+    {
+      "dia": "2027-01-20",
+      "tema": null,
+      "estado": "pauta"
+    },
+    {
+      "dia": "2026-12-26",
+      "tema": "MERS na China: mata 37% e nunca virou pandemia",
+      "estado": "publicado",
+      "arquivo": "roteiros/mers-china-2026.json",
+      "youtube": "bVUvrz-9hDA",
+      "nota": "antecipado pelo Tiago de 28/12 para 26/12, por causa do pico de busca; liberado no exame 7 do Doutor, sem trava",
+      "publicado_em": "2026-12-26T20:41-03:00",
+      "motor": "motor-mers"
+    }
+  ],
+  "shorts": [
+    {
+      "dia": "2026-12-26",
+      "hora": "19:22",
+      "tema": "El Niño: por que ele se chama Menino",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-nino-menino.json",
+      "youtube": "HLiJI3xLktE",
+      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+    },
+    {
+      "dia": "2026-12-26",
+      "hora": "21:00",
+      "tema": "El Niño de 1877: 1 em cada 20 brasileiros",
+      "estado": "agendado",
+      "arquivo": "roteiros/short-nino-vinte.json",
+      "youtube": "Q3TruJJUeA4",
+      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+    },
+    {
+      "dia": "2026-12-27",
+      "hora": "21:00",
+      "estado": "agendado",
+      "youtube": "219feRsD4ck"
+    },
+    {
+      "dia": "2026-12-28",
+      "hora": "21:00",
+      "estado": "agendado",
+      "youtube": "LoJ_h-x3MXk"
+    }
+  ],
+  "ja_feitos": [
+    "5 bichos",
+    "Caga Tió",
+    "Carnaval muda de data",
+    "Itaipu e a cheia do Paraná",
+    "MERS na China e o primo cearense (26/12/2026)",
+    "Starship voo 16",
+    "ano de 445 dias",
+    "bode de Natal",
+    "história real do Natal",
+    "polvo"
+  ],
+  "proximo": {
+    "dia": "2026-12-31",
+    "tema": null,
+    "estado": "a_definir",
+    "nota": "passo de 5 dias a partir de 26/12; tema em alta e de muita busca, a escolher"
   }
- ],
- "shorts": [
-  {
-   "dia": "2026-12-26",
-   "hora": "19:22",
-   "tema": "El Niño: por que ele se chama Menino",
-   "estado": "publicado",
-   "arquivo": "roteiros/short-nino-menino.json",
-   "youtube": "HLiJI3xLktE",
-   "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
-  },
-  {
-   "dia": "2026-12-26",
-   "hora": "21:00",
-   "tema": "El Niño de 1877: 1 em cada 20 brasileiros",
-   "estado": "agendado",
-   "arquivo": "roteiros/short-nino-vinte.json",
-   "youtube": "Q3TruJJUeA4",
-   "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
-  },
-  {
-   "dia": "2026-12-27",
-   "hora": "21:00",
-   "estado": "agendado",
-   "youtube": "219feRsD4ck"
-  },
-  {
-   "dia": "2026-12-28",
-   "hora": "21:00",
-   "estado": "agendado",
-   "youtube": "LoJ_h-x3MXk"
-  }
- ],
- "ja_feitos": [
-  "bode de Natal",
-  "Caga Tió",
-  "história real do Natal",
-  "ano de 445 dias",
-  "5 bichos",
-  "Carnaval muda de data",
-  "polvo",
-  "Starship voo 16",
-  "Itaipu e a cheia do Paraná"
- ],
- "proximo": {
-  "dia": "2026-12-31",
-  "nota": "cinco dias depois do MERS; tema a escolher pelo que estiver em alta"
- }
 }
