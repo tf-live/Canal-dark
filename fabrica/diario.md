@@ -18,3 +18,12 @@ Formato: `AAAA-MM-DD HH:MM | vídeo | passo | o que aconteceu`.
 ## Antes da fábrica
 
 Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com o sim do Tiago, antes de a fábrica existir.
+
+## 2026-12-26 — exame do vídeo e consertos
+
+- 02:50 | el-nino-1877 | exame 2 | Doutor Bugiganga (agente separado): VOLTA, 1 trava e 3 ajustes. Os 20 fatos que ele reconferiu sozinho: todos CONFEREM.
+- 02:55 | el-nino-1877 | conserto | trava: o letreiro "ITAIPU, DEZEMBRO DE 2026" estava em cima de vídeo de arquivo (2015/2016) → "ITAIPU, COMPORTAS ABERTAS".
+- 02:56 | el-nino-1877 | conserto | dois blocos abriam com tela vazia (`b_det`, `a_nome`) → título no primeiro quadro.
+- 02:58 | el-nino-1877 | conserto | Walker foi pra Índia em 1903 e assumiu a direção em 1904 → a tela passou a dizer "1904 — ASSUME O SERVIÇO METEOROLÓGICO" e a descrição ganhou a data exata. A voz ficou como estava (refazer arrastaria todos os blocos seguintes e obrigaria a refilmar 6 cenas 3D).
+- 03:00 | el-nino-1877 | som | remixado sobre o vídeo novo: LIBERADO, −14,0 LUFS, pico −1,55.
+- 03:05 | el-nino-1877 | envio | vídeo (532 MB) e capa na biblioteca do vidIQ. Falta o reexame do Doutor para agendar.
