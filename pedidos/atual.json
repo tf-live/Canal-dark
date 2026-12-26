@@ -1,12 +1,127 @@
 {
- "pedido": "ret22",
+ "pedido": "ret23",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "vn1.mp4",
-   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b2f2d3-4585-7456-8000-a1bb68bfeea6/oecymhy5h8g9g06y72k78po0.mp4",
-   "transcrever": true
+   "arquivo": "scratch.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Rc_IJzZL7LuoXpUKqQYNZMapufjAey8r6XjLIzGYH2c"
+  },
+  {
+   "arquivo": "ding1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/7Ro7rOtW7vrnZAg0hOjK1-PHygSPPgwZLcrML3l1JB0"
+  },
+  {
+   "arquivo": "ding2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/o_0vvWFNLWc_wsY8buAcglRrzBG5B93qj4slAbeFYOA"
+  },
+  {
+   "arquivo": "ding3.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/17iJQ8HjYqWd2H4Pj9WXsHeeW3tSLYTJ6fZJZ5obmBQ"
+  },
+  {
+   "arquivo": "ding4.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/y7N0p16RUnQhxACqSPHX4vDZ1n60-O-RV1rHiiCca0g"
+  },
+  {
+   "arquivo": "gasp.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Iutj13MLTRX33J58BLlv_owYE0Kr9fNr0ZhspzQ-sic"
+  },
+  {
+   "arquivo": "murmur1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/AmY8EjrNqhn-s9C4D3psmwvSqwjnIk-ZveZnk2Id40Q"
+  },
+  {
+   "arquivo": "murmur2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Z0IznGmlR7lBdYLjKLtb5MCrjYj59zqRgtIjQpwtgkM"
+  },
+  {
+   "arquivo": "aplauso1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/fh9eEMclWi-s-GO-hRuDw_F1hIV9afAt8EbN5oJZoz0"
+  },
+  {
+   "arquivo": "aplauso2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VjmMizsA-wSCaXf7-7HnhqXRfxeUWOIwGIYfa9wLdNA"
+  },
+  {
+   "arquivo": "aplauso3.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ymU5RVJvYZayVVYtC55V_Ow2kTw8VUCf7XcTnhNoV54"
+  },
+  {
+   "arquivo": "pdown1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/zoxza3KgqYyLydmw17VrDsyNStM_kO4xki-bTpJLyeM"
+  },
+  {
+   "arquivo": "pdown2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/ijmfxB4Fh5X1c0vSEdx0Wy2hSFijdzPcZNBhm1YLu9g"
+  },
+  {
+   "arquivo": "click1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/WzGTsQq-_FjuhXv548UrgHq7bS9wvBv0p-p20AF6vQU"
+  },
+  {
+   "arquivo": "click2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/zFr1tPUJy1-vnshA8yRXTgqEE1wI8yFOTfrQEz8Cpeo"
+  },
+  {
+   "arquivo": "whoosh1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/k2boNNeuFiEWTdl4FJlPSvIRyZtjUMrUyiNWeZPryu8"
+  },
+  {
+   "arquivo": "whoosh2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/yU8xEOSy6wZ9KxTXjUuzUqpKvYYsiGw9DpMWHJ2sPt0"
+  },
+  {
+   "arquivo": "roll1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/kCcvkSsM90NLhYUfukkzHrkHylTDDGyJlUP5UqTUgFI"
+  },
+  {
+   "arquivo": "roll2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/IcEPvsAoflId9mwU--TM-Ce9Ioe6EJ-26OV5AmmFdIs"
+  },
+  {
+   "arquivo": "riso1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/XvWIsRG1uNsgk__-JkLaqPU4rHr-pGPTkdBRzrk4Zro"
+  },
+  {
+   "arquivo": "riso2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/VTm6bOHBJnf5MNduvVO5psOZDEg25cGc-9IhnwOtiYI"
+  },
+  {
+   "arquivo": "tinido1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/_JIc0RuKL1NgAk0X4arsTUHu_kZ9CFnC3W-F_Z3_img"
+  },
+  {
+   "arquivo": "tinido2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/3s_LKUX68Rih-yu4TKWSUYlJ6V6dUDNRRDI2Tqc1Ess"
+  },
+  {
+   "arquivo": "queda1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/D21qIakSYL-I5BI86RBpl7UR8_2Ul36JmjC-ngt_iYo"
+  },
+  {
+   "arquivo": "queda2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Dg3lpCxiR6KSAzRdSca9kD84bz_0FbPRaQtphbid_yw"
+  },
+  {
+   "arquivo": "falha1.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/x9GE5QkT0ld2Qt8ot2P7oiioD_UBBR26ioaHvc11yYM"
+  },
+  {
+   "arquivo": "falha2.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/quntOmY_571dhSOE8mhdDSZKEemOVDq_Wdjm94zK0OY"
+  },
+  {
+   "arquivo": "boing.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/9Tvxk4e715S2V2_T25ns1yHiwcSg-m8GDxCiwn4kns4"
+  },
+  {
+   "arquivo": "tapestop.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/vYI4P9jvx9OLlI0oou5tF534O5qYm5oDuMfjNnwCEoM"
+  },
+  {
+   "arquivo": "passo.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/wjTWu-BA8KlQ5xhuwYGFmnUmRksZ5LUq62rlAZpQkk0"
   }
  ]
 }
