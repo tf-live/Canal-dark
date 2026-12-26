@@ -1,0 +1,22 @@
+{
+  "canal": "Infinito_X",
+  "fuso": "America/Sao_Paulo",
+  "hora_do_video": "11:00",
+  "passo_dias": 5,
+  "observacao": "Vídeo longo de 5 em 5 dias, às 11h de Brasília. Cada item: dia, tema, estado (pauta, em_producao, agendado, publicado), id do YouTube quando houver.",
+  "videos": [
+    {"dia": "2026-12-26", "tema": "El Niño de 1877 e o de 2026", "estado": "em_producao", "arquivo": "roteiros/el-nino-1877.json", "youtube": null},
+    {"dia": "2026-12-27", "tema": "O ano que teve 445 dias", "estado": "agendado", "youtube": "vksvPDAUIsI", "nota": "agendado antes da fábrica"},
+    {"dia": "2026-12-28", "tema": "MERS na China (pedido do Tiago em 26/12)", "estado": "pauta", "nota": "tema de saúde: só com dado confirmado da OMS, sem tom de pânico e sem conselho médico"},
+    {"dia": "2027-01-01", "tema": "2027: o que já tem data marcada", "estado": "pauta", "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data"},
+    {"dia": "2027-01-05", "tema": "5 bichos que a ciência demorou séculos pra achar", "estado": "agendado", "youtube": "Lzuzf_C-jmM", "nota": "agendado antes da fábrica"},
+    {"dia": "2027-01-10", "tema": "Por que o Carnaval muda de data todo ano", "estado": "agendado", "youtube": "mM7YkyE5ZEo", "nota": "agendado antes da fábrica"},
+    {"dia": "2027-01-15", "tema": null, "estado": "pauta"},
+    {"dia": "2027-01-20", "tema": null, "estado": "pauta"}
+  ],
+  "shorts": [
+    {"dia": "2026-12-27", "hora": "21:00", "estado": "agendado", "youtube": "219feRsD4ck"},
+    {"dia": "2026-12-28", "hora": "21:00", "estado": "agendado", "youtube": "LoJ_h-x3MXk"}
+  ],
+  "ja_feitos": ["bode de Natal", "Caga Tió", "história real do Natal", "ano de 445 dias", "5 bichos", "Carnaval muda de data", "polvo", "Starship voo 16", "Itaipu e a cheia do Paraná"]
+}
