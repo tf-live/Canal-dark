@@ -1,0 +1,654 @@
+{
+ "titulo": "O El Niño que matou 500 mil brasileiros (e o que muda em 2027)",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P",
+  "nara": "tafm7ExcoJRarAhYvRDv",
+  "nino": "zJ72ys7tsUtDi2rbhNPg",
+  "teo": "7i7dgyCkKt4c16dLtwT3"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly",
+  "nara": "Dra. Nara",
+  "nino": "Vô Nino",
+  "teo": "Téo"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Fortaleza, 10 de dezembro de 1878. Num único dia, o cemitério da cidade recebeu 1.004 corpos.",
+   "fala_voz": "Fortaleza, dez de dezembro de mil oitocentos e setenta e oito. Num único dia, o cemitério da cidade recebeu mil e quatro corpos.",
+   "pausa": 0.5,
+   "cena": 1,
+   "secao": "gancho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dezenas de coveiros cavando sem parar. E ainda sobraram 230 pra enterrar no dia seguinte.",
+   "fala_voz": "Dezenas de coveiros cavando sem parar. E ainda sobraram duzentos e trinta pra enterrar no dia seguinte.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Esse dia ganhou nome: o Dia dos Mil Mortos.",
+   "fala_voz": "Esse dia ganhou nome: o Dia dos Mil Mortos.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O culpado só foi descoberto noventa anos depois. Bem longe dali. No meio do Oceano Pacífico.",
+   "fala_voz": "O culpado só foi descoberto noventa anos depois. Bem longe dali. No meio do Oceano Pacífico.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele tem nome de criança. E neste Natal ele voltou, com uma força que a gente nunca tinha medido.",
+   "fala_voz": "Ele tem nome de criança. E neste Natal ele voltou, com uma força que a gente nunca tinha medido.",
+   "pausa": 1.0,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "É, eu tô falando do El Niño.",
+   "fala_voz": "É, eu tô falando do El Niño.",
+   "pausa": 0.4,
+   "cena": 2,
+   "secao": "promessa"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que hoje não vai ter mapa vermelho piscando, nem trilha de fim do mundo. Disso o YouTube já tá cheio.",
+   "fala_voz": "Só que hoje não vai ter mapa vermelho piscando, nem trilha de fim do mundo. Disso o YouTube já tá cheio.",
+   "pausa": 0.5,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Eu vou te contar uma história de detetive. Tem vítima, tem pista que ninguém quis ouvir, e tem um culpado que ficou solto por quase um século.",
+   "fala_voz": "Eu vou te contar uma história de detetive. Tem vítima, tem pista que ninguém quis ouvir, e tem um culpado que ficou solto por quase um século.",
+   "pausa": 0.5,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no final eu respondo a pergunta que interessa. Em 1877, a seca do El Niño levou um em cada vinte brasileiros. O que esse de agora vai fazer com a gente?",
+   "fala_voz": "E no final eu respondo a pergunta que interessa. Em mil oitocentos e setenta e sete, a seca do El Niño levou um em cada vinte brasileiros. O que esse de agora vai fazer com a gente?",
+   "pausa": 0.4,
+   "cena": 2
+  },
+  {
+   "voz": "tico",
+   "fala": "Calma. Um em cada vinte?!",
+   "fala_voz": "Calma. Um em cada vinte?!",
+   "pausa": 0.3,
+   "cena": 2
+  },
+  {
+   "voz": "nino",
+   "fala": "Senta aí, que essa história é braba.",
+   "fala_voz": "Senta aí, que essa história é braba.",
+   "pausa": 0.7,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "19 de março de 1877. Dia de São José.",
+   "fala_voz": "Dezenove de março de mil oitocentos e setenta e sete. Dia de São José.",
+   "pausa": 0.5,
+   "cena": 3,
+   "secao": "seca"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No sertão, essa data vale mais que previsão do tempo. Choveu até São José? Vai ter roça, vai ter comida.",
+   "fala_voz": "No sertão, essa data vale mais que previsão do tempo. Choveu até São José? Vai ter roça, vai ter comida.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 77, não choveu.",
+   "fala_voz": "Em setenta e sete, não choveu.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nem em 78. Nem em 79.",
+   "fala_voz": "Nem em setenta e oito. Nem em setenta e nove.",
+   "pausa": 0.7,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro morreu a plantação. Depois, o gado. Aí o povo pegou a estrada, a pé, na direção do mar.",
+   "fala_voz": "Primeiro morreu a plantação. Depois, o gado. Aí o povo pegou a estrada, a pé, na direção do mar.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Fortaleza tinha uns 30 mil moradores. Em pouco tempo, mais de 100 mil retirantes estavam acampados em volta da cidade.",
+   "fala_voz": "Fortaleza tinha uns trinta mil moradores. Em pouco tempo, mais de cem mil retirantes estavam acampados em volta da cidade.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pensa na sua cidade recebendo, de uma vez, três vezes mais gente do que ela tem. Todo mundo com fome.",
+   "fala_voz": "Pensa na sua cidade recebendo, de uma vez, três vezes mais gente do que ela tem. Todo mundo com fome.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no meio de tanta gente amontoada, chegou a varíola.",
+   "fala_voz": "E no meio de tanta gente amontoada, chegou a varíola.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora o detalhe que dói: a vacina já existia. Fazia décadas.",
+   "fala_voz": "Agora o detalhe que dói: a vacina já existia. Fazia décadas.",
+   "pausa": 0.7,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só em 1878, a varíola matou quase 25 mil pessoas em Fortaleza. Foi no fim desse ano que aconteceu o Dia dos Mil Mortos.",
+   "fala_voz": "Só em mil oitocentos e setenta e oito, a varíola matou quase vinte e cinco mil pessoas em Fortaleza. Foi no fim desse ano que aconteceu o Dia dos Mil Mortos.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um fotógrafo da cidade retratou os retirantes, e um jornal do Rio, O Besouro, estampou essas fotos em desenho. A fome do sertão chegou impressa na capital do Império.",
+   "fala_voz": "Um fotógrafo da cidade retratou os retirantes, e um jornal do Rio, O Besouro, estampou essas fotos em desenho. A fome do sertão chegou impressa na capital do Império.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "polly",
+   "fala": "E o governo? Ficou só olhando?",
+   "fala_voz": "E o governo? Ficou só olhando?",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mandou comida. E aí a história fica com muita cara de Brasil.",
+   "fala_voz": "Mandou comida. E aí a história fica com muita cara de Brasil.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os jornais denunciaram: carne podre, farinha misturada com cal, saca chegando mais leve do que saiu.",
+   "fala_voz": "Os jornais denunciaram: carne podre, farinha misturada com cal, saca chegando mais leve do que saiu.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um senador pediu uma CPI pra investigar o dinheiro da seca. Isso em 1880.",
+   "fala_voz": "Um senador pediu uma cê pê í, pra investigar o dinheiro da seca. Isso em mil oitocentos e oitenta.",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "teo",
+   "fala": "E deu em quê?",
+   "fala_voz": "E deu em quê?",
+   "pausa": 0.25,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não foi aprovada.",
+   "fala_voz": "Não foi aprovada.",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "teo",
+   "fala": "Clássico.",
+   "fala_voz": "Clássico.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Senado, o chefe do governo disse que a solução estava em outras mãos: nas da Providência Divina. E outro senador completou: governo não faz chover.",
+   "fala_voz": "No Senado, o chefe do governo disse que a solução estava em outras mãos: nas da Providência Divina. E outro senador completou: governo não faz chover.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não faz mesmo. Mas faz açude e faz armazém. E não tinha feito.",
+   "fala_voz": "Não faz mesmo. Mas faz açude e faz armazém. E não tinha feito.",
+   "pausa": 0.7,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma parte dos sobreviventes foi embarcada de graça em navios. Uns pros cafezais do Sudeste, outros pros seringais da Amazônia.",
+   "fala_voz": "Uma parte dos sobreviventes foi embarcada de graça em navios. Uns pros cafezais do Sudeste, outros pros seringais da Amazônia.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "A conta final: perto de 500 mil mortos. Cinco por cento de toda a população do Brasil.",
+   "fala_voz": "A conta final: perto de quinhentos mil mortos. Cinco por cento de toda a população do Brasil.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na proporção de hoje, seriam mais de 10 milhões de pessoas.",
+   "fala_voz": "Na proporção de hoje, seriam mais de dez milhões de pessoas.",
+   "pausa": 0.8,
+   "cena": 3
+  },
+  {
+   "voz": "nino",
+   "fala": "E todo mundo achou que era azar nosso. Castigo do sertão.",
+   "fala_voz": "E todo mundo achou que era azar nosso. Castigo do sertão.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não era.",
+   "fala_voz": "Não era.",
+   "pausa": 0.9,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nos mesmos anos, a chuva também falhou na Índia. Na China. Em pedaços da África.",
+   "fala_voz": "Nos mesmos anos, a chuva também falhou na Índia. Na China. Em pedaços da África.",
+   "pausa": 0.5,
+   "cena": 4,
+   "secao": "mundo"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Somando tudo, as estimativas chegam a 50 milhões de mortos. É uma das maiores tragédias da história, e quase ninguém aprende isso na escola.",
+   "fala_voz": "Somando tudo, as estimativas chegam a cinquenta milhões de mortos. É uma das maiores tragédias da história, e quase ninguém aprende isso na escola.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cada país chorou a sua seca sozinho, sem desconfiar que todas tinham o mesmo dono.",
+   "fala_voz": "Cada país chorou a sua seca sozinho, sem desconfiar que todas tinham o mesmo dono.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "polly",
+   "fala": "Tá. E quem juntou as peças?",
+   "fala_voz": "Tá. E quem juntou as peças?",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um matemático inglês chamado Gilbert Walker. Em 1904, mandaram ele pra Índia com uma missão: descobrir quando a chuva ia falhar de novo.",
+   "fala_voz": "Um matemático inglês chamado Gilbert Walker. Em mil novecentos e quatro, mandaram ele pra Índia com uma missão: descobrir quando a chuva ia falhar de novo.",
+   "pausa": 0.5,
+   "cena": 5,
+   "secao": "cacada"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sem computador. Era uma sala cheia de gente fazendo conta à mão, com dados de tempo do planeta inteiro.",
+   "fala_voz": "Sem computador. Era uma sala cheia de gente fazendo conta à mão, com dados de tempo do planeta inteiro.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois de anos de conta, apareceu uma coisa esquisita.",
+   "fala_voz": "Depois de anos de conta, apareceu uma coisa esquisita.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando a pressão do ar subia de um lado do Pacífico, ela caía do outro. Depois invertia. Igual gangorra.",
+   "fala_voz": "Quando a pressão do ar subia de um lado do Pacífico, ela caía do outro. Depois invertia. Igual gangorra.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele chamou de Oscilação Sul. Só faltava um detalhe: explicar o que empurrava a gangorra.",
+   "fala_voz": "Ele chamou de Oscilação Sul. Só faltava um detalhe: explicar o que empurrava a gangorra.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Walker morreu em 1958 sem essa resposta.",
+   "fala_voz": "Walker morreu em mil novecentos e cinquenta e oito sem essa resposta.",
+   "pausa": 0.8,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que a outra metade da resposta já tinha dono fazia gerações: os pescadores de Paita, no norte do Peru.",
+   "fala_voz": "Só que a outra metade da resposta já tinha dono fazia gerações: os pescadores de Páita, no norte do Peru.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "De vez em quando, logo depois do Natal, a água do mar esquentava e o peixe sumia.",
+   "fala_voz": "De vez em quando, logo depois do Natal, a água do mar esquentava e o peixe sumia.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Eles chamavam aquela corrente quente de El Niño. O Menino. O Menino Jesus.",
+   "fala_voz": "Eles chamavam aquela corrente quente de El Niño. O Menino. O Menino Jesus.",
+   "pausa": 0.7,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1892, um capitão peruano botou isso no papel. E ninguém ligou uma coisa na outra.",
+   "fala_voz": "Em mil oitocentos e noventa e dois, um capitão peruano botou isso no papel. E ninguém ligou uma coisa na outra.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "nara",
+   "fala": "Era a mesma coisa, vista de dois lados! O ar e o mar!",
+   "fala_voz": "Era a mesma coisa, vista de dois lados! O ar e o mar!",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem enxergou isso foi um norueguês, Jacob Bjerknes, em 1969.",
+   "fala_voz": "Quem enxergou isso foi um norueguês, Iácob Biérknes, em mil novecentos e sessenta e nove.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A gangorra do Walker, o menino dos pescadores: eram duas metades do mesmo bicho.",
+   "fala_voz": "A gangorra do Walker, o menino dos pescadores: eram duas metades do mesmo bicho.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Noventa e dois anos depois daquele dia de São José, o culpado finalmente tinha nome completo.",
+   "fala_voz": "Noventa e dois anos depois daquele dia de São José, o culpado finalmente tinha nome completo.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os cientistas voltaram à cena do crime. Em 1877, lá estava ele: um dos El Niños mais fortes de que se tem notícia.",
+   "fala_voz": "E os cientistas voltaram à cena do crime. Em mil oitocentos e setenta e sete, lá estava ele: um dos El Niños mais fortes de que se tem notícia.",
+   "pausa": 0.9,
+   "cena": 5
+  },
+  {
+   "voz": "nara",
+   "fala": "Funciona assim, ó. Sabe quando você assopra a sopa, e ela se amontoa na outra borda do prato?",
+   "fala_voz": "Funciona assim, ó. Sabe quando você assopra a sopa, e ela se amontoa na outra borda do prato?",
+   "pausa": 0.4,
+   "cena": 6,
+   "secao": "motor"
+  },
+  {
+   "voz": "nara",
+   "fala": "O vento faz isso com o Pacífico. Empurra a água quente lá pro lado da Ásia.",
+   "fala_voz": "O vento faz isso com o Pacífico. Empurra a água quente lá pro lado da Ásia.",
+   "pausa": 0.4,
+   "cena": 6
+  },
+  {
+   "voz": "nara",
+   "fala": "De tempos em tempos, esse vento cansa. E a água quente escorre de volta, pro lado da América.",
+   "fala_voz": "De tempos em tempos, esse vento cansa. E a água quente escorre de volta, pro lado da América.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que essa sopa tem o tamanho de um oceano. Quando ela muda de lado, a chuva do planeta inteiro muda de endereço.",
+   "fala_voz": "Só que essa sopa tem o tamanho de um oceano. Quando ela muda de lado, a chuva do planeta inteiro muda de endereço.",
+   "pausa": 0.5,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aqui no Brasil, o resultado é um país rachado ao meio: chuva demais no Sul, chuva de menos no Norte e no Nordeste.",
+   "fala_voz": "Aqui no Brasil, o resultado é um país rachado ao meio: chuva demais no Sul, chuva de menos no Norte e no Nordeste.",
+   "pausa": 0.9,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora vem comigo pra 2026.",
+   "fala_voz": "Agora vem comigo pra dois mil e vinte e seis.",
+   "pausa": 0.4,
+   "cena": 7,
+   "secao": "agora"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo a Organização Meteorológica Mundial, este é o El Niño mais forte desde 1950, quando começaram as medições modernas.",
+   "fala_voz": "Segundo a Organização Meteorológica Mundial, este é o El Niño mais forte desde mil novecentos e cinquenta, quando começaram as medições modernas.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O pico é esperado pra janeiro. No Pacífico, a água deve passar de três graus e meio acima do normal.",
+   "fala_voz": "O pico é esperado pra janeiro. No Pacífico, a água deve passar de três graus e meio acima do normal.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Parece pouco? Num prato desse tamanho, é calor que não acaba mais.",
+   "fala_voz": "Parece pouco? Num prato desse tamanho, é calor que não acaba mais.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o ano já tá com a cara dele. Entre 2 e 7 de novembro, sete tornados passaram pelo Sul do Brasil.",
+   "fala_voz": "E o ano já tá com a cara dele. Entre dois e sete de novembro, sete tornados passaram pelo Sul do Brasil.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "No dia 20, foi a vez de Tupanciretã, no Rio Grande do Sul. Cinco pessoas morreram, e boa parte da cidade foi atingida.",
+   "fala_voz": "No dia vinte, foi a vez de Tupanciretã, no Rio Grande do Sul. Cinco pessoas morreram, e boa parte da cidade foi atingida.",
+   "pausa": 0.7,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dois dias antes do Natal, o Rio de Janeiro bateu, pela primeira vez, o topo da sua escala de calor. Ela existe desde 2024.",
+   "fala_voz": "Dois dias antes do Natal, o Rio de Janeiro bateu, pela primeira vez, o topo da sua escala de calor. Ela existe desde dois mil e vinte e quatro.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a cheia do Rio Paraná, com a Itaipu abrindo as comportas? Chuva demais no Sul é a marca registrada dele. Tem um vídeo só disso aqui no canal.",
+   "fala_voz": "E a cheia do Rio Paraná, com a Itaipu abrindo as comportas? Chuva demais no Sul é a marca registrada dele. Tem um vídeo só disso aqui no canal.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só um cuidado: o El Niño não fabrica tornado nem onda de calor. Ele vicia o dado: com ele no jogo, o tempo ruim sai mais vezes.",
+   "fala_voz": "Só um cuidado: o El Niño não fabrica tornado nem onda de calor. Ele vicia o dado: com ele no jogo, o tempo ruim sai mais vezes.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "tico",
+   "fala": "Tá. É agora que a gente entra em pânico?",
+   "fala_voz": "Tá. É agora que a gente entra em pânico?",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não. E é aqui que eu discordo dos canais do fim do mundo.",
+   "fala_voz": "Não. E é aqui que eu discordo dos canais do fim do mundo.",
+   "pausa": 0.8,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Presta atenção: em 1877, quem matou não foi o oceano.",
+   "fala_voz": "Presta atenção: em mil oitocentos e setenta e sete, quem matou não foi o oceano.",
+   "pausa": 0.5,
+   "cena": 8,
+   "secao": "virada"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi a surpresa. Ninguém sabia que vinha. Ninguém guardou comida. Quase ninguém estava vacinado.",
+   "fala_voz": "Foi a surpresa. Ninguém sabia que vinha. Ninguém guardou comida. Quase ninguém estava vacinado.",
+   "pausa": 0.7,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a ciência demorou pra aprender. Em 1982 veio um El Niño gigante, e os cientistas só notaram quando ele já tinha meses de estrada.",
+   "fala_voz": "E a ciência demorou pra aprender. Em mil novecentos e oitenta e dois veio um El Niño gigante, e os cientistas só notaram quando ele já tinha meses de estrada.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Chegavam medidas de água quente demais, e o pessoal achou que era erro do aparelho.",
+   "fala_voz": "Chegavam medidas de água quente demais, e o pessoal achou que era erro do aparelho.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi a vergonha que faltava. Depois dessa, espalharam quase 70 boias pelo Pacífico, presas no fundo do mar, medindo a água dia e noite.",
+   "fala_voz": "Foi a vergonha que faltava. Depois dessa, espalharam quase setenta boias pelo Pacífico, presas no fundo do mar, medindo a água dia e noite.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso, desta vez, o aviso chegou com meses de antecedência.",
+   "fala_voz": "Por isso, desta vez, o aviso chegou com meses de antecedência.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "A varíola perdeu pra vacina. Sumiu do planeta em 1980.",
+   "fala_voz": "A varíola perdeu pra vacina. Sumiu do planeta em mil novecentos e oitenta.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o sertão de hoje tem açude, cisterna e estrada. Seca ainda machuca muito. Mas não leva mais meio milhão de pessoas.",
+   "fala_voz": "E o sertão de hoje tem açude, cisterna e estrada. Seca ainda machuca muito. Mas não leva mais meio milhão de pessoas.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O risco de 2027 é outro: temporal no Sul, calor de rachar, rio baixo no Norte.",
+   "fala_voz": "O risco de dois mil e vinte e sete é outro: temporal no Sul, calor de rachar, rio baixo no Norte.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "polly",
+   "fala": "E o que eu faço com isso?",
+   "fala_voz": "E o que eu faço com isso?",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma coisa bem prática. Manda um SMS com o seu CEP pro número 40199. É de graça. Aí a Defesa Civil te avisa quando tiver risco na sua região.",
+   "fala_voz": "Uma coisa bem prática. Manda um ésse eme ésse com o seu cep pro número quatro, zero, um, nove, nove. É de graça. Aí a Defesa Civil te avisa quando tiver risco na sua região.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1877, ninguém recebeu aviso nenhum. Hoje ele toca no seu bolso.",
+   "fala_voz": "Em mil oitocentos e setenta e sete, ninguém recebeu aviso nenhum. Hoje ele toca no seu bolso.",
+   "pausa": 1.0,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá em Paita, os pescadores deram o nome de Menino porque ele chegava no Natal.",
+   "fala_voz": "Lá em Páita, os pescadores deram o nome de Menino porque ele chegava no Natal.",
+   "pausa": 0.5,
+   "cena": 9,
+   "secao": "fecho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Este vídeo foi feito na semana do Natal, em dezembro de 2026. E o Menino veio de novo.",
+   "fala_voz": "Este vídeo foi feito na semana do Natal, em dezembro de dois mil e vinte e seis. E o Menino veio de novo.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A diferença é que agora a gente sabe o nome dele, sabe onde ele mora e mede a temperatura dele todo santo dia.",
+   "fala_voz": "A diferença é que agora a gente sabe o nome dele, sabe onde ele mora e mede a temperatura dele todo santo dia.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Previsão não segura chuva. Mas dá tempo de se preparar. E foi despreparo que fez o Dia dos Mil Mortos.",
+   "fala_voz": "Previsão não segura chuva. Mas dá tempo de se preparar. E foi despreparo que fez o Dia dos Mil Mortos.",
+   "pausa": 0.9,
+   "cena": 9
+  },
+  {
+   "voz": "nino",
+   "fala": "Pode checar: é tudo verdade.",
+   "fala_voz": "Pode checar: é tudo verdade.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Me conta nos comentários: você já tinha ouvido falar do Dia dos Mil Mortos? E se inscreve, que de cinco em cinco dias tem história nova por aqui.",
+   "fala_voz": "Me conta nos comentários: você já tinha ouvido falar do Dia dos Mil Mortos? E se inscreve, que de cinco em cinco dias tem história nova por aqui.",
+   "pausa": 0.4,
+   "cena": 9
+  }
+ ]
+}
