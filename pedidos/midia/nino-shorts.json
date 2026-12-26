@@ -1,0 +1,202 @@
+{
+ "video": "shorts-nino",
+ "itens": [
+  {
+   "id": "m_natal",
+   "commons": "Gerard van Honthorst - Adoration of the Shepherds (1622).jpg"
+  },
+  {
+   "id": "m_natal2",
+   "commons": "Gherardo delle Notti o Gheritt van Hontorst - Adorazione del Bambino - Google Art Project.jpg"
+  },
+  {
+   "id": "m_pesca_a",
+   "commons": "Peru Huanchaco Typical Fisherman reed boats.jpg"
+  },
+  {
+   "id": "m_pesca_b",
+   "commons": "Caballito de totora at sunset - Peru, 2023.jpg"
+  },
+  {
+   "id": "m_pesca_c",
+   "commons": "Reed boat in Huanchaco.jpg"
+  },
+  {
+   "id": "m_paita_a",
+   "commons": "1827 - Puerto de Paita, Piura, Perú.jpg"
+  },
+  {
+   "id": "m_mar",
+   "commons": "NOAA buoy (Wea04312 9627120059).jpg"
+  },
+  {
+   "id": "m_boia_a",
+   "commons": "Ship1258 - Flickr - NOAA Photo Library.jpg"
+  },
+  {
+   "id": "m_boia_b",
+   "commons": "NOAAS Ka imimoana (R 333) servicing Atlas buoy.jpg"
+  },
+  {
+   "id": "m_boia_c",
+   "commons": "Ship1273 - Flickr - NOAA Photo Library.jpg"
+  },
+  {
+   "id": "m_bjerknes",
+   "commons": "Jacob bjerknes headshot.jpg"
+  },
+  {
+   "id": "m_india_a",
+   "commons": "Famine in India Natives Waiting for Relief in Bangalore.jpg"
+  },
+  {
+   "id": "m_india_b",
+   "commons": "Bellary Zilla,Great Famine of 1876–78..jpg"
+  },
+  {
+   "id": "m_omm",
+   "commons": "Organisation Météorologique Mondiale Siège.jpg"
+  },
+  {
+   "id": "m_seca_a",
+   "commons": "Auge da Seca III.JPG"
+  },
+  {
+   "id": "m_seca_b",
+   "commons": "Auge da Seca.JPG"
+  },
+  {
+   "id": "m_seca_c",
+   "commons": "Auge da Seca II.JPG"
+  },
+  {
+   "id": "m_seca_d",
+   "commons": "Dry land in Ceará.jpg"
+  },
+  {
+   "id": "m_seca_e",
+   "commons": "Dry weir in Santa Quitéria, Ceará.jpg"
+  },
+  {
+   "id": "m_fort_a",
+   "commons": "John Benjamin Stone, the revolution at Ceara Brazil 16th Feb 1892 prepared for bombarding (firing out) of the Governor’s Palace.png"
+  },
+  {
+   "id": "m_fort_c",
+   "commons": "Subúrbio de Fortaleza, 1907.jpg"
+  },
+  {
+   "id": "m_besouro",
+   "commons": "O Besouro, Nº1, 6 de Abril de 1878, capa.jpg"
+  },
+  {
+   "id": "m_virus",
+   "commons": "Smallpox virus virions TEM PHIL 1849.JPG"
+  },
+  {
+   "id": "c_rachada",
+   "commons": "Drought.jpg"
+  },
+  {
+   "id": "c_lago",
+   "commons": "California Drought Dry Lakebed 2009.jpg"
+  },
+  {
+   "id": "q_paita",
+   "busca": "Paita Peru port fishing boats",
+   "quantos": 14
+  },
+  {
+   "id": "q_barcos",
+   "busca": "fishing boats Peru harbour Piura",
+   "quantos": 14
+  },
+  {
+   "id": "q_rede",
+   "busca": "fishermen pulling net beach Peru",
+   "quantos": 14
+  },
+  {
+   "id": "q_rede2",
+   "busca": "empty fishing net close-up",
+   "quantos": 14
+  },
+  {
+   "id": "q_cardume",
+   "busca": "school of anchovies underwater",
+   "quantos": 14
+  },
+  {
+   "id": "q_cardume2",
+   "busca": "sardine school underwater bait ball",
+   "quantos": 14
+  },
+  {
+   "id": "q_onda",
+   "busca": "El Niño waves Peru coast flood 2017 Piura",
+   "quantos": 14
+  },
+  {
+   "id": "q_presepio",
+   "busca": "Nativity painting Christ child light public domain",
+   "quantos": 14
+  },
+  {
+   "id": "q_retir",
+   "busca": "seca Ceará 1877 1878 fotografia Corrêa retirante",
+   "quantos": 14
+  },
+  {
+   "id": "q_celular",
+   "busca": "mãos segurando celular mensagem",
+   "quantos": 14
+  },
+  {
+   "id": "q_sertao",
+   "busca": "estrada de terra sertão caatinga",
+   "quantos": 14
+  },
+  {
+   "id": "g_base_o",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/jpeg&TIME=2004-08-01&BBOX=-90,-180,90,0&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WIDTH=4096&HEIGHT=4096",
+   "autor": "NASA Blue Marble",
+   "lado": 4200
+  },
+  {
+   "id": "g_base_l",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/jpeg&TIME=2004-08-01&BBOX=-90,0,90,180&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WIDTH=4096&HEIGHT=4096",
+   "autor": "NASA Blue Marble",
+   "lado": 4200
+  },
+  {
+   "id": "g_an_1224",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&TIME=2026-12-24&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=7200&HEIGHT=3600",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_1223",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&TIME=2026-12-23&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=7200&HEIGHT=3600",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "crw_20261224",
+   "url": "https://www.star.nesdis.noaa.gov/pub/socd/mecb/crw/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261224.png",
+   "autor": "NOAA Coral Reef Watch",
+   "lado": 8000
+  },
+  {
+   "id": "crwb_20261224",
+   "url": "https://coralreefwatch.noaa.gov/data/5km/v3.1_op/image/daily/ssta/png/2026/ct5km_ssta_v3.1_global_20261224.png",
+   "autor": "NOAA Coral Reef Watch",
+   "lado": 8000
+  },
+  {
+   "id": "crw_atual",
+   "url": "https://coralreefwatch.noaa.gov/data_current/5km/v3.1_op/daily/png/ct5km_ssta_v3.1_global_current.png",
+   "autor": "NOAA Coral Reef Watch",
+   "lado": 8000
+  }
+ ]
+}
