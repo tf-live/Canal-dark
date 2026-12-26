@@ -1,11 +1,11 @@
 {
- "pedido": "ret13",
+ "pedido": "ret14",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "pera.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/be290e8b-11ec-4c61-a4ea-9e4d645691aa.mp3",
+   "arquivo": "novas.mp3",
+   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/07504bdf-6b9d-492b-a83e-bdecff842627.mp3",
    "transcrever": true
   }
  ]
