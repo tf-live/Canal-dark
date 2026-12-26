@@ -1,11 +1,11 @@
 {
- "pedido": "ret15",
+ "pedido": "ret16",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "eu.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/c02eb8fd-0735-476d-a2a8-c4450310f794.mp3",
+   "arquivo": "c30.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/f52edade-4fb3-4f9f-9d2d-a439005ec031_ai-proxy:minimax:MiniMax-H3-Lite:477984836681823_0f60b4df-aaaa-4961-a074-d4b3359f3fd5.mp4",
    "transcrever": true
   }
  ]
