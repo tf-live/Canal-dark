@@ -1,11 +1,11 @@
 {
- "pedido": "ret24",
+ "pedido": "ret25",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "trilha.mp3",
-   "url": "https://ai-music-tracks.s3.us-east-1.amazonaws.com/5b243b06-4576-4f4b-8418-b72fca88affe/4f196f8f-2d8f-4266-b838-7bea383c65f9.mp3"
+   "arquivo": "godin-oficial.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/bfadbbd9-652b-4b87-b2c7-d334851265d4.jpeg"
   }
  ]
 }
