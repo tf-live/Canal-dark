@@ -1,0 +1,59 @@
+TÍTULO (vidIQ 83; sem o MERS na frente dava 84, mas aí perdia a palavra que todo mundo está buscando)
+MERS: a "gripe do camelo" voltou na China e tem um parente morando no Brasil
+
+TÍTULO RESERVA (vidIQ 79)
+MERS: o vírus que mata 37% e nunca virou pandemia (e o primo dele no Brasil)
+
+DESCRIÇÃO
+Em dezembro de 2026 a China confirmou três casos de MERS em Urumqi, e uma mulher de 79 anos morreu. Nenhum dos três tinha viajado, nenhum tinha chegado perto de um camelo, e eles não se conheciam.
+
+O MERS mata 37% dos casos notificados — a letalidade mais alta entre os coronavírus que já chegaram na gente. Mesmo assim, em catorze anos, ele nunca virou pandemia. As duas coisas têm a mesma explicação, e ela cabe numa frase: a fechadura que esse vírus usa pra entrar nas nossas células, o DPP4, quase não existe no nosso nariz e na nossa garganta. Ela fica lá no fundo do pulmão. Os pesquisadores que mapearam essa fechadura acham que é daí que vem tudo: ele mata quem alcança, e tem tanta dificuldade de passar de uma pessoa pra outra. No camelo, essa mesma fechadura fica em cima, no nariz — e lá o MERS é só um resfriado.
+
+E tem a parte que quase ninguém contou aqui: em janeiro de 2025, pesquisadores da Unifesp, do Lacen do Ceará e da Universidade de Hong Kong publicaram o primeiro genoma de um parente do MERS montado na América do Sul. Ele estava num morcego insetívoro do Ceará, o Molossus molossus — aquele pequenininho que mora em forro de telhado e come mosquito. O genoma dele bate uns 72% com o do MERS, e isso não quer dizer que ele infecte gente: é vigilância funcionando.
+
+Os números deste vídeo são os que a OMS tinha publicado até 26 de dezembro de 2026.
+
+Este vídeo é informativo e não substitui orientação médica.
+
+CAPÍTULOS
+0:00 O paradoxo: mata muito e não vira pandemia
+0:31 Dezembro de 2026: três casos em Urumqi
+1:12 MERS: o nome do vírus, e o que este vídeo responde
+1:53 Os três doentes e os 367 contatos
+3:05 2012: Jidá, Zaki e o dono do vírus
+5:05 Coreia do Sul, 2015: quando ele quase conseguiu
+6:16 A fechadura DPP4 e o andar do prédio
+7:51 O Brasil e o primo cearense
+10:11 De onde vieram os três casos
+12:01 As 367 pessoas, e por que isso não é sorte
+
+FONTES
+OMS, MERS na China (20/12/2026): https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638
+OMS, grupo de especialistas TAG-VE (24/12/2026): comunicado publicado no site da OMS; não há link direto estável
+OMS, ficha do MERS: https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)
+OMS, surto na Coreia do Sul em 2015: https://www.who.int/westernpacific/emergencies/2015-mers-outbreak
+OMS, balanço global (dez/2025): https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON591
+ECDC, MERS na China (21/12/2026): https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21
+Mapa do receptor DPP4: Widagdo e outros, Journal of Virology 90:4838, 2016
+Primo brasileiro: Journal of Medical Virology 97:e70173, 18/01/2025 (Unifesp, Lacen-CE e HKU)
+Camelos do Cazaquistão: Emerging Infectious Diseases 32(11), nov/2026
+Morcego no forro: Guia de manejo e controle de morcegos, Prefeitura de Canoas (RS)
+
+IMAGENS (Wikimedia Commons, com cortes e ajustes)
+Domínio público: NIAID/NIH (partículas do MERS), CDC/James Gathany (laboratório)
+CC BY 4.0: Yves Bas (Molossus molossus)
+CC BY 3.0 pl: Radosław Botev (Urumqi)
+CC BY 2.0: United States Mission Geneva (sede da OMS)
+CC0: Ridiculopathy (Fortaleza)
+CC BY-SA 4.0: Skander zarrad (dromedários)
+CC BY-SA 3.0: Florian Prischl (dromedário), Calleamanecer (unidade de terapia intensiva), kasman70 (hospital em Jidá)
+CC BY-SA 2.0: Republic of Korea (Coreia do Sul, 2015)
+Mapas de satélite: NASA Blue Marble, domínio público, com as divisas do Natural Earth (domínio público).
+Licenças: https://creativecommons.org/licenses/
+Capa: NIAID/NIH, domínio público.
+
+TiCo, Polly, Dra. Nara, Téo e Vô Nino são personagens do canal, não são profissionais de saúde.
+Narração com voz de inteligência artificial. Animação, gráficos e personagens são originais do canal.
+
+TAGS
+MERS, MERS-CoV, coronavírus, China, Urumqi, gripe do camelo, OMS, surto, vírus, camelo, dromedário, DPP4, pandemia, Coreia do Sul 2015, morcego, Molossus molossus, Ceará, Unifesp, Lacen, saúde pública, curiosidades, Infinito_X, vigilância epidemiológica

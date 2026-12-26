@@ -264,10 +264,10 @@ def predio(qual, u, t0=0., cx=960, t1=99., titulo=None, largura=620):
     def f(c, t):
         k = sv(t0, t0 + .45, t) * (1 - sv(t1 - .3, t1, t))
         if k <= 0: return
-        x0, x1 = cx - largura / 2, cx + largura / 2; ya, hh = 168, 134
+        x0, x1 = cx - largura / 2, cx + largura / 2; ya, hh = 140, 132
         def d():
             uu = u(t) if callable(u) else u
-            texto(c, titulo or ('NA GENTE' if qual == 'gente' else 'NO CAMELO'), cx, 112, 58, BR, contorno=AZ, w=10)
+            texto(c, titulo or ('NA GENTE' if qual == 'gente' else 'NO CAMELO'), cx, 96, 52, BR, contorno=AZ, w=10)
             redondo(c, x0 - 8, ya - 8, largura + 16, 5 * hh + 16, 16); c.set_source_rgba(*cor('#0d1430', .92)); c.fill_preserve(); c.set_source_rgba(*cor(OSS)); c.set_line_width(5); c.stroke()
             for i, nome in enumerate(ANDARES):
                 y = ya + i * hh; n = qt[i]; aqui = i == alvo and uu > (alvo + .55) / 5

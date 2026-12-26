@@ -11,9 +11,9 @@ amb = []
 def lugar(nome, a, z, nivel=0, **k): amb.append(dict(nome=nome, de=round(max(0, a), 3), ate=round(z, 3), nivel=nivel, **k))
 def L(nome, a, z=None, nivel=0, **k): lugar(nome, A(a), Z(z or a), nivel, **k)
 # 1. abre: o paradoxo, no estudio, frio
-L('estudio', 'a_quatro', 'a_mesma', -2); L('rua', 'a_tres', None, -5); lugar('espaco', *ABRE, 0)
+L('estudio', 'a_quatro', 'a_mesma', -7); L('rua', 'a_tres', None, -7); lugar('espaco', *ABRE, 0)
 # 2. Urumqi
-L('rua', 'b_morte', None, -4); L('laboratorio', 'b_virus', None, -3); L('saguao', 'b_oms', None, -3); L('rua', 'b_esq', None, -6); L('deserto', 'b_semcam', None, -4)
+L('rua', 'b_morte', None, -4); L('laboratorio', 'b_virus', None, -3); L('saguao', 'b_oms', None, -3); L('rua', 'b_esq', None, -10); L('deserto', 'b_semcam', None, -4)
 # 3. aposta
 L('laboratorio', 'c_nome', None, -4); L('estudio', 'm00', 'c_inter', -3); L('noite', 'c_telhado', 'm01', -4); L('estudio', 'c_promessa', None, -3)
 # 4. a cidade e os 367
@@ -66,11 +66,11 @@ def E(nome, t, nivel=0, lado=0, **k): ef.append(dict(nome=nome, t=round(t, 3), n
 S = dict(cena=False)
 # abre
 E('baque', p(0, 'quase') + .35, -1, **S); E('ar-sobe', A('a_desde') + .1, -6, **S); E('botao', p(1, '2012') - .06, -3, -.3, **S)
-E('baque-grao', p(2, 'Nenhuma') - .06, -2, .3, **S); E('ar-fino', A('a_mesma') + .15, -5, **S); E('botao', p(3, 'Uma') - .05, -3, .2, **S)
+E('baque-grao', p(2, 'Nenhuma') - .06, -8, .3, **S); E('ar-fino', A('a_mesma') + .15, -5, **S); E('botao', p(3, 'Uma') - .05, -3, .2, **S)
 # Urumqi
 E('pagina', p(5, '2') - .12, 1, .4, **S); E('baque', p(6, 'outro') - .08, -1, **S)
 E('botao', p(7, 'Dezesseis') - .06, -3, -.2, **S); E('ar-sobe', p(7, 'tres') - .3, -5, **S)
-E('baque-mesa', p(8, 'viajado') - .06, -2, -.3, **S); E('baque-mesa', p(8, 'camelo') - .06, -2, .3, var=1, **S); E('baque-mesa', p(9, 'conheciam') - .06, -1, 0, var=2, **S)
+E('baque-mesa', p(8, 'viajado') - .06, -2, -.3, **S); E('baque-mesa', p(8, 'camelo') - .06, -8, .3, var=1, **S); E('baque-mesa', p(9, 'conheciam') - .06, -1, 0, var=2, **S)
 # a cidade
 E('mouse', A('d_mapa') + .35, -5, **S); E('botao', p(18, 'Xinjiang') - .06, -4, **S)
 E('botao', p(20, '54') - .06, -3, -.35, **S); E('tecla', p(21, '83') - .06, -3, 0, **S); E('estalo-dedo', p(22, '79') - .06, -2, .35, **S)
