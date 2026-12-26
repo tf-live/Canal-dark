@@ -1,11 +1,49 @@
 {
- "pedido": "ret25",
+ "pedido": "ret26",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "godin-oficial.jpg",
-   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/bfadbbd9-652b-4b87-b2c7-d334851265d4.jpeg"
+   "arquivo": "g1n.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/b73814fd-2ddc-4e86-987c-f51ecb4e6831_ai-proxy:minimax:MiniMax-H3-Lite:478306514968885_1e291358-f552-422c-bb87-d41068873b95.mp4"
+  },
+  {
+   "arquivo": "g2n.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/25ed462d-0e7d-4d72-85a3-ff4c4fd160b2_ai-proxy:minimax:MiniMax-H3-Lite:478306038485243_3c39f23b-72d9-4e71-96a6-6aa249079b52.mp4"
+  },
+  {
+   "arquivo": "g3n.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/69603d2e-fe03-41fa-90e7-d41ef75bc37c_ai-proxy:minimax:MiniMax-H3-Lite:478306838384879_24fa9c7a-1b5d-402b-8dff-fab00e459fe5.mp4"
+  },
+  {
+   "arquivo": "vg1n.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b304cb-d317-768c-8000-230723bf4900/nytmr6gsjoghyc0m4gffp95c.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vg2n.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b304cb-f590-7ee7-8000-0eacd1656d98/qorkagtx2we2zxqgjs1l9mor.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vg3n.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b304cc-1abf-7395-8000-258a5ce49026/l1m0i93nuut73dvybk4xhjky.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "t17a.mp3",
+   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/7e689c42-4915-4e54-b642-09a41a7c6e90.mp3",
+   "transcrever": true
+  },
+  {
+   "arquivo": "t17b.mp3",
+   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/1cf5bbb8-669a-44fe-a044-240a4d88f166.mp3",
+   "transcrever": true
+  },
+  {
+   "arquivo": "tn3.mp3",
+   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/14449e6b-22b2-476c-9210-fddc86c2ac15.mp3",
+   "transcrever": true
   }
  ]
 }
