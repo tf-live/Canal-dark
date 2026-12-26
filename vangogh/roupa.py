@@ -26,7 +26,7 @@ def par(f, *a, **k):
     return [f(sd, sg, *a, **k) for sd, sg in LADOS]
 
 # ---------------------------------------------------------------- mãos
-def maos(esq, cor=(1, .985, .975), unha=(1, .90, .86), gordo=1., manga=.05):
+def maos(esq, cor=(1, .985, .975), unha=(1, .90, .86), gordo=1., manga=.085):
     """mãos com cinco dedos arredondados; o punho entra por dentro da manga"""
     k = esq.prop['mao']; h0 = esq.J[esq.idx['leftHand']]; q = {d: [np.array(v) * k for v in MAO[d]] for d in DEDOS}; r = dict(Thumb=(.0112, .0106, .0094), Index=(.0085, .0083, .0078), Middle=(.0086, .0084, .0079), Ring=(.0085, .0082, .0076), Little=(.0079, .0076, .0071))
     def f(p):
@@ -136,9 +136,9 @@ def camiseta(esq, mat='malha', cor='#26262a', sexo='m', folga=1.04, hem=.352, go
     r = M.une(ms, mat); acerta(r, esq); o = [r]
     if manga: o += par(_manga, esq, mat, cor, manga, .056 if sexo == 'm' else .050, .050 if sexo == 'm' else .045, amassa, semente, cor_gola)
     return o
-def avesso(esq, x1, r, mat, cor, fundo=.024):
+def avesso(esq, x1, r, mat, cor, fundo=.015):
     """parte de dentro da boca da manga: parede escura que fecha em volta do braço, para o cenário não aparecer através dela"""
-    x0, yb, zb = esq.J[esq.idx['leftUpperArm']]; a = np.linspace(0, 2 * np.pi, 72, endpoint=False); P = [np.stack([np.full(72, x0 + x1 - d * fundo), yb + r * k * np.sin(a), zb + r * k * .98 * np.cos(a)], 1) for d, k in ((.04, .985), (.35, .96), (.75, .92), (1., .80), (1.10, .45), (1.14, .16))]; return M.grade(np.array(P), True, mat=mat, cor=(Hx(cor) if isinstance(cor, str) else np.asarray(cor)) * .45).fora((x0 + x1, yb, zb)).vira()
+    x0, yb, zb = esq.J[esq.idx['leftUpperArm']]; a = np.linspace(0, 2 * np.pi, 72, endpoint=False); P = [np.stack([np.full(72, x0 + x1 - d * fundo), yb + r * k * np.sin(a), zb + r * k * .98 * np.cos(a)], 1) for d, k in ((.04, .985), (.30, .95), (.60, .88), (.85, .72), (1.00, .44), (1.08, .20), (1.12, .07))]; return M.grade(np.array(P), True, mat=mat, cor=(Hx(cor) if isinstance(cor, str) else np.asarray(cor)) * .66).fora((x0 + x1, yb, zb)).vira()
 def _manga(sd, sg, esq, mat, cor, comp, r0, r1, amassa=1., semente=0, cor_punho=None, larga=0., dobras=1., ini=-.052, barra=.0042):
     """manga reta com caimento e dobra no cotovelo"""
     x0 = abs(esq.J[esq.idx['leftUpperArm']][0]); yb, zb = esq.J[esq.idx['leftUpperArm']][1:]; l1 = np.linalg.norm(esq.J[esq.idx['leftLowerArm']] - esq.J[esq.idx['leftUpperArm']]); n = max(14, int(comp / .0042)); s = np.linspace(ini, comp, n); a = np.linspace(0, 2 * np.pi, 72, endpoint=False); t = (s - s[0]) / (s[-1] - s[0]); r = r0 + (r1 - r0) * ss(0, 1, np.clip(s / comp, 0, 1)) + larga * ss(.5, 1, t); r = r * (.42 + .58 * np.sqrt(np.clip((s - s[0]) / .040, 0, 1))); P = np.stack([np.repeat((x0 + s)[:, None], 72, 1), yb + r[:, None] * np.sin(a) * 1.0, zb + r[:, None] * np.cos(a) * .98], -1); m = M.grade(P, True, mat=mat, cor=Hx(cor) if isinstance(cor, str) else cor).fora((x0 + .05, yb, zb)); v = m.p[:, 0] - x0; an = np.arctan2(m.p[:, 1] - yb, m.p[:, 2] - zb); w = amassa * (.0030 * ruido3(m.p * [.7, 1.2, 1.2], 30, semente + 7) + dobras * .0036 * np.sin(v * 165 + 1.6 * np.sin(an + .6) + ruido3(m.p, 16, semente) * 2.2) * (np.exp(-((v - l1) / .034) ** 2) + .55 * np.exp(-((v - comp + .022) / .020) ** 2) + .45 * np.exp(-((v - .02) / .03) ** 2))) * ss(comp, comp - .006, v); empurra(m, w); ms = [m]
