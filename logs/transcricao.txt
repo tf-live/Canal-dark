@@ -1,6 +1,2 @@
-transcrito: narracoes/mers-china-2026/parte_01.mp3
-transcrito: narracoes/mers-china-2026/parte_11.mp3
-transcrito: narracoes/mers-china-2026/parte_13.mp3
-transcrito: narracoes/mers-china-2026/parte_21.mp3
-transcrito: narracoes/mers-china-2026/parte_29.mp3
-transcrito: narracoes/mers-china-2026/parte_31.mp3
+transcrito: narracoes/short-nino-menino/parte_01.mp3
+transcrito: narracoes/short-nino-vinte/parte_01.mp3
