@@ -59,8 +59,8 @@ def natal(q):
 def onu(q): return FotoF(acha_midia('m_omm'), q.dur + .3, (.46, .47, 1.0), (.46, .44, 1.13), y0=130, y1=1230, pena=190, brilho=1.04, fundo=.7), Vert(.15, .35)
 @S.plano(c_rec, c_cri)
 def recorde(q):
-    m = q.t(7, 'moderna') - .02; G_ = Globo((0, -112., -2., 720, 540, 960), (q.dur, -122., -1., 1240, 540, 960), pulso=.08)
-    return G_, J(Vert(.42, .28), ContaAno(lambda t: 1950 + 76 * ease(lp(.10, m - .10, t)) if t < m else 2026, 540, 330, .02, tam=215, w=700), EV_('O MAIS FORTE', q.t(7, 'forte') - .30, tam=78, y=555), EV_('DESDE 1950', m, tam=78, y=690, co=VM, letra='#ffffff', giro=2), Pancada(m, f=.9))
+    m = q.t(7, 'moderna') - .02; f_ = q.t(7, 'forte') + .12; G_ = Globo((0, -112., -2., 720, 540, 960), (q.dur, -122., -1., 1240, 540, 960), pulso=.08)
+    return G_, J(Vert(.42, .28), ContaAno(lambda t: 1950 + 76 * lp(.06, f_ - .06, t) ** .8, 540, 330, .02, tam=215, w=700), EV_('O MAIS FORTE', f_, tam=78, y=555), EV_('DESDE 1950', m, tam=78, y=690, co=VM, letra='#ffffff', giro=2), Pancada(f_, f=.5), Pancada(m, f=.9))
 @S.plano(c_cri, c_tam)
 def crianca(q): return Foto(natal_pe(), q.dur, (.60, .54, 2.05), (.605, .55, 2.45), brilho=1.16), Vert(.20, .25)
 @S.plano(c_tam, TOT)

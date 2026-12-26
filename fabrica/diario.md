@@ -49,3 +49,27 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 15. As bases dos mapas (mundo.jpg, br2.jpg) não vêm com a mídia do vídeo: copiar de outro vídeo antes de renderizar, senão o processo morre no primeiro plano com mapa.
 16. Os efeitos do acervo têm nome fixo (89 deles). Inventar nome ("carimbo", "contador") derruba a mesa. Conferir em `vanhalen/acervo/catalogo.json`.
 17. `conta_ate` só aceita 4 argumentos; porcentagem vai no `fmt` do `Conta`.
+
+## 26/12/2026 — 2 Shorts do El Niño
+
+- 17:17 pedido do Tiago: "gerar 2 shorts pro YouTube do canal Dark do video do El Nino, já cria e já sobe pro YouTube".
+- Roteiro e narração próprios, nada recortado do longo: "O Menino é Jesus" (118 palavras, 48,3 s) e "Um em cada vinte" (129 palavras, 50,1 s). Exame 1: VOLTA com 3 travas → LIBERADO no reexame.
+- Narração: 1.222 letras escritas; o painel do ElevenLabs andou 447. vidIQ: 5 créditos, da conferência no fim.
+- Imagem: globo com o calor do mar medido (NASA MUR e NOAA CRW, de abril a 25/12/2026), 31 planos, TiCo e Dra. Nara em pé com a fala do longo.
+- Exame 2: VOLTA nos dois (1 trava no "menino", 4 no "vinte") → LIBERADO às 19:13, e de novo às 19:20 só para o dedo do celular. Som: LIBERADO nos dois, −14,0 LUFS.
+- 19:22 publicado **HLiJI3xLktE** ("El Niño 2026: por que ele se chama MENINO?"). **Q3TruJJUeA4** ("El Niño 2026: o de 1877 matou 1 em cada 20 brasileiros") programado para as 21h do mesmo dia.
+- "Vídeo relacionado" (o único link clicável de um Short) só se liga no YouTube Studio, com o Tiago entrando na conta dele.
+
+### Lições destes Shorts
+
+18. Frase trazida do vídeo longo perde a vizinha e muda de sentido. Leia o Short como quem nunca viu o longo.
+19. "Manda o seu CEP" sem dizer para quem parece golpe. Diga quem pede, que é de graça, e mostre na ordem: aviso, mensagem vazia, CEP, número, enviado.
+20. Mapa em pé corta os lados. Se o assunto é o Nordeste, confira se ele está inteiro na tela.
+21. Foto de hoje com cor de foto velha e uma data em cima vira documento falso. Cor natural, e a data longe dela.
+22. Rosto do personagem se confere com a fala na mão: o TiCo sorria numa notícia de morte, e a mão parecia uma arminha.
+23. O punho da Dra. Nara abre uma fresta clara quando os braços sobem. `punho.py` pinta por cima; o conserto de verdade é na malha, com o VanGogh.
+24. Legenda mais comprida que a fala passa para o plano seguinte. `confere()`, em `base_v.py`, agora corta junto com o plano.
+25. Máscara de recorte precisa de uma zona maior que o objeto: a do dedo acabava antes da ponta e deixava um pedaço para trás.
+26. Mistura de cor passa pelo cinza. No globo, mistura-se a temperatura e só no fim se pinta.
+27. Voz 8% mais rápida, para caber, ficou corrida. Ritmo gravado, e corta-se texto.
+28. Daqui, `gh workflow run` falha (GraphQL bloqueado): `gh api -X POST repos/tf-live/canal-dark/actions/workflows/<arquivo>/dispatches -f ref=main -f 'inputs[...]=...'` funciona.

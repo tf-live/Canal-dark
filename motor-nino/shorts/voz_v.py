@@ -3,7 +3,7 @@ So corta dentro de silencio, com emenda suave: nenhuma palavra e cortada nem vol
 import os, sys, json, subprocess, re
 import numpy as np, soundfile as sf
 AQ = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [AQ + '/..', AQ + '/../../m3d', AQ + '/../..']
-SD = '/home/claude/work/nino'; SH = SD + '/shorts'; NR = '/home/claude/canal-dark/narracoes'; RT = '/home/claude/canal-dark/roteiros'; SR = 48000; VEL = 1.08
+SD = '/home/claude/work/nino'; SH = SD + '/shorts'; NR = '/home/claude/canal-dark/narracoes'; RT = '/home/claude/canal-dark/roteiros'; SR = 48000; VEL = 1.0
 def ff(*a): subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
 def le(p): return sf.read(p, dtype='float32')[0]
 def env(x, h=240): k = len(x) // h; return 20 * np.log10(np.sqrt((x[:k * h].reshape(k, h) ** 2).mean(1)) + 1e-9)
@@ -26,7 +26,7 @@ def narracao(nome):
     al = json.load(open(f'{NR}/short-nino-{nome}/parte_01.json')); A = al['alignment']; tx = ''.join(A['characters']); st, en = A['character_start_times_seconds'], A['character_end_times_seconds']; ce = json.load(open(f'{RT}/short-nino-{nome}.json'))['cenas']; bl = []; i = 0
     for k, c in enumerate(ce): f = c['fala_voz']; q = tx.find(f, i); assert q >= 0, f; i = q + len(f); bl.append(dict(i=k, voz='narrador', secao=None, ref=None, t0=round(max(0., st[q] - .02), 3), t1=round(min(len(x) / SR, en[i - 1] + .06), 3), palavras=[]))
     json.dump(dict(dur=len(x) / SR, blocos=bl), open(d + '/tempos_orig.json', 'w')); import palco as P; F = P.Fala(d + '/orig.wav', d + '/tempos_orig.json', f'{NR}/short-nino-{nome}', f'{RT}/short-nino-{nome}.json'); W = [[(w, float(a), float(b)) for w, a, b in F.palavras(b) if _limpa(w)] for b in range(len(bl))]
-    ff('-i', d + '/orig.wav', '-af', f'rubberband=tempo={VEL}:transients=crisp:detector=compound:phase=laminar:window=standard:formant=preserved:pitchq=quality', '-ar', '48000', '-c:a', 'pcm_f32le', d + '/vel.wav'); y = le(d + '/vel.wav')
+    ff('-i', d + '/orig.wav', *([] if abs(VEL - 1) < 1e-3 else ['-af', f'rubberband=tempo={VEL}:transients=crisp:detector=compound:phase=laminar:window=standard:formant=preserved:pitchq=quality']), '-ar', '48000', '-c:a', 'pcm_f32le', d + '/vel.wav'); y = le(d + '/vel.wav')
     # confere o atraso do acelerador: compara as curvas de volume
     ex, ey = env(x), env(y); tx_ = np.arange(len(ex)) * 240 / SR / VEL; a = np.interp(np.arange(len(ey)) * 240 / SR, tx_, ex); a = np.maximum(a, -60); b = np.maximum(ey, -60); a -= a.mean(); b -= b.mean(); c = [(float((a[max(0, -s):len(a) - max(0, s)] * b[max(0, s):len(b) - max(0, -s)]).sum()), s) for s in range(-40, 41)]; at = max(c)[1] * 240 / SR; print(nome, 'original', round(len(x) / SR, 2), 'acelerado', round(len(y) / SR, 2), 'atraso', at)
     return y, [[(w, p0 / VEL + at, p1 / VEL + at) for w, p0, p1 in B] for B in W], ce

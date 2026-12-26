@@ -9,11 +9,12 @@ El Niño quer dizer "O Menino". E o menino é Jesus: quem deu o nome foi a gente
 
 🌊 Neste Natal de 2026 ele está de volta. Segundo a Organização Meteorológica Mundial, da ONU, é o mais forte desde 1950, quando começam os registros modernos.
 
-O calor que aparece no globo é medido de verdade: temperatura do mar em 24 e 25 de dezembro de 2026, comparada com o normal da época (dados da NASA e da NOAA). O globo e os gráficos são animação nossa.
+O calor que aparece no globo é medido de verdade: temperatura do mar comparada com o normal da época, com dados da NASA e da NOAA até 25 de dezembro de 2026. O globo e os gráficos são animação nossa.
 
 📚 FONTES
-• Origem do nome (Camilo Carrillo, 1892): Instituto Geofísico del Perú, https://repositorio.igp.gob.pe/bitstreams/bb965ce0-86ee-4479-9c31-b9d23234f5e0/download
-• Pescadores do norte do Peru e o Natal: Governo do Peru, https://www.gob.pe/9297
+• Origem do nome, citada por Camilo Carrillo: Instituto Geofísico del Perú, https://repositorio.igp.gob.pe/bitstreams/bb965ce0-86ee-4479-9c31-b9d23234f5e0/download
+• Os marinheiros de Paita e o Menino Deus (Carrillo, 1892): El Peruano, https://elperuano.pe/noticia/53315-el-nino-terrible-y-la-historia
+• Os pescadores de Paita e o Natal: iAgua, https://www.iagua.es/blogs/cop20/donde-proviene-nombre-nino
 • O peixe que sumia e a chuva na Índia: NASA Earth Observatory, https://earthobservatory.nasa.gov/features/ElNino/page3.php
 • Jacob Bjerknes, 1969: Nature Scitable, https://www.nature.com/scitable/knowledge/library/el-nino-s-grip-on-climate-25816069
 • Recorde desde 1950: OMM, 3/12/2026, https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027

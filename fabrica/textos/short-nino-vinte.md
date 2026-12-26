@@ -1,5 +1,5 @@
 # título
-O El Niño que matou 1 em cada 20 brasileiros (e o de 2026)
+El Niño 2026: o de 1877 matou 1 em cada 20 brasileiros
 # tags
 el niño, el niño 2026, seca de 1877, grande seca, seca no ceará, fortaleza 1878, varíola, história do brasil, super el niño, defesa civil 40199, alerta defesa civil sms, nordeste, curiosidades, você sabia, infinito x
 # descrição
@@ -20,7 +20,7 @@ O número de mortos é estimativa dos historiadores. Os 1.004 corpos num dia só
 • SMS 40199: https://www.gov.br/pt-br/servicos/solicitar-cadastro-para-recebimento-de-avisos-e-alertas-de-desastres
 
 🖼️ IMAGENS
-Terra rachada: Tomas Castelazo (CC BY 3.0). Caatinga na seca: Diego Rego Monteiro (CC BY-SA 3.0). Açude seco em Santa Quitéria, Ceará: Porto Neto (CC BY-SA 4.0). Vírus da varíola: CDC, F. Murphy e S. Whitfield (domínio público). Fortaleza em 1892, desfocada ao fundo: John Benjamin Stone (domínio público). Boia: Linda Stratton, NOAA (domínio público). Mão com celular: Santeri Viinamäki (CC BY-SA 4.0), com tela simulada. Terra e mapas: NASA Blue Marble, NASA GHRSST MUR e NOAA Coral Reef Watch. Fotos via Wikimedia Commons, com cortes e ajuste de cor.
+Terra rachada (deserto de Sonora, México): Tomas Castelazo (CC BY 3.0). Caatinga na seca: Diego Rego Monteiro (CC BY-SA 3.0). Açude seco em Santa Quitéria, Ceará: Porto Neto (CC BY-SA 4.0). Vírus da varíola: CDC, F. Murphy e S. Whitfield (domínio público). Fortaleza em 1892, desfocada ao fundo: John Benjamin Stone (domínio público). Boia: Linda Stratton, NOAA (domínio público). Mão com celular: Santeri Viinamäki (CC BY-SA 4.0), com tela simulada. Terra e mapas: NASA Blue Marble, NASA GHRSST MUR e NOAA Coral Reef Watch. Fotos via Wikimedia Commons, com cortes e ajuste de cor.
 
 Vozes geradas por inteligência artificial. Personagens, roteiro e animação: Infinito X.
 

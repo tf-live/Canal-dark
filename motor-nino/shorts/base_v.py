@@ -127,8 +127,14 @@ class Short:
         def d(f): s.pl.append((f.__name__, qd(a) / FPS, qd(z) / FPS, f, fps)); return f
         return d
     def confere(s):
-        s.pl.sort(key=lambda x: x[1]); assert s.pl[0][1] == 0 and abs(s.pl[-1][2] - s.L.dur) < .02, (s.pl[0][1], s.pl[-1][2], s.L.dur)
+        s.pl.sort(key=lambda x: x[1])
+        for it in s.leg.it:                                   # a linha que ja foi dita nao passa para o plano seguinte
+            fim = max(z for _w, _a, z in s._pal(it)) if s._pal(it) else it[1]
+            for n_, a_, z_, *_r in s.pl:
+                if fim - .02 <= z_ < it[1]: it[1] = z_; break
+        assert s.pl[0][1] == 0 and abs(s.pl[-1][2] - s.L.dur) < .02, (s.pl[0][1], s.pl[-1][2], s.L.dur)
         for a, b in zip(s.pl, s.pl[1:]): assert abs(a[2] - b[1]) < .5 / FPS, (a[0], a[2], b[0], b[1])
+    def _pal(s, it): return [q for b in s.L.bl if id(b) == it[4] for q in b['palavras'] if it[0] - .01 <= q[1] <= it[1]]
     def monta(s, i): n, a, z, f, fps = s.pl[i]; q = QS(s.L, a, z); r = f(q); return (*(r if isinstance(r, tuple) else (r, None)), q)
     def quadro(s, src, ov, a, t, leg=True): im = src(t); im = ov(im, t) if ov else im; return s.leg(im, a + t) if leg else im
     def folha(s, nomes, saida, n=4, w=270, leg=True):

@@ -67,6 +67,24 @@
  ],
  "shorts": [
   {
+   "dia": "2026-12-26",
+   "hora": "19:22",
+   "tema": "El Niño: por que ele se chama Menino",
+   "estado": "publicado",
+   "arquivo": "roteiros/short-nino-menino.json",
+   "youtube": "HLiJI3xLktE",
+   "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+  },
+  {
+   "dia": "2026-12-26",
+   "hora": "21:00",
+   "tema": "El Niño de 1877: 1 em cada 20 brasileiros",
+   "estado": "agendado",
+   "arquivo": "roteiros/short-nino-vinte.json",
+   "youtube": "Q3TruJJUeA4",
+   "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+  },
+  {
    "dia": "2026-12-27",
    "hora": "21:00",
    "estado": "agendado",

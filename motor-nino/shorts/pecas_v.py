@@ -103,7 +103,7 @@ class Quadro:
         pb(b, gira(impressa('m_paita_a', 470, 380, (.55, .62), 1.25, 18, 18, True), -9), 300, 2310); mp = cv2.imread('/home/claude/work/jan3d/mapas2/mundo.jpg')[..., ::-1]; h_, w_ = mp.shape[:2]; px = lambda lo, la: (int((lo + 180) / 360 * w_), int((76 - la) / 134 * h_)); (xa, ya), (xb, yb) = px(60, 38), px(100, 2); q = cv2.resize(mp[ya:yb, xa:xb], (430, 387), interpolation=cv2.INTER_AREA); o = np.zeros((387 + 36, 430 + 36, 4), np.uint8); o[...] = (248, 246, 240, 255); o[18:-18, 18:-18, :3] = q; s.india = (xa, ya, xb, yb)
         pb(b, gira(cv2.copyMakeBorder(o, 40, 40, 40, 40, cv2.BORDER_CONSTANT, value=(0, 0, 0, 0)), 7), 1265, 330)
         pb(b, gira(impressa('m_nuvem', 860, 600, (.42, .42), 1.12, 24, 24), -3), 690, 640); pb(b, gira(impressa('m_mar', 860, 600, (.5, .56), 1.0, 24, 24), 2.6), 800, 2010); pb(b, gira(impressa('m_bjerknes', 430, 560, (.5, .38), 1.12, 24, 86, True), -2), 770, 1325)
-        pb(b, gira(papel('O AR', 92, '#fff3b0'), -5), 420, 905); pb(b, gira(papel('O MAR', 92, '#fff3b0'), 4), 1060, 2300); pb(b, gira(papel('Jacob Bjerknes', 50, '#f8f6f0', mx=6), -2), 782, 1625)
+        pb(b, gira(papel('O AR', 92, '#fff3b0'), -5), 520, 912); pb(b, gira(papel('O MAR', 92, '#fff3b0'), 4), 1060, 2300); pb(b, gira(papel('Jacob Bjerknes', 50, '#f8f6f0', mx=6), -2), 782, 1625)
         for x, y, a, z in ((1330, 1180, 8, 250), (245, 1480, -7, 270)): pb(b, gira(desenha(z + 20, z + 20, lambda c: (c.rectangle(10, 10, z, z), c.set_source_rgba(*cor('#ffe15a')), c.fill(), _esq(c, '?', 10 + z / 2 - z * .22, 10 + z / 2, z * .78, '#d2342b')), False), a), x, y)
         s.b = b; s.P = [(1175, 1735), (1003, 1330), (1088, 905)]                                    # tachinhas por onde o barbante passa: mar, ele, ar
         s.T = [(690, 330), (770, 1010), (800, 1690), (300, 2130), (1265, 150), (1330, 1075), (245, 1365)] + s.P
@@ -267,30 +267,52 @@ class Mao:
         # parede cinza vira um azul fundo de noite, sem mexer na pele nem no aparelho
         g_ = cv2.GaussianBlur(s.im, (0, 0), 1.8).astype(np.int16); solto = (g_[..., 0] - g_[..., 2] < 20) & (g_.max(-1) > 34); h_ = cv2.cvtColor(g_.astype(np.uint8), cv2.COLOR_RGB2HSV); firme = (h_[..., 1] < 40) & (h_[..., 2] > 84) & (np.abs(g_[..., 0] - g_[..., 2]) < 26); a_, b_, c_, d_ = s.q; lado = b_ - a_
         def area(e, d, cima, baixo): m_ = np.zeros(solto.shape, np.uint8); cv2.fillConvexPoly(m_, np.round(np.stack([a_ + (a_ - d_) * cima - lado * e, b_ + (b_ - c_) * cima + lado * d, c_ + (c_ - b_) * baixo + lado * d, d_ + (d_ - a_) * baixo - lado * e])).astype(np.int32), 1); return m_ > 0
-        perto, quadro_ = area(.34, .22, .15, .13), area(.018, .018, .012, .012); corpo = area(.045, .045, .125, .118); par = np.where(perto, firme | (solto & (g_.max(-1) < 88) & ~corpo), solto).astype(np.uint8); pele = ((g_[..., 0] - g_[..., 2] > 24) & (g_.max(-1) > 66)); junto = cv2.morphologyEx((pele | area(.03, .03, .10, .09)).astype(np.uint8), cv2.MORPH_CLOSE, np.ones((9, 75), np.uint8)); fora = (quadro_ | ((junto > 0) & area(-.5, .20, .02, .02))).astype(np.uint8); par[fora > 0] = 0
+        perto, quadro_ = area(.34, .22, .15, .13), area(.018, .018, .012, .012); corpo = area(.045, .045, .125, .118); par = np.where(perto, firme | (solto & (g_.max(-1) < 88) & ~corpo), solto).astype(np.uint8); pele = ((g_[..., 0] - g_[..., 2] > 24) & (g_.max(-1) > 66)); zona = area(-1.0, .24, .02, .02); fora = quadro_.astype(np.uint8); luz_ = zona & (g_[..., 2] - g_[..., 0] > 5) & (g_.max(-1) > 118); n1, l1, s1, _c = cv2.connectedComponentsWithStats((zona & pele).astype(np.uint8))
+        for i in range(1, n1):                                                   # cada dedo: a pele e o pedaco dela aceso pela tela viram uma forma so
+            if s1[i, 4] < 900: continue
+            pt = [np.argwhere(l1 == i)[:, ::-1]]; x0, y0, y1 = s1[i, 0], s1[i, 1], s1[i, 1] + s1[i, 3]; lz = np.zeros_like(luz_); lz[y0 + 6:y1 - 6, max(0, x0 - 60):x0 + 14] = luz_[y0 + 6:y1 - 6, max(0, x0 - 60):x0 + 14]; ln = np.flatnonzero(lz.sum(1) > 9)          # so as linhas em que a pele acesa tem largura de dedo
+            if len(ln) > 12: lz[:ln[0]] = False; lz[ln[-1]:] = False; pt.append(np.argwhere(lz)[:, ::-1])
+            if len(pt) > 1: cv2.fillConvexPoly(fora, cv2.convexHull(np.vstack(pt).astype(np.int32)), 1)
+        par[fora > 0] = 0
         n_, l_, st_, ce_ = cv2.connectedComponentsWithStats(cv2.morphologyEx(par, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))); par = np.isin(l_, [i for i in range(1, n_) if st_[i, 4] > 60000 or (st_[i, 4] > 900 and not perto[int(ce_[i][1]), int(ce_[i][0])])]).astype(np.uint8); par = cv2.morphologyEx(par, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8)); par[fora > 0] = 0; a = cv2.GaussianBlur(cv2.dilate(par, np.ones((3, 3), np.uint8)).astype(np.float32), (0, 0), 2.0)[..., None]; cz = cv2.GaussianBlur(np.minimum(s.im, 190), (0, 0), 14).mean(-1, keepdims=True); s.im = np.clip(s.im * (1 - a) + (40 + cz * .72) * np.array([.26, .38, .82]) * a, 0, 255).astype(np.uint8)
+        # o dedo de cima ficava solto do aparelho depois do recorte: encosta na borda, por tras do celular
+        dedos = sorted((int(s1[i, 1]), i) for i in range(1, n1) if s1[i, 4] >= 900); i = dedos[0][1]; largo = (area(-1.0, .42, .02, .02) & pele).astype(np.uint8); nL, lL, sL, _c = cv2.connectedComponentsWithStats(largo); j = int(np.bincount(lL[l1 == i]).argmax()); x, y, w, h = [int(v) for v in sL[j, :4]]      # a zona da mascara cortava a ponta do dedo: aqui ela e mais larga
+        A, B_, C_, D = y - 30, y + h + 30, x - 70, x + w + 60; rec = s.im[A:B_, C_:D].copy(); mk = cv2.dilate((lL[A:B_, C_:D] == j).astype(np.uint8), np.ones((5, 5), np.uint8)); som = cv2.dilate(mk, np.ones((25, 25), np.uint8)); az = rec[(som == 0) & (np.arange(rec.shape[1])[None] > (x + w * .5 - C_))]; fundo = cv2.inpaint(rec, som, 5, cv2.INPAINT_TELEA); liso = cv2.GaussianBlur(np.where(som[..., None] > 0, np.median(az, 0), rec).astype(np.float32), (0, 0), 16); sf_ = cv2.GaussianBlur(som.astype(np.float32), (0, 0), 3)[..., None]; fundo = rec * (1 - sf_) + liso * sf_
+        Mv_ = np.float32([[1, 0, -s.PUXA], [0, 1, 0]]); tam = (rec.shape[1], rec.shape[0]); m2 = cv2.GaussianBlur(cv2.warpAffine(mk, Mv_, tam).astype(np.float32), (0, 0), 1.2)[..., None]; f2 = cv2.warpAffine(rec, Mv_, tam, borderMode=cv2.BORDER_REPLICATE); novo = fundo * (1 - m2) + f2 * m2; tel = cv2.GaussianBlur(area(.04, .030, .10, .09)[A:B_, C_:D].astype(np.float32), (0, 0), 1.0)[..., None]; s.im[A:B_, C_:D] = np.clip(novo * (1 - tel) + rec * tel, 0, 255).astype(np.uint8)
+    PUXA = 18
     def __call__(s, t):
         k0, k1, cx, cy = s.k; u = min(1., t / s.d); k = k0 + (k1 - k0) * u; a = .5 * math.sin(t * .9); M_ = cv2.getRotationMatrix2D((1500., 1700.), a, k); M_[0, 2] += cx - 1500; M_[1, 2] += cy - 1700 + 5 * math.sin(t * 1.3); im = cv2.warpAffine(s.im, M_, (W, H), flags=cv2.INTER_LINEAR if k > .7 else cv2.INTER_AREA, borderMode=cv2.BORDER_REPLICATE)
         sf, c = _tela(s.TW, s.TH); s.t(c, t); tx = _img(sf)[..., :3]; q = (np.hstack([s.q, np.ones((4, 1), np.float32)]) @ M_.T).astype(np.float32); P_ = cv2.getPerspectiveTransform(np.float32([[0, 0], [s.TW, 0], [s.TW, s.TH], [0, s.TH]]), q); x0, y0 = np.floor(q.min(0)).astype(int) - 2; x1, y1 = np.ceil(q.max(0)).astype(int) + 2; T0 = np.float32([[1, 0, -x0], [0, 1, -y0], [0, 0, 1]]); o = cv2.warpPerspective(tx, T0 @ P_, (x1 - x0, y1 - y0), flags=cv2.INTER_AREA if k < .6 else cv2.INTER_LINEAR); m_ = np.zeros((y1 - y0, x1 - x0), np.uint8); cv2.fillConvexPoly(m_, np.round((q - [x0, y0]) * 16).astype(np.int32), 255, cv2.LINE_AA, 4); m_ = cv2.merge([m_] * 3); f = im[y0:y1, x0:x1]; im[y0:y1, x0:x1] = cv2.add(cv2.multiply(o, m_, scale=1 / 255.), cv2.multiply(f, 255 - m_, scale=1 / 255.)); return im
-def sms(t_av, t_gr, t_cep, t_sms, t_num, t_fim, cep='01001-000'):
-    """a tela do celular: chega o aviso, o CEP e escrito, depois o numero, e a mensagem sai"""
-    def f(c, t):
-        c.set_source_rgba(*cor('#eef1f8')); c.paint(); c.rectangle(0, 0, 700, 150); c.set_source_rgba(*cor('#1b2a63')); c.fill(); k = 1 + .10 * math.sin(min(1, max(0, (t - t_sms) / .35)) * math.pi); c.save(); c.translate(350, 78); c.scale(k, k); texto(c, 'Mensagem SMS', 0, 0, 62, AM if t >= t_sms else BR); c.restore()
-        # para:
-        c.rectangle(0, 150, 700, 170); c.set_source_rgba(1, 1, 1, 1); c.fill(); c.set_source_rgba(*cor('#c9cfe2')); c.rectangle(0, 318, 700, 4); c.fill(); _esq(c, 'Para:', 40, 236, 58, '#6a7190'); nm = ''.join(d for d, h in zip('40199', t_num) if t >= h)
-        if nm: _esq(c, nm, 225, 236, 128, '#1b2350')
-        xc = 232 + (_larg(c, nm, 128) if nm else 0)
-        if t >= t_sms and len(nm) < 5 and (t * 2.4) % 1 < .6: c.rectangle(xc, 186, 6, 100); c.set_source_rgba(*cor(VM)); c.fill()
-        # aviso que chega
-        if t >= t_av:
-            u = ease((t - t_av) / .30); y = 372 - 60 * (1 - u); c.push_group(); redondo(c, 40, y, 620, 340, 44); c.set_source_rgba(*cor(AM)); c.fill_preserve(); c.set_source_rgba(*cor('#1b2350')); c.set_line_width(8); c.stroke(); c.save(); c.translate(140, y + 172); c.rotate(.22 * math.sin((t - t_av) * 24) * math.exp(-(t - t_av) * 2.2)); sino(c, 88); c.restore(); _esq(c, 'DEFESA CIVIL', 240, y + 92, 52, '#1b2350'); _esq(c, 'aviso para a', 246, y + 176, 54, '#1b2350', C.FONT_WEIGHT_NORMAL); _esq(c, 'sua região', 246, y + 246, 54, '#1b2350', C.FONT_WEIGHT_NORMAL); c.pop_group_to_source(); c.paint_with_alpha(u)
-        # campo da mensagem
+def sms(t_av, t_msg, t_cep, t_sms, t_num, t_fim, cep='01001-000'):
+    """a tela do celular. Primeiro so o aviso da Defesa Civil na tela bloqueada; em t_msg entra a mensagem nova, vazia; o CEP e escrito, depois o numero, e ela sai"""
+    def aviso(c, t):
+        g = C.LinearGradient(0, 0, 0, 1290); g.add_color_stop_rgba(0, .06, .10, .28, 1); g.add_color_stop_rgba(.6, .13, .27, .62, 1); g.add_color_stop_rgba(1, .30, .52, .84, 1); c.set_source(g); c.paint(); u = ease((t - t_av) / .32)
+        if t < t_av: return
+        k = 1 + .03 * math.sin((t - t_av) * 30) * math.exp(-(t - t_av) * 3); c.push_group(); c.save(); c.translate(350, 560 - 90 * (1 - u)); c.scale(k, k); redondo(c, -322, -300, 644, 600, 56); c.set_source_rgba(*cor(AM)); c.fill_preserve(); c.set_source_rgba(*cor('#1b2350')); c.set_line_width(10); c.stroke(); c.save(); c.translate(0, -140); c.rotate(.24 * math.sin((t - t_av) * 22) * math.exp(-(t - t_av) * 1.6)); sino(c, 128); c.restore(); texto(c, 'DEFESA CIVIL', 0, 74, 78, '#1b2350'); texto(c, 'aviso para', 0, 160, 66, '#1b2350', C.FONT_WEIGHT_NORMAL); texto(c, 'a sua região', 0, 234, 66, '#1b2350', C.FONT_WEIGHT_NORMAL); c.restore(); c.pop_group_to_source(); c.paint_with_alpha(u)
+    def msg(c, t):
+        c.rectangle(0, 0, 700, 1290); c.set_source_rgba(*cor('#eef1f8')); c.fill(); c.rectangle(0, 0, 700, 170); c.set_source_rgba(*cor('#1b2a63')); c.fill(); k = 1 + .10 * math.sin(min(1, max(0, (t - t_sms) / .35)) * math.pi); c.save(); c.translate(350, 90); c.scale(k, k); texto(c, 'Mensagem SMS', 0, 0, 74, AM if t >= t_sms else BR); c.restore()
+        c.rectangle(0, 170, 700, 210); c.set_source_rgba(1, 1, 1, 1); c.fill(); c.set_source_rgba(*cor('#c9cfe2')); c.rectangle(0, 378, 700, 5); c.fill(); _esq(c, 'Para:', 36, 274, 66, '#6a7190'); nm = ''.join(d for d, h in zip('40199', t_num) if t >= h)
+        if nm: _esq(c, nm, 232, 274, 142, '#1b2350')
+        xc = 240 + (_larg(c, nm, 142) if nm else 0)
+        if t >= t_sms and len(nm) < 5 and (t * 2.4) % 1 < .6: c.rectangle(xc, 216, 7, 116); c.set_source_rgba(*cor(VM)); c.fill()
         tx = cep[:max(0, int((t - t_cep) / .075) + 1)] if t >= t_cep else ''; ev = sv(t_fim, t_fim + .25, t)
-        if ev > 0: yb = 800 + 70 * (1 - ev); c.push_group(); redondo(c, 210, yb, 450, 130, 50); c.set_source_rgba(*cor(VD)); c.fill(); texto(c, cep, 435, yb + 66, 72, BR); _dir(c, 'enviado', 650, yb + 176, 44, '#4b5576'); c.pop_group_to_source(); c.paint_with_alpha(ev)
-        redondo(c, 34, 1090, 632, 150, 75); c.set_source_rgba(1, 1, 1, 1); c.fill_preserve(); c.set_source_rgba(*cor('#1b2a63' if tx and ev < .5 else '#c9cfe2')); c.set_line_width(8); c.stroke()
-        if tx and ev < .5: _esq(c, tx, 90, 1166, 92, '#1b2350')
-        elif ev < .5: _esq(c, 'seu CEP', 90, 1166, 70, '#9aa1bd')
+        if ev > 0: yb = 560 + 120 * (1 - ev); c.push_group(); redondo(c, 150, yb, 510, 170, 62); c.set_source_rgba(*cor(VD)); c.fill(); texto(c, cep, 405, yb + 86, 88, BR); _dir(c, 'enviado', 650, yb + 226, 56, '#4b5576'); c.pop_group_to_source(); c.paint_with_alpha(ev)
+        redondo(c, 30, 1040, 640, 190, 95); c.set_source_rgba(1, 1, 1, 1); c.fill_preserve(); c.set_source_rgba(*cor('#1b2a63' if tx and ev < .5 else '#aeb7d2')); c.set_line_width(9); c.stroke()
+        if tx and ev < .5: _esq(c, tx, 80, 1136, 108, '#1b2350')
+        elif ev < .5: _esq(c, 'seu CEP', 86, 1136, 84, '#9aa1bd')
+    def f(c, t):
+        u = ease((t - t_msg) / .30)
+        if u < 1: aviso(c, t)
+        if t >= t_msg: c.save(); c.translate(0, 1290 * (1 - u)); msg(c, t); c.restore()
     return f
+class Numerao:
+    """o numero enorme no alto, um algarismo por vez, junto com a voz. Cada algarismo ocupa a largura dele: sem buraco no meio"""
+    def __init__(s, n, ts, x, y, tam=250):
+        s.ts, s.y = ts, y; s.sp = [G.titulo(d, tam, '#ffd02e') for d in n]; _s, c = _tela(10, 10); c.select_font_face(Cm.FAM, C.FONT_SLANT_NORMAL, C.FONT_WEIGHT_BOLD); c.set_font_size(tam); w = [c.text_extents(d)[2] + tam * .115 for d in n]; tot = sum(w); s.xs = [x - tot / 2 + sum(w[:i]) + w[i] / 2 for i in range(len(n))]
+    def __call__(s, im, t):
+        for sp, x, a in zip(s.sp, s.xs, s.ts):
+            if t >= a: im = cola(np.ascontiguousarray(im), sp, x, s.y, pop(t, a, 99., .35))
+        return im
 class Placas:
     """plaquinha que troca de texto sem sobrepor: lista = [(hora, imagem)]"""
     def __init__(s, lista, x, y, t1=99.): s.l, s.x, s.y, s.t1 = lista, x, y, t1
