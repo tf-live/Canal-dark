@@ -1,0 +1,69 @@
+{
+ "titulo": "Short: o primo do MERS que mora em morcego no Ceará",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Tem um parente do MERS morando no Brasil.",
+   "fala_voz": "Tem um parente do MÉRS morando no Brasil."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E não veio de camelo. Estava num morcego do Ceará.",
+   "fala_voz": "E não veio de camelo. Estava num morcego do Ceará."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daqueles pequenininhos de forro de telhado. Molossus molossus.",
+   "fala_voz": "Daqueles pequenininhos de forro de telhado. Molossus molossus."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2025 saiu o genoma dele.",
+   "fala_voz": "Em dois mil e vinte e cinco saiu o genoma dele."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trabalho da Unifesp, do Lacen do Ceará e de Hong Kong.",
+   "fala_voz": "Trabalho da Unifésp, do Lacen do Ceará e de Hong Kong."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro parente próximo do MERS na América do Sul.",
+   "fala_voz": "Primeiro parente próximo do MÉRS na América do Sul."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o genoma bate uns 72% com o do MERS.",
+   "fala_voz": "E o genoma bate uns setenta e dois por cento com o do MÉRS."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora segura a onda. Isso é primo distante, não é o vírus.",
+   "fala_voz": "Agora segura a onda. Isso é primo distante, não é o vírus."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ninguém pegou MERS de morcego aqui. A América do Sul nunca notificou um caso.",
+   "fala_voz": "Ninguém pegou MÉRS de morcego aqui. A América do Sul nunca notificou um caso."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E esse achado é notícia boa.",
+   "fala_voz": "E esse achado é notícia boa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foram 423 amostras de morcego. Alguém achou porque alguém estava procurando.",
+   "fala_voz": "Foram quatrocentas e vinte e três amostras de morcego. Alguém achou porque alguém estava procurando."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O vírus que assusta é o que ninguém está olhando.",
+   "fala_voz": "O vírus que assusta é o que ninguém está olhando."
+  }
+ ]
+}

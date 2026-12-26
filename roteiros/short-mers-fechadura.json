@@ -1,0 +1,64 @@
+{
+ "titulo": "Short: por que o MERS mata muito e contagia pouco",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "Will"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "De cada dez pessoas diagnosticadas com esse vírus, quase quatro morrem.",
+   "fala_voz": "De cada dez pessoas diagnosticadas com esse vírus, quase quatro morrem."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E em catorze anos, ele nunca virou pandemia.",
+   "fala_voz": "E em catorze anos, ele nunca virou pandemia."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O nome dele é MERS. Em dezembro, a China confirmou três casos.",
+   "fala_voz": "O nome dele é MÉRS. Em dezembro, a China confirmou três casos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E as duas coisas, matar muito e passar pouco, têm a mesma explicação.",
+   "fala_voz": "E as duas coisas, matar muito e passar pouco, têm a mesma explicação."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra entrar na nossa célula, ele precisa de uma fechadura. O nome dela é DPP4.",
+   "fala_voz": "Pra entrar na nossa célula, ele precisa de uma fechadura. O nome dela é dê pê pê quatro."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E essa fechadura quase não existe no nosso nariz. Nem na garganta.",
+   "fala_voz": "E essa fechadura quase não existe no nosso nariz. Nem na garganta."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela fica lá embaixo, no fim do pulmão.",
+   "fala_voz": "Ela fica lá embaixo, no fim do pulmão."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra espalhar numa tosse, ele precisava estar em cima. Ele mora no fundo.",
+   "fala_voz": "Pra espalhar numa tosse, ele precisava estar em cima. Ele mora no fundo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quando ele entra, entra fundo demais pra ser resfriado. E pra passar pra frente.",
+   "fala_voz": "Quando ele entra, entra fundo demais pra ser resfriado. E pra passar pra frente."
+  },
+  {
+   "voz": "narrador",
+   "fala": "No camelo, essa mesma fechadura fica no nariz.",
+   "fala_voz": "No camelo, essa mesma fechadura fica no nariz."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E lá, o MERS é só uma coriza.",
+   "fala_voz": "E lá, o MÉRS é só uma coriza."
+  }
+ ]
+}
