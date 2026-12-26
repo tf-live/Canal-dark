@@ -1,0 +1,89 @@
+{
+ "video": "shorts-nino",
+ "itens": [
+  {
+   "id": "g_an_0415",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-04-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_0515",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-05-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_0615",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-06-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_0715",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-07-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_0815",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-08-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_0915",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-09-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_1015",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-10-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_1115",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-11-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "g_an_1215",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&CRS=EPSG:4326&WRAP=day&FORMAT=image/png&BBOX=-90,-180,90,180&LAYERS=GHRSST_L4_MUR_Sea_Surface_Temperature_Anomalies&WIDTH=3600&HEIGHT=1800&TIME=2026-12-15",
+   "autor": "NASA Worldview, GHRSST MUR",
+   "lado": 8000
+  },
+  {
+   "id": "q_anchoveta",
+   "busca": "anchoveta peruana",
+   "quantos": 14
+  },
+  {
+   "id": "q_sardinha",
+   "busca": "sardines shoal underwater",
+   "quantos": 14
+  },
+  {
+   "id": "q_nuvens",
+   "busca": "cumulonimbus rain cloud over sea",
+   "quantos": 14
+  },
+  {
+   "id": "q_ceu",
+   "busca": "meteorologist 19th century observing sky instruments",
+   "quantos": 14
+  },
+  {
+   "id": "q_maoscel",
+   "busca": "hand holding smartphone blank screen",
+   "quantos": 14
+  },
+  {
+   "id": "q_piura",
+   "busca": "Paita fishing port boats bay",
+   "quantos": 14
+  }
+ ]
+}
