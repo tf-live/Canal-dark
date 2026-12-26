@@ -1,0 +1,1079 @@
+{
+ "texto": "um matemático inglês chamado Gilbert Walker. Em 1904, mandaram ele para a Índia com uma missão, descobrir quando a chuva ia falhar de novo. Sem computador. Era uma sala cheia de gente fazendo conta à mão, com dados de tempo do planeta inteiro. Depois de anos de conta, apareceu uma coisa esquisita. Quando a pressão do ar subia de um lado do Pacífico, ela caía do outro. Depois invertia, igual Gangorra. Ele chamou de Ocilação Sul. Só faltava um detalhe. Explicar o que empurrava Gangorra. Walker morreu em 1958 sem essa resposta. Só que a outra metade da resposta já tinha dono fazia gerações. Os pescadores de Paita, no norte do Peru. De vez em quando, logo depois do Natal, a água do mar esquentava e o peixe sumia. Eles chamavam aquela corrente quente de El Nino, o menino. O menino Jesus. Em 1892, um capitão peruano botou isso no papel e ninguém ligou uma coisa na outra.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.64,
+   "texto": "um matemático inglês chamado Gilbert Walker.",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.25
+    },
+    {
+     "w": "matemático",
+     "ini": 0.14,
+     "fim": 0.62,
+     "p": 0.98
+    },
+    {
+     "w": "inglês",
+     "ini": 0.62,
+     "fim": 1.14,
+     "p": 0.86
+    },
+    {
+     "w": "chamado",
+     "ini": 1.14,
+     "fim": 1.56,
+     "p": 0.96
+    },
+    {
+     "w": "Gilbert",
+     "ini": 1.56,
+     "fim": 2.08,
+     "p": 0.97
+    },
+    {
+     "w": "Walker.",
+     "ini": 2.08,
+     "fim": 2.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.14,
+   "fim": 6.84,
+   "texto": "Em 1904, mandaram ele para a Índia com uma missão,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 3.14,
+     "fim": 3.34,
+     "p": 0.97
+    },
+    {
+     "w": "1904,",
+     "ini": 3.34,
+     "fim": 4.34,
+     "p": 0.98
+    },
+    {
+     "w": "mandaram",
+     "ini": 4.66,
+     "fim": 5.08,
+     "p": 0.91
+    },
+    {
+     "w": "ele",
+     "ini": 5.08,
+     "fim": 5.26,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 5.26,
+     "fim": 5.48,
+     "p": 0.64
+    },
+    {
+     "w": "a",
+     "ini": 5.48,
+     "fim": 5.66,
+     "p": 0.93
+    },
+    {
+     "w": "Índia",
+     "ini": 5.66,
+     "fim": 5.88,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 5.88,
+     "fim": 6.18,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 6.18,
+     "fim": 6.4,
+     "p": 1.0
+    },
+    {
+     "w": "missão,",
+     "ini": 6.4,
+     "fim": 6.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.22,
+   "fim": 10.02,
+   "texto": "descobrir quando a chuva ia falhar de novo.",
+   "palavras": [
+    {
+     "w": "descobrir",
+     "ini": 7.22,
+     "fim": 7.72,
+     "p": 0.45
+    },
+    {
+     "w": "quando",
+     "ini": 7.72,
+     "fim": 8.26,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 8.26,
+     "fim": 8.52,
+     "p": 0.99
+    },
+    {
+     "w": "chuva",
+     "ini": 8.52,
+     "fim": 8.9,
+     "p": 1.0
+    },
+    {
+     "w": "ia",
+     "ini": 8.9,
+     "fim": 9.04,
+     "p": 0.97
+    },
+    {
+     "w": "falhar",
+     "ini": 9.04,
+     "fim": 9.5,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 9.5,
+     "fim": 9.7,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 9.7,
+     "fim": 10.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.48,
+   "fim": 11.36,
+   "texto": "Sem computador.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 10.48,
+     "fim": 10.8,
+     "p": 0.98
+    },
+    {
+     "w": "computador.",
+     "ini": 10.8,
+     "fim": 11.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.82,
+   "fim": 16.9,
+   "texto": "Era uma sala cheia de gente fazendo conta à mão, com dados de tempo do planeta inteiro.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 11.82,
+     "fim": 11.94,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 11.94,
+     "fim": 12.1,
+     "p": 1.0
+    },
+    {
+     "w": "sala",
+     "ini": 12.1,
+     "fim": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "cheia",
+     "ini": 12.38,
+     "fim": 12.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 12.92,
+     "fim": 13.1,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 13.1,
+     "fim": 13.42,
+     "p": 0.99
+    },
+    {
+     "w": "fazendo",
+     "ini": 13.42,
+     "fim": 13.88,
+     "p": 0.77
+    },
+    {
+     "w": "conta",
+     "ini": 13.88,
+     "fim": 14.26,
+     "p": 0.99
+    },
+    {
+     "w": "à",
+     "ini": 14.26,
+     "fim": 14.42,
+     "p": 0.9
+    },
+    {
+     "w": "mão,",
+     "ini": 14.42,
+     "fim": 14.7,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 14.9,
+     "fim": 15.06,
+     "p": 1.0
+    },
+    {
+     "w": "dados",
+     "ini": 15.06,
+     "fim": 15.34,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.34,
+     "fim": 15.56,
+     "p": 1.0
+    },
+    {
+     "w": "tempo",
+     "ini": 15.56,
+     "fim": 15.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 15.84,
+     "fim": 15.98,
+     "p": 0.94
+    },
+    {
+     "w": "planeta",
+     "ini": 15.98,
+     "fim": 16.26,
+     "p": 1.0
+    },
+    {
+     "w": "inteiro.",
+     "ini": 16.26,
+     "fim": 16.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.32,
+   "fim": 20.76,
+   "texto": "Depois de anos de conta, apareceu uma coisa esquisita.",
+   "palavras": [
+    {
+     "w": "Depois",
+     "ini": 17.32,
+     "fim": 17.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 17.62,
+     "fim": 17.84,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 17.84,
+     "fim": 18.22,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 18.22,
+     "fim": 18.46,
+     "p": 0.99
+    },
+    {
+     "w": "conta,",
+     "ini": 18.46,
+     "fim": 18.8,
+     "p": 1.0
+    },
+    {
+     "w": "apareceu",
+     "ini": 19.06,
+     "fim": 19.6,
+     "p": 0.95
+    },
+    {
+     "w": "uma",
+     "ini": 19.6,
+     "fim": 19.8,
+     "p": 1.0
+    },
+    {
+     "w": "coisa",
+     "ini": 19.8,
+     "fim": 20.02,
+     "p": 1.0
+    },
+    {
+     "w": "esquisita.",
+     "ini": 20.02,
+     "fim": 20.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 21.14,
+   "fim": 25.48,
+   "texto": "Quando a pressão do ar subia de um lado do Pacífico, ela caía do outro.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 21.14,
+     "fim": 21.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.34,
+     "fim": 21.48,
+     "p": 1.0
+    },
+    {
+     "w": "pressão",
+     "ini": 21.48,
+     "fim": 21.9,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 21.9,
+     "fim": 22.08,
+     "p": 0.99
+    },
+    {
+     "w": "ar",
+     "ini": 22.08,
+     "fim": 22.26,
+     "p": 0.99
+    },
+    {
+     "w": "subia",
+     "ini": 22.26,
+     "fim": 22.82,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 22.82,
+     "fim": 22.96,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 22.96,
+     "fim": 23.06,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 23.06,
+     "fim": 23.32,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 23.32,
+     "fim": 23.46,
+     "p": 0.99
+    },
+    {
+     "w": "Pacífico,",
+     "ini": 23.46,
+     "fim": 24.12,
+     "p": 0.88
+    },
+    {
+     "w": "ela",
+     "ini": 24.38,
+     "fim": 24.48,
+     "p": 1.0
+    },
+    {
+     "w": "caía",
+     "ini": 24.48,
+     "fim": 24.98,
+     "p": 0.84
+    },
+    {
+     "w": "do",
+     "ini": 24.98,
+     "fim": 25.2,
+     "p": 0.99
+    },
+    {
+     "w": "outro.",
+     "ini": 25.2,
+     "fim": 25.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.78,
+   "fim": 28.06,
+   "texto": "Depois invertia, igual Gangorra.",
+   "palavras": [
+    {
+     "w": "Depois",
+     "ini": 25.78,
+     "fim": 26.14,
+     "p": 0.99
+    },
+    {
+     "w": "invertia,",
+     "ini": 26.14,
+     "fim": 26.86,
+     "p": 0.79
+    },
+    {
+     "w": "igual",
+     "ini": 27.18,
+     "fim": 27.42,
+     "p": 1.0
+    },
+    {
+     "w": "Gangorra.",
+     "ini": 27.42,
+     "fim": 28.06,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 28.06,
+   "fim": 30.42,
+   "texto": "Ele chamou de Ocilação Sul.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 28.06,
+     "fim": 28.56,
+     "p": 0.49
+    },
+    {
+     "w": "chamou",
+     "ini": 28.56,
+     "fim": 28.98,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 28.98,
+     "fim": 29.2,
+     "p": 0.98
+    },
+    {
+     "w": "Ocilação",
+     "ini": 29.2,
+     "fim": 30.1,
+     "p": 0.49
+    },
+    {
+     "w": "Sul.",
+     "ini": 30.1,
+     "fim": 30.42,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 30.82,
+   "fim": 32.18,
+   "texto": "Só faltava um detalhe.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 30.82,
+     "fim": 31.0,
+     "p": 1.0
+    },
+    {
+     "w": "faltava",
+     "ini": 31.0,
+     "fim": 31.42,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 31.42,
+     "fim": 31.68,
+     "p": 0.99
+    },
+    {
+     "w": "detalhe.",
+     "ini": 31.68,
+     "fim": 32.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.5,
+   "fim": 34.56,
+   "texto": "Explicar o que empurrava Gangorra.",
+   "palavras": [
+    {
+     "w": "Explicar",
+     "ini": 32.5,
+     "fim": 33.06,
+     "p": 0.73
+    },
+    {
+     "w": "o",
+     "ini": 33.06,
+     "fim": 33.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 33.28,
+     "fim": 33.38,
+     "p": 1.0
+    },
+    {
+     "w": "empurrava",
+     "ini": 33.38,
+     "fim": 34.06,
+     "p": 0.84
+    },
+    {
+     "w": "Gangorra.",
+     "ini": 34.06,
+     "fim": 34.56,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 34.92,
+   "fim": 38.5,
+   "texto": "Walker morreu em 1958 sem essa resposta.",
+   "palavras": [
+    {
+     "w": "Walker",
+     "ini": 34.92,
+     "fim": 35.28,
+     "p": 0.98
+    },
+    {
+     "w": "morreu",
+     "ini": 35.28,
+     "fim": 35.72,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 35.72,
+     "fim": 35.94,
+     "p": 0.99
+    },
+    {
+     "w": "1958",
+     "ini": 35.94,
+     "fim": 37.1,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 37.1,
+     "fim": 37.9,
+     "p": 0.92
+    },
+    {
+     "w": "essa",
+     "ini": 37.9,
+     "fim": 38.1,
+     "p": 0.98
+    },
+    {
+     "w": "resposta.",
+     "ini": 38.1,
+     "fim": 38.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.02,
+   "fim": 43.08,
+   "texto": "Só que a outra metade da resposta já tinha dono fazia gerações.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 39.02,
+     "fim": 39.24,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 39.24,
+     "fim": 39.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 39.36,
+     "fim": 39.46,
+     "p": 0.98
+    },
+    {
+     "w": "outra",
+     "ini": 39.46,
+     "fim": 39.74,
+     "p": 1.0
+    },
+    {
+     "w": "metade",
+     "ini": 39.74,
+     "fim": 40.22,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 40.22,
+     "fim": 40.38,
+     "p": 1.0
+    },
+    {
+     "w": "resposta",
+     "ini": 40.38,
+     "fim": 40.92,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 40.92,
+     "fim": 41.22,
+     "p": 0.96
+    },
+    {
+     "w": "tinha",
+     "ini": 41.22,
+     "fim": 41.56,
+     "p": 1.0
+    },
+    {
+     "w": "dono",
+     "ini": 41.56,
+     "fim": 41.98,
+     "p": 0.95
+    },
+    {
+     "w": "fazia",
+     "ini": 41.98,
+     "fim": 42.36,
+     "p": 0.81
+    },
+    {
+     "w": "gerações.",
+     "ini": 42.36,
+     "fim": 43.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.56,
+   "fim": 46.16,
+   "texto": "Os pescadores de Paita, no norte do Peru.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 43.56,
+     "fim": 43.76,
+     "p": 0.99
+    },
+    {
+     "w": "pescadores",
+     "ini": 43.76,
+     "fim": 44.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 44.38,
+     "fim": 44.68,
+     "p": 0.99
+    },
+    {
+     "w": "Paita,",
+     "ini": 44.68,
+     "fim": 45.12,
+     "p": 0.62
+    },
+    {
+     "w": "no",
+     "ini": 45.38,
+     "fim": 45.46,
+     "p": 0.99
+    },
+    {
+     "w": "norte",
+     "ini": 45.46,
+     "fim": 45.78,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 45.78,
+     "fim": 45.96,
+     "p": 0.99
+    },
+    {
+     "w": "Peru.",
+     "ini": 45.96,
+     "fim": 46.16,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 46.64,
+   "fim": 51.72,
+   "texto": "De vez em quando, logo depois do Natal, a água do mar esquentava e o peixe sumia.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 46.64,
+     "fim": 46.76,
+     "p": 0.99
+    },
+    {
+     "w": "vez",
+     "ini": 46.76,
+     "fim": 46.88,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 46.88,
+     "fim": 47.04,
+     "p": 1.0
+    },
+    {
+     "w": "quando,",
+     "ini": 47.04,
+     "fim": 47.36,
+     "p": 0.99
+    },
+    {
+     "w": "logo",
+     "ini": 47.66,
+     "fim": 47.82,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 47.82,
+     "fim": 48.1,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 48.1,
+     "fim": 48.28,
+     "p": 1.0
+    },
+    {
+     "w": "Natal,",
+     "ini": 48.28,
+     "fim": 48.68,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 48.98,
+     "fim": 49.1,
+     "p": 0.98
+    },
+    {
+     "w": "água",
+     "ini": 49.1,
+     "fim": 49.32,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 49.32,
+     "fim": 49.48,
+     "p": 1.0
+    },
+    {
+     "w": "mar",
+     "ini": 49.48,
+     "fim": 49.62,
+     "p": 0.96
+    },
+    {
+     "w": "esquentava",
+     "ini": 49.62,
+     "fim": 50.36,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 50.36,
+     "fim": 50.7,
+     "p": 0.92
+    },
+    {
+     "w": "o",
+     "ini": 50.7,
+     "fim": 50.82,
+     "p": 0.99
+    },
+    {
+     "w": "peixe",
+     "ini": 50.82,
+     "fim": 51.12,
+     "p": 1.0
+    },
+    {
+     "w": "sumia.",
+     "ini": 51.12,
+     "fim": 51.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 52.08,
+   "fim": 56.22,
+   "texto": "Eles chamavam aquela corrente quente de El Nino, o menino.",
+   "palavras": [
+    {
+     "w": "Eles",
+     "ini": 52.08,
+     "fim": 52.28,
+     "p": 0.99
+    },
+    {
+     "w": "chamavam",
+     "ini": 52.28,
+     "fim": 52.74,
+     "p": 1.0
+    },
+    {
+     "w": "aquela",
+     "ini": 52.74,
+     "fim": 53.02,
+     "p": 0.95
+    },
+    {
+     "w": "corrente",
+     "ini": 53.02,
+     "fim": 53.5,
+     "p": 0.99
+    },
+    {
+     "w": "quente",
+     "ini": 53.5,
+     "fim": 53.98,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 53.98,
+     "fim": 54.36,
+     "p": 0.98
+    },
+    {
+     "w": "El",
+     "ini": 54.36,
+     "fim": 54.76,
+     "p": 0.9
+    },
+    {
+     "w": "Nino,",
+     "ini": 54.76,
+     "fim": 55.18,
+     "p": 0.5
+    },
+    {
+     "w": "o",
+     "ini": 55.62,
+     "fim": 55.82,
+     "p": 0.92
+    },
+    {
+     "w": "menino.",
+     "ini": 55.82,
+     "fim": 56.22,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 56.22,
+   "fim": 57.4,
+   "texto": "O menino Jesus.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 56.22,
+     "fim": 56.8,
+     "p": 0.55
+    },
+    {
+     "w": "menino",
+     "ini": 56.8,
+     "fim": 57.1,
+     "p": 0.84
+    },
+    {
+     "w": "Jesus.",
+     "ini": 57.1,
+     "fim": 57.4,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 58.0,
+   "fim": 64.66,
+   "texto": "Em 1892, um capitão peruano botou isso no papel e ninguém ligou uma coisa na outra.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 58.0,
+     "fim": 58.18,
+     "p": 1.0
+    },
+    {
+     "w": "1892,",
+     "ini": 58.18,
+     "fim": 59.68,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 60.14,
+     "fim": 60.28,
+     "p": 0.99
+    },
+    {
+     "w": "capitão",
+     "ini": 60.28,
+     "fim": 60.7,
+     "p": 0.98
+    },
+    {
+     "w": "peruano",
+     "ini": 60.7,
+     "fim": 61.2,
+     "p": 0.98
+    },
+    {
+     "w": "botou",
+     "ini": 61.2,
+     "fim": 61.66,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 61.66,
+     "fim": 61.88,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 61.88,
+     "fim": 62.0,
+     "p": 0.99
+    },
+    {
+     "w": "papel",
+     "ini": 62.0,
+     "fim": 62.28,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 62.28,
+     "fim": 62.84,
+     "p": 0.66
+    },
+    {
+     "w": "ninguém",
+     "ini": 62.84,
+     "fim": 63.24,
+     "p": 0.99
+    },
+    {
+     "w": "ligou",
+     "ini": 63.24,
+     "fim": 63.72,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 63.72,
+     "fim": 63.9,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 63.9,
+     "fim": 64.16,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 64.16,
+     "fim": 64.32,
+     "p": 0.97
+    },
+    {
+     "w": "outra.",
+     "ini": 64.32,
+     "fim": 64.66,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

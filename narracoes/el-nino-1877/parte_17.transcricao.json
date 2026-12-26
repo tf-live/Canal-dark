@@ -1,0 +1,345 @@
+{
+ "texto": "Funciona assim, ó. Sabe quando você assopra a sopa e ela se amontou na outra borda do prato? O vento faz isso com o pacífico. Empurra a água quente lá pro lado da ásia. De tempos em tempos, esse vento cansa e a água quente escorre de volta pro lado da América.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.0,
+   "texto": "Funciona assim, ó. Sabe quando você assopra a sopa e ela se amontou na outra borda do prato?",
+   "palavras": [
+    {
+     "w": "Funciona",
+     "ini": 0.0,
+     "fim": 0.52,
+     "p": 0.84
+    },
+    {
+     "w": "assim,",
+     "ini": 0.52,
+     "fim": 0.8,
+     "p": 0.95
+    },
+    {
+     "w": "ó.",
+     "ini": 0.96,
+     "fim": 0.98,
+     "p": 0.42
+    },
+    {
+     "w": "Sabe",
+     "ini": 1.56,
+     "fim": 1.78,
+     "p": 0.98
+    },
+    {
+     "w": "quando",
+     "ini": 1.78,
+     "fim": 2.0,
+     "p": 0.99
+    },
+    {
+     "w": "você",
+     "ini": 2.0,
+     "fim": 2.34,
+     "p": 0.96
+    },
+    {
+     "w": "assopra",
+     "ini": 2.34,
+     "fim": 2.92,
+     "p": 0.78
+    },
+    {
+     "w": "a",
+     "ini": 2.92,
+     "fim": 3.08,
+     "p": 0.98
+    },
+    {
+     "w": "sopa",
+     "ini": 3.08,
+     "fim": 3.52,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 3.52,
+     "fim": 3.8,
+     "p": 0.9
+    },
+    {
+     "w": "ela",
+     "ini": 3.8,
+     "fim": 3.92,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 3.92,
+     "fim": 4.1,
+     "p": 1.0
+    },
+    {
+     "w": "amontou",
+     "ini": 4.1,
+     "fim": 4.62,
+     "p": 0.83
+    },
+    {
+     "w": "na",
+     "ini": 4.62,
+     "fim": 4.78,
+     "p": 0.84
+    },
+    {
+     "w": "outra",
+     "ini": 4.78,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "borda",
+     "ini": 5.06,
+     "fim": 5.46,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 5.46,
+     "fim": 5.54,
+     "p": 0.99
+    },
+    {
+     "w": "prato?",
+     "ini": 5.54,
+     "fim": 6.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 8.82,
+   "texto": "O vento faz isso com o pacífico.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 6.58,
+     "fim": 6.74,
+     "p": 0.99
+    },
+    {
+     "w": "vento",
+     "ini": 6.74,
+     "fim": 7.22,
+     "p": 1.0
+    },
+    {
+     "w": "faz",
+     "ini": 7.22,
+     "fim": 7.42,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 7.42,
+     "fim": 7.82,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 7.82,
+     "fim": 8.04,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 8.04,
+     "fim": 8.1,
+     "p": 0.98
+    },
+    {
+     "w": "pacífico.",
+     "ini": 8.1,
+     "fim": 8.82,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 9.22,
+   "fim": 11.86,
+   "texto": "Empurra a água quente lá pro lado da ásia.",
+   "palavras": [
+    {
+     "w": "Empurra",
+     "ini": 9.22,
+     "fim": 9.78,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 9.78,
+     "fim": 9.9,
+     "p": 0.64
+    },
+    {
+     "w": "água",
+     "ini": 9.9,
+     "fim": 10.04,
+     "p": 1.0
+    },
+    {
+     "w": "quente",
+     "ini": 10.04,
+     "fim": 10.44,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 10.44,
+     "fim": 10.82,
+     "p": 0.88
+    },
+    {
+     "w": "pro",
+     "ini": 10.82,
+     "fim": 11.02,
+     "p": 0.54
+    },
+    {
+     "w": "lado",
+     "ini": 11.02,
+     "fim": 11.28,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 11.28,
+     "fim": 11.48,
+     "p": 0.99
+    },
+    {
+     "w": "ásia.",
+     "ini": 11.48,
+     "fim": 11.86,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 12.32,
+   "fim": 18.08,
+   "texto": "De tempos em tempos, esse vento cansa e a água quente escorre de volta pro lado da América.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 12.32,
+     "fim": 12.46,
+     "p": 0.99
+    },
+    {
+     "w": "tempos",
+     "ini": 12.46,
+     "fim": 12.82,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 12.82,
+     "fim": 12.92,
+     "p": 0.99
+    },
+    {
+     "w": "tempos,",
+     "ini": 12.92,
+     "fim": 13.56,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 13.68,
+     "fim": 13.82,
+     "p": 0.98
+    },
+    {
+     "w": "vento",
+     "ini": 13.82,
+     "fim": 14.14,
+     "p": 1.0
+    },
+    {
+     "w": "cansa",
+     "ini": 14.14,
+     "fim": 14.72,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 14.72,
+     "fim": 15.22,
+     "p": 0.56
+    },
+    {
+     "w": "a",
+     "ini": 15.22,
+     "fim": 15.32,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 15.32,
+     "fim": 15.48,
+     "p": 1.0
+    },
+    {
+     "w": "quente",
+     "ini": 15.48,
+     "fim": 15.9,
+     "p": 1.0
+    },
+    {
+     "w": "escorre",
+     "ini": 15.9,
+     "fim": 16.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 16.5,
+     "fim": 16.6,
+     "p": 1.0
+    },
+    {
+     "w": "volta",
+     "ini": 16.6,
+     "fim": 16.96,
+     "p": 1.0
+    },
+    {
+     "w": "pro",
+     "ini": 16.96,
+     "fim": 17.3,
+     "p": 0.95
+    },
+    {
+     "w": "lado",
+     "ini": 17.3,
+     "fim": 17.56,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 17.56,
+     "fim": 17.74,
+     "p": 0.99
+    },
+    {
+     "w": "América.",
+     "ini": 17.74,
+     "fim": 18.08,
+     "p": 0.92
+    }
+   ]
+  }
+ ]
+}

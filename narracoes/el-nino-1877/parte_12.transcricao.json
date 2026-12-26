@@ -1,0 +1,369 @@
+{
+ "texto": "Não era. Nos mesmos anos, a chuva também falhou na Índia, na China, em pedaços da África. Somando tudo, as estimativas chegam a 50 milhões de mortos. É uma das maiores tragédias da história, e quase ninguém aprende isso na escola. Cada país chorou a sua seca sozinho, sem desconfiar que todas tinham o mesmo dono.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.82,
+   "texto": "Não era. Nos mesmos anos, a chuva também falhou na Índia, na China, em pedaços da África.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.93
+    },
+    {
+     "w": "era.",
+     "ini": 0.2,
+     "fim": 0.48,
+     "p": 1.0
+    },
+    {
+     "w": "Nos",
+     "ini": 1.02,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "mesmos",
+     "ini": 1.22,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "anos,",
+     "ini": 1.62,
+     "fim": 1.98,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 2.34,
+     "fim": 2.4,
+     "p": 1.0
+    },
+    {
+     "w": "chuva",
+     "ini": 2.4,
+     "fim": 2.72,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 2.72,
+     "fim": 3.08,
+     "p": 1.0
+    },
+    {
+     "w": "falhou",
+     "ini": 3.08,
+     "fim": 3.54,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 3.54,
+     "fim": 3.7,
+     "p": 1.0
+    },
+    {
+     "w": "Índia,",
+     "ini": 3.7,
+     "fim": 4.12,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 4.44,
+     "fim": 4.64,
+     "p": 0.97
+    },
+    {
+     "w": "China,",
+     "ini": 4.64,
+     "fim": 5.08,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 5.56,
+     "fim": 5.64,
+     "p": 1.0
+    },
+    {
+     "w": "pedaços",
+     "ini": 5.64,
+     "fim": 6.14,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 6.14,
+     "fim": 6.32,
+     "p": 1.0
+    },
+    {
+     "w": "África.",
+     "ini": 6.32,
+     "fim": 6.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.3,
+   "fim": 11.86,
+   "texto": "Somando tudo, as estimativas chegam a 50 milhões de mortos.",
+   "palavras": [
+    {
+     "w": "Somando",
+     "ini": 7.3,
+     "fim": 7.7,
+     "p": 0.97
+    },
+    {
+     "w": "tudo,",
+     "ini": 7.7,
+     "fim": 8.02,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 8.36,
+     "fim": 8.48,
+     "p": 0.99
+    },
+    {
+     "w": "estimativas",
+     "ini": 8.48,
+     "fim": 9.1,
+     "p": 0.99
+    },
+    {
+     "w": "chegam",
+     "ini": 9.1,
+     "fim": 9.56,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 9.56,
+     "fim": 9.66,
+     "p": 0.82
+    },
+    {
+     "w": "50",
+     "ini": 9.66,
+     "fim": 10.2,
+     "p": 0.95
+    },
+    {
+     "w": "milhões",
+     "ini": 10.2,
+     "fim": 10.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 10.9,
+     "fim": 11.28,
+     "p": 1.0
+    },
+    {
+     "w": "mortos.",
+     "ini": 11.28,
+     "fim": 11.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.3,
+   "fim": 17.22,
+   "texto": "É uma das maiores tragédias da história, e quase ninguém aprende isso na escola.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 12.3,
+     "fim": 12.44,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 12.44,
+     "fim": 12.56,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 12.56,
+     "fim": 12.7,
+     "p": 1.0
+    },
+    {
+     "w": "maiores",
+     "ini": 12.7,
+     "fim": 13.32,
+     "p": 1.0
+    },
+    {
+     "w": "tragédias",
+     "ini": 13.32,
+     "fim": 14.1,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 14.1,
+     "fim": 14.22,
+     "p": 1.0
+    },
+    {
+     "w": "história,",
+     "ini": 14.22,
+     "fim": 14.7,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 15.16,
+     "fim": 15.22,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 15.22,
+     "fim": 15.5,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 15.5,
+     "fim": 15.96,
+     "p": 0.99
+    },
+    {
+     "w": "aprende",
+     "ini": 15.96,
+     "fim": 16.58,
+     "p": 0.95
+    },
+    {
+     "w": "isso",
+     "ini": 16.58,
+     "fim": 16.82,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 16.82,
+     "fim": 16.94,
+     "p": 0.99
+    },
+    {
+     "w": "escola.",
+     "ini": 16.94,
+     "fim": 17.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.78,
+   "fim": 23.76,
+   "texto": "Cada país chorou a sua seca sozinho, sem desconfiar que todas tinham o mesmo dono.",
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 17.78,
+     "fim": 17.98,
+     "p": 1.0
+    },
+    {
+     "w": "país",
+     "ini": 17.98,
+     "fim": 18.4,
+     "p": 1.0
+    },
+    {
+     "w": "chorou",
+     "ini": 18.4,
+     "fim": 18.92,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 18.92,
+     "fim": 19.04,
+     "p": 0.59
+    },
+    {
+     "w": "sua",
+     "ini": 19.04,
+     "fim": 19.18,
+     "p": 0.99
+    },
+    {
+     "w": "seca",
+     "ini": 19.18,
+     "fim": 19.6,
+     "p": 0.99
+    },
+    {
+     "w": "sozinho,",
+     "ini": 19.6,
+     "fim": 20.22,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 20.58,
+     "fim": 20.78,
+     "p": 1.0
+    },
+    {
+     "w": "desconfiar",
+     "ini": 20.78,
+     "fim": 21.4,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 21.4,
+     "fim": 21.62,
+     "p": 1.0
+    },
+    {
+     "w": "todas",
+     "ini": 21.62,
+     "fim": 22.1,
+     "p": 0.98
+    },
+    {
+     "w": "tinham",
+     "ini": 22.1,
+     "fim": 22.58,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 22.58,
+     "fim": 22.86,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 22.86,
+     "fim": 23.26,
+     "p": 1.0
+    },
+    {
+     "w": "dono.",
+     "ini": 23.26,
+     "fim": 23.76,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

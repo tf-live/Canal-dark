@@ -1,0 +1,48 @@
+{
+ "texto": "E o governo? Ficou só olhando?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.08,
+   "texto": "E o governo? Ficou só olhando?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.79
+    },
+    {
+     "w": "o",
+     "ini": 0.12,
+     "fim": 0.2,
+     "p": 1.0
+    },
+    {
+     "w": "governo?",
+     "ini": 0.2,
+     "fim": 0.62,
+     "p": 0.95
+    },
+    {
+     "w": "Ficou",
+     "ini": 1.04,
+     "fim": 1.34,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 1.34,
+     "fim": 1.64,
+     "p": 0.99
+    },
+    {
+     "w": "olhando?",
+     "ini": 1.64,
+     "fim": 2.08,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

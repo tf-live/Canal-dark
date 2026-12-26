@@ -1,0 +1,42 @@
+{
+ "texto": "Calma! Um em cada vinte?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.08,
+   "texto": "Calma! Um em cada vinte?",
+   "palavras": [
+    {
+     "w": "Calma!",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.97
+    },
+    {
+     "w": "Um",
+     "ini": 0.88,
+     "fim": 1.06,
+     "p": 0.55
+    },
+    {
+     "w": "em",
+     "ini": 1.06,
+     "fim": 1.2,
+     "p": 0.98
+    },
+    {
+     "w": "cada",
+     "ini": 1.2,
+     "fim": 1.46,
+     "p": 1.0
+    },
+    {
+     "w": "vinte?",
+     "ini": 1.46,
+     "fim": 2.08,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "texto": "Tá, e quem juntou as peças?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.22,
+   "texto": "Tá, e quem juntou as peças?",
+   "palavras": [
+    {
+     "w": "Tá,",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.43
+    },
+    {
+     "w": "e",
+     "ini": 0.72,
+     "fim": 0.84,
+     "p": 0.97
+    },
+    {
+     "w": "quem",
+     "ini": 0.84,
+     "fim": 1.24,
+     "p": 0.96
+    },
+    {
+     "w": "juntou",
+     "ini": 1.24,
+     "fim": 1.64,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 1.64,
+     "fim": 1.8,
+     "p": 0.99
+    },
+    {
+     "w": "peças?",
+     "ini": 1.8,
+     "fim": 2.22,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

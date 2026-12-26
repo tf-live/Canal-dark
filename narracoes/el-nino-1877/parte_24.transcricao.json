@@ -1,0 +1,187 @@
+{
+ "texto": "Me conta nos comentários. Você já tinha ouvido falar do dia dos mil mortos? E se inscreve, que de 5 em 5 dias tem história nova por aqui.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.42,
+   "texto": "Me conta nos comentários. Você já tinha ouvido falar do dia dos mil mortos?",
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.98
+    },
+    {
+     "w": "conta",
+     "ini": 0.18,
+     "fim": 0.42,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 0.42,
+     "fim": 0.56,
+     "p": 1.0
+    },
+    {
+     "w": "comentários.",
+     "ini": 0.56,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "Você",
+     "ini": 1.6,
+     "fim": 1.8,
+     "p": 0.84
+    },
+    {
+     "w": "já",
+     "ini": 1.8,
+     "fim": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 1.98,
+     "fim": 2.2,
+     "p": 0.97
+    },
+    {
+     "w": "ouvido",
+     "ini": 2.2,
+     "fim": 2.56,
+     "p": 0.98
+    },
+    {
+     "w": "falar",
+     "ini": 2.56,
+     "fim": 2.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 2.84,
+     "fim": 3.12,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 3.12,
+     "fim": 3.42,
+     "p": 0.43
+    },
+    {
+     "w": "dos",
+     "ini": 3.42,
+     "fim": 3.6,
+     "p": 0.99
+    },
+    {
+     "w": "mil",
+     "ini": 3.6,
+     "fim": 3.84,
+     "p": 0.81
+    },
+    {
+     "w": "mortos?",
+     "ini": 3.84,
+     "fim": 4.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.78,
+   "fim": 8.76,
+   "texto": "E se inscreve, que de 5 em 5 dias tem história nova por aqui.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 4.78,
+     "fim": 4.96,
+     "p": 0.96
+    },
+    {
+     "w": "se",
+     "ini": 4.96,
+     "fim": 5.02,
+     "p": 0.98
+    },
+    {
+     "w": "inscreve,",
+     "ini": 5.02,
+     "fim": 5.62,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 5.78,
+     "fim": 5.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 5.86,
+     "fim": 6.02,
+     "p": 0.94
+    },
+    {
+     "w": "5",
+     "ini": 6.02,
+     "fim": 6.42,
+     "p": 0.85
+    },
+    {
+     "w": "em",
+     "ini": 6.42,
+     "fim": 6.56,
+     "p": 0.95
+    },
+    {
+     "w": "5",
+     "ini": 6.56,
+     "fim": 6.84,
+     "p": 1.0
+    },
+    {
+     "w": "dias",
+     "ini": 6.84,
+     "fim": 7.2,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 7.2,
+     "fim": 7.54,
+     "p": 0.74
+    },
+    {
+     "w": "história",
+     "ini": 7.54,
+     "fim": 7.92,
+     "p": 0.98
+    },
+    {
+     "w": "nova",
+     "ini": 7.92,
+     "fim": 8.28,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 8.28,
+     "fim": 8.52,
+     "p": 1.0
+    },
+    {
+     "w": "aqui.",
+     "ini": 8.52,
+     "fim": 8.76,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

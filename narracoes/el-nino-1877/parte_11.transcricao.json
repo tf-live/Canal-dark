@@ -1,0 +1,85 @@
+{
+ "texto": "E todo mundo achou que era azar nosso. Castigo do sertão.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.16,
+   "texto": "E todo mundo achou que era azar nosso.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.46
+    },
+    {
+     "w": "todo",
+     "ini": 0.14,
+     "fim": 0.48,
+     "p": 0.98
+    },
+    {
+     "w": "mundo",
+     "ini": 0.48,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "achou",
+     "ini": 0.82,
+     "fim": 1.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 1.28,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 1.42,
+     "fim": 1.56,
+     "p": 0.95
+    },
+    {
+     "w": "azar",
+     "ini": 1.56,
+     "fim": 1.88,
+     "p": 0.8
+    },
+    {
+     "w": "nosso.",
+     "ini": 1.88,
+     "fim": 2.16,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 2.74,
+   "fim": 4.04,
+   "texto": "Castigo do sertão.",
+   "palavras": [
+    {
+     "w": "Castigo",
+     "ini": 2.74,
+     "fim": 3.38,
+     "p": 0.65
+    },
+    {
+     "w": "do",
+     "ini": 3.38,
+     "fim": 3.5,
+     "p": 0.98
+    },
+    {
+     "w": "sertão.",
+     "ini": 3.5,
+     "fim": 4.04,
+     "p": 0.85
+    }
+   ]
+  }
+ ]
+}

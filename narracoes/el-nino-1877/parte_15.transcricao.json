@@ -1,0 +1,90 @@
+{
+ "texto": "Era a mesma coisa vista de dois lados, o ar e o mar.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.24,
+   "texto": "Era a mesma coisa vista de dois lados, o ar e o mar.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 0.24,
+     "fim": 0.36,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 0.36,
+     "fim": 0.7,
+     "p": 1.0
+    },
+    {
+     "w": "coisa",
+     "ini": 0.7,
+     "fim": 1.36,
+     "p": 1.0
+    },
+    {
+     "w": "vista",
+     "ini": 1.36,
+     "fim": 1.72,
+     "p": 0.58
+    },
+    {
+     "w": "de",
+     "ini": 1.72,
+     "fim": 1.96,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 1.96,
+     "fim": 2.24,
+     "p": 0.99
+    },
+    {
+     "w": "lados,",
+     "ini": 2.24,
+     "fim": 2.74,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 3.0,
+     "fim": 3.32,
+     "p": 0.98
+    },
+    {
+     "w": "ar",
+     "ini": 3.32,
+     "fim": 3.56,
+     "p": 0.84
+    },
+    {
+     "w": "e",
+     "ini": 3.56,
+     "fim": 3.92,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 3.92,
+     "fim": 4.04,
+     "p": 1.0
+    },
+    {
+     "w": "mar.",
+     "ini": 4.04,
+     "fim": 4.24,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

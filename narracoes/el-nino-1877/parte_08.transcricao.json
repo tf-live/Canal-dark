@@ -1,0 +1,30 @@
+{
+ "texto": "Não foi aprovada.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.14,
+   "texto": "Não foi aprovada.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.58
+    },
+    {
+     "w": "foi",
+     "ini": 0.2,
+     "fim": 0.52,
+     "p": 0.99
+    },
+    {
+     "w": "aprovada.",
+     "ini": 0.52,
+     "fim": 1.14,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "texto": "clássico.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.66,
+   "texto": "clássico.",
+   "palavras": [
+    {
+     "w": "clássico.",
+     "ini": 0.0,
+     "fim": 0.66,
+     "p": 0.87
+    }
+   ]
+  }
+ ]
+}

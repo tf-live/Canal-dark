@@ -1,0 +1,278 @@
+{
+ "texto": "mandou comida. E aí a história fica com muita cara de Brasil. Os jornais denunciaram carne podre, farinha misturada com cal, saca chegando mais leve do que saiu. Um senador pediu uma CPI para investigar o dinheiro da seca. Isso em 1880.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.14,
+   "texto": "mandou comida. E aí a história fica com muita cara de Brasil. Os jornais denunciaram",
+   "palavras": [
+    {
+     "w": "mandou",
+     "ini": 0.0,
+     "fim": 0.36,
+     "p": 0.74
+    },
+    {
+     "w": "comida.",
+     "ini": 0.36,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 1.46,
+     "fim": 1.54,
+     "p": 0.92
+    },
+    {
+     "w": "aí",
+     "ini": 1.54,
+     "fim": 1.76,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 1.76,
+     "fim": 1.94,
+     "p": 0.66
+    },
+    {
+     "w": "história",
+     "ini": 1.94,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 2.26,
+     "fim": 2.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 2.54,
+     "fim": 2.78,
+     "p": 1.0
+    },
+    {
+     "w": "muita",
+     "ini": 2.78,
+     "fim": 3.26,
+     "p": 0.99
+    },
+    {
+     "w": "cara",
+     "ini": 3.26,
+     "fim": 3.72,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 3.72,
+     "fim": 3.88,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil.",
+     "ini": 3.88,
+     "fim": 4.24,
+     "p": 0.72
+    },
+    {
+     "w": "Os",
+     "ini": 4.82,
+     "fim": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "jornais",
+     "ini": 4.92,
+     "fim": 5.44,
+     "p": 0.99
+    },
+    {
+     "w": "denunciaram",
+     "ini": 5.44,
+     "fim": 6.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.14,
+   "fim": 12.92,
+   "texto": "carne podre, farinha misturada com cal, saca chegando mais leve do que saiu. Um senador",
+   "palavras": [
+    {
+     "w": "carne",
+     "ini": 6.14,
+     "fim": 6.76,
+     "p": 0.02
+    },
+    {
+     "w": "podre,",
+     "ini": 6.76,
+     "fim": 7.48,
+     "p": 0.94
+    },
+    {
+     "w": "farinha",
+     "ini": 7.66,
+     "fim": 8.08,
+     "p": 1.0
+    },
+    {
+     "w": "misturada",
+     "ini": 8.08,
+     "fim": 8.62,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 8.62,
+     "fim": 8.8,
+     "p": 1.0
+    },
+    {
+     "w": "cal,",
+     "ini": 8.8,
+     "fim": 9.18,
+     "p": 0.74
+    },
+    {
+     "w": "saca",
+     "ini": 9.56,
+     "fim": 10.12,
+     "p": 0.97
+    },
+    {
+     "w": "chegando",
+     "ini": 10.12,
+     "fim": 10.5,
+     "p": 0.94
+    },
+    {
+     "w": "mais",
+     "ini": 10.5,
+     "fim": 10.8,
+     "p": 1.0
+    },
+    {
+     "w": "leve",
+     "ini": 10.8,
+     "fim": 11.2,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 11.2,
+     "fim": 11.34,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 11.34,
+     "fim": 11.46,
+     "p": 1.0
+    },
+    {
+     "w": "saiu.",
+     "ini": 11.46,
+     "fim": 11.86,
+     "p": 1.0
+    },
+    {
+     "w": "Um",
+     "ini": 12.28,
+     "fim": 12.44,
+     "p": 0.98
+    },
+    {
+     "w": "senador",
+     "ini": 12.44,
+     "fim": 12.92,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 12.92,
+   "fim": 18.76,
+   "texto": "pediu uma CPI para investigar o dinheiro da seca. Isso em 1880.",
+   "palavras": [
+    {
+     "w": "pediu",
+     "ini": 12.92,
+     "fim": 13.36,
+     "p": 0.92
+    },
+    {
+     "w": "uma",
+     "ini": 13.36,
+     "fim": 13.56,
+     "p": 0.99
+    },
+    {
+     "w": "CPI",
+     "ini": 13.56,
+     "fim": 14.48,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 14.48,
+     "fim": 14.82,
+     "p": 0.76
+    },
+    {
+     "w": "investigar",
+     "ini": 14.82,
+     "fim": 15.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 15.48,
+     "fim": 15.54,
+     "p": 1.0
+    },
+    {
+     "w": "dinheiro",
+     "ini": 15.54,
+     "fim": 15.88,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 15.88,
+     "fim": 16.12,
+     "p": 0.99
+    },
+    {
+     "w": "seca.",
+     "ini": 16.12,
+     "fim": 16.58,
+     "p": 0.99
+    },
+    {
+     "w": "Isso",
+     "ini": 16.92,
+     "fim": 17.22,
+     "p": 0.91
+    },
+    {
+     "w": "em",
+     "ini": 17.22,
+     "fim": 17.48,
+     "p": 0.83
+    },
+    {
+     "w": "1880.",
+     "ini": 17.48,
+     "fim": 18.76,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}

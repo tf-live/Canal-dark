@@ -1,0 +1,42 @@
+{
+ "texto": "Pode checar, é tudo verdade.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.98,
+   "texto": "Pode checar, é tudo verdade.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.81
+    },
+    {
+     "w": "checar,",
+     "ini": 0.2,
+     "fim": 0.66,
+     "p": 0.88
+    },
+    {
+     "w": "é",
+     "ini": 1.02,
+     "fim": 1.24,
+     "p": 0.99
+    },
+    {
+     "w": "tudo",
+     "ini": 1.24,
+     "fim": 1.58,
+     "p": 0.99
+    },
+    {
+     "w": "verdade.",
+     "ini": 1.58,
+     "fim": 1.98,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

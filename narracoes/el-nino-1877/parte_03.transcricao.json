@@ -1,0 +1,54 @@
+{
+ "texto": "Senta aí que essa história é braba.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.46,
+   "texto": "Senta aí que essa história é braba.",
+   "palavras": [
+    {
+     "w": "Senta",
+     "ini": 0.0,
+     "fim": 0.4,
+     "p": 0.9
+    },
+    {
+     "w": "aí",
+     "ini": 0.4,
+     "fim": 0.72,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 0.72,
+     "fim": 1.14,
+     "p": 0.83
+    },
+    {
+     "w": "essa",
+     "ini": 1.14,
+     "fim": 1.36,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 1.36,
+     "fim": 1.8,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 1.8,
+     "fim": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "braba.",
+     "ini": 1.98,
+     "fim": 2.46,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

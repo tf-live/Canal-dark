@@ -1,0 +1,406 @@
+{
+ "texto": "Quem enxergou isso foi um norueguês, Jacob Bjergnes, em 1969. A gangorra do Walker, o menino dos pescadores, eram duas metades do mesmo bicho. 92 anos depois daquele dia de São José, o culpado finalmente tinha nome completo, e os cientistas voltaram à cena do crime. Em 1877, lá estava ele, um dos elninhos mais fortes de que se tem notícia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.54,
+   "texto": "Quem enxergou isso foi um norueguês, Jacob Bjergnes, em 1969.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.92
+    },
+    {
+     "w": "enxergou",
+     "ini": 0.18,
+     "fim": 0.62,
+     "p": 0.97
+    },
+    {
+     "w": "isso",
+     "ini": 0.62,
+     "fim": 0.96,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 0.96,
+     "fim": 1.24,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 1.24,
+     "fim": 1.38,
+     "p": 0.77
+    },
+    {
+     "w": "norueguês,",
+     "ini": 1.38,
+     "fim": 2.06,
+     "p": 0.89
+    },
+    {
+     "w": "Jacob",
+     "ini": 2.4,
+     "fim": 2.8,
+     "p": 0.71
+    },
+    {
+     "w": "Bjergnes,",
+     "ini": 2.8,
+     "fim": 3.56,
+     "p": 0.66
+    },
+    {
+     "w": "em",
+     "ini": 3.88,
+     "fim": 4.06,
+     "p": 1.0
+    },
+    {
+     "w": "1969.",
+     "ini": 4.06,
+     "fim": 5.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 12.14,
+   "texto": "A gangorra do Walker, o menino dos pescadores, eram duas metades do mesmo bicho.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 6.58,
+     "fim": 6.72,
+     "p": 0.99
+    },
+    {
+     "w": "gangorra",
+     "ini": 6.72,
+     "fim": 7.18,
+     "p": 0.9
+    },
+    {
+     "w": "do",
+     "ini": 7.18,
+     "fim": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "Walker,",
+     "ini": 7.3,
+     "fim": 7.66,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 8.12,
+     "fim": 8.22,
+     "p": 0.95
+    },
+    {
+     "w": "menino",
+     "ini": 8.22,
+     "fim": 8.6,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 8.6,
+     "fim": 8.78,
+     "p": 1.0
+    },
+    {
+     "w": "pescadores,",
+     "ini": 8.78,
+     "fim": 9.28,
+     "p": 0.99
+    },
+    {
+     "w": "eram",
+     "ini": 9.8,
+     "fim": 10.1,
+     "p": 0.98
+    },
+    {
+     "w": "duas",
+     "ini": 10.1,
+     "fim": 10.48,
+     "p": 0.99
+    },
+    {
+     "w": "metades",
+     "ini": 10.48,
+     "fim": 11.1,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 11.1,
+     "fim": 11.34,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 11.34,
+     "fim": 11.68,
+     "p": 1.0
+    },
+    {
+     "w": "bicho.",
+     "ini": 11.68,
+     "fim": 12.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 12.7,
+   "fim": 18.62,
+   "texto": "92 anos depois daquele dia de São José, o culpado finalmente tinha nome completo,",
+   "palavras": [
+    {
+     "w": "92",
+     "ini": 12.7,
+     "fim": 13.3,
+     "p": 0.68
+    },
+    {
+     "w": "anos",
+     "ini": 13.3,
+     "fim": 13.82,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 13.82,
+     "fim": 14.32,
+     "p": 1.0
+    },
+    {
+     "w": "daquele",
+     "ini": 14.32,
+     "fim": 14.74,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 14.74,
+     "fim": 15.06,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 15.06,
+     "fim": 15.2,
+     "p": 0.99
+    },
+    {
+     "w": "São",
+     "ini": 15.2,
+     "fim": 15.4,
+     "p": 0.99
+    },
+    {
+     "w": "José,",
+     "ini": 15.4,
+     "fim": 15.74,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 16.18,
+     "fim": 16.26,
+     "p": 0.99
+    },
+    {
+     "w": "culpado",
+     "ini": 16.26,
+     "fim": 16.66,
+     "p": 1.0
+    },
+    {
+     "w": "finalmente",
+     "ini": 16.66,
+     "fim": 17.36,
+     "p": 0.98
+    },
+    {
+     "w": "tinha",
+     "ini": 17.36,
+     "fim": 17.8,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 17.8,
+     "fim": 18.16,
+     "p": 0.98
+    },
+    {
+     "w": "completo,",
+     "ini": 18.16,
+     "fim": 18.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.12,
+   "fim": 21.6,
+   "texto": "e os cientistas voltaram à cena do crime.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 19.12,
+     "fim": 19.24,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 19.24,
+     "fim": 19.36,
+     "p": 0.95
+    },
+    {
+     "w": "cientistas",
+     "ini": 19.36,
+     "fim": 19.9,
+     "p": 1.0
+    },
+    {
+     "w": "voltaram",
+     "ini": 19.9,
+     "fim": 20.74,
+     "p": 0.98
+    },
+    {
+     "w": "à",
+     "ini": 20.74,
+     "fim": 20.92,
+     "p": 0.89
+    },
+    {
+     "w": "cena",
+     "ini": 20.92,
+     "fim": 21.14,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 21.14,
+     "fim": 21.32,
+     "p": 1.0
+    },
+    {
+     "w": "crime.",
+     "ini": 21.32,
+     "fim": 21.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.2,
+   "fim": 28.9,
+   "texto": "Em 1877, lá estava ele, um dos elninhos mais fortes de que se tem notícia.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 22.2,
+     "fim": 22.36,
+     "p": 1.0
+    },
+    {
+     "w": "1877,",
+     "ini": 22.36,
+     "fim": 24.02,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 24.54,
+     "fim": 24.82,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 24.82,
+     "fim": 25.16,
+     "p": 0.98
+    },
+    {
+     "w": "ele,",
+     "ini": 25.16,
+     "fim": 25.5,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 25.9,
+     "fim": 26.1,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 26.1,
+     "fim": 26.24,
+     "p": 1.0
+    },
+    {
+     "w": "elninhos",
+     "ini": 26.24,
+     "fim": 26.7,
+     "p": 0.75
+    },
+    {
+     "w": "mais",
+     "ini": 26.7,
+     "fim": 27.12,
+     "p": 1.0
+    },
+    {
+     "w": "fortes",
+     "ini": 27.12,
+     "fim": 27.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 27.86,
+     "fim": 27.96,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 27.96,
+     "fim": 28.08,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 28.08,
+     "fim": 28.2,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 28.2,
+     "fim": 28.38,
+     "p": 0.99
+    },
+    {
+     "w": "notícia.",
+     "ini": 28.38,
+     "fim": 28.9,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

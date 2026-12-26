@@ -1,0 +1,1115 @@
+{
+ "texto": "Fortaleza, 10 de dezembro de 1878. No único dia, o cemitério da cidade recebeu 1.004 corpos, dezenas de coveiros cavando sem parar, e ainda sobraram 230 para enterrar no dia seguinte. Esse dia ganhou o nome, o Dia dos Mil Mortos. O culpado só foi descoberto 90 anos depois, bem longe dali, no meio do Oceano Pacífico. Ele tem nome de criança, e neste Natal, ele voltou, com uma força que a gente nunca tinha medido. É, eu tô falando do El Ninho. Só que hoje não vai ter mapa vermelho piscando, nem trilha de fim do mundo. Disso, o YouTube já tá cheio. Eu vou te contar uma história de detetive. Tem vítima, tem pista que ninguém quis ouvir, e tem um culpado que ficou solto por quase um século. E no final, eu respondo à pergunta que interessa. Em 1877, a Seca do El Ninho levou um em cada 20 brasileiros. O que esse de agora vai fazer com a gente?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.9,
+   "texto": "Fortaleza, 10 de dezembro de 1878.",
+   "palavras": [
+    {
+     "w": "Fortaleza,",
+     "ini": 0.0,
+     "fim": 0.7,
+     "p": 0.97
+    },
+    {
+     "w": "10",
+     "ini": 0.94,
+     "fim": 1.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.28,
+     "fim": 1.52,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro",
+     "ini": 1.52,
+     "fim": 2.0,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 2.0,
+     "fim": 2.2,
+     "p": 1.0
+    },
+    {
+     "w": "1878.",
+     "ini": 2.2,
+     "fim": 3.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.68,
+   "fim": 9.32,
+   "texto": "No único dia, o cemitério da cidade recebeu 1.004 corpos,",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 4.68,
+     "fim": 4.86,
+     "p": 0.64
+    },
+    {
+     "w": "único",
+     "ini": 4.86,
+     "fim": 5.28,
+     "p": 0.96
+    },
+    {
+     "w": "dia,",
+     "ini": 5.28,
+     "fim": 5.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 5.98,
+     "fim": 6.04,
+     "p": 0.98
+    },
+    {
+     "w": "cemitério",
+     "ini": 6.04,
+     "fim": 6.54,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 6.54,
+     "fim": 6.66,
+     "p": 0.99
+    },
+    {
+     "w": "cidade",
+     "ini": 6.66,
+     "fim": 7.1,
+     "p": 1.0
+    },
+    {
+     "w": "recebeu",
+     "ini": 7.1,
+     "fim": 7.72,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 7.72,
+     "fim": 7.96,
+     "p": 0.4
+    },
+    {
+     "w": ".004",
+     "ini": 7.96,
+     "fim": 8.58,
+     "p": 0.79
+    },
+    {
+     "w": "corpos,",
+     "ini": 8.58,
+     "fim": 9.32,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 9.78,
+   "fim": 12.2,
+   "texto": "dezenas de coveiros cavando sem parar,",
+   "palavras": [
+    {
+     "w": "dezenas",
+     "ini": 9.78,
+     "fim": 10.4,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 10.4,
+     "fim": 10.52,
+     "p": 1.0
+    },
+    {
+     "w": "coveiros",
+     "ini": 10.52,
+     "fim": 10.98,
+     "p": 0.85
+    },
+    {
+     "w": "cavando",
+     "ini": 10.98,
+     "fim": 11.5,
+     "p": 0.92
+    },
+    {
+     "w": "sem",
+     "ini": 11.5,
+     "fim": 11.84,
+     "p": 0.99
+    },
+    {
+     "w": "parar,",
+     "ini": 11.84,
+     "fim": 12.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.78,
+   "fim": 16.08,
+   "texto": "e ainda sobraram 230 para enterrar no dia seguinte.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 12.78,
+     "fim": 12.84,
+     "p": 0.98
+    },
+    {
+     "w": "ainda",
+     "ini": 12.84,
+     "fim": 13.08,
+     "p": 0.99
+    },
+    {
+     "w": "sobraram",
+     "ini": 13.08,
+     "fim": 13.56,
+     "p": 0.98
+    },
+    {
+     "w": "230",
+     "ini": 13.56,
+     "fim": 14.28,
+     "p": 0.9
+    },
+    {
+     "w": "para",
+     "ini": 14.28,
+     "fim": 14.96,
+     "p": 0.77
+    },
+    {
+     "w": "enterrar",
+     "ini": 14.96,
+     "fim": 15.34,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 15.34,
+     "fim": 15.5,
+     "p": 0.95
+    },
+    {
+     "w": "dia",
+     "ini": 15.5,
+     "fim": 15.68,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte.",
+     "ini": 15.68,
+     "fim": 16.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.68,
+   "fim": 20.28,
+   "texto": "Esse dia ganhou o nome, o Dia dos Mil Mortos.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 16.68,
+     "fim": 16.92,
+     "p": 0.93
+    },
+    {
+     "w": "dia",
+     "ini": 16.92,
+     "fim": 17.28,
+     "p": 1.0
+    },
+    {
+     "w": "ganhou",
+     "ini": 17.28,
+     "fim": 17.78,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 17.78,
+     "fim": 17.88,
+     "p": 0.45
+    },
+    {
+     "w": "nome,",
+     "ini": 17.88,
+     "fim": 18.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 18.6,
+     "fim": 18.7,
+     "p": 0.85
+    },
+    {
+     "w": "Dia",
+     "ini": 18.7,
+     "fim": 19.04,
+     "p": 0.48
+    },
+    {
+     "w": "dos",
+     "ini": 19.04,
+     "fim": 19.28,
+     "p": 0.98
+    },
+    {
+     "w": "Mil",
+     "ini": 19.28,
+     "fim": 19.66,
+     "p": 0.79
+    },
+    {
+     "w": "Mortos.",
+     "ini": 19.66,
+     "fim": 20.28,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 20.76,
+   "fim": 23.76,
+   "texto": "O culpado só foi descoberto 90 anos depois,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 20.76,
+     "fim": 20.9,
+     "p": 1.0
+    },
+    {
+     "w": "culpado",
+     "ini": 20.9,
+     "fim": 21.38,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 21.38,
+     "fim": 21.62,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 21.62,
+     "fim": 21.8,
+     "p": 1.0
+    },
+    {
+     "w": "descoberto",
+     "ini": 21.8,
+     "fim": 22.38,
+     "p": 0.99
+    },
+    {
+     "w": "90",
+     "ini": 22.38,
+     "fim": 22.86,
+     "p": 0.74
+    },
+    {
+     "w": "anos",
+     "ini": 22.86,
+     "fim": 23.36,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 23.36,
+     "fim": 23.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.32,
+   "fim": 27.5,
+   "texto": "bem longe dali, no meio do Oceano Pacífico.",
+   "palavras": [
+    {
+     "w": "bem",
+     "ini": 24.32,
+     "fim": 24.52,
+     "p": 1.0
+    },
+    {
+     "w": "longe",
+     "ini": 24.52,
+     "fim": 24.9,
+     "p": 1.0
+    },
+    {
+     "w": "dali,",
+     "ini": 24.9,
+     "fim": 25.26,
+     "p": 0.96
+    },
+    {
+     "w": "no",
+     "ini": 25.56,
+     "fim": 25.72,
+     "p": 1.0
+    },
+    {
+     "w": "meio",
+     "ini": 25.72,
+     "fim": 26.06,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 26.06,
+     "fim": 26.28,
+     "p": 1.0
+    },
+    {
+     "w": "Oceano",
+     "ini": 26.28,
+     "fim": 26.7,
+     "p": 0.84
+    },
+    {
+     "w": "Pacífico.",
+     "ini": 26.7,
+     "fim": 27.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.5,
+   "fim": 31.14,
+   "texto": "Ele tem nome de criança, e neste Natal, ele voltou,",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 27.5,
+     "fim": 27.98,
+     "p": 0.53
+    },
+    {
+     "w": "tem",
+     "ini": 27.98,
+     "fim": 28.14,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 28.14,
+     "fim": 28.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 28.38,
+     "fim": 28.54,
+     "p": 1.0
+    },
+    {
+     "w": "criança,",
+     "ini": 28.54,
+     "fim": 28.9,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 29.22,
+     "fim": 29.48,
+     "p": 0.99
+    },
+    {
+     "w": "neste",
+     "ini": 29.48,
+     "fim": 29.76,
+     "p": 0.95
+    },
+    {
+     "w": "Natal,",
+     "ini": 29.76,
+     "fim": 30.3,
+     "p": 0.8
+    },
+    {
+     "w": "ele",
+     "ini": 30.54,
+     "fim": 30.64,
+     "p": 0.96
+    },
+    {
+     "w": "voltou,",
+     "ini": 30.64,
+     "fim": 31.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.32,
+   "fim": 33.94,
+   "texto": "com uma força que a gente nunca tinha medido.",
+   "palavras": [
+    {
+     "w": "com",
+     "ini": 31.32,
+     "fim": 31.54,
+     "p": 0.96
+    },
+    {
+     "w": "uma",
+     "ini": 31.54,
+     "fim": 31.7,
+     "p": 0.98
+    },
+    {
+     "w": "força",
+     "ini": 31.7,
+     "fim": 32.12,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 32.12,
+     "fim": 32.3,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 32.3,
+     "fim": 32.38,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 32.38,
+     "fim": 32.58,
+     "p": 1.0
+    },
+    {
+     "w": "nunca",
+     "ini": 32.58,
+     "fim": 33.08,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 33.08,
+     "fim": 33.44,
+     "p": 1.0
+    },
+    {
+     "w": "medido.",
+     "ini": 33.44,
+     "fim": 33.94,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 34.24,
+   "fim": 36.38,
+   "texto": "É, eu tô falando do El Ninho.",
+   "palavras": [
+    {
+     "w": "É,",
+     "ini": 34.24,
+     "fim": 34.48,
+     "p": 0.97
+    },
+    {
+     "w": "eu",
+     "ini": 34.86,
+     "fim": 35.0,
+     "p": 0.98
+    },
+    {
+     "w": "tô",
+     "ini": 35.0,
+     "fim": 35.1,
+     "p": 0.56
+    },
+    {
+     "w": "falando",
+     "ini": 35.1,
+     "fim": 35.44,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 35.44,
+     "fim": 35.74,
+     "p": 0.98
+    },
+    {
+     "w": "El",
+     "ini": 35.74,
+     "fim": 35.96,
+     "p": 0.8
+    },
+    {
+     "w": "Ninho.",
+     "ini": 35.96,
+     "fim": 36.38,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 36.7,
+   "fim": 40.78,
+   "texto": "Só que hoje não vai ter mapa vermelho piscando, nem trilha de fim do mundo.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 36.7,
+     "fim": 36.88,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 36.88,
+     "fim": 37.04,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 37.04,
+     "fim": 37.3,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 37.3,
+     "fim": 37.62,
+     "p": 0.79
+    },
+    {
+     "w": "vai",
+     "ini": 37.62,
+     "fim": 37.78,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 37.78,
+     "fim": 37.92,
+     "p": 0.95
+    },
+    {
+     "w": "mapa",
+     "ini": 37.92,
+     "fim": 38.16,
+     "p": 0.98
+    },
+    {
+     "w": "vermelho",
+     "ini": 38.16,
+     "fim": 38.62,
+     "p": 0.99
+    },
+    {
+     "w": "piscando,",
+     "ini": 38.62,
+     "fim": 39.34,
+     "p": 0.97
+    },
+    {
+     "w": "nem",
+     "ini": 39.5,
+     "fim": 39.62,
+     "p": 1.0
+    },
+    {
+     "w": "trilha",
+     "ini": 39.62,
+     "fim": 40.08,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 40.08,
+     "fim": 40.22,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 40.22,
+     "fim": 40.36,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 40.36,
+     "fim": 40.5,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 40.5,
+     "fim": 40.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.02,
+   "fim": 42.82,
+   "texto": "Disso, o YouTube já tá cheio.",
+   "palavras": [
+    {
+     "w": "Disso,",
+     "ini": 41.02,
+     "fim": 41.48,
+     "p": 0.75
+    },
+    {
+     "w": "o",
+     "ini": 41.68,
+     "fim": 41.68,
+     "p": 0.97
+    },
+    {
+     "w": "YouTube",
+     "ini": 41.68,
+     "fim": 42.0,
+     "p": 0.74
+    },
+    {
+     "w": "já",
+     "ini": 42.0,
+     "fim": 42.26,
+     "p": 0.99
+    },
+    {
+     "w": "tá",
+     "ini": 42.26,
+     "fim": 42.38,
+     "p": 0.87
+    },
+    {
+     "w": "cheio.",
+     "ini": 42.38,
+     "fim": 42.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.14,
+   "fim": 45.32,
+   "texto": "Eu vou te contar uma história de detetive.",
+   "palavras": [
+    {
+     "w": "Eu",
+     "ini": 43.14,
+     "fim": 43.26,
+     "p": 0.96
+    },
+    {
+     "w": "vou",
+     "ini": 43.26,
+     "fim": 43.36,
+     "p": 1.0
+    },
+    {
+     "w": "te",
+     "ini": 43.36,
+     "fim": 43.46,
+     "p": 0.99
+    },
+    {
+     "w": "contar",
+     "ini": 43.46,
+     "fim": 43.72,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 43.72,
+     "fim": 43.94,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 43.94,
+     "fim": 44.36,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 44.36,
+     "fim": 44.58,
+     "p": 1.0
+    },
+    {
+     "w": "detetive.",
+     "ini": 44.58,
+     "fim": 45.32,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 45.68,
+   "fim": 48.44,
+   "texto": "Tem vítima, tem pista que ninguém quis ouvir,",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 45.68,
+     "fim": 45.84,
+     "p": 0.97
+    },
+    {
+     "w": "vítima,",
+     "ini": 45.84,
+     "fim": 46.36,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 46.64,
+     "fim": 46.8,
+     "p": 0.98
+    },
+    {
+     "w": "pista",
+     "ini": 46.8,
+     "fim": 47.2,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 47.2,
+     "fim": 47.42,
+     "p": 0.95
+    },
+    {
+     "w": "ninguém",
+     "ini": 47.42,
+     "fim": 47.72,
+     "p": 1.0
+    },
+    {
+     "w": "quis",
+     "ini": 47.72,
+     "fim": 48.04,
+     "p": 0.99
+    },
+    {
+     "w": "ouvir,",
+     "ini": 48.04,
+     "fim": 48.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.72,
+   "fim": 51.8,
+   "texto": "e tem um culpado que ficou solto por quase um século.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 48.72,
+     "fim": 48.78,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 48.78,
+     "fim": 48.92,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 48.92,
+     "fim": 49.08,
+     "p": 0.99
+    },
+    {
+     "w": "culpado",
+     "ini": 49.08,
+     "fim": 49.52,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 49.52,
+     "fim": 49.68,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 49.68,
+     "fim": 49.96,
+     "p": 1.0
+    },
+    {
+     "w": "solto",
+     "ini": 49.96,
+     "fim": 50.38,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 50.38,
+     "fim": 50.6,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 50.6,
+     "fim": 50.98,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 50.98,
+     "fim": 51.22,
+     "p": 0.98
+    },
+    {
+     "w": "século.",
+     "ini": 51.22,
+     "fim": 51.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.16,
+   "fim": 54.62,
+   "texto": "E no final, eu respondo à pergunta que interessa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 52.16,
+     "fim": 52.3,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 52.3,
+     "fim": 52.38,
+     "p": 0.83
+    },
+    {
+     "w": "final,",
+     "ini": 52.38,
+     "fim": 52.66,
+     "p": 1.0
+    },
+    {
+     "w": "eu",
+     "ini": 52.96,
+     "fim": 53.06,
+     "p": 0.99
+    },
+    {
+     "w": "respondo",
+     "ini": 53.06,
+     "fim": 53.5,
+     "p": 0.99
+    },
+    {
+     "w": "à",
+     "ini": 53.5,
+     "fim": 53.58,
+     "p": 0.56
+    },
+    {
+     "w": "pergunta",
+     "ini": 53.58,
+     "fim": 53.88,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 53.88,
+     "fim": 54.14,
+     "p": 1.0
+    },
+    {
+     "w": "interessa.",
+     "ini": 54.14,
+     "fim": 54.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.62,
+   "fim": 60.78,
+   "texto": "Em 1877, a Seca do El Ninho levou um em cada 20 brasileiros.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 54.62,
+     "fim": 55.16,
+     "p": 0.85
+    },
+    {
+     "w": "1877,",
+     "ini": 55.16,
+     "fim": 56.88,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 57.32,
+     "fim": 57.38,
+     "p": 0.99
+    },
+    {
+     "w": "Seca",
+     "ini": 57.38,
+     "fim": 57.76,
+     "p": 0.75
+    },
+    {
+     "w": "do",
+     "ini": 57.76,
+     "fim": 57.9,
+     "p": 0.97
+    },
+    {
+     "w": "El",
+     "ini": 57.9,
+     "fim": 57.98,
+     "p": 0.4
+    },
+    {
+     "w": "Ninho",
+     "ini": 57.98,
+     "fim": 58.3,
+     "p": 0.63
+    },
+    {
+     "w": "levou",
+     "ini": 58.3,
+     "fim": 58.72,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 58.72,
+     "fim": 59.08,
+     "p": 0.48
+    },
+    {
+     "w": "em",
+     "ini": 59.08,
+     "fim": 59.34,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 59.34,
+     "fim": 59.54,
+     "p": 1.0
+    },
+    {
+     "w": "20",
+     "ini": 59.54,
+     "fim": 60.02,
+     "p": 0.54
+    },
+    {
+     "w": "brasileiros.",
+     "ini": 60.02,
+     "fim": 60.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 61.18,
+   "fim": 63.4,
+   "texto": "O que esse de agora vai fazer com a gente?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 61.18,
+     "fim": 61.3,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 61.3,
+     "fim": 61.46,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 61.46,
+     "fim": 61.7,
+     "p": 0.71
+    },
+    {
+     "w": "de",
+     "ini": 61.7,
+     "fim": 61.86,
+     "p": 0.85
+    },
+    {
+     "w": "agora",
+     "ini": 61.86,
+     "fim": 62.14,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 62.14,
+     "fim": 62.58,
+     "p": 1.0
+    },
+    {
+     "w": "fazer",
+     "ini": 62.58,
+     "fim": 62.94,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 62.94,
+     "fim": 63.1,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 63.1,
+     "fim": 63.2,
+     "p": 1.0
+    },
+    {
+     "w": "gente?",
+     "ini": 63.2,
+     "fim": 63.4,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

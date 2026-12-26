@@ -1,0 +1,797 @@
+{
+ "texto": "Uma coisa bem prática. Manda um SMS com o seu sepe para o número 40199. É de graça. Aí, a Defesa Civil te avisa quando tiver risco na sua região. Em 1877, ninguém recebeu aviso nenhum. Hoje, ele toca no seu bolso. Lá em Paita, os pescadores deram o nome de menino porque ele chegava no Natal. Este vídeo foi feito na Semana do Natal, em dezembro de 2026. E o menino veio de novo. A diferença é que agora a gente sabe o nome dele, sabe onde ele mora e mede a temperatura dele todo santo dia. Previsão não segura chuva, mas dá tempo de se preparar. E foi despreparo que fez o dia dos mil mortos.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.32,
+   "texto": "Uma coisa bem prática.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.6
+    },
+    {
+     "w": "coisa",
+     "ini": 0.18,
+     "fim": 0.44,
+     "p": 1.0
+    },
+    {
+     "w": "bem",
+     "ini": 0.44,
+     "fim": 0.76,
+     "p": 1.0
+    },
+    {
+     "w": "prática.",
+     "ini": 0.76,
+     "fim": 1.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.66,
+   "fim": 7.0,
+   "texto": "Manda um SMS com o seu sepe para o número 40199.",
+   "palavras": [
+    {
+     "w": "Manda",
+     "ini": 1.66,
+     "fim": 2.0,
+     "p": 0.94
+    },
+    {
+     "w": "um",
+     "ini": 2.0,
+     "fim": 2.22,
+     "p": 0.96
+    },
+    {
+     "w": "SMS",
+     "ini": 2.22,
+     "fim": 2.86,
+     "p": 0.39
+    },
+    {
+     "w": "com",
+     "ini": 2.86,
+     "fim": 3.6,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 3.6,
+     "fim": 3.74,
+     "p": 0.62
+    },
+    {
+     "w": "seu",
+     "ini": 3.74,
+     "fim": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "sepe",
+     "ini": 3.84,
+     "fim": 4.3,
+     "p": 0.45
+    },
+    {
+     "w": "para",
+     "ini": 4.3,
+     "fim": 4.52,
+     "p": 0.66
+    },
+    {
+     "w": "o",
+     "ini": 4.52,
+     "fim": 4.58,
+     "p": 0.99
+    },
+    {
+     "w": "número",
+     "ini": 4.58,
+     "fim": 4.82,
+     "p": 0.99
+    },
+    {
+     "w": "40199.",
+     "ini": 4.82,
+     "fim": 7.0,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 7.32,
+   "fim": 7.96,
+   "texto": "É de graça.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 7.32,
+     "fim": 7.48,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 7.48,
+     "fim": 7.58,
+     "p": 1.0
+    },
+    {
+     "w": "graça.",
+     "ini": 7.58,
+     "fim": 7.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.42,
+   "fim": 11.62,
+   "texto": "Aí, a Defesa Civil te avisa quando tiver risco na sua região.",
+   "palavras": [
+    {
+     "w": "Aí,",
+     "ini": 8.42,
+     "fim": 8.62,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 8.76,
+     "fim": 8.76,
+     "p": 0.99
+    },
+    {
+     "w": "Defesa",
+     "ini": 8.76,
+     "fim": 9.1,
+     "p": 0.85
+    },
+    {
+     "w": "Civil",
+     "ini": 9.1,
+     "fim": 9.38,
+     "p": 0.89
+    },
+    {
+     "w": "te",
+     "ini": 9.38,
+     "fim": 9.6,
+     "p": 0.98
+    },
+    {
+     "w": "avisa",
+     "ini": 9.6,
+     "fim": 10.04,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 10.04,
+     "fim": 10.28,
+     "p": 0.99
+    },
+    {
+     "w": "tiver",
+     "ini": 10.28,
+     "fim": 10.56,
+     "p": 0.99
+    },
+    {
+     "w": "risco",
+     "ini": 10.56,
+     "fim": 10.96,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 10.96,
+     "fim": 11.1,
+     "p": 0.99
+    },
+    {
+     "w": "sua",
+     "ini": 11.1,
+     "fim": 11.26,
+     "p": 1.0
+    },
+    {
+     "w": "região.",
+     "ini": 11.26,
+     "fim": 11.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.2,
+   "fim": 16.36,
+   "texto": "Em 1877, ninguém recebeu aviso nenhum.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 12.2,
+     "fim": 12.38,
+     "p": 0.99
+    },
+    {
+     "w": "1877,",
+     "ini": 12.38,
+     "fim": 13.96,
+     "p": 0.98
+    },
+    {
+     "w": "ninguém",
+     "ini": 14.44,
+     "fim": 14.88,
+     "p": 0.99
+    },
+    {
+     "w": "recebeu",
+     "ini": 14.88,
+     "fim": 15.58,
+     "p": 1.0
+    },
+    {
+     "w": "aviso",
+     "ini": 15.58,
+     "fim": 15.98,
+     "p": 0.86
+    },
+    {
+     "w": "nenhum.",
+     "ini": 15.98,
+     "fim": 16.36,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 17.0,
+   "fim": 19.04,
+   "texto": "Hoje, ele toca no seu bolso.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 17.0,
+     "fim": 17.38,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 17.54,
+     "fim": 17.72,
+     "p": 0.99
+    },
+    {
+     "w": "toca",
+     "ini": 17.72,
+     "fim": 18.08,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 18.08,
+     "fim": 18.28,
+     "p": 1.0
+    },
+    {
+     "w": "seu",
+     "ini": 18.28,
+     "fim": 18.56,
+     "p": 1.0
+    },
+    {
+     "w": "bolso.",
+     "ini": 18.56,
+     "fim": 19.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.58,
+   "fim": 24.1,
+   "texto": "Lá em Paita, os pescadores deram o nome de menino porque ele chegava no Natal.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 19.58,
+     "fim": 19.78,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 19.78,
+     "fim": 19.92,
+     "p": 0.98
+    },
+    {
+     "w": "Paita,",
+     "ini": 19.92,
+     "fim": 20.32,
+     "p": 0.81
+    },
+    {
+     "w": "os",
+     "ini": 20.56,
+     "fim": 20.6,
+     "p": 1.0
+    },
+    {
+     "w": "pescadores",
+     "ini": 20.6,
+     "fim": 21.08,
+     "p": 1.0
+    },
+    {
+     "w": "deram",
+     "ini": 21.08,
+     "fim": 21.58,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 21.58,
+     "fim": 21.66,
+     "p": 0.94
+    },
+    {
+     "w": "nome",
+     "ini": 21.66,
+     "fim": 21.88,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 21.88,
+     "fim": 22.08,
+     "p": 1.0
+    },
+    {
+     "w": "menino",
+     "ini": 22.08,
+     "fim": 22.54,
+     "p": 0.92
+    },
+    {
+     "w": "porque",
+     "ini": 22.54,
+     "fim": 22.9,
+     "p": 0.84
+    },
+    {
+     "w": "ele",
+     "ini": 22.9,
+     "fim": 23.06,
+     "p": 0.95
+    },
+    {
+     "w": "chegava",
+     "ini": 23.06,
+     "fim": 23.52,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 23.52,
+     "fim": 23.68,
+     "p": 0.99
+    },
+    {
+     "w": "Natal.",
+     "ini": 23.68,
+     "fim": 24.1,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 24.52,
+   "fim": 28.68,
+   "texto": "Este vídeo foi feito na Semana do Natal, em dezembro de 2026.",
+   "palavras": [
+    {
+     "w": "Este",
+     "ini": 24.52,
+     "fim": 24.74,
+     "p": 0.95
+    },
+    {
+     "w": "vídeo",
+     "ini": 24.74,
+     "fim": 25.06,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 25.06,
+     "fim": 25.34,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 25.34,
+     "fim": 25.62,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 25.62,
+     "fim": 25.82,
+     "p": 1.0
+    },
+    {
+     "w": "Semana",
+     "ini": 25.82,
+     "fim": 26.3,
+     "p": 0.79
+    },
+    {
+     "w": "do",
+     "ini": 26.3,
+     "fim": 26.44,
+     "p": 0.98
+    },
+    {
+     "w": "Natal,",
+     "ini": 26.44,
+     "fim": 26.9,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 27.08,
+     "fim": 27.18,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro",
+     "ini": 27.18,
+     "fim": 27.7,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 27.7,
+     "fim": 27.86,
+     "p": 1.0
+    },
+    {
+     "w": "2026.",
+     "ini": 27.86,
+     "fim": 28.68,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 28.68,
+   "fim": 30.8,
+   "texto": "E o menino veio de novo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 28.68,
+     "fim": 29.42,
+     "p": 0.18
+    },
+    {
+     "w": "o",
+     "ini": 29.42,
+     "fim": 29.5,
+     "p": 0.97
+    },
+    {
+     "w": "menino",
+     "ini": 29.5,
+     "fim": 29.94,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 29.94,
+     "fim": 30.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.32,
+     "fim": 30.52,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 30.52,
+     "fim": 30.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.28,
+   "fim": 38.48,
+   "texto": "A diferença é que agora a gente sabe o nome dele, sabe onde ele mora e mede a temperatura dele todo santo dia.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 31.28,
+     "fim": 31.38,
+     "p": 1.0
+    },
+    {
+     "w": "diferença",
+     "ini": 31.38,
+     "fim": 31.72,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 31.72,
+     "fim": 32.22,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 32.22,
+     "fim": 32.34,
+     "p": 1.0
+    },
+    {
+     "w": "agora",
+     "ini": 32.34,
+     "fim": 32.66,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 32.66,
+     "fim": 32.8,
+     "p": 0.97
+    },
+    {
+     "w": "gente",
+     "ini": 32.8,
+     "fim": 32.96,
+     "p": 1.0
+    },
+    {
+     "w": "sabe",
+     "ini": 32.96,
+     "fim": 33.5,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 33.5,
+     "fim": 33.62,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 33.62,
+     "fim": 33.8,
+     "p": 1.0
+    },
+    {
+     "w": "dele,",
+     "ini": 33.8,
+     "fim": 34.12,
+     "p": 1.0
+    },
+    {
+     "w": "sabe",
+     "ini": 34.4,
+     "fim": 34.78,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 34.78,
+     "fim": 34.98,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 34.98,
+     "fim": 35.12,
+     "p": 1.0
+    },
+    {
+     "w": "mora",
+     "ini": 35.12,
+     "fim": 35.72,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 35.72,
+     "fim": 35.86,
+     "p": 0.84
+    },
+    {
+     "w": "mede",
+     "ini": 35.86,
+     "fim": 36.24,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 36.24,
+     "fim": 36.3,
+     "p": 0.99
+    },
+    {
+     "w": "temperatura",
+     "ini": 36.3,
+     "fim": 36.78,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 36.78,
+     "fim": 37.12,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 37.12,
+     "fim": 37.6,
+     "p": 0.98
+    },
+    {
+     "w": "santo",
+     "ini": 37.6,
+     "fim": 38.14,
+     "p": 0.85
+    },
+    {
+     "w": "dia.",
+     "ini": 38.14,
+     "fim": 38.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.9,
+   "fim": 42.56,
+   "texto": "Previsão não segura chuva, mas dá tempo de se preparar.",
+   "palavras": [
+    {
+     "w": "Previsão",
+     "ini": 38.9,
+     "fim": 39.46,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 39.46,
+     "fim": 39.78,
+     "p": 0.98
+    },
+    {
+     "w": "segura",
+     "ini": 39.78,
+     "fim": 40.2,
+     "p": 0.99
+    },
+    {
+     "w": "chuva,",
+     "ini": 40.2,
+     "fim": 40.64,
+     "p": 0.97
+    },
+    {
+     "w": "mas",
+     "ini": 41.14,
+     "fim": 41.16,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 41.16,
+     "fim": 41.34,
+     "p": 0.97
+    },
+    {
+     "w": "tempo",
+     "ini": 41.34,
+     "fim": 41.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 41.66,
+     "fim": 41.82,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 41.82,
+     "fim": 41.94,
+     "p": 1.0
+    },
+    {
+     "w": "preparar.",
+     "ini": 41.94,
+     "fim": 42.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.84,
+   "fim": 46.2,
+   "texto": "E foi despreparo que fez o dia dos mil mortos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 42.84,
+     "fim": 42.9,
+     "p": 0.93
+    },
+    {
+     "w": "foi",
+     "ini": 42.9,
+     "fim": 43.08,
+     "p": 1.0
+    },
+    {
+     "w": "despreparo",
+     "ini": 43.08,
+     "fim": 44.1,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 44.1,
+     "fim": 44.32,
+     "p": 0.96
+    },
+    {
+     "w": "fez",
+     "ini": 44.32,
+     "fim": 44.66,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 44.66,
+     "fim": 44.82,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 44.82,
+     "fim": 45.16,
+     "p": 0.86
+    },
+    {
+     "w": "dos",
+     "ini": 45.16,
+     "fim": 45.34,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 45.34,
+     "fim": 45.66,
+     "p": 0.89
+    },
+    {
+     "w": "mortos.",
+     "ini": 45.66,
+     "fim": 46.2,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

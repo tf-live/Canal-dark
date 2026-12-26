@@ -1,0 +1,1055 @@
+{
+ "texto": "Não. E é aqui que eu discordo dos canais do fim do mundo. Presta atenção, em 1877, quem matou não foi o oceano. Foi a surpresa. Ninguém sabia que vinha. Ninguém guardou comida. Quase ninguém estava vacinado. E a ciência demorou para aprender. Em 1982, veio um elninho gigante. E os cientistas só notaram quando ele já tinha meses de estrada. Chegavam medidas de água quente demais. E o pessoal achou que era o erro do aparelho. Foi a vergonha que faltava. Depois dessa, espalharam quase 70 boias pelo pacífico, presas no fundo do mar, medindo a água dia e noite. Por isso, desta vez, o aviso chegou com meses de antecedência. A varíola perdeu para vacina. Sumiu do planeta em 1980. E o sertão de hoje tem a sude, cisterna e estrada. Seca ainda machuca muito, mas não leva mais meio milhão de pessoas. O risco de 2027 é outro. Temporal no sul, calor de rachar, rio baixo no norte.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.46,
+   "texto": "Não. E é aqui que eu discordo dos canais do fim do mundo.",
+   "palavras": [
+    {
+     "w": "Não.",
+     "ini": 0.0,
+     "fim": 0.3,
+     "p": 0.6
+    },
+    {
+     "w": "E",
+     "ini": 0.74,
+     "fim": 0.94,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 0.94,
+     "fim": 1.04,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "ini": 1.04,
+     "fim": 1.38,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.38,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "eu",
+     "ini": 1.54,
+     "fim": 1.64,
+     "p": 0.95
+    },
+    {
+     "w": "discordo",
+     "ini": 1.64,
+     "fim": 2.22,
+     "p": 0.79
+    },
+    {
+     "w": "dos",
+     "ini": 2.22,
+     "fim": 2.46,
+     "p": 0.97
+    },
+    {
+     "w": "canais",
+     "ini": 2.46,
+     "fim": 2.8,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 2.8,
+     "fim": 2.94,
+     "p": 0.98
+    },
+    {
+     "w": "fim",
+     "ini": 2.94,
+     "fim": 3.08,
+     "p": 0.84
+    },
+    {
+     "w": "do",
+     "ini": 3.08,
+     "fim": 3.2,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 3.2,
+     "fim": 3.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.92,
+   "fim": 10.54,
+   "texto": "Presta atenção, em 1877, quem matou não foi o oceano. Foi a surpresa.",
+   "palavras": [
+    {
+     "w": "Presta",
+     "ini": 3.92,
+     "fim": 4.22,
+     "p": 0.89
+    },
+    {
+     "w": "atenção,",
+     "ini": 4.22,
+     "fim": 4.56,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 5.04,
+     "fim": 5.2,
+     "p": 0.99
+    },
+    {
+     "w": "1877,",
+     "ini": 5.2,
+     "fim": 6.86,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 7.38,
+     "fim": 7.46,
+     "p": 0.98
+    },
+    {
+     "w": "matou",
+     "ini": 7.46,
+     "fim": 7.94,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 7.94,
+     "fim": 8.26,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 8.26,
+     "fim": 8.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 8.64,
+     "fim": 8.78,
+     "p": 1.0
+    },
+    {
+     "w": "oceano.",
+     "ini": 8.78,
+     "fim": 9.28,
+     "p": 0.93
+    },
+    {
+     "w": "Foi",
+     "ini": 9.58,
+     "fim": 9.82,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 9.82,
+     "fim": 9.92,
+     "p": 0.84
+    },
+    {
+     "w": "surpresa.",
+     "ini": 9.92,
+     "fim": 10.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.06,
+   "fim": 16.26,
+   "texto": "Ninguém sabia que vinha. Ninguém guardou comida. Quase ninguém estava vacinado.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 11.06,
+     "fim": 11.38,
+     "p": 0.94
+    },
+    {
+     "w": "sabia",
+     "ini": 11.38,
+     "fim": 11.82,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 11.82,
+     "fim": 12.1,
+     "p": 1.0
+    },
+    {
+     "w": "vinha.",
+     "ini": 12.1,
+     "fim": 12.4,
+     "p": 0.99
+    },
+    {
+     "w": "Ninguém",
+     "ini": 12.68,
+     "fim": 13.1,
+     "p": 0.98
+    },
+    {
+     "w": "guardou",
+     "ini": 13.1,
+     "fim": 13.5,
+     "p": 0.99
+    },
+    {
+     "w": "comida.",
+     "ini": 13.5,
+     "fim": 13.86,
+     "p": 0.99
+    },
+    {
+     "w": "Quase",
+     "ini": 14.32,
+     "fim": 14.6,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 14.6,
+     "fim": 15.06,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 15.06,
+     "fim": 15.56,
+     "p": 0.99
+    },
+    {
+     "w": "vacinado.",
+     "ini": 15.56,
+     "fim": 16.26,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 16.58,
+   "fim": 22.56,
+   "texto": "E a ciência demorou para aprender. Em 1982, veio um elninho gigante.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 16.58,
+     "fim": 16.68,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 16.68,
+     "fim": 16.8,
+     "p": 0.99
+    },
+    {
+     "w": "ciência",
+     "ini": 16.8,
+     "fim": 17.26,
+     "p": 0.99
+    },
+    {
+     "w": "demorou",
+     "ini": 17.26,
+     "fim": 17.98,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 17.98,
+     "fim": 18.16,
+     "p": 0.82
+    },
+    {
+     "w": "aprender.",
+     "ini": 18.16,
+     "fim": 18.52,
+     "p": 0.95
+    },
+    {
+     "w": "Em",
+     "ini": 19.0,
+     "fim": 19.16,
+     "p": 0.99
+    },
+    {
+     "w": "1982,",
+     "ini": 19.16,
+     "fim": 20.22,
+     "p": 0.99
+    },
+    {
+     "w": "veio",
+     "ini": 20.86,
+     "fim": 21.18,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 21.18,
+     "fim": 21.38,
+     "p": 1.0
+    },
+    {
+     "w": "elninho",
+     "ini": 21.38,
+     "fim": 21.78,
+     "p": 0.83
+    },
+    {
+     "w": "gigante.",
+     "ini": 21.78,
+     "fim": 22.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.86,
+   "fim": 26.58,
+   "texto": "E os cientistas só notaram quando ele já tinha meses de estrada.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.86,
+     "fim": 22.96,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 22.96,
+     "fim": 23.06,
+     "p": 0.83
+    },
+    {
+     "w": "cientistas",
+     "ini": 23.06,
+     "fim": 23.62,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 23.62,
+     "fim": 24.0,
+     "p": 0.99
+    },
+    {
+     "w": "notaram",
+     "ini": 24.0,
+     "fim": 24.5,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 24.5,
+     "fim": 24.82,
+     "p": 0.9
+    },
+    {
+     "w": "ele",
+     "ini": 24.82,
+     "fim": 24.98,
+     "p": 0.94
+    },
+    {
+     "w": "já",
+     "ini": 24.98,
+     "fim": 25.16,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 25.16,
+     "fim": 25.38,
+     "p": 0.99
+    },
+    {
+     "w": "meses",
+     "ini": 25.38,
+     "fim": 25.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 25.94,
+     "fim": 26.18,
+     "p": 1.0
+    },
+    {
+     "w": "estrada.",
+     "ini": 26.18,
+     "fim": 26.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.58,
+   "fim": 31.62,
+   "texto": "Chegavam medidas de água quente demais. E o pessoal achou que era o erro do aparelho.",
+   "palavras": [
+    {
+     "w": "Chegavam",
+     "ini": 26.58,
+     "fim": 27.32,
+     "p": 0.66
+    },
+    {
+     "w": "medidas",
+     "ini": 27.32,
+     "fim": 27.7,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 27.7,
+     "fim": 28.0,
+     "p": 1.0
+    },
+    {
+     "w": "água",
+     "ini": 28.0,
+     "fim": 28.2,
+     "p": 0.99
+    },
+    {
+     "w": "quente",
+     "ini": 28.2,
+     "fim": 28.64,
+     "p": 0.97
+    },
+    {
+     "w": "demais.",
+     "ini": 28.64,
+     "fim": 29.1,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 29.58,
+     "fim": 29.66,
+     "p": 0.87
+    },
+    {
+     "w": "o",
+     "ini": 29.66,
+     "fim": 29.72,
+     "p": 0.99
+    },
+    {
+     "w": "pessoal",
+     "ini": 29.72,
+     "fim": 29.98,
+     "p": 1.0
+    },
+    {
+     "w": "achou",
+     "ini": 29.98,
+     "fim": 30.42,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 30.42,
+     "fim": 30.6,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 30.6,
+     "fim": 30.7,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 30.7,
+     "fim": 30.82,
+     "p": 0.98
+    },
+    {
+     "w": "erro",
+     "ini": 30.82,
+     "fim": 31.02,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 31.02,
+     "fim": 31.14,
+     "p": 1.0
+    },
+    {
+     "w": "aparelho.",
+     "ini": 31.14,
+     "fim": 31.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.88,
+   "fim": 37.74,
+   "texto": "Foi a vergonha que faltava. Depois dessa, espalharam quase 70 boias pelo pacífico,",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 31.88,
+     "fim": 32.06,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 32.06,
+     "fim": 32.22,
+     "p": 0.97
+    },
+    {
+     "w": "vergonha",
+     "ini": 32.22,
+     "fim": 32.8,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 32.8,
+     "fim": 32.94,
+     "p": 1.0
+    },
+    {
+     "w": "faltava.",
+     "ini": 32.94,
+     "fim": 33.42,
+     "p": 1.0
+    },
+    {
+     "w": "Depois",
+     "ini": 33.8,
+     "fim": 34.12,
+     "p": 1.0
+    },
+    {
+     "w": "dessa,",
+     "ini": 34.12,
+     "fim": 34.54,
+     "p": 0.97
+    },
+    {
+     "w": "espalharam",
+     "ini": 34.76,
+     "fim": 35.3,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 35.3,
+     "fim": 35.54,
+     "p": 0.99
+    },
+    {
+     "w": "70",
+     "ini": 35.54,
+     "fim": 36.14,
+     "p": 0.87
+    },
+    {
+     "w": "boias",
+     "ini": 36.14,
+     "fim": 36.78,
+     "p": 0.9
+    },
+    {
+     "w": "pelo",
+     "ini": 36.78,
+     "fim": 37.0,
+     "p": 1.0
+    },
+    {
+     "w": "pacífico,",
+     "ini": 37.0,
+     "fim": 37.74,
+     "p": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 37.9,
+   "fim": 45.88,
+   "texto": "presas no fundo do mar, medindo a água dia e noite. Por isso, desta vez, o aviso chegou com meses de antecedência.",
+   "palavras": [
+    {
+     "w": "presas",
+     "ini": 37.9,
+     "fim": 38.26,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 38.26,
+     "fim": 38.46,
+     "p": 1.0
+    },
+    {
+     "w": "fundo",
+     "ini": 38.46,
+     "fim": 38.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 38.84,
+     "fim": 39.02,
+     "p": 1.0
+    },
+    {
+     "w": "mar,",
+     "ini": 39.02,
+     "fim": 39.24,
+     "p": 1.0
+    },
+    {
+     "w": "medindo",
+     "ini": 39.52,
+     "fim": 39.94,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 39.94,
+     "fim": 40.1,
+     "p": 0.94
+    },
+    {
+     "w": "água",
+     "ini": 40.1,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 40.36,
+     "fim": 40.86,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 40.86,
+     "fim": 41.02,
+     "p": 0.99
+    },
+    {
+     "w": "noite.",
+     "ini": 41.02,
+     "fim": 41.3,
+     "p": 1.0
+    },
+    {
+     "w": "Por",
+     "ini": 41.72,
+     "fim": 41.9,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 41.9,
+     "fim": 42.18,
+     "p": 1.0
+    },
+    {
+     "w": "desta",
+     "ini": 42.5,
+     "fim": 42.68,
+     "p": 0.96
+    },
+    {
+     "w": "vez,",
+     "ini": 42.68,
+     "fim": 43.1,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 43.46,
+     "fim": 43.52,
+     "p": 1.0
+    },
+    {
+     "w": "aviso",
+     "ini": 43.52,
+     "fim": 43.8,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 43.8,
+     "fim": 44.12,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 44.12,
+     "fim": 44.4,
+     "p": 0.99
+    },
+    {
+     "w": "meses",
+     "ini": 44.4,
+     "fim": 44.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 44.96,
+     "fim": 45.2,
+     "p": 1.0
+    },
+    {
+     "w": "antecedência.",
+     "ini": 45.2,
+     "fim": 45.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.24,
+   "fim": 50.46,
+   "texto": "A varíola perdeu para vacina. Sumiu do planeta em 1980.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 46.24,
+     "fim": 46.36,
+     "p": 0.99
+    },
+    {
+     "w": "varíola",
+     "ini": 46.36,
+     "fim": 46.8,
+     "p": 0.91
+    },
+    {
+     "w": "perdeu",
+     "ini": 46.8,
+     "fim": 47.54,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 47.54,
+     "fim": 47.68,
+     "p": 0.76
+    },
+    {
+     "w": "vacina.",
+     "ini": 47.68,
+     "fim": 48.16,
+     "p": 0.88
+    },
+    {
+     "w": "Sumiu",
+     "ini": 48.58,
+     "fim": 48.86,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 48.86,
+     "fim": 49.04,
+     "p": 0.99
+    },
+    {
+     "w": "planeta",
+     "ini": 49.04,
+     "fim": 49.34,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 49.34,
+     "fim": 49.68,
+     "p": 0.99
+    },
+    {
+     "w": "1980.",
+     "ini": 49.68,
+     "fim": 50.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 50.46,
+   "fim": 57.12,
+   "texto": "E o sertão de hoje tem a sude, cisterna e estrada. Seca ainda machuca muito,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 50.46,
+     "fim": 51.46,
+     "p": 0.03
+    },
+    {
+     "w": "o",
+     "ini": 51.46,
+     "fim": 51.54,
+     "p": 0.94
+    },
+    {
+     "w": "sertão",
+     "ini": 51.54,
+     "fim": 51.96,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 51.96,
+     "fim": 52.08,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 52.08,
+     "fim": 52.36,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 52.36,
+     "fim": 52.7,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 52.7,
+     "fim": 52.84,
+     "p": 0.92
+    },
+    {
+     "w": "sude,",
+     "ini": 52.84,
+     "fim": 53.28,
+     "p": 0.62
+    },
+    {
+     "w": "cisterna",
+     "ini": 53.4,
+     "fim": 54.24,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 54.24,
+     "fim": 54.44,
+     "p": 0.97
+    },
+    {
+     "w": "estrada.",
+     "ini": 54.44,
+     "fim": 54.92,
+     "p": 0.99
+    },
+    {
+     "w": "Seca",
+     "ini": 55.22,
+     "fim": 55.74,
+     "p": 0.98
+    },
+    {
+     "w": "ainda",
+     "ini": 55.74,
+     "fim": 56.08,
+     "p": 0.97
+    },
+    {
+     "w": "machuca",
+     "ini": 56.08,
+     "fim": 56.66,
+     "p": 0.99
+    },
+    {
+     "w": "muito,",
+     "ini": 56.66,
+     "fim": 57.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 57.56,
+   "fim": 62.9,
+   "texto": "mas não leva mais meio milhão de pessoas. O risco de 2027 é outro.",
+   "palavras": [
+    {
+     "w": "mas",
+     "ini": 57.56,
+     "fim": 57.76,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 57.76,
+     "fim": 57.92,
+     "p": 1.0
+    },
+    {
+     "w": "leva",
+     "ini": 57.92,
+     "fim": 58.2,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 58.2,
+     "fim": 58.42,
+     "p": 1.0
+    },
+    {
+     "w": "meio",
+     "ini": 58.42,
+     "fim": 58.96,
+     "p": 0.78
+    },
+    {
+     "w": "milhão",
+     "ini": 58.96,
+     "fim": 59.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 59.38,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas.",
+     "ini": 59.48,
+     "fim": 59.88,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 60.4,
+     "fim": 60.54,
+     "p": 0.99
+    },
+    {
+     "w": "risco",
+     "ini": 60.54,
+     "fim": 60.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 60.92,
+     "fim": 61.02,
+     "p": 1.0
+    },
+    {
+     "w": "2027",
+     "ini": 61.02,
+     "fim": 62.0,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 62.0,
+     "fim": 62.54,
+     "p": 0.99
+    },
+    {
+     "w": "outro.",
+     "ini": 62.54,
+     "fim": 62.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 63.26,
+   "fim": 67.2,
+   "texto": "Temporal no sul, calor de rachar, rio baixo no norte.",
+   "palavras": [
+    {
+     "w": "Temporal",
+     "ini": 63.26,
+     "fim": 63.8,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 63.8,
+     "fim": 63.94,
+     "p": 0.97
+    },
+    {
+     "w": "sul,",
+     "ini": 63.94,
+     "fim": 64.26,
+     "p": 0.63
+    },
+    {
+     "w": "calor",
+     "ini": 64.52,
+     "fim": 64.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 64.86,
+     "fim": 65.1,
+     "p": 0.99
+    },
+    {
+     "w": "rachar,",
+     "ini": 65.1,
+     "fim": 65.74,
+     "p": 0.97
+    },
+    {
+     "w": "rio",
+     "ini": 66.06,
+     "fim": 66.28,
+     "p": 0.9
+    },
+    {
+     "w": "baixo",
+     "ini": 66.28,
+     "fim": 66.62,
+     "p": 0.85
+    },
+    {
+     "w": "no",
+     "ini": 66.62,
+     "fim": 66.86,
+     "p": 0.94
+    },
+    {
+     "w": "norte.",
+     "ini": 66.86,
+     "fim": 67.2,
+     "p": 0.86
+    }
+   ]
+  }
+ ]
+}

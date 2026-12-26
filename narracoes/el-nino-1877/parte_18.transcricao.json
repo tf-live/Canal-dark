@@ -1,0 +1,1515 @@
+{
+ "texto": "Só que essa sopa tem o tamanho de um oceano. Quando ela muda de lado, a chuva do planeta inteiro muda de endereço. Aqui no Brasil, o resultado é um país rachado ao meio. Chuva de mais no sul, chuva de menos no norte e no nordeste. Agora, vem comigo para 2026. Segundo a Organização Meteorológica Mundial, este é o elninho mais forte desde 1950, quando começaram as medições modernas. O pico é esperado para janeiro. No Pacífico, a água deve passar de 3° e meio acima do normal. Parece pouco? Num prato desse tamanho, é calor que não acaba mais. E o ano já está com a cara dele. Entre 2 e 7 de novembro, 7 tornados passaram pelo sul do Brasil. No dia 20, foi a vez de Tupanciretã, no Rio Grande do Sul. 5 pessoas morreram e boa parte da cidade foi atingida. Dois dias antes do Natal, o Rio de Janeiro bateu pela primeira vez o topo da sua escala de calor. Ela existe desde 2024 e a cheia do Rio Paraná, com a Itaipu abrindo as comportas. Chuva de mais no sul é a marca registrada dele. Tem um vídeo só disso aqui no canal. Só um cuidado, o elninho não fabrica tornado nem onda de calor. Ele vicia o dado. Com ele no jogo, o tempo ruim sai mais vezes.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.9,
+   "texto": "Só que essa sopa tem o tamanho de um oceano.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.8
+    },
+    {
+     "w": "que",
+     "ini": 0.2,
+     "fim": 0.34,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 0.34,
+     "fim": 0.54,
+     "p": 0.97
+    },
+    {
+     "w": "sopa",
+     "ini": 0.54,
+     "fim": 1.08,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 1.08,
+     "fim": 1.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 1.34,
+     "fim": 1.44,
+     "p": 0.99
+    },
+    {
+     "w": "tamanho",
+     "ini": 1.44,
+     "fim": 1.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.76,
+     "fim": 2.04,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 2.04,
+     "fim": 2.16,
+     "p": 1.0
+    },
+    {
+     "w": "oceano.",
+     "ini": 2.16,
+     "fim": 2.9,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 3.34,
+   "fim": 7.48,
+   "texto": "Quando ela muda de lado, a chuva do planeta inteiro muda de endereço.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 3.34,
+     "fim": 3.52,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 3.52,
+     "fim": 3.68,
+     "p": 1.0
+    },
+    {
+     "w": "muda",
+     "ini": 3.68,
+     "fim": 4.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 4.02,
+     "fim": 4.14,
+     "p": 1.0
+    },
+    {
+     "w": "lado,",
+     "ini": 4.14,
+     "fim": 4.4,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 4.78,
+     "fim": 4.86,
+     "p": 1.0
+    },
+    {
+     "w": "chuva",
+     "ini": 4.86,
+     "fim": 5.16,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 5.16,
+     "fim": 5.28,
+     "p": 1.0
+    },
+    {
+     "w": "planeta",
+     "ini": 5.28,
+     "fim": 5.58,
+     "p": 0.99
+    },
+    {
+     "w": "inteiro",
+     "ini": 5.58,
+     "fim": 6.32,
+     "p": 0.97
+    },
+    {
+     "w": "muda",
+     "ini": 6.32,
+     "fim": 6.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 6.86,
+     "fim": 6.98,
+     "p": 1.0
+    },
+    {
+     "w": "endereço.",
+     "ini": 6.98,
+     "fim": 7.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.88,
+   "fim": 11.12,
+   "texto": "Aqui no Brasil, o resultado é um país rachado ao meio.",
+   "palavras": [
+    {
+     "w": "Aqui",
+     "ini": 7.88,
+     "fim": 8.1,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 8.1,
+     "fim": 8.22,
+     "p": 0.96
+    },
+    {
+     "w": "Brasil,",
+     "ini": 8.22,
+     "fim": 8.54,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 8.9,
+     "fim": 8.96,
+     "p": 1.0
+    },
+    {
+     "w": "resultado",
+     "ini": 8.96,
+     "fim": 9.36,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 9.36,
+     "fim": 9.62,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 9.62,
+     "fim": 9.72,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 9.72,
+     "fim": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "rachado",
+     "ini": 10.0,
+     "fim": 10.7,
+     "p": 0.98
+    },
+    {
+     "w": "ao",
+     "ini": 10.7,
+     "fim": 10.84,
+     "p": 0.9
+    },
+    {
+     "w": "meio.",
+     "ini": 10.84,
+     "fim": 11.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.52,
+   "fim": 15.48,
+   "texto": "Chuva de mais no sul, chuva de menos no norte e no nordeste.",
+   "palavras": [
+    {
+     "w": "Chuva",
+     "ini": 11.52,
+     "fim": 11.88,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 11.88,
+     "fim": 12.02,
+     "p": 0.82
+    },
+    {
+     "w": "mais",
+     "ini": 12.02,
+     "fim": 12.28,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 12.28,
+     "fim": 12.48,
+     "p": 0.99
+    },
+    {
+     "w": "sul,",
+     "ini": 12.48,
+     "fim": 12.78,
+     "p": 0.66
+    },
+    {
+     "w": "chuva",
+     "ini": 13.2,
+     "fim": 13.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.4,
+     "fim": 13.54,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 13.54,
+     "fim": 13.9,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 13.9,
+     "fim": 14.16,
+     "p": 0.95
+    },
+    {
+     "w": "norte",
+     "ini": 14.16,
+     "fim": 14.58,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 14.58,
+     "fim": 14.84,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 14.84,
+     "fim": 14.96,
+     "p": 0.99
+    },
+    {
+     "w": "nordeste.",
+     "ini": 14.96,
+     "fim": 15.48,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 15.96,
+   "fim": 18.42,
+   "texto": "Agora, vem comigo para 2026.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 15.96,
+     "fim": 16.26,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 16.62,
+     "fim": 16.68,
+     "p": 0.96
+    },
+    {
+     "w": "comigo",
+     "ini": 16.68,
+     "fim": 17.12,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 17.12,
+     "fim": 17.34,
+     "p": 0.89
+    },
+    {
+     "w": "2026.",
+     "ini": 17.34,
+     "fim": 18.42,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 19.1,
+   "fim": 25.86,
+   "texto": "Segundo a Organização Meteorológica Mundial, este é o elninho mais forte desde 1950,",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 19.1,
+     "fim": 19.5,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 19.5,
+     "fim": 19.68,
+     "p": 0.99
+    },
+    {
+     "w": "Organização",
+     "ini": 19.68,
+     "fim": 20.34,
+     "p": 0.84
+    },
+    {
+     "w": "Meteorológica",
+     "ini": 20.34,
+     "fim": 21.3,
+     "p": 1.0
+    },
+    {
+     "w": "Mundial,",
+     "ini": 21.3,
+     "fim": 21.82,
+     "p": 1.0
+    },
+    {
+     "w": "este",
+     "ini": 22.28,
+     "fim": 22.56,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 22.56,
+     "fim": 22.84,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 22.84,
+     "fim": 22.92,
+     "p": 0.99
+    },
+    {
+     "w": "elninho",
+     "ini": 22.92,
+     "fim": 23.28,
+     "p": 0.85
+    },
+    {
+     "w": "mais",
+     "ini": 23.28,
+     "fim": 23.74,
+     "p": 1.0
+    },
+    {
+     "w": "forte",
+     "ini": 23.74,
+     "fim": 24.26,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 24.26,
+     "fim": 24.7,
+     "p": 0.99
+    },
+    {
+     "w": "1950,",
+     "ini": 24.7,
+     "fim": 25.86,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 26.8,
+   "fim": 28.9,
+   "texto": "quando começaram as medições modernas.",
+   "palavras": [
+    {
+     "w": "quando",
+     "ini": 26.8,
+     "fim": 27.04,
+     "p": 1.0
+    },
+    {
+     "w": "começaram",
+     "ini": 27.04,
+     "fim": 27.66,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 27.66,
+     "fim": 27.82,
+     "p": 1.0
+    },
+    {
+     "w": "medições",
+     "ini": 27.82,
+     "fim": 28.22,
+     "p": 0.81
+    },
+    {
+     "w": "modernas.",
+     "ini": 28.22,
+     "fim": 28.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.9,
+   "fim": 31.32,
+   "texto": "O pico é esperado para janeiro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 28.9,
+     "fim": 29.38,
+     "p": 0.3
+    },
+    {
+     "w": "pico",
+     "ini": 29.38,
+     "fim": 29.8,
+     "p": 0.92
+    },
+    {
+     "w": "é",
+     "ini": 29.8,
+     "fim": 30.12,
+     "p": 0.98
+    },
+    {
+     "w": "esperado",
+     "ini": 30.12,
+     "fim": 30.56,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 30.56,
+     "fim": 30.74,
+     "p": 0.73
+    },
+    {
+     "w": "janeiro.",
+     "ini": 30.74,
+     "fim": 31.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.66,
+   "fim": 36.14,
+   "texto": "No Pacífico, a água deve passar de 3° e meio acima do normal.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 31.66,
+     "fim": 31.8,
+     "p": 0.98
+    },
+    {
+     "w": "Pacífico,",
+     "ini": 31.8,
+     "fim": 32.52,
+     "p": 0.89
+    },
+    {
+     "w": "a",
+     "ini": 32.72,
+     "fim": 32.8,
+     "p": 0.99
+    },
+    {
+     "w": "água",
+     "ini": 32.8,
+     "fim": 33.02,
+     "p": 1.0
+    },
+    {
+     "w": "deve",
+     "ini": 33.02,
+     "fim": 33.2,
+     "p": 1.0
+    },
+    {
+     "w": "passar",
+     "ini": 33.2,
+     "fim": 33.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.56,
+     "fim": 33.82,
+     "p": 1.0
+    },
+    {
+     "w": "3°",
+     "ini": 33.82,
+     "fim": 34.54,
+     "p": 0.64
+    },
+    {
+     "w": "e",
+     "ini": 34.54,
+     "fim": 34.82,
+     "p": 0.61
+    },
+    {
+     "w": "meio",
+     "ini": 34.82,
+     "fim": 35.1,
+     "p": 0.96
+    },
+    {
+     "w": "acima",
+     "ini": 35.1,
+     "fim": 35.7,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 35.7,
+     "fim": 35.84,
+     "p": 1.0
+    },
+    {
+     "w": "normal.",
+     "ini": 35.84,
+     "fim": 36.14,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 36.56,
+   "fim": 37.22,
+   "texto": "Parece pouco?",
+   "palavras": [
+    {
+     "w": "Parece",
+     "ini": 36.56,
+     "fim": 36.84,
+     "p": 0.97
+    },
+    {
+     "w": "pouco?",
+     "ini": 36.84,
+     "fim": 37.22,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 37.62,
+   "fim": 41.0,
+   "texto": "Num prato desse tamanho, é calor que não acaba mais.",
+   "palavras": [
+    {
+     "w": "Num",
+     "ini": 37.62,
+     "fim": 37.8,
+     "p": 0.72
+    },
+    {
+     "w": "prato",
+     "ini": 37.8,
+     "fim": 38.24,
+     "p": 0.99
+    },
+    {
+     "w": "desse",
+     "ini": 38.24,
+     "fim": 38.64,
+     "p": 0.99
+    },
+    {
+     "w": "tamanho,",
+     "ini": 38.64,
+     "fim": 39.14,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 39.42,
+     "fim": 39.64,
+     "p": 0.99
+    },
+    {
+     "w": "calor",
+     "ini": 39.64,
+     "fim": 39.98,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 39.98,
+     "fim": 40.18,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 40.18,
+     "fim": 40.3,
+     "p": 1.0
+    },
+    {
+     "w": "acaba",
+     "ini": 40.3,
+     "fim": 40.62,
+     "p": 1.0
+    },
+    {
+     "w": "mais.",
+     "ini": 40.62,
+     "fim": 41.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.46,
+   "fim": 43.36,
+   "texto": "E o ano já está com a cara dele.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 41.46,
+     "fim": 41.64,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 41.64,
+     "fim": 41.76,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 41.76,
+     "fim": 42.02,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 42.02,
+     "fim": 42.32,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 42.32,
+     "fim": 42.6,
+     "p": 0.6
+    },
+    {
+     "w": "com",
+     "ini": 42.6,
+     "fim": 42.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 42.78,
+     "fim": 42.88,
+     "p": 0.99
+    },
+    {
+     "w": "cara",
+     "ini": 42.88,
+     "fim": 43.08,
+     "p": 1.0
+    },
+    {
+     "w": "dele.",
+     "ini": 43.08,
+     "fim": 43.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.78,
+   "fim": 48.52,
+   "texto": "Entre 2 e 7 de novembro, 7 tornados passaram pelo sul do Brasil.",
+   "palavras": [
+    {
+     "w": "Entre",
+     "ini": 43.78,
+     "fim": 44.02,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 44.02,
+     "fim": 44.36,
+     "p": 0.89
+    },
+    {
+     "w": "e",
+     "ini": 44.36,
+     "fim": 44.64,
+     "p": 0.98
+    },
+    {
+     "w": "7",
+     "ini": 44.64,
+     "fim": 44.98,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 44.98,
+     "fim": 45.16,
+     "p": 1.0
+    },
+    {
+     "w": "novembro,",
+     "ini": 45.16,
+     "fim": 45.68,
+     "p": 0.97
+    },
+    {
+     "w": "7",
+     "ini": 45.94,
+     "fim": 46.34,
+     "p": 0.75
+    },
+    {
+     "w": "tornados",
+     "ini": 46.34,
+     "fim": 46.98,
+     "p": 0.9
+    },
+    {
+     "w": "passaram",
+     "ini": 46.98,
+     "fim": 47.5,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 47.5,
+     "fim": 47.72,
+     "p": 1.0
+    },
+    {
+     "w": "sul",
+     "ini": 47.72,
+     "fim": 48.06,
+     "p": 0.83
+    },
+    {
+     "w": "do",
+     "ini": 48.06,
+     "fim": 48.2,
+     "p": 1.0
+    },
+    {
+     "w": "Brasil.",
+     "ini": 48.2,
+     "fim": 48.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 49.0,
+   "fim": 52.62,
+   "texto": "No dia 20, foi a vez de Tupanciretã, no Rio Grande do Sul.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 49.0,
+     "fim": 49.1,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 49.1,
+     "fim": 49.28,
+     "p": 1.0
+    },
+    {
+     "w": "20,",
+     "ini": 49.28,
+     "fim": 49.62,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 49.9,
+     "fim": 50.08,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 50.08,
+     "fim": 50.2,
+     "p": 0.53
+    },
+    {
+     "w": "vez",
+     "ini": 50.2,
+     "fim": 50.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 50.4,
+     "fim": 50.58,
+     "p": 1.0
+    },
+    {
+     "w": "Tupanciretã,",
+     "ini": 50.58,
+     "fim": 51.48,
+     "p": 0.66
+    },
+    {
+     "w": "no",
+     "ini": 51.7,
+     "fim": 51.78,
+     "p": 0.99
+    },
+    {
+     "w": "Rio",
+     "ini": 51.78,
+     "fim": 51.94,
+     "p": 0.99
+    },
+    {
+     "w": "Grande",
+     "ini": 51.94,
+     "fim": 52.18,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 52.18,
+     "fim": 52.36,
+     "p": 1.0
+    },
+    {
+     "w": "Sul.",
+     "ini": 52.36,
+     "fim": 52.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 53.04,
+   "fim": 56.88,
+   "texto": "5 pessoas morreram e boa parte da cidade foi atingida.",
+   "palavras": [
+    {
+     "w": "5",
+     "ini": 53.04,
+     "fim": 53.42,
+     "p": 0.46
+    },
+    {
+     "w": "pessoas",
+     "ini": 53.42,
+     "fim": 53.88,
+     "p": 1.0
+    },
+    {
+     "w": "morreram",
+     "ini": 53.88,
+     "fim": 54.52,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 54.52,
+     "fim": 54.84,
+     "p": 0.57
+    },
+    {
+     "w": "boa",
+     "ini": 54.84,
+     "fim": 55.14,
+     "p": 0.99
+    },
+    {
+     "w": "parte",
+     "ini": 55.14,
+     "fim": 55.5,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 55.5,
+     "fim": 55.68,
+     "p": 0.99
+    },
+    {
+     "w": "cidade",
+     "ini": 55.68,
+     "fim": 56.1,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 56.1,
+     "fim": 56.32,
+     "p": 1.0
+    },
+    {
+     "w": "atingida.",
+     "ini": 56.32,
+     "fim": 56.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 56.88,
+   "fim": 63.58,
+   "texto": "Dois dias antes do Natal, o Rio de Janeiro bateu pela primeira vez o topo da sua escala de calor.",
+   "palavras": [
+    {
+     "w": "Dois",
+     "ini": 56.88,
+     "fim": 57.7,
+     "p": 0.84
+    },
+    {
+     "w": "dias",
+     "ini": 57.7,
+     "fim": 57.96,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 57.96,
+     "fim": 58.38,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 58.38,
+     "fim": 58.6,
+     "p": 1.0
+    },
+    {
+     "w": "Natal,",
+     "ini": 58.6,
+     "fim": 59.04,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 59.38,
+     "fim": 59.44,
+     "p": 0.99
+    },
+    {
+     "w": "Rio",
+     "ini": 59.44,
+     "fim": 59.54,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 59.54,
+     "fim": 59.68,
+     "p": 1.0
+    },
+    {
+     "w": "Janeiro",
+     "ini": 59.68,
+     "fim": 59.98,
+     "p": 1.0
+    },
+    {
+     "w": "bateu",
+     "ini": 59.98,
+     "fim": 60.54,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 60.54,
+     "fim": 60.74,
+     "p": 0.98
+    },
+    {
+     "w": "primeira",
+     "ini": 60.74,
+     "fim": 61.24,
+     "p": 1.0
+    },
+    {
+     "w": "vez",
+     "ini": 61.24,
+     "fim": 61.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 61.64,
+     "fim": 61.96,
+     "p": 0.97
+    },
+    {
+     "w": "topo",
+     "ini": 61.96,
+     "fim": 62.48,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 62.48,
+     "fim": 62.6,
+     "p": 0.98
+    },
+    {
+     "w": "sua",
+     "ini": 62.6,
+     "fim": 62.76,
+     "p": 1.0
+    },
+    {
+     "w": "escala",
+     "ini": 62.76,
+     "fim": 63.14,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 63.14,
+     "fim": 63.3,
+     "p": 1.0
+    },
+    {
+     "w": "calor.",
+     "ini": 63.3,
+     "fim": 63.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 63.96,
+   "fim": 69.5,
+   "texto": "Ela existe desde 2024 e a cheia do Rio Paraná, com a Itaipu abrindo as comportas.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 63.96,
+     "fim": 64.12,
+     "p": 0.99
+    },
+    {
+     "w": "existe",
+     "ini": 64.12,
+     "fim": 64.46,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 64.46,
+     "fim": 64.92,
+     "p": 1.0
+    },
+    {
+     "w": "2024",
+     "ini": 64.92,
+     "fim": 65.98,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 65.98,
+     "fim": 66.68,
+     "p": 0.52
+    },
+    {
+     "w": "a",
+     "ini": 66.68,
+     "fim": 66.82,
+     "p": 0.6
+    },
+    {
+     "w": "cheia",
+     "ini": 66.82,
+     "fim": 67.06,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 67.06,
+     "fim": 67.2,
+     "p": 0.99
+    },
+    {
+     "w": "Rio",
+     "ini": 67.2,
+     "fim": 67.34,
+     "p": 0.95
+    },
+    {
+     "w": "Paraná,",
+     "ini": 67.34,
+     "fim": 67.82,
+     "p": 0.95
+    },
+    {
+     "w": "com",
+     "ini": 67.96,
+     "fim": 68.06,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 68.06,
+     "fim": 68.12,
+     "p": 0.98
+    },
+    {
+     "w": "Itaipu",
+     "ini": 68.12,
+     "fim": 68.56,
+     "p": 0.84
+    },
+    {
+     "w": "abrindo",
+     "ini": 68.56,
+     "fim": 68.86,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 68.86,
+     "fim": 68.98,
+     "p": 0.99
+    },
+    {
+     "w": "comportas.",
+     "ini": 68.98,
+     "fim": 69.5,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 69.92,
+   "fim": 73.26,
+   "texto": "Chuva de mais no sul é a marca registrada dele.",
+   "palavras": [
+    {
+     "w": "Chuva",
+     "ini": 69.92,
+     "fim": 70.34,
+     "p": 0.65
+    },
+    {
+     "w": "de",
+     "ini": 70.34,
+     "fim": 70.46,
+     "p": 0.12
+    },
+    {
+     "w": "mais",
+     "ini": 70.46,
+     "fim": 70.74,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 70.74,
+     "fim": 70.92,
+     "p": 0.99
+    },
+    {
+     "w": "sul",
+     "ini": 70.92,
+     "fim": 71.28,
+     "p": 0.55
+    },
+    {
+     "w": "é",
+     "ini": 71.28,
+     "fim": 71.56,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 71.56,
+     "fim": 71.66,
+     "p": 1.0
+    },
+    {
+     "w": "marca",
+     "ini": 71.66,
+     "fim": 72.0,
+     "p": 0.99
+    },
+    {
+     "w": "registrada",
+     "ini": 72.0,
+     "fim": 72.9,
+     "p": 1.0
+    },
+    {
+     "w": "dele.",
+     "ini": 72.9,
+     "fim": 73.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.6,
+   "fim": 75.22,
+   "texto": "Tem um vídeo só disso aqui no canal.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 73.6,
+     "fim": 73.72,
+     "p": 0.75
+    },
+    {
+     "w": "um",
+     "ini": 73.72,
+     "fim": 73.82,
+     "p": 0.97
+    },
+    {
+     "w": "vídeo",
+     "ini": 73.82,
+     "fim": 74.02,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 74.02,
+     "fim": 74.38,
+     "p": 1.0
+    },
+    {
+     "w": "disso",
+     "ini": 74.38,
+     "fim": 74.64,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "ini": 74.64,
+     "fim": 74.88,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 74.88,
+     "fim": 74.98,
+     "p": 0.99
+    },
+    {
+     "w": "canal.",
+     "ini": 74.98,
+     "fim": 75.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 75.72,
+   "fim": 79.94,
+   "texto": "Só um cuidado, o elninho não fabrica tornado nem onda de calor.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 75.72,
+     "fim": 75.92,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 75.92,
+     "fim": 76.02,
+     "p": 0.99
+    },
+    {
+     "w": "cuidado,",
+     "ini": 76.02,
+     "fim": 76.32,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 76.8,
+     "fim": 76.86,
+     "p": 0.99
+    },
+    {
+     "w": "elninho",
+     "ini": 76.86,
+     "fim": 77.32,
+     "p": 0.64
+    },
+    {
+     "w": "não",
+     "ini": 77.32,
+     "fim": 77.72,
+     "p": 1.0
+    },
+    {
+     "w": "fabrica",
+     "ini": 77.72,
+     "fim": 78.22,
+     "p": 0.96
+    },
+    {
+     "w": "tornado",
+     "ini": 78.22,
+     "fim": 78.64,
+     "p": 0.82
+    },
+    {
+     "w": "nem",
+     "ini": 78.64,
+     "fim": 79.24,
+     "p": 0.67
+    },
+    {
+     "w": "onda",
+     "ini": 79.24,
+     "fim": 79.5,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 79.5,
+     "fim": 79.66,
+     "p": 1.0
+    },
+    {
+     "w": "calor.",
+     "ini": 79.66,
+     "fim": 79.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 80.32,
+   "fim": 81.54,
+   "texto": "Ele vicia o dado.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 80.32,
+     "fim": 80.56,
+     "p": 0.99
+    },
+    {
+     "w": "vicia",
+     "ini": 80.56,
+     "fim": 81.12,
+     "p": 0.79
+    },
+    {
+     "w": "o",
+     "ini": 81.12,
+     "fim": 81.32,
+     "p": 0.99
+    },
+    {
+     "w": "dado.",
+     "ini": 81.32,
+     "fim": 81.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 81.92,
+   "fim": 85.24,
+   "texto": "Com ele no jogo, o tempo ruim sai mais vezes.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 81.92,
+     "fim": 82.1,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 82.1,
+     "fim": 82.3,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 82.3,
+     "fim": 82.46,
+     "p": 0.99
+    },
+    {
+     "w": "jogo,",
+     "ini": 82.46,
+     "fim": 82.78,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 83.1,
+     "fim": 83.18,
+     "p": 0.99
+    },
+    {
+     "w": "tempo",
+     "ini": 83.18,
+     "fim": 83.5,
+     "p": 0.96
+    },
+    {
+     "w": "ruim",
+     "ini": 83.5,
+     "fim": 83.88,
+     "p": 0.97
+    },
+    {
+     "w": "sai",
+     "ini": 83.88,
+     "fim": 84.42,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 84.42,
+     "fim": 84.8,
+     "p": 1.0
+    },
+    {
+     "w": "vezes.",
+     "ini": 84.8,
+     "fim": 85.24,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

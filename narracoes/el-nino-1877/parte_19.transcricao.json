@@ -1,0 +1,66 @@
+{
+ "texto": "Tá, é agora que a gente entra em pânico?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.44,
+   "texto": "Tá, é agora que a gente entra em pânico?",
+   "palavras": [
+    {
+     "w": "Tá,",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.93
+    },
+    {
+     "w": "é",
+     "ini": 0.74,
+     "fim": 0.9,
+     "p": 0.96
+    },
+    {
+     "w": "agora",
+     "ini": 0.9,
+     "fim": 1.26,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 1.26,
+     "fim": 1.44,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 1.44,
+     "fim": 1.52,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 1.52,
+     "fim": 1.66,
+     "p": 1.0
+    },
+    {
+     "w": "entra",
+     "ini": 1.66,
+     "fim": 1.94,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 1.94,
+     "fim": 2.04,
+     "p": 1.0
+    },
+    {
+     "w": "pânico?",
+     "ini": 2.04,
+     "fim": 2.44,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}
