@@ -45,6 +45,8 @@ Olhe primeiro `fabrica/pautas/` (pode haver pauta pronta para o dia) e o campo `
 
 **Ficam de fora** (ninguém aprova antes de publicar, então a fábrica não arrisca): política partidária, eleição e governo atual; crime e polícia; tragédia recente contada pelo lado do choque; conselho de saúde, dinheiro ou lei; religião em disputa; fofoca e pessoa viva como alvo; teoria da conspiração; qualquer coisa para criança.
 
+**Surto, doença e epidemia**: a fábrica sozinha não escolhe esse tema. Se o Tiago pedir (pediu o MERS em 26/12/2026), vale, com estas travas: número só de boletim oficial da OMS ou do Ministério da Saúde, lido na fonte no dia da produção; a data da informação dita no vídeo e escrita na descrição; nenhum conselho médico ("procure seu médico" não entra, remédio nenhum é citado); nenhum tom de pânico, nem no título, nem na capa, nem na trilha; o que não se sabe é dito como não sabido; e o vídeo explica por que aquilo não é a próxima pandemia, quando não for.
+
 O que mais rendeu no canal até 25/12/2026: natureza e clima do Brasil com imagem real (Itaipu e a cheia do Paraná) e foguete (Shorts da Starship).
 
 ## 5. Roteiro (Irmãos Russo)
@@ -123,3 +125,11 @@ Lições de cada rodada, uma linha cada. Leia antes de produzir; escreva no fim.
 
 1. 25/12/2026: tema bom sem busca não serve. O Tiago recusou rio voador, lagosta e cratera porque não estavam em alta.
 2. 25/12/2026: o comparador do Google Trends bloqueia acesso repetido; a lista "Em alta" e a busca do YouTube por visualizações resolvem.
+3. 26/12/2026 (El Niño): a capa só aceita foto de domínio público, CC0 ou CC BY. A primeira usava CC BY-SA e teve de ser refeita. Confira a licença **antes** de montar a capa.
+4. 26/12/2026: foto que não é do fato (a rua de Fortaleza em 1892 não é o cemitério de 1878) entra borrada, como fundo, nunca como prova. Onde não existe foto, desenhe o objeto (a máquina fotográfica de tripé) em vez de fingir.
+5. 26/12/2026: o laudo do VanHalen reprova efeito que toca mais de 4 vezes num minuto. Ao escrever o mapa de som, conte as repetições antes de mixar: `plop` e `baque` são os que mais escapam.
+6. 26/12/2026: gerar o mapa de som com o tempo das palavras da narração de verdade (nunca com tempo provisório), senão o efeito bate antes do contato e vira trava.
+7. 26/12/2026: o motor de desenho quebra se um elemento encolhe até zero (`cairo: invalid matrix`). Em toda animação de entrada, o tamanho mínimo é 0,02, nunca 0.
+8. 26/12/2026: o VanGogh reprovou um gesto de coçar a cabeça com `livre=False` (mão afundada na roupa). Rode `toon_n.py laudo tudo` **antes** de filmar as cenas, e troque o gesto em vez de insistir.
+9. 26/12/2026: `motor-nino` é a referência mais nova de motor de vídeo (mapa do Pacífico, camada de temperatura medida de um mapa da NOAA, gráficos de oceano). Comece dele, não do jan3d.
+10. 26/12/2026: a sessão pode morrer no meio. Tudo que estava solto em `/home/claude/factory` agora está em `fabrica/solto/`, e os dados grandes no ramo `dados`; `sh fabrica/prepara.sh` recria a sessão inteira.
