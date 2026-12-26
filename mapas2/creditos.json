@@ -1,0 +1,18 @@
+[
+ {
+  "arquivo": "mg2.jpg",
+  "id": "mg2",
+  "titulo": "jpeg&WIDTH=3600&HEIGHT=2400",
+  "autor": "NASA Blue Marble",
+  "licenca": "Dominio publico (governo dos EUA)",
+  "pagina": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-22,-51,-12,-36&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3600&HEIGHT=2400"
+ },
+ {
+  "arquivo": "prsp2.jpg",
+  "id": "prsp2",
+  "titulo": "jpeg&WIDTH=3120&HEIGHT=1680",
+  "autor": "NASA Blue Marble",
+  "licenca": "Dominio publico (governo dos EUA)",
+  "pagina": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-28,-54,-21,-41&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3120&HEIGHT=1680"
+ }
+]
