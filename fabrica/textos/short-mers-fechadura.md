@@ -1,5 +1,5 @@
 # título
-MERS: mata 4 em cada 10 e nunca virou pandemia. Por quê?
+MERS: mata quase 4 em cada 10 e nunca virou pandemia. Por quê?
 # tags
 mers, mers-cov, coronavírus, china, urumqi, gripe do camelo, dpp4, pandemia, vírus, camelo, dromedário, oms, surto, saúde, letalidade, por que o mers não vira pandemia, curiosidades, ciência, você sabia, infinito x
 # descrição
@@ -16,12 +16,16 @@ Este vídeo é informativo e não substitui orientação médica.
 📚 FONTES
 • OMS, MERS na China (20/12/2026): https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638
 • OMS, ficha do MERS: https://www.who.int/news-room/fact-sheets/detail/middle-east-respiratory-syndrome-coronavirus-(mers-cov)
-• O mapa do receptor DPP4 nas vias aéreas: Widagdo e outros, Journal of Virology 90:4838, 2016
+• O mapa do receptor DPP4 nas vias aéreas: Widagdo e outros, Journal of Virology 90:4838, 2016 (é a hipótese dos autores para o vírus matar muito e contagiar pouco)
 • No camelo é como um resfriado: Virology Journal, 2015
 • ECDC, MERS na China (21/12/2026): https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21
 
 🖼️ IMAGENS
-Partículas do MERS: NIAID/NIH (domínio público). Rua em Urumqi: Radosław Botev (CC BY 3.0 pl). Unidade de terapia intensiva: Calleamanecer (CC BY-SA 3.0). Dromedário: Florian Prischl (CC BY-SA 3.0). Fotos via Wikimedia Commons, com cortes e ajuste de cor. O prédio das vias aéreas e o desenho das fechaduras são animação nossa.
+• Partículas do MERS: NIAID/NIH, domínio público — https://commons.wikimedia.org/wiki/File:MERS-CoV_particles_%E2%80%94_colorized_transmission_electron_micrograph.jpg
+• Rua em Urumqi: Radosław Botev, CC BY 3.0 pl — licença: https://creativecommons.org/licenses/by/3.0/pl/
+• Unidade de terapia intensiva: Calleamanecer, CC BY-SA 3.0 — licença: https://creativecommons.org/licenses/by-sa/3.0/
+• Dromedário: Florian Prischl, CC BY-SA 3.0 — licença: https://creativecommons.org/licenses/by-sa/3.0/
+Fotos via Wikimedia Commons, com cortes e ajuste de cor. Os trechos deste vídeo que usam as duas fotos CC BY-SA 3.0 são disponibilizados sob a mesma licença CC BY-SA 3.0. O prédio das vias aéreas e o desenho das fechaduras são animação nossa.
 
 Narração com voz de inteligência artificial. Roteiro, gráficos e animação: Infinito X.
 

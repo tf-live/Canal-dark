@@ -99,9 +99,10 @@ def calma(q):
 def ninguem(q):
     c = q.t(8, 'caso') - .06
     return Fundo(), J(
-        EV_('NINGUÉM PEGOU DE MORCEGO AQUI', .08, tam=52, y=260, giro=-2),
-        T_('0', q.t(8, 'América') - .10, tam=360, y=520, co=VER),
-        EV_('CASO NOTIFICADO NA AMÉRICA DO SUL', c, tam=48, y=950, co=VER, letra='#ffffff', giro=2),
+        EV_('NINGUÉM PEGOU DE MORCEGO', .08, tam=52, y=260, giro=-2),
+        T_('0', q.t(8, 'América') - .10, tam=360, y=560, co=VER),
+        EV_('CASO NOTIFICADO', c, tam=64, y=900, co=VER, letra='#ffffff', giro=2),
+        EV_('NA AMÉRICA DO SUL', c + .18, tam=64, y=1020, co=VER, letra='#ffffff', giro=-2),
         Pancada(c, f=.9))
 
 @S.plano(c_boa, c_amo)

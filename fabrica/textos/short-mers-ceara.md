@@ -9,7 +9,9 @@ Em janeiro de 2025, pesquisadores da Unifesp, do Lacen do Ceará e da Universida
 
 🦇 A espécie é o Molossus molossus, morcego insetívoro: não é vampiro, não se alimenta de sangue. É o morceguinho que mora em forro de telhado no Nordeste e come mosquito.
 
-O genoma dele tem 71,9% de semelhança com o do MERS-CoV. Isso é parentesco distante, e não quer dizer que ele infecte gente: a América do Sul nunca notificou um caso de MERS. Foram 423 amostras de 16 espécies de morcego, colhidas no Ceará em 2022 e 2023, e sete coronavírus diferentes em cinco morcegos.
+⚠️ Achou um morcego em casa? Não pegue com a mão e não tente tirar sozinho: procure a vigilância em saúde do seu município. Morcego é animal protegido pela Lei 9.605/98.
+
+O genoma dele tem 71,9% de semelhança com o do MERS-CoV. Isso é parentesco distante, e não quer dizer que ele infecte gente: a América do Sul nunca notificou um caso de MERS. Foram 423 amostras colhidas no Ceará em 2022 e 2023, e sete coronavírus diferentes em cinco morcegos.
 
 O achado é notícia boa: alguém encontrou porque alguém estava procurando. É vigilância funcionando.
 
@@ -23,7 +25,10 @@ Este vídeo é informativo e não substitui orientação médica.
 • Morcego em forro de telhado: Guia de manejo e controle de morcegos, Prefeitura de Canoas (RS)
 
 🖼️ IMAGENS
-Molossus molossus: Yves Bas (CC BY 4.0). Partículas do MERS: NIAID/NIH (domínio público). Laboratório: CDC / James Gathany (domínio público). Fotos via Wikimedia Commons, com cortes e ajuste de cor. Os gráficos são animação nossa.
+• Molossus molossus: Yves Bas, CC BY 4.0 — licença: https://creativecommons.org/licenses/by/4.0/
+• Laboratório (imagem ilustrativa, de 2005): CDC / James Gathany, domínio público
+• Mapa do Brasil: NASA Blue Marble (domínio público) com as divisas do Natural Earth (domínio público)
+Fotos via Wikimedia Commons, com cortes e ajuste de cor. Os gráficos são animação nossa.
 
 Narração com voz de inteligência artificial. Roteiro, gráficos e animação: Infinito X.
 

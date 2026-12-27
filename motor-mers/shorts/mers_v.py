@@ -17,8 +17,11 @@ def em_pe(f, tx, ty, e):
     return g
 
 # ----------------------------------------------------------- Short 1
-def dez_bonecos(t0, tm, cols=5, x0=250, y0=560, dx=145, dy=300, quantos=4):
-    """dez pessoas; a partir de tm, `quantos` ficam vermelhos e tombam um pouco"""
+def dez_bonecos(t0, tm, cols=5, x0=190, y0=551, dx=175, dy=330, quantos=4, esc=1.75):
+    """dez pessoas; a partir de tm, `quantos` ficam vermelhos e tombam um pouco.
+    Medidas: o boneco vai de y-109*esc a y+91*esc e tem 94*esc de largura. Com esc=1.75,
+    dx=175 nao deixa dois se tocarem de lado, e as duas fileiras cabem entre o titulo
+    (acaba em 325) e a placa de baixo (comeca em 1060): 360..710 e 690..1040."""
     pos = _bonecos(cols, 10, x0, y0, dx, dy)
     def f(c, t):
         for i, (x, y) in enumerate(pos):
@@ -26,9 +29,9 @@ def dez_bonecos(t0, tm, cols=5, x0=250, y0=560, dx=145, dy=300, quantos=4):
             if k <= 0: continue
             doente = i >= 10 - quantos
             u = ease((t - tm - (i - (10 - quantos)) * .10) / .30) if doente else 0.
-            c.save(); c.translate(x, y); c.scale(k, k); c.rotate(.30 * u)
+            c.save(); c.translate(x, y); c.scale(k, k); c.rotate(.12 * u)
             co = cor(VEM if u > .02 else '#cdd8f0')[:3]
-            _boneco(c, 0, 0, 2.15, co, AZE, 1.)
+            _boneco(c, 0, 0, esc, co, AZE, 1.)
             c.restore()
     return f
 

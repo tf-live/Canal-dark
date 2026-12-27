@@ -18,7 +18,7 @@ def abre(q):
     return Foto('m_virus', q.dur, (.50, .50, 1.04), (.52, .48, 1.30), brilho=1.06), J(
         Vert(.46, .34),
         T_('ESSE VÍRUS', -.4, tam=92, y=240, co='#ffffff'),
-        T_('QUASE 4', a, tam=204, y=450),
+        T_('QUASE 4', a, tam=188, y=450),
         T_('EM CADA 10', q.t(0, 'quase') - .04, tam=118, y=645, co='#ffffff'),
         EV_('DOS DIAGNOSTICADOS', m - .10, tam=54, y=790, giro=2),
         Pancada(a, f=.7), Pancada(m, f=1.))
@@ -28,7 +28,7 @@ def pandemia(q):
     a = q.t(1, 'catorze') - .05; n = q.t(1, 'nunca') - .06
     return Fundo(), J(
         Anim(dez_bonecos(a, n)),
-        T_('14 ANOS', a, tam=150, y=250),
+        T_('14 ANOS', a, tam=150, y=215),
         EV_('E NUNCA VIROU PANDEMIA', n, tam=60, y=1100, giro=-2),
         Pancada(n, f=.8))
 
@@ -55,16 +55,16 @@ def explica(q):
     b = q.t(3, 'passar') - .06
     return Fundo(), J(
         T_('MATAR MUITO', .10, tam=120, y=560, co='#ffffff'),
-        T_('PASSAR POUCO', b, tam=120, y=760),
+        T_('PASSAR POUCO', b, tam=110, y=760),
         EV_('A MESMA EXPLICAÇÃO', q.t(3, 'mesma') - .06, tam=70, y=980, giro=-2),
-        ET('É O QUE PROPÕE QUEM MAPEOU O RECEPTOR', 540, 1100, q.t(3, 'mesma') + .40, 99., AZE, '#ffffff', 38, '#ffffff'),
+        ET('HIPÓTESE DE QUEM MAPEOU O DPP4', 540, 1100, q.t(3, 'mesma') + .10, 99., AZE, '#ffffff', 46, '#ffffff'),
         Pancada(b, f=.6), Pancada(q.t(3, 'mesma'), f=.9))
 
 @S.plano(c_fec, c_nar)
 def fechadura_(q):
     f = q.t(4, 'fechadura') - .08; d = q.t(4, 'dê') - .06
     return Fundo(), J(
-        Anim(em_pe(fechaduras(f, 520, 99.), 540 - .86 * 960.5, 760 - .86 * 593, .86)),
+        Anim(em_pe(fechaduras(f, 520, 99.), 540 - .82 * 960.5, 760 - .82 * 593, .82)),
         T_('A FECHADURA', .10, tam=92, y=250, co='#ffffff'),
         T_('DPP4', d, tam=250, y=1140),
         Pancada(d, f=.9))
@@ -74,16 +74,16 @@ def nariz(q):
     g = q.t(5, 'garganta') - .08
     return Fundo(), J(
         PRED('gente', 0., .0, tit=' '),
-        ET('QUASE NÃO EXISTE NO NARIZ', 540, 130, .12, 99., AZE, '#ffffff', 56, '#ffffff'),
-        EV_('NEM NA GARGANTA', g, tam=64, y=245, giro=2))
+        ET('QUASE NÃO EXISTE NO NARIZ', 540, 172, .12, 99., AZE, '#ffffff', 56, '#ffffff'),
+        EV_('NEM NA GARGANTA', g, tam=64, y=272, giro=2))
 
 @S.plano(c_fun, c_tos)
 def fundo_(q):
     f = q.t(6, 'pulmão') - .10
     return Fundo(), J(
         PRED('gente', 0., .0, tit=' '),
-        ET('ELA MORA LÁ EMBAIXO', 540, 130, .10, 99., AZE, '#ffffff', 58, '#ffffff'),
-        EV_('NO FIM DO PULMÃO', f, tam=66, y=245, co=AM, giro=-2),
+        ET('ELA MORA LÁ EMBAIXO', 540, 172, .10, 99., AZE, '#ffffff', 58, '#ffffff'),
+        EV_('NO FIM DO PULMÃO', f, tam=66, y=272, co=AM, giro=-2),
         Pancada(f, f=.7))
 
 @S.plano(c_tos, c_uti)
@@ -91,8 +91,8 @@ def tosse(q):
     f = q.t(7, 'fundo') - .06
     return Fundo(), J(
         PRED('gente', U(f - 2.0, f), .0, tit=' '),
-        ET('PRECISAVA ESTAR EM CIMA', 540, 130, .10, 99., AZE, '#ffffff', 54, '#ffffff'),
-        EV_('ELE MORA NO FUNDO', f, tam=66, y=245, co=VM, letra='#ffffff', giro=2),
+        ET('PRECISAVA ESTAR EM CIMA', 540, 172, .10, 99., AZE, '#ffffff', 54, '#ffffff'),
+        EV_('ELE MORA NO FUNDO', f, tam=66, y=272, co=VM, letra='#ffffff', giro=2),
         Pancada(f, f=.9))
 
 @S.plano(c_uti, c_cam)
@@ -122,7 +122,7 @@ def coriza(q):
                  y0=350, y1=1470, pena=190, brilho=1.08, fundo=.68), J(
         Vert(.42, .30),
         T_('LÁ, É SÓ', .06, tam=104, y=300, co='#ffffff'),
-        T_('UMA CORIZA', c, tam=148, y=470),
+        T_('UMA CORIZA', c, tam=136, y=470),
         Pancada(c, f=1.))
 
 if __name__ == '__main__': roda(S)
