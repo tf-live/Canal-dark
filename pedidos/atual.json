@@ -1,36 +1,76 @@
 {
- "pedido": "ret36",
+ "pedido": "ret37",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "p03.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/bbdcecd8-8968-48a0-9a79-2614d0ced434_ai-proxy:minimax:MiniMax-H3-Lite:478384072696001_ec0708f8-1f53-4dc7-96f0-0b8e94e13ceb.mp4",
+   "arquivo": "p04.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7a481156-e42e-46b6-a534-2925ffe40629_ai-proxy:minimax:MiniMax-H3-Lite:478384078975228_6e8d0c64-5943-40cb-a078-648506cc090a.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "pfone.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/1045860f-7d93-4e3f-a012-f96698b49616_ai-proxy:minimax:MiniMax-H3-Lite:478382399852793_a89c0612-bbdd-43a2-9616-747fc0d543b5.mp4",
+   "arquivo": "p11.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/489ff3d7-d018-4de8-9c70-86f79192b331_ai-proxy:minimax:MiniMax-H3-Lite:478384507486301_f45fe6eb-f678-4a18-9170-77e34b621a06.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "pcaixa.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7a13a266-8c04-4ae3-8f50-01d9d1e46ac4_ai-proxy:minimax:MiniMax-H3-Lite:478383920545865_bd325fe4-e4ad-4b3b-89e1-854debcae06c.mp4",
+   "arquivo": "p12.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/53469e44-47a4-44d6-bea3-07ef5e45a4bc_ai-proxy:minimax:MiniMax-H3-Lite:478384269906026_054a00fa-ac40-45e7-87a9-c65e9aeb44df.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "p07.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7becb994-ac84-4261-9635-45a8a6f01748_ai-proxy:minimax:MiniMax-H3-Lite:478382214742139_904128fd-9e0e-44ec-822b-efc0c06a76e0.mp4",
+   "arquivo": "p14a.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/a281474f-d4bf-4a43-affe-5adb3d9c6c77_ai-proxy:minimax:MiniMax-H3-Lite:478384285851952_1e3ae1fe-018f-4e2f-b20a-ed14dff56617.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "p08.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7ebd961c-98d3-406e-9b16-6dbdd3b9934e_ai-proxy:minimax:MiniMax-H3-Lite:478383154327866_349b3a71-bd64-4227-8cd2-416b488be846.mp4",
+   "arquivo": "p16.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/47fa0b2e-7096-43a3-8192-1ec76973a45a_ai-proxy:minimax:MiniMax-H3-Lite:478385544192067_e21780f3-aa7e-4ac0-ad8d-a8d36fc01cf6.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "p09.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/888d8dce-463a-4855-9751-49a2afdb5117_ai-proxy:minimax:MiniMax-H3-Lite:478382826696815_33681063-719a-4f78-81a0-d9e8a336ad06.mp4",
+   "arquivo": "p17.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/bc93a622-8e85-46f8-add6-13d2b4eaac08_ai-proxy:minimax:MiniMax-H3-Lite:478385539223747_c1a1a765-b568-400b-aa44-7db6ffc91a49.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp01.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095b-9761-7d4b-8000-bc1980497b16/tbzrasq6oiez7i8rsr39xk6u.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp03.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095b-ae92-703d-8000-4cabcf0baff4/skvhhw19ccha6p8gqatxeiqw.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vpcaixa.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095b-c674-749b-8000-a1da959f1a11/warydrxj421iylcewh0heo7s.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp07.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095b-e0c6-7540-8000-4915ffbb39d5/w2gmihwnmsv0r4ww8aixgr94.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp09.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095b-f61b-7f41-8000-acd9d0429fff/e7b8nzvy7jhqlz3trckrue2u.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp05.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095c-10f0-7494-8000-e8cb5c1325e7/v7zlue8prnj8rv9u1pscwqft.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp02.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095c-b69c-732e-8000-f97719d54780/jnpvt38s7as9biyrp5le9fp3.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "vp14b.mp4",
+   "url": "https://assets.vidiq.com/compositions/5b243b06-4576-4f4b-8418-b72fca88affe/edits/06b3095c-cf1f-743b-8000-5c73d16d9851/qery6qszzg3t5d986hav3hz0.mp4",
    "transcrever": true
   }
  ]
