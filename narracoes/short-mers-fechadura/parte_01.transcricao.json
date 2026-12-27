@@ -1,0 +1,849 @@
+{
+ "texto": "De cada 10 pessoas diagnosticadas com esse vírus, quase 4 morrem. E em 14 anos, ele nunca virou pandemia. O nome dele é MERS. Em dezembro, a China confirmou 3 casos. E as duas coisas, matar muito e passar pouco, tem a mesma explicação. Para entrar na nossa célula, ele precisa de uma fechadura. O nome dela é DTP4. E essa fechadura quase não existe no nosso nariz. Nem na garganta. Ela fica lá embaixo, no fim do pulmão. Para espalhar numa tosse, ele precisava estar em cima. Ele mora no fundo. Quando ele entra, entra fundo demais para ser resfriado. E para passar para frente. No camelo, essa mesma fechadura fica no nariz. E lá, o MERS é só uma coriza.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.66,
+   "texto": "De cada 10 pessoas diagnosticadas com esse vírus, quase 4 morrem.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.44
+    },
+    {
+     "w": "cada",
+     "ini": 0.14,
+     "fim": 0.34,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 0.34,
+     "fim": 0.8,
+     "p": 0.62
+    },
+    {
+     "w": "pessoas",
+     "ini": 0.8,
+     "fim": 1.28,
+     "p": 0.99
+    },
+    {
+     "w": "diagnosticadas",
+     "ini": 1.28,
+     "fim": 2.22,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 2.22,
+     "fim": 2.42,
+     "p": 0.99
+    },
+    {
+     "w": "esse",
+     "ini": 2.42,
+     "fim": 2.56,
+     "p": 0.87
+    },
+    {
+     "w": "vírus,",
+     "ini": 2.56,
+     "fim": 3.0,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 3.26,
+     "fim": 3.56,
+     "p": 1.0
+    },
+    {
+     "w": "4",
+     "ini": 3.56,
+     "fim": 4.12,
+     "p": 0.9
+    },
+    {
+     "w": "morrem.",
+     "ini": 4.12,
+     "fim": 4.66,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 5.02,
+   "fim": 7.8,
+   "texto": "E em 14 anos, ele nunca virou pandemia.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 5.02,
+     "fim": 5.12,
+     "p": 0.91
+    },
+    {
+     "w": "em",
+     "ini": 5.12,
+     "fim": 5.24,
+     "p": 0.92
+    },
+    {
+     "w": "14",
+     "ini": 5.24,
+     "fim": 5.6,
+     "p": 1.0
+    },
+    {
+     "w": "anos,",
+     "ini": 5.6,
+     "fim": 6.1,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 6.34,
+     "fim": 6.5,
+     "p": 0.99
+    },
+    {
+     "w": "nunca",
+     "ini": 6.5,
+     "fim": 6.96,
+     "p": 0.99
+    },
+    {
+     "w": "virou",
+     "ini": 6.96,
+     "fim": 7.34,
+     "p": 0.99
+    },
+    {
+     "w": "pandemia.",
+     "ini": 7.34,
+     "fim": 7.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 8.32,
+   "fim": 9.66,
+   "texto": "O nome dele é MERS.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 8.32,
+     "fim": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 8.4,
+     "fim": 8.58,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 8.58,
+     "fim": 8.86,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 8.86,
+     "fim": 9.3,
+     "p": 0.99
+    },
+    {
+     "w": "MERS.",
+     "ini": 9.3,
+     "fim": 9.66,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 10.28,
+   "fim": 12.92,
+   "texto": "Em dezembro, a China confirmou 3 casos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 10.28,
+     "fim": 10.42,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro,",
+     "ini": 10.42,
+     "fim": 11.0,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 11.18,
+     "fim": 11.26,
+     "p": 0.99
+    },
+    {
+     "w": "China",
+     "ini": 11.26,
+     "fim": 11.46,
+     "p": 0.98
+    },
+    {
+     "w": "confirmou",
+     "ini": 11.46,
+     "fim": 12.02,
+     "p": 1.0
+    },
+    {
+     "w": "3",
+     "ini": 12.02,
+     "fim": 12.48,
+     "p": 0.71
+    },
+    {
+     "w": "casos.",
+     "ini": 12.48,
+     "fim": 12.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.48,
+   "fim": 18.2,
+   "texto": "E as duas coisas, matar muito e passar pouco, tem a mesma explicação.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 13.48,
+     "fim": 13.58,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 13.58,
+     "fim": 13.7,
+     "p": 0.98
+    },
+    {
+     "w": "duas",
+     "ini": 13.7,
+     "fim": 13.84,
+     "p": 0.75
+    },
+    {
+     "w": "coisas,",
+     "ini": 13.84,
+     "fim": 14.32,
+     "p": 1.0
+    },
+    {
+     "w": "matar",
+     "ini": 14.66,
+     "fim": 14.98,
+     "p": 0.93
+    },
+    {
+     "w": "muito",
+     "ini": 14.98,
+     "fim": 15.42,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 15.42,
+     "fim": 15.78,
+     "p": 0.91
+    },
+    {
+     "w": "passar",
+     "ini": 15.78,
+     "fim": 16.14,
+     "p": 0.99
+    },
+    {
+     "w": "pouco,",
+     "ini": 16.14,
+     "fim": 16.64,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 16.86,
+     "fim": 17.08,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 17.08,
+     "fim": 17.18,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 17.18,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "explicação.",
+     "ini": 17.56,
+     "fim": 18.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.68,
+   "fim": 21.76,
+   "texto": "Para entrar na nossa célula, ele precisa de uma fechadura.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 18.68,
+     "fim": 18.86,
+     "p": 0.68
+    },
+    {
+     "w": "entrar",
+     "ini": 18.86,
+     "fim": 19.22,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 19.22,
+     "fim": 19.4,
+     "p": 0.98
+    },
+    {
+     "w": "nossa",
+     "ini": 19.4,
+     "fim": 19.62,
+     "p": 1.0
+    },
+    {
+     "w": "célula,",
+     "ini": 19.62,
+     "fim": 20.18,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 20.36,
+     "fim": 20.5,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 20.5,
+     "fim": 20.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 20.9,
+     "fim": 21.1,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 21.1,
+     "fim": 21.24,
+     "p": 1.0
+    },
+    {
+     "w": "fechadura.",
+     "ini": 21.24,
+     "fim": 21.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.3,
+   "fim": 24.38,
+   "texto": "O nome dela é DTP4.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 22.3,
+     "fim": 22.44,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 22.44,
+     "fim": 22.62,
+     "p": 1.0
+    },
+    {
+     "w": "dela",
+     "ini": 22.62,
+     "fim": 22.92,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 22.92,
+     "fim": 23.28,
+     "p": 1.0
+    },
+    {
+     "w": "DTP4.",
+     "ini": 23.28,
+     "fim": 24.38,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 24.76,
+   "fim": 27.94,
+   "texto": "E essa fechadura quase não existe no nosso nariz.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 24.76,
+     "fim": 24.92,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 24.92,
+     "fim": 25.08,
+     "p": 0.99
+    },
+    {
+     "w": "fechadura",
+     "ini": 25.08,
+     "fim": 25.62,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 25.62,
+     "fim": 26.16,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 26.16,
+     "fim": 26.54,
+     "p": 0.99
+    },
+    {
+     "w": "existe",
+     "ini": 26.54,
+     "fim": 27.06,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 27.06,
+     "fim": 27.3,
+     "p": 0.99
+    },
+    {
+     "w": "nosso",
+     "ini": 27.3,
+     "fim": 27.5,
+     "p": 0.99
+    },
+    {
+     "w": "nariz.",
+     "ini": 27.5,
+     "fim": 27.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.94,
+   "fim": 29.1,
+   "texto": "Nem na garganta.",
+   "palavras": [
+    {
+     "w": "Nem",
+     "ini": 27.94,
+     "fim": 28.46,
+     "p": 0.11
+    },
+    {
+     "w": "na",
+     "ini": 28.46,
+     "fim": 28.6,
+     "p": 0.99
+    },
+    {
+     "w": "garganta.",
+     "ini": 28.6,
+     "fim": 29.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 29.4,
+   "fim": 31.8,
+   "texto": "Ela fica lá embaixo, no fim do pulmão.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 29.4,
+     "fim": 29.6,
+     "p": 0.99
+    },
+    {
+     "w": "fica",
+     "ini": 29.6,
+     "fim": 29.86,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 29.86,
+     "fim": 30.16,
+     "p": 1.0
+    },
+    {
+     "w": "embaixo,",
+     "ini": 30.16,
+     "fim": 30.64,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 30.88,
+     "fim": 30.96,
+     "p": 1.0
+    },
+    {
+     "w": "fim",
+     "ini": 30.96,
+     "fim": 31.26,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 31.26,
+     "fim": 31.38,
+     "p": 1.0
+    },
+    {
+     "w": "pulmão.",
+     "ini": 31.38,
+     "fim": 31.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 32.12,
+   "fim": 35.1,
+   "texto": "Para espalhar numa tosse, ele precisava estar em cima.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 32.12,
+     "fim": 32.28,
+     "p": 0.59
+    },
+    {
+     "w": "espalhar",
+     "ini": 32.28,
+     "fim": 32.72,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 32.72,
+     "fim": 32.92,
+     "p": 0.69
+    },
+    {
+     "w": "tosse,",
+     "ini": 32.92,
+     "fim": 33.5,
+     "p": 0.94
+    },
+    {
+     "w": "ele",
+     "ini": 33.68,
+     "fim": 33.76,
+     "p": 0.99
+    },
+    {
+     "w": "precisava",
+     "ini": 33.76,
+     "fim": 34.28,
+     "p": 0.99
+    },
+    {
+     "w": "estar",
+     "ini": 34.28,
+     "fim": 34.52,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 34.52,
+     "fim": 34.68,
+     "p": 0.99
+    },
+    {
+     "w": "cima.",
+     "ini": 34.68,
+     "fim": 35.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.56,
+   "fim": 36.42,
+   "texto": "Ele mora no fundo.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 35.56,
+     "fim": 35.66,
+     "p": 0.96
+    },
+    {
+     "w": "mora",
+     "ini": 35.66,
+     "fim": 35.96,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 35.96,
+     "fim": 36.06,
+     "p": 1.0
+    },
+    {
+     "w": "fundo.",
+     "ini": 36.06,
+     "fim": 36.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.86,
+   "fim": 40.04,
+   "texto": "Quando ele entra, entra fundo demais para ser resfriado.",
+   "palavras": [
+    {
+     "w": "Quando",
+     "ini": 36.86,
+     "fim": 37.04,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 37.04,
+     "fim": 37.18,
+     "p": 0.98
+    },
+    {
+     "w": "entra,",
+     "ini": 37.18,
+     "fim": 37.58,
+     "p": 1.0
+    },
+    {
+     "w": "entra",
+     "ini": 37.8,
+     "fim": 38.08,
+     "p": 0.99
+    },
+    {
+     "w": "fundo",
+     "ini": 38.08,
+     "fim": 38.56,
+     "p": 0.84
+    },
+    {
+     "w": "demais",
+     "ini": 38.56,
+     "fim": 39.06,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 39.06,
+     "fim": 39.28,
+     "p": 0.88
+    },
+    {
+     "w": "ser",
+     "ini": 39.28,
+     "fim": 39.46,
+     "p": 1.0
+    },
+    {
+     "w": "resfriado.",
+     "ini": 39.46,
+     "fim": 40.04,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 40.4,
+   "fim": 41.5,
+   "texto": "E para passar para frente.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 40.4,
+     "fim": 40.48,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 40.48,
+     "fim": 40.66,
+     "p": 0.83
+    },
+    {
+     "w": "passar",
+     "ini": 40.66,
+     "fim": 41.04,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 41.04,
+     "fim": 41.22,
+     "p": 0.91
+    },
+    {
+     "w": "frente.",
+     "ini": 41.22,
+     "fim": 41.5,
+     "p": 0.6
+    }
+   ]
+  },
+  {
+   "ini": 42.04,
+   "fim": 45.18,
+   "texto": "No camelo, essa mesma fechadura fica no nariz.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 42.04,
+     "fim": 42.18,
+     "p": 0.99
+    },
+    {
+     "w": "camelo,",
+     "ini": 42.18,
+     "fim": 42.68,
+     "p": 0.8
+    },
+    {
+     "w": "essa",
+     "ini": 42.9,
+     "fim": 43.08,
+     "p": 0.98
+    },
+    {
+     "w": "mesma",
+     "ini": 43.08,
+     "fim": 43.48,
+     "p": 1.0
+    },
+    {
+     "w": "fechadura",
+     "ini": 43.48,
+     "fim": 44.12,
+     "p": 0.99
+    },
+    {
+     "w": "fica",
+     "ini": 44.12,
+     "fim": 44.48,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 44.48,
+     "fim": 44.68,
+     "p": 1.0
+    },
+    {
+     "w": "nariz.",
+     "ini": 44.68,
+     "fim": 45.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.58,
+   "fim": 47.76,
+   "texto": "E lá, o MERS é só uma coriza.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 45.58,
+     "fim": 45.64,
+     "p": 0.98
+    },
+    {
+     "w": "lá,",
+     "ini": 45.64,
+     "fim": 45.84,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 46.14,
+     "fim": 46.2,
+     "p": 0.99
+    },
+    {
+     "w": "MERS",
+     "ini": 46.2,
+     "fim": 46.56,
+     "p": 0.47
+    },
+    {
+     "w": "é",
+     "ini": 46.56,
+     "fim": 46.82,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 46.82,
+     "fim": 47.12,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 47.12,
+     "fim": 47.26,
+     "p": 1.0
+    },
+    {
+     "w": "coriza.",
+     "ini": 47.26,
+     "fim": 47.76,
+     "p": 0.79
+    }
+   ]
+  }
+ ]
+}

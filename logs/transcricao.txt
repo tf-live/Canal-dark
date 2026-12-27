@@ -1,2 +1,2 @@
-transcrito: narracoes/short-nino-menino/parte_01.mp3
-transcrito: narracoes/short-nino-vinte/parte_01.mp3
+transcrito: narracoes/short-mers-ceara/parte_01.mp3
+transcrito: narracoes/short-mers-fechadura/parte_01.mp3

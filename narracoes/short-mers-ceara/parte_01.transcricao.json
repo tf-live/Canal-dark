@@ -1,0 +1,826 @@
+{
+ "texto": "Tem um parente do MERS morando no Brasil. E não veio de camelo. Estava num mosego do Ceará, daqueles pequenininhos de forro de telhado. Molossos molossos. Em 2025, saiu o genoma dele. Trabalho da Unifesp, do Lascém do Ceará e de Hong Kong. Primeiro parente próximo do MERS na América do Sul. E o genoma bate um 72% com o do MERS. Agora, segura a onda. Isso é primo distante. Não é o vírus. Ninguém pegou o MERS de morcego aqui. A América do Sul nunca notificou um caso. E esse achado é notícia boa. Foram 423 amostras de morcego. Alguém achou porque alguém estava procurando. O vírus que assusta é o que ninguém está olhando.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.08,
+   "texto": "Tem um parente do MERS morando no Brasil.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.55
+    },
+    {
+     "w": "um",
+     "ini": 0.16,
+     "fim": 0.3,
+     "p": 0.97
+    },
+    {
+     "w": "parente",
+     "ini": 0.3,
+     "fim": 0.68,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 0.68,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "MERS",
+     "ini": 0.78,
+     "fim": 1.14,
+     "p": 0.58
+    },
+    {
+     "w": "morando",
+     "ini": 1.14,
+     "fim": 1.6,
+     "p": 0.93
+    },
+    {
+     "w": "no",
+     "ini": 1.6,
+     "fim": 1.74,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil.",
+     "ini": 1.74,
+     "fim": 2.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 2.44,
+   "fim": 3.82,
+   "texto": "E não veio de camelo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 2.44,
+     "fim": 2.72,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 2.72,
+     "fim": 2.88,
+     "p": 0.98
+    },
+    {
+     "w": "veio",
+     "ini": 2.88,
+     "fim": 3.2,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 3.2,
+     "fim": 3.38,
+     "p": 1.0
+    },
+    {
+     "w": "camelo.",
+     "ini": 3.38,
+     "fim": 3.82,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 4.16,
+   "fim": 8.62,
+   "texto": "Estava num mosego do Ceará, daqueles pequenininhos de forro de telhado.",
+   "palavras": [
+    {
+     "w": "Estava",
+     "ini": 4.16,
+     "fim": 4.56,
+     "p": 0.97
+    },
+    {
+     "w": "num",
+     "ini": 4.56,
+     "fim": 4.76,
+     "p": 0.85
+    },
+    {
+     "w": "mosego",
+     "ini": 4.76,
+     "fim": 5.46,
+     "p": 0.67
+    },
+    {
+     "w": "do",
+     "ini": 5.46,
+     "fim": 5.58,
+     "p": 0.98
+    },
+    {
+     "w": "Ceará,",
+     "ini": 5.58,
+     "fim": 5.96,
+     "p": 0.72
+    },
+    {
+     "w": "daqueles",
+     "ini": 6.34,
+     "fim": 6.72,
+     "p": 0.97
+    },
+    {
+     "w": "pequenininhos",
+     "ini": 6.72,
+     "fim": 7.52,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 7.52,
+     "fim": 7.72,
+     "p": 0.99
+    },
+    {
+     "w": "forro",
+     "ini": 7.72,
+     "fim": 8.06,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 8.06,
+     "fim": 8.2,
+     "p": 0.88
+    },
+    {
+     "w": "telhado.",
+     "ini": 8.2,
+     "fim": 8.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.08,
+   "fim": 10.44,
+   "texto": "Molossos molossos.",
+   "palavras": [
+    {
+     "w": "Molossos",
+     "ini": 9.08,
+     "fim": 9.7,
+     "p": 0.72
+    },
+    {
+     "w": "molossos.",
+     "ini": 9.7,
+     "fim": 10.44,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 10.96,
+   "fim": 13.62,
+   "texto": "Em 2025, saiu o genoma dele.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 10.96,
+     "fim": 11.1,
+     "p": 0.99
+    },
+    {
+     "w": "2025,",
+     "ini": 11.1,
+     "fim": 11.8,
+     "p": 0.98
+    },
+    {
+     "w": "saiu",
+     "ini": 12.38,
+     "fim": 12.8,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 12.8,
+     "fim": 12.96,
+     "p": 0.95
+    },
+    {
+     "w": "genoma",
+     "ini": 12.96,
+     "fim": 13.3,
+     "p": 0.95
+    },
+    {
+     "w": "dele.",
+     "ini": 13.3,
+     "fim": 13.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.98,
+   "fim": 17.32,
+   "texto": "Trabalho da Unifesp, do Lascém do Ceará e de Hong Kong.",
+   "palavras": [
+    {
+     "w": "Trabalho",
+     "ini": 13.98,
+     "fim": 14.38,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 14.38,
+     "fim": 14.5,
+     "p": 0.99
+    },
+    {
+     "w": "Unifesp,",
+     "ini": 14.5,
+     "fim": 15.04,
+     "p": 0.78
+    },
+    {
+     "w": "do",
+     "ini": 15.36,
+     "fim": 15.46,
+     "p": 0.98
+    },
+    {
+     "w": "Lascém",
+     "ini": 15.46,
+     "fim": 15.84,
+     "p": 0.39
+    },
+    {
+     "w": "do",
+     "ini": 15.84,
+     "fim": 15.94,
+     "p": 0.98
+    },
+    {
+     "w": "Ceará",
+     "ini": 15.94,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 16.3,
+     "fim": 16.64,
+     "p": 0.86
+    },
+    {
+     "w": "de",
+     "ini": 16.64,
+     "fim": 16.74,
+     "p": 0.98
+    },
+    {
+     "w": "Hong",
+     "ini": 16.74,
+     "fim": 16.92,
+     "p": 1.0
+    },
+    {
+     "w": "Kong.",
+     "ini": 16.92,
+     "fim": 17.32,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 17.62,
+   "fim": 20.7,
+   "texto": "Primeiro parente próximo do MERS na América do Sul.",
+   "palavras": [
+    {
+     "w": "Primeiro",
+     "ini": 17.62,
+     "fim": 18.22,
+     "p": 0.99
+    },
+    {
+     "w": "parente",
+     "ini": 18.22,
+     "fim": 18.74,
+     "p": 0.99
+    },
+    {
+     "w": "próximo",
+     "ini": 18.74,
+     "fim": 19.08,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 19.08,
+     "fim": 19.42,
+     "p": 0.99
+    },
+    {
+     "w": "MERS",
+     "ini": 19.42,
+     "fim": 19.72,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 19.72,
+     "fim": 19.94,
+     "p": 0.9
+    },
+    {
+     "w": "América",
+     "ini": 19.94,
+     "fim": 20.24,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 20.24,
+     "fim": 20.46,
+     "p": 0.99
+    },
+    {
+     "w": "Sul.",
+     "ini": 20.46,
+     "fim": 20.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 21.04,
+   "fim": 24.44,
+   "texto": "E o genoma bate um 72% com o do MERS.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 21.04,
+     "fim": 21.2,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 21.2,
+     "fim": 21.24,
+     "p": 0.99
+    },
+    {
+     "w": "genoma",
+     "ini": 21.24,
+     "fim": 21.68,
+     "p": 0.98
+    },
+    {
+     "w": "bate",
+     "ini": 21.68,
+     "fim": 22.04,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 22.04,
+     "fim": 22.18,
+     "p": 0.92
+    },
+    {
+     "w": "72",
+     "ini": 22.18,
+     "fim": 22.8,
+     "p": 0.96
+    },
+    {
+     "w": "%",
+     "ini": 22.8,
+     "fim": 23.56,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 23.56,
+     "fim": 24.0,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 24.0,
+     "fim": 24.08,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 24.08,
+     "fim": 24.12,
+     "p": 0.97
+    },
+    {
+     "w": "MERS.",
+     "ini": 24.12,
+     "fim": 24.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 24.9,
+   "fim": 26.3,
+   "texto": "Agora, segura a onda.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 24.9,
+     "fim": 25.36,
+     "p": 0.99
+    },
+    {
+     "w": "segura",
+     "ini": 25.56,
+     "fim": 25.9,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 25.9,
+     "fim": 26.04,
+     "p": 0.98
+    },
+    {
+     "w": "onda.",
+     "ini": 26.04,
+     "fim": 26.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.72,
+   "fim": 27.88,
+   "texto": "Isso é primo distante.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 26.72,
+     "fim": 26.88,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 26.88,
+     "fim": 27.02,
+     "p": 1.0
+    },
+    {
+     "w": "primo",
+     "ini": 27.02,
+     "fim": 27.22,
+     "p": 0.96
+    },
+    {
+     "w": "distante.",
+     "ini": 27.22,
+     "fim": 27.88,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 28.18,
+   "fim": 28.96,
+   "texto": "Não é o vírus.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 28.18,
+     "fim": 28.34,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 28.34,
+     "fim": 28.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 28.56,
+     "fim": 28.68,
+     "p": 0.98
+    },
+    {
+     "w": "vírus.",
+     "ini": 28.68,
+     "fim": 28.96,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 28.96,
+   "fim": 31.42,
+   "texto": "Ninguém pegou o MERS de morcego aqui.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 28.96,
+     "fim": 29.78,
+     "p": 0.81
+    },
+    {
+     "w": "pegou",
+     "ini": 29.78,
+     "fim": 30.18,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 30.18,
+     "fim": 30.3,
+     "p": 0.19
+    },
+    {
+     "w": "MERS",
+     "ini": 30.3,
+     "fim": 30.58,
+     "p": 0.51
+    },
+    {
+     "w": "de",
+     "ini": 30.58,
+     "fim": 30.72,
+     "p": 0.99
+    },
+    {
+     "w": "morcego",
+     "ini": 30.72,
+     "fim": 31.2,
+     "p": 0.71
+    },
+    {
+     "w": "aqui.",
+     "ini": 31.2,
+     "fim": 31.42,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 31.82,
+   "fim": 34.4,
+   "texto": "A América do Sul nunca notificou um caso.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 31.82,
+     "fim": 31.94,
+     "p": 0.99
+    },
+    {
+     "w": "América",
+     "ini": 31.94,
+     "fim": 32.2,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 32.2,
+     "fim": 32.42,
+     "p": 1.0
+    },
+    {
+     "w": "Sul",
+     "ini": 32.42,
+     "fim": 32.7,
+     "p": 0.99
+    },
+    {
+     "w": "nunca",
+     "ini": 32.7,
+     "fim": 33.32,
+     "p": 0.98
+    },
+    {
+     "w": "notificou",
+     "ini": 33.32,
+     "fim": 34.0,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 34.0,
+     "fim": 34.1,
+     "p": 0.98
+    },
+    {
+     "w": "caso.",
+     "ini": 34.1,
+     "fim": 34.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.84,
+   "fim": 36.42,
+   "texto": "E esse achado é notícia boa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 34.84,
+     "fim": 34.92,
+     "p": 0.89
+    },
+    {
+     "w": "esse",
+     "ini": 34.92,
+     "fim": 35.08,
+     "p": 0.94
+    },
+    {
+     "w": "achado",
+     "ini": 35.08,
+     "fim": 35.58,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 35.58,
+     "fim": 35.68,
+     "p": 0.91
+    },
+    {
+     "w": "notícia",
+     "ini": 35.68,
+     "fim": 36.02,
+     "p": 0.99
+    },
+    {
+     "w": "boa.",
+     "ini": 36.02,
+     "fim": 36.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 36.78,
+   "fim": 39.94,
+   "texto": "Foram 423 amostras de morcego.",
+   "palavras": [
+    {
+     "w": "Foram",
+     "ini": 36.78,
+     "fim": 37.06,
+     "p": 0.99
+    },
+    {
+     "w": "423",
+     "ini": 37.06,
+     "fim": 38.26,
+     "p": 0.99
+    },
+    {
+     "w": "amostras",
+     "ini": 38.26,
+     "fim": 39.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 39.3,
+     "fim": 39.42,
+     "p": 1.0
+    },
+    {
+     "w": "morcego.",
+     "ini": 39.42,
+     "fim": 39.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 40.24,
+   "fim": 42.94,
+   "texto": "Alguém achou porque alguém estava procurando.",
+   "palavras": [
+    {
+     "w": "Alguém",
+     "ini": 40.24,
+     "fim": 40.62,
+     "p": 0.99
+    },
+    {
+     "w": "achou",
+     "ini": 40.62,
+     "fim": 41.06,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 41.06,
+     "fim": 41.46,
+     "p": 0.82
+    },
+    {
+     "w": "alguém",
+     "ini": 41.46,
+     "fim": 41.92,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 41.92,
+     "fim": 42.26,
+     "p": 0.99
+    },
+    {
+     "w": "procurando.",
+     "ini": 42.26,
+     "fim": 42.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.32,
+   "fim": 46.22,
+   "texto": "O vírus que assusta é o que ninguém está olhando.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 43.32,
+     "fim": 43.46,
+     "p": 0.99
+    },
+    {
+     "w": "vírus",
+     "ini": 43.46,
+     "fim": 43.72,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 43.72,
+     "fim": 43.86,
+     "p": 0.99
+    },
+    {
+     "w": "assusta",
+     "ini": 43.86,
+     "fim": 44.4,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 44.4,
+     "fim": 44.82,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 44.82,
+     "fim": 44.9,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 44.9,
+     "fim": 45.02,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 45.02,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 45.4,
+     "fim": 45.8,
+     "p": 0.99
+    },
+    {
+     "w": "olhando.",
+     "ini": 45.8,
+     "fim": 46.22,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}
