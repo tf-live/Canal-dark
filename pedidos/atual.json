@@ -1,12 +1,19 @@
 {
- "pedido": "ret29",
+ "pedido": "ret30",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "leitura.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/9c5f1ec4-4c94-4425-93a2-cc6ce36b25c1.mp3",
-   "transcrever": true
+   "arquivo": "suspense.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/jfTTKD2RmV65xBd3sTKAeQ2x3O7fg6XNbvK5-nJBo_c"
+  },
+  {
+   "arquivo": "chiado.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/-N4_L0Gyf1IL7AT43AEIEQL3-1WELv7tpi97Fx2jZwA"
+  },
+  {
+   "arquivo": "corpo.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/V4g3CHAMknC0GB3VxSaIHOuw411M-PuFla2Vl8hbvsI"
   }
  ]
 }
