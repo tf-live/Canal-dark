@@ -25,8 +25,8 @@ Este vídeo é informativo e não substitui orientação médica.
 • Morcego em forro de telhado: Guia de manejo e controle de morcegos, Prefeitura de Canoas (RS)
 
 🖼️ IMAGENS
-• Molossus molossus: Yves Bas, CC BY 4.0 — licença: https://creativecommons.org/licenses/by/4.0/
-• Laboratório (imagem ilustrativa, de 2005): CDC / James Gathany, domínio público
+• Molossus molossus: Yves Bas, CC BY 4.0 — https://commons.wikimedia.org/wiki/File%3AMolossus_molossus_104458537.jpg — licença: https://creativecommons.org/licenses/by/4.0/
+• Laboratório (imagem ilustrativa, de 2005): CDC / James Gathany, domínio público — https://commons.wikimedia.org/wiki/File%3AInfluenza_virus_research.jpg
 • Mapa do Brasil: NASA Blue Marble (domínio público) com as divisas do Natural Earth (domínio público)
 Fotos via Wikimedia Commons, com cortes e ajuste de cor. Os gráficos são animação nossa.
 

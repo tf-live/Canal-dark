@@ -91,6 +91,24 @@
       "hora": "21:00",
       "estado": "agendado",
       "youtube": "LoJ_h-x3MXk"
+    },
+    {
+      "dia": "2026-12-27",
+      "hora": "10:00",
+      "tema": "MERS: mata quase 4 em cada 10 e nunca virou pandemia (a fechadura DPP4)",
+      "estado": "programado",
+      "youtube": "ohqhdXOdrLk",
+      "arquivo": "roteiros/short-mers-fechadura.json",
+      "pai": "bVUvrz-9hDA"
+    },
+    {
+      "dia": "2026-12-28",
+      "hora": "10:00",
+      "tema": "Acharam um primo do MERS morando em morcego no Ceará",
+      "estado": "programado",
+      "youtube": "z2g_9AgrF5U",
+      "arquivo": "roteiros/short-mers-ceara.json",
+      "pai": "bVUvrz-9hDA"
     }
   ],
   "ja_feitos": [

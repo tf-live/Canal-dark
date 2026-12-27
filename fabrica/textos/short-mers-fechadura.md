@@ -21,10 +21,10 @@ Este vídeo é informativo e não substitui orientação médica.
 • ECDC, MERS na China (21/12/2026): https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00044/2026-12-21
 
 🖼️ IMAGENS
-• Partículas do MERS: NIAID/NIH, domínio público — https://commons.wikimedia.org/wiki/File:MERS-CoV_particles_%E2%80%94_colorized_transmission_electron_micrograph.jpg
-• Rua em Urumqi: Radosław Botev, CC BY 3.0 pl — licença: https://creativecommons.org/licenses/by/3.0/pl/
-• Unidade de terapia intensiva: Calleamanecer, CC BY-SA 3.0 — licença: https://creativecommons.org/licenses/by-sa/3.0/
-• Dromedário: Florian Prischl, CC BY-SA 3.0 — licença: https://creativecommons.org/licenses/by-sa/3.0/
+• Partículas do MERS: NIAID/NIH, domínio público — https://commons.wikimedia.org/wiki/File%3AMERS_Virus_Particles_%2843761510372%29.jpg
+• Rua em Urumqi: Radosław Botev, CC BY 3.0 pl — https://commons.wikimedia.org/wiki/File%3AUrumqi_street_scene.jpg — licença: https://creativecommons.org/licenses/by/3.0/pl/
+• Unidade de terapia intensiva: Calleamanecer, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File%3AClinicians_in_Intensive_Care_Unit.jpg — licença: https://creativecommons.org/licenses/by-sa/3.0/
+• Dromedário: Florian Prischl, CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File%3ACamelus_dromedarius_portrait.jpg — licença: https://creativecommons.org/licenses/by-sa/3.0/
 Fotos via Wikimedia Commons, com cortes e ajuste de cor. Os trechos deste vídeo que usam as duas fotos CC BY-SA 3.0 são disponibilizados sob a mesma licença CC BY-SA 3.0. O prédio das vias aéreas e o desenho das fechaduras são animação nossa.
 
 Narração com voz de inteligência artificial. Roteiro, gráficos e animação: Infinito X.

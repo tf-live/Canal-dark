@@ -4,7 +4,7 @@ from mers_v import *
 S = Short('fechadura'); L = S.L; p, t0, t1, TOT = L.p, L.t0, L.t1, L.dur
 
 # predio: titulo em y=96, andares de 140 a 808, cx=960. Em pe: cx -> 540, titulo -> 300, pe -> 1140.
-EP = 1.18; TX, TY = 540 - EP * 1045, 300 - EP * 96      # tinta real: x 639..1451, y 96..838
+EP = 1.18; TX, TY = 540 - EP * 1045, 330 - EP * 96      # tinta real: x 639..1451, y 96..838
 PRED = lambda qual, u, a=0., z=99., tit=None: Anim(em_pe(predio(qual, u, a, 960, z, tit, 620), TX, TY, EP))
 
 c_dez = t0(1) - .14; c_pan = t0(2) - .14; c_chi = p(2, 'Em') - .06; c_exp = t0(3) - .14
@@ -57,7 +57,7 @@ def explica(q):
         T_('MATAR MUITO', .10, tam=120, y=560, co='#ffffff'),
         T_('PASSAR POUCO', b, tam=110, y=760),
         EV_('A MESMA EXPLICAÇÃO', q.t(3, 'mesma') - .06, tam=70, y=980, giro=-2),
-        ET('HIPÓTESE DE QUEM MAPEOU O DPP4', 540, 1100, q.t(3, 'mesma') + .10, 99., AZE, '#ffffff', 46, '#ffffff'),
+        ET('HIPÓTESE DE QUEM MAPEOU O DPP4', 540, 1100, q.t(3, 'mesma') + .10, 99., AZE, '#ffffff', 42, '#ffffff'),
         Pancada(b, f=.6), Pancada(q.t(3, 'mesma'), f=.9))
 
 @S.plano(c_fec, c_nar)
@@ -91,7 +91,7 @@ def tosse(q):
     f = q.t(7, 'fundo') - .06
     return Fundo(), J(
         PRED('gente', U(f - 2.0, f), .0, tit=' '),
-        ET('PRECISAVA ESTAR EM CIMA', 540, 172, .10, 99., AZE, '#ffffff', 54, '#ffffff'),
+        ET('PRECISAVA ESTAR EM CIMA', 540, 172, .10, 99., AZE, '#ffffff', 50, '#ffffff'),
         EV_('ELE MORA NO FUNDO', f, tam=66, y=272, co=VM, letra='#ffffff', giro=2),
         Pancada(f, f=.9))
 
@@ -112,7 +112,7 @@ def camelo(q):
                  y0=350, y1=1470, pena=190, brilho=1.06, fundo=.68), J(
         Vert(.40, .30),
         T_('NO CAMELO', .10, tam=108, y=250, co='#ffffff'),
-        EV_('A FECHADURA FICA NO NARIZ', n, tam=58, y=1100, co=AM, giro=-2),
+        EV_('A FECHADURA FICA NO NARIZ', n, tam=52, y=1100, co=AM, giro=-2),
         Pancada(n, f=.8))
 
 @S.plano(c_cor, TOT)

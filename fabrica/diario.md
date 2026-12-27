@@ -94,3 +94,22 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 6. **Não corte em cima da mesma foto** com recorte e brilho diferentes: parece defeito de codificação.
 7. **Capítulo é miniatura.** O segundo do capítulo vira a imagem que aparece na barra: confira o que está na tela naquele quadro.
 8. **Dois planos novos nascidos na mesma rodada se medem com a mesma régua.** A folga até a tarja foi aplicada num e esquecida no outro.
+
+## 26/12/2026 — os 2 Shorts do MERS (programados)
+
+- **27/12 às 10h:** https://youtu.be/ohqhdXOdrLk — "MERS: mata quase 4 em cada 10 e nunca virou pandemia. Por quê?" (49,5 s)
+- **28/12 às 10h:** https://youtu.be/z2g_9AgrF5U — "Acharam um primo do MERS morando em morcego no Ceará" (48,5 s)
+- Roteiro e narração **próprios**, nunca corte do longo. 125 e 128 palavras faladas, zero falha de fôlego, zero jargão de I.A., zero trecho igual às duas bases.
+- Motor vertical novo em `motor-mers/shorts/`, herdado do `motor-nino/shorts` e plugado no motor do MERS: os gráficos do filme grande (prédio das vias aéreas, fechaduras) foram reaproveitados sem redesenhar.
+- Som: −14,0 LUFS nos dois, picos −1,6 e −1,8, nenhum ajuste do VanHalen em nenhuma rodada.
+- **Três voltas do Doutor**, 8 travas no total. Programados espaçados para não empilhar com os dois Shorts do El Niño que saíram hoje.
+
+### Lições
+1. **`U(a, b)` é rampa 0→1 entre dois INSTANTES**, não "de um valor até outro". Li errado e o vírus chegava no fim do pulmão em 0,13 s de cada plano, voltando pro alto a cada corte. Três cortes, três pulos.
+2. **Teto de 1100 px para placa de baixo** em Short: a legenda queimada de duas linhas começa por volta de 1220.
+3. **Peça que sobe para fugir de uma vizinha esbarra na de baixo.** Mexeu em `y`, mede a pilha inteira.
+4. **Encurtar letreiro pode comer a palavra que prende o sentido**: "NINGUÉM PEGOU DE MORCEGO" sem o "AQUI" vira afirmação sobre o mundo.
+5. **Trava automática que amostra o tempo não vê pico curto.** A entrada de uma peça dá um pulo de uns 11% que dura 2 quadros. O `mede_borda.py` agora mede TODO quadro: 50 s por vídeo, e pega o que três exames levaram uma hora para achar.
+6. **Meça a nitidez da foto antes de usar** (variância do laplaciano). m_morcego2 deu 622; m_morcego 86 e m_morcego3 44 viram borrão no celular.
+7. **`m_ceara.jpg` está deitada 90 graus dentro do arquivo**, sem marca de EXIF. No vídeo longo ela só aparece muito borrada, de fundo, e passou pelos sete exames. **Pendência**: trocar no longo.
+8. **Gráfico de 1920x1080 não entra em pé sem medir a tinta de verdade**: o prédio tem centro em x=1045, não 960, e o `genoma` tem 1842 px de largura (não cabe).

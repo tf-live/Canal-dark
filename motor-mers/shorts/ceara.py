@@ -39,7 +39,7 @@ def morcego(q):
 def bicho(q):
     n = q.t(2, 'Molossus') - .06
     return Fundo(), J(
-        EV_('MORA EM FORRO DE TELHADO', .08, tam=58, y=300, giro=2),
+        EV_('MORA EM FORRO DE TELHADO', .08, tam=52, y=300, giro=2),
         EV_('COME MOSQUITO', .44, tam=62, y=430, co=VER, letra='#ffffff', giro=-2),
         EV_('NÃO É VAMPIRO', .80, tam=62, y=560, co=VEM, letra='#ffffff', giro=1.5),
         T_('MOLOSSUS', n, tam=128, y=760, co='#ffffff'),
@@ -90,8 +90,8 @@ def calma(q):
     v = q.t(7, 'vírus') - .06
     return Fundo(), J(
         Anim(barra_genoma(-2.4, .719, 120, 980, 840, 130)),
-        T_('SEGURA A ONDA', .08, tam=108, y=290),
-        EV_('72% É PRIMO DISTANTE', q.t(7, 'primo') - .08, tam=66, y=480, giro=-2),
+        T_('SEGURA A ONDA', .08, tam=96, y=290),
+        EV_('72% É PRIMO DISTANTE', q.t(7, 'primo') - .08, tam=60, y=480, giro=-2),
         EV_('NÃO É O VÍRUS', v, tam=78, y=660, co=VEM, letra='#ffffff', giro=2),
         Pancada(v, f=1.))
 
@@ -99,10 +99,10 @@ def calma(q):
 def ninguem(q):
     c = q.t(8, 'caso') - .06
     return Fundo(), J(
-        EV_('NINGUÉM PEGOU DE MORCEGO', .08, tam=52, y=260, giro=-2),
+        EV_('NINGUÉM PEGOU DE MORCEGO AQUI', .08, tam=42, y=260, giro=-2),
         T_('0', q.t(8, 'América') - .10, tam=360, y=560, co=VER),
-        EV_('CASO NOTIFICADO', c, tam=64, y=900, co=VER, letra='#ffffff', giro=2),
-        EV_('NA AMÉRICA DO SUL', c + .18, tam=64, y=1020, co=VER, letra='#ffffff', giro=-2),
+        EV_('CASO NOTIFICADO', c, tam=64, y=890, co=VER, letra='#ffffff', giro=-2),
+        EV_('NA AMÉRICA DO SUL', c + .18, tam=64, y=1035, co=VER, letra='#ffffff', giro=-2),
         Pancada(c, f=.9))
 
 @S.plano(c_boa, c_amo)
@@ -111,7 +111,7 @@ def boa(q):
     return Foto('m_lab', q.dur, (.44, .44, 1.22), (.48, .46, 1.38), brilho=1.06), J(
         Vert(.46, .32),
         T_('ISSO É', .06, tam=104, y=330, co='#ffffff'),
-        T_('NOTÍCIA BOA', b, tam=138, y=480, co=VER),
+        T_('NOTÍCIA BOA', b, tam=126, y=480, co=VER),
         Pancada(b, f=1.))
 
 @S.plano(c_amo, c_fim)
