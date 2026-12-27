@@ -113,3 +113,17 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 6. **Meça a nitidez da foto antes de usar** (variância do laplaciano). m_morcego2 deu 622; m_morcego 86 e m_morcego3 44 viram borrão no celular.
 7. **`m_ceara.jpg` está deitada 90 graus dentro do arquivo**, sem marca de EXIF. No vídeo longo ela só aparece muito borrada, de fundo, e passou pelos sete exames. **Pendência**: trocar no longo.
 8. **Gráfico de 1920x1080 não entra em pé sem medir a tinta de verdade**: o prédio tem centro em x=1045, não 960, e o `genoma` tem 1842 px de largura (não cabe).
+
+## 2026-12-27 — rodada de conferência (sem produção)
+
+- 00:43 | — | decisão | nada a produzir: o longo de hoje (27/12, 11h) já está programado e o próximo a fazer é 31/12, cuja produção só abre em 28/12 (3 dias antes). Rodada de conferência.
+- 00:58 | — | conferência | os 7 vídeos programados no YouTube continuam no lugar, todos na hora certa (11h ou 10h/21h de Brasília): vksvPDAUIsI 27/12 11h, ohqhdXOdrLk 27/12 10h, 219feRsD4ck 27/12 21h, z2g_9AgrF5U 28/12 10h, LoJ_h-x3MXk 28/12 21h, Lzuzf_C-jmM 05/01 11h, mM7YkyE5ZEo 10/01 11h. Nenhum caiu, mudou de hora ou virou público antes da hora.
+- 01:00 | — | agenda | o Short Q3TruJJUeA4 saiu às 21h de ontem como programado e passou a `publicado` (1,2 mil views em 3 horas; HLiJI3xLktE, do mesmo dia, 1,3 mil).
+- 01:02 | — | agenda | **conserto de grade**: a pauta estava marcada para 01/01, fora do passo de 5 dias. A grade a partir de 26/12 cai em 31/12, 05/01, 10/01 — e é justamente nela que estão os dois longos já agendados no YouTube. Com 01/01 sobrariam 4 dias até o de 05/01, contra a regra de um vídeo a cada 5 dias. Pauta movida para **31/12**, com `producao_a_partir_de: 2026-12-28`, e o arquivo renomeado para `fabrica/pautas/2026-12-31-datas-marcadas.md`.
+- 01:03 | — | gasto | 5 créditos do vidIQ (uma listagem dos vídeos do canal). ElevenLabs: nada. Saldo vidIQ: 1.266 créditos.
+
+### Para a próxima rodada (28/12, abre a produção de 31/12)
+
+- Pauta pronta e com ângulo definido em `fabrica/pautas/2026-12-31-datas-marcadas.md` ("o que já está marcado no calendário do céu e do mundo, com dia e hora"). **Conferir o tema contra as altas antes de produzir** — pauta velha não dispensa a checagem de busca (lição 1).
+- Pendência herdada do MERS que continua aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo bVUvrz-9hDA (lição 7 dos Shorts do MERS).
+- Olhar de perto: o vidIQ classifica `vksvPDAUIsI` (9min19, longo, agendado antes da fábrica) como `videoType: "short"`, o que não acontece com nenhum outro longo do canal. Pode ser só mania do vidIQ, mas se for formato vertical num vídeo de 9 minutos, vale o Tiago saber. **Não mexi**: vídeo já agendado não se altera.

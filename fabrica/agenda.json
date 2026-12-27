@@ -14,6 +14,16 @@
       "nota": "pedido do Tiago em 25/12; agendado 26/12 11h"
     },
     {
+      "dia": "2026-12-26",
+      "tema": "MERS na China: mata 37% e nunca virou pandemia",
+      "estado": "publicado",
+      "arquivo": "roteiros/mers-china-2026.json",
+      "youtube": "bVUvrz-9hDA",
+      "nota": "antecipado pelo Tiago de 28/12 para 26/12, por causa do pico de busca; liberado no exame 7 do Doutor, sem trava",
+      "publicado_em": "2026-12-26T20:41-03:00",
+      "motor": "motor-mers"
+    },
+    {
       "dia": "2026-12-27",
       "tema": "O ano que teve 445 dias",
       "estado": "agendado",
@@ -21,10 +31,12 @@
       "nota": "agendado antes da fábrica"
     },
     {
-      "dia": "2027-01-01",
+      "dia": "2026-12-31",
       "tema": "2027: o que já tem data marcada",
       "estado": "pauta",
-      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data"
+      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data. Dia corrigido de 01/01 para 31/12 em 27/12: a grade de 5 dias a partir de 26/12 cai em 31/12, e 01/01 deixaria so 4 dias para o video de 05/01. Conferir o tema contra as altas antes de produzir.",
+      "producao_a_partir_de": "2026-12-28",
+      "pauta": "fabrica/pautas/2026-12-31-datas-marcadas.md"
     },
     {
       "dia": "2027-01-05",
@@ -49,16 +61,6 @@
       "dia": "2027-01-20",
       "tema": null,
       "estado": "pauta"
-    },
-    {
-      "dia": "2026-12-26",
-      "tema": "MERS na China: mata 37% e nunca virou pandemia",
-      "estado": "publicado",
-      "arquivo": "roteiros/mers-china-2026.json",
-      "youtube": "bVUvrz-9hDA",
-      "nota": "antecipado pelo Tiago de 28/12 para 26/12, por causa do pico de busca; liberado no exame 7 do Doutor, sem trava",
-      "publicado_em": "2026-12-26T20:41-03:00",
-      "motor": "motor-mers"
     }
   ],
   "shorts": [
@@ -75,10 +77,11 @@
       "dia": "2026-12-26",
       "hora": "21:00",
       "tema": "El Niño de 1877: 1 em cada 20 brasileiros",
-      "estado": "agendado",
+      "estado": "publicado",
       "arquivo": "roteiros/short-nino-vinte.json",
       "youtube": "Q3TruJJUeA4",
-      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12",
+      "publicado_em": "2026-12-26T21:00-03:00"
     },
     {
       "dia": "2026-12-27",
@@ -125,8 +128,8 @@
   ],
   "proximo": {
     "dia": "2026-12-31",
-    "tema": null,
-    "estado": "a_definir",
-    "nota": "passo de 5 dias a partir de 26/12; tema em alta e de muita busca, a escolher"
+    "tema": "2027: o que já tem data marcada",
+    "estado": "pauta",
+    "nota": "producao abre em 28/12 (3 dias antes). Pauta pronta em fabrica/pautas/2026-12-31-datas-marcadas.md."
   }
 }
