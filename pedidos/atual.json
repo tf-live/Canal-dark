@@ -1,12 +1,39 @@
 {
- "pedido": "ret27",
+ "pedido": "ret28",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "vozes-estagiario.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/763da031-6f14-4250-b832-415bebeb6cff.mp3",
-   "transcrever": true
+   "arquivo": "catraca.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Ea4qUJwHiGTVmR-cBFPDShpZeVz2_AweJbRVNypTXac"
+  },
+  {
+   "arquivo": "fita.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/_p18SyRoDmrVfRij8dp9JQEldKWOIDVSANWNj6wufz8"
+  },
+  {
+   "arquivo": "metal.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/XuwUPn9faYgjj1k0bs3iQl6sSvJVP9R38gVfzcjp_u4"
+  },
+  {
+   "arquivo": "tumtum.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/Lzxua36sNZQ-26oH2plSBJ1h18NmmbsxQgQm1WbQIuw"
+  },
+  {
+   "arquivo": "range.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/olZDICBKu8YWjuHWdchC3ytlzv6PJDZ-6BYFvYVmYq0"
+  },
+  {
+   "arquivo": "tecla.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/WdTk_-BjoqvOrfxhooiPP13-M8fIo1JjjMDPkv176fg"
+  },
+  {
+   "arquivo": "papel.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/aPLhpMBCk_mC4EaleVsDOHXxMxEAxye74Whz1unbjzs"
+  },
+  {
+   "arquivo": "pato.wav",
+   "url": "https://mcp.vidiq.com/mcp/downloads/sounds/6aF03EzZhad3uAv1R_FZtLxFMoVjrvBTVojosGQUTIk"
   }
  ]
 }
