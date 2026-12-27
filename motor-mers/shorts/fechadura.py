@@ -18,7 +18,7 @@ def abre(q):
     return Foto('m_virus', q.dur, (.50, .50, 1.04), (.52, .48, 1.30), brilho=1.06), J(
         Vert(.46, .34),
         T_('ESSE VÍRUS', -.4, tam=92, y=240, co='#ffffff'),
-        T_('MATA 4', a, tam=226, y=450),
+        T_('QUASE 4', a, tam=204, y=450),
         T_('EM CADA 10', q.t(0, 'quase') - .04, tam=118, y=645, co='#ffffff'),
         EV_('DOS DIAGNOSTICADOS', m - .10, tam=54, y=790, giro=2),
         Pancada(a, f=.7), Pancada(m, f=1.))
@@ -29,7 +29,7 @@ def pandemia(q):
     return Fundo(), J(
         Anim(dez_bonecos(a, n)),
         T_('14 ANOS', a, tam=150, y=250),
-        EV_('E NUNCA VIROU PANDEMIA', n, tam=60, y=1180, giro=-2),
+        EV_('E NUNCA VIROU PANDEMIA', n, tam=60, y=1100, giro=-2),
         Pancada(n, f=.8))
 
 @S.plano(c_pan, c_chi)
@@ -46,8 +46,8 @@ def china(q):
                  y0=360, y1=1500, pena=190, brilho=1.04, fundo=.70), J(
         Vert(.38, .30),
         EV_('URUMQI, CHINA', .10, tam=62, y=250, giro=-2),
-        T_('3 CASOS', tr, tam=190, y=1010),
-        EV_('DEZEMBRO DE 2026', tr + .22, tam=50, y=1162, co=VM, letra='#ffffff', giro=2),
+        T_('3 CASOS', tr, tam=190, y=890),
+        EV_('DEZEMBRO DE 2026', tr + .22, tam=50, y=1100, co=VM, letra='#ffffff', giro=2),
         Pancada(tr, f=.8))
 
 @S.plano(c_exp, c_fec)
@@ -57,6 +57,7 @@ def explica(q):
         T_('MATAR MUITO', .10, tam=120, y=560, co='#ffffff'),
         T_('PASSAR POUCO', b, tam=120, y=760),
         EV_('A MESMA EXPLICAÇÃO', q.t(3, 'mesma') - .06, tam=70, y=980, giro=-2),
+        ET('É O QUE PROPÕE QUEM MAPEOU O RECEPTOR', 540, 1100, q.t(3, 'mesma') + .40, 99., AZE, '#ffffff', 38, '#ffffff'),
         Pancada(b, f=.6), Pancada(q.t(3, 'mesma'), f=.9))
 
 @S.plano(c_fec, c_nar)
@@ -72,26 +73,26 @@ def fechadura_(q):
 def nariz(q):
     g = q.t(5, 'garganta') - .08
     return Fundo(), J(
-        PRED('gente', U(.05, .18), .0, tit=' '),
-        ET('QUASE NÃO EXISTE NO NARIZ', 540, 190, .12, 99., AZE, '#ffffff', 56, '#ffffff'),
-        EV_('NEM NA GARGANTA', g, tam=64, y=1245, giro=2))
+        PRED('gente', 0., .0, tit=' '),
+        ET('QUASE NÃO EXISTE NO NARIZ', 540, 130, .12, 99., AZE, '#ffffff', 56, '#ffffff'),
+        EV_('NEM NA GARGANTA', g, tam=64, y=245, giro=2))
 
 @S.plano(c_fun, c_tos)
 def fundo_(q):
     f = q.t(6, 'pulmão') - .10
     return Fundo(), J(
-        PRED('gente', U(.05, 1.02), .0, tit=' '),
-        ET('ELA MORA LÁ EMBAIXO', 540, 190, .10, 99., AZE, '#ffffff', 58, '#ffffff'),
-        EV_('NO FIM DO PULMÃO', f, tam=66, y=1245, co=AM, giro=-2),
+        PRED('gente', 0., .0, tit=' '),
+        ET('ELA MORA LÁ EMBAIXO', 540, 130, .10, 99., AZE, '#ffffff', 58, '#ffffff'),
+        EV_('NO FIM DO PULMÃO', f, tam=66, y=245, co=AM, giro=-2),
         Pancada(f, f=.7))
 
 @S.plano(c_tos, c_uti)
 def tosse(q):
     f = q.t(7, 'fundo') - .06
     return Fundo(), J(
-        PRED('gente', U(.05, 1.02), .0, tit=' '),
-        ET('PRECISAVA ESTAR EM CIMA', 540, 190, .10, 99., AZE, '#ffffff', 54, '#ffffff'),
-        EV_('ELE MORA NO FUNDO', f, tam=66, y=1245, co=VM, letra='#ffffff', giro=2),
+        PRED('gente', U(f - 2.0, f), .0, tit=' '),
+        ET('PRECISAVA ESTAR EM CIMA', 540, 130, .10, 99., AZE, '#ffffff', 54, '#ffffff'),
+        EV_('ELE MORA NO FUNDO', f, tam=66, y=245, co=VM, letra='#ffffff', giro=2),
         Pancada(f, f=.9))
 
 @S.plano(c_uti, c_cam)
@@ -101,7 +102,7 @@ def uti(q):
                  y0=380, y1=1480, pena=190, brilho=1.02, fundo=.64), J(
         Vert(.40, .30),
         EV_('NÃO É RESFRIADO', r, tam=74, y=260, co=VM, letra='#ffffff', giro=-2),
-        EV_('E NÃO PASSA PRA FRENTE', fr, tam=62, y=1200, giro=2),
+        EV_('E NÃO PASSA PRA FRENTE', fr, tam=62, y=1100, giro=2),
         Pancada(r, f=.7))
 
 @S.plano(c_cam, c_cor)
@@ -111,7 +112,7 @@ def camelo(q):
                  y0=350, y1=1470, pena=190, brilho=1.06, fundo=.68), J(
         Vert(.40, .30),
         T_('NO CAMELO', .10, tam=108, y=250, co='#ffffff'),
-        EV_('A FECHADURA FICA NO NARIZ', n, tam=58, y=1200, co=AM, giro=-2),
+        EV_('A FECHADURA FICA NO NARIZ', n, tam=58, y=1100, co=AM, giro=-2),
         Pancada(n, f=.8))
 
 @S.plano(c_cor, TOT)

@@ -17,7 +17,7 @@ def em_pe(f, tx, ty, e):
     return g
 
 # ----------------------------------------------------------- Short 1
-def dez_bonecos(t0, tm, cols=5, x0=250, y0=620, dx=145, dy=330, quantos=4):
+def dez_bonecos(t0, tm, cols=5, x0=250, y0=560, dx=145, dy=300, quantos=4):
     """dez pessoas; a partir de tm, `quantos` ficam vermelhos e tombam um pouco"""
     pos = _bonecos(cols, 10, x0, y0, dx, dy)
     def f(c, t):

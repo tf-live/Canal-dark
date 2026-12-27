@@ -14,11 +14,14 @@ S.leg.fora = [(0, p(0, 'Tem') - .02)]
 @S.plano(0, c_mor)
 def abre(q):
     b = q.t(0, 'Brasil') - .06
-    return Foto('m_virus', q.dur, (.50, .32, 1.06), (.53, .30, 1.26), brilho=1.06), J(
-        Vert(.46, .32),
+    # a base br2 cobre lat -40..10: em pe, largura 24 com centro -15 cabe sem borrar a borda
+    m_ = Mapa(BRA, (0, -47, -13, 24), (q.dur, -45, -12, 22), escuro=.10)
+    return m_, J(
+        Vert(.44, .30),
+        Ponto(m_, -39.3, -4.4, 'CEARÁ', -210, 170, b - .25, co=AM, tam=58),
         T_('UM PARENTE', .06, tam=118, y=250, co='#ffffff'),
         T_('DO MERS', q.t(0, 'MERS') - .06, tam=186, y=400),
-        EV_('MORANDO NO BRASIL', b, tam=72, y=1150, giro=-2),
+        EV_('MORANDO NO BRASIL', b, tam=72, y=1100, giro=-2),
         Pancada(b, f=.9))
 
 @S.plano(c_mor, c_bic)
@@ -28,19 +31,20 @@ def morcego(q):
                  y0=350, y1=1480, pena=190, brilho=1.06, fundo=.62), J(
         Vert(.40, .30),
         EV_('NÃO VEIO DE CAMELO', .08, tam=62, y=250, co=VEM, letra='#ffffff', giro=-2),
-        T_('UM MORCEGO', m, tam=114, y=1010),
-        EV_('DO CEARÁ', m + .26, tam=70, y=1170, giro=2),
+        T_('UM MORCEGO', m, tam=114, y=960),
+        EV_('DO CEARÁ', m + .26, tam=70, y=1100, giro=2),
         Pancada(m, f=.8))
 
 @S.plano(c_bic, c_gen)
 def bicho(q):
     n = q.t(2, 'Molossus') - .06
     return Fundo(), J(
-        EV_('MORA EM FORRO DE TELHADO', .08, tam=58, y=330, giro=2),
-        EV_('COME MOSQUITO', .44, tam=62, y=470, co=VER, letra='#ffffff', giro=-2),
-        EV_('NÃO É VAMPIRO', .80, tam=62, y=610, co=VEM, letra='#ffffff', giro=1.5),
-        T_('MOLOSSUS', n, tam=128, y=880, co='#ffffff'),
-        T_('MOLOSSUS', n + .20, tam=128, y=1030),
+        EV_('MORA EM FORRO DE TELHADO', .08, tam=58, y=300, giro=2),
+        EV_('COME MOSQUITO', .44, tam=62, y=430, co=VER, letra='#ffffff', giro=-2),
+        EV_('NÃO É VAMPIRO', .80, tam=62, y=560, co=VEM, letra='#ffffff', giro=1.5),
+        T_('MOLOSSUS', n, tam=128, y=760, co='#ffffff'),
+        T_('MOLOSSUS', n + .20, tam=128, y=900),
+        ET('ACHOU UM EM CASA? NÃO MEXA', 540, 1075, 1.30, 99., AZE, '#ffffff', 46, '#ffffff'),
         Pancada(n + .20, f=.7))
 
 @S.plano(c_gen, c_tri)
@@ -49,7 +53,7 @@ def genoma_(q):
     return Foto('m_lab', q.dur, (.52, .48, 1.02), (.48, .46, 1.18), brilho=1.04), J(
         Vert(.44, .32),
         T_('2025', .06, tam=200, y=250),
-        EV_('SAIU O GENOMA DELE', g, tam=66, y=1150, giro=-2),
+        EV_('SAIU O GENOMA DELE', g, tam=66, y=1100, giro=-2),
         Pancada(g, f=.7))
 
 @S.plano(c_tri, c_pri)
@@ -68,14 +72,14 @@ def primeiro(q):
         Vert(.44, .30),
         T_('O PRIMEIRO', .06, tam=124, y=250, co='#ffffff'),
         EV_('PARENTE PRÓXIMO DO MERS', .34, tam=56, y=420, giro=2),
-        EV_('NA AMÉRICA DO SUL', s_, tam=68, y=1150, co=AM, giro=-2),
+        EV_('NA AMÉRICA DO SUL', s_, tam=68, y=1100, co=AM, giro=-2),
         Pancada(s_, f=.9))
 
 @S.plano(c_num, c_cal)
 def numero(q):
     n = q.t(6, 'setenta') - .08
     return Fundo(), J(
-        Anim(barra_genoma(n, .719, 120, 980, 840, 130)),
+        Anim(barra_genoma(n - .55, .719, 120, 980, 840, 130)),
         T_('O GENOMA BATE', .08, tam=92, y=300, co='#ffffff'),
         T_('72%', n + .30, tam=280, y=520),
         EV_('COM O DO MERS', n + .70, tam=62, y=830, giro=2),
@@ -95,9 +99,9 @@ def calma(q):
 def ninguem(q):
     c = q.t(8, 'caso') - .06
     return Fundo(), J(
-        EV_('NINGUÉM PEGOU AQUI', .08, tam=66, y=260, giro=-2),
+        EV_('NINGUÉM PEGOU DE MORCEGO AQUI', .08, tam=52, y=260, giro=-2),
         T_('0', q.t(8, 'América') - .10, tam=360, y=520, co=VER),
-        EV_('CASO NA AMÉRICA DO SUL', c, tam=66, y=950, co=VER, letra='#ffffff', giro=2),
+        EV_('CASO NOTIFICADO NA AMÉRICA DO SUL', c, tam=48, y=950, co=VER, letra='#ffffff', giro=2),
         Pancada(c, f=.9))
 
 @S.plano(c_boa, c_amo)
@@ -116,7 +120,7 @@ def amostras_(q):
         Anim(amostras(a + .10, y0=600, dy=28)),
         T_('423', a, tam=240, y=250),
         EV_('AMOSTRAS DE MORCEGO', a + .40, tam=62, y=480, giro=2),
-        EV_('ALGUÉM ESTAVA PROCURANDO', pr, tam=58, y=1200, co=AM, giro=-2),
+        EV_('ALGUÉM PROCURAVA', pr, tam=64, y=1100, co=AM, giro=-2),
         Pancada(a, f=.8))
 
 @S.plano(c_fim, TOT)
