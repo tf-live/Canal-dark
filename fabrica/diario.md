@@ -114,6 +114,12 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 7. **`m_ceara.jpg` está deitada 90 graus dentro do arquivo**, sem marca de EXIF. No vídeo longo ela só aparece muito borrada, de fundo, e passou pelos sete exames. **Pendência**: trocar no longo.
 8. **Gráfico de 1920x1080 não entra em pé sem medir a tinta de verdade**: o prédio tem centro em x=1045, não 960, e o `genoma` tem 1842 px de largura (não cabe).
 
+## Decisões de licença guardadas (26/12/2026)
+
+- **CC BY-SA**: duas fotos do Short da fechadura (UTI e dromedário) são CC BY-SA 3.0. Recortar e ajustar cor faz obra derivada, e o "SA" diz que ela herda a licença. **Decisão: assumir e declarar na descrição**, em vez de trocar as fotos — é o que mantém a coerência com o vídeo longo já publicado, e não muda nada para quem assiste. Para os próximos, prefira domínio público ou CC BY quando houver equivalente.
+- **Crédito de imagem**: sempre na descrição, nunca na tela (regra do Tiago, 25/12). A descrição leva o autor, a licença, o link do arquivo no Commons e o link da licença.
+- **Capa de vídeo**: só domínio público, CC0 ou CC BY. CC BY-SA não serve em miniatura.
+
 ## 2026-12-27 — rodada de conferência (sem produção)
 
 - 00:43 | — | decisão | nada a produzir: o longo de hoje (27/12, 11h) já está programado e o próximo a fazer é 31/12, cuja produção só abre em 28/12 (3 dias antes). Rodada de conferência.

@@ -2,6 +2,25 @@
 
 Este é o manual da rotina que faz e programa, sozinha, um vídeo novo do canal **Infinito_X** (YouTube, @oinfinito_x, `UCYn-JdW1C4QGpsS0UwY4u8g`) a cada 5 dias. Quem lê é o Claude que acorda numa conversa nova, sem lembrar de nada. Leia inteiro antes de mexer em qualquer coisa.
 
+## 0. Onde está tudo (leia primeiro, numa conversa nova)
+
+A conversa do chat é descartável: **tudo o que importa vive aqui no repositório, na memória do Tiago e nas fichas dos agentes.** Pode começar uma conversa do zero a qualquer momento sem perder nada.
+
+| O quê | Onde |
+|---|---|
+| O pedido do Tiago e o que ele autoriza | a seção 1 deste arquivo |
+| O que já foi publicado, o que está programado e o próximo dia | `fabrica/agenda.json` |
+| O que aconteceu em cada vídeo e as lições | `fabrica/diario.md` |
+| Como subir no YouTube pelo vidIQ, passo a passo | `motor/PONTE_VIDIQ.md` |
+| O que a curadoria confere | `motor/CURADORIA.md` |
+| Os motores de cada vídeo, com o LEIA-ME de cada um | `motor-nino/`, `motor-mers/`, `motor/` |
+| Roteiros, narrações, mapas de som, textos do YouTube | `roteiros/`, `narracoes/`, `som/`, `fabrica/textos/` |
+| Como cada agente trabalha | fichas `irmaos-russo`, `vangogh`, `vanhalen`, `doutor-bugiganga` (ferramenta Skill) |
+
+**Serviços ligados** (vidIQ, GitHub, Gmail, Drive) são da conta do Tiago, não da conversa: continuam ligados em qualquer conversa nova. **A chave do ElevenLabs** fica só nos Secrets do repositório — nunca peça, nunca mostre, nunca escreva no chat.
+
+**O canal:** Infinito_X, `@oinfinito_x`, `UCYn-JdW1C4QGpsS0UwY4u8g`, conta `oinfinitox@gmail.com`.
+
 ## 1. O pedido do Tiago (25/12/2026, palavras dele)
 
 > "Não precisa da minha aprovação, eu quero que você de 5 em 5 dias publique um vídeo sem eu precisar pedir ou mandar, sempre que veja temas em alta, chame o /irmaos-russo gere um roteiro, sem o linguajar de I.A, monte como um humano empolgado pra passar informações falaria, sempre com início, meio e fim, o /vanhalen tome muito cuidado com a sonora de cada vídeo, quero coisas cinematográficas, /doutor-bugiganga fique atento para que todos trabalhem da maneira correta e cuidados com gastos de créditos excessivos, procure meio de resolver em toda internet, caso não tenha, use os créditos de qualquer plataforma sem precisar me perguntar... Mantenha o InfinitoX sempre com um vídeo atualizado. Sempre que publicar um vídeo novo, verifica nos maiores assuntos quais temas estão em alta e faça um vídeo de curiosidades sobre esse tema, mas de uma forma incrível e diferente do que todos os canais de I.A estejam fazendo. Nosso foco é ganhar dinheiro pra manter a assinatura do Claude, mas sempre tenha como regra NÃO PLAGIAR CONTEÚDOS, pode usar como base... Me surpreendam."
