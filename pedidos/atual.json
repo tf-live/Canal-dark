@@ -1,16 +1,36 @@
 {
- "pedido": "ret35",
+ "pedido": "ret36",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "p01.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/abc7e994-3677-4d20-9df6-7a7606785ddb_ai-proxy:minimax:MiniMax-H3-Lite:478381313163579_4d82162c-ec9d-4624-bd3a-00c899eda938.mp4",
+   "arquivo": "p03.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/bbdcecd8-8968-48a0-9a79-2614d0ced434_ai-proxy:minimax:MiniMax-H3-Lite:478384072696001_ec0708f8-1f53-4dc7-96f0-0b8e94e13ceb.mp4",
    "transcrever": true
   },
   {
-   "arquivo": "p05.mp4",
-   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/6738778c-f77e-42b9-92bf-171a4b8a4f6d_ai-proxy:minimax:MiniMax-H3-Lite:478381795889262_8e3435e7-2889-4bf8-b233-4052ef1c7391.mp4",
+   "arquivo": "pfone.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/1045860f-7d93-4e3f-a012-f96698b49616_ai-proxy:minimax:MiniMax-H3-Lite:478382399852793_a89c0612-bbdd-43a2-9616-747fc0d543b5.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "pcaixa.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7a13a266-8c04-4ae3-8f50-01d9d1e46ac4_ai-proxy:minimax:MiniMax-H3-Lite:478383920545865_bd325fe4-e4ad-4b3b-89e1-854debcae06c.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "p07.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7becb994-ac84-4261-9635-45a8a6f01748_ai-proxy:minimax:MiniMax-H3-Lite:478382214742139_904128fd-9e0e-44ec-822b-efc0c06a76e0.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "p08.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/7ebd961c-98d3-406e-9b16-6dbdd3b9934e_ai-proxy:minimax:MiniMax-H3-Lite:478383154327866_349b3a71-bd64-4227-8cd2-416b488be846.mp4",
+   "transcrever": true
+  },
+  {
+   "arquivo": "p09.mp4",
+   "url": "https://videogen.vidiq.com/5b243b06-4576-4f4b-8418-b72fca88affe/888d8dce-463a-4855-9751-49a2afdb5117_ai-proxy:minimax:MiniMax-H3-Lite:478382826696815_33681063-719a-4f78-81a0-d9e8a336ad06.mp4",
    "transcrever": true
   }
  ]
