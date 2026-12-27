@@ -1,12 +1,11 @@
 {
- "pedido": "ret31",
+ "pedido": "ret32",
  "teto_usd": 0.01,
  "rodada": 1,
  "buscar": [
   {
-   "arquivo": "vozes-novas.mp3",
-   "url": "https://assets.vidiq.com/voiceovers/5b243b06-4576-4f4b-8418-b72fca88affe/26820685-7e99-43aa-a673-f27341c80a96.mp3",
-   "transcrever": true
+   "arquivo": "pe-oficial-1.jpg",
+   "url": "https://ai-thumbnails.s3.amazonaws.com/editor/5b243b06-4576-4f4b-8418-b72fca88affe/e9a65879-5101-412b-87c0-640799cc02b2.jpeg"
   }
  ]
 }
