@@ -1,0 +1,54 @@
+{
+ "roteiro": "",
+ "ouvido": "Alô? Agora sim, vou falar pertinho de vocês!",
+ "palavras": [
+  {
+   "w": "Alô?",
+   "ini": 0.0,
+   "fim": 1.08,
+   "p": 0.74
+  },
+  {
+   "w": "Agora",
+   "ini": 2.16,
+   "fim": 2.72,
+   "p": 0.97
+  },
+  {
+   "w": "sim,",
+   "ini": 2.72,
+   "fim": 3.2,
+   "p": 0.95
+  },
+  {
+   "w": "vou",
+   "ini": 3.92,
+   "fim": 4.18,
+   "p": 0.97
+  },
+  {
+   "w": "falar",
+   "ini": 4.18,
+   "fim": 4.52,
+   "p": 1.0
+  },
+  {
+   "w": "pertinho",
+   "ini": 4.52,
+   "fim": 5.16,
+   "p": 0.99
+  },
+  {
+   "w": "de",
+   "ini": 5.16,
+   "fim": 5.3,
+   "p": 0.99
+  },
+  {
+   "w": "vocês!",
+   "ini": 5.3,
+   "fim": 5.66,
+   "p": 1.0
+  }
+ ]
+}

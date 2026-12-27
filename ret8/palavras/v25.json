@@ -1,0 +1,126 @@
+{
+ "roteiro": "",
+ "ouvido": "FALÁ, VEMI QUISSEIRO! Primeiro apilha depois o pão, agora o apito! Microfone na frente da caixa, apita mais que juiz!",
+ "palavras": [
+  {
+   "w": "FALÁ,",
+   "ini": 0.0,
+   "fim": 0.78,
+   "p": 0.36
+  },
+  {
+   "w": "VEMI",
+   "ini": 1.04,
+   "fim": 1.36,
+   "p": 0.77
+  },
+  {
+   "w": "QUISSEIRO!",
+   "ini": 1.36,
+   "fim": 2.08,
+   "p": 0.64
+  },
+  {
+   "w": "Primeiro",
+   "ini": 2.5,
+   "fim": 2.96,
+   "p": 0.91
+  },
+  {
+   "w": "apilha",
+   "ini": 2.96,
+   "fim": 3.56,
+   "p": 0.86
+  },
+  {
+   "w": "depois",
+   "ini": 3.56,
+   "fim": 3.84,
+   "p": 0.84
+  },
+  {
+   "w": "o",
+   "ini": 3.84,
+   "fim": 4.14,
+   "p": 0.96
+  },
+  {
+   "w": "pão,",
+   "ini": 4.14,
+   "fim": 4.5,
+   "p": 0.86
+  },
+  {
+   "w": "agora",
+   "ini": 4.62,
+   "fim": 4.78,
+   "p": 0.96
+  },
+  {
+   "w": "o",
+   "ini": 4.78,
+   "fim": 4.98,
+   "p": 0.99
+  },
+  {
+   "w": "apito!",
+   "ini": 4.98,
+   "fim": 5.52,
+   "p": 0.96
+  },
+  {
+   "w": "Microfone",
+   "ini": 5.98,
+   "fim": 6.6,
+   "p": 0.92
+  },
+  {
+   "w": "na",
+   "ini": 6.6,
+   "fim": 6.76,
+   "p": 0.99
+  },
+  {
+   "w": "frente",
+   "ini": 6.76,
+   "fim": 7.0,
+   "p": 1.0
+  },
+  {
+   "w": "da",
+   "ini": 7.0,
+   "fim": 7.24,
+   "p": 0.99
+  },
+  {
+   "w": "caixa,",
+   "ini": 7.24,
+   "fim": 7.66,
+   "p": 1.0
+  },
+  {
+   "w": "apita",
+   "ini": 7.7,
+   "fim": 8.08,
+   "p": 0.99
+  },
+  {
+   "w": "mais",
+   "ini": 8.08,
+   "fim": 8.34,
+   "p": 0.98
+  },
+  {
+   "w": "que",
+   "ini": 8.34,
+   "fim": 8.52,
+   "p": 0.98
+  },
+  {
+   "w": "juiz!",
+   "ini": 8.52,
+   "fim": 9.04,
+   "p": 0.81
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "roteiro": "",
+ "ouvido": "Isso aqui é evento ou padaria. Microfone Reserva tem fio e fica no palco, plugado e testado.",
+ "palavras": [
+  {
+   "w": "Isso",
+   "ini": 0.0,
+   "fim": 0.56,
+   "p": 0.79
+  },
+  {
+   "w": "aqui",
+   "ini": 0.56,
+   "fim": 0.82,
+   "p": 0.98
+  },
+  {
+   "w": "é",
+   "ini": 0.82,
+   "fim": 1.0,
+   "p": 0.99
+  },
+  {
+   "w": "evento",
+   "ini": 1.0,
+   "fim": 1.52,
+   "p": 0.95
+  },
+  {
+   "w": "ou",
+   "ini": 1.52,
+   "fim": 1.92,
+   "p": 0.96
+  },
+  {
+   "w": "padaria.",
+   "ini": 1.92,
+   "fim": 2.48,
+   "p": 0.98
+  },
+  {
+   "w": "Microfone",
+   "ini": 3.0,
+   "fim": 3.74,
+   "p": 0.89
+  },
+  {
+   "w": "Reserva",
+   "ini": 3.74,
+   "fim": 4.38,
+   "p": 0.83
+  },
+  {
+   "w": "tem",
+   "ini": 4.38,
+   "fim": 4.56,
+   "p": 0.96
+  },
+  {
+   "w": "fio",
+   "ini": 4.56,
+   "fim": 5.12,
+   "p": 0.93
+  },
+  {
+   "w": "e",
+   "ini": 5.12,
+   "fim": 5.76,
+   "p": 0.74
+  },
+  {
+   "w": "fica",
+   "ini": 5.76,
+   "fim": 6.06,
+   "p": 1.0
+  },
+  {
+   "w": "no",
+   "ini": 6.06,
+   "fim": 6.22,
+   "p": 0.99
+  },
+  {
+   "w": "palco,",
+   "ini": 6.22,
+   "fim": 6.78,
+   "p": 1.0
+  },
+  {
+   "w": "plugado",
+   "ini": 7.04,
+   "fim": 7.74,
+   "p": 0.87
+  },
+  {
+   "w": "e",
+   "ini": 7.74,
+   "fim": 8.02,
+   "p": 0.99
+  },
+  {
+   "w": "testado.",
+   "ini": 8.02,
+   "fim": 8.68,
+   "p": 0.99
+  }
+ ]
+}

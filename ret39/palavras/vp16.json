@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Ssssssssssssssss. Segurei a tela! Uh.",
+ "palavras": [
+  {
+   "w": "Ssssssssssssssss.",
+   "ini": 0.0,
+   "fim": 1.66,
+   "p": 0.69
+  },
+  {
+   "w": "Segurei",
+   "ini": 1.66,
+   "fim": 2.52,
+   "p": 0.87
+  },
+  {
+   "w": "a",
+   "ini": 2.52,
+   "fim": 3.16,
+   "p": 0.68
+  },
+  {
+   "w": "tela!",
+   "ini": 3.16,
+   "fim": 3.56,
+   "p": 0.98
+  },
+  {
+   "w": "Uh.",
+   "ini": 4.54,
+   "fim": 4.76,
+   "p": 0.09
+  }
+ ]
+}

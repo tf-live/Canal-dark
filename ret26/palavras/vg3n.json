@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Agora tá saindo até demais.",
+ "palavras": [
+  {
+   "w": "Agora",
+   "ini": 1.88,
+   "fim": 3.12,
+   "p": 0.29
+  },
+  {
+   "w": "tá",
+   "ini": 3.12,
+   "fim": 3.4,
+   "p": 0.56
+  },
+  {
+   "w": "saindo",
+   "ini": 3.4,
+   "fim": 4.02,
+   "p": 1.0
+  },
+  {
+   "w": "até",
+   "ini": 4.02,
+   "fim": 5.58,
+   "p": 0.53
+  },
+  {
+   "w": "demais.",
+   "ini": 5.58,
+   "fim": 5.94,
+   "p": 0.98
+  }
+ ]
+}

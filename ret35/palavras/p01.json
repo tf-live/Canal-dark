@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Abrir todinho, olha que lindo por dentro!",
+ "palavras": [
+  {
+   "w": "Abrir",
+   "ini": 4.4,
+   "fim": 5.12,
+   "p": 0.68
+  },
+  {
+   "w": "todinho,",
+   "ini": 5.12,
+   "fim": 5.64,
+   "p": 0.92
+  },
+  {
+   "w": "olha",
+   "ini": 6.0,
+   "fim": 6.34,
+   "p": 0.97
+  },
+  {
+   "w": "que",
+   "ini": 6.34,
+   "fim": 6.52,
+   "p": 0.99
+  },
+  {
+   "w": "lindo",
+   "ini": 6.52,
+   "fim": 6.78,
+   "p": 0.99
+  },
+  {
+   "w": "por",
+   "ini": 6.78,
+   "fim": 7.0,
+   "p": 0.99
+  },
+  {
+   "w": "dentro!",
+   "ini": 7.0,
+   "fim": 7.38,
+   "p": 1.0
+  }
+ ]
+}

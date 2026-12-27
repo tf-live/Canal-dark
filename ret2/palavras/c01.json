@@ -1,0 +1,102 @@
+{
+ "roteiro": "",
+ "ouvido": "e o grande segredo do sucesso da nossa firma é nunca economizar na técnica, meus amigos.",
+ "palavras": [
+  {
+   "w": "e",
+   "ini": 0.0,
+   "fim": 0.38,
+   "p": 0.66
+  },
+  {
+   "w": "o",
+   "ini": 0.38,
+   "fim": 0.46,
+   "p": 1.0
+  },
+  {
+   "w": "grande",
+   "ini": 0.46,
+   "fim": 0.72,
+   "p": 0.96
+  },
+  {
+   "w": "segredo",
+   "ini": 0.72,
+   "fim": 1.36,
+   "p": 1.0
+  },
+  {
+   "w": "do",
+   "ini": 1.36,
+   "fim": 1.46,
+   "p": 0.99
+  },
+  {
+   "w": "sucesso",
+   "ini": 1.46,
+   "fim": 1.98,
+   "p": 1.0
+  },
+  {
+   "w": "da",
+   "ini": 1.98,
+   "fim": 2.2,
+   "p": 0.99
+  },
+  {
+   "w": "nossa",
+   "ini": 2.2,
+   "fim": 2.4,
+   "p": 1.0
+  },
+  {
+   "w": "firma",
+   "ini": 2.4,
+   "fim": 3.04,
+   "p": 0.99
+  },
+  {
+   "w": "é",
+   "ini": 3.04,
+   "fim": 3.48,
+   "p": 0.91
+  },
+  {
+   "w": "nunca",
+   "ini": 3.48,
+   "fim": 4.7,
+   "p": 0.47
+  },
+  {
+   "w": "economizar",
+   "ini": 4.7,
+   "fim": 5.78,
+   "p": 1.0
+  },
+  {
+   "w": "na",
+   "ini": 5.78,
+   "fim": 6.04,
+   "p": 0.99
+  },
+  {
+   "w": "técnica,",
+   "ini": 6.04,
+   "fim": 6.68,
+   "p": 0.99
+  },
+  {
+   "w": "meus",
+   "ini": 6.94,
+   "fim": 7.06,
+   "p": 0.99
+  },
+  {
+   "w": "amigos.",
+   "ini": 7.06,
+   "fim": 7.52,
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "roteiro": "",
+ "ouvido": "Deixe comigo.",
+ "palavras": [
+  {
+   "w": "Deixe",
+   "ini": 2.76,
+   "fim": 4.16,
+   "p": 0.67
+  },
+  {
+   "w": "comigo.",
+   "ini": 4.16,
+   "fim": 4.44,
+   "p": 0.79
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Já fiz, senhor Muque, virou foto institucional.",
+ "palavras": [
+  {
+   "w": "Já",
+   "ini": 2.32,
+   "fim": 3.02,
+   "p": 0.49
+  },
+  {
+   "w": "fiz,",
+   "ini": 3.02,
+   "fim": 3.32,
+   "p": 0.92
+  },
+  {
+   "w": "senhor",
+   "ini": 3.52,
+   "fim": 3.64,
+   "p": 0.5
+  },
+  {
+   "w": "Muque,",
+   "ini": 3.64,
+   "fim": 4.12,
+   "p": 0.55
+  },
+  {
+   "w": "virou",
+   "ini": 4.6,
+   "fim": 4.96,
+   "p": 0.97
+  },
+  {
+   "w": "foto",
+   "ini": 4.96,
+   "fim": 5.3,
+   "p": 0.94
+  },
+  {
+   "w": "institucional.",
+   "ini": 5.3,
+   "fim": 6.14,
+   "p": 1.0
+  }
+ ]
+}

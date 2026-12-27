@@ -1,0 +1,102 @@
+{
+ "roteiro": "",
+ "ouvido": "Fala, Vemiquiceiro! Lembra da livezinha do senhor Muki Hanna? Aprovaram o orçamento, o que sobrou dele.",
+ "palavras": [
+  {
+   "w": "Fala,",
+   "ini": 0.0,
+   "fim": 0.62,
+   "p": 0.55
+  },
+  {
+   "w": "Vemiquiceiro!",
+   "ini": 0.76,
+   "fim": 1.76,
+   "p": 0.63
+  },
+  {
+   "w": "Lembra",
+   "ini": 2.16,
+   "fim": 2.44,
+   "p": 0.99
+  },
+  {
+   "w": "da",
+   "ini": 2.44,
+   "fim": 2.56,
+   "p": 0.99
+  },
+  {
+   "w": "livezinha",
+   "ini": 2.56,
+   "fim": 3.12,
+   "p": 0.74
+  },
+  {
+   "w": "do",
+   "ini": 3.12,
+   "fim": 3.26,
+   "p": 0.99
+  },
+  {
+   "w": "senhor",
+   "ini": 3.26,
+   "fim": 3.5,
+   "p": 0.45
+  },
+  {
+   "w": "Muki",
+   "ini": 3.5,
+   "fim": 3.84,
+   "p": 0.36
+  },
+  {
+   "w": "Hanna?",
+   "ini": 3.84,
+   "fim": 4.26,
+   "p": 0.77
+  },
+  {
+   "w": "Aprovaram",
+   "ini": 4.7,
+   "fim": 5.38,
+   "p": 0.67
+  },
+  {
+   "w": "o",
+   "ini": 5.38,
+   "fim": 5.48,
+   "p": 0.96
+  },
+  {
+   "w": "orçamento,",
+   "ini": 5.48,
+   "fim": 6.1,
+   "p": 1.0
+  },
+  {
+   "w": "o",
+   "ini": 6.68,
+   "fim": 6.8,
+   "p": 0.99
+  },
+  {
+   "w": "que",
+   "ini": 6.8,
+   "fim": 6.9,
+   "p": 1.0
+  },
+  {
+   "w": "sobrou",
+   "ini": 6.9,
+   "fim": 7.36,
+   "p": 0.98
+  },
+  {
+   "w": "dele.",
+   "ini": 7.36,
+   "fim": 7.6,
+   "p": 1.0
+  }
+ ]
+}

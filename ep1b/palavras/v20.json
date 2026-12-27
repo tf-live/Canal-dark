@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Esse Alisa estava congelado quando eu cheguei.",
+ "palavras": [
+  {
+   "w": "Esse",
+   "ini": 3.02,
+   "fim": 3.74,
+   "p": 0.72
+  },
+  {
+   "w": "Alisa",
+   "ini": 3.74,
+   "fim": 4.16,
+   "p": 0.66
+  },
+  {
+   "w": "estava",
+   "ini": 4.16,
+   "fim": 4.46,
+   "p": 0.61
+  },
+  {
+   "w": "congelado",
+   "ini": 4.46,
+   "fim": 5.26,
+   "p": 0.98
+  },
+  {
+   "w": "quando",
+   "ini": 5.26,
+   "fim": 5.54,
+   "p": 0.97
+  },
+  {
+   "w": "eu",
+   "ini": 5.54,
+   "fim": 5.68,
+   "p": 0.98
+  },
+  {
+   "w": "cheguei.",
+   "ini": 5.68,
+   "fim": 6.24,
+   "p": 0.99
+  }
+ ]
+}

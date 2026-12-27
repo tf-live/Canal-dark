@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Agora vai, é nunca economizar na técnica.",
+ "palavras": [
+  {
+   "w": "Agora",
+   "ini": 0.0,
+   "fim": 0.82,
+   "p": 0.87
+  },
+  {
+   "w": "vai,",
+   "ini": 0.82,
+   "fim": 1.16,
+   "p": 0.95
+  },
+  {
+   "w": "é",
+   "ini": 2.66,
+   "fim": 3.06,
+   "p": 0.94
+  },
+  {
+   "w": "nunca",
+   "ini": 3.06,
+   "fim": 4.14,
+   "p": 0.83
+  },
+  {
+   "w": "economizar",
+   "ini": 4.14,
+   "fim": 5.16,
+   "p": 1.0
+  },
+  {
+   "w": "na",
+   "ini": 5.16,
+   "fim": 5.44,
+   "p": 0.99
+  },
+  {
+   "w": "técnica.",
+   "ini": 5.44,
+   "fim": 5.94,
+   "p": 0.99
+  }
+ ]
+}

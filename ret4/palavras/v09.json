@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Calma! Que eu tenho reserva!",
+ "palavras": [
+  {
+   "w": "Calma!",
+   "ini": 0.0,
+   "fim": 1.0,
+   "p": 0.96
+  },
+  {
+   "w": "Que",
+   "ini": 1.38,
+   "fim": 1.46,
+   "p": 0.76
+  },
+  {
+   "w": "eu",
+   "ini": 1.46,
+   "fim": 1.58,
+   "p": 0.99
+  },
+  {
+   "w": "tenho",
+   "ini": 1.58,
+   "fim": 1.76,
+   "p": 0.97
+  },
+  {
+   "w": "reserva!",
+   "ini": 1.76,
+   "fim": 2.58,
+   "p": 0.99
+  }
+ ]
+}

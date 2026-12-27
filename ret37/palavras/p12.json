@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Segurei! Quanto tempo eu aperto?",
+ "palavras": [
+  {
+   "w": "Segurei!",
+   "ini": 1.84,
+   "fim": 2.6,
+   "p": 0.84
+  },
+  {
+   "w": "Quanto",
+   "ini": 6.1,
+   "fim": 6.86,
+   "p": 0.89
+  },
+  {
+   "w": "tempo",
+   "ini": 6.86,
+   "fim": 7.14,
+   "p": 1.0
+  },
+  {
+   "w": "eu",
+   "ini": 7.14,
+   "fim": 7.28,
+   "p": 0.94
+  },
+  {
+   "w": "aperto?",
+   "ini": 7.28,
+   "fim": 7.76,
+   "p": 1.0
+  }
+ ]
+}

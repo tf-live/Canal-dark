@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Relaxa, Zé. É emprestado. Fechei por zero.",
+ "palavras": [
+  {
+   "w": "Relaxa,",
+   "ini": 1.96,
+   "fim": 2.8,
+   "p": 0.79
+  },
+  {
+   "w": "Zé.",
+   "ini": 2.84,
+   "fim": 3.08,
+   "p": 0.9
+  },
+  {
+   "w": "É",
+   "ini": 3.56,
+   "fim": 3.7,
+   "p": 0.96
+  },
+  {
+   "w": "emprestado.",
+   "ini": 3.7,
+   "fim": 4.44,
+   "p": 0.97
+  },
+  {
+   "w": "Fechei",
+   "ini": 5.06,
+   "fim": 5.56,
+   "p": 0.97
+  },
+  {
+   "w": "por",
+   "ini": 5.56,
+   "fim": 5.72,
+   "p": 0.99
+  },
+  {
+   "w": "zero.",
+   "ini": 5.72,
+   "fim": 6.06,
+   "p": 0.77
+  }
+ ]
+}

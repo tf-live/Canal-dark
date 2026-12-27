@@ -1,0 +1,30 @@
+{
+ "roteiro": "",
+ "ouvido": "Segurei! Congelei a imagem!",
+ "palavras": [
+  {
+   "w": "Segurei!",
+   "ini": 0.0,
+   "fim": 1.54,
+   "p": 0.85
+  },
+  {
+   "w": "Congelei",
+   "ini": 1.74,
+   "fim": 2.5,
+   "p": 0.82
+  },
+  {
+   "w": "a",
+   "ini": 2.5,
+   "fim": 2.56,
+   "p": 0.99
+  },
+  {
+   "w": "imagem!",
+   "ini": 2.56,
+   "fim": 3.06,
+   "p": 1.0
+  }
+ ]
+}

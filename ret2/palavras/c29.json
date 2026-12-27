@@ -1,0 +1,60 @@
+{
+ "roteiro": "",
+ "ouvido": "técnica boa ninguém percebe, técnica barata todo mundo ouve",
+ "palavras": [
+  {
+   "w": "técnica",
+   "ini": 0.0,
+   "fim": 0.76,
+   "p": 0.15
+  },
+  {
+   "w": "boa",
+   "ini": 0.76,
+   "fim": 1.26,
+   "p": 0.99
+  },
+  {
+   "w": "ninguém",
+   "ini": 1.26,
+   "fim": 1.64,
+   "p": 0.93
+  },
+  {
+   "w": "percebe,",
+   "ini": 1.64,
+   "fim": 2.52,
+   "p": 0.99
+  },
+  {
+   "w": "técnica",
+   "ini": 3.12,
+   "fim": 4.22,
+   "p": 0.99
+  },
+  {
+   "w": "barata",
+   "ini": 4.22,
+   "fim": 4.9,
+   "p": 1.0
+  },
+  {
+   "w": "todo",
+   "ini": 4.9,
+   "fim": 5.28,
+   "p": 0.95
+  },
+  {
+   "w": "mundo",
+   "ini": 5.28,
+   "fim": 5.66,
+   "p": 0.99
+  },
+  {
+   "w": "ouve",
+   "ini": 5.66,
+   "fim": 6.2,
+   "p": 0.96
+  }
+ ]
+}

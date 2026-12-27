@@ -1,0 +1,60 @@
+{
+ "roteiro": "",
+ "ouvido": "Mandou bem, Pe. Podem derrubar tudo e vamos embora.",
+ "palavras": [
+  {
+   "w": "Mandou",
+   "ini": 2.44,
+   "fim": 3.12,
+   "p": 0.64
+  },
+  {
+   "w": "bem,",
+   "ini": 3.12,
+   "fim": 3.38,
+   "p": 1.0
+  },
+  {
+   "w": "Pe.",
+   "ini": 3.48,
+   "fim": 3.66,
+   "p": 0.57
+  },
+  {
+   "w": "Podem",
+   "ini": 4.3,
+   "fim": 4.74,
+   "p": 1.0
+  },
+  {
+   "w": "derrubar",
+   "ini": 4.74,
+   "fim": 5.18,
+   "p": 0.99
+  },
+  {
+   "w": "tudo",
+   "ini": 5.18,
+   "fim": 5.48,
+   "p": 1.0
+  },
+  {
+   "w": "e",
+   "ini": 5.48,
+   "fim": 5.66,
+   "p": 0.93
+  },
+  {
+   "w": "vamos",
+   "ini": 5.66,
+   "fim": 5.9,
+   "p": 0.95
+  },
+  {
+   "w": "embora.",
+   "ini": 5.9,
+   "fim": 6.28,
+   "p": 0.99
+  }
+ ]
+}

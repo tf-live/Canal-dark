@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Eu peguei na próxima estación.",
+ "palavras": [
+  {
+   "w": "Eu",
+   "ini": 4.6,
+   "fim": 5.4,
+   "p": 0.11
+  },
+  {
+   "w": "peguei",
+   "ini": 5.4,
+   "fim": 5.62,
+   "p": 0.37
+  },
+  {
+   "w": "na",
+   "ini": 5.62,
+   "fim": 5.82,
+   "p": 0.29
+  },
+  {
+   "w": "próxima",
+   "ini": 5.82,
+   "fim": 6.22,
+   "p": 0.79
+  },
+  {
+   "w": "estación.",
+   "ini": 6.22,
+   "fim": 6.72,
+   "p": 0.54
+  }
+ ]
+}

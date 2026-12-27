@@ -1,0 +1,126 @@
+{
+ "roteiro": "",
+ "ouvido": "Falar, Vemiquiceiro. Falar a turma da técnica. Voltei e já deu ruim. Morreu o som, todo mundo olha pra house.",
+ "palavras": [
+  {
+   "w": "Falar,",
+   "ini": 0.0,
+   "fim": 0.66,
+   "p": 0.78
+  },
+  {
+   "w": "Vemiquiceiro.",
+   "ini": 0.9,
+   "fim": 1.84,
+   "p": 0.57
+  },
+  {
+   "w": "Falar",
+   "ini": 2.26,
+   "fim": 2.58,
+   "p": 0.99
+  },
+  {
+   "w": "a",
+   "ini": 2.58,
+   "fim": 2.74,
+   "p": 0.71
+  },
+  {
+   "w": "turma",
+   "ini": 2.74,
+   "fim": 3.06,
+   "p": 0.99
+  },
+  {
+   "w": "da",
+   "ini": 3.06,
+   "fim": 3.16,
+   "p": 1.0
+  },
+  {
+   "w": "técnica.",
+   "ini": 3.16,
+   "fim": 3.78,
+   "p": 0.98
+  },
+  {
+   "w": "Voltei",
+   "ini": 4.32,
+   "fim": 4.96,
+   "p": 0.96
+  },
+  {
+   "w": "e",
+   "ini": 4.96,
+   "fim": 5.38,
+   "p": 0.79
+  },
+  {
+   "w": "já",
+   "ini": 5.38,
+   "fim": 5.58,
+   "p": 1.0
+  },
+  {
+   "w": "deu",
+   "ini": 5.58,
+   "fim": 5.72,
+   "p": 1.0
+  },
+  {
+   "w": "ruim.",
+   "ini": 5.72,
+   "fim": 6.06,
+   "p": 0.99
+  },
+  {
+   "w": "Morreu",
+   "ini": 6.44,
+   "fim": 6.9,
+   "p": 0.98
+  },
+  {
+   "w": "o",
+   "ini": 6.9,
+   "fim": 7.1,
+   "p": 0.66
+  },
+  {
+   "w": "som,",
+   "ini": 7.1,
+   "fim": 7.34,
+   "p": 0.99
+  },
+  {
+   "w": "todo",
+   "ini": 7.54,
+   "fim": 7.68,
+   "p": 0.99
+  },
+  {
+   "w": "mundo",
+   "ini": 7.68,
+   "fim": 8.0,
+   "p": 1.0
+  },
+  {
+   "w": "olha",
+   "ini": 8.0,
+   "fim": 8.3,
+   "p": 0.98
+  },
+  {
+   "w": "pra",
+   "ini": 8.3,
+   "fim": 8.5,
+   "p": 0.32
+  },
+  {
+   "w": "house.",
+   "ini": 8.5,
+   "fim": 8.94,
+   "p": 0.39
+  }
+ ]
+}

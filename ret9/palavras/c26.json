@@ -1,0 +1,78 @@
+{
+ "roteiro": "",
+ "ouvido": "Impedimento! E passo o som com quem vai falar, andando e tudo!",
+ "palavras": [
+  {
+   "w": "Impedimento!",
+   "ini": 1.4,
+   "fim": 2.0,
+   "p": 0.77
+  },
+  {
+   "w": "E",
+   "ini": 2.58,
+   "fim": 2.64,
+   "p": 0.94
+  },
+  {
+   "w": "passo",
+   "ini": 2.64,
+   "fim": 3.08,
+   "p": 0.83
+  },
+  {
+   "w": "o",
+   "ini": 3.08,
+   "fim": 3.24,
+   "p": 0.49
+  },
+  {
+   "w": "som",
+   "ini": 3.24,
+   "fim": 3.54,
+   "p": 0.99
+  },
+  {
+   "w": "com",
+   "ini": 3.54,
+   "fim": 3.76,
+   "p": 0.97
+  },
+  {
+   "w": "quem",
+   "ini": 3.76,
+   "fim": 3.94,
+   "p": 0.99
+  },
+  {
+   "w": "vai",
+   "ini": 3.94,
+   "fim": 4.14,
+   "p": 1.0
+  },
+  {
+   "w": "falar,",
+   "ini": 4.14,
+   "fim": 4.54,
+   "p": 1.0
+  },
+  {
+   "w": "andando",
+   "ini": 4.9,
+   "fim": 5.5,
+   "p": 0.9
+  },
+  {
+   "w": "e",
+   "ini": 5.5,
+   "fim": 5.62,
+   "p": 0.98
+  },
+  {
+   "w": "tudo!",
+   "ini": 5.62,
+   "fim": 5.92,
+   "p": 1.0
+  }
+ ]
+}

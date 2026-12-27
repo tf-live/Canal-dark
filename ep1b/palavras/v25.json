@@ -1,0 +1,24 @@
+{
+ "roteiro": "",
+ "ouvido": "Agora, o triplo.",
+ "palavras": [
+  {
+   "w": "Agora,",
+   "ini": 0.0,
+   "fim": 1.06,
+   "p": 0.98
+  },
+  {
+   "w": "o",
+   "ini": 2.36,
+   "fim": 3.24,
+   "p": 0.99
+  },
+  {
+   "w": "triplo.",
+   "ini": 3.24,
+   "fim": 3.74,
+   "p": 0.89
+  }
+ ]
+}

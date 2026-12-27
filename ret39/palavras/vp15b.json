@@ -1,0 +1,24 @@
+{
+ "roteiro": "",
+ "ouvido": "Segurei o som.",
+ "palavras": [
+  {
+   "w": "Segurei",
+   "ini": 2.54,
+   "fim": 3.32,
+   "p": 0.89
+  },
+  {
+   "w": "o",
+   "ini": 3.32,
+   "fim": 3.5,
+   "p": 0.96
+  },
+  {
+   "w": "som.",
+   "ini": 3.5,
+   "fim": 3.9,
+   "p": 0.98
+  }
+ ]
+}

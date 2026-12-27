@@ -1,0 +1,162 @@
+{
+ "roteiro": "",
+ "ouvido": "Ah, eu mereço. Relaxa, Zé. Ninguém nem vai perceber. Confia em mim. Isso aí é economia inteligente. Qualquer coisa, eu tenho reserva. E nesse, ninguém mexe.",
+ "palavras": [
+  {
+   "w": "Ah,",
+   "ini": 0.0,
+   "fim": 0.42,
+   "p": 0.08
+  },
+  {
+   "w": "eu",
+   "ini": 1.02,
+   "fim": 1.2,
+   "p": 0.98
+  },
+  {
+   "w": "mereço.",
+   "ini": 1.2,
+   "fim": 1.94,
+   "p": 0.99
+  },
+  {
+   "w": "Relaxa,",
+   "ini": 2.56,
+   "fim": 3.22,
+   "p": 0.8
+  },
+  {
+   "w": "Zé.",
+   "ini": 3.22,
+   "fim": 3.48,
+   "p": 0.8
+  },
+  {
+   "w": "Ninguém",
+   "ini": 3.78,
+   "fim": 4.04,
+   "p": 0.99
+  },
+  {
+   "w": "nem",
+   "ini": 4.04,
+   "fim": 4.36,
+   "p": 0.96
+  },
+  {
+   "w": "vai",
+   "ini": 4.36,
+   "fim": 4.7,
+   "p": 0.99
+  },
+  {
+   "w": "perceber.",
+   "ini": 4.7,
+   "fim": 5.16,
+   "p": 0.99
+  },
+  {
+   "w": "Confia",
+   "ini": 5.66,
+   "fim": 6.02,
+   "p": 0.88
+  },
+  {
+   "w": "em",
+   "ini": 6.02,
+   "fim": 6.1,
+   "p": 1.0
+  },
+  {
+   "w": "mim.",
+   "ini": 6.1,
+   "fim": 6.26,
+   "p": 1.0
+  },
+  {
+   "w": "Isso",
+   "ini": 6.54,
+   "fim": 6.74,
+   "p": 0.98
+  },
+  {
+   "w": "aí",
+   "ini": 6.74,
+   "fim": 6.96,
+   "p": 0.9
+  },
+  {
+   "w": "é",
+   "ini": 6.96,
+   "fim": 7.26,
+   "p": 0.97
+  },
+  {
+   "w": "economia",
+   "ini": 7.26,
+   "fim": 7.98,
+   "p": 0.98
+  },
+  {
+   "w": "inteligente.",
+   "ini": 7.98,
+   "fim": 8.84,
+   "p": 1.0
+  },
+  {
+   "w": "Qualquer",
+   "ini": 9.2,
+   "fim": 9.52,
+   "p": 0.99
+  },
+  {
+   "w": "coisa,",
+   "ini": 9.52,
+   "fim": 9.9,
+   "p": 1.0
+  },
+  {
+   "w": "eu",
+   "ini": 10.18,
+   "fim": 10.3,
+   "p": 0.99
+  },
+  {
+   "w": "tenho",
+   "ini": 10.3,
+   "fim": 10.54,
+   "p": 0.99
+  },
+  {
+   "w": "reserva.",
+   "ini": 10.54,
+   "fim": 11.32,
+   "p": 1.0
+  },
+  {
+   "w": "E",
+   "ini": 11.64,
+   "fim": 11.78,
+   "p": 0.99
+  },
+  {
+   "w": "nesse,",
+   "ini": 11.78,
+   "fim": 12.2,
+   "p": 0.68
+  },
+  {
+   "w": "ninguém",
+   "ini": 12.54,
+   "fim": 13.18,
+   "p": 0.76
+  },
+  {
+   "w": "mexe.",
+   "ini": 13.18,
+   "fim": 14.06,
+   "p": 0.98
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "roteiro": "",
+ "ouvido": "Retorno, só daqui a dois quilômetros.",
+ "palavras": [
+  {
+   "w": "Retorno,",
+   "ini": 0.0,
+   "fim": 1.62,
+   "p": 0.94
+  },
+  {
+   "w": "só",
+   "ini": 2.34,
+   "fim": 2.9,
+   "p": 0.98
+  },
+  {
+   "w": "daqui",
+   "ini": 2.9,
+   "fim": 3.24,
+   "p": 1.0
+  },
+  {
+   "w": "a",
+   "ini": 3.24,
+   "fim": 3.44,
+   "p": 0.97
+  },
+  {
+   "w": "dois",
+   "ini": 3.44,
+   "fim": 3.72,
+   "p": 0.69
+  },
+  {
+   "w": "quilômetros.",
+   "ini": 3.72,
+   "fim": 4.46,
+   "p": 0.98
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "roteiro": "",
+ "ouvido": "2. Link reserva de outra operadora. Dois chips da mesma caem abraçados.",
+ "palavras": [
+  {
+   "w": "2.",
+   "ini": 0.0,
+   "fim": 0.5,
+   "p": 0.93
+  },
+  {
+   "w": "Link",
+   "ini": 1.02,
+   "fim": 1.48,
+   "p": 0.96
+  },
+  {
+   "w": "reserva",
+   "ini": 1.48,
+   "fim": 2.24,
+   "p": 0.8
+  },
+  {
+   "w": "de",
+   "ini": 2.24,
+   "fim": 2.36,
+   "p": 1.0
+  },
+  {
+   "w": "outra",
+   "ini": 2.36,
+   "fim": 2.56,
+   "p": 0.96
+  },
+  {
+   "w": "operadora.",
+   "ini": 2.56,
+   "fim": 3.26,
+   "p": 0.99
+  },
+  {
+   "w": "Dois",
+   "ini": 3.66,
+   "fim": 4.1,
+   "p": 0.94
+  },
+  {
+   "w": "chips",
+   "ini": 4.1,
+   "fim": 4.36,
+   "p": 0.93
+  },
+  {
+   "w": "da",
+   "ini": 4.36,
+   "fim": 4.62,
+   "p": 0.97
+  },
+  {
+   "w": "mesma",
+   "ini": 4.62,
+   "fim": 4.92,
+   "p": 1.0
+  },
+  {
+   "w": "caem",
+   "ini": 4.92,
+   "fim": 5.38,
+   "p": 0.8
+  },
+  {
+   "w": "abraçados.",
+   "ini": 5.38,
+   "fim": 6.08,
+   "p": 0.99
+  }
+ ]
+}

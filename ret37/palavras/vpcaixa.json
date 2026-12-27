@@ -1,0 +1,24 @@
+{
+ "roteiro": "",
+ "ouvido": "Está alto assim.",
+ "palavras": [
+  {
+   "w": "Está",
+   "ini": 1.24,
+   "fim": 2.08,
+   "p": 0.45
+  },
+  {
+   "w": "alto",
+   "ini": 2.08,
+   "fim": 2.26,
+   "p": 0.72
+  },
+  {
+   "w": "assim.",
+   "ini": 2.26,
+   "fim": 2.56,
+   "p": 0.88
+  }
+ ]
+}

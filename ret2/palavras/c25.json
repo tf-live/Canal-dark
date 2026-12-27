@@ -1,0 +1,126 @@
+{
+ "roteiro": "",
+ "ouvido": "Falar, vermiquiceiro. Primeiro a pilha, depois o pão, agora o apito. Microfone na frente da caixa, apita mais que juiz.",
+ "palavras": [
+  {
+   "w": "Falar,",
+   "ini": 0.0,
+   "fim": 0.76,
+   "p": 0.5
+  },
+  {
+   "w": "vermiquiceiro.",
+   "ini": 1.04,
+   "fim": 2.06,
+   "p": 0.56
+  },
+  {
+   "w": "Primeiro",
+   "ini": 2.44,
+   "fim": 2.98,
+   "p": 0.98
+  },
+  {
+   "w": "a",
+   "ini": 2.98,
+   "fim": 3.08,
+   "p": 0.56
+  },
+  {
+   "w": "pilha,",
+   "ini": 3.08,
+   "fim": 3.56,
+   "p": 0.99
+  },
+  {
+   "w": "depois",
+   "ini": 3.6,
+   "fim": 3.84,
+   "p": 1.0
+  },
+  {
+   "w": "o",
+   "ini": 3.84,
+   "fim": 4.12,
+   "p": 0.99
+  },
+  {
+   "w": "pão,",
+   "ini": 4.12,
+   "fim": 4.5,
+   "p": 0.98
+  },
+  {
+   "w": "agora",
+   "ini": 4.64,
+   "fim": 4.78,
+   "p": 0.99
+  },
+  {
+   "w": "o",
+   "ini": 4.78,
+   "fim": 4.98,
+   "p": 1.0
+  },
+  {
+   "w": "apito.",
+   "ini": 4.98,
+   "fim": 5.52,
+   "p": 0.95
+  },
+  {
+   "w": "Microfone",
+   "ini": 6.04,
+   "fim": 6.6,
+   "p": 0.91
+  },
+  {
+   "w": "na",
+   "ini": 6.6,
+   "fim": 6.76,
+   "p": 0.99
+  },
+  {
+   "w": "frente",
+   "ini": 6.76,
+   "fim": 7.0,
+   "p": 1.0
+  },
+  {
+   "w": "da",
+   "ini": 7.0,
+   "fim": 7.24,
+   "p": 1.0
+  },
+  {
+   "w": "caixa,",
+   "ini": 7.24,
+   "fim": 7.68,
+   "p": 1.0
+  },
+  {
+   "w": "apita",
+   "ini": 7.68,
+   "fim": 8.08,
+   "p": 0.97
+  },
+  {
+   "w": "mais",
+   "ini": 8.08,
+   "fim": 8.32,
+   "p": 0.95
+  },
+  {
+   "w": "que",
+   "ini": 8.32,
+   "fim": 8.5,
+   "p": 0.99
+  },
+  {
+   "w": "juiz.",
+   "ini": 8.5,
+   "fim": 9.04,
+   "p": 0.9
+  }
+ ]
+}

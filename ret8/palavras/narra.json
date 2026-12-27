@@ -1,0 +1,126 @@
+{
+ "roteiro": "",
+ "ouvido": "O presidente da firma conta o segredo do sucesso. E ninguém ouve. Olhe o pão, olhe o pãozinho quentinho, freguesia!",
+ "palavras": [
+  {
+   "w": "O",
+   "ini": 0.0,
+   "fim": 0.22,
+   "p": 0.94
+  },
+  {
+   "w": "presidente",
+   "ini": 0.22,
+   "fim": 0.7,
+   "p": 0.92
+  },
+  {
+   "w": "da",
+   "ini": 0.7,
+   "fim": 0.92,
+   "p": 0.92
+  },
+  {
+   "w": "firma",
+   "ini": 0.92,
+   "fim": 1.4,
+   "p": 0.99
+  },
+  {
+   "w": "conta",
+   "ini": 1.4,
+   "fim": 1.7,
+   "p": 0.65
+  },
+  {
+   "w": "o",
+   "ini": 1.7,
+   "fim": 1.86,
+   "p": 0.98
+  },
+  {
+   "w": "segredo",
+   "ini": 1.86,
+   "fim": 2.44,
+   "p": 0.98
+  },
+  {
+   "w": "do",
+   "ini": 2.44,
+   "fim": 2.52,
+   "p": 0.98
+  },
+  {
+   "w": "sucesso.",
+   "ini": 2.52,
+   "fim": 3.08,
+   "p": 1.0
+  },
+  {
+   "w": "E",
+   "ini": 3.5,
+   "fim": 3.7,
+   "p": 0.93
+  },
+  {
+   "w": "ninguém",
+   "ini": 3.7,
+   "fim": 4.06,
+   "p": 0.99
+  },
+  {
+   "w": "ouve.",
+   "ini": 4.06,
+   "fim": 4.72,
+   "p": 0.97
+  },
+  {
+   "w": "Olhe",
+   "ini": 4.98,
+   "fim": 5.34,
+   "p": 0.52
+  },
+  {
+   "w": "o",
+   "ini": 5.34,
+   "fim": 5.36,
+   "p": 0.99
+  },
+  {
+   "w": "pão,",
+   "ini": 5.36,
+   "fim": 5.88,
+   "p": 0.97
+  },
+  {
+   "w": "olhe",
+   "ini": 6.14,
+   "fim": 6.56,
+   "p": 0.85
+  },
+  {
+   "w": "o",
+   "ini": 6.56,
+   "fim": 6.56,
+   "p": 0.99
+  },
+  {
+   "w": "pãozinho",
+   "ini": 6.56,
+   "fim": 6.94,
+   "p": 0.96
+  },
+  {
+   "w": "quentinho,",
+   "ini": 6.94,
+   "fim": 7.7,
+   "p": 0.96
+  },
+  {
+   "w": "freguesia!",
+   "ini": 7.76,
+   "fim": 8.48,
+   "p": 0.74
+  }
+ ]
+}

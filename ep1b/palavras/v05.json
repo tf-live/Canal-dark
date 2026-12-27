@@ -1,0 +1,108 @@
+{
+ "roteiro": "",
+ "ouvido": "Enxugou? O senhor torceu e pôs para secar. Cadê a internet dedicada? E o mestre de cerimônias?",
+ "palavras": [
+  {
+   "w": "Enxugou?",
+   "ini": 0.0,
+   "fim": 1.08,
+   "p": 0.83
+  },
+  {
+   "w": "O",
+   "ini": 1.66,
+   "fim": 1.92,
+   "p": 0.98
+  },
+  {
+   "w": "senhor",
+   "ini": 1.92,
+   "fim": 2.14,
+   "p": 0.55
+  },
+  {
+   "w": "torceu",
+   "ini": 2.14,
+   "fim": 2.72,
+   "p": 0.99
+  },
+  {
+   "w": "e",
+   "ini": 2.72,
+   "fim": 2.92,
+   "p": 0.99
+  },
+  {
+   "w": "pôs",
+   "ini": 2.92,
+   "fim": 3.18,
+   "p": 0.91
+  },
+  {
+   "w": "para",
+   "ini": 3.18,
+   "fim": 3.3,
+   "p": 0.63
+  },
+  {
+   "w": "secar.",
+   "ini": 3.3,
+   "fim": 3.82,
+   "p": 1.0
+  },
+  {
+   "w": "Cadê",
+   "ini": 4.9,
+   "fim": 5.24,
+   "p": 0.98
+  },
+  {
+   "w": "a",
+   "ini": 5.24,
+   "fim": 5.34,
+   "p": 1.0
+  },
+  {
+   "w": "internet",
+   "ini": 5.34,
+   "fim": 5.74,
+   "p": 0.93
+  },
+  {
+   "w": "dedicada?",
+   "ini": 5.74,
+   "fim": 6.46,
+   "p": 1.0
+  },
+  {
+   "w": "E",
+   "ini": 7.42,
+   "fim": 7.6,
+   "p": 0.93
+  },
+  {
+   "w": "o",
+   "ini": 7.6,
+   "fim": 7.68,
+   "p": 0.99
+  },
+  {
+   "w": "mestre",
+   "ini": 7.68,
+   "fim": 8.1,
+   "p": 0.85
+  },
+  {
+   "w": "de",
+   "ini": 8.1,
+   "fim": 8.2,
+   "p": 1.0
+  },
+  {
+   "w": "cerimônias?",
+   "ini": 8.2,
+   "fim": 8.92,
+   "p": 0.98
+  }
+ ]
+}

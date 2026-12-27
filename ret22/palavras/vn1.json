@@ -1,0 +1,78 @@
+{
+ "roteiro": "",
+ "ouvido": "Primeiro da lista, pilha nova para o microfone. Cadê seu Muki Hanna?",
+ "palavras": [
+  {
+   "w": "Primeiro",
+   "ini": 0.0,
+   "fim": 0.86,
+   "p": 0.84
+  },
+  {
+   "w": "da",
+   "ini": 0.86,
+   "fim": 1.0,
+   "p": 0.99
+  },
+  {
+   "w": "lista,",
+   "ini": 1.0,
+   "fim": 1.4,
+   "p": 1.0
+  },
+  {
+   "w": "pilha",
+   "ini": 2.1,
+   "fim": 2.58,
+   "p": 0.97
+  },
+  {
+   "w": "nova",
+   "ini": 2.58,
+   "fim": 3.02,
+   "p": 0.98
+  },
+  {
+   "w": "para",
+   "ini": 3.02,
+   "fim": 3.28,
+   "p": 0.52
+  },
+  {
+   "w": "o",
+   "ini": 3.28,
+   "fim": 3.4,
+   "p": 0.97
+  },
+  {
+   "w": "microfone.",
+   "ini": 3.4,
+   "fim": 4.24,
+   "p": 0.93
+  },
+  {
+   "w": "Cadê",
+   "ini": 5.02,
+   "fim": 5.82,
+   "p": 0.97
+  },
+  {
+   "w": "seu",
+   "ini": 5.82,
+   "fim": 5.98,
+   "p": 0.99
+  },
+  {
+   "w": "Muki",
+   "ini": 5.98,
+   "fim": 6.3,
+   "p": 0.31
+  },
+  {
+   "w": "Hanna?",
+   "ini": 6.3,
+   "fim": 6.68,
+   "p": 0.63
+  }
+ ]
+}

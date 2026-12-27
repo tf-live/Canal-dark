@@ -1,0 +1,90 @@
+{
+ "roteiro": "O senhor Muki Rana falou: Zé, te ligo em cinco minutinhos. Isso foi em janeiro.",
+ "ouvido": "O Sr. Mukirana falou Zé, te ligo em cinco minutinhos Isso foi em janeiro",
+ "palavras": [
+  {
+   "w": "O",
+   "ini": 0.0,
+   "fim": 0.4,
+   "p": 0.78
+  },
+  {
+   "w": "Sr.",
+   "ini": 0.4,
+   "fim": 0.64,
+   "p": 0.17
+  },
+  {
+   "w": "Mukirana",
+   "ini": 0.82,
+   "fim": 1.28,
+   "p": 0.82
+  },
+  {
+   "w": "falou",
+   "ini": 1.28,
+   "fim": 1.66,
+   "p": 0.99
+  },
+  {
+   "w": "Zé,",
+   "ini": 2.44,
+   "fim": 3.12,
+   "p": 0.6
+  },
+  {
+   "w": "te",
+   "ini": 3.68,
+   "fim": 3.96,
+   "p": 0.93
+  },
+  {
+   "w": "ligo",
+   "ini": 3.96,
+   "fim": 4.18,
+   "p": 0.96
+  },
+  {
+   "w": "em",
+   "ini": 4.18,
+   "fim": 4.3,
+   "p": 1.0
+  },
+  {
+   "w": "cinco",
+   "ini": 4.3,
+   "fim": 4.6,
+   "p": 0.63
+  },
+  {
+   "w": "minutinhos",
+   "ini": 4.6,
+   "fim": 5.28,
+   "p": 1.0
+  },
+  {
+   "w": "Isso",
+   "ini": 6.04,
+   "fim": 6.72,
+   "p": 0.24
+  },
+  {
+   "w": "foi",
+   "ini": 6.72,
+   "fim": 6.98,
+   "p": 1.0
+  },
+  {
+   "w": "em",
+   "ini": 6.98,
+   "fim": 7.12,
+   "p": 1.0
+  },
+  {
+   "w": "janeiro",
+   "ini": 7.12,
+   "fim": 7.66,
+   "p": 0.98
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "roteiro": "",
+ "ouvido": "Microfone passou da linha da caixa? Olha o pão! Olha o pãozinho quentinho, freguesia!",
+ "palavras": [
+  {
+   "w": "Microfone",
+   "ini": 0.0,
+   "fim": 0.58,
+   "p": 0.72
+  },
+  {
+   "w": "passou",
+   "ini": 0.58,
+   "fim": 0.78,
+   "p": 0.97
+  },
+  {
+   "w": "da",
+   "ini": 0.78,
+   "fim": 0.98,
+   "p": 0.97
+  },
+  {
+   "w": "linha",
+   "ini": 0.98,
+   "fim": 1.12,
+   "p": 1.0
+  },
+  {
+   "w": "da",
+   "ini": 1.12,
+   "fim": 1.24,
+   "p": 0.99
+  },
+  {
+   "w": "caixa?",
+   "ini": 1.24,
+   "fim": 1.68,
+   "p": 1.0
+  },
+  {
+   "w": "Olha",
+   "ini": 1.96,
+   "fim": 2.26,
+   "p": 0.82
+  },
+  {
+   "w": "o",
+   "ini": 2.26,
+   "fim": 2.44,
+   "p": 0.99
+  },
+  {
+   "w": "pão!",
+   "ini": 2.44,
+   "fim": 3.1,
+   "p": 0.96
+  },
+  {
+   "w": "Olha",
+   "ini": 3.26,
+   "fim": 3.58,
+   "p": 0.98
+  },
+  {
+   "w": "o",
+   "ini": 3.58,
+   "fim": 3.68,
+   "p": 0.98
+  },
+  {
+   "w": "pãozinho",
+   "ini": 3.68,
+   "fim": 4.08,
+   "p": 0.99
+  },
+  {
+   "w": "quentinho,",
+   "ini": 4.08,
+   "fim": 4.92,
+   "p": 0.94
+  },
+  {
+   "w": "freguesia!",
+   "ini": 5.04,
+   "fim": 5.88,
+   "p": 0.67
+  }
+ ]
+}

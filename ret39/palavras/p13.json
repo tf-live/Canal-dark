@@ -1,0 +1,60 @@
+{
+ "roteiro": "",
+ "ouvido": "Pera lá, primeiro dia e largar um menino sozinho?",
+ "palavras": [
+  {
+   "w": "Pera",
+   "ini": 0.0,
+   "fim": 0.84,
+   "p": 0.71
+  },
+  {
+   "w": "lá,",
+   "ini": 0.84,
+   "fim": 1.12,
+   "p": 0.96
+  },
+  {
+   "w": "primeiro",
+   "ini": 1.62,
+   "fim": 2.12,
+   "p": 0.91
+  },
+  {
+   "w": "dia",
+   "ini": 2.12,
+   "fim": 2.68,
+   "p": 1.0
+  },
+  {
+   "w": "e",
+   "ini": 2.68,
+   "fim": 3.1,
+   "p": 0.69
+  },
+  {
+   "w": "largar",
+   "ini": 3.1,
+   "fim": 3.5,
+   "p": 0.98
+  },
+  {
+   "w": "um",
+   "ini": 3.5,
+   "fim": 3.7,
+   "p": 0.74
+  },
+  {
+   "w": "menino",
+   "ini": 3.7,
+   "fim": 4.04,
+   "p": 1.0
+  },
+  {
+   "w": "sozinho?",
+   "ini": 4.04,
+   "fim": 4.68,
+   "p": 0.99
+  }
+ ]
+}

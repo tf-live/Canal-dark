@@ -1,0 +1,24 @@
+{
+ "roteiro": "",
+ "ouvido": "Segura a tela!",
+ "palavras": [
+  {
+   "w": "Segura",
+   "ini": 2.06,
+   "fim": 3.12,
+   "p": 0.94
+  },
+  {
+   "w": "a",
+   "ini": 3.12,
+   "fim": 3.36,
+   "p": 0.65
+  },
+  {
+   "w": "tela!",
+   "ini": 3.36,
+   "fim": 3.78,
+   "p": 0.98
+  }
+ ]
+}

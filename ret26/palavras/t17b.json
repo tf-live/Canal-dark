@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "Primeira vez que eu agradeço!",
+ "palavras": [
+  {
+   "w": "Primeira",
+   "ini": 0.0,
+   "fim": 0.58,
+   "p": 0.87
+  },
+  {
+   "w": "vez",
+   "ini": 0.58,
+   "fim": 0.84,
+   "p": 0.99
+  },
+  {
+   "w": "que",
+   "ini": 0.84,
+   "fim": 1.04,
+   "p": 1.0
+  },
+  {
+   "w": "eu",
+   "ini": 1.04,
+   "fim": 1.1,
+   "p": 0.8
+  },
+  {
+   "w": "agradeço!",
+   "ini": 1.1,
+   "fim": 1.76,
+   "p": 0.99
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Zé, o presidente travou! Faz alguma coisa!",
+ "palavras": [
+  {
+   "w": "Zé,",
+   "ini": 0.0,
+   "fim": 0.84,
+   "p": 0.87
+  },
+  {
+   "w": "o",
+   "ini": 2.18,
+   "fim": 2.88,
+   "p": 0.97
+  },
+  {
+   "w": "presidente",
+   "ini": 2.88,
+   "fim": 3.4,
+   "p": 0.9
+  },
+  {
+   "w": "travou!",
+   "ini": 3.4,
+   "fim": 4.06,
+   "p": 0.98
+  },
+  {
+   "w": "Faz",
+   "ini": 4.5,
+   "fim": 4.64,
+   "p": 0.97
+  },
+  {
+   "w": "alguma",
+   "ini": 4.64,
+   "fim": 4.98,
+   "p": 1.0
+  },
+  {
+   "w": "coisa!",
+   "ini": 4.98,
+   "fim": 5.46,
+   "p": 1.0
+  }
+ ]
+}

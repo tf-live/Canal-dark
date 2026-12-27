@@ -1,0 +1,42 @@
+{
+ "roteiro": "",
+ "ouvido": "É que a calculadora estava fraca.",
+ "palavras": [
+  {
+   "w": "É",
+   "ini": 1.42,
+   "fim": 1.94,
+   "p": 0.57
+  },
+  {
+   "w": "que",
+   "ini": 1.94,
+   "fim": 2.02,
+   "p": 1.0
+  },
+  {
+   "w": "a",
+   "ini": 2.02,
+   "fim": 2.14,
+   "p": 0.99
+  },
+  {
+   "w": "calculadora",
+   "ini": 2.14,
+   "fim": 2.66,
+   "p": 1.0
+  },
+  {
+   "w": "estava",
+   "ini": 2.66,
+   "fim": 2.92,
+   "p": 0.91
+  },
+  {
+   "w": "fraca.",
+   "ini": 2.92,
+   "fim": 3.48,
+   "p": 0.99
+  }
+ ]
+}

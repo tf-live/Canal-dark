@@ -1,0 +1,30 @@
+{
+ "roteiro": "",
+ "ouvido": "Está falando com ele.",
+ "palavras": [
+  {
+   "w": "Está",
+   "ini": 2.02,
+   "fim": 2.9,
+   "p": 0.3
+  },
+  {
+   "w": "falando",
+   "ini": 2.9,
+   "fim": 3.34,
+   "p": 0.98
+  },
+  {
+   "w": "com",
+   "ini": 3.34,
+   "fim": 3.6,
+   "p": 1.0
+  },
+  {
+   "w": "ele.",
+   "ini": 3.6,
+   "fim": 4.0,
+   "p": 0.98
+  }
+ ]
+}

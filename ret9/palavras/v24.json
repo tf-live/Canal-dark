@@ -1,0 +1,42 @@
+{
+ "roteiro": "",
+ "ouvido": "O grande segredo do sucesso da...",
+ "palavras": [
+  {
+   "w": "O",
+   "ini": 0.0,
+   "fim": 0.66,
+   "p": 0.74
+  },
+  {
+   "w": "grande",
+   "ini": 0.66,
+   "fim": 0.98,
+   "p": 0.82
+  },
+  {
+   "w": "segredo",
+   "ini": 0.98,
+   "fim": 1.76,
+   "p": 1.0
+  },
+  {
+   "w": "do",
+   "ini": 1.76,
+   "fim": 1.84,
+   "p": 0.99
+  },
+  {
+   "w": "sucesso",
+   "ini": 1.84,
+   "fim": 2.44,
+   "p": 0.98
+  },
+  {
+   "w": "da...",
+   "ini": 2.44,
+   "fim": 2.92,
+   "p": 0.75
+  }
+ ]
+}

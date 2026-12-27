@@ -1,0 +1,18 @@
+{
+ "pedido": "ret43",
+ "inicio": "2026-12-27T08:58:28",
+ "itens": [
+  {
+   "item": "vp04b.mp4",
+   "tipo": "busca",
+   "ok": true,
+   "bytes": 1684069
+  }
+ ],
+ "previsto_usd": 0,
+ "ja_prontos": 0,
+ "gasto_no_mes_usd": 0.0,
+ "situacao": "ok",
+ "detalhe": "nada novo para gerar no Google",
+ "fim": "2026-12-27T08:58:29"
+}

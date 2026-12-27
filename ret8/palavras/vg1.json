@@ -1,0 +1,24 @@
+{
+ "roteiro": "",
+ "ouvido": "Daqui tá saindo.",
+ "palavras": [
+  {
+   "w": "Daqui",
+   "ini": 2.06,
+   "fim": 2.82,
+   "p": 0.74
+  },
+  {
+   "w": "tá",
+   "ini": 2.82,
+   "fim": 2.98,
+   "p": 0.46
+  },
+  {
+   "w": "saindo.",
+   "ini": 2.98,
+   "fim": 3.42,
+   "p": 1.0
+  }
+ ]
+}

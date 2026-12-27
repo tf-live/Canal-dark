@@ -1,0 +1,30 @@
+{
+ "roteiro": "",
+ "ouvido": "Mas acertei em cheio.",
+ "palavras": [
+  {
+   "w": "Mas",
+   "ini": 0.0,
+   "fim": 1.4,
+   "p": 0.67
+  },
+  {
+   "w": "acertei",
+   "ini": 1.4,
+   "fim": 1.92,
+   "p": 0.85
+  },
+  {
+   "w": "em",
+   "ini": 1.92,
+   "fim": 1.94,
+   "p": 0.9
+  },
+  {
+   "w": "cheio.",
+   "ini": 1.94,
+   "fim": 2.38,
+   "p": 1.0
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "roteiro": "",
+ "ouvido": "Falar a turma da técnica. Dois microfones, zero pilha.",
+ "palavras": [
+  {
+   "w": "Falar",
+   "ini": 0.0,
+   "fim": 0.56,
+   "p": 0.72
+  },
+  {
+   "w": "a",
+   "ini": 0.56,
+   "fim": 0.74,
+   "p": 0.8
+  },
+  {
+   "w": "turma",
+   "ini": 0.74,
+   "fim": 1.12,
+   "p": 0.98
+  },
+  {
+   "w": "da",
+   "ini": 1.12,
+   "fim": 1.22,
+   "p": 1.0
+  },
+  {
+   "w": "técnica.",
+   "ini": 1.22,
+   "fim": 1.9,
+   "p": 0.99
+  },
+  {
+   "w": "Dois",
+   "ini": 2.28,
+   "fim": 2.78,
+   "p": 0.88
+  },
+  {
+   "w": "microfones,",
+   "ini": 2.78,
+   "fim": 3.62,
+   "p": 0.9
+  },
+  {
+   "w": "zero",
+   "ini": 4.02,
+   "fim": 4.36,
+   "p": 0.69
+  },
+  {
+   "w": "pilha.",
+   "ini": 4.36,
+   "fim": 4.96,
+   "p": 0.98
+  }
+ ]
+}

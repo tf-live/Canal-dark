@@ -1,0 +1,36 @@
+{
+ "roteiro": "",
+ "ouvido": "E era isso. Muito obrigado.",
+ "palavras": [
+  {
+   "w": "E",
+   "ini": 0.0,
+   "fim": 0.5,
+   "p": 0.81
+  },
+  {
+   "w": "era",
+   "ini": 0.5,
+   "fim": 0.74,
+   "p": 0.98
+  },
+  {
+   "w": "isso.",
+   "ini": 0.74,
+   "fim": 1.18,
+   "p": 0.98
+  },
+  {
+   "w": "Muito",
+   "ini": 2.36,
+   "fim": 2.62,
+   "p": 0.98
+  },
+  {
+   "w": "obrigado.",
+   "ini": 2.62,
+   "fim": 3.08,
+   "p": 0.99
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "roteiro": "",
+ "ouvido": "esse ali já estava congelado quando eu cheguei",
+ "palavras": [
+  {
+   "w": "esse",
+   "ini": 3.24,
+   "fim": 3.74,
+   "p": 0.15
+  },
+  {
+   "w": "ali",
+   "ini": 3.74,
+   "fim": 4.0,
+   "p": 0.83
+  },
+  {
+   "w": "já",
+   "ini": 4.0,
+   "fim": 4.24,
+   "p": 0.96
+  },
+  {
+   "w": "estava",
+   "ini": 4.24,
+   "fim": 4.48,
+   "p": 0.78
+  },
+  {
+   "w": "congelado",
+   "ini": 4.48,
+   "fim": 5.28,
+   "p": 1.0
+  },
+  {
+   "w": "quando",
+   "ini": 5.28,
+   "fim": 5.52,
+   "p": 0.96
+  },
+  {
+   "w": "eu",
+   "ini": 5.52,
+   "fim": 5.66,
+   "p": 0.98
+  },
+  {
+   "w": "cheguei",
+   "ini": 5.66,
+   "fim": 6.26,
+   "p": 1.0
+  }
+ ]
+}

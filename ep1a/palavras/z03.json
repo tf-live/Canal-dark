@@ -1,0 +1,48 @@
+{
+ "roteiro": "",
+ "ouvido": "Sr. Muque, aquela foto não era filtro?",
+ "palavras": [
+  {
+   "w": "Sr.",
+   "ini": 0.0,
+   "fim": 1.08,
+   "p": 0.1
+  },
+  {
+   "w": "Muque,",
+   "ini": 1.32,
+   "fim": 1.76,
+   "p": 0.67
+  },
+  {
+   "w": "aquela",
+   "ini": 2.76,
+   "fim": 3.14,
+   "p": 0.99
+  },
+  {
+   "w": "foto",
+   "ini": 3.14,
+   "fim": 3.54,
+   "p": 1.0
+  },
+  {
+   "w": "não",
+   "ini": 3.54,
+   "fim": 3.74,
+   "p": 0.99
+  },
+  {
+   "w": "era",
+   "ini": 3.74,
+   "fim": 3.94,
+   "p": 1.0
+  },
+  {
+   "w": "filtro?",
+   "ini": 3.94,
+   "fim": 4.52,
+   "p": 0.98
+  }
+ ]
+}

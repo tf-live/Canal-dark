@@ -1,0 +1,18 @@
+{
+ "roteiro": "",
+ "ouvido": "Pera Uau!",
+ "palavras": [
+  {
+   "w": "Pera",
+   "ini": 1.08,
+   "fim": 1.92,
+   "p": 0.48
+  },
+  {
+   "w": "Uau!",
+   "ini": 1.92,
+   "fim": 2.26,
+   "p": 0.48
+  }
+ ]
+}

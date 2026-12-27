@@ -1,0 +1,108 @@
+{
+ "roteiro": "",
+ "ouvido": "O outro ator pediu caixezé, mandei trocar, pão amanhecido sai pela metade do preço, enxuguei a proposta.",
+ "palavras": [
+  {
+   "w": "O",
+   "ini": 1.14,
+   "fim": 1.9,
+   "p": 0.69
+  },
+  {
+   "w": "outro",
+   "ini": 1.9,
+   "fim": 2.18,
+   "p": 1.0
+  },
+  {
+   "w": "ator",
+   "ini": 2.18,
+   "fim": 2.56,
+   "p": 0.99
+  },
+  {
+   "w": "pediu",
+   "ini": 2.56,
+   "fim": 2.88,
+   "p": 0.97
+  },
+  {
+   "w": "caixezé,",
+   "ini": 2.88,
+   "fim": 3.7,
+   "p": 0.55
+  },
+  {
+   "w": "mandei",
+   "ini": 3.92,
+   "fim": 4.32,
+   "p": 0.81
+  },
+  {
+   "w": "trocar,",
+   "ini": 4.32,
+   "fim": 4.76,
+   "p": 1.0
+  },
+  {
+   "w": "pão",
+   "ini": 5.3,
+   "fim": 5.62,
+   "p": 0.88
+  },
+  {
+   "w": "amanhecido",
+   "ini": 5.62,
+   "fim": 6.38,
+   "p": 0.95
+  },
+  {
+   "w": "sai",
+   "ini": 6.38,
+   "fim": 6.7,
+   "p": 0.93
+  },
+  {
+   "w": "pela",
+   "ini": 6.7,
+   "fim": 6.96,
+   "p": 1.0
+  },
+  {
+   "w": "metade",
+   "ini": 6.96,
+   "fim": 7.4,
+   "p": 1.0
+  },
+  {
+   "w": "do",
+   "ini": 7.4,
+   "fim": 7.58,
+   "p": 1.0
+  },
+  {
+   "w": "preço,",
+   "ini": 7.58,
+   "fim": 8.0,
+   "p": 0.99
+  },
+  {
+   "w": "enxuguei",
+   "ini": 8.38,
+   "fim": 8.98,
+   "p": 0.9
+  },
+  {
+   "w": "a",
+   "ini": 8.98,
+   "fim": 9.04,
+   "p": 0.98
+  },
+  {
+   "w": "proposta.",
+   "ini": 9.04,
+   "fim": 9.68,
+   "p": 1.0
+  }
+ ]
+}
