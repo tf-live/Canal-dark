@@ -133,3 +133,18 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - Pauta pronta e com ângulo definido em `fabrica/pautas/2026-12-31-datas-marcadas.md` ("o que já está marcado no calendário do céu e do mundo, com dia e hora"). **Conferir o tema contra as altas antes de produzir** — pauta velha não dispensa a checagem de busca (lição 1).
 - Pendência herdada do MERS que continua aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo bVUvrz-9hDA (lição 7 dos Shorts do MERS).
 - Olhar de perto: o vidIQ classifica `vksvPDAUIsI` (9min19, longo, agendado antes da fábrica) como `videoType: "short"`, o que não acontece com nenhum outro longo do canal. Pode ser só mania do vidIQ, mas se for formato vertical num vídeo de 9 minutos, vale o Tiago saber. **Não mexi**: vídeo já agendado não se altera.
+
+## 2026-12-28 — rodada aberta e pausada pelo Tiago
+
+- 00:47 | datas-marcadas | decisão | a produção do vídeo de 31/12 abria hoje (`producao_a_partir_de: 2026-12-28`, 3 dias antes, como manda a seção 2 do FABRICA.md e o recado que a rodada de 27/12 deixou). Marquei `em_producao` e mandei para o repositório, para não haver duas rodadas no mesmo vídeo.
+- 00:50 | datas-marcadas | tema | **Conferência contra as altas (lição 1), feita antes de produzir.** Google Trends BR, 7 dias: harry potter série (500 mil+), clint eastwood (200 mil+), futebol, mega da virada (200 mil+), alerta vermelho onda de calor (200 mil+). Nada de 2027 na lista. Mega da Virada e calor extremo já estavam fora pela seção 4; Harry Potter é marca viva, sem imagem de licença livre, e fica fora.
+- 00:52 | datas-marcadas | tema | vidIQ, `eclipse 2027`: volume 74/100, concorrência 42 (média), ~85 mil buscas/mês no mundo e **23.556 no Brasil, que é o maior mercado da palavra (29%)**. A imprensa brasileira está publicando em série sobre "o eclipse mais longo do século" nesta semana. **Pauta confirmada**, com o eclipse de 2/8/2027 como âncora e o título puxando por ele.
+- 01:00 | — | pausa | **O Tiago mandou pausar** ("vamos para o próximos 5 dias. hoje vamos pausar"). Parei antes da apuração, sem gastar ElevenLabs e sem tocar em nada já agendado. O 31/12 voltou para `pauta` (tirei o `em_producao`/`desde`, senão a rodada de amanhã leria "sessão morreu no caminho" e assumiria sozinha).
+- 01:00 | — | gasto | 5 créditos do vidIQ (uma pesquisa de palavra-chave). ElevenLabs: nada.
+- 01:00 | — | saldo | **vidIQ: 88 créditos**, e não os 1.266 anotados ontem — o balde renovável está zerado (0 de 6.000) e só renova em **23/01/2027**; os 88 são bônus, que não renovam. ElevenLabs: 108.652 letras (70%), renova em 20/01/2027. Envio, capa, rascunho, publicação e conferência pelo vidIQ custam **0 crédito**; o que custa é transcrição (5) e pesquisa (5), então um vídeo inteiro ainda cabe.
+
+### Lições desta rodada
+
+1. 28/12: o **navegador na nuvem não alcança mais `trends.google.com`** nesta sessão (`connect_rejected`, HTTP 403: a lista de domínios liberados da conta não inclui o host). A lista "Em alta" veio pelo WebFetch, que passa por outro caminho. Quem for conferir as altas: tente o WebFetch primeiro e não perca tempo com o Playwright.
+2. 28/12: **conferir o saldo do vidIQ no começo da rodada**, não no fim. O número do diário de ontem (1.266) não valia mais hoje, e é o saldo que decide se dá para transcrever as bases.
+3. 28/12: marcar `em_producao` é barato, mas **desmarcar é obrigatório** se a rodada parar por fora (pausa do Tiago, trava): `em_producao` parado vira "assuma de onde parou" para a rodada seguinte.

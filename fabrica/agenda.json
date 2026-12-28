@@ -33,11 +33,10 @@
     {
       "dia": "2026-12-31",
       "tema": "2027: o que já tem data marcada",
-      "estado": "em_producao",
-      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data. Dia corrigido de 01/01 para 31/12 em 27/12: a grade de 5 dias a partir de 26/12 cai em 31/12, e 01/01 deixaria so 4 dias para o video de 05/01. Conferir o tema contra as altas antes de produzir.",
+      "estado": "pauta",
+      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data. Dia corrigido de 01/01 para 31/12 em 27/12: a grade de 5 dias a partir de 26/12 cai em 31/12, e 01/01 deixaria so 4 dias para o video de 05/01. TEMA JA CONFERIDO CONTRA AS ALTAS EM 28/12 (ver diario): 'eclipse 2027' tem volume 74/100 e o Brasil e o maior mercado, ~23,5 mil buscas/mes. Producao PAUSADA pelo Tiago em 28/12 as 01h.",
       "producao_a_partir_de": "2026-12-28",
-      "pauta": "fabrica/pautas/2026-12-31-datas-marcadas.md",
-      "desde": "2026-12-28T00:47-03:00"
+      "pauta": "fabrica/pautas/2026-12-31-datas-marcadas.md"
     },
     {
       "dia": "2027-01-05",
@@ -130,7 +129,7 @@
   "proximo": {
     "dia": "2026-12-31",
     "tema": "2027: o que já tem data marcada",
-    "estado": "em_producao",
-    "nota": "producao abre em 28/12 (3 dias antes). Pauta pronta em fabrica/pautas/2026-12-31-datas-marcadas.md."
+    "estado": "pauta",
+    "nota": "producao aberta desde 28/12, mas PAUSADA pelo Tiago em 28/12 ('hoje vamos pausar'). Pauta pronta e tema ja conferido contra as altas em fabrica/pautas/2026-12-31-datas-marcadas.md."
   }
 }
