@@ -1,0 +1,1160 @@
+{
+ "titulo": "EUA x Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P",
+  "nara": "tafm7ExcoJRarAhYvRDv",
+  "nino": "zJ72ys7tsUtDi2rbhNPg",
+  "teo": "7i7dgyCkKt4c16dLtwT3"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly",
+  "nara": "Dra. Nara",
+  "nino": "Vô Nino",
+  "teo": "Téo"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Havana, 28 de dezembro de 2026. Faltam três minutos pras duas da manhã.",
+   "fala_voz": "Havana, vinte e oito de dezembro de dois mil e vinte e seis. Faltam três minutos pras duas da manhã.",
+   "pausa": 0.5,
+   "cena": 1,
+   "secao": "gancho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quatro caças americanos soltam bombas no porto da capital de Cuba.",
+   "fala_voz": "Quatro caças americanos soltam bombas no porto da capital de Cuba.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo americano diz que destruiu uma fábrica de drones. E que quer ver o povo cubano livre.",
+   "fala_voz": "O governo americano diz que destruiu uma fábrica de drones. E que quer ver o povo cubano livre.",
+   "pausa": 0.4,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo cubano diz que é tudo falso.",
+   "fala_voz": "O governo cubano diz que é tudo falso.",
+   "pausa": 0.7,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que, duas semanas antes das bombas, um jornal americano tinha publicado outra história.",
+   "fala_voz": "Só que, duas semanas antes das bombas, um jornal americano tinha publicado outra história.",
+   "pausa": 0.4,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Meses de reunião secreta entre os dois países. E na mesa, segundo o jornal, estavam porto, mina, petróleo e turismo.",
+   "fala_voz": "Meses de reunião secreta entre os dois países. E na mesa, segundo o jornal, estavam porto, mina, petróleo e turismo.",
+   "pausa": 1.0,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então bora por partes. Como essa briga começou? Tem dinheiro por trás?",
+   "fala_voz": "Então bora por partes. Como essa briga começou? Tem dinheiro por trás?",
+   "pausa": 0.3,
+   "cena": 2,
+   "secao": "promessa"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem pode entrar do lado de Cuba? E o que sobra pro Brasil?",
+   "fala_voz": "Quem pode entrar do lado de Cuba? E o que sobra pro Brasil?",
+   "pausa": 0.5,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aviso logo: aqui não tem torcida. Tem data, tem número e tem fonte.",
+   "fala_voz": "Aviso logo: aqui não tem torcida. Tem data, tem número e tem fonte.",
+   "pausa": 0.4,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tudo aqui vale até 30 de dezembro de 2026. A história tá andando.",
+   "fala_voz": "E tudo aqui vale até trinta de dezembro, de dois mil e vinte e seis. A história tá andando.",
+   "pausa": 0.5,
+   "cena": 2
+  },
+  {
+   "voz": "polly",
+   "fala": "Tá, mas essa briga é de agora?",
+   "fala_voz": "Tá, mas essa briga é de agora?",
+   "pausa": 0.3,
+   "cena": 2
+  },
+  {
+   "voz": "nino",
+   "fala": "De agora? Ela é mais velha que eu.",
+   "fala_voz": "De agora? Ela é mais velha que eu.",
+   "pausa": 0.8,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Volta pro mesmo porto de Havana. Só que em 1898.",
+   "fala_voz": "Volta pro mesmo porto de Havana. Só que em mil oitocentos e noventa e oito.",
+   "pausa": 0.5,
+   "cena": 3,
+   "secao": "porto"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba era colônia da Espanha e lutava pela independência.",
+   "fala_voz": "Cuba era colônia da Espanha e lutava pela independência.",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em fevereiro, um navio de guerra americano, o Maine, explode ali no porto.",
+   "fala_voz": "Em fevereiro, um navio de guerra americano, o Mêin, explode ali no porto.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi o estopim. Os Estados Unidos entram na guerra, e a Espanha perde.",
+   "fala_voz": "Foi o estopim. Os Estados Unidos entram na guerra, e a Espanha perde.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba se livra dos espanhóis... e fica ocupada por tropas americanas.",
+   "fala_voz": "Cuba se livra dos espanhóis... e fica ocupada por tropas americanas.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra tropa ir embora, veio uma condição.",
+   "fala_voz": "Pra tropa ir embora, veio uma condição.",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba tinha que copiar na própria Constituição um texto escrito em Washington.",
+   "fala_voz": "Cuba tinha que copiar na própria Constituição um texto escrito em Washington.",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Era a Emenda Platt: os americanos ganhavam o direito de intervir na ilha, e de montar bases navais.",
+   "fala_voz": "Era a Emenda Platt: os americanos ganhavam o direito de intervir na ilha, e de montar bases navais.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os cubanos recusaram. Depois aceitaram, em 1901. Era isso, ou a tropa ficava.",
+   "fala_voz": "Os cubanos recusaram. Depois aceitaram, em mil novecentos e um. Era isso, ou a tropa ficava.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dois anos depois nasce a base de Guantánamo. Aluguel combinado: 2 mil dólares por ano, em moedas de ouro.",
+   "fala_voz": "Dois anos depois nasce a base de Guantánamo. Aluguel combinado: dois mil dólares por ano, em moedas de ouro.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "tico",
+   "fala": "E hoje, quanto tá?",
+   "fala_voz": "E hoje, quanto tá?",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "4.085 dólares. Por ano. Dá menos de 2 mil reais por mês, por uma base militar.",
+   "fala_voz": "Quatro mil e oitenta e cinco dólares. Por ano. Dá menos de dois mil reais por mês, por uma base militar.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "O cheque sai todo ano. Só que Cuba não desconta.",
+   "fala_voz": "O cheque sai todo ano. Só que Cuba não desconta.",
+   "pausa": 0.4,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "O próprio Fidel Castro contou: só o de 1959 foi descontado, e por confusão. O resto ficou guardado.",
+   "fala_voz": "O próprio Fidel Castro contou: só o de mil novecentos e cinquenta e nove foi descontado, e por confusão. O resto ficou guardado.",
+   "pausa": 0.5,
+   "cena": 3
+  },
+  {
+   "voz": "teo",
+   "fala": "Peraí. Bombardearam um país onde eles pagam aluguel?",
+   "fala_voz": "Peraí. Bombardearam um país onde eles pagam aluguel?",
+   "pausa": 0.3,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pagam. Guarda essa gaveta de cheques, que ela volta no final.",
+   "fala_voz": "Pagam. Guarda essa gaveta de cheques, que ela volta no final.",
+   "pausa": 0.9,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora pula pros anos 50. Quem era o dono de Cuba?",
+   "fala_voz": "Agora pula pros anos cinquenta. Quem era o dono de Cuba?",
+   "pausa": 0.4,
+   "cena": 4,
+   "secao": "dono"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem responde é um senador americano em campanha, em 1960. O nome dele: John Kennedy.",
+   "fala_voz": "Quem responde é um senador americano em campanha, em mil novecentos e sessenta. O nome dele: John Kennedy.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Num discurso, ele fez a conta. Empresas americanas tinham 40% das terras de cana.",
+   "fala_voz": "Num discurso, ele fez a conta. Empresas americanas tinham quarenta por cento das terras de cana.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "90% das minas. 80% dos serviços, como luz e telefone. E quase todo o petróleo.",
+   "fala_voz": "Noventa por cento das minas. Oitenta por cento dos serviços, como luz e telefone. E quase todo o petróleo.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E contou que a companhia telefônica, americana, deu um presente pro ditador Batista.",
+   "fala_voz": "E contou que a companhia telefônica, americana, deu um presente pro ditador Batista.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um telefone de ouro. Agradecimento por um aumento na tarifa.",
+   "fala_voz": "Um telefone de ouro. Agradecimento por um aumento na tarifa.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "polly",
+   "fala": "Telefone de ouro?!",
+   "fala_voz": "Telefone de ouro?!",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "De ouro. E em 1959 a revolução de Fidel Castro derruba Batista.",
+   "fala_voz": "De ouro. E em mil novecentos e cinquenta e nove, a revolução de Fidel Castro derruba Batista.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Logo depois, o novo governo toma as empresas americanas. Usina, refinaria, banco, hotel.",
+   "fala_voz": "Logo depois, o novo governo toma as empresas americanas. Usina, refinaria, banco, hotel.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo americano registrou o prejuízo numa lista oficial: 5.913 pedidos de indenização aceitos.",
+   "fala_voz": "O governo americano registrou o prejuízo numa lista oficial: cinco mil, novecentos e treze pedidos de indenização aceitos.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Valor da época: 1 bilhão e 900 milhões de dólares.",
+   "fala_voz": "Valor da época: um bilhão e novecentos milhões de dólares.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nunca foi pago. Anota esse número também.",
+   "fala_voz": "Nunca foi pago. Anota esse número também.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "A resposta americana foi o embargo: proibido comprar de Cuba, proibido vender pra Cuba.",
+   "fala_voz": "A resposta americana foi o embargo: proibido comprar de Cuba, proibido vender pra Cuba.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem assinou o embargo total, em fevereiro de 1962, foi aquele mesmo Kennedy. Já presidente.",
+   "fala_voz": "Quem assinou o embargo total, em fevereiro de mil novecentos e sessenta e dois, foi aquele mesmo Kennedy. Já presidente.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um detalhe, contado anos depois pelo assessor de imprensa dele.",
+   "fala_voz": "E tem um detalhe, contado anos depois pelo assessor de imprensa dele.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na véspera, Kennedy pediu um favor: mil charutos cubanos. Pra manhã seguinte.",
+   "fala_voz": "Na véspera, Kennedy pediu um favor: mil charutos cubanos. Pra manhã seguinte.",
+   "pausa": 0.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O assessor rodou as lojas de Washington, e voltou com 1.200. Aí Kennedy abriu a gaveta e assinou.",
+   "fala_voz": "O assessor rodou as lojas de Washington, e voltou com mil e duzentos. Aí Kennedy abriu a gaveta e assinou.",
+   "pausa": 0.5,
+   "cena": 4
+  },
+  {
+   "voz": "teo",
+   "fala": "Garantiu o dele e fechou a porta.",
+   "fala_voz": "Garantiu o dele e fechou a porta.",
+   "pausa": 0.3,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pois é.",
+   "fala_voz": "Pois é.",
+   "pausa": 0.9,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "No ano anterior, exilados treinados pela CIA tinham tentado invadir a ilha pela Baía dos Porcos.",
+   "fala_voz": "No ano anterior, exilados treinados pela cía tinham tentado invadir a ilha, pela Baía dos Porcos.",
+   "pausa": 0.3,
+   "cena": 5,
+   "secao": "misseis"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em dois dias estavam derrotados. E Fidel se aproximou de vez da União Soviética.",
+   "fala_voz": "Em dois dias estavam derrotados. E Fidel se aproximou de vez da União Soviética.",
+   "pausa": 0.5,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outubro de 1962, um avião espião americano fotografa mísseis soviéticos em Cuba.",
+   "fala_voz": "Em outubro de mil novecentos e sessenta e dois, um avião espião americano fotografa mísseis soviéticos em Cuba.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foram quase duas semanas com o mundo esperando uma guerra nuclear.",
+   "fala_voz": "Foram quase duas semanas com o mundo esperando uma guerra nuclear.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Terminou em acordo. Os soviéticos tiram os mísseis, e os Estados Unidos prometem não atacar a ilha.",
+   "fala_voz": "Terminou em acordo. Os soviéticos tiram os mísseis, e os Estados Unidos prometem não atacar a ilha.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "nino",
+   "fala": "E é aí que o Brasil entra na história.",
+   "fala_voz": "E é aí que o Brasil entra na história.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O presidente era João Goulart, o Jango.",
+   "fala_voz": "O presidente era João Goulart, o Jango.",
+   "pausa": 0.3,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Com a ilha ainda cercada por navios, ele manda um general brasileiro a Havana, pra falar com Fidel em pessoa.",
+   "fala_voz": "Com a ilha ainda cercada por navios, ele manda um general brasileiro a Havana, pra falar com Fidel em pessoa.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O nome dele: Albino Silva. E um dos assuntos da conversa era justamente a base de Guantánamo.",
+   "fala_voz": "O nome dele: Albino Silva. E um dos assuntos da conversa era justamente a base de Guantánamo.",
+   "pausa": 0.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tá nos telegramas diplomáticos da época, hoje abertos pra quem quiser ler.",
+   "fala_voz": "Tá nos telegramas diplomáticos da época, hoje abertos pra quem quiser ler.",
+   "pausa": 0.8,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daí pra frente, Cuba sempre dependeu de um padrinho de fora.",
+   "fala_voz": "Daí pra frente, Cuba sempre dependeu de um padrinho de fora.",
+   "pausa": 0.3,
+   "cena": 6,
+   "secao": "padrinho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro a União Soviética, que acabou em 1991. Depois a Venezuela, que mandava petróleo.",
+   "fala_voz": "Primeiro a União Soviética, que acabou em mil novecentos e noventa e um. Depois a Venezuela, que mandava petróleo.",
+   "pausa": 0.4,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2015 teve até trégua: os dois países reataram relações.",
+   "fala_voz": "Em dois mil e quinze teve até trégua: os dois países reataram relações.",
+   "pausa": 0.4,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Durou pouco. E em janeiro de 2026, o padrinho da vez caiu.",
+   "fala_voz": "Durou pouco. E em janeiro de dois mil e vinte e seis, o padrinho da vez caiu.",
+   "pausa": 0.8,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dia 3 de janeiro. Tropas americanas capturam o presidente da Venezuela, Nicolás Maduro, e levam pra Nova York.",
+   "fala_voz": "Dia três de janeiro. Tropas americanas capturam o presidente da Venezuela, Nicolás Maduro, e levam pra Nova York.",
+   "pausa": 0.4,
+   "cena": 7,
+   "secao": "torneira"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sem Maduro, o petróleo venezuelano para de chegar em Cuba.",
+   "fala_voz": "Sem Maduro, o petróleo venezuelano para de chegar em Cuba.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O México suspende os envios. E Trump assina uma ordem: quem vender petróleo pra ilha pode levar tarifa.",
+   "fala_voz": "O México suspende os envios. E Trump assina uma ordem: quem vender petróleo pra ilha pode levar tarifa.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em março, a rede elétrica de Cuba desaba. O país inteiro no escuro.",
+   "fala_voz": "Em março, a rede elétrica de Cuba desaba. O país inteiro no escuro.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daí em diante, apagão virou rotina. Falta combustível, falta comida.",
+   "fala_voz": "Daí em diante, apagão virou rotina. Falta combustível, falta comida.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E Trump, em fevereiro: \"talvez a gente faça uma tomada amigável de Cuba\".",
+   "fala_voz": "E Trump, em fevereiro: \"talvez a gente faça uma tomada amigável de Cuba\".",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em março: \"acho que vou ter a honra de tomar Cuba. Posso libertar ou tomar\".",
+   "fala_voz": "Em março: \"acho que vou ter a honra de tomar Cuba. Posso libertar ou tomar\".",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "polly",
+   "fala": "Libertar ou tomar. Qual dos dois?",
+   "fala_voz": "Libertar ou tomar. Qual dos dois?",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Boa pergunta. Segura ela.",
+   "fala_voz": "Boa pergunta. Segura ela.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Enquanto isso, longe das câmeras, os dois governos conversavam.",
+   "fala_voz": "Enquanto isso, longe das câmeras, os dois governos conversavam.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em fevereiro, segundo a imprensa americana, o secretário Marco Rubio encontra um neto de Raúl Castro.",
+   "fala_voz": "Em fevereiro, segundo a imprensa americana, o secretário Marco Rubio encontra um neto de Raúl Castro.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em abril, diplomatas americanos vão a Havana. Em maio, o diretor da CIA.",
+   "fala_voz": "Em abril, diplomatas americanos vão a Havana. Em maio, o diretor da cía.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O recado, nas palavras dele: não deixem acontecer com vocês o que aconteceu com Maduro.",
+   "fala_voz": "O recado, nas palavras dele: não deixem acontecer com vocês o que aconteceu com Maduro.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "No mesmo mês vaza um relatório da inteligência americana: Cuba teria comprado mais de 300 drones militares.",
+   "fala_voz": "No mesmo mês vaza um relatório da inteligência americana: Cuba teria comprado mais de trezentos drones militares.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E discutido usar contra Guantánamo e contra a Flórida.",
+   "fala_voz": "E discutido usar contra Guantánamo e contra a Flórida.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba respondeu que era pretexto fabricado.",
+   "fala_voz": "Cuba respondeu que era pretexto fabricado.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A conversa travou. A última rodada foi em outubro.",
+   "fala_voz": "A conversa travou. A última rodada foi em outubro.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em novembro, o partido de Trump perde a eleição pro Congresso. A nova maioria assume em 3 de janeiro.",
+   "fala_voz": "Em novembro, o partido de Trump perde a eleição pro Congresso. A nova maioria assume em três de janeiro.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dezembro: mais sanções, e fuzileiros americanos treinando perto de Guantánamo.",
+   "fala_voz": "Dezembro: mais sanções, e fuzileiros americanos treinando perto de Guantánamo.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dia 28, as bombas. Trinta e duas, segundo Trump.",
+   "fala_voz": "Dia vinte e oito, as bombas. Trinta e duas, segundo Trump.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Do lado cubano, o balanço oficial foi de um ferido.",
+   "fala_voz": "Do lado cubano, o balanço oficial foi de um ferido.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo americano mostrou fotos do que seria a fábrica de drones.",
+   "fala_voz": "O governo americano mostrou fotos do que seria a fábrica de drones.",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Prova pública de que Cuba ia atacar, até agora, não apareceu.",
+   "fala_voz": "Prova pública de que Cuba ia atacar, até agora, não apareceu.",
+   "pausa": 0.5,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba rompeu relações com os Estados Unidos no mesmo dia. E Trump avisou: essa foi a fase um.",
+   "fala_voz": "Cuba rompeu relações com os Estados Unidos no mesmo dia. E Trump avisou: essa foi a fase um.",
+   "pausa": 0.4,
+   "cena": 7
+  },
+  {
+   "voz": "teo",
+   "fala": "Fase um de quê?",
+   "fala_voz": "Fase um de quê?",
+   "pausa": 0.3,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele não explicou. Disse só: \"eles vão fazer o que a gente disser\".",
+   "fala_voz": "Ele não explicou. Disse só: \"eles vão fazer o que a gente disser\".",
+   "pausa": 1.0,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Chegou a pergunta que não quer calar. É pra libertar o povo, ou tem dinheiro nisso?",
+   "fala_voz": "Chegou a pergunta que não quer calar. É pra libertar o povo, ou tem dinheiro nisso?",
+   "pausa": 0.5,
+   "cena": 8,
+   "secao": "mesa"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro, o que é justo dizer: o problema da liberdade existe.",
+   "fala_voz": "Primeiro, o que é justo dizer: o problema da liberdade existe.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O mesmo grupo governa Cuba desde 1959, num sistema de partido único.",
+   "fala_voz": "O mesmo grupo governa Cuba desde mil novecentos e cinquenta e nove, num sistema de partido único.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a ONG Prisoners Defenders contou 1.353 presos políticos na ilha em outubro. É recorde.",
+   "fala_voz": "E a ong Prisoners Defenders contou mil, trezentos e cinquenta e três presos políticos na ilha em outubro. É recorde.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora olha o que estava na mesa de negociação.",
+   "fala_voz": "Agora olha o que estava na mesa de negociação.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra do jornal americano? É o USA Today. Um ano de apuração, mais de 30 fontes.",
+   "fala_voz": "Lembra do jornal americano? É o iú és êi Tudêi. Um ano de apuração, mais de trinta fontes.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo ele, Washington queria que Cuba privatizasse estatais. Porto, energia, mineração, turismo.",
+   "fala_voz": "Segundo ele, Washington queria que Cuba privatizasse estatais. Porto, energia, mineração, turismo.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os imóveis tomados depois de 1959, que valem bilhões.",
+   "fala_voz": "E os imóveis tomados depois de mil novecentos e cinquenta e nove, que valem bilhões.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma das fontes foi além: os Estados Unidos guardariam esses bens, e depois leiloariam pra empresas privadas.",
+   "fala_voz": "Uma das fontes foi além: os Estados Unidos guardariam esses bens, e depois leiloariam pra empresas privadas.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um funcionário cubano resumiu pro jornal: \"é mais que extorsão, é submissão\".",
+   "fala_voz": "Um funcionário cubano resumiu pro jornal: \"é mais que extorsão, é submissão\".",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Casa Branca não comentou. E atenção: a reportagem não prova que foi isso que levou às bombas.",
+   "fala_voz": "A Casa Branca não comentou. E atenção: a reportagem não prova que foi isso que levou às bombas.",
+   "pausa": 0.7,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo ponto: a conta antiga. Lembra dos 5.913 pedidos de indenização?",
+   "fala_voz": "Segundo ponto: a conta antiga. Lembra dos cinco mil, novecentos e treze pedidos de indenização?",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E uma lei americana, de 1996, amarra tudo: o embargo só cai depois desse acerto.",
+   "fala_voz": "E uma lei americana, de mil novecentos e noventa e seis, amarra tudo: o embargo só cai depois desse acerto.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na reunião de abril, em Havana, a indenização estava na lista dos americanos.",
+   "fala_voz": "Na reunião de abril, em Havana, a indenização estava na lista dos americanos.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Terceiro ponto: o que tem debaixo da terra.",
+   "fala_voz": "Terceiro ponto: o que tem debaixo da terra.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "nara",
+   "fala": "Cobalto e níquel. Vão em bateria, em avião e em equipamento militar.",
+   "fala_voz": "Cobalto e níquel. Vão em bateria, em avião e em equipamento militar.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cuba tem a quinta maior reserva de cobalto do planeta: 500 mil toneladas, nas contas do Serviço Geológico dos Estados Unidos.",
+   "fala_voz": "Cuba tem a quinta maior reserva de cobalto do planeta: quinhentas mil toneladas, nas contas do Serviço Geológico dos Estados Unidos.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "É sete vezes o que os próprios americanos têm.",
+   "fala_voz": "É sete vezes o que os próprios americanos têm.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "A maior mina fica em Moa. A sócia do governo cubano ali é uma empresa do Canadá, a Sherritt.",
+   "fala_voz": "A maior mina fica em Moa. A sócia do governo cubano ali é uma empresa do Canadá, a Chérrit.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Com o bloqueio do petróleo, a mina parou. Com as sanções de maio, a Sherritt se afastou de Cuba.",
+   "fala_voz": "Com o bloqueio do petróleo, a mina parou. Com as sanções de maio, a Chérrit se afastou de Cuba.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aí apareceu um candidato a comprar o controle da empresa: a firma da família de Ray Washburne, do Texas.",
+   "fala_voz": "Aí apareceu um candidato a comprar o controle da empresa: a firma da família de Rei Uóshbârn, do Texas.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele teve cargo no primeiro governo Trump, e arrecada dinheiro de campanha pro partido.",
+   "fala_voz": "Ele teve cargo no primeiro governo Trump, e arrecada dinheiro de campanha pro partido.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O acordo é preliminar, e depende de licença do governo americano.",
+   "fala_voz": "O acordo é preliminar, e depende de licença do governo americano.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "No primeiro pregão depois das bombas, as ações da Sherritt subiram mais de 60%.",
+   "fala_voz": "No primeiro pregão depois das bombas, as ações da Chérrit subiram mais de sessenta por cento.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "teo",
+   "fala": "Então foi pelo cobalto!",
+   "fala_voz": "Então foi pelo cobalto!",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Calma. A mina fica a 800 quilômetros do porto bombardeado.",
+   "fala_voz": "Calma. A mina fica a oitocentos quilômetros do porto bombardeado.",
+   "pausa": 0.3,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E um analista da CNN Brasil escreveu assim: não há evidência pública de que os minerais pesaram na decisão militar.",
+   "fala_voz": "E um analista da cê ene ene Brasil escreveu assim: não há evidência pública de que os minerais pesaram na decisão militar.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem outras explicações na praça: o calendário do Congresso, e a disputa antiga com Rússia e China.",
+   "fala_voz": "Tem outras explicações na praça: o calendário do Congresso, e a disputa antiga com Rússia e China.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E do lado cubano também tem dinheiro. Um conglomerado dos militares controla perto de 40% da economia.",
+   "fala_voz": "E do lado cubano também tem dinheiro. Um conglomerado dos militares controla perto de quarenta por cento da economia.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então dá pra provar que foi por dinheiro? Não dá.",
+   "fala_voz": "Então dá pra provar que foi por dinheiro? Não dá.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dá pra dizer que não tinha dinheiro na mesa? Também não.",
+   "fala_voz": "Dá pra dizer que não tinha dinheiro na mesa? Também não.",
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "polly",
+   "fala": "Libertar ou tomar...",
+   "fala_voz": "Libertar ou tomar...",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pode ser uma, pode ser a outra, podem ser as duas. Com os fatos na mão, quem julga é você.",
+   "fala_voz": "Pode ser uma, pode ser a outra, podem ser as duas. Com os fatos na mão, quem julga é você.",
+   "pausa": 1.0,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Próxima pergunta: quem entra na briga do lado de Cuba?",
+   "fala_voz": "Próxima pergunta: quem entra na briga do lado de Cuba?",
+   "pausa": 0.4,
+   "cena": 9,
+   "secao": "aliados"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Rússia chamou o ataque de agressão não provocada.",
+   "fala_voz": "A Rússia chamou o ataque de agressão não provocada.",
+   "pausa": 0.3,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Putin ligou pro presidente cubano e prometeu \"firme solidariedade\".",
+   "fala_voz": "Putin ligou pro presidente cubano e prometeu \"firme solidariedade\".",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ajuda concreta? Até agora, nenhuma foi anunciada.",
+   "fala_voz": "Ajuda concreta? Até agora, nenhuma foi anunciada.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Rússia tá presa na guerra da Ucrânia. Em março até mandou um petroleiro. Tropa é outra conversa.",
+   "fala_voz": "A Rússia tá presa na guerra da Ucrânia. Em março até mandou um petroleiro. Tropa é outra conversa.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A China condenou \"veementemente\" e pediu o fim das operações militares.",
+   "fala_voz": "A China condenou \"veementemente\" e pediu o fim das operações militares.",
+   "pausa": 0.3,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que o foco dela é Taiwan e o Pacífico. Analistas apostam em ajuda indireta, no máximo.",
+   "fala_voz": "Só que o foco dela é Taiwan e o Pacífico. Analistas apostam em ajuda indireta, no máximo.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Venezuela era a grande aliada. Hoje, quem governa lá coopera com Washington.",
+   "fala_voz": "A Venezuela era a grande aliada. Hoje, quem governa lá coopera com Washington.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "México, Canadá e Brasil assinaram uma nota juntos: nada de novos ataques, e ajuda humanitária pra ilha.",
+   "fala_voz": "México, Canadá e Brasil assinaram uma nota juntos: nada de novos ataques, e ajuda humanitária pra ilha.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os Estados Unidos também têm apoio: Argentina e Colômbia ficaram do lado do bombardeio.",
+   "fala_voz": "E os Estados Unidos também têm apoio: Argentina e Colômbia ficaram do lado do bombardeio.",
+   "pausa": 0.4,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na ONU, o Conselho de Segurança se reuniu no dia seguinte. Terminou sem decisão.",
+   "fala_voz": "Na ONU, o Conselho de Segurança se reuniu no dia seguinte. Terminou sem decisão.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O placar, até 30 de dezembro: muita nota de repúdio. Nenhum anúncio de soldado, navio ou avião.",
+   "fala_voz": "O placar, até trinta de dezembro: muita nota de repúdio. Nenhum anúncio de soldado, navio ou avião.",
+   "pausa": 0.5,
+   "cena": 9
+  },
+  {
+   "voz": "nino",
+   "fala": "Em 62, Cuba tinha míssil soviético no quintal. Agora tem telefonema.",
+   "fala_voz": "Em sessenta e dois, Cuba tinha míssil soviético no quintal. Agora tem telefonema.",
+   "pausa": 1.0,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o Brasil nisso tudo? Começa pelo que já aconteceu.",
+   "fala_voz": "E o Brasil nisso tudo? Começa pelo que já aconteceu.",
+   "pausa": 0.4,
+   "cena": 10,
+   "secao": "brasil"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nenhum brasileiro se feriu. Uns 160 vivem em Cuba, e a embaixada segue aberta, segundo o Itamaraty.",
+   "fala_voz": "Nenhum brasileiro se feriu. Uns cento e sessenta vivem em Cuba, e a embaixada segue aberta, segundo o Itamaraty.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Copa Airlines, que liga o Brasil à ilha, cancelou voos por dois dias.",
+   "fala_voz": "A Copa Érlaines, que liga o Brasil à ilha, cancelou voos por dois dias.",
+   "pausa": 0.5,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo brasileiro condenou o ataque, e chamou de violação do direito internacional.",
+   "fala_voz": "O governo brasileiro condenou o ataque, e chamou de violação do direito internacional.",
+   "pausa": 0.3,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aqui dentro, tem quem aplauda essa posição e tem quem critique.",
+   "fala_voz": "Aqui dentro, tem quem aplauda essa posição e tem quem critique.",
+   "pausa": 0.5,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "No bolso, por enquanto, quase nada. Cuba pesa pouco no nosso comércio.",
+   "fala_voz": "No bolso, por enquanto, quase nada. Cuba pesa pouco no nosso comércio.",
+   "pausa": 0.3,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "O risco que os analistas apontam é outro: a briga crescer e virar Estados Unidos contra China. Aí o dólar sente.",
+   "fala_voz": "O risco que os analistas apontam é outro: a briga crescer e virar Estados Unidos contra China. Aí o dólar sente.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem também uma dívida. Cuba deve ao Brasil 1 bilhão e 90 milhões de dólares, pelas contas do Ministério da Fazenda.",
+   "fala_voz": "Tem também uma dívida. Cuba deve ao Brasil um bilhão e noventa milhões de dólares, pelas contas do Ministério da Fazenda.",
+   "pausa": 0.3,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "A maior parte vem do porto de Mariel, financiado pelo BNDES. Os pagamentos atrasam desde 2018.",
+   "fala_voz": "A maior parte vem do porto de Mariel, financiado pelo bê ene dê é esse. Os pagamentos atrasam desde dois mil e dezoito.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Com a ilha sem luz e debaixo de bomba, ninguém sabe quando esse dinheiro volta.",
+   "fala_voz": "Com a ilha sem luz e debaixo de bomba, ninguém sabe quando esse dinheiro volta.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem gente. Em 2025, os cubanos viraram os que mais pedem refúgio no Brasil: quase 42 mil pedidos.",
+   "fala_voz": "E tem gente. Em dois mil e vinte e cinco, os cubanos viraram os que mais pedem refúgio no Brasil: quase quarenta e dois mil pedidos.",
+   "pausa": 0.3,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Passaram os venezuelanos pela primeira vez. E de janeiro a setembro deste ano, mais 33 mil.",
+   "fala_voz": "Passaram os venezuelanos pela primeira vez. E de janeiro a setembro deste ano, mais trinta e três mil.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quanto pior a crise na ilha, mais gente sai. Foi assim até aqui, e o Brasil já é um dos caminhos.",
+   "fala_voz": "Quanto pior a crise na ilha, mais gente sai. Foi assim até aqui, e o Brasil já é um dos caminhos.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por último, o precedente. É o segundo país da América Latina atacado pelos Estados Unidos, em menos de um ano.",
+   "fala_voz": "Por último, o precedente. É o segundo país da América Latina atacado pelos Estados Unidos, em menos de um ano.",
+   "pausa": 0.4,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a região rachou. Dividida, negocia mais fraca com Washington.",
+   "fala_voz": "E a região rachou. Dividida, negocia mais fraca com Washington.",
+   "pausa": 0.3,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Analistas avisam: condenar o ataque pode pesar nas negociações com os americanos. E abrir mão do princípio também cobra seu preço. É a sinuca do Itamaraty.",
+   "fala_voz": "Analistas avisam: condenar o ataque pode pesar nas negociações com os americanos. E abrir mão do princípio também cobra seu preço. É a sinuca do Itamaraty.",
+   "pausa": 1.0,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora? Trump diz que conversa com Cuba \"de hora em hora\".",
+   "fala_voz": "E agora? Trump diz que conversa com Cuba \"de hora em hora\".",
+   "pausa": 0.3,
+   "cena": 11,
+   "secao": "volta"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O presidente cubano diz que não negocia sob pressão.",
+   "fala_voz": "O presidente cubano diz que não negocia sob pressão.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "A fase dois, se vier, ninguém sabe qual é.",
+   "fala_voz": "A fase dois, se vier, ninguém sabe qual é.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que dá pra saber tá no porto de Havana. Em 1898, um navio americano explodiu ali, e os Estados Unidos entraram em Cuba.",
+   "fala_voz": "O que dá pra saber tá no porto de Havana. Em mil oitocentos e noventa e oito, um navio americano explodiu ali, e os Estados Unidos entraram em Cuba.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2026, bombas americanas caíram ali.",
+   "fala_voz": "Em dois mil e vinte e seis, bombas americanas caíram ali.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "São 128 anos, e a pergunta continua a mesma: quem manda na ilha?",
+   "fala_voz": "São cento e vinte e oito anos, e a pergunta continua a mesma: quem manda na ilha?",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E os cheques do aluguel de Guantánamo? Continuam na gaveta.",
+   "fala_voz": "E os cheques do aluguel de Guantánamo? Continuam na gaveta.",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Enquanto um lado manda o cheque e o outro não desconta, essa briga não acabou.",
+   "fala_voz": "Enquanto um lado manda o cheque e o outro não desconta, essa briga não acabou.",
+   "pausa": 0.5,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no meio dela tem um povo inteiro. Sem luz, sem combustível, e agora olhando pro céu de madrugada.",
+   "fala_voz": "E no meio dela tem um povo inteiro. Sem luz, sem combustível, e agora olhando pro céu de madrugada.",
+   "pausa": 0.8,
+   "cena": 11
+  },
+  {
+   "voz": "nino",
+   "fala": "Pode checar: é tudo verdade. As fontes tão na descrição.",
+   "fala_voz": "Pode checar: é tudo verdade. As fontes tão na descrição.",
+   "pausa": 0.5,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Me conta nos comentários: pra você, o que pesa mais nessa história? Segurança, liberdade ou dinheiro?",
+   "fala_voz": "Me conta nos comentários: pra você, o que pesa mais nessa história? Segurança, liberdade ou dinheiro?",
+   "pausa": 0.4,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E se inscreve, que a gente segue contando o que tem por trás da notícia.",
+   "fala_voz": "E se inscreve, que a gente segue contando o que tem por trás da notícia.",
+   "pausa": 0.4,
+   "cena": 11
+  }
+ ]
+}
