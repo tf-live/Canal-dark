@@ -1,0 +1,51 @@
+{
+ "video": "cuba-4",
+ "itens": [
+  {
+   "id": "mapa_norte",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=0,-125,52,-35&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4500&HEIGHT=2600",
+   "autor": "NASA Blue Marble",
+   "lado": 4600
+  },
+  {
+   "id": "c_u2",
+   "commons": "5th Reconnaissance Squadron - U-2 Osan.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_embaixada15",
+   "commons": "Secretary Kerry Delivers Remarks at the Flag-Raising Ceremony at the Newly Re-Opened U.S. Embassy in Havana (19952904313).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_embaixada16",
+   "commons": "U.S. Flag Flaps Outside U.S. Embassy in Havana, Cuba (25998479275).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_moa_iss",
+   "commons": "ISS043-E-120507 - View of Cuba--Moa (Holguín prov.).jpg",
+   "lado": 3280
+  },
+  {
+   "id": "c_moa_mina",
+   "commons": "Nickel mine near Moa (Cuba).jpg",
+   "lado": 2000
+  },
+  {
+   "id": "c_praca",
+   "commons": "Plaza de la Revolution.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_itamaraty",
+   "commons": "Itamaraty2.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_hav_noite",
+   "commons": "Havana Cab at Night.jpg",
+   "lado": 2600
+  }
+ ]
+}
