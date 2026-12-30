@@ -2,8 +2,9 @@
 
 O canal **Infinito_X** (@oinfinito_x, `UCYn-JdW1C4QGpsS0UwY4u8g`) está ligado ao vidIQ (conta vmixtiago@gmail.com) e pode publicar.
 O espaço de trabalho do Claude não alcança o armazenamento do vidIQ, e releases do GitHub não podem ser criados por essa sessão.
-Por isso o arquivo passa pelo **ramo privado `envios`** e pelo workflow **"Enviar video ao vidIQ"** (`.github/workflows/enviar_vidiq.yml`), que roda no GitHub (com internet) e transfere para o vidIQ.
+Por isso o arquivo passa pelo **ramo `envios`** e pelo workflow **"Enviar video ao vidIQ"** (`.github/workflows/enviar_vidiq.yml`), que roda no GitHub (com internet) e transfere para o vidIQ.
 Testado em 22/12/2026: vídeo e thumbnail chegaram na biblioteca do vidIQ.
+**O repositório é público desde 30/12/2026**: o ramo só tem arquivo durante o envio, e o `enviar_vidiq.py` o esvazia no fim. Se aparecer "AVISO: o ramo envios continua com os arquivos", rode o envio de novo ou esvazie o ramo à mão, para o vídeo não ficar exposto antes da estreia.
 
 ## Passo a passo (cada vídeo)
 

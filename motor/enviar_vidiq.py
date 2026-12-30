@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Ponte de envio ao vidIQ (ver motor/PONTE_VIDIQ.md).
 
-Deixa o video (em partes de ate 90 MB) e/ou a thumbnail no ramo privado "envios",
-dispara o workflow "Enviar video ao vidIQ" e espera ele terminar.
+Deixa o video (em partes de ate 90 MB) e/ou a thumbnail no ramo "envios",
+dispara o workflow "Enviar video ao vidIQ", espera ele terminar e esvazia o ramo:
+o repositorio e publico, e video que ainda nao estreou nao pode ficar exposto la.
 
 Uso:
   python3 motor/enviar_vidiq.py --video final.mp4 --cmd comando.sh --laudo saida/<video>/laudo.json
@@ -39,6 +40,21 @@ def confere_som(a, nome, sha):
     if d.get("sha256") != sha:
         sys.exit(f"O laudo e de outro arquivo ({d.get('arquivo')}). Rode o laudo no video que vai ser enviado.")
     print("som: LIBERADO pelo laudo,", ", ".join(f"{k} {v}" for k, v in list(d["medidas"].items())[:3]))
+
+
+def esvazia(tmp, remoto):
+    """o repositorio e publico desde 30/12/2026: depois de entregue, o video sai do ramo. Se falhar, o envio continua valendo"""
+    try:
+        for f in os.listdir(tmp):
+            if f not in (".git", "LEIA-ME.md"):
+                os.remove(os.path.join(tmp, f))
+        sh("git", "add", "-A", cwd=tmp)
+        sh("git", "-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com",
+           "commit", "-q", "--amend", "-m", "Envio entregue", cwd=tmp)
+        sh("git", "push", "-q", "-f", remoto, "envios", cwd=tmp)
+        print("ramo envios esvaziado")
+    except (OSError, subprocess.CalledProcessError) as erro:
+        print("AVISO: o ramo envios continua com os arquivos:", getattr(erro, "stderr", "") or erro)
 
 
 def main():
@@ -89,8 +105,8 @@ def main():
                         img_url_b64=base64.b64encode(a.img_url.encode()).decode())
         print(f"thumbnail: {os.path.basename(a.thumb)}")
     open(os.path.join(tmp, "LEIA-ME.md"), "w").write(
-        "# Envios\n\nRamo privado usado pela automacao \"Enviar video ao vidIQ\". "
-        "Guarda so os arquivos da vez e e substituido a cada envio.\n")
+        "# Envios\n\nRamo de passagem da automacao \"Enviar video ao vidIQ\". "
+        "So tem arquivo durante um envio; no fim ele e esvaziado.\n")
 
     if a.seco:
         print("teste seco ok:", sorted(os.listdir(tmp)))
@@ -131,6 +147,7 @@ def main():
     for s in jobs["jobs"][0]["steps"]:
         print(f"  {s['name']}: {s['conclusion']}")
     print("resultado:", r["conclusion"])
+    esvazia(tmp, remoto)
     shutil.rmtree(tmp, ignore_errors=True)
     sys.exit(0 if r["conclusion"] == "success" else 1)
 
