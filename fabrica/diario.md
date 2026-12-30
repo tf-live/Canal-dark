@@ -148,3 +148,11 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 1. 28/12: o **navegador na nuvem não alcança mais `trends.google.com`** nesta sessão (`connect_rejected`, HTTP 403: a lista de domínios liberados da conta não inclui o host). A lista "Em alta" veio pelo WebFetch, que passa por outro caminho. Quem for conferir as altas: tente o WebFetch primeiro e não perca tempo com o Playwright.
 2. 28/12: **conferir o saldo do vidIQ no começo da rodada**, não no fim. O número do diário de ontem (1.266) não valia mais hoje, e é o saldo que decide se dá para transcrever as bases.
 3. 28/12: marcar `em_producao` é barato, mas **desmarcar é obrigatório** se a rodada parar por fora (pausa do Tiago, trava): `em_producao` parado vira "assuma de onde parou" para a rodada seguinte.
+
+## 2026-12-30 — EUA x Cuba, pedido do Tiago (em produção numa conversa)
+
+- 11:43 | — | tema | o Tiago perguntou o assunto mais comentado do dia. Conferido: ataque dos EUA a Cuba (28/12). vidIQ: "eua cuba" volume 83/100, +2.040% na semana, Brasil 93% do mercado; canais pequenos passando de 100 mil (22 mil inscritos → 532 mil). Goleiro Diógenes (tragédia em andamento) e calor extremo ficaram fora.
+- 12:04 | eua-cuba | pedido | **o Tiago mandou fazer**: review completo (como a briga começou), o interesse financeiro além de "libertar o povo", e (12:06) os aliados de Cuba que podem entrar na briga. 12:07: pode passar de 12 minutos. Tema fora da lista da fábrica; vale por pedido dele, com as travas anotadas na agenda.
+- 12:10 | eua-cuba | agenda | vaga de 31/12 11h marcada `em_producao`; "2027: o que já tem data marcada" movido para 15/01 (pauta renomeada). A rodada automática não assume este vídeo.
+- 12:10 | — | aviso | a rodada automática de 30/12 00:43 falhou por limite de uso do Claude (não chegou a rodar); a de 29/12 não deixou registro.
+- gasto até aqui | vidIQ 15 créditos (duas listas de vídeos em alta e uma pesquisa de palavra). Saldo conferido às 11h50: 183 antes desses 15.

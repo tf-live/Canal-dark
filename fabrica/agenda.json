@@ -32,11 +32,12 @@
     },
     {
       "dia": "2026-12-31",
-      "tema": "2027: o que já tem data marcada",
-      "estado": "pauta",
-      "nota": "eclipse total de 2/8/2027, asteroide 1999 AN10 em 7/8/2027, eclipse anular de 6/2; conferir cada data. Dia corrigido de 01/01 para 31/12 em 27/12: a grade de 5 dias a partir de 26/12 cai em 31/12, e 01/01 deixaria so 4 dias para o video de 05/01. TEMA JA CONFERIDO CONTRA AS ALTAS EM 28/12 (ver diario): 'eclipse 2027' tem volume 74/100 e o Brasil e o maior mercado, ~23,5 mil buscas/mes. Producao PAUSADA pelo Tiago em 28/12 as 01h.",
-      "producao_a_partir_de": "2026-12-28",
-      "pauta": "fabrica/pautas/2026-12-31-datas-marcadas.md"
+      "tema": "EUA x Cuba: como a briga começou, o dinheiro em jogo e os aliados",
+      "estado": "em_producao",
+      "desde": "2026-12-30T12:10-03:00",
+      "nota": "PEDIDO DO TIAGO em 30/12 12h04, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele, como o MERS). Review completo: como começou, interesse financeiro além de 'libertar o povo', aliados de Cuba. Pode passar de 12 min. Travas: só fato com fonte lida no dia, data da informação dita no vídeo, os dois lados, nenhuma opinião nossa sobre o ataque, nada de política partidária brasileira. PRODUZIDO NAQUELA CONVERSA: a rodada automática NÃO assume nem produz outro vídeo para 31/12, a não ser que o diário diga que a conversa parou.",
+      "roteiro": "roteiros/eua-cuba.json",
+      "motor": "motor-cuba"
     },
     {
       "dia": "2027-01-05",
@@ -54,8 +55,10 @@
     },
     {
       "dia": "2027-01-15",
-      "tema": null,
-      "estado": "pauta"
+      "tema": "2027: o que já tem data marcada",
+      "estado": "pauta",
+      "nota": "Movido de 31/12 para 15/01 em 30/12 (o Tiago pediu EUA x Cuba para a vaga de 31/12). Tema conferido contra as altas em 28/12: 'eclipse 2027' volume 74/100, Brasil maior mercado. O gancho passa a ser 'o ano mal começou e já tem data marcada'.",
+      "pauta": "fabrica/pautas/2027-01-15-datas-marcadas.md"
     },
     {
       "dia": "2027-01-20",
@@ -128,8 +131,9 @@
   ],
   "proximo": {
     "dia": "2026-12-31",
-    "tema": "2027: o que já tem data marcada",
-    "estado": "pauta",
-    "nota": "producao aberta desde 28/12, mas PAUSADA pelo Tiago em 28/12 ('hoje vamos pausar'). Pauta pronta e tema ja conferido contra as altas em fabrica/pautas/2026-12-31-datas-marcadas.md."
-  }
+    "tema": "EUA x Cuba: como a briga começou, o dinheiro em jogo e os aliados",
+    "estado": "em_producao",
+    "nota": "Em produção na conversa 'Chat do canal Dark' desde 30/12 12h10. A rodada automática não mexe."
+  },
+  "aviso_rodada": "31/12: vídeo em produção numa conversa com o Tiago. Rodada automática: só conferir os agendados e anotar no diário. Não produzir, não assumir, não subir nada para 31/12."
 }

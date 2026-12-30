@@ -1,6 +1,6 @@
-# Pauta: "2027: o que já tem data marcada" (31 de dezembro, 11h)
+# Pauta: "2027: o que já tem data marcada" (15 de janeiro, 11h)
 
-Vídeo de virada de ano, publicado na véspera. O gancho tem de falar de 2027 na primeira frase, e a capa também.
+Movido de 31/12 para 15/01 (em 30/12 o Tiago pediu EUA x Cuba para a vaga de 31/12). O gancho fala de 2027 na primeira frase, e a capa também: "o ano mal começou e já tem data marcada".
 
 ## Ideias para conferir (nenhuma entra sem duas fontes)
 - Eclipse solar total de 2 de agosto de 2027: dizem que é o mais longo em terra firme do século (uns 6 min 23 s), passando pelo norte da África. Conferir na NASA e no Observatório de Paris. **Não dá para ver do Brasil**: isso é parte da graça, dizer onde dá.
