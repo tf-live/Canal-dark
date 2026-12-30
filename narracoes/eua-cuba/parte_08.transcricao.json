@@ -1,0 +1,666 @@
+{
+ "texto": "Paga-o. Guarda essa gaveta de cheques que ela volta no final. Agora pula para os anos 50. Quem era o dono de Cuba? Quem responde é um senador americano em campanha em 1960. O nome dele? John Kennedy. Num discurso, ele fez a conta. Empresas americanas tinham 40% das terras de cana, 90% das minas, 80% dos serviços, como luz e telefone, e quase todo o petróleo. E contou que a companhia telefônica americana deu um presente para o ditador batista, em telefone de ouro. Agradecimento por o aumento na tarifa.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.48,
+   "texto": "Paga-o.",
+   "palavras": [
+    {
+     "w": "Paga",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.58
+    },
+    {
+     "w": "-o.",
+     "ini": 0.34,
+     "fim": 0.48,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 0.9,
+   "fim": 3.4,
+   "texto": "Guarda essa gaveta de cheques que ela volta no final.",
+   "palavras": [
+    {
+     "w": "Guarda",
+     "ini": 0.9,
+     "fim": 1.28,
+     "p": 0.92
+    },
+    {
+     "w": "essa",
+     "ini": 1.28,
+     "fim": 1.4,
+     "p": 0.97
+    },
+    {
+     "w": "gaveta",
+     "ini": 1.4,
+     "fim": 1.76,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 1.76,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "cheques",
+     "ini": 1.9,
+     "fim": 2.36,
+     "p": 0.73
+    },
+    {
+     "w": "que",
+     "ini": 2.36,
+     "fim": 2.64,
+     "p": 0.4
+    },
+    {
+     "w": "ela",
+     "ini": 2.64,
+     "fim": 2.76,
+     "p": 1.0
+    },
+    {
+     "w": "volta",
+     "ini": 2.76,
+     "fim": 3.0,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 3.0,
+     "fim": 3.18,
+     "p": 0.99
+    },
+    {
+     "w": "final.",
+     "ini": 3.18,
+     "fim": 3.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.02,
+   "fim": 5.52,
+   "texto": "Agora pula para os anos 50.",
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 4.02,
+     "fim": 4.3,
+     "p": 0.97
+    },
+    {
+     "w": "pula",
+     "ini": 4.3,
+     "fim": 4.8,
+     "p": 0.81
+    },
+    {
+     "w": "para",
+     "ini": 4.8,
+     "fim": 4.96,
+     "p": 0.53
+    },
+    {
+     "w": "os",
+     "ini": 4.96,
+     "fim": 5.04,
+     "p": 0.9
+    },
+    {
+     "w": "anos",
+     "ini": 5.04,
+     "fim": 5.18,
+     "p": 0.95
+    },
+    {
+     "w": "50.",
+     "ini": 5.18,
+     "fim": 5.52,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 6.14,
+   "fim": 7.58,
+   "texto": "Quem era o dono de Cuba?",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 6.14,
+     "fim": 6.24,
+     "p": 0.98
+    },
+    {
+     "w": "era",
+     "ini": 6.24,
+     "fim": 6.56,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 6.56,
+     "fim": 6.68,
+     "p": 0.99
+    },
+    {
+     "w": "dono",
+     "ini": 6.68,
+     "fim": 7.08,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 7.08,
+     "fim": 7.2,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba?",
+     "ini": 7.2,
+     "fim": 7.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.2,
+   "fim": 12.62,
+   "texto": "Quem responde é um senador americano em campanha em 1960.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 8.2,
+     "fim": 8.34,
+     "p": 0.99
+    },
+    {
+     "w": "responde",
+     "ini": 8.34,
+     "fim": 9.06,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 9.06,
+     "fim": 9.2,
+     "p": 0.91
+    },
+    {
+     "w": "um",
+     "ini": 9.2,
+     "fim": 9.32,
+     "p": 0.99
+    },
+    {
+     "w": "senador",
+     "ini": 9.32,
+     "fim": 9.74,
+     "p": 0.98
+    },
+    {
+     "w": "americano",
+     "ini": 9.74,
+     "fim": 10.36,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 10.36,
+     "fim": 10.5,
+     "p": 0.98
+    },
+    {
+     "w": "campanha",
+     "ini": 10.5,
+     "fim": 11.12,
+     "p": 0.82
+    },
+    {
+     "w": "em",
+     "ini": 11.12,
+     "fim": 11.46,
+     "p": 0.55
+    },
+    {
+     "w": "1960.",
+     "ini": 11.46,
+     "fim": 12.62,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 13.48,
+   "fim": 14.1,
+   "texto": "O nome dele?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.48,
+     "fim": 13.64,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 13.64,
+     "fim": 13.82,
+     "p": 1.0
+    },
+    {
+     "w": "dele?",
+     "ini": 13.82,
+     "fim": 14.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.54,
+   "fim": 15.36,
+   "texto": "John Kennedy.",
+   "palavras": [
+    {
+     "w": "John",
+     "ini": 14.54,
+     "fim": 14.88,
+     "p": 0.94
+    },
+    {
+     "w": "Kennedy.",
+     "ini": 14.88,
+     "fim": 15.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 15.86,
+   "fim": 17.62,
+   "texto": "Num discurso, ele fez a conta.",
+   "palavras": [
+    {
+     "w": "Num",
+     "ini": 15.86,
+     "fim": 16.06,
+     "p": 0.85
+    },
+    {
+     "w": "discurso,",
+     "ini": 16.06,
+     "fim": 16.66,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 16.82,
+     "fim": 16.96,
+     "p": 1.0
+    },
+    {
+     "w": "fez",
+     "ini": 16.96,
+     "fim": 17.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 17.16,
+     "fim": 17.32,
+     "p": 0.82
+    },
+    {
+     "w": "conta.",
+     "ini": 17.32,
+     "fim": 17.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.1,
+   "fim": 26.44,
+   "texto": "Empresas americanas tinham 40% das terras de cana, 90% das minas, 80% dos serviços,",
+   "palavras": [
+    {
+     "w": "Empresas",
+     "ini": 18.1,
+     "fim": 18.54,
+     "p": 0.96
+    },
+    {
+     "w": "americanas",
+     "ini": 18.54,
+     "fim": 19.26,
+     "p": 0.98
+    },
+    {
+     "w": "tinham",
+     "ini": 19.26,
+     "fim": 19.54,
+     "p": 0.99
+    },
+    {
+     "w": "40",
+     "ini": 19.54,
+     "fim": 20.02,
+     "p": 0.98
+    },
+    {
+     "w": "%",
+     "ini": 20.02,
+     "fim": 20.62,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 20.62,
+     "fim": 20.98,
+     "p": 0.99
+    },
+    {
+     "w": "terras",
+     "ini": 20.98,
+     "fim": 21.38,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 21.38,
+     "fim": 21.54,
+     "p": 1.0
+    },
+    {
+     "w": "cana,",
+     "ini": 21.54,
+     "fim": 21.9,
+     "p": 0.89
+    },
+    {
+     "w": "90",
+     "ini": 22.24,
+     "fim": 22.88,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 22.88,
+     "fim": 23.38,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 23.38,
+     "fim": 23.6,
+     "p": 0.99
+    },
+    {
+     "w": "minas,",
+     "ini": 23.6,
+     "fim": 24.14,
+     "p": 0.96
+    },
+    {
+     "w": "80",
+     "ini": 24.62,
+     "fim": 25.04,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 25.04,
+     "fim": 25.62,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 25.62,
+     "fim": 25.84,
+     "p": 0.98
+    },
+    {
+     "w": "serviços,",
+     "ini": 25.84,
+     "fim": 26.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.44,
+   "fim": 30.24,
+   "texto": "como luz e telefone, e quase todo o petróleo.",
+   "palavras": [
+    {
+     "w": "como",
+     "ini": 26.44,
+     "fim": 26.84,
+     "p": 0.88
+    },
+    {
+     "w": "luz",
+     "ini": 26.84,
+     "fim": 27.2,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 27.2,
+     "fim": 27.46,
+     "p": 1.0
+    },
+    {
+     "w": "telefone,",
+     "ini": 27.46,
+     "fim": 28.02,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 28.4,
+     "fim": 28.5,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 28.5,
+     "fim": 28.98,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 28.98,
+     "fim": 29.5,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 29.5,
+     "fim": 29.7,
+     "p": 0.98
+    },
+    {
+     "w": "petróleo.",
+     "ini": 29.7,
+     "fim": 30.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.7,
+   "fim": 35.78,
+   "texto": "E contou que a companhia telefônica americana deu um presente para o ditador batista, em",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 30.7,
+     "fim": 30.76,
+     "p": 0.84
+    },
+    {
+     "w": "contou",
+     "ini": 30.76,
+     "fim": 31.14,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 31.14,
+     "fim": 31.3,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 31.3,
+     "fim": 31.38,
+     "p": 0.99
+    },
+    {
+     "w": "companhia",
+     "ini": 31.38,
+     "fim": 31.8,
+     "p": 0.96
+    },
+    {
+     "w": "telefônica",
+     "ini": 31.8,
+     "fim": 32.5,
+     "p": 0.99
+    },
+    {
+     "w": "americana",
+     "ini": 32.5,
+     "fim": 33.06,
+     "p": 0.98
+    },
+    {
+     "w": "deu",
+     "ini": 33.06,
+     "fim": 33.42,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 33.42,
+     "fim": 33.54,
+     "p": 1.0
+    },
+    {
+     "w": "presente",
+     "ini": 33.54,
+     "fim": 34.0,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 34.0,
+     "fim": 34.32,
+     "p": 0.77
+    },
+    {
+     "w": "o",
+     "ini": 34.32,
+     "fim": 34.36,
+     "p": 0.99
+    },
+    {
+     "w": "ditador",
+     "ini": 34.36,
+     "fim": 34.76,
+     "p": 0.97
+    },
+    {
+     "w": "batista,",
+     "ini": 34.76,
+     "fim": 35.34,
+     "p": 0.77
+    },
+    {
+     "w": "em",
+     "ini": 35.72,
+     "fim": 35.78,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 35.78,
+   "fim": 37.02,
+   "texto": "telefone de ouro.",
+   "palavras": [
+    {
+     "w": "telefone",
+     "ini": 35.78,
+     "fim": 36.38,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 36.38,
+     "fim": 36.58,
+     "p": 0.99
+    },
+    {
+     "w": "ouro.",
+     "ini": 36.58,
+     "fim": 37.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 37.4,
+   "fim": 39.58,
+   "texto": "Agradecimento por o aumento na tarifa.",
+   "palavras": [
+    {
+     "w": "Agradecimento",
+     "ini": 37.4,
+     "fim": 38.14,
+     "p": 0.87
+    },
+    {
+     "w": "por",
+     "ini": 38.14,
+     "fim": 38.42,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 38.42,
+     "fim": 38.54,
+     "p": 0.64
+    },
+    {
+     "w": "aumento",
+     "ini": 38.54,
+     "fim": 38.82,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 38.82,
+     "fim": 39.12,
+     "p": 0.99
+    },
+    {
+     "w": "tarifa.",
+     "ini": 39.12,
+     "fim": 39.58,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

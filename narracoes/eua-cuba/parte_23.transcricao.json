@@ -1,0 +1,30 @@
+{
+ "texto": "libertar ou tomar.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.4,
+   "texto": "libertar ou tomar.",
+   "palavras": [
+    {
+     "w": "libertar",
+     "ini": 0.0,
+     "fim": 0.82,
+     "p": 0.69
+    },
+    {
+     "w": "ou",
+     "ini": 0.82,
+     "fim": 1.08,
+     "p": 0.98
+    },
+    {
+     "w": "tomar.",
+     "ini": 1.08,
+     "fim": 1.4,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "texto": "Peraí, bombardearam um país onde eles pagam aluguel?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.58,
+   "texto": "Peraí, bombardearam um país onde eles pagam aluguel?",
+   "palavras": [
+    {
+     "w": "Peraí,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.72
+    },
+    {
+     "w": "bombardearam",
+     "ini": 0.84,
+     "fim": 1.58,
+     "p": 0.92
+    },
+    {
+     "w": "um",
+     "ini": 1.58,
+     "fim": 1.76,
+     "p": 0.95
+    },
+    {
+     "w": "país",
+     "ini": 1.76,
+     "fim": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "onde",
+     "ini": 2.02,
+     "fim": 2.34,
+     "p": 0.97
+    },
+    {
+     "w": "eles",
+     "ini": 2.34,
+     "fim": 2.56,
+     "p": 1.0
+    },
+    {
+     "w": "pagam",
+     "ini": 2.56,
+     "fim": 3.08,
+     "p": 1.0
+    },
+    {
+     "w": "aluguel?",
+     "ini": 3.08,
+     "fim": 3.58,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

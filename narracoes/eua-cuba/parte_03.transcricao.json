@@ -1,0 +1,60 @@
+{
+ "texto": "de agora, ela é mais velha que eu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.46,
+   "texto": "de agora, ela é mais velha que eu.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.47
+    },
+    {
+     "w": "agora,",
+     "ini": 0.18,
+     "fim": 0.62,
+     "p": 0.98
+    },
+    {
+     "w": "ela",
+     "ini": 1.08,
+     "fim": 1.36,
+     "p": 0.96
+    },
+    {
+     "w": "é",
+     "ini": 1.36,
+     "fim": 1.48,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 1.48,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "velha",
+     "ini": 1.62,
+     "fim": 2.06,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 2.06,
+     "fim": 2.22,
+     "p": 0.99
+    },
+    {
+     "w": "eu.",
+     "ini": 2.22,
+     "fim": 2.46,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

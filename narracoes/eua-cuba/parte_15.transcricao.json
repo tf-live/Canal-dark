@@ -1,0 +1,48 @@
+{
+ "texto": "libertar ou tomar? Qual dos dois?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.56,
+   "texto": "libertar ou tomar? Qual dos dois?",
+   "palavras": [
+    {
+     "w": "libertar",
+     "ini": 0.0,
+     "fim": 0.82,
+     "p": 0.72
+    },
+    {
+     "w": "ou",
+     "ini": 0.82,
+     "fim": 1.08,
+     "p": 0.97
+    },
+    {
+     "w": "tomar?",
+     "ini": 1.08,
+     "fim": 1.46,
+     "p": 0.99
+    },
+    {
+     "w": "Qual",
+     "ini": 1.9,
+     "fim": 2.16,
+     "p": 0.98
+    },
+    {
+     "w": "dos",
+     "ini": 2.16,
+     "fim": 2.36,
+     "p": 0.98
+    },
+    {
+     "w": "dois?",
+     "ini": 2.36,
+     "fim": 2.56,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

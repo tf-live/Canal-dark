@@ -1,0 +1,591 @@
+{
+ "texto": "Calma, a mina fica a 800 quilômetros do Porto Bombardeado. E um analista da CNN Brasil escreveu assim, não há evidência pública de que os minerais pesaram na decisão militar. Tem outras explicações na praça, o calendário do Congresso e a disputa antiga com Rússia e China. E do lado cubano também tem dinheiro. Um conglomerado dos militares controla perto de 40% da economia. Então dá pra provar que foi por dinheiro? Não dá. Dá pra dizer que não tinha dinheiro na mesa? Também não.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.44,
+   "texto": "Calma, a mina fica a 800 quilômetros do Porto Bombardeado.",
+   "palavras": [
+    {
+     "w": "Calma,",
+     "ini": 0.0,
+     "fim": 0.42,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 0.84,
+     "fim": 1.04,
+     "p": 0.98
+    },
+    {
+     "w": "mina",
+     "ini": 1.04,
+     "fim": 1.24,
+     "p": 0.89
+    },
+    {
+     "w": "fica",
+     "ini": 1.24,
+     "fim": 1.5,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 1.5,
+     "fim": 1.68,
+     "p": 0.94
+    },
+    {
+     "w": "800",
+     "ini": 1.68,
+     "fim": 2.08,
+     "p": 0.99
+    },
+    {
+     "w": "quilômetros",
+     "ini": 2.08,
+     "fim": 3.14,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 3.14,
+     "fim": 3.38,
+     "p": 0.99
+    },
+    {
+     "w": "Porto",
+     "ini": 3.38,
+     "fim": 3.7,
+     "p": 0.94
+    },
+    {
+     "w": "Bombardeado.",
+     "ini": 3.7,
+     "fim": 4.44,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 4.64,
+   "fim": 8.32,
+   "texto": "E um analista da CNN Brasil escreveu assim,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 4.64,
+     "fim": 5.06,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 5.06,
+     "fim": 5.16,
+     "p": 0.95
+    },
+    {
+     "w": "analista",
+     "ini": 5.16,
+     "fim": 5.68,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 5.68,
+     "fim": 5.88,
+     "p": 0.97
+    },
+    {
+     "w": "CNN",
+     "ini": 5.88,
+     "fim": 6.58,
+     "p": 0.83
+    },
+    {
+     "w": "Brasil",
+     "ini": 6.58,
+     "fim": 7.28,
+     "p": 0.88
+    },
+    {
+     "w": "escreveu",
+     "ini": 7.28,
+     "fim": 8.1,
+     "p": 0.99
+    },
+    {
+     "w": "assim,",
+     "ini": 8.1,
+     "fim": 8.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.94,
+   "fim": 13.04,
+   "texto": "não há evidência pública de que os minerais pesaram na decisão militar.",
+   "palavras": [
+    {
+     "w": "não",
+     "ini": 8.94,
+     "fim": 9.16,
+     "p": 0.05
+    },
+    {
+     "w": "há",
+     "ini": 9.16,
+     "fim": 9.38,
+     "p": 1.0
+    },
+    {
+     "w": "evidência",
+     "ini": 9.38,
+     "fim": 9.86,
+     "p": 0.95
+    },
+    {
+     "w": "pública",
+     "ini": 9.86,
+     "fim": 10.34,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 10.34,
+     "fim": 10.66,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 10.66,
+     "fim": 10.76,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 10.76,
+     "fim": 10.88,
+     "p": 1.0
+    },
+    {
+     "w": "minerais",
+     "ini": 10.88,
+     "fim": 11.32,
+     "p": 0.99
+    },
+    {
+     "w": "pesaram",
+     "ini": 11.32,
+     "fim": 12.04,
+     "p": 0.94
+    },
+    {
+     "w": "na",
+     "ini": 12.04,
+     "fim": 12.22,
+     "p": 0.99
+    },
+    {
+     "w": "decisão",
+     "ini": 12.22,
+     "fim": 12.66,
+     "p": 1.0
+    },
+    {
+     "w": "militar.",
+     "ini": 12.66,
+     "fim": 13.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.46,
+   "fim": 19.54,
+   "texto": "Tem outras explicações na praça, o calendário do Congresso e a disputa antiga com Rússia e China.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 13.46,
+     "fim": 13.64,
+     "p": 0.92
+    },
+    {
+     "w": "outras",
+     "ini": 13.64,
+     "fim": 13.96,
+     "p": 1.0
+    },
+    {
+     "w": "explicações",
+     "ini": 13.96,
+     "fim": 14.7,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 14.7,
+     "fim": 14.86,
+     "p": 1.0
+    },
+    {
+     "w": "praça,",
+     "ini": 14.86,
+     "fim": 15.28,
+     "p": 0.82
+    },
+    {
+     "w": "o",
+     "ini": 15.64,
+     "fim": 15.74,
+     "p": 0.98
+    },
+    {
+     "w": "calendário",
+     "ini": 15.74,
+     "fim": 16.2,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 16.2,
+     "fim": 16.34,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 16.34,
+     "fim": 16.86,
+     "p": 0.84
+    },
+    {
+     "w": "e",
+     "ini": 16.86,
+     "fim": 17.32,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 17.32,
+     "fim": 17.4,
+     "p": 0.99
+    },
+    {
+     "w": "disputa",
+     "ini": 17.4,
+     "fim": 17.84,
+     "p": 1.0
+    },
+    {
+     "w": "antiga",
+     "ini": 17.84,
+     "fim": 18.32,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 18.32,
+     "fim": 18.56,
+     "p": 0.92
+    },
+    {
+     "w": "Rússia",
+     "ini": 18.56,
+     "fim": 19.08,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 19.08,
+     "fim": 19.2,
+     "p": 1.0
+    },
+    {
+     "w": "China.",
+     "ini": 19.2,
+     "fim": 19.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.9,
+   "fim": 22.1,
+   "texto": "E do lado cubano também tem dinheiro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 19.9,
+     "fim": 20.16,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 20.16,
+     "fim": 20.22,
+     "p": 0.93
+    },
+    {
+     "w": "lado",
+     "ini": 20.22,
+     "fim": 20.42,
+     "p": 0.99
+    },
+    {
+     "w": "cubano",
+     "ini": 20.42,
+     "fim": 20.92,
+     "p": 0.97
+    },
+    {
+     "w": "também",
+     "ini": 20.92,
+     "fim": 21.4,
+     "p": 0.65
+    },
+    {
+     "w": "tem",
+     "ini": 21.4,
+     "fim": 21.7,
+     "p": 0.97
+    },
+    {
+     "w": "dinheiro.",
+     "ini": 21.7,
+     "fim": 22.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.5,
+   "fim": 27.06,
+   "texto": "Um conglomerado dos militares controla perto de 40% da economia.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 22.5,
+     "fim": 22.68,
+     "p": 0.98
+    },
+    {
+     "w": "conglomerado",
+     "ini": 22.68,
+     "fim": 23.44,
+     "p": 0.98
+    },
+    {
+     "w": "dos",
+     "ini": 23.44,
+     "fim": 23.62,
+     "p": 1.0
+    },
+    {
+     "w": "militares",
+     "ini": 23.62,
+     "fim": 24.16,
+     "p": 0.99
+    },
+    {
+     "w": "controla",
+     "ini": 24.16,
+     "fim": 24.68,
+     "p": 0.97
+    },
+    {
+     "w": "perto",
+     "ini": 24.68,
+     "fim": 25.0,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 25.0,
+     "fim": 25.24,
+     "p": 0.99
+    },
+    {
+     "w": "40",
+     "ini": 25.24,
+     "fim": 25.68,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 25.68,
+     "fim": 26.2,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 26.2,
+     "fim": 26.52,
+     "p": 1.0
+    },
+    {
+     "w": "economia.",
+     "ini": 26.52,
+     "fim": 27.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.06,
+   "fim": 29.82,
+   "texto": "Então dá pra provar que foi por dinheiro?",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 27.06,
+     "fim": 27.84,
+     "p": 0.81
+    },
+    {
+     "w": "dá",
+     "ini": 27.84,
+     "fim": 28.34,
+     "p": 0.52
+    },
+    {
+     "w": "pra",
+     "ini": 28.34,
+     "fim": 28.5,
+     "p": 0.65
+    },
+    {
+     "w": "provar",
+     "ini": 28.5,
+     "fim": 29.0,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 29.0,
+     "fim": 29.1,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 29.1,
+     "fim": 29.36,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 29.36,
+     "fim": 29.52,
+     "p": 0.98
+    },
+    {
+     "w": "dinheiro?",
+     "ini": 29.52,
+     "fim": 29.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.36,
+   "fim": 30.86,
+   "texto": "Não dá.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 30.36,
+     "fim": 30.62,
+     "p": 0.98
+    },
+    {
+     "w": "dá.",
+     "ini": 30.62,
+     "fim": 30.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.28,
+   "fim": 33.74,
+   "texto": "Dá pra dizer que não tinha dinheiro na mesa?",
+   "palavras": [
+    {
+     "w": "Dá",
+     "ini": 31.28,
+     "fim": 31.52,
+     "p": 0.98
+    },
+    {
+     "w": "pra",
+     "ini": 31.52,
+     "fim": 31.64,
+     "p": 0.98
+    },
+    {
+     "w": "dizer",
+     "ini": 31.64,
+     "fim": 31.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 31.92,
+     "fim": 32.2,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 32.2,
+     "fim": 32.52,
+     "p": 0.94
+    },
+    {
+     "w": "tinha",
+     "ini": 32.52,
+     "fim": 32.92,
+     "p": 0.97
+    },
+    {
+     "w": "dinheiro",
+     "ini": 32.92,
+     "fim": 33.28,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 33.28,
+     "fim": 33.42,
+     "p": 1.0
+    },
+    {
+     "w": "mesa?",
+     "ini": 33.42,
+     "fim": 33.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.12,
+   "fim": 34.78,
+   "texto": "Também não.",
+   "palavras": [
+    {
+     "w": "Também",
+     "ini": 34.12,
+     "fim": 34.62,
+     "p": 1.0
+    },
+    {
+     "w": "não.",
+     "ini": 34.62,
+     "fim": 34.78,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

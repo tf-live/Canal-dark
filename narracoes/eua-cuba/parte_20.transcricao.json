@@ -1,0 +1,857 @@
+{
+ "texto": "Cuba tem a quinta maior reserva de cobalto do planeta, 500 mil toneladas, nas contas do serviço geológico dos Estados Unidos. É sete vezes o que os próprios americanos têm. A maior mina fica em Moa. A sócia do governo cubano ali é uma empresa do Canadá, a Sherrod. Com o bloqueio do petróleo, a mina parou. Com as sanções de maio, a Sherrod se afastou de Cuba. Aí apareceu um candidato a comprar o controle da empresa. A firma da família de Ray Washburn, do Texas. Ele teve cargo no primeiro governo Trump e a recada dinheiro de campanha para o partido. O acordo é preliminar e depende de licença do governo americano. No primeiro pregão, depois das bombas, as ações da Sherrod subiram mais de 60%.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.48,
+   "texto": "Cuba tem a quinta maior reserva de cobalto do planeta, 500 mil toneladas, nas contas",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.89
+    },
+    {
+     "w": "tem",
+     "ini": 0.28,
+     "fim": 0.62,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 0.62,
+     "fim": 0.74,
+     "p": 0.99
+    },
+    {
+     "w": "quinta",
+     "ini": 0.74,
+     "fim": 1.18,
+     "p": 0.94
+    },
+    {
+     "w": "maior",
+     "ini": 1.18,
+     "fim": 1.5,
+     "p": 0.89
+    },
+    {
+     "w": "reserva",
+     "ini": 1.5,
+     "fim": 2.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.18,
+     "fim": 2.3,
+     "p": 0.99
+    },
+    {
+     "w": "cobalto",
+     "ini": 2.3,
+     "fim": 2.86,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 2.86,
+     "fim": 3.0,
+     "p": 0.99
+    },
+    {
+     "w": "planeta,",
+     "ini": 3.0,
+     "fim": 3.36,
+     "p": 1.0
+    },
+    {
+     "w": "500",
+     "ini": 3.9,
+     "fim": 4.36,
+     "p": 0.84
+    },
+    {
+     "w": "mil",
+     "ini": 4.36,
+     "fim": 4.94,
+     "p": 0.93
+    },
+    {
+     "w": "toneladas,",
+     "ini": 4.94,
+     "fim": 5.62,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 5.98,
+     "fim": 6.1,
+     "p": 0.99
+    },
+    {
+     "w": "contas",
+     "ini": 6.1,
+     "fim": 6.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.48,
+   "fim": 8.68,
+   "texto": "do serviço geológico dos Estados Unidos.",
+   "palavras": [
+    {
+     "w": "do",
+     "ini": 6.48,
+     "fim": 6.62,
+     "p": 0.97
+    },
+    {
+     "w": "serviço",
+     "ini": 6.62,
+     "fim": 7.1,
+     "p": 0.95
+    },
+    {
+     "w": "geológico",
+     "ini": 7.1,
+     "fim": 7.78,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 7.78,
+     "fim": 7.96,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 7.96,
+     "fim": 8.24,
+     "p": 0.95
+    },
+    {
+     "w": "Unidos.",
+     "ini": 8.24,
+     "fim": 8.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.14,
+   "fim": 12.06,
+   "texto": "É sete vezes o que os próprios americanos têm.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 9.14,
+     "fim": 9.3,
+     "p": 0.94
+    },
+    {
+     "w": "sete",
+     "ini": 9.3,
+     "fim": 9.86,
+     "p": 0.81
+    },
+    {
+     "w": "vezes",
+     "ini": 9.86,
+     "fim": 10.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 10.28,
+     "fim": 10.54,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 10.54,
+     "fim": 10.6,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 10.6,
+     "fim": 10.74,
+     "p": 0.99
+    },
+    {
+     "w": "próprios",
+     "ini": 10.74,
+     "fim": 11.18,
+     "p": 1.0
+    },
+    {
+     "w": "americanos",
+     "ini": 11.18,
+     "fim": 11.9,
+     "p": 0.99
+    },
+    {
+     "w": "têm.",
+     "ini": 11.9,
+     "fim": 12.06,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 12.56,
+   "fim": 14.2,
+   "texto": "A maior mina fica em Moa.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 12.56,
+     "fim": 12.68,
+     "p": 0.99
+    },
+    {
+     "w": "maior",
+     "ini": 12.68,
+     "fim": 12.92,
+     "p": 1.0
+    },
+    {
+     "w": "mina",
+     "ini": 12.92,
+     "fim": 13.3,
+     "p": 0.97
+    },
+    {
+     "w": "fica",
+     "ini": 13.3,
+     "fim": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 13.6,
+     "fim": 13.84,
+     "p": 0.99
+    },
+    {
+     "w": "Moa.",
+     "ini": 13.84,
+     "fim": 14.2,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 14.54,
+   "fim": 18.5,
+   "texto": "A sócia do governo cubano ali é uma empresa do Canadá, a Sherrod.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 14.54,
+     "fim": 14.66,
+     "p": 1.0
+    },
+    {
+     "w": "sócia",
+     "ini": 14.66,
+     "fim": 15.08,
+     "p": 0.58
+    },
+    {
+     "w": "do",
+     "ini": 15.08,
+     "fim": 15.2,
+     "p": 0.99
+    },
+    {
+     "w": "governo",
+     "ini": 15.2,
+     "fim": 15.44,
+     "p": 0.93
+    },
+    {
+     "w": "cubano",
+     "ini": 15.44,
+     "fim": 15.9,
+     "p": 0.98
+    },
+    {
+     "w": "ali",
+     "ini": 15.9,
+     "fim": 16.2,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 16.2,
+     "fim": 16.54,
+     "p": 0.91
+    },
+    {
+     "w": "uma",
+     "ini": 16.54,
+     "fim": 16.64,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 16.64,
+     "fim": 16.94,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 16.94,
+     "fim": 17.16,
+     "p": 0.99
+    },
+    {
+     "w": "Canadá,",
+     "ini": 17.16,
+     "fim": 17.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.0,
+     "fim": 18.04,
+     "p": 0.98
+    },
+    {
+     "w": "Sherrod.",
+     "ini": 18.04,
+     "fim": 18.5,
+     "p": 0.48
+    }
+   ]
+  },
+  {
+   "ini": 19.0,
+   "fim": 21.26,
+   "texto": "Com o bloqueio do petróleo, a mina parou.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 19.0,
+     "fim": 19.18,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 19.18,
+     "fim": 19.28,
+     "p": 0.99
+    },
+    {
+     "w": "bloqueio",
+     "ini": 19.28,
+     "fim": 19.7,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 19.7,
+     "fim": 19.82,
+     "p": 0.99
+    },
+    {
+     "w": "petróleo,",
+     "ini": 19.82,
+     "fim": 20.36,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 20.72,
+     "fim": 20.72,
+     "p": 1.0
+    },
+    {
+     "w": "mina",
+     "ini": 20.72,
+     "fim": 20.84,
+     "p": 0.99
+    },
+    {
+     "w": "parou.",
+     "ini": 20.84,
+     "fim": 21.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.58,
+   "fim": 24.74,
+   "texto": "Com as sanções de maio, a Sherrod se afastou de Cuba.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 21.58,
+     "fim": 21.72,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 21.72,
+     "fim": 21.88,
+     "p": 0.94
+    },
+    {
+     "w": "sanções",
+     "ini": 21.88,
+     "fim": 22.22,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 22.22,
+     "fim": 22.44,
+     "p": 1.0
+    },
+    {
+     "w": "maio,",
+     "ini": 22.44,
+     "fim": 22.82,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 23.1,
+     "fim": 23.16,
+     "p": 1.0
+    },
+    {
+     "w": "Sherrod",
+     "ini": 23.16,
+     "fim": 23.6,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 23.6,
+     "fim": 23.76,
+     "p": 1.0
+    },
+    {
+     "w": "afastou",
+     "ini": 23.76,
+     "fim": 24.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 24.3,
+     "fim": 24.46,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba.",
+     "ini": 24.46,
+     "fim": 24.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.16,
+   "fim": 28.54,
+   "texto": "Aí apareceu um candidato a comprar o controle da empresa.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 25.16,
+     "fim": 25.46,
+     "p": 0.97
+    },
+    {
+     "w": "apareceu",
+     "ini": 25.46,
+     "fim": 26.06,
+     "p": 0.91
+    },
+    {
+     "w": "um",
+     "ini": 26.06,
+     "fim": 26.22,
+     "p": 1.0
+    },
+    {
+     "w": "candidato",
+     "ini": 26.22,
+     "fim": 26.86,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.86,
+     "fim": 26.98,
+     "p": 0.99
+    },
+    {
+     "w": "comprar",
+     "ini": 26.98,
+     "fim": 27.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 27.38,
+     "fim": 27.54,
+     "p": 1.0
+    },
+    {
+     "w": "controle",
+     "ini": 27.54,
+     "fim": 27.94,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 27.94,
+     "fim": 28.14,
+     "p": 1.0
+    },
+    {
+     "w": "empresa.",
+     "ini": 28.14,
+     "fim": 28.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.54,
+   "fim": 31.82,
+   "texto": "A firma da família de Ray Washburn, do Texas.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 28.54,
+     "fim": 29.06,
+     "p": 0.03
+    },
+    {
+     "w": "firma",
+     "ini": 29.06,
+     "fim": 29.5,
+     "p": 0.86
+    },
+    {
+     "w": "da",
+     "ini": 29.5,
+     "fim": 29.6,
+     "p": 0.99
+    },
+    {
+     "w": "família",
+     "ini": 29.6,
+     "fim": 30.0,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 30.0,
+     "fim": 30.22,
+     "p": 0.96
+    },
+    {
+     "w": "Ray",
+     "ini": 30.22,
+     "fim": 30.54,
+     "p": 0.24
+    },
+    {
+     "w": "Washburn,",
+     "ini": 30.54,
+     "fim": 31.12,
+     "p": 0.87
+    },
+    {
+     "w": "do",
+     "ini": 31.38,
+     "fim": 31.44,
+     "p": 0.96
+    },
+    {
+     "w": "Texas.",
+     "ini": 31.44,
+     "fim": 31.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.34,
+   "fim": 37.04,
+   "texto": "Ele teve cargo no primeiro governo Trump e a recada dinheiro de campanha para o partido.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 32.34,
+     "fim": 32.52,
+     "p": 0.99
+    },
+    {
+     "w": "teve",
+     "ini": 32.52,
+     "fim": 32.72,
+     "p": 1.0
+    },
+    {
+     "w": "cargo",
+     "ini": 32.72,
+     "fim": 33.12,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 33.12,
+     "fim": 33.3,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 33.3,
+     "fim": 33.76,
+     "p": 0.96
+    },
+    {
+     "w": "governo",
+     "ini": 33.76,
+     "fim": 34.06,
+     "p": 0.99
+    },
+    {
+     "w": "Trump",
+     "ini": 34.06,
+     "fim": 34.62,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 34.62,
+     "fim": 34.98,
+     "p": 0.77
+    },
+    {
+     "w": "a",
+     "ini": 34.98,
+     "fim": 35.06,
+     "p": 0.54
+    },
+    {
+     "w": "recada",
+     "ini": 35.06,
+     "fim": 35.44,
+     "p": 0.94
+    },
+    {
+     "w": "dinheiro",
+     "ini": 35.44,
+     "fim": 35.74,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 35.74,
+     "fim": 36.02,
+     "p": 1.0
+    },
+    {
+     "w": "campanha",
+     "ini": 36.02,
+     "fim": 36.48,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 36.48,
+     "fim": 36.6,
+     "p": 0.7
+    },
+    {
+     "w": "o",
+     "ini": 36.6,
+     "fim": 36.66,
+     "p": 1.0
+    },
+    {
+     "w": "partido.",
+     "ini": 36.66,
+     "fim": 37.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 37.48,
+   "fim": 41.34,
+   "texto": "O acordo é preliminar e depende de licença do governo americano.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 37.48,
+     "fim": 37.6,
+     "p": 0.99
+    },
+    {
+     "w": "acordo",
+     "ini": 37.6,
+     "fim": 38.02,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 38.02,
+     "fim": 38.18,
+     "p": 1.0
+    },
+    {
+     "w": "preliminar",
+     "ini": 38.18,
+     "fim": 38.9,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 38.9,
+     "fim": 39.2,
+     "p": 0.87
+    },
+    {
+     "w": "depende",
+     "ini": 39.2,
+     "fim": 39.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 39.52,
+     "fim": 39.74,
+     "p": 1.0
+    },
+    {
+     "w": "licença",
+     "ini": 39.74,
+     "fim": 40.24,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 40.24,
+     "fim": 40.42,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 40.42,
+     "fim": 40.68,
+     "p": 0.98
+    },
+    {
+     "w": "americano.",
+     "ini": 40.68,
+     "fim": 41.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.74,
+   "fim": 47.04,
+   "texto": "No primeiro pregão, depois das bombas, as ações da Sherrod subiram mais de 60%.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 41.74,
+     "fim": 41.82,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 41.82,
+     "fim": 42.14,
+     "p": 1.0
+    },
+    {
+     "w": "pregão,",
+     "ini": 42.14,
+     "fim": 42.6,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 42.68,
+     "fim": 42.94,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 42.94,
+     "fim": 43.24,
+     "p": 1.0
+    },
+    {
+     "w": "bombas,",
+     "ini": 43.24,
+     "fim": 43.72,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 44.08,
+     "fim": 44.16,
+     "p": 1.0
+    },
+    {
+     "w": "ações",
+     "ini": 44.16,
+     "fim": 44.48,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 44.48,
+     "fim": 44.64,
+     "p": 0.94
+    },
+    {
+     "w": "Sherrod",
+     "ini": 44.64,
+     "fim": 45.12,
+     "p": 0.52
+    },
+    {
+     "w": "subiram",
+     "ini": 45.12,
+     "fim": 45.6,
+     "p": 0.83
+    },
+    {
+     "w": "mais",
+     "ini": 45.6,
+     "fim": 45.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 45.82,
+     "fim": 46.02,
+     "p": 1.0
+    },
+    {
+     "w": "60%.",
+     "ini": 46.02,
+     "fim": 47.04,
+     "p": 0.95
+    }
+   ]
+  }
+ ]
+}

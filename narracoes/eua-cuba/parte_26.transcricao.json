@@ -1,0 +1,2611 @@
+{
+ "texto": "E o Brasil nisso tudo? Começa pelo que já aconteceu. Nenhum brasileiro se feriu. Um 160 vivem em Cuba, e a embaixada segue aberta, segundo Itamaraty. A Copa Erlimes, que liga o Brasil à ilha, cancelou voos por dois dias. O governo brasileiro condenou o ataque e chamou de violação do direito internacional. Aqui dentro tem quem aplauda essa posição e tem quem critique. No bolso, por enquanto, quase nada. Cuba pesa pouco no nosso comércio. O risco que os analistas apontam é outro. A briga crescer e virar Estados Unidos contra China. Aí o dólar sente. Tem também uma dívida. Cuba deve ao Brasil 1,90 bilhão de dólares pelas contas do Ministério da Fazenda. A maior parte vem do Porto de Mariel, financiado pelo BNDES. Os pagamentos atrasam desde 2018. Com a ilha sem luz e de baixo de bomba, ninguém sabe quando esse dinheiro volta. E tem gente. Em 2025, os cubanos viraram os que mais pedem refúgio no Brasil. Quase 42 mil pedidos. Passaram os venezuelanos pela primeira vez. E de janeiro a setembro deste ano, mais 33 mil. Quanto pior a crise na ilha, mais gente sai. Foi assim até aqui. E o Brasil já é um dos caminhos. Por último, o precedente. É o segundo país da América Latina atacado pelos Estados Unidos em menos de um ano. E a região rachou. Dividida negocia mais fraca com Washington. Analistas avisam. Condenar o ataque pode pesar nas negociações com os americanos. E abrir mão do princípio também cobra seu preço. É a sinuca do Itamaraty. E agora? Trump diz que conversa com Cuba de hora em hora. O presidente cubano diz que não negocia sob pressão. A fase 2, civil, ninguém sabe qual é. O que dá para saber, está no Porto de Havana. Em 1898, um navio americano explodiu ali. E os Estados Unidos entraram em Cuba. Em 2026, bombas americanas caíram ali. São 128 anos. E a pergunta continua mesma. Quem manda na ilha? E os cheques do aluguel de Guantánamo? Continuam na gaveta. Enquanto um lado manda o cheque e o outro não desconta, essa briga não acabou. E no meio dela tem um povo inteiro. Sem luz, sem combustível. E agora olhando para o céu de madrugada.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.28,
+   "texto": "E o Brasil nisso tudo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.9
+    },
+    {
+     "w": "o",
+     "ini": 0.14,
+     "fim": 0.22,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 0.22,
+     "fim": 0.6,
+     "p": 0.98
+    },
+    {
+     "w": "nisso",
+     "ini": 0.6,
+     "fim": 0.94,
+     "p": 0.74
+    },
+    {
+     "w": "tudo?",
+     "ini": 0.94,
+     "fim": 1.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.78,
+   "fim": 3.52,
+   "texto": "Começa pelo que já aconteceu.",
+   "palavras": [
+    {
+     "w": "Começa",
+     "ini": 1.78,
+     "fim": 2.26,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 2.26,
+     "fim": 2.48,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 2.48,
+     "fim": 2.68,
+     "p": 0.97
+    },
+    {
+     "w": "já",
+     "ini": 2.68,
+     "fim": 3.0,
+     "p": 0.98
+    },
+    {
+     "w": "aconteceu.",
+     "ini": 3.0,
+     "fim": 3.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.06,
+   "fim": 5.6,
+   "texto": "Nenhum brasileiro se feriu.",
+   "palavras": [
+    {
+     "w": "Nenhum",
+     "ini": 4.06,
+     "fim": 4.48,
+     "p": 0.95
+    },
+    {
+     "w": "brasileiro",
+     "ini": 4.48,
+     "fim": 5.1,
+     "p": 0.96
+    },
+    {
+     "w": "se",
+     "ini": 5.1,
+     "fim": 5.28,
+     "p": 1.0
+    },
+    {
+     "w": "feriu.",
+     "ini": 5.28,
+     "fim": 5.6,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 5.96,
+   "fim": 11.28,
+   "texto": "Um 160 vivem em Cuba, e a embaixada segue aberta, segundo Itamaraty.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 5.96,
+     "fim": 6.16,
+     "p": 0.7
+    },
+    {
+     "w": "160",
+     "ini": 6.16,
+     "fim": 6.74,
+     "p": 0.95
+    },
+    {
+     "w": "vivem",
+     "ini": 6.74,
+     "fim": 7.68,
+     "p": 0.88
+    },
+    {
+     "w": "em",
+     "ini": 7.68,
+     "fim": 7.8,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba,",
+     "ini": 7.8,
+     "fim": 8.08,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 8.44,
+     "fim": 8.56,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 8.56,
+     "fim": 8.6,
+     "p": 0.99
+    },
+    {
+     "w": "embaixada",
+     "ini": 8.6,
+     "fim": 9.14,
+     "p": 0.96
+    },
+    {
+     "w": "segue",
+     "ini": 9.14,
+     "fim": 9.6,
+     "p": 1.0
+    },
+    {
+     "w": "aberta,",
+     "ini": 9.6,
+     "fim": 10.06,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 10.24,
+     "fim": 10.56,
+     "p": 0.99
+    },
+    {
+     "w": "Itamaraty.",
+     "ini": 10.56,
+     "fim": 11.28,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 11.7,
+   "fim": 16.12,
+   "texto": "A Copa Erlimes, que liga o Brasil à ilha, cancelou voos por dois dias.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 11.7,
+     "fim": 11.82,
+     "p": 0.99
+    },
+    {
+     "w": "Copa",
+     "ini": 11.82,
+     "fim": 12.1,
+     "p": 0.94
+    },
+    {
+     "w": "Erlimes,",
+     "ini": 12.1,
+     "fim": 12.58,
+     "p": 0.41
+    },
+    {
+     "w": "que",
+     "ini": 12.9,
+     "fim": 12.94,
+     "p": 1.0
+    },
+    {
+     "w": "liga",
+     "ini": 12.94,
+     "fim": 13.22,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 13.22,
+     "fim": 13.38,
+     "p": 0.9
+    },
+    {
+     "w": "Brasil",
+     "ini": 13.38,
+     "fim": 13.6,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 13.6,
+     "fim": 13.9,
+     "p": 0.94
+    },
+    {
+     "w": "ilha,",
+     "ini": 13.9,
+     "fim": 14.14,
+     "p": 0.92
+    },
+    {
+     "w": "cancelou",
+     "ini": 14.36,
+     "fim": 14.78,
+     "p": 1.0
+    },
+    {
+     "w": "voos",
+     "ini": 14.78,
+     "fim": 15.2,
+     "p": 0.92
+    },
+    {
+     "w": "por",
+     "ini": 15.2,
+     "fim": 15.42,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 15.42,
+     "fim": 15.72,
+     "p": 0.85
+    },
+    {
+     "w": "dias.",
+     "ini": 15.72,
+     "fim": 16.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.68,
+   "fim": 21.68,
+   "texto": "O governo brasileiro condenou o ataque e chamou de violação do direito internacional.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 16.68,
+     "fim": 16.78,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 16.78,
+     "fim": 17.08,
+     "p": 0.87
+    },
+    {
+     "w": "brasileiro",
+     "ini": 17.08,
+     "fim": 17.74,
+     "p": 1.0
+    },
+    {
+     "w": "condenou",
+     "ini": 17.74,
+     "fim": 18.4,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.4,
+     "fim": 18.56,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 18.56,
+     "fim": 18.88,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 18.88,
+     "fim": 19.28,
+     "p": 0.73
+    },
+    {
+     "w": "chamou",
+     "ini": 19.28,
+     "fim": 19.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 19.56,
+     "fim": 19.74,
+     "p": 0.98
+    },
+    {
+     "w": "violação",
+     "ini": 19.74,
+     "fim": 20.44,
+     "p": 0.68
+    },
+    {
+     "w": "do",
+     "ini": 20.44,
+     "fim": 20.66,
+     "p": 1.0
+    },
+    {
+     "w": "direito",
+     "ini": 20.66,
+     "fim": 20.92,
+     "p": 0.82
+    },
+    {
+     "w": "internacional.",
+     "ini": 20.92,
+     "fim": 21.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.18,
+   "fim": 25.9,
+   "texto": "Aqui dentro tem quem aplauda essa posição e tem quem critique.",
+   "palavras": [
+    {
+     "w": "Aqui",
+     "ini": 22.18,
+     "fim": 22.42,
+     "p": 0.99
+    },
+    {
+     "w": "dentro",
+     "ini": 22.42,
+     "fim": 22.82,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 22.82,
+     "fim": 23.2,
+     "p": 0.57
+    },
+    {
+     "w": "quem",
+     "ini": 23.2,
+     "fim": 23.34,
+     "p": 0.99
+    },
+    {
+     "w": "aplauda",
+     "ini": 23.34,
+     "fim": 23.94,
+     "p": 0.7
+    },
+    {
+     "w": "essa",
+     "ini": 23.94,
+     "fim": 24.08,
+     "p": 0.96
+    },
+    {
+     "w": "posição",
+     "ini": 24.08,
+     "fim": 24.58,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 24.58,
+     "fim": 25.02,
+     "p": 0.72
+    },
+    {
+     "w": "tem",
+     "ini": 25.02,
+     "fim": 25.22,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 25.22,
+     "fim": 25.38,
+     "p": 0.99
+    },
+    {
+     "w": "critique.",
+     "ini": 25.38,
+     "fim": 25.9,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 26.34,
+   "fim": 28.96,
+   "texto": "No bolso, por enquanto, quase nada.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 26.34,
+     "fim": 26.54,
+     "p": 0.98
+    },
+    {
+     "w": "bolso,",
+     "ini": 26.54,
+     "fim": 27.02,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 27.22,
+     "fim": 27.38,
+     "p": 1.0
+    },
+    {
+     "w": "enquanto,",
+     "ini": 27.38,
+     "fim": 27.78,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 28.18,
+     "fim": 28.5,
+     "p": 0.99
+    },
+    {
+     "w": "nada.",
+     "ini": 28.5,
+     "fim": 28.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.96,
+   "fim": 31.44,
+   "texto": "Cuba pesa pouco no nosso comércio.",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 28.96,
+     "fim": 29.68,
+     "p": 0.2
+    },
+    {
+     "w": "pesa",
+     "ini": 29.68,
+     "fim": 30.1,
+     "p": 0.85
+    },
+    {
+     "w": "pouco",
+     "ini": 30.1,
+     "fim": 30.5,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 30.5,
+     "fim": 30.7,
+     "p": 0.98
+    },
+    {
+     "w": "nosso",
+     "ini": 30.7,
+     "fim": 30.9,
+     "p": 1.0
+    },
+    {
+     "w": "comércio.",
+     "ini": 30.9,
+     "fim": 31.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.82,
+   "fim": 34.26,
+   "texto": "O risco que os analistas apontam é outro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 31.82,
+     "fim": 31.98,
+     "p": 0.96
+    },
+    {
+     "w": "risco",
+     "ini": 31.98,
+     "fim": 32.32,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 32.32,
+     "fim": 32.46,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 32.46,
+     "fim": 32.58,
+     "p": 1.0
+    },
+    {
+     "w": "analistas",
+     "ini": 32.58,
+     "fim": 32.96,
+     "p": 0.99
+    },
+    {
+     "w": "apontam",
+     "ini": 32.96,
+     "fim": 33.6,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 33.6,
+     "fim": 33.88,
+     "p": 0.99
+    },
+    {
+     "w": "outro.",
+     "ini": 33.88,
+     "fim": 34.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 34.62,
+   "fim": 38.16,
+   "texto": "A briga crescer e virar Estados Unidos contra China.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 34.62,
+     "fim": 34.74,
+     "p": 0.4
+    },
+    {
+     "w": "briga",
+     "ini": 34.74,
+     "fim": 35.02,
+     "p": 0.99
+    },
+    {
+     "w": "crescer",
+     "ini": 35.02,
+     "fim": 35.78,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 35.78,
+     "fim": 36.1,
+     "p": 0.94
+    },
+    {
+     "w": "virar",
+     "ini": 36.1,
+     "fim": 36.38,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 36.38,
+     "fim": 36.84,
+     "p": 0.93
+    },
+    {
+     "w": "Unidos",
+     "ini": 36.84,
+     "fim": 37.3,
+     "p": 0.99
+    },
+    {
+     "w": "contra",
+     "ini": 37.3,
+     "fim": 37.74,
+     "p": 1.0
+    },
+    {
+     "w": "China.",
+     "ini": 37.74,
+     "fim": 38.16,
+     "p": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 38.6,
+   "fim": 39.76,
+   "texto": "Aí o dólar sente.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 38.6,
+     "fim": 38.96,
+     "p": 0.9
+    },
+    {
+     "w": "o",
+     "ini": 38.96,
+     "fim": 39.18,
+     "p": 0.79
+    },
+    {
+     "w": "dólar",
+     "ini": 39.18,
+     "fim": 39.48,
+     "p": 1.0
+    },
+    {
+     "w": "sente.",
+     "ini": 39.48,
+     "fim": 39.76,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 40.4,
+   "fim": 41.62,
+   "texto": "Tem também uma dívida.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 40.4,
+     "fim": 40.56,
+     "p": 0.97
+    },
+    {
+     "w": "também",
+     "ini": 40.56,
+     "fim": 40.92,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 40.92,
+     "fim": 41.16,
+     "p": 1.0
+    },
+    {
+     "w": "dívida.",
+     "ini": 41.16,
+     "fim": 41.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.02,
+   "fim": 47.86,
+   "texto": "Cuba deve ao Brasil 1,90 bilhão de dólares pelas contas do Ministério da Fazenda.",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 42.02,
+     "fim": 42.32,
+     "p": 0.98
+    },
+    {
+     "w": "deve",
+     "ini": 42.32,
+     "fim": 42.58,
+     "p": 0.98
+    },
+    {
+     "w": "ao",
+     "ini": 42.58,
+     "fim": 42.76,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 42.76,
+     "fim": 43.06,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 43.06,
+     "fim": 43.56,
+     "p": 0.7
+    },
+    {
+     "w": ",90",
+     "ini": 43.56,
+     "fim": 44.36,
+     "p": 0.47
+    },
+    {
+     "w": "bilhão",
+     "ini": 44.36,
+     "fim": 45.14,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 45.14,
+     "fim": 45.4,
+     "p": 0.98
+    },
+    {
+     "w": "dólares",
+     "ini": 45.4,
+     "fim": 45.82,
+     "p": 1.0
+    },
+    {
+     "w": "pelas",
+     "ini": 45.82,
+     "fim": 46.36,
+     "p": 0.95
+    },
+    {
+     "w": "contas",
+     "ini": 46.36,
+     "fim": 46.68,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 46.68,
+     "fim": 46.8,
+     "p": 0.99
+    },
+    {
+     "w": "Ministério",
+     "ini": 46.8,
+     "fim": 47.28,
+     "p": 0.96
+    },
+    {
+     "w": "da",
+     "ini": 47.28,
+     "fim": 47.4,
+     "p": 1.0
+    },
+    {
+     "w": "Fazenda.",
+     "ini": 47.4,
+     "fim": 47.86,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 48.2,
+   "fim": 52.74,
+   "texto": "A maior parte vem do Porto de Mariel, financiado pelo BNDES.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 48.2,
+     "fim": 48.34,
+     "p": 0.99
+    },
+    {
+     "w": "maior",
+     "ini": 48.34,
+     "fim": 48.58,
+     "p": 1.0
+    },
+    {
+     "w": "parte",
+     "ini": 48.58,
+     "fim": 49.06,
+     "p": 1.0
+    },
+    {
+     "w": "vem",
+     "ini": 49.06,
+     "fim": 49.3,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 49.3,
+     "fim": 49.48,
+     "p": 0.99
+    },
+    {
+     "w": "Porto",
+     "ini": 49.48,
+     "fim": 49.84,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 49.84,
+     "fim": 49.96,
+     "p": 1.0
+    },
+    {
+     "w": "Mariel,",
+     "ini": 49.96,
+     "fim": 50.44,
+     "p": 0.62
+    },
+    {
+     "w": "financiado",
+     "ini": 50.64,
+     "fim": 51.34,
+     "p": 0.95
+    },
+    {
+     "w": "pelo",
+     "ini": 51.34,
+     "fim": 51.6,
+     "p": 1.0
+    },
+    {
+     "w": "BNDES.",
+     "ini": 51.6,
+     "fim": 52.74,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 53.2,
+   "fim": 56.1,
+   "texto": "Os pagamentos atrasam desde 2018.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 53.2,
+     "fim": 53.54,
+     "p": 0.99
+    },
+    {
+     "w": "pagamentos",
+     "ini": 53.54,
+     "fim": 54.02,
+     "p": 1.0
+    },
+    {
+     "w": "atrasam",
+     "ini": 54.02,
+     "fim": 54.66,
+     "p": 0.98
+    },
+    {
+     "w": "desde",
+     "ini": 54.66,
+     "fim": 55.0,
+     "p": 0.99
+    },
+    {
+     "w": "2018.",
+     "ini": 55.0,
+     "fim": 56.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 56.62,
+   "fim": 61.7,
+   "texto": "Com a ilha sem luz e de baixo de bomba, ninguém sabe quando esse dinheiro volta.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 56.44,
+     "fim": 56.78,
+     "p": 0.3
+    },
+    {
+     "w": "a",
+     "ini": 56.78,
+     "fim": 56.96,
+     "p": 0.99
+    },
+    {
+     "w": "ilha",
+     "ini": 56.96,
+     "fim": 57.18,
+     "p": 0.82
+    },
+    {
+     "w": "sem",
+     "ini": 57.18,
+     "fim": 57.44,
+     "p": 0.99
+    },
+    {
+     "w": "luz",
+     "ini": 57.44,
+     "fim": 57.72,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 57.72,
+     "fim": 58.1,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 58.1,
+     "fim": 58.22,
+     "p": 0.84
+    },
+    {
+     "w": "baixo",
+     "ini": 58.22,
+     "fim": 58.52,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 58.52,
+     "fim": 58.72,
+     "p": 0.98
+    },
+    {
+     "w": "bomba,",
+     "ini": 58.72,
+     "fim": 59.12,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 59.44,
+     "fim": 59.74,
+     "p": 0.99
+    },
+    {
+     "w": "sabe",
+     "ini": 59.74,
+     "fim": 60.26,
+     "p": 1.0
+    },
+    {
+     "w": "quando",
+     "ini": 60.26,
+     "fim": 60.66,
+     "p": 0.99
+    },
+    {
+     "w": "esse",
+     "ini": 60.66,
+     "fim": 60.96,
+     "p": 0.97
+    },
+    {
+     "w": "dinheiro",
+     "ini": 60.96,
+     "fim": 61.28,
+     "p": 1.0
+    },
+    {
+     "w": "volta.",
+     "ini": 61.28,
+     "fim": 61.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.28,
+   "fim": 63.04,
+   "texto": "E tem gente.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 62.28,
+     "fim": 62.36,
+     "p": 0.95
+    },
+    {
+     "w": "tem",
+     "ini": 62.36,
+     "fim": 62.62,
+     "p": 0.99
+    },
+    {
+     "w": "gente.",
+     "ini": 62.62,
+     "fim": 63.04,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 63.48,
+   "fim": 68.02,
+   "texto": "Em 2025, os cubanos viraram os que mais pedem refúgio no Brasil.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 63.48,
+     "fim": 63.62,
+     "p": 0.99
+    },
+    {
+     "w": "2025,",
+     "ini": 63.62,
+     "fim": 64.28,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 64.92,
+     "fim": 65.06,
+     "p": 0.99
+    },
+    {
+     "w": "cubanos",
+     "ini": 65.06,
+     "fim": 65.44,
+     "p": 0.93
+    },
+    {
+     "w": "viraram",
+     "ini": 65.44,
+     "fim": 65.88,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 65.88,
+     "fim": 66.04,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 66.04,
+     "fim": 66.18,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 66.18,
+     "fim": 66.54,
+     "p": 1.0
+    },
+    {
+     "w": "pedem",
+     "ini": 66.54,
+     "fim": 67.0,
+     "p": 0.98
+    },
+    {
+     "w": "refúgio",
+     "ini": 67.0,
+     "fim": 67.52,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 67.52,
+     "fim": 67.64,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil.",
+     "ini": 67.64,
+     "fim": 68.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 68.44,
+   "fim": 70.7,
+   "texto": "Quase 42 mil pedidos.",
+   "palavras": [
+    {
+     "w": "Quase",
+     "ini": 68.44,
+     "fim": 68.7,
+     "p": 0.99
+    },
+    {
+     "w": "42",
+     "ini": 68.7,
+     "fim": 69.32,
+     "p": 0.98
+    },
+    {
+     "w": "mil",
+     "ini": 69.32,
+     "fim": 70.08,
+     "p": 0.91
+    },
+    {
+     "w": "pedidos.",
+     "ini": 70.08,
+     "fim": 70.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.1,
+   "fim": 73.56,
+   "texto": "Passaram os venezuelanos pela primeira vez.",
+   "palavras": [
+    {
+     "w": "Passaram",
+     "ini": 71.1,
+     "fim": 71.68,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 71.68,
+     "fim": 71.86,
+     "p": 0.99
+    },
+    {
+     "w": "venezuelanos",
+     "ini": 71.86,
+     "fim": 72.64,
+     "p": 0.97
+    },
+    {
+     "w": "pela",
+     "ini": 72.64,
+     "fim": 72.9,
+     "p": 0.98
+    },
+    {
+     "w": "primeira",
+     "ini": 72.9,
+     "fim": 73.2,
+     "p": 1.0
+    },
+    {
+     "w": "vez.",
+     "ini": 73.2,
+     "fim": 73.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 74.08,
+   "fim": 77.74,
+   "texto": "E de janeiro a setembro deste ano, mais 33 mil.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 74.08,
+     "fim": 74.16,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 74.16,
+     "fim": 74.26,
+     "p": 0.91
+    },
+    {
+     "w": "janeiro",
+     "ini": 74.26,
+     "fim": 74.76,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 74.76,
+     "fim": 74.84,
+     "p": 0.97
+    },
+    {
+     "w": "setembro",
+     "ini": 74.84,
+     "fim": 75.34,
+     "p": 1.0
+    },
+    {
+     "w": "deste",
+     "ini": 75.34,
+     "fim": 75.6,
+     "p": 0.95
+    },
+    {
+     "w": "ano,",
+     "ini": 75.6,
+     "fim": 75.94,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 76.2,
+     "fim": 76.4,
+     "p": 0.99
+    },
+    {
+     "w": "33",
+     "ini": 76.4,
+     "fim": 77.1,
+     "p": 0.99
+    },
+    {
+     "w": "mil.",
+     "ini": 77.1,
+     "fim": 77.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 78.2,
+   "fim": 81.08,
+   "texto": "Quanto pior a crise na ilha, mais gente sai.",
+   "palavras": [
+    {
+     "w": "Quanto",
+     "ini": 78.2,
+     "fim": 78.4,
+     "p": 0.99
+    },
+    {
+     "w": "pior",
+     "ini": 78.4,
+     "fim": 78.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 78.78,
+     "fim": 79.0,
+     "p": 0.98
+    },
+    {
+     "w": "crise",
+     "ini": 79.0,
+     "fim": 79.2,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 79.2,
+     "fim": 79.44,
+     "p": 0.99
+    },
+    {
+     "w": "ilha,",
+     "ini": 79.44,
+     "fim": 79.8,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 80.1,
+     "fim": 80.34,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 80.34,
+     "fim": 80.68,
+     "p": 0.99
+    },
+    {
+     "w": "sai.",
+     "ini": 80.68,
+     "fim": 81.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 81.5,
+   "fim": 82.54,
+   "texto": "Foi assim até aqui.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 81.5,
+     "fim": 81.68,
+     "p": 0.99
+    },
+    {
+     "w": "assim",
+     "ini": 81.68,
+     "fim": 82.02,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 82.02,
+     "fim": 82.22,
+     "p": 1.0
+    },
+    {
+     "w": "aqui.",
+     "ini": 82.22,
+     "fim": 82.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 82.92,
+   "fim": 84.78,
+   "texto": "E o Brasil já é um dos caminhos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 82.92,
+     "fim": 83.02,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 83.02,
+     "fim": 83.08,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 83.08,
+     "fim": 83.44,
+     "p": 0.99
+    },
+    {
+     "w": "já",
+     "ini": 83.44,
+     "fim": 83.82,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 83.82,
+     "fim": 84.08,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 84.08,
+     "fim": 84.22,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 84.22,
+     "fim": 84.38,
+     "p": 1.0
+    },
+    {
+     "w": "caminhos.",
+     "ini": 84.38,
+     "fim": 84.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 84.78,
+   "fim": 87.0,
+   "texto": "Por último, o precedente.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 84.78,
+     "fim": 85.46,
+     "p": 0.27
+    },
+    {
+     "w": "último,",
+     "ini": 85.46,
+     "fim": 85.84,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 86.2,
+     "fim": 86.3,
+     "p": 0.98
+    },
+    {
+     "w": "precedente.",
+     "ini": 86.3,
+     "fim": 87.0,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 87.4,
+   "fim": 92.52,
+   "texto": "É o segundo país da América Latina atacado pelos Estados Unidos em menos de um ano.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 87.4,
+     "fim": 87.48,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 87.48,
+     "fim": 87.56,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 87.56,
+     "fim": 87.98,
+     "p": 0.97
+    },
+    {
+     "w": "país",
+     "ini": 87.98,
+     "fim": 88.44,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 88.44,
+     "fim": 88.64,
+     "p": 0.99
+    },
+    {
+     "w": "América",
+     "ini": 88.64,
+     "fim": 88.92,
+     "p": 0.99
+    },
+    {
+     "w": "Latina",
+     "ini": 88.92,
+     "fim": 89.46,
+     "p": 0.99
+    },
+    {
+     "w": "atacado",
+     "ini": 89.46,
+     "fim": 90.02,
+     "p": 0.97
+    },
+    {
+     "w": "pelos",
+     "ini": 90.02,
+     "fim": 90.28,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 90.28,
+     "fim": 90.62,
+     "p": 0.97
+    },
+    {
+     "w": "Unidos",
+     "ini": 90.62,
+     "fim": 91.1,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 91.1,
+     "fim": 91.48,
+     "p": 0.97
+    },
+    {
+     "w": "menos",
+     "ini": 91.48,
+     "fim": 91.76,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 91.76,
+     "fim": 92.04,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 92.04,
+     "fim": 92.26,
+     "p": 0.85
+    },
+    {
+     "w": "ano.",
+     "ini": 92.26,
+     "fim": 92.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 92.84,
+   "fim": 94.24,
+   "texto": "E a região rachou.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 92.84,
+     "fim": 92.98,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 92.98,
+     "fim": 93.06,
+     "p": 0.99
+    },
+    {
+     "w": "região",
+     "ini": 93.06,
+     "fim": 93.42,
+     "p": 1.0
+    },
+    {
+     "w": "rachou.",
+     "ini": 93.42,
+     "fim": 94.24,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 94.64,
+   "fim": 97.36,
+   "texto": "Dividida negocia mais fraca com Washington.",
+   "palavras": [
+    {
+     "w": "Dividida",
+     "ini": 94.64,
+     "fim": 95.3,
+     "p": 0.99
+    },
+    {
+     "w": "negocia",
+     "ini": 95.3,
+     "fim": 95.9,
+     "p": 0.95
+    },
+    {
+     "w": "mais",
+     "ini": 95.9,
+     "fim": 96.3,
+     "p": 1.0
+    },
+    {
+     "w": "fraca",
+     "ini": 96.3,
+     "fim": 96.72,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 96.72,
+     "fim": 96.92,
+     "p": 1.0
+    },
+    {
+     "w": "Washington.",
+     "ini": 96.92,
+     "fim": 97.36,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 97.88,
+   "fim": 98.94,
+   "texto": "Analistas avisam.",
+   "palavras": [
+    {
+     "w": "Analistas",
+     "ini": 97.88,
+     "fim": 98.36,
+     "p": 0.95
+    },
+    {
+     "w": "avisam.",
+     "ini": 98.36,
+     "fim": 98.94,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 99.22,
+   "fim": 103.1,
+   "texto": "Condenar o ataque pode pesar nas negociações com os americanos.",
+   "palavras": [
+    {
+     "w": "Condenar",
+     "ini": 99.22,
+     "fim": 99.74,
+     "p": 0.87
+    },
+    {
+     "w": "o",
+     "ini": 99.74,
+     "fim": 99.86,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 99.86,
+     "fim": 100.22,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 100.22,
+     "fim": 100.62,
+     "p": 0.98
+    },
+    {
+     "w": "pesar",
+     "ini": 100.62,
+     "fim": 101.2,
+     "p": 0.94
+    },
+    {
+     "w": "nas",
+     "ini": 101.2,
+     "fim": 101.46,
+     "p": 1.0
+    },
+    {
+     "w": "negociações",
+     "ini": 101.46,
+     "fim": 102.16,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 102.16,
+     "fim": 102.3,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 102.3,
+     "fim": 102.42,
+     "p": 1.0
+    },
+    {
+     "w": "americanos.",
+     "ini": 102.42,
+     "fim": 103.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 103.52,
+   "fim": 106.44,
+   "texto": "E abrir mão do princípio também cobra seu preço.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 103.52,
+     "fim": 103.58,
+     "p": 0.98
+    },
+    {
+     "w": "abrir",
+     "ini": 103.58,
+     "fim": 103.88,
+     "p": 0.99
+    },
+    {
+     "w": "mão",
+     "ini": 103.88,
+     "fim": 104.2,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 104.2,
+     "fim": 104.36,
+     "p": 0.96
+    },
+    {
+     "w": "princípio",
+     "ini": 104.36,
+     "fim": 105.0,
+     "p": 0.99
+    },
+    {
+     "w": "também",
+     "ini": 105.0,
+     "fim": 105.5,
+     "p": 0.97
+    },
+    {
+     "w": "cobra",
+     "ini": 105.5,
+     "fim": 105.9,
+     "p": 0.93
+    },
+    {
+     "w": "seu",
+     "ini": 105.9,
+     "fim": 106.14,
+     "p": 0.95
+    },
+    {
+     "w": "preço.",
+     "ini": 106.14,
+     "fim": 106.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 106.92,
+   "fim": 108.42,
+   "texto": "É a sinuca do Itamaraty.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 106.92,
+     "fim": 107.06,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 107.06,
+     "fim": 107.22,
+     "p": 0.96
+    },
+    {
+     "w": "sinuca",
+     "ini": 107.22,
+     "fim": 107.64,
+     "p": 0.89
+    },
+    {
+     "w": "do",
+     "ini": 107.64,
+     "fim": 107.8,
+     "p": 0.98
+    },
+    {
+     "w": "Itamaraty.",
+     "ini": 107.8,
+     "fim": 108.42,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 108.92,
+   "fim": 109.34,
+   "texto": "E agora?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 108.92,
+     "fim": 109.06,
+     "p": 0.99
+    },
+    {
+     "w": "agora?",
+     "ini": 109.06,
+     "fim": 109.34,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 109.86,
+   "fim": 112.82,
+   "texto": "Trump diz que conversa com Cuba de hora em hora.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 109.86,
+     "fim": 110.12,
+     "p": 0.98
+    },
+    {
+     "w": "diz",
+     "ini": 110.12,
+     "fim": 110.44,
+     "p": 0.71
+    },
+    {
+     "w": "que",
+     "ini": 110.44,
+     "fim": 110.62,
+     "p": 1.0
+    },
+    {
+     "w": "conversa",
+     "ini": 110.62,
+     "fim": 111.16,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 111.16,
+     "fim": 111.3,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba",
+     "ini": 111.3,
+     "fim": 111.7,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 111.7,
+     "fim": 112.1,
+     "p": 0.94
+    },
+    {
+     "w": "hora",
+     "ini": 112.1,
+     "fim": 112.36,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 112.36,
+     "fim": 112.54,
+     "p": 0.97
+    },
+    {
+     "w": "hora.",
+     "ini": 112.54,
+     "fim": 112.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 112.82,
+   "fim": 116.4,
+   "texto": "O presidente cubano diz que não negocia sob pressão.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 112.82,
+     "fim": 113.3,
+     "p": 0.41
+    },
+    {
+     "w": "presidente",
+     "ini": 113.3,
+     "fim": 113.68,
+     "p": 0.96
+    },
+    {
+     "w": "cubano",
+     "ini": 113.68,
+     "fim": 114.22,
+     "p": 0.97
+    },
+    {
+     "w": "diz",
+     "ini": 114.22,
+     "fim": 114.56,
+     "p": 0.8
+    },
+    {
+     "w": "que",
+     "ini": 114.56,
+     "fim": 114.74,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 114.74,
+     "fim": 115.04,
+     "p": 0.97
+    },
+    {
+     "w": "negocia",
+     "ini": 115.04,
+     "fim": 115.64,
+     "p": 0.98
+    },
+    {
+     "w": "sob",
+     "ini": 115.64,
+     "fim": 115.9,
+     "p": 0.83
+    },
+    {
+     "w": "pressão.",
+     "ini": 115.9,
+     "fim": 116.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 116.82,
+   "fim": 120.16,
+   "texto": "A fase 2, civil, ninguém sabe qual é.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 116.82,
+     "fim": 116.92,
+     "p": 0.71
+    },
+    {
+     "w": "fase",
+     "ini": 116.92,
+     "fim": 117.16,
+     "p": 0.98
+    },
+    {
+     "w": "2,",
+     "ini": 117.16,
+     "fim": 117.44,
+     "p": 0.87
+    },
+    {
+     "w": "civil,",
+     "ini": 117.82,
+     "fim": 118.18,
+     "p": 0.16
+    },
+    {
+     "w": "ninguém",
+     "ini": 118.42,
+     "fim": 119.04,
+     "p": 0.96
+    },
+    {
+     "w": "sabe",
+     "ini": 119.04,
+     "fim": 119.72,
+     "p": 1.0
+    },
+    {
+     "w": "qual",
+     "ini": 119.72,
+     "fim": 119.92,
+     "p": 0.99
+    },
+    {
+     "w": "é.",
+     "ini": 119.92,
+     "fim": 120.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 120.52,
+   "fim": 122.84,
+   "texto": "O que dá para saber, está no Porto de Havana.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 120.52,
+     "fim": 120.66,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 120.66,
+     "fim": 120.76,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 120.76,
+     "fim": 120.9,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 120.9,
+     "fim": 121.04,
+     "p": 0.51
+    },
+    {
+     "w": "saber,",
+     "ini": 121.04,
+     "fim": 121.4,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 121.72,
+     "fim": 121.82,
+     "p": 0.78
+    },
+    {
+     "w": "no",
+     "ini": 121.82,
+     "fim": 121.98,
+     "p": 0.99
+    },
+    {
+     "w": "Porto",
+     "ini": 121.98,
+     "fim": 122.38,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 122.38,
+     "fim": 122.5,
+     "p": 0.98
+    },
+    {
+     "w": "Havana.",
+     "ini": 122.5,
+     "fim": 122.84,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 123.34,
+   "fim": 127.28,
+   "texto": "Em 1898, um navio americano explodiu ali.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 123.34,
+     "fim": 123.46,
+     "p": 1.0
+    },
+    {
+     "w": "1898,",
+     "ini": 123.46,
+     "fim": 124.72,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 125.42,
+     "fim": 125.48,
+     "p": 0.99
+    },
+    {
+     "w": "navio",
+     "ini": 125.48,
+     "fim": 125.76,
+     "p": 1.0
+    },
+    {
+     "w": "americano",
+     "ini": 125.76,
+     "fim": 126.26,
+     "p": 1.0
+    },
+    {
+     "w": "explodiu",
+     "ini": 126.26,
+     "fim": 126.98,
+     "p": 0.99
+    },
+    {
+     "w": "ali.",
+     "ini": 126.98,
+     "fim": 127.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 127.56,
+   "fim": 129.68,
+   "texto": "E os Estados Unidos entraram em Cuba.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 127.56,
+     "fim": 127.64,
+     "p": 0.95
+    },
+    {
+     "w": "os",
+     "ini": 127.64,
+     "fim": 127.74,
+     "p": 0.97
+    },
+    {
+     "w": "Estados",
+     "ini": 127.74,
+     "fim": 128.02,
+     "p": 0.95
+    },
+    {
+     "w": "Unidos",
+     "ini": 128.02,
+     "fim": 128.4,
+     "p": 0.99
+    },
+    {
+     "w": "entraram",
+     "ini": 128.4,
+     "fim": 129.28,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 129.28,
+     "fim": 129.4,
+     "p": 0.99
+    },
+    {
+     "w": "Cuba.",
+     "ini": 129.4,
+     "fim": 129.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 130.12,
+   "fim": 133.6,
+   "texto": "Em 2026, bombas americanas caíram ali.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 130.12,
+     "fim": 130.24,
+     "p": 0.99
+    },
+    {
+     "w": "2026,",
+     "ini": 130.24,
+     "fim": 131.16,
+     "p": 0.95
+    },
+    {
+     "w": "bombas",
+     "ini": 131.72,
+     "fim": 132.02,
+     "p": 0.99
+    },
+    {
+     "w": "americanas",
+     "ini": 132.02,
+     "fim": 132.78,
+     "p": 0.99
+    },
+    {
+     "w": "caíram",
+     "ini": 132.78,
+     "fim": 133.32,
+     "p": 0.97
+    },
+    {
+     "w": "ali.",
+     "ini": 133.32,
+     "fim": 133.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 134.02,
+   "fim": 135.92,
+   "texto": "São 128 anos.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 134.02,
+     "fim": 134.22,
+     "p": 1.0
+    },
+    {
+     "w": "128",
+     "ini": 134.22,
+     "fim": 135.2,
+     "p": 0.97
+    },
+    {
+     "w": "anos.",
+     "ini": 135.2,
+     "fim": 135.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 136.36,
+   "fim": 138.04,
+   "texto": "E a pergunta continua mesma.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 136.36,
+     "fim": 136.44,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 136.44,
+     "fim": 136.5,
+     "p": 1.0
+    },
+    {
+     "w": "pergunta",
+     "ini": 136.5,
+     "fim": 136.92,
+     "p": 1.0
+    },
+    {
+     "w": "continua",
+     "ini": 136.92,
+     "fim": 137.54,
+     "p": 0.99
+    },
+    {
+     "w": "mesma.",
+     "ini": 137.54,
+     "fim": 138.04,
+     "p": 0.41
+    }
+   ]
+  },
+  {
+   "ini": 138.58,
+   "fim": 139.64,
+   "texto": "Quem manda na ilha?",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 138.58,
+     "fim": 138.66,
+     "p": 0.96
+    },
+    {
+     "w": "manda",
+     "ini": 138.66,
+     "fim": 139.16,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 139.16,
+     "fim": 139.3,
+     "p": 0.98
+    },
+    {
+     "w": "ilha?",
+     "ini": 139.3,
+     "fim": 139.64,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 140.04,
+   "fim": 141.92,
+   "texto": "E os cheques do aluguel de Guantánamo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 140.04,
+     "fim": 140.18,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 140.18,
+     "fim": 140.26,
+     "p": 0.98
+    },
+    {
+     "w": "cheques",
+     "ini": 140.26,
+     "fim": 140.64,
+     "p": 0.92
+    },
+    {
+     "w": "do",
+     "ini": 140.64,
+     "fim": 140.82,
+     "p": 0.99
+    },
+    {
+     "w": "aluguel",
+     "ini": 140.82,
+     "fim": 141.14,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 141.14,
+     "fim": 141.28,
+     "p": 0.99
+    },
+    {
+     "w": "Guantánamo?",
+     "ini": 141.28,
+     "fim": 141.92,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 141.92,
+   "fim": 143.44,
+   "texto": "Continuam na gaveta.",
+   "palavras": [
+    {
+     "w": "Continuam",
+     "ini": 141.92,
+     "fim": 142.84,
+     "p": 0.79
+    },
+    {
+     "w": "na",
+     "ini": 142.84,
+     "fim": 142.98,
+     "p": 1.0
+    },
+    {
+     "w": "gaveta.",
+     "ini": 142.98,
+     "fim": 143.44,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 143.84,
+   "fim": 148.84,
+   "texto": "Enquanto um lado manda o cheque e o outro não desconta, essa briga não acabou.",
+   "palavras": [
+    {
+     "w": "Enquanto",
+     "ini": 143.84,
+     "fim": 144.22,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 144.22,
+     "fim": 144.36,
+     "p": 0.98
+    },
+    {
+     "w": "lado",
+     "ini": 144.36,
+     "fim": 144.64,
+     "p": 0.95
+    },
+    {
+     "w": "manda",
+     "ini": 144.64,
+     "fim": 145.08,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 145.08,
+     "fim": 145.12,
+     "p": 0.98
+    },
+    {
+     "w": "cheque",
+     "ini": 145.12,
+     "fim": 145.58,
+     "p": 0.74
+    },
+    {
+     "w": "e",
+     "ini": 145.58,
+     "fim": 145.86,
+     "p": 0.83
+    },
+    {
+     "w": "o",
+     "ini": 145.86,
+     "fim": 146.0,
+     "p": 0.96
+    },
+    {
+     "w": "outro",
+     "ini": 146.0,
+     "fim": 146.26,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 146.26,
+     "fim": 146.52,
+     "p": 1.0
+    },
+    {
+     "w": "desconta,",
+     "ini": 146.52,
+     "fim": 147.1,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 147.46,
+     "fim": 147.66,
+     "p": 0.98
+    },
+    {
+     "w": "briga",
+     "ini": 147.66,
+     "fim": 148.1,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 148.1,
+     "fim": 148.46,
+     "p": 1.0
+    },
+    {
+     "w": "acabou.",
+     "ini": 148.46,
+     "fim": 148.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.34,
+   "fim": 151.6,
+   "texto": "E no meio dela tem um povo inteiro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 149.34,
+     "fim": 149.44,
+     "p": 0.91
+    },
+    {
+     "w": "no",
+     "ini": 149.44,
+     "fim": 149.54,
+     "p": 0.91
+    },
+    {
+     "w": "meio",
+     "ini": 149.54,
+     "fim": 149.78,
+     "p": 1.0
+    },
+    {
+     "w": "dela",
+     "ini": 149.78,
+     "fim": 150.14,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 150.14,
+     "fim": 150.56,
+     "p": 0.86
+    },
+    {
+     "w": "um",
+     "ini": 150.56,
+     "fim": 150.72,
+     "p": 0.99
+    },
+    {
+     "w": "povo",
+     "ini": 150.72,
+     "fim": 151.04,
+     "p": 0.97
+    },
+    {
+     "w": "inteiro.",
+     "ini": 151.04,
+     "fim": 151.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 152.0,
+   "fim": 153.92,
+   "texto": "Sem luz, sem combustível.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 152.0,
+     "fim": 152.28,
+     "p": 0.99
+    },
+    {
+     "w": "luz,",
+     "ini": 152.28,
+     "fim": 152.56,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 153.04,
+     "fim": 153.18,
+     "p": 1.0
+    },
+    {
+     "w": "combustível.",
+     "ini": 153.18,
+     "fim": 153.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 154.32,
+   "fim": 156.68,
+   "texto": "E agora olhando para o céu de madrugada.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 154.32,
+     "fim": 154.36,
+     "p": 0.97
+    },
+    {
+     "w": "agora",
+     "ini": 154.36,
+     "fim": 154.74,
+     "p": 0.94
+    },
+    {
+     "w": "olhando",
+     "ini": 154.74,
+     "fim": 155.38,
+     "p": 0.75
+    },
+    {
+     "w": "para",
+     "ini": 155.38,
+     "fim": 155.58,
+     "p": 0.63
+    },
+    {
+     "w": "o",
+     "ini": 155.58,
+     "fim": 155.66,
+     "p": 1.0
+    },
+    {
+     "w": "céu",
+     "ini": 155.66,
+     "fim": 155.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 155.96,
+     "fim": 156.12,
+     "p": 0.99
+    },
+    {
+     "w": "madrugada.",
+     "ini": 156.12,
+     "fim": 156.68,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

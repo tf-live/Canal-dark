@@ -1,0 +1,30 @@
+{
+ "texto": "Telefone de ouro?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.32,
+   "texto": "Telefone de ouro?",
+   "palavras": [
+    {
+     "w": "Telefone",
+     "ini": 0.0,
+     "fim": 0.6,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 0.6,
+     "fim": 0.84,
+     "p": 0.96
+    },
+    {
+     "w": "ouro?",
+     "ini": 0.84,
+     "fim": 1.32,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

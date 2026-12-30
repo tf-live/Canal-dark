@@ -1,0 +1,72 @@
+{
+ "texto": "Pode checar, é tudo verdade, as fontes estão na descrição.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.88,
+   "texto": "Pode checar, é tudo verdade, as fontes estão na descrição.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.79
+    },
+    {
+     "w": "checar,",
+     "ini": 0.2,
+     "fim": 0.66,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 1.02,
+     "fim": 1.18,
+     "p": 0.98
+    },
+    {
+     "w": "tudo",
+     "ini": 1.18,
+     "fim": 1.52,
+     "p": 0.99
+    },
+    {
+     "w": "verdade,",
+     "ini": 1.52,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 2.56,
+     "fim": 2.68,
+     "p": 0.99
+    },
+    {
+     "w": "fontes",
+     "ini": 2.68,
+     "fim": 3.2,
+     "p": 0.99
+    },
+    {
+     "w": "estão",
+     "ini": 3.2,
+     "fim": 3.44,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 3.44,
+     "fim": 3.56,
+     "p": 1.0
+    },
+    {
+     "w": "descrição.",
+     "ini": 3.56,
+     "fim": 3.88,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "texto": "Me conta nos comentários, para você, o que pesa mais nessa história? Segurança, liberdade ou dinheiro? E se inscreve, que a gente segue contando o que tem por trás da notícia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.08,
+   "texto": "Me conta nos comentários, para você, o que pesa mais nessa história?",
+   "palavras": [
+    {
+     "w": "Me",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.96
+    },
+    {
+     "w": "conta",
+     "ini": 0.18,
+     "fim": 0.42,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 0.42,
+     "fim": 0.58,
+     "p": 1.0
+    },
+    {
+     "w": "comentários,",
+     "ini": 0.58,
+     "fim": 1.1,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 1.44,
+     "fim": 1.66,
+     "p": 0.48
+    },
+    {
+     "w": "você,",
+     "ini": 1.66,
+     "fim": 2.04,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 2.38,
+     "fim": 2.52,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 2.52,
+     "fim": 2.66,
+     "p": 1.0
+    },
+    {
+     "w": "pesa",
+     "ini": 2.66,
+     "fim": 3.1,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 3.1,
+     "fim": 3.4,
+     "p": 1.0
+    },
+    {
+     "w": "nessa",
+     "ini": 3.4,
+     "fim": 3.62,
+     "p": 0.97
+    },
+    {
+     "w": "história?",
+     "ini": 3.62,
+     "fim": 4.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.18,
+   "fim": 7.06,
+   "texto": "Segurança, liberdade ou dinheiro?",
+   "palavras": [
+    {
+     "w": "Segurança,",
+     "ini": 5.18,
+     "fim": 5.72,
+     "p": 0.98
+    },
+    {
+     "w": "liberdade",
+     "ini": 5.72,
+     "fim": 6.26,
+     "p": 0.98
+    },
+    {
+     "w": "ou",
+     "ini": 6.26,
+     "fim": 6.7,
+     "p": 0.94
+    },
+    {
+     "w": "dinheiro?",
+     "ini": 6.7,
+     "fim": 7.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.64,
+   "fim": 11.5,
+   "texto": "E se inscreve, que a gente segue contando o que tem por trás da notícia.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 7.64,
+     "fim": 7.76,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 7.76,
+     "fim": 7.84,
+     "p": 0.99
+    },
+    {
+     "w": "inscreve,",
+     "ini": 7.84,
+     "fim": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 8.58,
+     "fim": 8.68,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 8.68,
+     "fim": 8.74,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 8.74,
+     "fim": 8.92,
+     "p": 1.0
+    },
+    {
+     "w": "segue",
+     "ini": 8.92,
+     "fim": 9.42,
+     "p": 0.97
+    },
+    {
+     "w": "contando",
+     "ini": 9.42,
+     "fim": 10.0,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 10.0,
+     "fim": 10.1,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 10.1,
+     "fim": 10.16,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 10.16,
+     "fim": 10.34,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 10.34,
+     "fim": 10.52,
+     "p": 0.99
+    },
+    {
+     "w": "trás",
+     "ini": 10.52,
+     "fim": 10.84,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 10.84,
+     "fim": 11.0,
+     "p": 1.0
+    },
+    {
+     "w": "notícia.",
+     "ini": 11.0,
+     "fim": 11.5,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

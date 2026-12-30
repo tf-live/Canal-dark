@@ -1,0 +1,36 @@
+{
+ "texto": "Então foi pelo cobalto.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "texto": "Então foi pelo cobalto.",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.85
+    },
+    {
+     "w": "foi",
+     "ini": 0.38,
+     "fim": 0.58,
+     "p": 0.74
+    },
+    {
+     "w": "pelo",
+     "ini": 0.58,
+     "fim": 0.84,
+     "p": 1.0
+    },
+    {
+     "w": "cobalto.",
+     "ini": 0.84,
+     "fim": 1.52,
+     "p": 0.88
+    }
+   ]
+  }
+ ]
+}

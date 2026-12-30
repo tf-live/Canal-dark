@@ -1,0 +1,1241 @@
+{
+ "texto": "Boa pergunta! Segura ela! Enquanto isso, longe das câmeras, os dois governos conversavam. Em fevereiro, segundo a imprensa americana, o secretário Marco Rubio encontra um neto de Raul Castro. Em abril, diplomatas americanos vão à Havana. Em maio, o diretor da companhia, o recado, nas palavras dele, não deixem acontecer com vocês o que aconteceu com Maduro. No mesmo mês, vazam o relatório da inteligência americana. Cuba teria comprado mais de 300 drones militares e discutido usar contra Guantánamo e contra a Flórida. Cuba respondeu que era pretesto fabricado. A conversa travou. A última rodada foi em outubro. Em novembro, o partido de Trump perde a eleição pro Congresso. A nova maioria assume em 3 de janeiro, dezembro, mais sanções, e fuzileiros americanos treinando perto de Guantánamo. Dia 28, as bombas. 32, segundo Trump. Do lado cubano, o balanço oficial foi de um ferido. O governo americano mostrou fotos do que seria a fábrica de drones. Prova pública de que Cuba ia atacar. Até agora, não apareceu. Cuba rompeu relações com os Estados Unidos no mesmo dia. E Trump avisou. Essa foi a fase 1.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.78,
+   "texto": "Boa pergunta! Segura ela!",
+   "palavras": [
+    {
+     "w": "Boa",
+     "ini": 0.0,
+     "fim": 0.26,
+     "p": 0.96
+    },
+    {
+     "w": "pergunta!",
+     "ini": 0.26,
+     "fim": 0.64,
+     "p": 0.99
+    },
+    {
+     "w": "Segura",
+     "ini": 1.14,
+     "fim": 1.48,
+     "p": 0.97
+    },
+    {
+     "w": "ela!",
+     "ini": 1.48,
+     "fim": 1.78,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 2.22,
+   "fim": 6.22,
+   "texto": "Enquanto isso, longe das câmeras, os dois governos conversavam.",
+   "palavras": [
+    {
+     "w": "Enquanto",
+     "ini": 2.22,
+     "fim": 2.58,
+     "p": 0.98
+    },
+    {
+     "w": "isso,",
+     "ini": 2.58,
+     "fim": 2.92,
+     "p": 1.0
+    },
+    {
+     "w": "longe",
+     "ini": 3.22,
+     "fim": 3.56,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 3.56,
+     "fim": 3.82,
+     "p": 0.99
+    },
+    {
+     "w": "câmeras,",
+     "ini": 3.82,
+     "fim": 4.34,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 4.6,
+     "fim": 4.72,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 4.72,
+     "fim": 4.92,
+     "p": 1.0
+    },
+    {
+     "w": "governos",
+     "ini": 4.92,
+     "fim": 5.54,
+     "p": 0.99
+    },
+    {
+     "w": "conversavam.",
+     "ini": 5.54,
+     "fim": 6.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 12.46,
+   "texto": "Em fevereiro, segundo a imprensa americana, o secretário Marco Rubio encontra um neto de Raul Castro.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 6.58,
+     "fim": 6.7,
+     "p": 0.98
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 6.7,
+     "fim": 7.24,
+     "p": 0.98
+    },
+    {
+     "w": "segundo",
+     "ini": 7.42,
+     "fim": 7.72,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 7.72,
+     "fim": 7.88,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa",
+     "ini": 7.88,
+     "fim": 8.26,
+     "p": 0.98
+    },
+    {
+     "w": "americana,",
+     "ini": 8.26,
+     "fim": 8.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 9.14,
+     "fim": 9.22,
+     "p": 0.99
+    },
+    {
+     "w": "secretário",
+     "ini": 9.22,
+     "fim": 9.72,
+     "p": 0.99
+    },
+    {
+     "w": "Marco",
+     "ini": 9.72,
+     "fim": 10.08,
+     "p": 0.85
+    },
+    {
+     "w": "Rubio",
+     "ini": 10.08,
+     "fim": 10.54,
+     "p": 0.88
+    },
+    {
+     "w": "encontra",
+     "ini": 10.54,
+     "fim": 10.98,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 10.98,
+     "fim": 11.3,
+     "p": 0.95
+    },
+    {
+     "w": "neto",
+     "ini": 11.3,
+     "fim": 11.7,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 11.7,
+     "fim": 11.82,
+     "p": 0.99
+    },
+    {
+     "w": "Raul",
+     "ini": 11.82,
+     "fim": 12.08,
+     "p": 0.9
+    },
+    {
+     "w": "Castro.",
+     "ini": 12.08,
+     "fim": 12.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.92,
+   "fim": 15.68,
+   "texto": "Em abril, diplomatas americanos vão à Havana.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 12.92,
+     "fim": 13.02,
+     "p": 0.99
+    },
+    {
+     "w": "abril,",
+     "ini": 13.02,
+     "fim": 13.36,
+     "p": 0.97
+    },
+    {
+     "w": "diplomatas",
+     "ini": 13.68,
+     "fim": 14.18,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 14.18,
+     "fim": 14.96,
+     "p": 0.99
+    },
+    {
+     "w": "vão",
+     "ini": 14.96,
+     "fim": 15.16,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 15.16,
+     "fim": 15.36,
+     "p": 0.91
+    },
+    {
+     "w": "Havana.",
+     "ini": 15.36,
+     "fim": 15.68,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 16.14,
+   "fim": 20.26,
+   "texto": "Em maio, o diretor da companhia, o recado, nas palavras dele,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 16.14,
+     "fim": 16.32,
+     "p": 0.99
+    },
+    {
+     "w": "maio,",
+     "ini": 16.32,
+     "fim": 16.7,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 16.94,
+     "fim": 17.0,
+     "p": 1.0
+    },
+    {
+     "w": "diretor",
+     "ini": 17.0,
+     "fim": 17.5,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 17.5,
+     "fim": 17.64,
+     "p": 1.0
+    },
+    {
+     "w": "companhia,",
+     "ini": 17.64,
+     "fim": 18.22,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 18.56,
+     "fim": 18.66,
+     "p": 0.97
+    },
+    {
+     "w": "recado,",
+     "ini": 18.66,
+     "fim": 19.1,
+     "p": 0.96
+    },
+    {
+     "w": "nas",
+     "ini": 19.32,
+     "fim": 19.48,
+     "p": 0.99
+    },
+    {
+     "w": "palavras",
+     "ini": 19.48,
+     "fim": 19.82,
+     "p": 0.99
+    },
+    {
+     "w": "dele,",
+     "ini": 19.82,
+     "fim": 20.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.64,
+   "fim": 24.18,
+   "texto": "não deixem acontecer com vocês o que aconteceu com Maduro.",
+   "palavras": [
+    {
+     "w": "não",
+     "ini": 20.64,
+     "fim": 20.92,
+     "p": 0.91
+    },
+    {
+     "w": "deixem",
+     "ini": 20.92,
+     "fim": 21.44,
+     "p": 0.99
+    },
+    {
+     "w": "acontecer",
+     "ini": 21.44,
+     "fim": 21.94,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 21.94,
+     "fim": 22.16,
+     "p": 1.0
+    },
+    {
+     "w": "vocês",
+     "ini": 22.16,
+     "fim": 22.62,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 22.62,
+     "fim": 23.0,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 23.0,
+     "fim": 23.06,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu",
+     "ini": 23.06,
+     "fim": 23.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 23.54,
+     "fim": 23.76,
+     "p": 1.0
+    },
+    {
+     "w": "Maduro.",
+     "ini": 23.76,
+     "fim": 24.18,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 24.58,
+   "fim": 27.98,
+   "texto": "No mesmo mês, vazam o relatório da inteligência americana.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 24.58,
+     "fim": 24.78,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 24.78,
+     "fim": 25.06,
+     "p": 1.0
+    },
+    {
+     "w": "mês,",
+     "ini": 25.06,
+     "fim": 25.36,
+     "p": 1.0
+    },
+    {
+     "w": "vazam",
+     "ini": 25.72,
+     "fim": 26.06,
+     "p": 0.8
+    },
+    {
+     "w": "o",
+     "ini": 26.06,
+     "fim": 26.14,
+     "p": 0.81
+    },
+    {
+     "w": "relatório",
+     "ini": 26.14,
+     "fim": 26.68,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 26.68,
+     "fim": 26.84,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 26.84,
+     "fim": 27.4,
+     "p": 0.98
+    },
+    {
+     "w": "americana.",
+     "ini": 27.4,
+     "fim": 27.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.98,
+   "fim": 35.36,
+   "texto": "Cuba teria comprado mais de 300 drones militares e discutido usar contra Guantánamo e contra a Flórida.",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 27.98,
+     "fim": 28.62,
+     "p": 0.84
+    },
+    {
+     "w": "teria",
+     "ini": 28.62,
+     "fim": 28.92,
+     "p": 0.99
+    },
+    {
+     "w": "comprado",
+     "ini": 28.92,
+     "fim": 29.42,
+     "p": 0.95
+    },
+    {
+     "w": "mais",
+     "ini": 29.42,
+     "fim": 29.72,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 29.72,
+     "fim": 29.96,
+     "p": 1.0
+    },
+    {
+     "w": "300",
+     "ini": 29.96,
+     "fim": 30.46,
+     "p": 0.94
+    },
+    {
+     "w": "drones",
+     "ini": 30.46,
+     "fim": 31.08,
+     "p": 0.94
+    },
+    {
+     "w": "militares",
+     "ini": 31.08,
+     "fim": 31.84,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 31.84,
+     "fim": 32.2,
+     "p": 0.8
+    },
+    {
+     "w": "discutido",
+     "ini": 32.2,
+     "fim": 32.82,
+     "p": 0.98
+    },
+    {
+     "w": "usar",
+     "ini": 32.82,
+     "fim": 33.1,
+     "p": 0.99
+    },
+    {
+     "w": "contra",
+     "ini": 33.1,
+     "fim": 33.48,
+     "p": 1.0
+    },
+    {
+     "w": "Guantánamo",
+     "ini": 33.48,
+     "fim": 34.2,
+     "p": 0.78
+    },
+    {
+     "w": "e",
+     "ini": 34.2,
+     "fim": 34.44,
+     "p": 0.99
+    },
+    {
+     "w": "contra",
+     "ini": 34.44,
+     "fim": 34.78,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 34.78,
+     "fim": 35.04,
+     "p": 0.55
+    },
+    {
+     "w": "Flórida.",
+     "ini": 35.04,
+     "fim": 35.36,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 35.6,
+   "fim": 39.48,
+   "texto": "Cuba respondeu que era pretesto fabricado. A conversa travou.",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 35.6,
+     "fim": 35.94,
+     "p": 0.99
+    },
+    {
+     "w": "respondeu",
+     "ini": 35.94,
+     "fim": 36.52,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 36.52,
+     "fim": 36.7,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 36.7,
+     "fim": 36.84,
+     "p": 1.0
+    },
+    {
+     "w": "pretesto",
+     "ini": 36.84,
+     "fim": 37.44,
+     "p": 0.71
+    },
+    {
+     "w": "fabricado.",
+     "ini": 37.44,
+     "fim": 38.08,
+     "p": 0.98
+    },
+    {
+     "w": "A",
+     "ini": 38.46,
+     "fim": 38.56,
+     "p": 1.0
+    },
+    {
+     "w": "conversa",
+     "ini": 38.56,
+     "fim": 39.1,
+     "p": 1.0
+    },
+    {
+     "w": "travou.",
+     "ini": 39.1,
+     "fim": 39.48,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 39.84,
+   "fim": 45.44,
+   "texto": "A última rodada foi em outubro. Em novembro, o partido de Trump perde a eleição pro Congresso.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 39.84,
+     "fim": 39.96,
+     "p": 0.99
+    },
+    {
+     "w": "última",
+     "ini": 39.96,
+     "fim": 40.18,
+     "p": 0.99
+    },
+    {
+     "w": "rodada",
+     "ini": 40.18,
+     "fim": 40.66,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 40.66,
+     "fim": 40.94,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 40.94,
+     "fim": 41.08,
+     "p": 0.99
+    },
+    {
+     "w": "outubro.",
+     "ini": 41.08,
+     "fim": 41.56,
+     "p": 0.99
+    },
+    {
+     "w": "Em",
+     "ini": 41.92,
+     "fim": 42.04,
+     "p": 0.99
+    },
+    {
+     "w": "novembro,",
+     "ini": 42.04,
+     "fim": 42.5,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 42.78,
+     "fim": 42.8,
+     "p": 0.99
+    },
+    {
+     "w": "partido",
+     "ini": 42.8,
+     "fim": 43.14,
+     "p": 0.67
+    },
+    {
+     "w": "de",
+     "ini": 43.14,
+     "fim": 43.34,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 43.34,
+     "fim": 43.68,
+     "p": 1.0
+    },
+    {
+     "w": "perde",
+     "ini": 43.68,
+     "fim": 44.16,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 44.16,
+     "fim": 44.34,
+     "p": 0.99
+    },
+    {
+     "w": "eleição",
+     "ini": 44.34,
+     "fim": 44.74,
+     "p": 1.0
+    },
+    {
+     "w": "pro",
+     "ini": 44.74,
+     "fim": 44.92,
+     "p": 0.32
+    },
+    {
+     "w": "Congresso.",
+     "ini": 44.92,
+     "fim": 45.44,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 45.8,
+   "fim": 50.44,
+   "texto": "A nova maioria assume em 3 de janeiro, dezembro, mais sanções,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 45.8,
+     "fim": 45.9,
+     "p": 1.0
+    },
+    {
+     "w": "nova",
+     "ini": 45.9,
+     "fim": 46.12,
+     "p": 0.99
+    },
+    {
+     "w": "maioria",
+     "ini": 46.12,
+     "fim": 46.64,
+     "p": 0.99
+    },
+    {
+     "w": "assume",
+     "ini": 46.64,
+     "fim": 47.18,
+     "p": 0.88
+    },
+    {
+     "w": "em",
+     "ini": 47.18,
+     "fim": 47.4,
+     "p": 0.99
+    },
+    {
+     "w": "3",
+     "ini": 47.4,
+     "fim": 47.64,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 47.64,
+     "fim": 47.84,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro,",
+     "ini": 47.84,
+     "fim": 48.32,
+     "p": 0.98
+    },
+    {
+     "w": "dezembro,",
+     "ini": 48.64,
+     "fim": 49.3,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 49.58,
+     "fim": 49.94,
+     "p": 0.95
+    },
+    {
+     "w": "sanções,",
+     "ini": 49.94,
+     "fim": 50.44,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 50.9,
+   "fim": 54.18,
+   "texto": "e fuzileiros americanos treinando perto de Guantánamo.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 50.9,
+     "fim": 50.96,
+     "p": 0.99
+    },
+    {
+     "w": "fuzileiros",
+     "ini": 50.96,
+     "fim": 51.48,
+     "p": 0.84
+    },
+    {
+     "w": "americanos",
+     "ini": 51.48,
+     "fim": 52.2,
+     "p": 0.99
+    },
+    {
+     "w": "treinando",
+     "ini": 52.2,
+     "fim": 52.78,
+     "p": 0.99
+    },
+    {
+     "w": "perto",
+     "ini": 52.78,
+     "fim": 53.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 53.22,
+     "fim": 53.44,
+     "p": 1.0
+    },
+    {
+     "w": "Guantánamo.",
+     "ini": 53.44,
+     "fim": 54.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.18,
+   "fim": 58.44,
+   "texto": "Dia 28, as bombas. 32, segundo Trump.",
+   "palavras": [
+    {
+     "w": "Dia",
+     "ini": 54.18,
+     "fim": 54.56,
+     "p": 0.5
+    },
+    {
+     "w": "28,",
+     "ini": 54.56,
+     "fim": 55.14,
+     "p": 0.97
+    },
+    {
+     "w": "as",
+     "ini": 55.66,
+     "fim": 55.78,
+     "p": 0.46
+    },
+    {
+     "w": "bombas.",
+     "ini": 55.78,
+     "fim": 56.32,
+     "p": 0.99
+    },
+    {
+     "w": "32,",
+     "ini": 56.7,
+     "fim": 57.14,
+     "p": 0.88
+    },
+    {
+     "w": "segundo",
+     "ini": 57.64,
+     "fim": 57.98,
+     "p": 0.99
+    },
+    {
+     "w": "Trump.",
+     "ini": 57.98,
+     "fim": 58.44,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 58.88,
+   "fim": 61.84,
+   "texto": "Do lado cubano, o balanço oficial foi de um ferido.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 58.88,
+     "fim": 58.94,
+     "p": 0.95
+    },
+    {
+     "w": "lado",
+     "ini": 58.94,
+     "fim": 59.12,
+     "p": 1.0
+    },
+    {
+     "w": "cubano,",
+     "ini": 59.12,
+     "fim": 59.64,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 59.84,
+     "fim": 59.9,
+     "p": 1.0
+    },
+    {
+     "w": "balanço",
+     "ini": 59.9,
+     "fim": 60.28,
+     "p": 0.94
+    },
+    {
+     "w": "oficial",
+     "ini": 60.28,
+     "fim": 60.72,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 60.72,
+     "fim": 61.0,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 61.0,
+     "fim": 61.18,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 61.18,
+     "fim": 61.36,
+     "p": 0.85
+    },
+    {
+     "w": "ferido.",
+     "ini": 61.36,
+     "fim": 61.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.12,
+   "fim": 65.76,
+   "texto": "O governo americano mostrou fotos do que seria a fábrica de drones.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 62.12,
+     "fim": 62.22,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 62.22,
+     "fim": 62.48,
+     "p": 0.96
+    },
+    {
+     "w": "americano",
+     "ini": 62.48,
+     "fim": 63.08,
+     "p": 1.0
+    },
+    {
+     "w": "mostrou",
+     "ini": 63.08,
+     "fim": 63.52,
+     "p": 1.0
+    },
+    {
+     "w": "fotos",
+     "ini": 63.52,
+     "fim": 63.98,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 63.98,
+     "fim": 64.18,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 64.18,
+     "fim": 64.28,
+     "p": 1.0
+    },
+    {
+     "w": "seria",
+     "ini": 64.28,
+     "fim": 64.64,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 64.64,
+     "fim": 64.82,
+     "p": 0.98
+    },
+    {
+     "w": "fábrica",
+     "ini": 64.82,
+     "fim": 65.32,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 65.32,
+     "fim": 65.46,
+     "p": 1.0
+    },
+    {
+     "w": "drones.",
+     "ini": 65.46,
+     "fim": 65.76,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 66.18,
+   "fim": 70.44,
+   "texto": "Prova pública de que Cuba ia atacar. Até agora, não apareceu.",
+   "palavras": [
+    {
+     "w": "Prova",
+     "ini": 66.18,
+     "fim": 66.54,
+     "p": 0.96
+    },
+    {
+     "w": "pública",
+     "ini": 66.54,
+     "fim": 66.96,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 66.96,
+     "fim": 67.24,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 67.24,
+     "fim": 67.34,
+     "p": 0.99
+    },
+    {
+     "w": "Cuba",
+     "ini": 67.34,
+     "fim": 67.68,
+     "p": 1.0
+    },
+    {
+     "w": "ia",
+     "ini": 67.68,
+     "fim": 67.92,
+     "p": 0.96
+    },
+    {
+     "w": "atacar.",
+     "ini": 67.92,
+     "fim": 68.5,
+     "p": 0.99
+    },
+    {
+     "w": "Até",
+     "ini": 68.7,
+     "fim": 68.94,
+     "p": 1.0
+    },
+    {
+     "w": "agora,",
+     "ini": 68.94,
+     "fim": 69.36,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 69.56,
+     "fim": 69.86,
+     "p": 1.0
+    },
+    {
+     "w": "apareceu.",
+     "ini": 69.86,
+     "fim": 70.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 70.68,
+   "fim": 74.24,
+   "texto": "Cuba rompeu relações com os Estados Unidos no mesmo dia.",
+   "palavras": [
+    {
+     "w": "Cuba",
+     "ini": 70.68,
+     "fim": 71.02,
+     "p": 1.0
+    },
+    {
+     "w": "rompeu",
+     "ini": 71.02,
+     "fim": 71.6,
+     "p": 0.91
+    },
+    {
+     "w": "relações",
+     "ini": 71.6,
+     "fim": 72.08,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 72.08,
+     "fim": 72.28,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 72.28,
+     "fim": 72.4,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 72.4,
+     "fim": 72.7,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos",
+     "ini": 72.7,
+     "fim": 73.16,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 73.16,
+     "fim": 73.42,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo",
+     "ini": 73.42,
+     "fim": 73.78,
+     "p": 1.0
+    },
+    {
+     "w": "dia.",
+     "ini": 73.78,
+     "fim": 74.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 74.56,
+   "fim": 77.28,
+   "texto": "E Trump avisou. Essa foi a fase 1.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 74.56,
+     "fim": 74.66,
+     "p": 0.98
+    },
+    {
+     "w": "Trump",
+     "ini": 74.66,
+     "fim": 74.94,
+     "p": 0.99
+    },
+    {
+     "w": "avisou.",
+     "ini": 74.94,
+     "fim": 75.42,
+     "p": 0.99
+    },
+    {
+     "w": "Essa",
+     "ini": 75.72,
+     "fim": 76.08,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 76.08,
+     "fim": 76.52,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 76.52,
+     "fim": 76.66,
+     "p": 0.99
+    },
+    {
+     "w": "fase",
+     "ini": 76.66,
+     "fim": 77.0,
+     "p": 0.98
+    },
+    {
+     "w": "1.",
+     "ini": 77.0,
+     "fim": 77.28,
+     "p": 0.84
+    }
+   ]
+  }
+ ]
+}

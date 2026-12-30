@@ -1,0 +1,1248 @@
+{
+ "texto": "Pode ser uma, pode ser a outra, podem ser as duas. Com os fatos na mão, quem julga é você. Próxima pergunta. Quem entra na briga do lado de Cuba? A Rússia chamou o ataque de agressão não provocada. Putin ligou para o presidente cubano e prometeu firme solidariedade. Ajuda concreta? Até agora nenhuma foi anunciada. A Rússia está presa na guerra da Ucrânia. Em março até mandou um petroleiro. Tropa é outra conversa. A China condenou veementemente e pediu fim das operações militares. Só que o foco dela é Taiwan e o Pacífico. Analistas apostam em ajuda indireta, no máximo. A Venezuela era a grande aliada. Hoje, quem governa lá coopera com Washington. México, Canadá e Brasil assinaram uma nota juntos. Nábia de novos ataques e ajuda humanitária para a ilha. E os Estados Unidos também têm apoio. Argentina e Colômbia ficaram do lado do bombardeio. Na ONU, o Conselho de Segurança se reuniu no dia seguinte. Terminou sem decisão. O placar até 30 de dezembro. Muita nota de repúdio. Nenhum anúncio de soldado, navio ou avião.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.14,
+   "texto": "Pode ser uma, pode ser a outra, podem ser as duas.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.84
+    },
+    {
+     "w": "ser",
+     "ini": 0.24,
+     "fim": 0.46,
+     "p": 1.0
+    },
+    {
+     "w": "uma,",
+     "ini": 0.46,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 1.16,
+     "fim": 1.3,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 1.3,
+     "fim": 1.5,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 1.5,
+     "fim": 1.6,
+     "p": 0.98
+    },
+    {
+     "w": "outra,",
+     "ini": 1.6,
+     "fim": 1.94,
+     "p": 1.0
+    },
+    {
+     "w": "podem",
+     "ini": 2.36,
+     "fim": 2.56,
+     "p": 0.96
+    },
+    {
+     "w": "ser",
+     "ini": 2.56,
+     "fim": 2.74,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 2.74,
+     "fim": 2.92,
+     "p": 0.99
+    },
+    {
+     "w": "duas.",
+     "ini": 2.92,
+     "fim": 3.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 3.66,
+   "fim": 6.22,
+   "texto": "Com os fatos na mão, quem julga é você.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 3.66,
+     "fim": 3.92,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 3.92,
+     "fim": 4.04,
+     "p": 0.98
+    },
+    {
+     "w": "fatos",
+     "ini": 4.04,
+     "fim": 4.32,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 4.32,
+     "fim": 4.46,
+     "p": 1.0
+    },
+    {
+     "w": "mão,",
+     "ini": 4.46,
+     "fim": 4.72,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 5.04,
+     "fim": 5.18,
+     "p": 0.99
+    },
+    {
+     "w": "julga",
+     "ini": 5.18,
+     "fim": 5.64,
+     "p": 0.92
+    },
+    {
+     "w": "é",
+     "ini": 5.64,
+     "fim": 5.94,
+     "p": 0.96
+    },
+    {
+     "w": "você.",
+     "ini": 5.94,
+     "fim": 6.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.08,
+   "fim": 7.86,
+   "texto": "Próxima pergunta.",
+   "palavras": [
+    {
+     "w": "Próxima",
+     "ini": 7.08,
+     "fim": 7.54,
+     "p": 0.93
+    },
+    {
+     "w": "pergunta.",
+     "ini": 7.54,
+     "fim": 7.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.64,
+   "fim": 10.7,
+   "texto": "Quem entra na briga do lado de Cuba?",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 8.64,
+     "fim": 8.74,
+     "p": 0.06
+    },
+    {
+     "w": "entra",
+     "ini": 8.74,
+     "fim": 9.14,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 9.14,
+     "fim": 9.28,
+     "p": 1.0
+    },
+    {
+     "w": "briga",
+     "ini": 9.28,
+     "fim": 9.72,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 9.72,
+     "fim": 9.92,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 9.92,
+     "fim": 10.18,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 10.18,
+     "fim": 10.38,
+     "p": 0.99
+    },
+    {
+     "w": "Cuba?",
+     "ini": 10.38,
+     "fim": 10.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.36,
+   "fim": 14.52,
+   "texto": "A Rússia chamou o ataque de agressão não provocada.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 11.36,
+     "fim": 11.46,
+     "p": 0.96
+    },
+    {
+     "w": "Rússia",
+     "ini": 11.46,
+     "fim": 11.9,
+     "p": 0.99
+    },
+    {
+     "w": "chamou",
+     "ini": 11.9,
+     "fim": 12.26,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 12.26,
+     "fim": 12.44,
+     "p": 0.98
+    },
+    {
+     "w": "ataque",
+     "ini": 12.44,
+     "fim": 12.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 12.66,
+     "fim": 12.96,
+     "p": 1.0
+    },
+    {
+     "w": "agressão",
+     "ini": 12.96,
+     "fim": 13.52,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 13.52,
+     "fim": 13.82,
+     "p": 0.96
+    },
+    {
+     "w": "provocada.",
+     "ini": 13.82,
+     "fim": 14.52,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 14.86,
+   "fim": 19.32,
+   "texto": "Putin ligou para o presidente cubano e prometeu firme solidariedade.",
+   "palavras": [
+    {
+     "w": "Putin",
+     "ini": 14.86,
+     "fim": 15.26,
+     "p": 0.99
+    },
+    {
+     "w": "ligou",
+     "ini": 15.26,
+     "fim": 15.74,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 15.74,
+     "fim": 15.9,
+     "p": 0.57
+    },
+    {
+     "w": "o",
+     "ini": 15.9,
+     "fim": 15.96,
+     "p": 0.99
+    },
+    {
+     "w": "presidente",
+     "ini": 15.96,
+     "fim": 16.26,
+     "p": 0.93
+    },
+    {
+     "w": "cubano",
+     "ini": 16.26,
+     "fim": 16.84,
+     "p": 0.94
+    },
+    {
+     "w": "e",
+     "ini": 16.84,
+     "fim": 17.16,
+     "p": 0.97
+    },
+    {
+     "w": "prometeu",
+     "ini": 17.16,
+     "fim": 17.68,
+     "p": 1.0
+    },
+    {
+     "w": "firme",
+     "ini": 17.68,
+     "fim": 18.34,
+     "p": 0.96
+    },
+    {
+     "w": "solidariedade.",
+     "ini": 18.34,
+     "fim": 19.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.78,
+   "fim": 20.72,
+   "texto": "Ajuda concreta?",
+   "palavras": [
+    {
+     "w": "Ajuda",
+     "ini": 19.78,
+     "fim": 20.16,
+     "p": 0.9
+    },
+    {
+     "w": "concreta?",
+     "ini": 20.16,
+     "fim": 20.72,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 21.16,
+   "fim": 23.4,
+   "texto": "Até agora nenhuma foi anunciada.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 21.16,
+     "fim": 21.38,
+     "p": 1.0
+    },
+    {
+     "w": "agora",
+     "ini": 21.38,
+     "fim": 21.8,
+     "p": 1.0
+    },
+    {
+     "w": "nenhuma",
+     "ini": 21.8,
+     "fim": 22.44,
+     "p": 0.54
+    },
+    {
+     "w": "foi",
+     "ini": 22.44,
+     "fim": 22.82,
+     "p": 1.0
+    },
+    {
+     "w": "anunciada.",
+     "ini": 22.82,
+     "fim": 23.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.8,
+   "fim": 26.0,
+   "texto": "A Rússia está presa na guerra da Ucrânia.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 23.8,
+     "fim": 23.96,
+     "p": 1.0
+    },
+    {
+     "w": "Rússia",
+     "ini": 23.96,
+     "fim": 24.36,
+     "p": 1.0
+    },
+    {
+     "w": "está",
+     "ini": 24.36,
+     "fim": 24.5,
+     "p": 0.84
+    },
+    {
+     "w": "presa",
+     "ini": 24.5,
+     "fim": 25.04,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 25.04,
+     "fim": 25.14,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 25.14,
+     "fim": 25.36,
+     "p": 0.69
+    },
+    {
+     "w": "da",
+     "ini": 25.36,
+     "fim": 25.52,
+     "p": 0.99
+    },
+    {
+     "w": "Ucrânia.",
+     "ini": 25.52,
+     "fim": 26.0,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 26.28,
+   "fim": 28.16,
+   "texto": "Em março até mandou um petroleiro.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 26.28,
+     "fim": 26.46,
+     "p": 1.0
+    },
+    {
+     "w": "março",
+     "ini": 26.46,
+     "fim": 26.88,
+     "p": 0.96
+    },
+    {
+     "w": "até",
+     "ini": 26.88,
+     "fim": 27.08,
+     "p": 0.82
+    },
+    {
+     "w": "mandou",
+     "ini": 27.08,
+     "fim": 27.44,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 27.44,
+     "fim": 27.54,
+     "p": 0.99
+    },
+    {
+     "w": "petroleiro.",
+     "ini": 27.54,
+     "fim": 28.16,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 28.16,
+   "fim": 30.2,
+   "texto": "Tropa é outra conversa.",
+   "palavras": [
+    {
+     "w": "Tropa",
+     "ini": 28.16,
+     "fim": 28.96,
+     "p": 0.57
+    },
+    {
+     "w": "é",
+     "ini": 28.96,
+     "fim": 29.3,
+     "p": 0.89
+    },
+    {
+     "w": "outra",
+     "ini": 29.3,
+     "fim": 29.56,
+     "p": 1.0
+    },
+    {
+     "w": "conversa.",
+     "ini": 29.56,
+     "fim": 30.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.68,
+   "fim": 35.38,
+   "texto": "A China condenou veementemente e pediu fim das operações militares.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 30.68,
+     "fim": 30.82,
+     "p": 0.97
+    },
+    {
+     "w": "China",
+     "ini": 30.82,
+     "fim": 31.12,
+     "p": 0.97
+    },
+    {
+     "w": "condenou",
+     "ini": 31.12,
+     "fim": 31.74,
+     "p": 1.0
+    },
+    {
+     "w": "veementemente",
+     "ini": 31.74,
+     "fim": 32.9,
+     "p": 0.73
+    },
+    {
+     "w": "e",
+     "ini": 32.9,
+     "fim": 33.28,
+     "p": 0.91
+    },
+    {
+     "w": "pediu",
+     "ini": 33.28,
+     "fim": 33.6,
+     "p": 1.0
+    },
+    {
+     "w": "fim",
+     "ini": 33.6,
+     "fim": 33.98,
+     "p": 0.86
+    },
+    {
+     "w": "das",
+     "ini": 33.98,
+     "fim": 34.16,
+     "p": 0.99
+    },
+    {
+     "w": "operações",
+     "ini": 34.16,
+     "fim": 34.68,
+     "p": 0.99
+    },
+    {
+     "w": "militares.",
+     "ini": 34.68,
+     "fim": 35.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.62,
+   "fim": 38.52,
+   "texto": "Só que o foco dela é Taiwan e o Pacífico.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 35.62,
+     "fim": 35.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 35.94,
+     "fim": 36.06,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 36.06,
+     "fim": 36.2,
+     "p": 0.99
+    },
+    {
+     "w": "foco",
+     "ini": 36.2,
+     "fim": 36.44,
+     "p": 1.0
+    },
+    {
+     "w": "dela",
+     "ini": 36.44,
+     "fim": 36.78,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 36.78,
+     "fim": 37.06,
+     "p": 1.0
+    },
+    {
+     "w": "Taiwan",
+     "ini": 37.06,
+     "fim": 37.42,
+     "p": 0.72
+    },
+    {
+     "w": "e",
+     "ini": 37.42,
+     "fim": 37.82,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 37.82,
+     "fim": 37.9,
+     "p": 0.99
+    },
+    {
+     "w": "Pacífico.",
+     "ini": 37.9,
+     "fim": 38.52,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 38.86,
+   "fim": 42.02,
+   "texto": "Analistas apostam em ajuda indireta, no máximo.",
+   "palavras": [
+    {
+     "w": "Analistas",
+     "ini": 38.86,
+     "fim": 39.38,
+     "p": 0.96
+    },
+    {
+     "w": "apostam",
+     "ini": 39.38,
+     "fim": 40.0,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 40.0,
+     "fim": 40.14,
+     "p": 1.0
+    },
+    {
+     "w": "ajuda",
+     "ini": 40.14,
+     "fim": 40.42,
+     "p": 0.99
+    },
+    {
+     "w": "indireta,",
+     "ini": 40.42,
+     "fim": 41.3,
+     "p": 0.95
+    },
+    {
+     "w": "no",
+     "ini": 41.46,
+     "fim": 41.56,
+     "p": 0.99
+    },
+    {
+     "w": "máximo.",
+     "ini": 41.56,
+     "fim": 42.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.64,
+   "fim": 44.58,
+   "texto": "A Venezuela era a grande aliada.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 42.64,
+     "fim": 42.76,
+     "p": 0.99
+    },
+    {
+     "w": "Venezuela",
+     "ini": 42.76,
+     "fim": 43.16,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 43.16,
+     "fim": 43.62,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 43.62,
+     "fim": 43.74,
+     "p": 0.96
+    },
+    {
+     "w": "grande",
+     "ini": 43.74,
+     "fim": 44.12,
+     "p": 0.93
+    },
+    {
+     "w": "aliada.",
+     "ini": 44.12,
+     "fim": 44.58,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 44.98,
+   "fim": 47.6,
+   "texto": "Hoje, quem governa lá coopera com Washington.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 44.98,
+     "fim": 45.26,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 45.58,
+     "fim": 45.6,
+     "p": 0.99
+    },
+    {
+     "w": "governa",
+     "ini": 45.6,
+     "fim": 46.08,
+     "p": 0.99
+    },
+    {
+     "w": "lá",
+     "ini": 46.08,
+     "fim": 46.34,
+     "p": 0.99
+    },
+    {
+     "w": "coopera",
+     "ini": 46.34,
+     "fim": 46.98,
+     "p": 0.83
+    },
+    {
+     "w": "com",
+     "ini": 46.98,
+     "fim": 47.18,
+     "p": 1.0
+    },
+    {
+     "w": "Washington.",
+     "ini": 47.18,
+     "fim": 47.6,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 48.18,
+   "fim": 51.62,
+   "texto": "México, Canadá e Brasil assinaram uma nota juntos.",
+   "palavras": [
+    {
+     "w": "México,",
+     "ini": 48.18,
+     "fim": 48.62,
+     "p": 0.77
+    },
+    {
+     "w": "Canadá",
+     "ini": 48.96,
+     "fim": 49.4,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 49.4,
+     "fim": 49.48,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 49.48,
+     "fim": 49.88,
+     "p": 0.98
+    },
+    {
+     "w": "assinaram",
+     "ini": 49.88,
+     "fim": 50.68,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 50.68,
+     "fim": 50.86,
+     "p": 1.0
+    },
+    {
+     "w": "nota",
+     "ini": 50.86,
+     "fim": 51.16,
+     "p": 1.0
+    },
+    {
+     "w": "juntos.",
+     "ini": 51.16,
+     "fim": 51.62,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 52.06,
+   "fim": 55.5,
+   "texto": "Nábia de novos ataques e ajuda humanitária para a ilha.",
+   "palavras": [
+    {
+     "w": "Nábia",
+     "ini": 52.06,
+     "fim": 52.58,
+     "p": 0.53
+    },
+    {
+     "w": "de",
+     "ini": 52.58,
+     "fim": 52.76,
+     "p": 0.98
+    },
+    {
+     "w": "novos",
+     "ini": 52.76,
+     "fim": 53.06,
+     "p": 0.9
+    },
+    {
+     "w": "ataques",
+     "ini": 53.06,
+     "fim": 53.64,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 53.64,
+     "fim": 54.04,
+     "p": 0.88
+    },
+    {
+     "w": "ajuda",
+     "ini": 54.04,
+     "fim": 54.36,
+     "p": 0.97
+    },
+    {
+     "w": "humanitária",
+     "ini": 54.36,
+     "fim": 55.0,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 55.0,
+     "fim": 55.18,
+     "p": 0.53
+    },
+    {
+     "w": "a",
+     "ini": 55.18,
+     "fim": 55.3,
+     "p": 0.99
+    },
+    {
+     "w": "ilha.",
+     "ini": 55.3,
+     "fim": 55.5,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 55.5,
+   "fim": 58.06,
+   "texto": "E os Estados Unidos também têm apoio.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 55.5,
+     "fim": 56.02,
+     "p": 0.52
+    },
+    {
+     "w": "os",
+     "ini": 56.02,
+     "fim": 56.12,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 56.12,
+     "fim": 56.4,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos",
+     "ini": 56.4,
+     "fim": 56.82,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 56.82,
+     "fim": 57.3,
+     "p": 0.99
+    },
+    {
+     "w": "têm",
+     "ini": 57.3,
+     "fim": 57.62,
+     "p": 0.7
+    },
+    {
+     "w": "apoio.",
+     "ini": 57.62,
+     "fim": 58.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 58.38,
+   "fim": 61.42,
+   "texto": "Argentina e Colômbia ficaram do lado do bombardeio.",
+   "palavras": [
+    {
+     "w": "Argentina",
+     "ini": 58.38,
+     "fim": 58.9,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 58.9,
+     "fim": 59.12,
+     "p": 1.0
+    },
+    {
+     "w": "Colômbia",
+     "ini": 59.12,
+     "fim": 59.64,
+     "p": 0.96
+    },
+    {
+     "w": "ficaram",
+     "ini": 59.64,
+     "fim": 60.14,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 60.14,
+     "fim": 60.28,
+     "p": 0.99
+    },
+    {
+     "w": "lado",
+     "ini": 60.28,
+     "fim": 60.6,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 60.6,
+     "fim": 60.76,
+     "p": 1.0
+    },
+    {
+     "w": "bombardeio.",
+     "ini": 60.76,
+     "fim": 61.42,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 61.82,
+   "fim": 65.18,
+   "texto": "Na ONU, o Conselho de Segurança se reuniu no dia seguinte.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 61.82,
+     "fim": 62.02,
+     "p": 1.0
+    },
+    {
+     "w": "ONU,",
+     "ini": 62.02,
+     "fim": 62.46,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 62.62,
+     "fim": 62.64,
+     "p": 1.0
+    },
+    {
+     "w": "Conselho",
+     "ini": 62.64,
+     "fim": 63.12,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 63.12,
+     "fim": 63.22,
+     "p": 1.0
+    },
+    {
+     "w": "Segurança",
+     "ini": 63.22,
+     "fim": 63.68,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 63.68,
+     "fim": 63.96,
+     "p": 1.0
+    },
+    {
+     "w": "reuniu",
+     "ini": 63.96,
+     "fim": 64.42,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 64.42,
+     "fim": 64.54,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 64.54,
+     "fim": 64.8,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte.",
+     "ini": 64.8,
+     "fim": 65.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 65.64,
+   "fim": 67.06,
+   "texto": "Terminou sem decisão.",
+   "palavras": [
+    {
+     "w": "Terminou",
+     "ini": 65.64,
+     "fim": 66.14,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 66.14,
+     "fim": 66.52,
+     "p": 0.99
+    },
+    {
+     "w": "decisão.",
+     "ini": 66.52,
+     "fim": 67.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.5,
+   "fim": 69.6,
+   "texto": "O placar até 30 de dezembro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 67.5,
+     "fim": 67.6,
+     "p": 0.99
+    },
+    {
+     "w": "placar",
+     "ini": 67.6,
+     "fim": 68.06,
+     "p": 0.87
+    },
+    {
+     "w": "até",
+     "ini": 68.06,
+     "fim": 68.4,
+     "p": 0.42
+    },
+    {
+     "w": "30",
+     "ini": 68.4,
+     "fim": 68.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 68.86,
+     "fim": 69.06,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro.",
+     "ini": 69.06,
+     "fim": 69.6,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 70.1,
+   "fim": 71.48,
+   "texto": "Muita nota de repúdio.",
+   "palavras": [
+    {
+     "w": "Muita",
+     "ini": 70.1,
+     "fim": 70.5,
+     "p": 0.99
+    },
+    {
+     "w": "nota",
+     "ini": 70.5,
+     "fim": 70.78,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 70.78,
+     "fim": 70.98,
+     "p": 1.0
+    },
+    {
+     "w": "repúdio.",
+     "ini": 70.98,
+     "fim": 71.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.8,
+   "fim": 74.86,
+   "texto": "Nenhum anúncio de soldado, navio ou avião.",
+   "palavras": [
+    {
+     "w": "Nenhum",
+     "ini": 71.8,
+     "fim": 72.3,
+     "p": 0.95
+    },
+    {
+     "w": "anúncio",
+     "ini": 72.3,
+     "fim": 72.8,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 72.8,
+     "fim": 72.92,
+     "p": 0.99
+    },
+    {
+     "w": "soldado,",
+     "ini": 72.92,
+     "fim": 73.52,
+     "p": 0.98
+    },
+    {
+     "w": "navio",
+     "ini": 73.78,
+     "fim": 74.24,
+     "p": 1.0
+    },
+    {
+     "w": "ou",
+     "ini": 74.24,
+     "fim": 74.52,
+     "p": 0.98
+    },
+    {
+     "w": "avião.",
+     "ini": 74.52,
+     "fim": 74.86,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

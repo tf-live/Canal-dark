@@ -1,0 +1,54 @@
+{
+ "texto": "Tá, mas essa briga é de agora?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.4,
+   "texto": "Tá, mas essa briga é de agora?",
+   "palavras": [
+    {
+     "w": "Tá,",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.94
+    },
+    {
+     "w": "mas",
+     "ini": 0.6,
+     "fim": 0.78,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 0.78,
+     "fim": 1.32,
+     "p": 0.9
+    },
+    {
+     "w": "briga",
+     "ini": 1.32,
+     "fim": 1.76,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 1.76,
+     "fim": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 2.02,
+     "fim": 2.1,
+     "p": 0.99
+    },
+    {
+     "w": "agora?",
+     "ini": 2.1,
+     "fim": 2.4,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

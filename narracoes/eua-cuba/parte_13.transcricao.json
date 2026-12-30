@@ -1,0 +1,66 @@
+{
+ "texto": "E é aí que o Brasil entra na história.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.26,
+   "texto": "E é aí que o Brasil entra na história.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.71
+    },
+    {
+     "w": "é",
+     "ini": 0.16,
+     "fim": 0.32,
+     "p": 0.99
+    },
+    {
+     "w": "aí",
+     "ini": 0.32,
+     "fim": 0.6,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 0.6,
+     "fim": 0.84,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 0.84,
+     "fim": 0.94,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 0.94,
+     "fim": 1.36,
+     "p": 1.0
+    },
+    {
+     "w": "entra",
+     "ini": 1.36,
+     "fim": 1.74,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 1.74,
+     "fim": 1.94,
+     "p": 1.0
+    },
+    {
+     "w": "história.",
+     "ini": 1.94,
+     "fim": 2.26,
+     "p": 0.94
+    }
+   ]
+  }
+ ]
+}

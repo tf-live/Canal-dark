@@ -1,0 +1,84 @@
+{
+ "texto": "Cobalto e Níquel. Vão em bateria, em avião e em equipamento militar.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.0,
+   "texto": "Cobalto e Níquel. Vão em bateria, em avião e em equipamento militar.",
+   "palavras": [
+    {
+     "w": "Cobalto",
+     "ini": 0.0,
+     "fim": 0.68,
+     "p": 0.8
+    },
+    {
+     "w": "e",
+     "ini": 0.68,
+     "fim": 0.88,
+     "p": 0.96
+    },
+    {
+     "w": "Níquel.",
+     "ini": 0.88,
+     "fim": 1.34,
+     "p": 0.69
+    },
+    {
+     "w": "Vão",
+     "ini": 1.68,
+     "fim": 2.04,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 2.04,
+     "fim": 2.14,
+     "p": 0.99
+    },
+    {
+     "w": "bateria,",
+     "ini": 2.14,
+     "fim": 2.86,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 3.02,
+     "fim": 3.08,
+     "p": 0.93
+    },
+    {
+     "w": "avião",
+     "ini": 3.08,
+     "fim": 3.6,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 3.6,
+     "fim": 3.88,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 3.88,
+     "fim": 4.02,
+     "p": 0.97
+    },
+    {
+     "w": "equipamento",
+     "ini": 4.02,
+     "fim": 4.56,
+     "p": 0.98
+    },
+    {
+     "w": "militar.",
+     "ini": 4.56,
+     "fim": 5.0,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,335 @@
+{
+ "texto": "4.085 dólares por ano. Dá menos de R$ 2.000 por mês, por uma base militar. O cheque sai todo ano, só que Cuba não desconta. O próprio Fidel Castro contou. Sol de R$ 1.959 foi descontado. E por confusão, o resto ficou guardado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.12,
+   "texto": "4.085 dólares por ano.",
+   "palavras": [
+    {
+     "w": "4",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.62
+    },
+    {
+     "w": ".085",
+     "ini": 0.34,
+     "fim": 1.62,
+     "p": 0.88
+    },
+    {
+     "w": "dólares",
+     "ini": 1.62,
+     "fim": 2.12,
+     "p": 0.96
+    },
+    {
+     "w": "por",
+     "ini": 2.12,
+     "fim": 2.84,
+     "p": 0.75
+    },
+    {
+     "w": "ano.",
+     "ini": 2.84,
+     "fim": 3.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.52,
+   "fim": 7.12,
+   "texto": "Dá menos de R$ 2.000 por mês, por uma base militar.",
+   "palavras": [
+    {
+     "w": "Dá",
+     "ini": 3.52,
+     "fim": 3.72,
+     "p": 0.66
+    },
+    {
+     "w": "menos",
+     "ini": 3.72,
+     "fim": 3.98,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 3.98,
+     "fim": 4.22,
+     "p": 1.0
+    },
+    {
+     "w": "R",
+     "ini": 4.22,
+     "fim": 4.52,
+     "p": 0.48
+    },
+    {
+     "w": "$",
+     "ini": 4.52,
+     "fim": 4.52,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 4.52,
+     "fim": 4.52,
+     "p": 0.8
+    },
+    {
+     "w": ".000",
+     "ini": 4.52,
+     "fim": 4.88,
+     "p": 0.87
+    },
+    {
+     "w": "por",
+     "ini": 4.88,
+     "fim": 5.38,
+     "p": 0.89
+    },
+    {
+     "w": "mês,",
+     "ini": 5.38,
+     "fim": 5.76,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 5.96,
+     "fim": 6.12,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 6.12,
+     "fim": 6.28,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 6.28,
+     "fim": 6.62,
+     "p": 1.0
+    },
+    {
+     "w": "militar.",
+     "ini": 6.62,
+     "fim": 7.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 7.76,
+   "fim": 11.16,
+   "texto": "O cheque sai todo ano, só que Cuba não desconta.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 7.76,
+     "fim": 7.84,
+     "p": 0.99
+    },
+    {
+     "w": "cheque",
+     "ini": 7.84,
+     "fim": 8.24,
+     "p": 0.92
+    },
+    {
+     "w": "sai",
+     "ini": 8.24,
+     "fim": 8.48,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 8.48,
+     "fim": 8.84,
+     "p": 1.0
+    },
+    {
+     "w": "ano,",
+     "ini": 8.84,
+     "fim": 9.24,
+     "p": 0.95
+    },
+    {
+     "w": "só",
+     "ini": 9.54,
+     "fim": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 9.74,
+     "fim": 9.88,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba",
+     "ini": 9.88,
+     "fim": 10.26,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 10.26,
+     "fim": 10.62,
+     "p": 1.0
+    },
+    {
+     "w": "desconta.",
+     "ini": 10.62,
+     "fim": 11.16,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 11.6,
+   "fim": 13.22,
+   "texto": "O próprio Fidel Castro contou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 11.6,
+     "fim": 11.7,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 11.7,
+     "fim": 12.04,
+     "p": 1.0
+    },
+    {
+     "w": "Fidel",
+     "ini": 12.04,
+     "fim": 12.36,
+     "p": 0.98
+    },
+    {
+     "w": "Castro",
+     "ini": 12.36,
+     "fim": 12.74,
+     "p": 1.0
+    },
+    {
+     "w": "contou.",
+     "ini": 12.74,
+     "fim": 13.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.68,
+   "fim": 16.9,
+   "texto": "Sol de R$ 1.959 foi descontado.",
+   "palavras": [
+    {
+     "w": "Sol",
+     "ini": 13.68,
+     "fim": 13.88,
+     "p": 0.63
+    },
+    {
+     "w": "de",
+     "ini": 13.88,
+     "fim": 14.12,
+     "p": 1.0
+    },
+    {
+     "w": "R",
+     "ini": 14.12,
+     "fim": 14.16,
+     "p": 0.66
+    },
+    {
+     "w": "$",
+     "ini": 14.16,
+     "fim": 14.16,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 14.16,
+     "fim": 14.22,
+     "p": 0.97
+    },
+    {
+     "w": ".959",
+     "ini": 14.22,
+     "fim": 15.88,
+     "p": 0.86
+    },
+    {
+     "w": "foi",
+     "ini": 15.88,
+     "fim": 16.18,
+     "p": 0.99
+    },
+    {
+     "w": "descontado.",
+     "ini": 16.18,
+     "fim": 16.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.28,
+   "fim": 20.02,
+   "texto": "E por confusão, o resto ficou guardado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 17.28,
+     "fim": 17.28,
+     "p": 0.97
+    },
+    {
+     "w": "por",
+     "ini": 17.28,
+     "fim": 17.48,
+     "p": 0.57
+    },
+    {
+     "w": "confusão,",
+     "ini": 17.48,
+     "fim": 18.08,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.52,
+     "fim": 18.62,
+     "p": 1.0
+    },
+    {
+     "w": "resto",
+     "ini": 18.62,
+     "fim": 18.92,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 18.92,
+     "fim": 19.42,
+     "p": 1.0
+    },
+    {
+     "w": "guardado.",
+     "ini": 19.42,
+     "fim": 20.02,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

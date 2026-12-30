@@ -1,0 +1,36 @@
+{
+ "texto": "E hoje, quanto está?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.28,
+   "texto": "E hoje, quanto está?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.97
+    },
+    {
+     "w": "hoje,",
+     "ini": 0.16,
+     "fim": 0.44,
+     "p": 0.73
+    },
+    {
+     "w": "quanto",
+     "ini": 0.8,
+     "fim": 0.98,
+     "p": 0.83
+    },
+    {
+     "w": "está?",
+     "ini": 0.98,
+     "fim": 1.28,
+     "p": 0.61
+    }
+   ]
+  }
+ ]
+}

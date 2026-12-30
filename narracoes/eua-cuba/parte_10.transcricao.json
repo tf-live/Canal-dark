@@ -1,0 +1,836 @@
+{
+ "texto": "de ouro. E em 1959, a revolução de Fidel Castro derruba Batista. Logo depois, o novo governo toma as empresas americanas, usina, refinaria, banco, hotel. O governo americano registrou o prejuízo numa lista oficial. 5.913 pedidos de indenização a seitos. Valor da época? 1,9 bilhão de dólares. Nunca foi pago. Anote esse número também. A resposta americana foi o embargo, proibido comprar de Cuba, proibido vender para Cuba. Quem assinou o embargo total em fevereiro de 1962 foi aquele mesmo Kennedy, já presidente. E tem um detalhe contado anos depois pelo assessor de imprensa dele. Na véspera, Kennedy pediu um favor, mil charutos cubanos. Para amanhã seguinte, o assessor rodou as lojas de Washington e voltou com 1.200. Aí, Kennedy abriu a gaveta e assinou.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 8.66,
+   "texto": "de ouro. E em 1959, a revolução de Fidel Castro derruba Batista. Logo depois, o novo governo",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.46
+    },
+    {
+     "w": "ouro.",
+     "ini": 0.24,
+     "fim": 0.64,
+     "p": 0.91
+    },
+    {
+     "w": "E",
+     "ini": 1.04,
+     "fim": 1.24,
+     "p": 0.87
+    },
+    {
+     "w": "em",
+     "ini": 1.24,
+     "fim": 1.42,
+     "p": 0.76
+    },
+    {
+     "w": "1959,",
+     "ini": 1.42,
+     "fim": 2.78,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 3.58,
+     "fim": 3.64,
+     "p": 0.98
+    },
+    {
+     "w": "revolução",
+     "ini": 3.64,
+     "fim": 4.16,
+     "p": 0.81
+    },
+    {
+     "w": "de",
+     "ini": 4.16,
+     "fim": 4.36,
+     "p": 1.0
+    },
+    {
+     "w": "Fidel",
+     "ini": 4.36,
+     "fim": 4.6,
+     "p": 0.94
+    },
+    {
+     "w": "Castro",
+     "ini": 4.6,
+     "fim": 5.08,
+     "p": 1.0
+    },
+    {
+     "w": "derruba",
+     "ini": 5.08,
+     "fim": 5.72,
+     "p": 0.95
+    },
+    {
+     "w": "Batista.",
+     "ini": 5.72,
+     "fim": 6.32,
+     "p": 0.82
+    },
+    {
+     "w": "Logo",
+     "ini": 6.8,
+     "fim": 7.08,
+     "p": 0.99
+    },
+    {
+     "w": "depois,",
+     "ini": 7.08,
+     "fim": 7.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 7.84,
+     "fim": 7.92,
+     "p": 0.99
+    },
+    {
+     "w": "novo",
+     "ini": 7.92,
+     "fim": 8.2,
+     "p": 0.96
+    },
+    {
+     "w": "governo",
+     "ini": 8.2,
+     "fim": 8.66,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 8.66,
+   "fim": 16.08,
+   "texto": "toma as empresas americanas, usina, refinaria, banco, hotel. O governo americano registrou",
+   "palavras": [
+    {
+     "w": "toma",
+     "ini": 8.66,
+     "fim": 9.2,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 9.2,
+     "fim": 9.38,
+     "p": 0.97
+    },
+    {
+     "w": "empresas",
+     "ini": 9.38,
+     "fim": 9.66,
+     "p": 0.99
+    },
+    {
+     "w": "americanas,",
+     "ini": 9.66,
+     "fim": 10.6,
+     "p": 0.98
+    },
+    {
+     "w": "usina,",
+     "ini": 10.94,
+     "fim": 11.44,
+     "p": 0.83
+    },
+    {
+     "w": "refinaria,",
+     "ini": 11.76,
+     "fim": 12.44,
+     "p": 0.93
+    },
+    {
+     "w": "banco,",
+     "ini": 12.76,
+     "fim": 13.12,
+     "p": 0.99
+    },
+    {
+     "w": "hotel.",
+     "ini": 13.46,
+     "fim": 13.84,
+     "p": 0.93
+    },
+    {
+     "w": "O",
+     "ini": 14.44,
+     "fim": 14.58,
+     "p": 0.99
+    },
+    {
+     "w": "governo",
+     "ini": 14.58,
+     "fim": 14.82,
+     "p": 0.98
+    },
+    {
+     "w": "americano",
+     "ini": 14.82,
+     "fim": 15.42,
+     "p": 1.0
+    },
+    {
+     "w": "registrou",
+     "ini": 15.42,
+     "fim": 16.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.08,
+   "fim": 23.48,
+   "texto": "o prejuízo numa lista oficial. 5.913 pedidos de indenização a seitos. Valor da época?",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 16.08,
+     "fim": 16.2,
+     "p": 0.97
+    },
+    {
+     "w": "prejuízo",
+     "ini": 16.2,
+     "fim": 16.7,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 16.7,
+     "fim": 16.9,
+     "p": 0.85
+    },
+    {
+     "w": "lista",
+     "ini": 16.9,
+     "fim": 17.24,
+     "p": 0.99
+    },
+    {
+     "w": "oficial.",
+     "ini": 17.24,
+     "fim": 17.82,
+     "p": 0.99
+    },
+    {
+     "w": "5",
+     "ini": 18.38,
+     "fim": 18.66,
+     "p": 0.64
+    },
+    {
+     "w": ".913",
+     "ini": 18.66,
+     "fim": 20.04,
+     "p": 0.91
+    },
+    {
+     "w": "pedidos",
+     "ini": 20.04,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 20.76,
+     "fim": 20.94,
+     "p": 1.0
+    },
+    {
+     "w": "indenização",
+     "ini": 20.94,
+     "fim": 21.4,
+     "p": 0.85
+    },
+    {
+     "w": "a",
+     "ini": 21.4,
+     "fim": 21.84,
+     "p": 0.8
+    },
+    {
+     "w": "seitos.",
+     "ini": 21.84,
+     "fim": 22.18,
+     "p": 0.66
+    },
+    {
+     "w": "Valor",
+     "ini": 22.66,
+     "fim": 23.06,
+     "p": 0.96
+    },
+    {
+     "w": "da",
+     "ini": 23.06,
+     "fim": 23.18,
+     "p": 0.98
+    },
+    {
+     "w": "época?",
+     "ini": 23.18,
+     "fim": 23.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.48,
+   "fim": 31.66,
+   "texto": "1,9 bilhão de dólares. Nunca foi pago. Anote esse número também. A resposta americana",
+   "palavras": [
+    {
+     "w": "1",
+     "ini": 23.48,
+     "fim": 24.16,
+     "p": 0.01
+    },
+    {
+     "w": ",9",
+     "ini": 24.16,
+     "fim": 24.9,
+     "p": 0.49
+    },
+    {
+     "w": "bilhão",
+     "ini": 24.9,
+     "fim": 25.36,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 25.36,
+     "fim": 26.34,
+     "p": 0.87
+    },
+    {
+     "w": "dólares.",
+     "ini": 26.34,
+     "fim": 26.72,
+     "p": 0.96
+    },
+    {
+     "w": "Nunca",
+     "ini": 27.28,
+     "fim": 27.94,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 27.94,
+     "fim": 28.12,
+     "p": 0.99
+    },
+    {
+     "w": "pago.",
+     "ini": 28.12,
+     "fim": 28.5,
+     "p": 0.99
+    },
+    {
+     "w": "Anote",
+     "ini": 28.9,
+     "fim": 29.24,
+     "p": 0.66
+    },
+    {
+     "w": "esse",
+     "ini": 29.24,
+     "fim": 29.44,
+     "p": 0.77
+    },
+    {
+     "w": "número",
+     "ini": 29.44,
+     "fim": 29.68,
+     "p": 1.0
+    },
+    {
+     "w": "também.",
+     "ini": 29.68,
+     "fim": 30.04,
+     "p": 0.93
+    },
+    {
+     "w": "A",
+     "ini": 30.64,
+     "fim": 30.7,
+     "p": 0.43
+    },
+    {
+     "w": "resposta",
+     "ini": 30.7,
+     "fim": 30.94,
+     "p": 0.98
+    },
+    {
+     "w": "americana",
+     "ini": 30.94,
+     "fim": 31.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.66,
+   "fim": 38.44,
+   "texto": "foi o embargo, proibido comprar de Cuba, proibido vender para Cuba. Quem assinou o embargo total",
+   "palavras": [
+    {
+     "w": "foi",
+     "ini": 31.66,
+     "fim": 31.98,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 31.98,
+     "fim": 32.1,
+     "p": 0.99
+    },
+    {
+     "w": "embargo,",
+     "ini": 32.1,
+     "fim": 32.68,
+     "p": 0.67
+    },
+    {
+     "w": "proibido",
+     "ini": 33.04,
+     "fim": 33.64,
+     "p": 0.96
+    },
+    {
+     "w": "comprar",
+     "ini": 33.64,
+     "fim": 34.02,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 34.02,
+     "fim": 34.26,
+     "p": 0.99
+    },
+    {
+     "w": "Cuba,",
+     "ini": 34.26,
+     "fim": 34.56,
+     "p": 0.99
+    },
+    {
+     "w": "proibido",
+     "ini": 34.94,
+     "fim": 35.42,
+     "p": 1.0
+    },
+    {
+     "w": "vender",
+     "ini": 35.42,
+     "fim": 35.7,
+     "p": 0.77
+    },
+    {
+     "w": "para",
+     "ini": 35.7,
+     "fim": 36.18,
+     "p": 0.86
+    },
+    {
+     "w": "Cuba.",
+     "ini": 36.18,
+     "fim": 36.5,
+     "p": 0.97
+    },
+    {
+     "w": "Quem",
+     "ini": 36.9,
+     "fim": 37.08,
+     "p": 0.99
+    },
+    {
+     "w": "assinou",
+     "ini": 37.08,
+     "fim": 37.48,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 37.48,
+     "fim": 37.64,
+     "p": 0.98
+    },
+    {
+     "w": "embargo",
+     "ini": 37.64,
+     "fim": 37.86,
+     "p": 0.3
+    },
+    {
+     "w": "total",
+     "ini": 37.86,
+     "fim": 38.44,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 38.44,
+   "fim": 46.34,
+   "texto": "em fevereiro de 1962 foi aquele mesmo Kennedy, já presidente. E tem um detalhe contado anos",
+   "palavras": [
+    {
+     "w": "em",
+     "ini": 38.44,
+     "fim": 38.78,
+     "p": 0.77
+    },
+    {
+     "w": "fevereiro",
+     "ini": 38.78,
+     "fim": 39.32,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 39.32,
+     "fim": 39.48,
+     "p": 1.0
+    },
+    {
+     "w": "1962",
+     "ini": 39.48,
+     "fim": 40.74,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 40.74,
+     "fim": 41.62,
+     "p": 0.93
+    },
+    {
+     "w": "aquele",
+     "ini": 41.62,
+     "fim": 41.9,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 41.9,
+     "fim": 42.32,
+     "p": 0.99
+    },
+    {
+     "w": "Kennedy,",
+     "ini": 42.32,
+     "fim": 42.8,
+     "p": 0.94
+    },
+    {
+     "w": "já",
+     "ini": 43.24,
+     "fim": 43.5,
+     "p": 0.99
+    },
+    {
+     "w": "presidente.",
+     "ini": 43.5,
+     "fim": 43.86,
+     "p": 0.81
+    },
+    {
+     "w": "E",
+     "ini": 44.56,
+     "fim": 44.66,
+     "p": 0.94
+    },
+    {
+     "w": "tem",
+     "ini": 44.66,
+     "fim": 44.78,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 44.78,
+     "fim": 44.88,
+     "p": 1.0
+    },
+    {
+     "w": "detalhe",
+     "ini": 44.88,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "contado",
+     "ini": 45.4,
+     "fim": 45.96,
+     "p": 0.8
+    },
+    {
+     "w": "anos",
+     "ini": 45.96,
+     "fim": 46.34,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 46.34,
+   "fim": 52.86,
+   "texto": "depois pelo assessor de imprensa dele. Na véspera, Kennedy pediu um favor, mil charutos cubanos.",
+   "palavras": [
+    {
+     "w": "depois",
+     "ini": 46.34,
+     "fim": 46.76,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 46.76,
+     "fim": 47.1,
+     "p": 0.98
+    },
+    {
+     "w": "assessor",
+     "ini": 47.1,
+     "fim": 47.6,
+     "p": 0.73
+    },
+    {
+     "w": "de",
+     "ini": 47.6,
+     "fim": 47.74,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa",
+     "ini": 47.74,
+     "fim": 48.16,
+     "p": 0.99
+    },
+    {
+     "w": "dele.",
+     "ini": 48.16,
+     "fim": 48.46,
+     "p": 1.0
+    },
+    {
+     "w": "Na",
+     "ini": 48.88,
+     "fim": 49.06,
+     "p": 0.99
+    },
+    {
+     "w": "véspera,",
+     "ini": 49.06,
+     "fim": 49.64,
+     "p": 0.93
+    },
+    {
+     "w": "Kennedy",
+     "ini": 49.8,
+     "fim": 50.1,
+     "p": 0.99
+    },
+    {
+     "w": "pediu",
+     "ini": 50.1,
+     "fim": 50.48,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 50.48,
+     "fim": 50.6,
+     "p": 1.0
+    },
+    {
+     "w": "favor,",
+     "ini": 50.6,
+     "fim": 50.92,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 51.46,
+     "fim": 51.78,
+     "p": 0.83
+    },
+    {
+     "w": "charutos",
+     "ini": 51.78,
+     "fim": 52.3,
+     "p": 0.96
+    },
+    {
+     "w": "cubanos.",
+     "ini": 52.3,
+     "fim": 52.86,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 52.86,
+   "fim": 60.4,
+   "texto": "Para amanhã seguinte, o assessor rodou as lojas de Washington e voltou com 1.200. Aí, Kennedy abriu a",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 52.86,
+     "fim": 53.38,
+     "p": 0.22
+    },
+    {
+     "w": "amanhã",
+     "ini": 53.38,
+     "fim": 53.68,
+     "p": 0.87
+    },
+    {
+     "w": "seguinte,",
+     "ini": 53.68,
+     "fim": 53.88,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 54.48,
+     "fim": 54.64,
+     "p": 0.99
+    },
+    {
+     "w": "assessor",
+     "ini": 54.64,
+     "fim": 55.12,
+     "p": 0.92
+    },
+    {
+     "w": "rodou",
+     "ini": 55.12,
+     "fim": 55.6,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 55.6,
+     "fim": 55.78,
+     "p": 0.91
+    },
+    {
+     "w": "lojas",
+     "ini": 55.78,
+     "fim": 56.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 56.12,
+     "fim": 56.26,
+     "p": 0.97
+    },
+    {
+     "w": "Washington",
+     "ini": 56.26,
+     "fim": 56.68,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 56.68,
+     "fim": 57.16,
+     "p": 0.9
+    },
+    {
+     "w": "voltou",
+     "ini": 57.16,
+     "fim": 57.54,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 57.54,
+     "fim": 57.72,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 57.72,
+     "fim": 57.98,
+     "p": 0.48
+    },
+    {
+     "w": ".200.",
+     "ini": 57.98,
+     "fim": 58.32,
+     "p": 0.97
+    },
+    {
+     "w": "Aí,",
+     "ini": 59.14,
+     "fim": 59.42,
+     "p": 0.93
+    },
+    {
+     "w": "Kennedy",
+     "ini": 59.66,
+     "fim": 59.86,
+     "p": 0.89
+    },
+    {
+     "w": "abriu",
+     "ini": 59.86,
+     "fim": 60.34,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 60.34,
+     "fim": 60.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 60.4,
+   "fim": 61.6,
+   "texto": "gaveta e assinou.",
+   "palavras": [
+    {
+     "w": "gaveta",
+     "ini": 60.4,
+     "fim": 60.86,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 60.86,
+     "fim": 61.2,
+     "p": 0.99
+    },
+    {
+     "w": "assinou.",
+     "ini": 61.2,
+     "fim": 61.6,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
