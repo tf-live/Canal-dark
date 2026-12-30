@@ -354,7 +354,7 @@
   {
    "voz": "narrador",
    "fala": "No ano anterior, exilados treinados pela CIA tinham tentado invadir a ilha pela Baía dos Porcos.",
-   "fala_voz": "No ano anterior, exilados treinados pela cía tinham tentado invadir a ilha, pela Baía dos Porcos.",
+   "fala_voz": "No ano anterior, exilados treinados pela Sía tinham tentado invadir a ilha, pela Baía dos Porcos.",
    "pausa": 0.3,
    "cena": 5,
    "secao": "misseis"
@@ -532,7 +532,7 @@
   {
    "voz": "narrador",
    "fala": "Em abril, diplomatas americanos vão a Havana. Em maio, o diretor da CIA.",
-   "fala_voz": "Em abril, diplomatas americanos vão a Havana. Em maio, o diretor da cía.",
+   "fala_voz": "Em abril, diplomatas americanos vão a Havana. Em maio, o diretor da Sía.",
    "pausa": 0.3,
    "cena": 7
   },
@@ -701,7 +701,7 @@
   {
    "voz": "narrador",
    "fala": "Um funcionário cubano resumiu pro jornal: \"é mais que extorsão, é submissão\".",
-   "fala_voz": "Um funcionário cubano resumiu pro jornal: \"é mais que extorsão, é submissão\".",
+   "fala_voz": "Um funcionário cubano resumiu pro jornal: é mais que extorsão. É submissão.",
    "pausa": 0.5,
    "cena": 8
   },
@@ -926,7 +926,7 @@
   {
    "voz": "narrador",
    "fala": "México, Canadá e Brasil assinaram uma nota juntos: nada de novos ataques, e ajuda humanitária pra ilha.",
-   "fala_voz": "México, Canadá e Brasil assinaram uma nota juntos: nada de novos ataques, e ajuda humanitária pra ilha.",
+   "fala_voz": "México, Canadá e Brasil assinaram uma nota juntos. Nada de novos ataques, e ajuda humanitária pra ilha.",
    "pausa": 0.4,
    "cena": 9
   },
@@ -953,8 +953,8 @@
   },
   {
    "voz": "nino",
-   "fala": "Em 62, Cuba tinha míssil soviético no quintal. Agora tem telefonema.",
-   "fala_voz": "Em sessenta e dois, Cuba tinha míssil soviético no quintal. Agora tem telefonema.",
+   "fala": "Em 62, Cuba tinha mísseis soviéticos no quintal. Agora tem telefonema.",
+   "fala_voz": "Em sessenta e dois, Cuba tinha mísseis soviéticos no quintal. Agora tem telefonema.",
    "pausa": 1.0,
    "cena": 9
   },
