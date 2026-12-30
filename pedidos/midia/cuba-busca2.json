@@ -1,0 +1,530 @@
+{
+ "video": "cuba-busca2",
+ "itens": [
+  {
+   "id": "mapa_cuba",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=19,-86,26,-73&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4160&HEIGHT=2240",
+   "autor": "NASA Blue Marble",
+   "lado": 4400
+  },
+  {
+   "id": "mapa_caribe",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=5,-104,36,-56&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4200&HEIGHT=2712",
+   "autor": "NASA Blue Marble",
+   "lado": 4400
+  },
+  {
+   "id": "mapa_americas",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-42,-112,42,-26&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3690&HEIGHT=3604",
+   "autor": "NASA Blue Marble",
+   "lado": 4400
+  },
+  {
+   "id": "noite_caribe",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2016-01-01&BBOX=17,-92,32,-68&CRS=EPSG:4326&LAYERS=VIIRS_Black_Marble&WRAP=day&FORMAT=image/jpeg&WIDTH=4320&HEIGHT=2700",
+   "autor": "NASA Earth Observatory / Black Marble",
+   "lado": 4400
+  },
+  {
+   "id": "noite_caribe12",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2012-01-01&BBOX=17,-92,32,-68&CRS=EPSG:4326&LAYERS=VIIRS_CityLights_2012&WRAP=day&FORMAT=image/jpeg&WIDTH=4320&HEIGHT=2700",
+   "autor": "NASA Earth Observatory / Suomi NPP",
+   "lado": 4400
+  },
+  {
+   "id": "c_iss",
+   "commons": "ISS030-E-261118 - View of Cuba--Havana.jpg",
+   "lado": 4200
+  },
+  {
+   "id": "c_porto1898",
+   "commons": "Havana Harbor, Cuba - 1898.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_baia",
+   "commons": "Bahía de La Habana 20240419 194502.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_karpower",
+   "commons": "Karpowership Havana Bay 2025.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_porto_hoje",
+   "commons": "Puerto de La Habana CF9A0684.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_baia_barcos",
+   "commons": "Bahia de la Habana.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_maine",
+   "commons": "USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
+   "lado": 2600
+  },
+  {
+   "id": "c_maine_hi",
+   "commons": "Havana - The USS Maine entering Havana Harbor.jpg",
+   "lado": 3600
+  },
+  {
+   "id": "c_maine_navio",
+   "commons": "USS Maine ACR-1 in Havana harbor before explosion 1898.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_maine_destroco",
+   "commons": "Destruction of \"Maine\", Havana harbor, Cuba, Spanish-American War 1898 LCCN2013646059.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_maine_destroco2",
+   "commons": "USS Maine wrecked in Havana Bay.png",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo1",
+   "commons": "High oblique view of Naval Base Guantanamo Bay looking north. The Venezuelan frigate GENERAL SOUBLETTE, F-24, and the guided missile cruiser USS WAINRIGHT (CG-28) are moored at Whar - DPLA - df64704fed812d30a5149f0d91e7902b.jpeg",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo2",
+   "commons": "High oblique view of Naval Station Guantanamo Bay, Cuba looking northeast. Corinaso Point is on the left. A USCB cutter is moored at Pier D, an LST is moored at Pier L and a Spruanc - DPLA - c044272b7c8bdd8417324840c7c85504.jpeg",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo3",
+   "commons": "US Navy 100506-N-8241M-191 An aerial view of Bulkeley Hall at Naval Station Guantanamo Bay, Cuba. Bulkeley Hall is the naval station headquarters and administration building.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo1962",
+   "commons": "Guantanamo Naval Base aerial photo 1962.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo1916",
+   "commons": "Guantanamo Bay Naval Base, Cuba, 1916 ‧ 2.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo_portao",
+   "commons": "Northeast Gate at US Naval Station Guantanamo Bay in October 2015.JPG",
+   "lado": 2600
+  },
+  {
+   "id": "c_gtmo_treino",
+   "commons": "Joint Task Force Southern Guard Conduct Sling Load Training at Naval Base Guantanamo Bay (9694046).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_havana50",
+   "commons": "Havana - Galiano Street.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_rua_hoje",
+   "commons": "Street traffic with classic green Chevrolet and Jeep taxi, Havana.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_capitolio_hav",
+   "commons": "El Capitolio (143266527).jpeg",
+   "lado": 2600
+  },
+  {
+   "id": "c_batista",
+   "commons": "Fulgencio Batista con el General Francisco Tabernilla, el Coronel Pilar García y otros.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_kennedy60",
+   "commons": "John F. Kennedy campaigning in Florida 1960.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_kennedy60b",
+   "commons": "JFK and Pat Brown in car among crowd.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_kennedy_quar",
+   "commons": "Photographers and Film Cameramen Swarm President Kennedy at his Desk in the Oval Office upon Signing the Cuba Quarantine Order - DPLA - b42797ce8f384ec342abc053c028a125.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_salinger",
+   "commons": "De Amerikaan Pierre Salinger , vroegere perschef in het Witte Huis van President, Bestanddeelnr 923-6430.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_salinger62",
+   "commons": "Perschef van Kennedy heer Salinger op Schiphol (persconferentie), Bestanddeelnr 913-9007.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_misseis",
+   "commons": "Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+   "lado": 3000
+  },
+  {
+   "id": "c_porcos",
+   "commons": "Brigadistas capturados na Baía dos Porcos 1961.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_hotel50",
+   "commons": "Havana - Hotel Nacional, 1950s.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_hotel",
+   "commons": "Hotel Nacional de Cuba and Edificio Focsa, Havana.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_rubio",
+   "commons": "Official portrait of Secretary Marco Rubio.jpg",
+   "lado": 2200
+  },
+  {
+   "id": "c_diazcanel",
+   "commons": "Miguel Díaz-Canel 2022-11-22 (cropped).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_diazcanel18",
+   "commons": "Miguel Díaz-Canel (2018-11-02).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_putin_dc",
+   "commons": "Meeting between Vladimir Putin and Miguel Díaz-Canel on May 9, 2024.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_maduro",
+   "commons": "Nicolas Maduro (04-11-2025).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_xi",
+   "commons": "2025 Xi Jinping (cropped).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_xi2",
+   "commons": "Xi Jinping in 2025.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_onu",
+   "commons": "United Nations Security Council Meeting on the Comprehensive Nuclear-Test-Ban Treaty (29795162811).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_onu2",
+   "commons": "The Crowd Waits for the Start of the UN Security Council Meeting on Syria (23852593165).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_kennedy_pres",
+   "commons": "John F. Kennedy, White House color photo portrait.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_trump",
+   "commons": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "lado": 2200
+  },
+  {
+   "id": "c_capitolio",
+   "commons": "United States Capitol - west front.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_fidel59",
+   "commons": "Fidel Castro - MATS Terminal Washington 1959.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_f35",
+   "commons": "F-35A flight (cropped).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_jango",
+   "commons": "Jango.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "fidel",
+   "busca": "Fidel Castro 1959",
+   "quantos": 24
+  },
+  {
+   "id": "fidel2",
+   "busca": "Fidel Castro Havana",
+   "quantos": 24
+  },
+  {
+   "id": "kruschev",
+   "busca": "Fidel Castro Khrushchev",
+   "quantos": 24
+  },
+  {
+   "id": "guerra1898",
+   "busca": "Spanish-American War Cuba 1898",
+   "quantos": 24
+  },
+  {
+   "id": "rough",
+   "busca": "Rough Riders San Juan Hill",
+   "quantos": 24
+  },
+  {
+   "id": "bandeira1899",
+   "busca": "Havana 1899 flag",
+   "quantos": 24
+  },
+  {
+   "id": "ocupacao",
+   "busca": "American occupation Cuba 1899",
+   "quantos": 24
+  },
+  {
+   "id": "platt",
+   "busca": "Platt Amendment",
+   "quantos": 24
+  },
+  {
+   "id": "constituinte",
+   "busca": "Constitución Cuba 1901",
+   "quantos": 24
+  },
+  {
+   "id": "embaixada",
+   "busca": "Embassy Havana flag 2015",
+   "quantos": 24
+  },
+  {
+   "id": "obama_raul",
+   "busca": "Obama Raúl Castro",
+   "quantos": 24
+  },
+  {
+   "id": "chavez",
+   "busca": "Chávez Fidel Castro",
+   "quantos": 24
+  },
+  {
+   "id": "putin",
+   "busca": "Vladimir Putin 2025",
+   "quantos": 24
+  },
+  {
+   "id": "ratcliffe",
+   "busca": "John Ratcliffe",
+   "quantos": 24
+  },
+  {
+   "id": "trump_retrato",
+   "busca": "Donald Trump official portrait 2025",
+   "quantos": 24
+  },
+  {
+   "id": "casabranca",
+   "busca": "White House north facade",
+   "quantos": 24
+  },
+  {
+   "id": "capitolio2",
+   "busca": "United States Capitol dome",
+   "quantos": 24
+  },
+  {
+   "id": "f35b",
+   "busca": "F-35A Lightning II",
+   "quantos": 24
+  },
+  {
+   "id": "u2",
+   "busca": "U-2 Dragon Lady",
+   "quantos": 24
+  },
+  {
+   "id": "u2_1962",
+   "busca": "U-2 Cuba 1962 photograph",
+   "quantos": 24
+  },
+  {
+   "id": "navio_sov",
+   "busca": "Soviet ship Cuba 1962 missiles",
+   "quantos": 24
+  },
+  {
+   "id": "kennedy_tv",
+   "busca": "Kennedy address Cuba October 1962",
+   "quantos": 24
+  },
+  {
+   "id": "jango2",
+   "busca": "João Goulart",
+   "quantos": 24
+  },
+  {
+   "id": "itamaraty",
+   "busca": "Palácio Itamaraty",
+   "quantos": 24
+  },
+  {
+   "id": "mariel",
+   "busca": "Mariel Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "mariel2",
+   "busca": "Puerto Mariel",
+   "quantos": 24
+  },
+  {
+   "id": "refugio",
+   "busca": "Operação Acolhida",
+   "quantos": 24
+  },
+  {
+   "id": "pacaraima",
+   "busca": "Pacaraima",
+   "quantos": 24
+  },
+  {
+   "id": "noite",
+   "busca": "Havana night",
+   "quantos": 24
+  },
+  {
+   "id": "noite2",
+   "busca": "Habana noche",
+   "quantos": 24
+  },
+  {
+   "id": "apagao",
+   "busca": "apagón Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "fila",
+   "busca": "Havana queue",
+   "quantos": 24
+  },
+  {
+   "id": "gente",
+   "busca": "Habana calle gente",
+   "quantos": 24
+  },
+  {
+   "id": "moa",
+   "busca": "Moa Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "niquel",
+   "busca": "nickel mine Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "cobalto",
+   "busca": "cobalt ore",
+   "quantos": 24
+  },
+  {
+   "id": "laterita",
+   "busca": "laterite nickel mine",
+   "quantos": 24
+  },
+  {
+   "id": "petroleiro",
+   "busca": "oil tanker",
+   "quantos": 24
+  },
+  {
+   "id": "refinaria",
+   "busca": "refinería Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "usina",
+   "busca": "sugar mill Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "cana",
+   "busca": "sugar cane Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "charutos",
+   "busca": "Cuban cigars",
+   "quantos": 24
+  },
+  {
+   "id": "charutos2",
+   "busca": "habanos puros",
+   "quantos": 24
+  },
+  {
+   "id": "termo",
+   "busca": "termoeléctrica Cuba",
+   "quantos": 24
+  },
+  {
+   "id": "praca",
+   "busca": "Plaza de la Revolución Habana",
+   "quantos": 24
+  },
+  {
+   "id": "aeroporto",
+   "busca": "Aeropuerto José Martí Habana",
+   "quantos": 24
+  },
+  {
+   "id": "cia",
+   "busca": "CIA headquarters",
+   "quantos": 24
+  },
+  {
+   "id": "gtmo_cerca",
+   "busca": "Guantanamo fence line",
+   "quantos": 24
+  },
+  {
+   "id": "kennedy_retrato",
+   "busca": "John F. Kennedy portrait 1961",
+   "quantos": 24
+  },
+  {
+   "id": "porto_aereo2",
+   "busca": "Havana harbor aerial",
+   "quantos": 24
+  },
+  {
+   "id": "malecon",
+   "busca": "Malecón Habana",
+   "quantos": 24
+  },
+  {
+   "id": "cubanos_br",
+   "busca": "cubanos refugiados Brasil",
+   "quantos": 24
+  },
+  {
+   "id": "telefone",
+   "busca": "teléfono antiguo oro",
+   "quantos": 24
+  }
+ ]
+}
