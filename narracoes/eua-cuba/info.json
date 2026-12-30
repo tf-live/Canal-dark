@@ -1,5 +1,5 @@
 {
- "hash": "c343a92c28746204",
+ "hash": "7cc459935786df52",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -173,7 +173,7 @@
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
    "caracteres": 470,
-   "marca": "b98bdccac8e7ee2b"
+   "marca": "9d0d34df54b2445a"
   },
   {
    "arquivo": "parte_13.mp3",
@@ -246,7 +246,7 @@
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
    "caracteres": 1148,
-   "marca": "2f835e819c15b8de"
+   "marca": "9e6e7f38845ac2b5"
   },
   {
    "arquivo": "parte_17.mp3",
@@ -282,8 +282,8 @@
    "voz": "narrador",
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
-   "caracteres": 1374,
-   "marca": "dc770f35ebbe887b"
+   "caracteres": 1372,
+   "marca": "a0952f2e14ea6d7a"
   },
   {
    "arquivo": "parte_19.mp3",
@@ -373,7 +373,7 @@
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
    "caracteres": 1042,
-   "marca": "51eafe8ad9ff94fc"
+   "marca": "6640b081d2b9ff9b"
   },
   {
    "arquivo": "parte_25.mp3",
@@ -383,8 +383,8 @@
    "voz": "nino",
    "voz_id": "zJ72ys7tsUtDi2rbhNPg",
    "modo": "com-tempos",
-   "caracteres": 81,
-   "marca": "1dc6ee110df7c34e"
+   "caracteres": 83,
+   "marca": "2e2d0be95efe631d"
   },
   {
    "arquivo": "parte_26.mp3",

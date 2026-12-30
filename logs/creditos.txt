@@ -1,6 +1,6 @@
 plano: creator
-usado: 51921 de 154438 caracteres
+usado: 53797 de 154438 caracteres
 renova em: 20/01/2027
-sobram: 102517 (66%)
+sobram: 100641 (65%)
 situacao: active
 vozes na conta: 0 de 30

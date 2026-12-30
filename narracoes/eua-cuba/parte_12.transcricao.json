@@ -1,489 +1,469 @@
 {
- "texto": "Pois é, no ano anterior, exilados treinados pela companhia tinham tentado invadir a ilha, pela Bahia dos Porcos. Em dois dias estavam derrotados, e Fidel se aproximou de vez da União Soviética. Em outubro de 1962, um avião espião americano fotografa mísseis soviéticos em Cuba. Foram quase duas semanas com o mundo esperando uma guerra nuclear. Terminou em acordo. Os soviéticos tiram os mísseis e os Estados Unidos prometem não atacar a ilha.",
+ "texto": "Pois é, no ano anterior, exilados treinados pela CIA tinham tentado invadir a ilha pela Bahia dos Porcos. Em dois dias estavam derrotados, e Fidel se aproximou de vez da União Soviética. Em outubro de 1962, um avião espião americano fotografa mísseis soviéticos em Cuba. Foram quase duas semanas com Mungo esperando uma guerra nuclear. Terminou em acordo. Os soviéticos tiram os mísseis, e os Estados Unidos prometem não atacar a ilha.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 5.94,
-   "texto": "Pois é, no ano anterior, exilados treinados pela companhia tinham tentado invadir a ilha,",
+   "fim": 7.0,
+   "texto": "Pois é, no ano anterior, exilados treinados pela CIA tinham tentado invadir a ilha pela Bahia dos Porcos.",
    "palavras": [
     {
      "w": "Pois",
      "ini": 0.0,
-     "fim": 0.28,
-     "p": 0.92
+     "fim": 0.22,
+     "p": 0.95
     },
     {
      "w": "é,",
-     "ini": 0.28,
-     "fim": 0.52,
+     "ini": 0.22,
+     "fim": 0.44,
      "p": 1.0
     },
     {
      "w": "no",
-     "ini": 0.92,
-     "fim": 1.16,
-     "p": 0.98
+     "ini": 0.86,
+     "fim": 1.08,
+     "p": 0.97
     },
     {
      "w": "ano",
-     "ini": 1.16,
-     "fim": 1.3,
+     "ini": 1.08,
+     "fim": 1.22,
      "p": 1.0
     },
     {
      "w": "anterior,",
-     "ini": 1.3,
-     "fim": 1.72,
+     "ini": 1.22,
+     "fim": 1.62,
      "p": 1.0
     },
     {
      "w": "exilados",
-     "ini": 2.14,
-     "fim": 2.56,
-     "p": 0.94
+     "ini": 2.06,
+     "fim": 2.46,
+     "p": 0.93
     },
     {
      "w": "treinados",
-     "ini": 2.56,
-     "fim": 3.2,
-     "p": 0.97
+     "ini": 2.46,
+     "fim": 3.1,
+     "p": 0.99
     },
     {
      "w": "pela",
-     "ini": 3.2,
-     "fim": 3.48,
-     "p": 1.0
+     "ini": 3.1,
+     "fim": 3.4,
+     "p": 0.99
     },
     {
-     "w": "companhia",
-     "ini": 3.48,
-     "fim": 4.12,
-     "p": 0.97
+     "w": "CIA",
+     "ini": 3.4,
+     "fim": 3.82,
+     "p": 0.77
     },
     {
      "w": "tinham",
-     "ini": 4.12,
-     "fim": 4.42,
+     "ini": 3.82,
+     "fim": 4.18,
      "p": 0.92
     },
     {
      "w": "tentado",
-     "ini": 4.42,
-     "fim": 4.88,
+     "ini": 4.18,
+     "fim": 4.64,
      "p": 1.0
     },
     {
      "w": "invadir",
-     "ini": 4.88,
-     "fim": 5.46,
+     "ini": 4.64,
+     "fim": 5.22,
      "p": 1.0
     },
     {
      "w": "a",
-     "ini": 5.46,
-     "fim": 5.64,
+     "ini": 5.22,
+     "fim": 5.4,
      "p": 0.99
     },
     {
-     "w": "ilha,",
-     "ini": 5.64,
-     "fim": 5.94,
-     "p": 0.95
-    }
-   ]
-  },
-  {
-   "ini": 6.16,
-   "fim": 7.38,
-   "texto": "pela Bahia dos Porcos.",
-   "palavras": [
+     "w": "ilha",
+     "ini": 5.4,
+     "fim": 5.7,
+     "p": 0.96
+    },
     {
      "w": "pela",
-     "ini": 6.16,
-     "fim": 6.34,
-     "p": 0.99
+     "ini": 5.7,
+     "fim": 6.0,
+     "p": 0.9
     },
     {
      "w": "Bahia",
-     "ini": 6.34,
-     "fim": 6.72,
-     "p": 0.94
+     "ini": 6.0,
+     "fim": 6.34,
+     "p": 0.88
     },
     {
      "w": "dos",
-     "ini": 6.72,
-     "fim": 6.9,
+     "ini": 6.34,
+     "fim": 6.52,
      "p": 1.0
     },
     {
      "w": "Porcos.",
-     "ini": 6.9,
-     "fim": 7.38,
+     "ini": 6.52,
+     "fim": 7.0,
      "p": 0.97
     }
    ]
   },
   {
-   "ini": 7.88,
-   "fim": 13.86,
+   "ini": 7.44,
+   "fim": 13.34,
    "texto": "Em dois dias estavam derrotados, e Fidel se aproximou de vez da União Soviética.",
    "palavras": [
     {
      "w": "Em",
-     "ini": 7.88,
-     "fim": 8.06,
+     "ini": 7.44,
+     "fim": 7.66,
      "p": 0.99
     },
     {
      "w": "dois",
-     "ini": 8.06,
-     "fim": 8.44,
-     "p": 0.96
+     "ini": 7.66,
+     "fim": 7.98,
+     "p": 0.94
     },
     {
      "w": "dias",
-     "ini": 8.44,
-     "fim": 8.86,
+     "ini": 7.98,
+     "fim": 8.4,
      "p": 1.0
     },
     {
      "w": "estavam",
-     "ini": 8.86,
-     "fim": 9.54,
-     "p": 0.73
+     "ini": 8.4,
+     "fim": 9.1,
+     "p": 0.81
     },
     {
      "w": "derrotados,",
-     "ini": 9.54,
-     "fim": 10.38,
+     "ini": 9.1,
+     "fim": 9.96,
      "p": 1.0
     },
     {
      "w": "e",
-     "ini": 10.84,
-     "fim": 11.04,
-     "p": 0.95
+     "ini": 10.44,
+     "fim": 10.6,
+     "p": 0.98
     },
     {
      "w": "Fidel",
-     "ini": 11.04,
-     "fim": 11.3,
+     "ini": 10.6,
+     "fim": 10.86,
      "p": 0.98
     },
     {
      "w": "se",
-     "ini": 11.3,
-     "fim": 11.62,
+     "ini": 10.86,
+     "fim": 11.2,
      "p": 1.0
     },
     {
      "w": "aproximou",
-     "ini": 11.62,
-     "fim": 12.14,
+     "ini": 11.2,
+     "fim": 11.7,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 12.14,
-     "fim": 12.32,
-     "p": 0.98
-    },
-    {
-     "w": "vez",
-     "ini": 12.32,
-     "fim": 12.68,
+     "ini": 11.7,
+     "fim": 11.88,
      "p": 0.99
     },
     {
+     "w": "vez",
+     "ini": 11.88,
+     "fim": 12.24,
+     "p": 1.0
+    },
+    {
      "w": "da",
-     "ini": 12.68,
-     "fim": 12.92,
-     "p": 0.98
+     "ini": 12.24,
+     "fim": 12.44,
+     "p": 0.99
     },
     {
      "w": "União",
-     "ini": 12.92,
-     "fim": 13.18,
-     "p": 0.93
+     "ini": 12.44,
+     "fim": 12.66,
+     "p": 0.94
     },
     {
      "w": "Soviética.",
-     "ini": 13.18,
-     "fim": 13.86,
+     "ini": 12.66,
+     "fim": 13.34,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 14.48,
-   "fim": 21.48,
+   "ini": 13.94,
+   "fim": 20.9,
    "texto": "Em outubro de 1962, um avião espião americano fotografa mísseis soviéticos em Cuba.",
    "palavras": [
     {
      "w": "Em",
-     "ini": 14.48,
-     "fim": 14.66,
+     "ini": 13.94,
+     "fim": 14.18,
      "p": 0.99
     },
     {
      "w": "outubro",
-     "ini": 14.66,
-     "fim": 15.12,
-     "p": 0.99
+     "ini": 14.18,
+     "fim": 14.62,
+     "p": 1.0
     },
     {
      "w": "de",
-     "ini": 15.12,
-     "fim": 15.3,
+     "ini": 14.62,
+     "fim": 14.82,
      "p": 1.0
     },
     {
      "w": "1962,",
-     "ini": 15.3,
-     "fim": 16.56,
+     "ini": 14.82,
+     "fim": 16.18,
      "p": 1.0
     },
     {
      "w": "um",
-     "ini": 17.54,
-     "fim": 17.58,
+     "ini": 17.04,
+     "fim": 17.08,
      "p": 1.0
     },
     {
      "w": "avião",
-     "ini": 17.58,
-     "fim": 17.86,
+     "ini": 17.08,
+     "fim": 17.32,
      "p": 0.99
     },
     {
      "w": "espião",
-     "ini": 17.86,
-     "fim": 18.34,
-     "p": 0.87
+     "ini": 17.32,
+     "fim": 17.78,
+     "p": 0.95
     },
     {
      "w": "americano",
-     "ini": 18.34,
-     "fim": 18.98,
-     "p": 0.98
+     "ini": 17.78,
+     "fim": 18.42,
+     "p": 0.99
     },
     {
      "w": "fotografa",
-     "ini": 18.98,
-     "fim": 19.68,
-     "p": 0.73
+     "ini": 18.42,
+     "fim": 19.06,
+     "p": 0.68
     },
     {
      "w": "mísseis",
-     "ini": 19.68,
-     "fim": 20.24,
-     "p": 0.92
+     "ini": 19.06,
+     "fim": 19.64,
+     "p": 0.93
     },
     {
      "w": "soviéticos",
-     "ini": 20.24,
-     "fim": 20.96,
+     "ini": 19.64,
+     "fim": 20.38,
      "p": 0.99
     },
     {
      "w": "em",
-     "ini": 20.96,
-     "fim": 21.16,
-     "p": 0.99
+     "ini": 20.38,
+     "fim": 20.58,
+     "p": 1.0
     },
     {
      "w": "Cuba.",
-     "ini": 21.16,
-     "fim": 21.48,
-     "p": 0.99
+     "ini": 20.58,
+     "fim": 20.9,
+     "p": 1.0
     }
    ]
   },
   {
-   "ini": 21.78,
-   "fim": 25.76,
-   "texto": "Foram quase duas semanas com o mundo esperando uma guerra nuclear.",
+   "ini": 21.24,
+   "fim": 25.1,
+   "texto": "Foram quase duas semanas com Mungo esperando uma guerra nuclear.",
    "palavras": [
     {
      "w": "Foram",
-     "ini": 21.78,
-     "fim": 22.14,
+     "ini": 21.24,
+     "fim": 21.52,
      "p": 0.97
     },
     {
      "w": "quase",
-     "ini": 22.14,
-     "fim": 22.44,
+     "ini": 21.52,
+     "fim": 21.84,
      "p": 1.0
     },
     {
      "w": "duas",
-     "ini": 22.44,
-     "fim": 22.88,
-     "p": 0.97
+     "ini": 21.84,
+     "fim": 22.3,
+     "p": 0.96
     },
     {
      "w": "semanas",
-     "ini": 22.88,
-     "fim": 23.42,
+     "ini": 22.3,
+     "fim": 22.84,
      "p": 1.0
     },
     {
      "w": "com",
-     "ini": 23.42,
-     "fim": 23.76,
+     "ini": 22.84,
+     "fim": 23.16,
      "p": 0.9
     },
     {
-     "w": "o",
-     "ini": 23.76,
-     "fim": 23.98,
-     "p": 0.48
-    },
-    {
-     "w": "mundo",
-     "ini": 23.98,
-     "fim": 24.14,
-     "p": 0.29
+     "w": "Mungo",
+     "ini": 23.16,
+     "fim": 23.68,
+     "p": 0.74
     },
     {
      "w": "esperando",
-     "ini": 24.14,
-     "fim": 24.72,
-     "p": 0.97
+     "ini": 23.68,
+     "fim": 24.06,
+     "p": 0.98
     },
     {
      "w": "uma",
-     "ini": 24.72,
-     "fim": 24.98,
+     "ini": 24.06,
+     "fim": 24.34,
      "p": 1.0
     },
     {
      "w": "guerra",
-     "ini": 24.98,
-     "fim": 25.32,
-     "p": 0.99
+     "ini": 24.34,
+     "fim": 24.68,
+     "p": 0.98
     },
     {
      "w": "nuclear.",
-     "ini": 25.32,
-     "fim": 25.76,
+     "ini": 24.68,
+     "fim": 25.1,
      "p": 0.99
     }
    ]
   },
   {
-   "ini": 26.18,
-   "fim": 27.24,
-   "texto": "Terminou em acordo.",
+   "ini": 25.1,
+   "fim": 32.02,
+   "texto": "Terminou em acordo. Os soviéticos tiram os mísseis, e os Estados Unidos prometem não atacar a ilha.",
    "palavras": [
     {
      "w": "Terminou",
-     "ini": 26.18,
-     "fim": 26.7,
-     "p": 1.0
+     "ini": 25.1,
+     "fim": 26.1,
+     "p": 0.88
     },
     {
      "w": "em",
-     "ini": 26.7,
-     "fim": 26.86,
-     "p": 0.98
+     "ini": 26.1,
+     "fim": 26.28,
+     "p": 0.96
     },
     {
      "w": "acordo.",
-     "ini": 26.86,
-     "fim": 27.24,
+     "ini": 26.28,
+     "fim": 26.72,
      "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 27.24,
-   "fim": 32.46,
-   "texto": "Os soviéticos tiram os mísseis e os Estados Unidos prometem não atacar a ilha.",
-   "palavras": [
+    },
     {
      "w": "Os",
-     "ini": 27.24,
-     "fim": 27.78,
-     "p": 0.63
+     "ini": 27.14,
+     "fim": 27.3,
+     "p": 0.99
     },
     {
      "w": "soviéticos",
-     "ini": 27.78,
-     "fim": 28.42,
-     "p": 0.94
+     "ini": 27.3,
+     "fim": 27.9,
+     "p": 0.97
     },
     {
      "w": "tiram",
-     "ini": 28.42,
-     "fim": 28.98,
+     "ini": 27.9,
+     "fim": 28.44,
      "p": 1.0
     },
     {
      "w": "os",
-     "ini": 28.98,
-     "fim": 29.1,
+     "ini": 28.44,
+     "fim": 28.56,
      "p": 0.98
     },
     {
-     "w": "mísseis",
-     "ini": 29.1,
-     "fim": 29.62,
-     "p": 0.79
+     "w": "mísseis,",
+     "ini": 28.56,
+     "fim": 29.12,
+     "p": 0.78
     },
     {
      "w": "e",
-     "ini": 29.62,
-     "fim": 29.82,
-     "p": 0.84
+     "ini": 29.18,
+     "fim": 29.36,
+     "p": 0.99
     },
     {
      "w": "os",
-     "ini": 29.82,
-     "fim": 29.92,
-     "p": 0.97
+     "ini": 29.36,
+     "fim": 29.48,
+     "p": 0.99
     },
     {
      "w": "Estados",
-     "ini": 29.92,
-     "fim": 30.2,
-     "p": 0.93
+     "ini": 29.48,
+     "fim": 29.76,
+     "p": 0.94
     },
     {
      "w": "Unidos",
-     "ini": 30.2,
-     "fim": 30.6,
+     "ini": 29.76,
+     "fim": 30.16,
      "p": 0.99
     },
     {
      "w": "prometem",
-     "ini": 30.6,
-     "fim": 31.28,
+     "ini": 30.16,
+     "fim": 30.86,
      "p": 1.0
     },
     {
      "w": "não",
-     "ini": 31.28,
-     "fim": 31.54,
+     "ini": 30.86,
+     "fim": 31.12,
      "p": 0.99
     },
     {
      "w": "atacar",
-     "ini": 31.54,
-     "fim": 32.1,
-     "p": 1.0
+     "ini": 31.12,
+     "fim": 31.66,
+     "p": 0.99
     },
     {
      "w": "a",
-     "ini": 32.1,
-     "fim": 32.18,
-     "p": 0.98
+     "ini": 31.66,
+     "fim": 31.76,
+     "p": 0.99
     },
     {
      "w": "ilha.",
-     "ini": 32.18,
-     "fim": 32.46,
+     "ini": 31.76,
+     "fim": 32.02,
      "p": 0.98
     }
    ]

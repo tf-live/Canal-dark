@@ -1,60 +1,52 @@
 {
- "texto": "Ele não explicou. Disse só. Eles vão fazer o que a gente disser. Chegou a pergunta que não quer calar. É para libertar o povo ou tem dinheiro nisso? Primeiro, o que é justo dizer? O problema da liberdade existe. O mesmo grupo governa Cuba desde 1959, num sistema de partido único. E a Ong Prisoners Defenders contou 1.353 presos políticos na ilha em outubro. É recorde. Agora, olha o que estava na mesa de negociação. Lembra do jornal americano? É o USA Today. Um ano de apuração, mais de 30 fontes. Segundo ele, Washington queria que Cuba privatizasse estatais. Porto, energia, mineração, turismo. E os imóveis tomados depois de 1959, que valem bilhões. Uma das fontes foi além. Os Estados Unidos guardariam esses bens e depois leiloariam para empresas privadas. Um funcionário cubano resumiu para o jornal. É mais que extorsão. É subnição. A Casa Branca não comentou. E atenção, a reportagem não prova que foi isso que levou as bombas. Segundo ponto, a conta antiga. Lembra dos 5.913 pedidos de indenização? E uma lei americana de 1996 amarra tudo. O embargo só cai depois desse acerto. Na reunião de abril em Havana, a indenização estava na lista dos americanos. Terceiro ponto, o que tem debaixo da terra.",
+ "texto": "Ele não explicou. Diz-se só. Eles vão fazer o que a gente disser. Chegou a pergunta que não quer calar. É para libertar o povo ou tem dinheiro nisso? Primeiro, o que é justo dizer? O problema da liberdade existe. O mesmo grupo governa Cuba desde 1959, num sistema de partido único. E a Ong Prisoners Defenders contou 1.353 presos políticos na ilha em outubro. É recorde. Agora, olha o que estava na mesa de negociação. Lembra do jornal americano? É o USA Today. Um ano de apuração, mais de 30 fontes. Segundo ele, Washington queria que Cuba privatizasse estatais. Porto, energia, mineração, turismo e os imóveis tomados depois de 1959, que valem bilhões. Uma das fontes foi além. Os Estados Unidos guardariam esses bens e depois leiloariam para empresas privadas. Um funcionário cubano resumiu pro jornal. É mais que extorsão. É submissão. A Casa Branca não comentou. E atenção, a reportagem não prova que foi isso que levou as bombas. Segundo ponto, a conta antiga. Lembra dos 5.913 pedidos de indenização e uma lei americana de 1996 amarrou tudo. O embargo só cai depois desse acerto. Na reunião de abril, em Havana, a indenização estava na lista dos americanos. Terceiro ponto, o que tem debaixo da terra.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 1.02,
-   "texto": "Ele não explicou.",
+   "fim": 6.18,
+   "texto": "Ele não explicou. Diz-se só. Eles vão fazer o que a gente disser. Chegou a pergunta que",
    "palavras": [
     {
      "w": "Ele",
      "ini": 0.0,
      "fim": 0.2,
-     "p": 0.72
+     "p": 0.75
     },
     {
      "w": "não",
      "ini": 0.2,
      "fim": 0.5,
-     "p": 0.99
+     "p": 0.98
     },
     {
      "w": "explicou.",
      "ini": 0.5,
-     "fim": 1.02,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 1.42,
-   "fim": 2.0,
-   "texto": "Disse só.",
-   "palavras": [
+     "fim": 1.04,
+     "p": 1.0
+    },
     {
-     "w": "Disse",
-     "ini": 1.42,
-     "fim": 1.74,
-     "p": 0.62
+     "w": "Diz",
+     "ini": 1.38,
+     "fim": 1.64,
+     "p": 0.37
+    },
+    {
+     "w": "-se",
+     "ini": 1.64,
+     "fim": 1.76,
+     "p": 0.97
     },
     {
      "w": "só.",
-     "ini": 1.74,
-     "fim": 2.0,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 2.44,
-   "fim": 4.48,
-   "texto": "Eles vão fazer o que a gente disser.",
-   "palavras": [
+     "ini": 1.76,
+     "fim": 2.02,
+     "p": 0.99
+    },
     {
      "w": "Eles",
-     "ini": 2.44,
+     "ini": 2.5,
      "fim": 2.66,
-     "p": 0.95
+     "p": 0.98
     },
     {
      "w": "vão",
@@ -71,40 +63,33 @@
     {
      "w": "o",
      "ini": 3.28,
-     "fim": 3.48,
+     "fim": 3.46,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 3.48,
+     "ini": 3.46,
      "fim": 3.54,
      "p": 1.0
     },
     {
      "w": "a",
      "ini": 3.54,
-     "fim": 3.64,
+     "fim": 3.62,
      "p": 0.99
     },
     {
      "w": "gente",
-     "ini": 3.64,
+     "ini": 3.62,
      "fim": 3.98,
      "p": 1.0
     },
     {
      "w": "disser.",
      "ini": 3.98,
-     "fim": 4.48,
+     "fim": 4.46,
      "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 4.94,
-   "fim": 7.26,
-   "texto": "Chegou a pergunta que não quer calar.",
-   "palavras": [
+    },
     {
      "w": "Chegou",
      "ini": 4.94,
@@ -114,1366 +99,1269 @@
     {
      "w": "a",
      "ini": 5.34,
-     "fim": 5.46,
-     "p": 0.93
+     "fim": 5.44,
+     "p": 0.86
     },
     {
      "w": "pergunta",
-     "ini": 5.46,
-     "fim": 5.82,
+     "ini": 5.44,
+     "fim": 5.86,
      "p": 0.99
     },
     {
      "w": "que",
-     "ini": 5.82,
+     "ini": 5.86,
      "fim": 6.18,
-     "p": 0.98
-    },
-    {
-     "w": "não",
-     "ini": 6.18,
-     "fim": 6.52,
-     "p": 0.98
-    },
-    {
-     "w": "quer",
-     "ini": 6.52,
-     "fim": 6.8,
-     "p": 1.0
-    },
-    {
-     "w": "calar.",
-     "ini": 6.8,
-     "fim": 7.26,
-     "p": 1.0
+     "p": 0.97
     }
    ]
   },
   {
-   "ini": 7.76,
-   "fim": 10.78,
-   "texto": "É para libertar o povo ou tem dinheiro nisso?",
+   "ini": 6.18,
+   "fim": 10.54,
+   "texto": "não quer calar. É para libertar o povo ou tem dinheiro nisso?",
    "palavras": [
     {
+     "w": "não",
+     "ini": 6.18,
+     "fim": 6.48,
+     "p": 0.99
+    },
+    {
+     "w": "quer",
+     "ini": 6.48,
+     "fim": 6.78,
+     "p": 0.99
+    },
+    {
+     "w": "calar.",
+     "ini": 6.78,
+     "fim": 7.24,
+     "p": 0.99
+    },
+    {
      "w": "É",
-     "ini": 7.76,
-     "fim": 7.84,
-     "p": 0.89
-    },
-    {
-     "w": "para",
-     "ini": 7.84,
-     "fim": 7.96,
-     "p": 0.53
-    },
-    {
-     "w": "libertar",
-     "ini": 7.96,
-     "fim": 8.52,
-     "p": 0.99
-    },
-    {
-     "w": "o",
-     "ini": 8.52,
-     "fim": 8.66,
-     "p": 0.99
-    },
-    {
-     "w": "povo",
-     "ini": 8.66,
-     "fim": 9.04,
-     "p": 0.99
-    },
-    {
-     "w": "ou",
-     "ini": 9.04,
-     "fim": 9.56,
-     "p": 0.68
-    },
-    {
-     "w": "tem",
-     "ini": 9.56,
-     "fim": 9.86,
+     "ini": 7.66,
+     "fim": 7.78,
      "p": 0.96
     },
     {
+     "w": "para",
+     "ini": 7.78,
+     "fim": 7.92,
+     "p": 0.55
+    },
+    {
+     "w": "libertar",
+     "ini": 7.92,
+     "fim": 8.4,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 8.4,
+     "fim": 8.54,
+     "p": 1.0
+    },
+    {
+     "w": "povo",
+     "ini": 8.54,
+     "fim": 8.96,
+     "p": 0.98
+    },
+    {
+     "w": "ou",
+     "ini": 8.96,
+     "fim": 9.48,
+     "p": 0.59
+    },
+    {
+     "w": "tem",
+     "ini": 9.48,
+     "fim": 9.72,
+     "p": 0.97
+    },
+    {
      "w": "dinheiro",
-     "ini": 9.86,
-     "fim": 10.38,
+     "ini": 9.72,
+     "fim": 10.16,
      "p": 1.0
     },
     {
      "w": "nisso?",
-     "ini": 10.38,
-     "fim": 10.78,
+     "ini": 10.16,
+     "fim": 10.54,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 11.3,
-   "fim": 13.08,
-   "texto": "Primeiro, o que é justo dizer?",
+   "ini": 11.04,
+   "fim": 17.38,
+   "texto": "Primeiro, o que é justo dizer? O problema da liberdade existe. O mesmo grupo governa",
    "palavras": [
     {
      "w": "Primeiro,",
-     "ini": 11.3,
-     "fim": 11.78,
-     "p": 0.98
-    },
-    {
-     "w": "o",
-     "ini": 12.06,
-     "fim": 12.12,
+     "ini": 11.04,
+     "fim": 11.5,
      "p": 0.99
     },
     {
+     "w": "o",
+     "ini": 11.8,
+     "fim": 11.88,
+     "p": 1.0
+    },
+    {
      "w": "que",
-     "ini": 12.12,
-     "fim": 12.24,
+     "ini": 11.88,
+     "fim": 12.0,
      "p": 1.0
     },
     {
      "w": "é",
-     "ini": 12.24,
-     "fim": 12.34,
+     "ini": 12.0,
+     "fim": 12.12,
      "p": 1.0
     },
     {
      "w": "justo",
-     "ini": 12.34,
-     "fim": 12.66,
+     "ini": 12.12,
+     "fim": 12.46,
      "p": 0.98
     },
     {
      "w": "dizer?",
-     "ini": 12.66,
-     "fim": 13.08,
+     "ini": 12.46,
+     "fim": 12.92,
      "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 13.56,
-   "fim": 15.48,
-   "texto": "O problema da liberdade existe.",
-   "palavras": [
+    },
     {
      "w": "O",
-     "ini": 13.56,
-     "fim": 13.66,
+     "ini": 13.4,
+     "fim": 13.48,
      "p": 0.99
     },
     {
      "w": "problema",
-     "ini": 13.66,
-     "fim": 14.12,
+     "ini": 13.48,
+     "fim": 13.96,
      "p": 0.99
     },
     {
      "w": "da",
-     "ini": 14.12,
-     "fim": 14.34,
+     "ini": 13.96,
+     "fim": 14.18,
      "p": 1.0
     },
     {
      "w": "liberdade",
-     "ini": 14.34,
-     "fim": 14.98,
+     "ini": 14.18,
+     "fim": 14.82,
      "p": 0.99
     },
     {
      "w": "existe.",
-     "ini": 14.98,
-     "fim": 15.48,
+     "ini": 14.82,
+     "fim": 15.38,
      "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 16.14,
-   "fim": 22.12,
-   "texto": "O mesmo grupo governa Cuba desde 1959, num sistema de partido único.",
-   "palavras": [
+    },
     {
      "w": "O",
-     "ini": 16.14,
-     "fim": 16.26,
+     "ini": 16.04,
+     "fim": 16.2,
      "p": 1.0
     },
     {
      "w": "mesmo",
-     "ini": 16.26,
-     "fim": 16.54,
+     "ini": 16.2,
+     "fim": 16.48,
      "p": 1.0
     },
     {
      "w": "grupo",
-     "ini": 16.54,
-     "fim": 16.96,
+     "ini": 16.48,
+     "fim": 16.9,
      "p": 1.0
     },
     {
      "w": "governa",
-     "ini": 16.96,
-     "fim": 17.48,
-     "p": 0.96
-    },
+     "ini": 16.9,
+     "fim": 17.38,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 17.38,
+   "fim": 26.48,
+   "texto": "Cuba desde 1959, num sistema de partido único. E a Ong Prisoners Defenders contou 1.353",
+   "palavras": [
     {
      "w": "Cuba",
-     "ini": 17.48,
-     "fim": 17.86,
-     "p": 0.82
+     "ini": 17.38,
+     "fim": 17.72,
+     "p": 0.9
     },
     {
      "w": "desde",
-     "ini": 17.86,
-     "fim": 18.32,
+     "ini": 17.72,
+     "fim": 18.14,
      "p": 0.98
     },
     {
      "w": "1959,",
-     "ini": 18.32,
-     "fim": 19.88,
+     "ini": 18.14,
+     "fim": 19.72,
      "p": 0.97
     },
     {
      "w": "num",
-     "ini": 20.54,
-     "fim": 20.72,
-     "p": 0.92
+     "ini": 20.4,
+     "fim": 20.58,
+     "p": 0.71
     },
     {
      "w": "sistema",
-     "ini": 20.72,
-     "fim": 21.12,
+     "ini": 20.58,
+     "fim": 20.96,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 21.12,
-     "fim": 21.32,
+     "ini": 20.96,
+     "fim": 21.16,
      "p": 1.0
     },
     {
      "w": "partido",
-     "ini": 21.32,
-     "fim": 21.62,
-     "p": 0.92
+     "ini": 21.16,
+     "fim": 21.46,
+     "p": 0.93
     },
     {
      "w": "único.",
-     "ini": 21.62,
-     "fim": 22.12,
+     "ini": 21.46,
+     "fim": 21.94,
      "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 22.12,
-   "fim": 29.38,
-   "texto": "E a Ong Prisoners Defenders contou 1.353 presos políticos na ilha em outubro.",
-   "palavras": [
+    },
     {
      "w": "E",
-     "ini": 22.12,
-     "fim": 22.64,
-     "p": 0.65
+     "ini": 22.36,
+     "fim": 22.48,
+     "p": 0.78
     },
     {
      "w": "a",
-     "ini": 22.64,
-     "fim": 22.76,
-     "p": 0.94
+     "ini": 22.48,
+     "fim": 22.56,
+     "p": 0.96
     },
     {
      "w": "Ong",
-     "ini": 22.76,
-     "fim": 23.0,
-     "p": 0.69
+     "ini": 22.56,
+     "fim": 22.74,
+     "p": 0.32
     },
     {
      "w": "Prisoners",
-     "ini": 23.0,
-     "fim": 23.66,
-     "p": 0.8
+     "ini": 22.74,
+     "fim": 23.4,
+     "p": 0.49
     },
     {
      "w": "Defenders",
-     "ini": 23.66,
-     "fim": 24.22,
-     "p": 0.97
+     "ini": 23.4,
+     "fim": 23.96,
+     "p": 0.96
     },
     {
      "w": "contou",
-     "ini": 24.22,
-     "fim": 24.88,
+     "ini": 23.96,
+     "fim": 24.48,
      "p": 0.99
     },
     {
      "w": "1",
-     "ini": 24.88,
-     "fim": 25.16,
-     "p": 0.85
+     "ini": 24.48,
+     "fim": 24.72,
+     "p": 0.87
     },
     {
      "w": ".353",
-     "ini": 25.16,
-     "fim": 26.9,
-     "p": 0.96
-    },
+     "ini": 24.72,
+     "fim": 26.48,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.48,
+   "fim": 33.14,
+   "texto": "presos políticos na ilha em outubro. É recorde. Agora, olha o que estava na mesa de negociação.",
+   "palavras": [
     {
      "w": "presos",
-     "ini": 26.9,
-     "fim": 27.48,
-     "p": 1.0
+     "ini": 26.48,
+     "fim": 27.02,
+     "p": 0.5
     },
     {
      "w": "políticos",
-     "ini": 27.48,
-     "fim": 28.08,
-     "p": 1.0
+     "ini": 27.02,
+     "fim": 27.6,
+     "p": 0.99
     },
     {
      "w": "na",
-     "ini": 28.08,
-     "fim": 28.28,
-     "p": 1.0
+     "ini": 27.6,
+     "fim": 27.8,
+     "p": 0.99
     },
     {
      "w": "ilha",
-     "ini": 28.28,
-     "fim": 28.62,
-     "p": 0.86
+     "ini": 27.8,
+     "fim": 28.14,
+     "p": 0.84
     },
     {
      "w": "em",
-     "ini": 28.62,
-     "fim": 28.82,
-     "p": 0.88
+     "ini": 28.14,
+     "fim": 28.34,
+     "p": 0.92
     },
     {
      "w": "outubro.",
-     "ini": 28.82,
-     "fim": 29.38,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 29.78,
-   "fim": 30.64,
-   "texto": "É recorde.",
-   "palavras": [
-    {
-     "w": "É",
-     "ini": 29.78,
-     "fim": 29.94,
-     "p": 0.97
-    },
-    {
-     "w": "recorde.",
-     "ini": 29.94,
-     "fim": 30.64,
-     "p": 0.93
-    }
-   ]
-  },
-  {
-   "ini": 30.98,
-   "fim": 33.6,
-   "texto": "Agora, olha o que estava na mesa de negociação.",
-   "palavras": [
-    {
-     "w": "Agora,",
-     "ini": 30.98,
-     "fim": 31.24,
+     "ini": 28.34,
+     "fim": 28.92,
      "p": 0.98
     },
     {
+     "w": "É",
+     "ini": 29.26,
+     "fim": 29.44,
+     "p": 0.99
+    },
+    {
+     "w": "recorde.",
+     "ini": 29.44,
+     "fim": 30.1,
+     "p": 0.93
+    },
+    {
+     "w": "Agora,",
+     "ini": 30.4,
+     "fim": 30.66,
+     "p": 0.99
+    },
+    {
      "w": "olha",
-     "ini": 31.52,
-     "fim": 31.7,
-     "p": 0.76
+     "ini": 30.96,
+     "fim": 31.16,
+     "p": 0.92
     },
     {
      "w": "o",
-     "ini": 31.7,
-     "fim": 31.8,
+     "ini": 31.16,
+     "fim": 31.28,
      "p": 1.0
     },
     {
      "w": "que",
-     "ini": 31.8,
+     "ini": 31.28,
+     "fim": 31.36,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 31.36,
+     "fim": 31.68,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 31.68,
      "fim": 31.88,
      "p": 1.0
     },
     {
-     "w": "estava",
-     "ini": 31.88,
-     "fim": 32.2,
-     "p": 0.98
-    },
-    {
-     "w": "na",
-     "ini": 32.2,
-     "fim": 32.36,
-     "p": 1.0
-    },
-    {
      "w": "mesa",
-     "ini": 32.36,
-     "fim": 32.72,
-     "p": 1.0
+     "ini": 31.88,
+     "fim": 32.26,
+     "p": 0.99
     },
     {
      "w": "de",
-     "ini": 32.72,
-     "fim": 32.9,
+     "ini": 32.26,
+     "fim": 32.44,
      "p": 1.0
     },
     {
      "w": "negociação.",
-     "ini": 32.9,
-     "fim": 33.6,
+     "ini": 32.44,
+     "fim": 33.14,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 33.94,
-   "fim": 35.2,
-   "texto": "Lembra do jornal americano?",
+   "ini": 33.44,
+   "fim": 40.28,
+   "texto": "Lembra do jornal americano? É o USA Today. Um ano de apuração, mais de 30 fontes.",
    "palavras": [
     {
      "w": "Lembra",
-     "ini": 33.94,
-     "fim": 34.28,
+     "ini": 33.44,
+     "fim": 33.76,
      "p": 0.99
     },
     {
      "w": "do",
-     "ini": 34.28,
-     "fim": 34.42,
-     "p": 1.0
+     "ini": 33.76,
+     "fim": 33.92,
+     "p": 0.99
     },
     {
      "w": "jornal",
-     "ini": 34.42,
-     "fim": 34.7,
-     "p": 0.92
+     "ini": 33.92,
+     "fim": 34.24,
+     "p": 0.94
     },
     {
      "w": "americano?",
-     "ini": 34.7,
-     "fim": 35.2,
+     "ini": 34.24,
+     "fim": 34.74,
      "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 35.72,
-   "fim": 37.08,
-   "texto": "É o USA Today.",
-   "palavras": [
+    },
     {
      "w": "É",
-     "ini": 35.72,
-     "fim": 35.82,
-     "p": 0.97
+     "ini": 35.22,
+     "fim": 35.3,
+     "p": 0.96
     },
     {
      "w": "o",
-     "ini": 35.82,
-     "fim": 35.94,
+     "ini": 35.3,
+     "fim": 35.46,
      "p": 0.98
     },
     {
      "w": "USA",
-     "ini": 35.94,
-     "fim": 36.6,
-     "p": 0.96
+     "ini": 35.46,
+     "fim": 36.16,
+     "p": 0.98
     },
     {
      "w": "Today.",
-     "ini": 36.6,
-     "fim": 37.08,
+     "ini": 36.16,
+     "fim": 36.66,
      "p": 0.88
-    }
-   ]
-  },
-  {
-   "ini": 37.58,
-   "fim": 40.72,
-   "texto": "Um ano de apuração, mais de 30 fontes.",
-   "palavras": [
+    },
     {
      "w": "Um",
-     "ini": 37.58,
-     "fim": 37.82,
-     "p": 0.87
+     "ini": 37.2,
+     "fim": 37.44,
+     "p": 0.92
     },
     {
      "w": "ano",
-     "ini": 37.82,
-     "fim": 38.14,
+     "ini": 37.44,
+     "fim": 37.7,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 38.14,
-     "fim": 38.3,
+     "ini": 37.7,
+     "fim": 37.84,
      "p": 1.0
     },
     {
      "w": "apuração,",
-     "ini": 38.3,
-     "fim": 38.88,
+     "ini": 37.84,
+     "fim": 38.44,
      "p": 0.99
     },
     {
      "w": "mais",
-     "ini": 39.1,
-     "fim": 39.4,
+     "ini": 38.66,
+     "fim": 38.94,
      "p": 0.99
     },
     {
      "w": "de",
-     "ini": 39.4,
-     "fim": 39.58,
+     "ini": 38.94,
+     "fim": 39.14,
      "p": 1.0
     },
     {
      "w": "30",
-     "ini": 39.58,
-     "fim": 40.08,
-     "p": 0.86
+     "ini": 39.14,
+     "fim": 39.64,
+     "p": 0.87
     },
     {
      "w": "fontes.",
-     "ini": 40.08,
-     "fim": 40.72,
+     "ini": 39.64,
+     "fim": 40.28,
      "p": 0.98
     }
    ]
   },
   {
-   "ini": 41.14,
-   "fim": 45.06,
-   "texto": "Segundo ele, Washington queria que Cuba privatizasse estatais.",
+   "ini": 40.72,
+   "fim": 46.08,
+   "texto": "Segundo ele, Washington queria que Cuba privatizasse estatais. Porto, energia,",
    "palavras": [
     {
      "w": "Segundo",
-     "ini": 41.14,
-     "fim": 41.5,
+     "ini": 40.72,
+     "fim": 41.12,
      "p": 0.99
     },
     {
      "w": "ele,",
-     "ini": 41.5,
-     "fim": 41.8,
+     "ini": 41.12,
+     "fim": 41.42,
      "p": 1.0
     },
     {
      "w": "Washington",
-     "ini": 42.2,
-     "fim": 42.5,
+     "ini": 41.8,
+     "fim": 42.1,
      "p": 0.99
     },
     {
      "w": "queria",
-     "ini": 42.5,
-     "fim": 42.9,
-     "p": 0.97
+     "ini": 42.1,
+     "fim": 42.46,
+     "p": 0.98
     },
     {
      "w": "que",
-     "ini": 42.9,
-     "fim": 43.1,
+     "ini": 42.46,
+     "fim": 42.66,
      "p": 1.0
     },
     {
      "w": "Cuba",
-     "ini": 43.1,
-     "fim": 43.44,
+     "ini": 42.66,
+     "fim": 42.98,
      "p": 1.0
     },
     {
      "w": "privatizasse",
-     "ini": 43.44,
-     "fim": 44.42,
-     "p": 0.93
+     "ini": 42.98,
+     "fim": 44.0,
+     "p": 0.91
     },
     {
      "w": "estatais.",
-     "ini": 44.42,
-     "fim": 45.06,
-     "p": 0.95
-    }
-   ]
-  },
-  {
-   "ini": 45.48,
-   "fim": 48.3,
-   "texto": "Porto, energia, mineração, turismo.",
-   "palavras": [
+     "ini": 44.0,
+     "fim": 44.66,
+     "p": 0.94
+    },
     {
      "w": "Porto,",
-     "ini": 45.48,
-     "fim": 46.02,
+     "ini": 45.08,
+     "fim": 45.56,
      "p": 0.99
     },
     {
      "w": "energia,",
-     "ini": 46.2,
-     "fim": 46.48,
-     "p": 0.89
-    },
-    {
-     "w": "mineração,",
-     "ini": 46.98,
-     "fim": 47.58,
-     "p": 0.99
-    },
-    {
-     "w": "turismo.",
-     "ini": 47.82,
-     "fim": 48.3,
-     "p": 1.0
+     "ini": 45.72,
+     "fim": 46.08,
+     "p": 0.94
     }
    ]
   },
   {
-   "ini": 48.3,
-   "fim": 53.62,
-   "texto": "E os imóveis tomados depois de 1959, que valem bilhões.",
+   "ini": 46.5,
+   "fim": 54.8,
+   "texto": "mineração, turismo e os imóveis tomados depois de 1959, que valem bilhões. Uma das fontes foi",
    "palavras": [
     {
-     "w": "E",
-     "ini": 48.3,
-     "fim": 48.8,
-     "p": 0.26
+     "w": "mineração,",
+     "ini": 46.5,
+     "fim": 47.1,
+     "p": 0.99
+    },
+    {
+     "w": "turismo",
+     "ini": 47.38,
+     "fim": 47.88,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 47.88,
+     "fim": 48.28,
+     "p": 0.4
     },
     {
      "w": "os",
-     "ini": 48.8,
-     "fim": 48.94,
-     "p": 0.98
+     "ini": 48.28,
+     "fim": 48.42,
+     "p": 0.99
     },
     {
      "w": "imóveis",
-     "ini": 48.94,
-     "fim": 49.46,
+     "ini": 48.42,
+     "fim": 48.88,
      "p": 1.0
     },
     {
      "w": "tomados",
-     "ini": 49.46,
-     "fim": 49.94,
+     "ini": 48.88,
+     "fim": 49.4,
      "p": 0.97
     },
     {
      "w": "depois",
-     "ini": 49.94,
-     "fim": 50.4,
+     "ini": 49.4,
+     "fim": 49.8,
      "p": 1.0
     },
     {
      "w": "de",
-     "ini": 50.4,
-     "fim": 50.64,
+     "ini": 49.8,
+     "fim": 50.06,
      "p": 1.0
     },
     {
      "w": "1959,",
-     "ini": 50.64,
-     "fim": 51.9,
-     "p": 0.84
+     "ini": 50.06,
+     "fim": 51.4,
+     "p": 0.75
     },
     {
      "w": "que",
-     "ini": 52.54,
-     "fim": 52.72,
+     "ini": 52.02,
+     "fim": 52.16,
      "p": 1.0
     },
     {
      "w": "valem",
-     "ini": 52.72,
-     "fim": 53.02,
+     "ini": 52.16,
+     "fim": 52.52,
      "p": 0.99
     },
     {
      "w": "bilhões.",
-     "ini": 53.02,
-     "fim": 53.62,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 54.24,
-   "fim": 55.6,
-   "texto": "Uma das fontes foi além.",
-   "palavras": [
+     "ini": 52.52,
+     "fim": 53.1,
+     "p": 0.99
+    },
     {
      "w": "Uma",
-     "ini": 54.24,
-     "fim": 54.44,
-     "p": 0.98
+     "ini": 53.68,
+     "fim": 53.9,
+     "p": 0.99
     },
     {
      "w": "das",
-     "ini": 54.44,
-     "fim": 54.58,
+     "ini": 53.9,
+     "fim": 54.04,
      "p": 1.0
     },
     {
      "w": "fontes",
-     "ini": 54.58,
-     "fim": 55.06,
-     "p": 0.98
-    },
-    {
-     "w": "foi",
-     "ini": 55.06,
-     "fim": 55.3,
+     "ini": 54.04,
+     "fim": 54.52,
      "p": 0.99
     },
     {
-     "w": "além.",
-     "ini": 55.3,
-     "fim": 55.6,
-     "p": 0.68
+     "w": "foi",
+     "ini": 54.52,
+     "fim": 54.8,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 56.08,
-   "fim": 61.34,
-   "texto": "Os Estados Unidos guardariam esses bens e depois leiloariam para empresas privadas.",
+   "ini": 54.8,
+   "fim": 60.82,
+   "texto": "além. Os Estados Unidos guardariam esses bens e depois leiloariam para empresas privadas.",
    "palavras": [
     {
+     "w": "além.",
+     "ini": 54.8,
+     "fim": 55.06,
+     "p": 0.17
+    },
+    {
      "w": "Os",
-     "ini": 56.08,
-     "fim": 56.2,
-     "p": 0.98
-    },
-    {
-     "w": "Estados",
-     "ini": 56.2,
-     "fim": 56.56,
-     "p": 0.95
-    },
-    {
-     "w": "Unidos",
-     "ini": 56.56,
-     "fim": 56.98,
+     "ini": 55.48,
+     "fim": 55.64,
      "p": 0.99
     },
     {
+     "w": "Estados",
+     "ini": 55.64,
+     "fim": 55.98,
+     "p": 0.93
+    },
+    {
+     "w": "Unidos",
+     "ini": 55.98,
+     "fim": 56.42,
+     "p": 1.0
+    },
+    {
      "w": "guardariam",
-     "ini": 56.98,
-     "fim": 57.9,
+     "ini": 56.42,
+     "fim": 57.36,
      "p": 0.99
     },
     {
      "w": "esses",
-     "ini": 57.9,
-     "fim": 58.12,
+     "ini": 57.36,
+     "fim": 57.6,
      "p": 0.98
     },
     {
      "w": "bens",
-     "ini": 58.12,
-     "fim": 58.48,
-     "p": 0.94
+     "ini": 57.6,
+     "fim": 57.96,
+     "p": 0.97
     },
     {
      "w": "e",
-     "ini": 58.48,
-     "fim": 58.84,
-     "p": 0.81
+     "ini": 57.96,
+     "fim": 58.34,
+     "p": 0.66
     },
     {
      "w": "depois",
-     "ini": 58.84,
-     "fim": 59.18,
-     "p": 0.93
+     "ini": 58.34,
+     "fim": 58.66,
+     "p": 0.92
     },
     {
      "w": "leiloariam",
-     "ini": 59.18,
-     "fim": 60.18,
-     "p": 0.94
+     "ini": 58.66,
+     "fim": 59.62,
+     "p": 0.87
     },
     {
      "w": "para",
-     "ini": 60.18,
-     "fim": 60.34,
-     "p": 0.84
+     "ini": 59.62,
+     "fim": 59.82,
+     "p": 0.78
     },
     {
      "w": "empresas",
-     "ini": 60.34,
-     "fim": 60.72,
+     "ini": 59.82,
+     "fim": 60.2,
      "p": 0.98
     },
     {
      "w": "privadas.",
-     "ini": 60.72,
-     "fim": 61.34,
+     "ini": 60.2,
+     "fim": 60.82,
      "p": 1.0
     }
    ]
   },
   {
-   "ini": 61.78,
-   "fim": 64.1,
-   "texto": "Um funcionário cubano resumiu para o jornal.",
+   "ini": 61.3,
+   "fim": 67.62,
+   "texto": "Um funcionário cubano resumiu pro jornal. É mais que extorsão. É submissão. A Casa Branca",
    "palavras": [
     {
      "w": "Um",
-     "ini": 61.78,
-     "fim": 61.96,
-     "p": 0.98
+     "ini": 61.3,
+     "fim": 61.48,
+     "p": 0.99
     },
     {
      "w": "funcionário",
-     "ini": 61.96,
-     "fim": 62.46,
+     "ini": 61.48,
+     "fim": 61.98,
      "p": 1.0
     },
     {
      "w": "cubano",
-     "ini": 62.46,
-     "fim": 62.94,
+     "ini": 61.98,
+     "fim": 62.46,
      "p": 0.99
     },
     {
      "w": "resumiu",
-     "ini": 62.94,
-     "fim": 63.5,
-     "p": 0.96
+     "ini": 62.46,
+     "fim": 63.06,
+     "p": 0.97
     },
     {
-     "w": "para",
-     "ini": 63.5,
-     "fim": 63.66,
-     "p": 0.59
-    },
-    {
-     "w": "o",
-     "ini": 63.66,
-     "fim": 63.7,
-     "p": 1.0
+     "w": "pro",
+     "ini": 63.06,
+     "fim": 63.22,
+     "p": 0.56
     },
     {
      "w": "jornal.",
-     "ini": 63.7,
-     "fim": 64.1,
-     "p": 0.97
-    }
-   ]
-  },
-  {
-   "ini": 64.48,
-   "fim": 65.6,
-   "texto": "É mais que extorsão.",
-   "palavras": [
+     "ini": 63.22,
+     "fim": 63.66,
+     "p": 0.99
+    },
     {
      "w": "É",
-     "ini": 64.48,
-     "fim": 64.58,
-     "p": 0.45
+     "ini": 64.02,
+     "fim": 64.14,
+     "p": 0.88
     },
     {
      "w": "mais",
-     "ini": 64.58,
-     "fim": 64.92,
-     "p": 0.98
+     "ini": 64.14,
+     "fim": 64.52,
+     "p": 0.99
     },
     {
      "w": "que",
-     "ini": 64.92,
-     "fim": 65.12,
+     "ini": 64.52,
+     "fim": 64.7,
      "p": 0.99
     },
     {
      "w": "extorsão.",
-     "ini": 65.12,
-     "fim": 65.6,
-     "p": 0.86
-    }
-   ]
-  },
-  {
-   "ini": 65.94,
-   "fim": 66.86,
-   "texto": "É subnição.",
-   "palavras": [
+     "ini": 64.7,
+     "fim": 65.18,
+     "p": 0.85
+    },
     {
      "w": "É",
-     "ini": 65.94,
-     "fim": 66.02,
-     "p": 0.95
-    },
-    {
-     "w": "subnição.",
-     "ini": 66.02,
-     "fim": 66.86,
-     "p": 0.95
-    }
-   ]
-  },
-  {
-   "ini": 67.34,
-   "fim": 69.0,
-   "texto": "A Casa Branca não comentou.",
-   "palavras": [
-    {
-     "w": "A",
-     "ini": 67.34,
-     "fim": 67.48,
-     "p": 0.99
-    },
-    {
-     "w": "Casa",
-     "ini": 67.48,
-     "fim": 67.64,
+     "ini": 65.56,
+     "fim": 65.62,
      "p": 0.96
     },
     {
-     "w": "Branca",
-     "ini": 67.64,
-     "fim": 68.06,
+     "w": "submissão.",
+     "ini": 65.62,
+     "fim": 66.42,
+     "p": 0.93
+    },
+    {
+     "w": "A",
+     "ini": 66.92,
+     "fim": 67.04,
      "p": 0.98
     },
     {
+     "w": "Casa",
+     "ini": 67.04,
+     "fim": 67.2,
+     "p": 0.97
+    },
+    {
+     "w": "Branca",
+     "ini": 67.2,
+     "fim": 67.62,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.62,
+   "fim": 73.1,
+   "texto": "não comentou. E atenção, a reportagem não prova que foi isso que levou as bombas.",
+   "palavras": [
+    {
      "w": "não",
-     "ini": 68.06,
-     "fim": 68.5,
+     "ini": 67.62,
+     "fim": 68.0,
      "p": 0.99
     },
     {
      "w": "comentou.",
-     "ini": 68.5,
-     "fim": 69.0,
+     "ini": 68.0,
+     "fim": 68.54,
      "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 69.42,
-   "fim": 73.6,
-   "texto": "E atenção, a reportagem não prova que foi isso que levou as bombas.",
-   "palavras": [
+    },
     {
      "w": "E",
-     "ini": 69.42,
-     "fim": 69.48,
-     "p": 0.95
+     "ini": 68.94,
+     "fim": 69.0,
+     "p": 0.93
     },
     {
      "w": "atenção,",
-     "ini": 69.48,
-     "fim": 69.7,
-     "p": 0.81
-    },
-    {
-     "w": "a",
-     "ini": 70.28,
-     "fim": 70.38,
-     "p": 0.99
-    },
-    {
-     "w": "reportagem",
-     "ini": 70.38,
-     "fim": 71.0,
-     "p": 0.99
-    },
-    {
-     "w": "não",
-     "ini": 71.0,
-     "fim": 71.34,
-     "p": 0.98
-    },
-    {
-     "w": "prova",
-     "ini": 71.34,
-     "fim": 71.84,
-     "p": 0.99
-    },
-    {
-     "w": "que",
-     "ini": 71.84,
-     "fim": 72.04,
-     "p": 1.0
-    },
-    {
-     "w": "foi",
-     "ini": 72.04,
-     "fim": 72.22,
-     "p": 1.0
-    },
-    {
-     "w": "isso",
-     "ini": 72.22,
-     "fim": 72.58,
-     "p": 1.0
-    },
-    {
-     "w": "que",
-     "ini": 72.58,
-     "fim": 72.76,
-     "p": 0.99
-    },
-    {
-     "w": "levou",
-     "ini": 72.76,
-     "fim": 73.06,
-     "p": 1.0
-    },
-    {
-     "w": "as",
-     "ini": 73.06,
-     "fim": 73.2,
-     "p": 0.91
-    },
-    {
-     "w": "bombas.",
-     "ini": 73.2,
-     "fim": 73.6,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 74.08,
-   "fim": 76.38,
-   "texto": "Segundo ponto, a conta antiga.",
-   "palavras": [
-    {
-     "w": "Segundo",
-     "ini": 74.08,
-     "fim": 74.56,
-     "p": 0.98
-    },
-    {
-     "w": "ponto,",
-     "ini": 74.56,
-     "fim": 74.88,
+     "ini": 69.0,
+     "fim": 69.24,
      "p": 0.84
     },
     {
      "w": "a",
-     "ini": 75.34,
-     "fim": 75.42,
-     "p": 0.95
-    },
-    {
-     "w": "conta",
-     "ini": 75.42,
-     "fim": 75.82,
-     "p": 0.8
-    },
-    {
-     "w": "antiga.",
-     "ini": 75.82,
-     "fim": 76.38,
-     "p": 0.99
-    }
-   ]
-  },
-  {
-   "ini": 76.38,
-   "fim": 80.46,
-   "texto": "Lembra dos 5.913 pedidos de indenização?",
-   "palavras": [
-    {
-     "w": "Lembra",
-     "ini": 76.38,
-     "fim": 77.1,
-     "p": 0.94
-    },
-    {
-     "w": "dos",
-     "ini": 77.1,
-     "fim": 77.26,
+     "ini": 69.8,
+     "fim": 69.88,
      "p": 0.99
     },
     {
-     "w": "5",
-     "ini": 77.26,
-     "fim": 77.68,
-     "p": 0.95
-    },
-    {
-     "w": ".913",
-     "ini": 77.68,
-     "fim": 78.84,
-     "p": 0.96
-    },
-    {
-     "w": "pedidos",
-     "ini": 78.84,
-     "fim": 79.8,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 79.8,
-     "fim": 79.96,
-     "p": 1.0
-    },
-    {
-     "w": "indenização?",
-     "ini": 79.96,
-     "fim": 80.46,
-     "p": 0.89
-    }
-   ]
-  },
-  {
-   "ini": 81.02,
-   "fim": 85.02,
-   "texto": "E uma lei americana de 1996 amarra tudo.",
-   "palavras": [
-    {
-     "w": "E",
-     "ini": 81.02,
-     "fim": 81.12,
-     "p": 0.91
-    },
-    {
-     "w": "uma",
-     "ini": 81.12,
-     "fim": 81.26,
+     "w": "reportagem",
+     "ini": 69.88,
+     "fim": 70.5,
      "p": 0.99
     },
     {
-     "w": "lei",
-     "ini": 81.26,
-     "fim": 81.5,
-     "p": 0.96
-    },
-    {
-     "w": "americana",
-     "ini": 81.5,
-     "fim": 82.08,
+     "w": "não",
+     "ini": 70.5,
+     "fim": 70.82,
      "p": 0.99
     },
     {
-     "w": "de",
-     "ini": 82.08,
-     "fim": 82.3,
-     "p": 0.9
-    },
-    {
-     "w": "1996",
-     "ini": 82.3,
-     "fim": 83.48,
-     "p": 0.56
-    },
-    {
-     "w": "amarra",
-     "ini": 83.48,
-     "fim": 84.62,
-     "p": 0.55
-    },
-    {
-     "w": "tudo.",
-     "ini": 84.62,
-     "fim": 85.02,
-     "p": 1.0
-    }
-   ]
-  },
-  {
-   "ini": 85.52,
-   "fim": 88.2,
-   "texto": "O embargo só cai depois desse acerto.",
-   "palavras": [
-    {
-     "w": "O",
-     "ini": 85.52,
-     "fim": 85.6,
-     "p": 0.97
-    },
-    {
-     "w": "embargo",
-     "ini": 85.6,
-     "fim": 86.02,
-     "p": 0.89
-    },
-    {
-     "w": "só",
-     "ini": 86.02,
-     "fim": 86.48,
-     "p": 0.96
-    },
-    {
-     "w": "cai",
-     "ini": 86.48,
-     "fim": 86.84,
-     "p": 0.99
-    },
-    {
-     "w": "depois",
-     "ini": 86.84,
-     "fim": 87.44,
-     "p": 0.98
-    },
-    {
-     "w": "desse",
-     "ini": 87.44,
-     "fim": 87.74,
-     "p": 0.93
-    },
-    {
-     "w": "acerto.",
-     "ini": 87.74,
-     "fim": 88.2,
-     "p": 0.96
-    }
-   ]
-  },
-  {
-   "ini": 88.62,
-   "fim": 93.14,
-   "texto": "Na reunião de abril em Havana, a indenização estava na lista dos americanos.",
-   "palavras": [
-    {
-     "w": "Na",
-     "ini": 88.62,
-     "fim": 88.72,
-     "p": 1.0
-    },
-    {
-     "w": "reunião",
-     "ini": 88.72,
-     "fim": 89.06,
-     "p": 1.0
-    },
-    {
-     "w": "de",
-     "ini": 89.06,
-     "fim": 89.24,
-     "p": 1.0
-    },
-    {
-     "w": "abril",
-     "ini": 89.24,
-     "fim": 89.58,
-     "p": 0.85
-    },
-    {
-     "w": "em",
-     "ini": 89.58,
-     "fim": 89.72,
-     "p": 0.58
-    },
-    {
-     "w": "Havana,",
-     "ini": 89.72,
-     "fim": 90.12,
-     "p": 0.98
-    },
-    {
-     "w": "a",
-     "ini": 90.46,
-     "fim": 90.52,
-     "p": 1.0
-    },
-    {
-     "w": "indenização",
-     "ini": 90.52,
-     "fim": 91.1,
-     "p": 1.0
-    },
-    {
-     "w": "estava",
-     "ini": 91.1,
-     "fim": 91.72,
-     "p": 0.99
-    },
-    {
-     "w": "na",
-     "ini": 91.72,
-     "fim": 91.92,
-     "p": 1.0
-    },
-    {
-     "w": "lista",
-     "ini": 91.92,
-     "fim": 92.22,
-     "p": 1.0
-    },
-    {
-     "w": "dos",
-     "ini": 92.22,
-     "fim": 92.42,
-     "p": 0.99
-    },
-    {
-     "w": "americanos.",
-     "ini": 92.42,
-     "fim": 93.14,
-     "p": 0.98
-    }
-   ]
-  },
-  {
-   "ini": 93.58,
-   "fim": 96.46,
-   "texto": "Terceiro ponto, o que tem debaixo da terra.",
-   "palavras": [
-    {
-     "w": "Terceiro",
-     "ini": 93.58,
-     "fim": 94.1,
-     "p": 0.98
-    },
-    {
-     "w": "ponto,",
-     "ini": 94.1,
-     "fim": 94.34,
-     "p": 1.0
-    },
-    {
-     "w": "o",
-     "ini": 94.84,
-     "fim": 94.92,
+     "w": "prova",
+     "ini": 70.82,
+     "fim": 71.32,
      "p": 0.99
     },
     {
      "w": "que",
-     "ini": 94.92,
-     "fim": 95.06,
+     "ini": 71.32,
+     "fim": 71.52,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 71.52,
+     "fim": 71.7,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 71.7,
+     "fim": 72.08,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 72.08,
+     "fim": 72.24,
+     "p": 0.98
+    },
+    {
+     "w": "levou",
+     "ini": 72.24,
+     "fim": 72.56,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 72.56,
+     "fim": 72.72,
+     "p": 0.94
+    },
+    {
+     "w": "bombas.",
+     "ini": 72.72,
+     "fim": 73.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.56,
+   "fim": 80.82,
+   "texto": "Segundo ponto, a conta antiga. Lembra dos 5.913 pedidos de indenização e uma lei",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 73.56,
+     "fim": 74.04,
+     "p": 0.97
+    },
+    {
+     "w": "ponto,",
+     "ini": 74.04,
+     "fim": 74.36,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 74.88,
+     "fim": 74.94,
+     "p": 0.97
+    },
+    {
+     "w": "conta",
+     "ini": 74.94,
+     "fim": 75.36,
+     "p": 0.71
+    },
+    {
+     "w": "antiga.",
+     "ini": 75.36,
+     "fim": 75.94,
+     "p": 0.98
+    },
+    {
+     "w": "Lembra",
+     "ini": 76.38,
+     "fim": 76.62,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 76.62,
+     "fim": 76.8,
+     "p": 0.98
+    },
+    {
+     "w": "5",
+     "ini": 76.8,
+     "fim": 77.2,
+     "p": 0.94
+    },
+    {
+     "w": ".913",
+     "ini": 77.2,
+     "fim": 78.24,
+     "p": 0.95
+    },
+    {
+     "w": "pedidos",
+     "ini": 78.24,
+     "fim": 79.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 79.16,
+     "fim": 79.32,
+     "p": 1.0
+    },
+    {
+     "w": "indenização",
+     "ini": 79.32,
+     "fim": 79.8,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 79.8,
+     "fim": 80.44,
+     "p": 0.73
+    },
+    {
+     "w": "uma",
+     "ini": 80.44,
+     "fim": 80.6,
+     "p": 1.0
+    },
+    {
+     "w": "lei",
+     "ini": 80.6,
+     "fim": 80.82,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 80.82,
+   "fim": 88.9,
+   "texto": "americana de 1996 amarrou tudo. O embargo só cai depois desse acerto. Na reunião de abril,",
+   "palavras": [
+    {
+     "w": "americana",
+     "ini": 80.82,
+     "fim": 81.44,
+     "p": 0.61
+    },
+    {
+     "w": "de",
+     "ini": 81.44,
+     "fim": 81.66,
+     "p": 0.85
+    },
+    {
+     "w": "1996",
+     "ini": 81.66,
+     "fim": 83.18,
+     "p": 0.99
+    },
+    {
+     "w": "amarrou",
+     "ini": 83.18,
+     "fim": 84.1,
+     "p": 0.62
+    },
+    {
+     "w": "tudo.",
+     "ini": 84.1,
+     "fim": 84.34,
+     "p": 0.99
+    },
+    {
+     "w": "O",
+     "ini": 84.76,
+     "fim": 84.84,
+     "p": 0.97
+    },
+    {
+     "w": "embargo",
+     "ini": 84.84,
+     "fim": 85.22,
+     "p": 0.88
+    },
+    {
+     "w": "só",
+     "ini": 85.22,
+     "fim": 85.72,
+     "p": 0.96
+    },
+    {
+     "w": "cai",
+     "ini": 85.72,
+     "fim": 86.08,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 86.08,
+     "fim": 86.7,
+     "p": 0.98
+    },
+    {
+     "w": "desse",
+     "ini": 86.7,
+     "fim": 87.04,
+     "p": 0.89
+    },
+    {
+     "w": "acerto.",
+     "ini": 87.04,
+     "fim": 87.5,
+     "p": 0.89
+    },
+    {
+     "w": "Na",
+     "ini": 87.88,
+     "fim": 88.0,
+     "p": 1.0
+    },
+    {
+     "w": "reunião",
+     "ini": 88.0,
+     "fim": 88.36,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 88.36,
+     "fim": 88.52,
+     "p": 1.0
+    },
+    {
+     "w": "abril,",
+     "ini": 88.52,
+     "fim": 88.9,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 89.0,
+   "fim": 96.0,
+   "texto": "em Havana, a indenização estava na lista dos americanos. Terceiro ponto, o que tem debaixo da terra.",
+   "palavras": [
+    {
+     "w": "em",
+     "ini": 89.0,
+     "fim": 89.04,
+     "p": 0.99
+    },
+    {
+     "w": "Havana,",
+     "ini": 89.04,
+     "fim": 89.44,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 89.74,
+     "fim": 89.84,
+     "p": 1.0
+    },
+    {
+     "w": "indenização",
+     "ini": 89.84,
+     "fim": 90.42,
+     "p": 0.86
+    },
+    {
+     "w": "estava",
+     "ini": 90.42,
+     "fim": 91.2,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 91.2,
+     "fim": 91.42,
+     "p": 1.0
+    },
+    {
+     "w": "lista",
+     "ini": 91.42,
+     "fim": 91.72,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 91.72,
+     "fim": 91.94,
+     "p": 0.99
+    },
+    {
+     "w": "americanos.",
+     "ini": 91.94,
+     "fim": 92.68,
+     "p": 0.99
+    },
+    {
+     "w": "Terceiro",
+     "ini": 93.04,
+     "fim": 93.62,
+     "p": 0.98
+    },
+    {
+     "w": "ponto,",
+     "ini": 93.62,
+     "fim": 93.86,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 94.36,
+     "fim": 94.44,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 94.44,
+     "fim": 94.58,
      "p": 1.0
     },
     {
      "w": "tem",
-     "ini": 95.06,
-     "fim": 95.3,
+     "ini": 94.58,
+     "fim": 94.82,
      "p": 1.0
     },
     {
      "w": "debaixo",
-     "ini": 95.3,
-     "fim": 95.92,
-     "p": 0.91
+     "ini": 94.82,
+     "fim": 95.5,
+     "p": 0.94
     },
     {
      "w": "da",
-     "ini": 95.92,
-     "fim": 96.1,
+     "ini": 95.5,
+     "fim": 95.64,
      "p": 1.0
     },
     {
      "w": "terra.",
-     "ini": 96.1,
-     "fim": 96.46,
-     "p": 0.5
+     "ini": 95.64,
+     "fim": 96.0,
+     "p": 0.61
     }
    ]
   }

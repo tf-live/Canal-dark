@@ -1,83 +1,83 @@
 {
- "texto": "Em 62, Cuba tinha início soviético no quintal. Agora tem telefonema.",
+ "texto": "Em 62, Cuba tinha mísseis soviéticos no quintal. Agora tem telefonema.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 3.74,
-   "texto": "Em 62, Cuba tinha início soviético no quintal.",
+   "fim": 4.04,
+   "texto": "Em 62, Cuba tinha mísseis soviéticos no quintal.",
    "palavras": [
     {
      "w": "Em",
      "ini": 0.0,
      "fim": 0.16,
-     "p": 0.97
+     "p": 0.98
     },
     {
      "w": "62,",
      "ini": 0.16,
-     "fim": 0.84,
-     "p": 0.95
+     "fim": 0.9,
+     "p": 0.94
     },
     {
      "w": "Cuba",
-     "ini": 1.34,
-     "fim": 1.62,
-     "p": 0.96
+     "ini": 1.44,
+     "fim": 1.68,
+     "p": 0.98
     },
     {
      "w": "tinha",
-     "ini": 1.62,
-     "fim": 1.94,
+     "ini": 1.68,
+     "fim": 2.0,
      "p": 0.99
     },
     {
-     "w": "início",
-     "ini": 1.94,
-     "fim": 2.32,
-     "p": 0.25
+     "w": "mísseis",
+     "ini": 2.0,
+     "fim": 2.56,
+     "p": 0.92
     },
     {
-     "w": "soviético",
-     "ini": 2.32,
-     "fim": 3.06,
-     "p": 0.96
+     "w": "soviéticos",
+     "ini": 2.56,
+     "fim": 3.3,
+     "p": 0.99
     },
     {
      "w": "no",
-     "ini": 3.06,
-     "fim": 3.24,
+     "ini": 3.3,
+     "fim": 3.5,
      "p": 0.99
     },
     {
      "w": "quintal.",
-     "ini": 3.24,
-     "fim": 3.74,
+     "ini": 3.5,
+     "fim": 4.04,
      "p": 0.92
     }
    ]
   },
   {
-   "ini": 4.16,
-   "fim": 5.72,
+   "ini": 4.58,
+   "fim": 6.02,
    "texto": "Agora tem telefonema.",
    "palavras": [
     {
      "w": "Agora",
-     "ini": 4.16,
-     "fim": 4.56,
+     "ini": 4.58,
+     "fim": 4.94,
      "p": 0.99
     },
     {
      "w": "tem",
-     "ini": 4.56,
-     "fim": 5.0,
-     "p": 0.74
+     "ini": 4.94,
+     "fim": 5.32,
+     "p": 0.84
     },
     {
      "w": "telefonema.",
-     "ini": 5.0,
-     "fim": 5.72,
-     "p": 0.91
+     "ini": 5.32,
+     "fim": 6.02,
+     "p": 0.92
     }
    ]
   }
