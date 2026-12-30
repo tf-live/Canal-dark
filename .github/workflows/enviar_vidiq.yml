@@ -1,4 +1,4 @@
-# Ponte de envio: pega o que o Claude deixou no ramo privado "envios" deste repositorio
+# Ponte de envio: pega o que o Claude deixou no ramo "envios" deste repositorio
 # e transfere para a biblioteca do vidIQ, de onde e publicado no YouTube.
 # - Video: em partes de ate 90 MB (limite de arquivo do GitHub), juntado e conferido pelo manifesto.
 # - Thumbnail: enviada para o link de upload de imagem do vidIQ.
@@ -37,17 +37,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      # Repositorio publico: o registro (log) e aberto a todos. Os valores vem do arquivo do evento, e nao de "env:",
+      # porque o GitHub escreve o "env:" no registro antes de o valor ser escondido.
       - name: Proteger os links assinados nos logs
-        env:
-          CMD_B64: ${{ inputs.cmd_b64 }}
-          IMG_B64: ${{ inputs.img_url_b64 }}
         run: |
-          [ -n "$CMD_B64" ] && echo "::add-mask::$CMD_B64" || true
-          [ -n "$IMG_B64" ] && echo "::add-mask::$IMG_B64" || true
-          if [ -n "$IMG_B64" ]; then
-            URL=$(printf '%s' "$IMG_B64" | base64 -d)
-            echo "::add-mask::$URL"
-          fi
+          for CAMPO in cmd_b64 img_url_b64; do
+            VALOR=$(jq -r --arg c "$CAMPO" '.inputs[$c] // ""' "$GITHUB_EVENT_PATH")
+            if [ -n "$VALOR" ]; then echo "::add-mask::$VALOR"; fi
+          done
+          IMG=$(jq -r '.inputs.img_url_b64 // ""' "$GITHUB_EVENT_PATH")
+          if [ -n "$IMG" ]; then echo "::add-mask::$(printf '%s' "$IMG" | base64 -d)"; fi
 
       - name: Baixar o ramo de envios
         uses: actions/checkout@v4

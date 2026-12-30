@@ -48,7 +48,7 @@ A conversa do chat é descartável: **tudo o que importa vive aqui no repositór
 
 ## 3. Arrumar a sessão (toda rodada que for produzir)
 
-1. Repositório privado `tf-live/Canal-dark`: use a ferramenta de adicionar repositório (`add_repo`, dono `tf-live`, repo `Canal-dark`, acesso de escrita) e clone como ela mandar.
+1. Repositório `tf-live/Canal-dark`, **público desde 30/12/2026** (pedido do Tiago): tudo o que entra aqui, e o registro de cada execução no Actions, qualquer pessoa lê. Chave, senha, link de envio ou dado pessoal não entra nunca. Use a ferramenta de adicionar repositório (`add_repo`, dono `tf-live`, repo `Canal-dark`, acesso de escrita) e clone como ela mandar.
 2. `sh fabrica/prepara.sh` dentro do clone. Ele recria as pastas e os caminhos em que os motores nasceram (`/home/claude/canal-dark`, `/home/claude/factory/...`), instala o que falta, traz mapas, dicionário e o acervo de sons, e roda `fabrica/prova.py`, que precisa terminar com `PROVA OK`.
 3. Carregue as fichas com a ferramenta Skill: `irmaos-russo`, `vangogh`, `vanhalen`, `doutor-bugiganga`, `video-making`. Elas mandam no ofício; este manual manda na ordem das coisas.
 4. Commits: `git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit`, `git pull --rebase` antes do push, e **`[skip ci]` em todo commit**, menos no do roteiro (seção 5), que é o que dispara a narração.
