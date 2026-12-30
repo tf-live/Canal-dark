@@ -1,0 +1,85 @@
+{
+ "video": "cuba-3",
+ "itens": [
+  {
+   "id": "c_aperto2015",
+   "commons": "Handshake between the President and Cuban President Raúl Castro.jpg",
+   "lado": 1920
+  },
+  {
+   "id": "c_kruschev",
+   "commons": "Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg",
+   "lado": 2048
+  },
+  {
+   "id": "c_1898_mambises",
+   "commons": "Cuba - The meeting of Shafter, Sampson and Garcia at Aserradero.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_1898_embarque",
+   "commons": "Embarkatino-of-Spanish-Troops.jpg",
+   "lado": 2085
+  },
+  {
+   "id": "c_1898_tropas",
+   "commons": "Cuba - Landing of Massachusetts and Michigan Volunteers at Siboney.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "c_1898_santiago",
+   "commons": "Santiago de Cuba - Gen. Shafter and Gen. Toral entering Santiago de Cuba after capitulation 01.jpg",
+   "lado": 1000
+  },
+  {
+   "id": "c_rough",
+   "commons": "Colonel Roosevelt and his Rough Riders at the top of the hill which they captured, Battle of San Juan) - by William Dinwiddie LCCN96521936.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "c_charuto",
+   "commons": "Cuban cigar (Unsplash).jpg",
+   "lado": 2361
+  },
+  {
+   "id": "c_charutos2",
+   "commons": "Cuban Cigars (5986582897).jpg",
+   "lado": 720
+  },
+  {
+   "id": "u2a",
+   "busca": "Lockheed U-2",
+   "quantos": 24
+  },
+  {
+   "id": "u2b",
+   "busca": "U-2 reconnaissance aircraft in flight",
+   "quantos": 16
+  },
+  {
+   "id": "embaixada2",
+   "busca": "United States Embassy Havana",
+   "quantos": 16
+  },
+  {
+   "id": "apagao2",
+   "busca": "Cuba blackout",
+   "quantos": 16
+  },
+  {
+   "id": "havana_rua",
+   "busca": "La Habana calle 2024",
+   "quantos": 24
+  },
+  {
+   "id": "bandeira2",
+   "busca": "American flag Morro Castle Havana 1899",
+   "quantos": 16
+  },
+  {
+   "id": "charutos3",
+   "busca": "box of Cuban cigars",
+   "quantos": 16
+  }
+ ]
+}
