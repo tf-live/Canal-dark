@@ -166,4 +166,7 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - gasto total | vidIQ 35 créditos (25 de pesquisa de tema e palavra, 10 de duas notas de título: 85 e 84); saldo 148. ElevenLabs: narração de umas 12,8 mil letras mais 5 falas regravadas, acima da norma de 9 mil porque o vídeo tem 16 minutos (o Tiago liberou passar de 12).
 - o que foi dito ao Tiago como sobra | o bordão "Pode checar: é tudo verdade." num tema que ainda anda (o Doutor sugeriu "tá tudo com fonte"); o telefone 67 ms antes do contato (3:14); três fotos CC BY-SA, com a nota de mesma licença na descrição; o exame 1 do roteiro foi feito na própria conversa, sem agente separado; os fatos que o exame 2 não conseguiu reconferir estão listados no laudo dele.
 - lições | `motor-cuba/LEIA-ME.md`, itens 11 a 18.
+- 22:19 | eua-cuba | ok do Tiago | ele pediu "EUA vs Cuba" no título e mandou subir ("Sobe AGORA"). Título trocado no rascunho: "EUA vs Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso" (70 caracteres). Nada mais mudou.
+- 22:22 | eua-cuba | programado | **qZS548ZR1Yg** no YouTube: privado, abre 31/12 às 11h (conferido no YouTube: 2026-12-31T14:00Z, 15min58, 28 tags, título novo). O "AGORA" podia ser abrir já ao público: subi programado, porque abrir depois é um toque e o contrário não tem volta, e perguntei a ele.
+- gasto | vidIQ mais 5 créditos (conferência no YouTube): 40 no total deste vídeo; saldo 143.
 

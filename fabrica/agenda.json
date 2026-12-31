@@ -32,14 +32,15 @@
     },
     {
       "dia": "2026-12-31",
-      "tema": "EUA x Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso",
-      "estado": "em_producao",
+      "tema": "EUA vs Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso",
+      "estado": "agendado",
       "desde": "2026-12-30T12:10-03:00",
-      "nota": "PEDIDO DO TIAGO em 30/12 12h04, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele, como o MERS). Review completo: como começou, interesse financeiro além de 'libertar o povo', aliados de Cuba. Pode passar de 12 min. Travas: só fato com fonte lida no dia, data da informação dita no vídeo, os dois lados, nenhuma opinião nossa sobre o ataque, nada de política partidária brasileira. PRODUZIDO NAQUELA CONVERSA: a rodada automática NÃO assume nem produz outro vídeo para 31/12. | 30/12 22h10: VÍDEO PRONTO (15min57). Laudo de som LIBERADO; exame 2 do Doutor deu VOLTA (1 trava, 17 ajustes), consertos feitos e reexame LIBERADO. Vídeo e capa estão na biblioteca do vidIQ e o RASCUNHO está montado para 31/12 11h. Falta só o 'ok' do Tiago naquela conversa, e só ela programa. A rodada automática NÃO programa, NÃO publica, NÃO refaz e NÃO sobe outro vídeo para 31/12.",
+      "nota": "PEDIDO DO TIAGO em 30/12 12h04, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele, como o MERS). Review completo: como começou, interesse financeiro além de 'libertar o povo', aliados de Cuba. Pode passar de 12 min. Travas: só fato com fonte lida no dia, data da informação dita no vídeo, os dois lados, nenhuma opinião nossa sobre o ataque, nada de política partidária brasileira. PRODUZIDO NAQUELA CONVERSA: a rodada automática NÃO assume nem produz outro vídeo para 31/12. | 30/12 22h10: VÍDEO PRONTO (15min57). Laudo de som LIBERADO; exame 2 do Doutor deu VOLTA (1 trava, 17 ajustes), consertos feitos e reexame LIBERADO. Vídeo e capa estão na biblioteca do vidIQ e o RASCUNHO está montado para 31/12 11h. Falta só o 'ok' do Tiago naquela conversa, e só ela programa. A rodada automática NÃO programa, NÃO publica, NÃO refaz e NÃO sobe outro vídeo para 31/12. | 30/12 22h19: o Tiago pediu 'EUA vs Cuba' no título e mandou subir ('Sobe AGORA'). 22h22: está no YouTube como privado e abre 31/12 às 11h (conferido no YouTube: 2026-12-31T14:00Z). Se ele pedir para abrir antes, quem abre é aquela conversa.",
       "roteiro": "roteiros/eua-cuba.json",
       "motor": "motor-cuba",
       "pacote": "motor-cuba/youtube-cuba.txt",
-      "exames": "motor-cuba/exame"
+      "exames": "motor-cuba/exame",
+      "youtube": "qZS548ZR1Yg"
     },
     {
       "dia": "2027-01-05",
@@ -132,10 +133,10 @@
     "polvo"
   ],
   "proximo": {
-    "dia": "2026-12-31",
-    "tema": "EUA x Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso",
-    "estado": "em_producao",
-    "nota": "Pronto e com rascunho no vidIQ desde 30/12 22h; espera o ok do Tiago na conversa 'Chat do canal Dark'. A rodada automática não mexe."
+    "dia": "2027-01-15",
+    "tema": "2027: o que já tem data marcada",
+    "estado": "pauta",
+    "nota": "A produção abre 3 dias antes. Antes dele saem os agendados de 31/12, 05/01 e 10/01."
   },
-  "aviso_rodada": "31/12 (EUA x Cuba): vídeo pronto, rascunho montado no vidIQ em 30/12 22h, esperando o 'ok' do Tiago na conversa 'Chat do canal Dark'. Rodada automática: só conferir os agendados e anotar no diário. NÃO programar, NÃO publicar, NÃO refazer e NÃO subir nada para 31/12: quem programa é aquela conversa, depois do ok dele."
+  "aviso_rodada": "31/12 (EUA vs Cuba, qZS548ZR1Yg): programado para as 11h pela conversa com o Tiago em 30/12. Rodada automática: só conferir os agendados (31/12, 05/01 e 10/01) e anotar no diário. Não mexer no vídeo de 31/12 (título, hora ou privacidade): se o Tiago pedir para abrir antes, quem faz é aquela conversa."
 }
