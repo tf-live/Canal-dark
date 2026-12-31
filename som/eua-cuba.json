@@ -1,0 +1,4000 @@
+{
+ "video": "eua-cuba",
+ "canal": "dark",
+ "duracao": 957.292,
+ "semente": 31,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 6.695,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 8.196,
+   "de": 6.936,
+   "ate": 11.015,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 13.09,
+   "de": 11.257,
+   "ate": 17.179,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 19.602,
+   "de": 17.409,
+   "ate": 20.105,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 23.203,
+   "de": 20.35,
+   "ate": 26.303,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 29.683,
+   "de": 26.51,
+   "ate": 35.389,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 44.009,
+   "de": 35.656,
+   "ate": 40.663,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 49.428,
+   "de": 40.815,
+   "ate": 44.522,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 53.799,
+   "de": 44.766,
+   "ate": 50.285,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_01.mp3",
+   "em": 59.701,
+   "de": 50.388,
+   "ate": 56.124,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 9
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-cuba/parte_02.mp3",
+   "em": 66.053,
+   "de": 0.0,
+   "ate": 2.8,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 10
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/eua-cuba/parte_03.mp3",
+   "em": 69.233,
+   "de": 0.0,
+   "ate": 2.792,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 73.613,
+   "de": 0.0,
+   "ate": 5.055,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 78.943,
+   "de": 5.23,
+   "ate": 8.982,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 83.01,
+   "de": 9.197,
+   "ate": 14.198,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 88.402,
+   "de": 14.289,
+   "ate": 19.263,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 93.781,
+   "de": 19.468,
+   "ate": 24.18,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 99.137,
+   "de": 24.464,
+   "ate": 27.166,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 101.998,
+   "de": 27.325,
+   "ate": 32.069,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 106.998,
+   "de": 32.185,
+   "ate": 39.074,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 114.277,
+   "de": 39.264,
+   "ate": 46.043,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_04.mp3",
+   "em": 121.614,
+   "de": 46.201,
+   "ate": 54.033,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-cuba/parte_05.mp3",
+   "em": 129.973,
+   "de": 0.0,
+   "ate": 1.52,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 22
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_06.mp3",
+   "em": 131.873,
+   "de": 0.0,
+   "ate": 7.482,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_06.mp3",
+   "em": 139.841,
+   "de": 7.708,
+   "ate": 11.389,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_06.mp3",
+   "em": 143.886,
+   "de": 11.553,
+   "ate": 20.24,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/eua-cuba/parte_07.mp3",
+   "em": 153.153,
+   "de": 0.0,
+   "ate": 3.824,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 157.396,
+   "de": 0.023,
+   "ate": 3.676,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 162.711,
+   "de": 4.018,
+   "ate": 7.868,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 167.031,
+   "de": 8.218,
+   "ate": 15.63,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 174.709,
+   "de": 15.896,
+   "ate": 22.055,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 181.047,
+   "de": 22.234,
+   "ate": 30.427,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 189.73,
+   "de": 30.617,
+   "ate": 35.524,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_08.mp3",
+   "em": 194.871,
+   "de": 35.618,
+   "ate": 39.779,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-cuba/parte_09.mp3",
+   "em": 199.573,
+   "de": 0.0,
+   "ate": 1.68,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 201.633,
+   "de": 0.0,
+   "ate": 6.528,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 208.571,
+   "de": 6.778,
+   "ate": 14.176,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 216.506,
+   "de": 14.453,
+   "ate": 22.53,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 224.972,
+   "de": 22.699,
+   "ate": 27.134,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 229.746,
+   "de": 27.393,
+   "ate": 30.264,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 233.05,
+   "de": 30.577,
+   "ate": 36.724,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 239.598,
+   "de": 36.925,
+   "ate": 44.34,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 247.385,
+   "de": 44.512,
+   "ate": 48.661,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 251.75,
+   "de": 48.877,
+   "ate": 54.32,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_10.mp3",
+   "em": 257.578,
+   "de": 54.505,
+   "ate": 61.818,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/eua-cuba/parte_11.mp3",
+   "em": 265.493,
+   "de": 0.0,
+   "ate": 2.526,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 268.433,
+   "de": 0.0,
+   "ate": 0.782,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 270.664,
+   "de": 0.871,
+   "ate": 7.297,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 277.344,
+   "de": 7.451,
+   "ate": 13.587,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 284.086,
+   "de": 14.013,
+   "ate": 21.116,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 291.535,
+   "de": 21.222,
+   "ate": 25.422,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_12.mp3",
+   "em": 296.372,
+   "de": 25.659,
+   "ate": 32.178,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/eua-cuba/parte_13.mp3",
+   "em": 303.633,
+   "de": 0.0,
+   "ate": 2.717,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 306.833,
+   "de": 0.0,
+   "ate": 2.967,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 310.149,
+   "de": 3.256,
+   "ate": 10.103,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 317.427,
+   "de": 10.334,
+   "ate": 17.073,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 324.435,
+   "de": 17.262,
+   "ate": 21.55,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 330.262,
+   "de": 21.869,
+   "ate": 25.633,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 334.182,
+   "de": 25.789,
+   "ate": 32.783,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 341.587,
+   "de": 32.954,
+   "ate": 37.614,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 346.663,
+   "de": 37.87,
+   "ate": 43.146,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 60
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 353.213,
+   "de": 43.48,
+   "ate": 51.053,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 361.136,
+   "de": 51.243,
+   "ate": 55.147,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 365.287,
+   "de": 55.294,
+   "ate": 62.671,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 373.19,
+   "de": 62.937,
+   "ate": 68.15,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 378.794,
+   "de": 68.341,
+   "ate": 73.701,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 384.773,
+   "de": 73.92,
+   "ate": 78.868,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_14.mp3",
+   "em": 390.273,
+   "de": 79.1,
+   "ate": 84.64,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 67
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-cuba/parte_15.mp3",
+   "em": 396.313,
+   "de": 0.0,
+   "ate": 2.96,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 399.653,
+   "de": 0.0,
+   "ate": 1.982,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 402.338,
+   "de": 2.325,
+   "ate": 6.682,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 406.965,
+   "de": 6.952,
+   "ate": 13.402,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 413.717,
+   "de": 13.704,
+   "ate": 19.103,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 419.45,
+   "de": 19.337,
+   "ate": 25.219,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 425.974,
+   "de": 25.541,
+   "ate": 33.037,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 433.711,
+   "de": 33.138,
+   "ate": 36.604,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 437.482,
+   "de": 36.909,
+   "ate": 39.383,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 440.334,
+   "de": 39.581,
+   "ate": 43.038,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 77
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 444.174,
+   "de": 43.221,
+   "ate": 49.994,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 451.343,
+   "de": 50.27,
+   "ate": 55.965,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 457.553,
+   "de": 56.22,
+   "ate": 60.837,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 462.286,
+   "de": 60.953,
+   "ate": 64.239,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 465.964,
+   "de": 64.431,
+   "ate": 68.496,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 470.23,
+   "de": 68.697,
+   "ate": 73.021,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_16.mp3",
+   "em": 475.085,
+   "de": 73.292,
+   "ate": 80.297,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 84
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/eua-cuba/parte_17.mp3",
+   "em": 482.593,
+   "de": 0.0,
+   "ate": 1.6,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 85
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 484.573,
+   "de": 0.0,
+   "ate": 4.68,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 86
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 490.765,
+   "de": 4.972,
+   "ate": 10.756,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 87
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 496.872,
+   "de": 11.059,
+   "ate": 15.879,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 88
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 501.847,
+   "de": 16.034,
+   "ate": 22.203,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 89
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 508.132,
+   "de": 22.319,
+   "ate": 30.22,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 90
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 516.612,
+   "de": 30.399,
+   "ate": 33.283,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 91
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 519.744,
+   "de": 33.431,
+   "ate": 40.549,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 92
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 527.25,
+   "de": 40.737,
+   "ate": 48.089,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 93
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 534.75,
+   "de": 48.177,
+   "ate": 53.589,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 94
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 540.521,
+   "de": 53.708,
+   "ate": 61.182,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 95
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 548.362,
+   "de": 61.309,
+   "ate": 66.663,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 96
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 554.219,
+   "de": 66.866,
+   "ate": 73.373,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 97
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 561.389,
+   "de": 73.576,
+   "ate": 80.214,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 98
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 568.265,
+   "de": 80.312,
+   "ate": 87.744,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 99
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 576.05,
+   "de": 87.857,
+   "ate": 92.869,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 100
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_18.mp3",
+   "em": 581.664,
+   "de": 93.071,
+   "ate": 96.264,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 101
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/eua-cuba/parte_19.mp3",
+   "em": 585.293,
+   "de": 0.0,
+   "ate": 5.36,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 102
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 591.133,
+   "de": 0.0,
+   "ate": 9.051,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 103
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 600.489,
+   "de": 9.176,
+   "ate": 12.275,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 104
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 604.215,
+   "de": 12.542,
+   "ate": 18.809,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 105
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 610.889,
+   "de": 19.016,
+   "ate": 24.97,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 106
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 617.346,
+   "de": 25.153,
+   "ate": 32.223,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 107
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 624.535,
+   "de": 32.342,
+   "ate": 37.291,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 108
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 629.85,
+   "de": 37.457,
+   "ate": 41.543,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 109
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_20.mp3",
+   "em": 634.222,
+   "de": 41.669,
+   "ate": 47.52,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 110
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/eua-cuba/parte_21.mp3",
+   "em": 640.653,
+   "de": 0.0,
+   "ate": 1.76,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 111
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 642.793,
+   "de": 0.0,
+   "ate": 4.678,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 112
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 647.759,
+   "de": 4.906,
+   "ate": 13.337,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 113
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 656.631,
+   "de": 13.478,
+   "ate": 19.755,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 114
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 663.341,
+   "de": 19.988,
+   "ate": 27.232,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 115
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 671.21,
+   "de": 27.537,
+   "ate": 31.114,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 116
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_22.mp3",
+   "em": 674.955,
+   "de": 31.282,
+   "ate": 35.044,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 117
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-cuba/parte_23.mp3",
+   "em": 679.373,
+   "de": 0.0,
+   "ate": 1.92,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 118
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 681.775,
+   "de": 0.002,
+   "ate": 6.353,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 119
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 689.962,
+   "de": 6.849,
+   "ate": 10.668,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 120
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 694.223,
+   "de": 10.99,
+   "ate": 14.315,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 121
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 697.846,
+   "de": 14.513,
+   "ate": 19.095,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 122
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 702.643,
+   "de": 19.31,
+   "ate": 23.148,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 123
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 706.741,
+   "de": 23.328,
+   "ate": 30.118,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 124
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 713.887,
+   "de": 30.454,
+   "ate": 35.442,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 125
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 719.154,
+   "de": 35.581,
+   "ate": 42.219,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 126
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 726.363,
+   "de": 42.53,
+   "ate": 48.026,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 127
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 732.131,
+   "de": 48.298,
+   "ate": 55.482,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 128
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 739.583,
+   "de": 55.67,
+   "ate": 61.297,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 129
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 745.422,
+   "de": 61.509,
+   "ate": 66.965,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 130
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_24.mp3",
+   "em": 751.365,
+   "de": 67.152,
+   "ate": 74.687,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 131
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/eua-cuba/parte_25.mp3",
+   "em": 759.513,
+   "de": 0.0,
+   "ate": 6.309,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 132
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 767.613,
+   "de": 0.0,
+   "ate": 3.846,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 133
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 771.839,
+   "de": 4.026,
+   "ate": 11.438,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 134
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 779.659,
+   "de": 11.646,
+   "ate": 16.47,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 135
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 784.857,
+   "de": 16.664,
+   "ate": 21.962,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 136
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 790.376,
+   "de": 22.183,
+   "ate": 26.138,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 137
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 794.645,
+   "de": 26.352,
+   "ate": 31.633,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 138
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 800.374,
+   "de": 31.821,
+   "ate": 40.134,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 139
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 809.139,
+   "de": 40.386,
+   "ate": 48.066,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 140
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 817.23,
+   "de": 48.217,
+   "ate": 56.481,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 141
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 825.99,
+   "de": 56.657,
+   "ate": 61.937,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 142
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 831.885,
+   "de": 62.192,
+   "ate": 71.019,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 143
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 840.846,
+   "de": 71.153,
+   "ate": 78.021,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 144
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 848.066,
+   "de": 78.173,
+   "ate": 85.122,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 145
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 855.633,
+   "de": 85.34,
+   "ate": 92.715,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 146
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 863.389,
+   "de": 92.856,
+   "ate": 97.708,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 147
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 868.411,
+   "de": 97.878,
+   "ate": 108.63,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 148
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 880.908,
+   "de": 108.915,
+   "ate": 113.055,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 149
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 885.324,
+   "de": 113.191,
+   "ate": 116.573,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 150
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 889.091,
+   "de": 116.758,
+   "ate": 120.327,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 151
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 893.244,
+   "de": 120.511,
+   "ate": 129.924,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 152
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 903.044,
+   "de": 130.071,
+   "ate": 133.805,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 153
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 906.953,
+   "de": 133.98,
+   "ate": 139.812,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 154
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 913.201,
+   "de": 140.028,
+   "ate": 143.646,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 155
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 917.071,
+   "de": 143.818,
+   "ate": 149.163,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 156
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_26.mp3",
+   "em": 922.748,
+   "de": 149.315,
+   "ate": 156.92,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 157
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/eua-cuba/parte_27.mp3",
+   "em": 931.273,
+   "de": 0.0,
+   "ate": 4.4,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 158
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_28.mp3",
+   "em": 936.253,
+   "de": 0.0,
+   "ate": 7.364,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 159
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-cuba/parte_28.mp3",
+   "em": 944.19,
+   "de": 7.577,
+   "ate": 11.68,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 160
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "noite",
+   "de": 0,
+   "ate": 8.017,
+   "nivel": -6
+  },
+  {
+   "nome": "estudio",
+   "de": 8.017,
+   "ate": 10.467,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 10.467,
+   "ate": 12.9,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 12.9,
+   "ate": 39.3,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 39.3,
+   "ate": 43.8,
+   "nivel": 0
+  },
+  {
+   "nome": "estudio",
+   "de": 43.8,
+   "ate": 73.0,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 73.0,
+   "ate": 78.75,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 78.75,
+   "ate": 82.767,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 82.767,
+   "ate": 93.6,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 93.6,
+   "ate": 98.917,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 98.917,
+   "ate": 121.5,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 121.5,
+   "ate": 129.75,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 129.75,
+   "ate": 131.667,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 131.667,
+   "ate": 139.65,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 139.65,
+   "ate": 162.533,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 162.533,
+   "ate": 166.817,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 166.817,
+   "ate": 216.3,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 216.3,
+   "ate": 224.833,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 224.833,
+   "ate": 232.867,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 232.867,
+   "ate": 239.4,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 239.4,
+   "ate": 270.517,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 270.517,
+   "ate": 277.167,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 277.167,
+   "ate": 291.35,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 291.35,
+   "ate": 296.15,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 296.15,
+   "ate": 309.933,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 309.933,
+   "ate": 324.217,
+   "nivel": -4
+  },
+  {
+   "nome": "biblioteca",
+   "de": 324.217,
+   "ate": 330.067,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 330.067,
+   "ate": 341.35,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 341.35,
+   "ate": 347.583,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 347.583,
+   "ate": 367.45,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 367.45,
+   "ate": 372.967,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 372.967,
+   "ate": 378.617,
+   "nivel": -6
+  },
+  {
+   "nome": "rua",
+   "de": 378.617,
+   "ate": 384.533,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 384.533,
+   "ate": 413.533,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 413.533,
+   "ate": 419.233,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 419.233,
+   "ate": 433.533,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 433.533,
+   "ate": 437.3,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 437.3,
+   "ate": 444.0,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 444.0,
+   "ate": 451.233,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 451.233,
+   "ate": 457.417,
+   "nivel": -4
+  },
+  {
+   "nome": "noite",
+   "de": 457.417,
+   "ate": 465.767,
+   "nivel": -6
+  },
+  {
+   "nome": "estudio",
+   "de": 465.767,
+   "ate": 474.917,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 474.917,
+   "ate": 478.717,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 478.717,
+   "ate": 561.25,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 561.25,
+   "ate": 575.867,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 575.867,
+   "ate": 581.467,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 581.467,
+   "ate": 590.9,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 590.9,
+   "ate": 600.4,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 600.4,
+   "ate": 604.033,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 604.033,
+   "ate": 610.667,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 610.667,
+   "ate": 642.617,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 642.617,
+   "ate": 647.567,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 647.567,
+   "ate": 656.433,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 656.433,
+   "ate": 660.117,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 660.117,
+   "ate": 663.117,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 663.117,
+   "ate": 689.75,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 689.75,
+   "ate": 697.65,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 697.65,
+   "ate": 702.45,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 702.45,
+   "ate": 745.267,
+   "nivel": -4
+  },
+  {
+   "nome": "saguao",
+   "de": 745.267,
+   "ate": 751.167,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 751.167,
+   "ate": 766.867,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 766.867,
+   "ate": 784.6,
+   "nivel": -4
+  },
+  {
+   "nome": "saguao",
+   "de": 784.6,
+   "ate": 790.2,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 790.2,
+   "ate": 794.45,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 794.45,
+   "ate": 800.2,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 800.2,
+   "ate": 808.917,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 808.917,
+   "ate": 817.05,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 817.05,
+   "ate": 822.183,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 822.183,
+   "ate": 825.817,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 825.817,
+   "ate": 831.7,
+   "nivel": -6
+  },
+  {
+   "nome": "espaco",
+   "de": 831.7,
+   "ate": 843.5,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 843.5,
+   "ate": 847.9,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 847.9,
+   "ate": 868.217,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 868.217,
+   "ate": 893.05,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 893.05,
+   "ate": 902.817,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 902.817,
+   "ate": 913.017,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 913.017,
+   "ate": 922.55,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 922.55,
+   "ate": 931.05,
+   "nivel": -6
+  },
+  {
+   "nome": "estudio",
+   "de": 931.05,
+   "ate": 957.3,
+   "nivel": -3
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "suspense",
+   "de": 0.15,
+   "ate": 22.75,
+   "forca": [
+    0.26,
+    0.44
+   ],
+   "marcos": [
+    8.017,
+    12.9
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 23.05,
+   "ate": 39.15,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    29.567
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 39.3,
+   "ate": 43.8,
+   "forca": 0.8,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "curioso",
+   "de": 43.9,
+   "ate": 72.7,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    53.667,
+    59.6,
+    65.833
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 73.0,
+   "ate": 121.25,
+   "forca": [
+    0.26,
+    0.46
+   ],
+   "marcos": [
+    82.767,
+    89.717,
+    98.917,
+    106.817
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 121.5,
+   "ate": 162.233,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    131.667,
+    139.65,
+    143.7,
+    157.167
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 162.533,
+   "ate": 201.2,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    166.817,
+    174.5,
+    189.517,
+    194.7
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 201.45,
+   "ate": 232.567,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    208.433,
+    216.3,
+    224.833
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 232.867,
+   "ate": 270.317,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    239.4,
+    247.2,
+    251.6,
+    262.05
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 270.517,
+   "ate": 295.95,
+   "forca": [
+    0.28,
+    0.56
+   ],
+   "marcos": [
+    277.167,
+    283.917,
+    291.35
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 296.15,
+   "ate": 306.383,
+   "forca": [
+    0.3,
+    0.4
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 306.633,
+   "ate": 329.767,
+   "forca": [
+    0.3,
+    0.48
+   ],
+   "marcos": [
+    309.933,
+    317.167,
+    324.217
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 330.067,
+   "ate": 352.8,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    334.0,
+    338.25,
+    341.35,
+    347.583
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 353.1,
+   "ate": 372.667,
+   "forca": [
+    0.3,
+    0.54
+   ],
+   "marcos": [
+    361.017,
+    365.117,
+    367.45
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 378.617,
+   "ate": 401.8,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    384.533,
+    390.133,
+    396.1
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 402.1,
+   "ate": 443.7,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    406.733,
+    413.533,
+    419.233,
+    425.8,
+    433.533,
+    440.117
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 444.0,
+   "ate": 456.867,
+   "forca": [
+    0.3,
+    0.6
+   ],
+   "marcos": [
+    451.233
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 465.767,
+   "ate": 490.3,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    470.017,
+    474.917,
+    478.717,
+    484.4
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 490.6,
+   "ate": 516.15,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    496.7,
+    501.65,
+    507.967
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 516.45,
+   "ate": 560.95,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    519.6,
+    527.067,
+    534.567,
+    540.333,
+    548.167,
+    554.067
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 561.25,
+   "ate": 581.167,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    568.117,
+    575.867
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 581.467,
+   "ate": 603.733,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    585.067,
+    587.017,
+    590.9,
+    594.7,
+    600.4
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 604.033,
+   "ate": 640.133,
+   "forca": [
+    0.3,
+    0.58
+   ],
+   "marcos": [
+    610.667,
+    617.233,
+    624.35,
+    629.667,
+    634.0
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 642.617,
+   "ate": 670.733,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    647.567,
+    651.5,
+    656.433,
+    663.117
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 681.567,
+   "ate": 689.55,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 689.75,
+   "ate": 725.85,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    694.033,
+    697.65,
+    702.45,
+    706.533,
+    713.667,
+    718.933
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 726.15,
+   "ate": 758.967,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    732.0,
+    739.35,
+    745.267,
+    751.167
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 759.267,
+   "ate": 766.667,
+   "forca": [
+    0.3,
+    0.4
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 766.867,
+   "ate": 794.15,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    771.65,
+    779.45,
+    784.6,
+    790.2
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tecnico",
+   "de": 794.45,
+   "ate": 831.4,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    800.2,
+    808.917,
+    817.05,
+    822.183,
+    825.817
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 831.7,
+   "ate": 855.117,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    837.833,
+    843.5,
+    847.9
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 855.417,
+   "ate": 880.417,
+   "forca": [
+    0.3,
+    0.54
+   ],
+   "marcos": [
+    863.167,
+    868.217
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 880.717,
+   "ate": 892.75,
+   "forca": [
+    0.28,
+    0.44
+   ],
+   "marcos": [
+    888.9
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 893.05,
+   "ate": 935.8,
+   "forca": [
+    0.3,
+    0.62
+   ],
+   "marcos": [
+    897.8,
+    902.817,
+    906.817,
+    913.017,
+    916.85,
+    922.55,
+    931.05
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 936.05,
+   "ate": 952.292,
+   "forca": [
+    0.42,
+    0.55
+   ],
+   "marcos": [
+    944.017
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 952.392,
+   "ate": 957.192,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "relogio",
+   "t": 4.83,
+   "nivel": -3,
+   "lado": 0.25,
+   "cena": false,
+   "dur": 3.4
+  },
+  {
+   "nome": "ar-passa",
+   "t": 8.267,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 10.587,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 14.283,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 21.153,
+   "nivel": -2,
+   "lado": 0.3,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 25.688,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 28.088,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 35.543,
+   "nivel": -2,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 36.253,
+   "nivel": -1,
+   "lado": -0.15,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 36.833,
+   "nivel": -2,
+   "lado": 0.15,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 37.738,
+   "nivel": -4,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 45.768,
+   "nivel": -1,
+   "lado": -0.2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "pagina",
+   "t": 49.303,
+   "nivel": -1,
+   "lado": 0.2,
+   "var": 2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "botao",
+   "t": 56.993,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 57.698,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 58.633,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 61.103,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 76.203,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 88.838,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 90.017,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 96.038,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 100.978,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 102.678,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "revela",
+   "t": 107.958,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 110.708,
+   "nivel": -2,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 112.543,
+   "nivel": -1,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 117.358,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 122.25,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 126.103,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 131.887,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "madeira-range",
+   "t": 139.7,
+   "nivel": 7,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 142.688,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 146.283,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "trava",
+   "t": 162.033,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 162.653,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 167.117,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 178.353,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 181.053,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 183.368,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 187.388,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 189.817,
+   "nivel": 5,
+   "lado": 0,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "telefone",
+   "t": 194.553,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.7
+  },
+  {
+   "nome": "baque",
+   "t": 206.732,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 212.993,
+   "nivel": -1,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 213.727,
+   "nivel": -3,
+   "lado": -0.15,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 214.727,
+   "nivel": -1,
+   "lado": 0.15,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 215.692,
+   "nivel": -3,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 216.5,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "revela",
+   "t": 225.033,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 229.903,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 233.617,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 236.412,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 238.162,
+   "nivel": -1,
+   "lado": 0.3,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 239.7,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 247.5,
+   "nivel": -3,
+   "lado": 0,
+   "var": 3,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 254.207,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 260.517,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "madeira-range",
+   "t": 262.617,
+   "nivel": 7,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 264.152,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 270.117,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 271.267,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 277.467,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 278.952,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 284.517,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "camera",
+   "t": 289.018,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 291.7,
+   "nivel": 5,
+   "lado": 0,
+   "dur": 4.2,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 298.062,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 299.997,
+   "nivel": -2,
+   "lado": 0.3,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 306.933,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 313.138,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 319.898,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 324.467,
+   "nivel": 0,
+   "lado": -0.2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 326.872,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 335.992,
+   "nivel": 1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 338.55,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 341.65,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "grave-cai",
+   "t": 351.353,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 353.3,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "ar-passa",
+   "t": 359.467,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 363.623,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 365.952,
+   "nivel": -2,
+   "lado": -0.3,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 368.052,
+   "nivel": 2,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 371.782,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 384.833,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 390.433,
+   "nivel": -3,
+   "lado": 0,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 400.747,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 402.22,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 406.983,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 414.283,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 419.533,
+   "nivel": -3,
+   "lado": 0,
+   "var": 3,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 427.002,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-grao",
+   "t": 431.542,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 439.572,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 440.992,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 444.25,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 451.983,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 460.122,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "camera",
+   "t": 466.167,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 475.532,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 479.312,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 484.7,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 490.85,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 501.9,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 512.792,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 516.57,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 519.8,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "botao",
+   "t": 523.882,
+   "nivel": -2,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 525.617,
+   "nivel": -1,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 530.957,
+   "nivel": -2,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 531.962,
+   "nivel": -1,
+   "lado": -0.15,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 532.592,
+   "nivel": -2,
+   "lado": 0.15,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 533.392,
+   "nivel": -4,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 539.167,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 545.592,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 548.467,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 558.367,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 561.45,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "trava",
+   "t": 571.582,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 576.617,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "cascalho",
+   "t": 581.667,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.4
+  },
+  {
+   "nome": "botao",
+   "t": 587.362,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 588.172,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 589.852,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 591.65,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 594.962,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 600.592,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 604.383,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 612.737,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 618.152,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 624.6,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 630.447,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 637.912,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 638.552,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 642.733,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 647.867,
+   "nivel": 5,
+   "lado": 0,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "ar-passa",
+   "t": 660.417,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 668.547,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 674.047,
+   "nivel": 0,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 677.842,
+   "nivel": 0,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 686.617,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 690.5,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 697.95,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 704.692,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 706.883,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 714.417,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 734.462,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "pagina",
+   "t": 741.327,
+   "nivel": -1,
+   "lado": 0.2,
+   "var": 2,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 750.052,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 754.127,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 755.997,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 767.617,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 773.032,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 773.947,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 782.282,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 787.647,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 791.547,
+   "nivel": -2,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 793.542,
+   "nivel": -1,
+   "lado": 0.4,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 796.427,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 803.472,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 811.232,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 817.8,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 824.092,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 838.382,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 842.507,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 846.242,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 848.65,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 855.667,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 864.052,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "bambu",
+   "t": 877.392,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 881.017,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 885.232,
+   "nivel": -3,
+   "lado": 0.3,
+   "var": 2,
+   "cena": false,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 889.112,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 893.17,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 907.212,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "madeira-range",
+   "t": 913.067,
+   "nivel": 7,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 915.562,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 921.652,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 940.752,
+   "nivel": -1,
+   "lado": -0.4,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 941.747,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 942.897,
+   "nivel": -1,
+   "lado": 0.4,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 194.443,
+   "ate": 194.883
+  },
+  {
+   "de": 229.503,
+   "ate": 229.893
+  },
+  {
+   "de": 373.217,
+   "ate": 378.467
+  },
+  {
+   "de": 456.917,
+   "ate": 465.667
+  },
+  {
+   "de": 512.392,
+   "ate": 512.792
+  },
+  {
+   "de": 594.592,
+   "ate": 594.962
+  },
+  {
+   "de": 673.657,
+   "ate": 674.047
+  },
+  {
+   "de": 677.452,
+   "ate": 677.842
+  },
+  {
+   "de": 704.322,
+   "ate": 704.692
+  },
+  {
+   "de": 902.467,
+   "ate": 902.867
+  },
+  {
+   "de": 906.842,
+   "ate": 907.212
+  }
+ ],
+ "fim": 0.7
+}

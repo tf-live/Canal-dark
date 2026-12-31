@@ -1,0 +1,550 @@
+[
+ {
+  "id": "c_1898_embarque",
+  "titulo": "Embarkatino-of-Spanish-Troops.jpg",
+  "autor": "Keystone View Company / Benjamin Lloyd Singley",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1898 date QS:P571,+1898-00-00T00:00:00Z/9",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AEmbarkatino-of-Spanish-Troops.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_1898_mambises",
+  "titulo": "Cuba - The meeting of Shafter, Sampson and Garcia at Aserradero.jpg",
+  "autor": "W. O. Wilson",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1899",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ACuba_-_The_meeting_of_Shafter%2C_Sampson_and_Garcia_at_Aserradero.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_1898_tropas",
+  "titulo": "Cuba - Landing of Massachusetts and Michigan Volunteers at Siboney.jpg",
+  "autor": "John C. Hemment",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1898",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ACuba_-_Landing_of_Massachusetts_and_Michigan_Volunteers_at_Siboney.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_aperto2015",
+  "titulo": "Handshake between the President and Cuban President Raúl Castro.jpg",
+  "autor": "The White House from Washington, DC",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2015-04-11 15:53",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHandshake_between_the_President_and_Cuban_President_Ra%C3%BAl_Castro.jpg",
+  "usado_em": [
+   "f_meio.py"
+  ]
+ },
+ {
+  "id": "c_baia",
+  "titulo": "Bahía de La Habana 20240419 194502.jpg",
+  "autor": "Josefito123",
+  "licenca": "CC0",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "data": "2024-04-19 19:45:02",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABah%C3%ADa_de_La_Habana_20240419_194502.jpg",
+  "usado_em": [
+   "f_n.py",
+   "f_meio.py",
+   "f_mesa.py",
+   "f_fim.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_baia_barcos",
+  "titulo": "Bahia de la Habana.jpg",
+  "autor": "Mario Leclere",
+  "licenca": "CC BY 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "data": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABahia_de_la_Habana.jpg",
+  "usado_em": [
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_batista",
+  "titulo": "Fulgencio Batista con el General Francisco Tabernilla, el Coronel Pilar García y otros.jpg",
+  "autor": "Desconhecido",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1956",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AFulgencio_Batista_con_el_General_Francisco_Tabernilla%2C_el_Coronel_Pilar_Garc%C3%ADa_y_otros.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_capitolio",
+  "titulo": "United States Capitol - west front.jpg",
+  "autor": "Architect of the Capitol",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1997",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AUnited_States_Capitol_-_west_front.jpg",
+  "usado_em": [
+   "f_meio.py",
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_capitolio_hav",
+  "titulo": "El Capitolio (143266527).jpeg",
+  "autor": "Dayle Fonseca",
+  "licenca": "CC BY 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "data": "before 6 March 2016, 18:51:12 (UTC)",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AEl_Capitolio_%28143266527%29.jpeg",
+  "usado_em": [
+   "f_mesa.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_charutos2",
+  "titulo": "Cuban Cigars (5986582897).jpg",
+  "autor": "Erik Drost",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "data": "2010-03-22 00:00",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ACuban_Cigars_%285986582897%29.jpg",
+  "usado_em": [
+   "f_n.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_diazcanel",
+  "titulo": "Miguel Díaz-Canel 2022-11-22 (cropped).jpg",
+  "autor": "duma.gov.ru",
+  "licenca": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "data": "2022-11-22",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AMiguel_D%C3%ADaz-Canel_2022-11-22_%28cropped%29.jpg",
+  "usado_em": [
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_f35",
+  "titulo": "F-35A flight (cropped).jpg",
+  "autor": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2013-05-15 00:44:57",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AF-35A_flight_%28cropped%29.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_fidel59",
+  "titulo": "Fidel Castro - MATS Terminal Washington 1959.jpg",
+  "autor": "",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1959-04-15",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AFidel_Castro_-_MATS_Terminal_Washington_1959.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_gtmo1",
+  "titulo": "High oblique view of Naval Base Guantanamo Bay looking north. The Venezuelan frigate GENERAL SOUBLETTE, F-24, and the guided missile cruiser USS WAINRIGHT (CG-28) are moored at Whar - DPLA - df64704fed812d30a5149f0d91e7902b.jpeg",
+  "autor": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "4 November 1985 date QS:P571,+1985-11-04T00:00:00Z/11",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHigh_oblique_view_of_Naval_Base_Guantanamo_Bay_looking_north._The_Venezuelan_frigate_GENERAL_SOUBLETTE%2C_F-24%2C_and_the_guided_missile_cruiser_USS_WAINRIGHT_%28CG-28%29_are_moored_at_Whar_-_DPLA_-_df64704fed812d30a5149f0d91e7902b.jpeg",
+  "usado_em": [
+   "f_n.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_gtmo_portao",
+  "titulo": "Northeast Gate at US Naval Station Guantanamo Bay in October 2015.JPG",
+  "autor": "U.S. Navy photo by Mass Communication Specialist 2nd Class Kegan E. Kay",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2015-10-15",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ANortheast_Gate_at_US_Naval_Station_Guantanamo_Bay_in_October_2015.JPG",
+  "usado_em": [
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_havana50",
+  "titulo": "Havana - Galiano Street.jpg",
+  "autor": "Bill Levy",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "circa 1955 date QS:P,+1955-00-00T00:00:00Z/9,P1480,Q5727902",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHavana_-_Galiano_Street.jpg",
+  "usado_em": [
+   "f_n.py",
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_hotel",
+  "titulo": "Hotel Nacional de Cuba and Edificio Focsa, Havana.jpg",
+  "autor": "Wiki.cullin",
+  "licenca": "CC0",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "data": "2016-12-29 10:27:50",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHotel_Nacional_de_Cuba_and_Edificio_Focsa%2C_Havana.jpg",
+  "usado_em": [
+   "f_mesa.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_hotel50",
+  "titulo": "Havana - Hotel Nacional, 1950s.jpg",
+  "autor": "H. S. Crocker Co.",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "circa 1950 date QS:P,+1950-00-00T00:00:00Z/9,P1480,Q5727902",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHavana_-_Hotel_Nacional%2C_1950s.jpg",
+  "usado_em": [
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_iss",
+  "titulo": "ISS030-E-261118 - View of Cuba--Havana.jpg",
+  "autor": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2012-03-28 14:40:35",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AISS030-E-261118_-_View_of_Cuba--Havana.jpg",
+  "usado_em": [
+   "f_n.py",
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_itamaraty",
+  "titulo": "Itamaraty2.jpg",
+  "autor": "A C Moraes",
+  "licenca": "CC BY 2.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+  "data": "2008-05-04",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AItamaraty2.jpg",
+  "usado_em": [
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_jango",
+  "titulo": "João “Jango” Goulart, Presidente do Brasil, foto oficial, 1961.jpg",
+  "autor": "Governo do Brasil",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1961",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJo%C3%A3o_%E2%80%9CJango%E2%80%9D_Goulart%2C_Presidente_do_Brasil%2C_foto_oficial%2C_1961.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_karpower",
+  "titulo": "Karpowership Havana Bay 2025.jpg",
+  "autor": "Escla",
+  "licenca": "CC BY 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/3.0",
+  "data": "",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AKarpowership_Havana_Bay_2025.jpg",
+  "usado_em": [
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_kennedy60",
+  "titulo": "John F. Kennedy campaigning in Florida 1960.jpg",
+  "autor": "Photographer Doug Kennedy for The Miami Herald",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1960-10-18",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJohn_F._Kennedy_campaigning_in_Florida_1960.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_kennedy_pres",
+  "titulo": "John F. Kennedy, White House color photo portrait.jpg",
+  "autor": "Cecil W. Stoughton",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1963-07-11",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AJohn_F._Kennedy%2C_White_House_color_photo_portrait.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_kennedy_quar",
+  "titulo": "Photographers and Film Cameramen Swarm President Kennedy at his Desk in the Oval Office upon Signing the Cuba Quarantine Order - DPLA - b42797ce8f384ec342abc053c028a125.jpg",
+  "autor": "President (1961-1963 : Kennedy). Office of the Naval Aide to the President. 1961-1963",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "23 October 1962",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3APhotographers_and_Film_Cameramen_Swarm_President_Kennedy_at_his_Desk_in_the_Oval_Office_upon_Signing_the_Cuba_Quarantine_Order_-_DPLA_-_b42797ce8f384ec342abc053c028a125.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_kruschev",
+  "titulo": "Fidel Castro and Nikita Khrushchev hug at United Nations 1960.jpg",
+  "autor": "Marty Lederhandler",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "Taken on 20 September 1960",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AFidel_Castro_and_Nikita_Khrushchev_hug_at_United_Nations_1960.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_maduro",
+  "titulo": "Nicolas Maduro (04-11-2025).jpg",
+  "autor": "Presidency of Venezuela",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2025-11-04",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ANicolas_Maduro_%2804-11-2025%29.jpg",
+  "usado_em": [
+   "f_meio.py"
+  ]
+ },
+ {
+  "id": "c_maine",
+  "titulo": "USS Maine entering Havana harbor HD-SN-99-01929.JPEG",
+  "autor": "Unknown author Unknown author",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1898-01",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AUSS_Maine_entering_Havana_harbor_HD-SN-99-01929.JPEG",
+  "usado_em": [
+   "f_n.py",
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_maine_destroco",
+  "titulo": "Destruction of \"Maine\", Havana harbor, Cuba, Spanish-American War 1898 LCCN2013646059.jpg",
+  "autor": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1912",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADestruction_of_%22Maine%22%2C_Havana_harbor%2C_Cuba%2C_Spanish-American_War_1898_LCCN2013646059.jpg",
+  "usado_em": [
+   "f_n.py",
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_misseis",
+  "titulo": "Aerial Photograph of Medium Range Ballistic Missile Launch Site Two at San Cristobal - NARA - 193933.tif",
+  "autor": "Unknown author Unknown author or not provided",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1 November 1962 date QS:P571,+1962-11-01T00:00:00Z/11",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AAerial_Photograph_of_Medium_Range_Ballistic_Missile_Launch_Site_Two_at_San_Cristobal_-_NARA_-_193933.tif",
+  "usado_em": [
+   "f_n.py",
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_moa_iss",
+  "titulo": "ISS043-E-120507 - View of Cuba--Moa (Holguín prov.).jpg",
+  "autor": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2015-04-14 19:15:43",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AISS043-E-120507_-_View_of_Cuba--Moa_%28Holgu%C3%ADn_prov.%29.jpg",
+  "usado_em": [
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_moa_mina",
+  "titulo": "Nickel mine near Moa (Cuba).jpg",
+  "autor": "Ceever",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "data": "2015-09-22 18:18:40",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ANickel_mine_near_Moa_%28Cuba%29.jpg",
+  "usado_em": [
+   "f_mesa.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_onu",
+  "titulo": "United Nations Security Council Meeting on the Comprehensive Nuclear-Test-Ban Treaty (29795162811).jpg",
+  "autor": "U.S. Department of State from United States",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2016-09-23 10:31",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AUnited_Nations_Security_Council_Meeting_on_the_Comprehensive_Nuclear-Test-Ban_Treaty_%2829795162811%29.jpg",
+  "usado_em": [
+   "f_fim.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_porcos",
+  "titulo": "Brigadistas capturados na Baía dos Porcos 1961.jpg",
+  "autor": "Miguel Vinas",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1961-04-20",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ABrigadistas_capturados_na_Ba%C3%ADa_dos_Porcos_1961.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_porto1898",
+  "titulo": "Havana Harbor, Cuba - 1898.jpg",
+  "autor": "Anonymous Unknown author",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "12/1/1898",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AHavana_Harbor%2C_Cuba_-_1898.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_porto_hoje",
+  "titulo": "Puerto de La Habana CF9A0684.jpg",
+  "autor": "Christian Pirkl",
+  "licenca": "CC BY-SA 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "data": "2016-12-07 14:15:04",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3APuerto_de_La_Habana_CF9A0684.jpg",
+  "usado_em": [
+   "f_meio.py",
+   "f_mesa.py",
+   "toon_n.py"
+  ]
+ },
+ {
+  "id": "c_praca",
+  "titulo": "Plaza de la Revolution.jpg",
+  "autor": "Marcel601",
+  "licenca": "CC BY-SA 3.0",
+  "licenca_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "data": "2012-07-21",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3APlaza_de_la_Revolution.jpg",
+  "usado_em": [
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_putin_dc",
+  "titulo": "Meeting between Vladimir Putin and Miguel Díaz-Canel on May 9, 2024.jpg",
+  "autor": "Presidential Executive Office",
+  "licenca": "CC BY 4.0",
+  "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+  "data": "2024-05-09",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AMeeting_between_Vladimir_Putin_and_Miguel_D%C3%ADaz-Canel_on_May_9%2C_2024.jpg",
+  "usado_em": [
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_rough",
+  "titulo": "Colonel Roosevelt and his Rough Riders at the top of the hill which they captured, Battle of San Juan) - by William Dinwiddie LCCN96521936.jpg",
+  "autor": "Dinwiddie, William, 1867-1934, photographer",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "1898",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AColonel_Roosevelt_and_his_Rough_Riders_at_the_top_of_the_hill_which_they_captured%2C_Battle_of_San_Juan%29_-_by_William_Dinwiddie_LCCN96521936.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_rua_hoje",
+  "titulo": "Street traffic with classic green Chevrolet and Jeep taxi, Havana.jpg",
+  "autor": "Wiki.cullin",
+  "licenca": "CC0",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "data": "2016-12-29 12:39:41",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AStreet_traffic_with_classic_green_Chevrolet_and_Jeep_taxi%2C_Havana.jpg",
+  "usado_em": [
+   "f_meio.py",
+   "f_mesa.py"
+  ]
+ },
+ {
+  "id": "c_rubio",
+  "titulo": "Official portrait of Secretary Marco Rubio.jpg",
+  "autor": "U.S. Department of State",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2025-01-23",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AOfficial_portrait_of_Secretary_Marco_Rubio.jpg",
+  "usado_em": [
+   "f_meio.py"
+  ]
+ },
+ {
+  "id": "c_salinger",
+  "titulo": "De Amerikaan Pierre Salinger , vroegere perschef in het Witte Huis van President, Bestanddeelnr 923-6430.jpg",
+  "autor": "Fotograaf Onbekend / Anefo, [onbekend]",
+  "licenca": "CC0",
+  "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "data": "1970-07-03",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3ADe_Amerikaan_Pierre_Salinger_%2C_vroegere_perschef_in_het_Witte_Huis_van_President%2C_Bestanddeelnr_923-6430.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ },
+ {
+  "id": "c_trump",
+  "titulo": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+  "autor": "Daniel Torok",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2025-06-02",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3AOfficial_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+  "usado_em": [
+   "f_meio.py",
+   "f_fim.py"
+  ]
+ },
+ {
+  "id": "c_u2",
+  "titulo": "5th Reconnaissance Squadron - U-2 Osan.jpg",
+  "autor": "United States Air Force",
+  "licenca": "Public domain",
+  "licenca_url": "",
+  "data": "2013",
+  "pagina": "https://commons.wikimedia.org/wiki/File%3A5th_Reconnaissance_Squadron_-_U-2_Osan.jpg",
+  "usado_em": [
+   "f_n.py"
+  ]
+ }
+]

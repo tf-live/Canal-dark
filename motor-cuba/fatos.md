@@ -128,4 +128,4 @@ Travas: os dois lados, nenhuma opinião nossa sobre o ataque, nada de política 
 Só nosso: o general brasileiro de 1962 (Albino Silva) e Guantánamo; a gaveta de cheques como fio do começo ao fim; a conta "libertar ou tomar" fechada com o que estava na mesa (USA Today) e os dois lados do dinheiro; o bloco do Brasil (refúgio, dívida, voos).
 
 Prova (programa em `motor-cuba/roteiro_cuba.py`): **0 trecho de 7 palavras iguais** às duas bases, na legenda e na voz. Fôlego: 0 trecho acima de 12 palavras. Linguajar de IA: 0.
-Tamanho: 161 blocos, 2.208 palavras faladas, 14min43 a 150 palavras por minuto.
+Tamanho: 161 blocos, 2.224 palavras faladas (2.088 na legenda), 14min50 a 150 palavras por minuto. O vídeo pronto tem 15min57, com a vinheta e os respiros.

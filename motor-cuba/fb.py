@@ -34,6 +34,7 @@ class Cam:
         tela.camera(o, a, fov, ro)
 
 import video as _V; VQ = _V.VIDEO; NOME = _V.ROTEIRO; SD = _V.SD; os.environ['VIDEO'] = VQ; VID = SD + '/video'; MID = SD + '/midia'; REPO = '/home/claude/canal-dark'; ROT = f'{REPO}/roteiros/{NOME}.json'; NAR = f'{REPO}/narracoes/{NOME}'
+if not os.path.exists(ROT): ROT = f'{SD}/{NOME}.json'   # antes de o roteiro ser liberado: o rascunho na pasta de trabalho
 FPS = 60; W, H = 1920, 1080
 TEMPOS = json.load(open(SD + '/audio/tempos.json')); BL = TEMPOS['blocos']; TOTAL = TEMPOS['dur']
 ABRE = tuple(round(x * FPS) / FPS for x in TEMPOS['vinheta'])
@@ -59,11 +60,36 @@ def palavras():
         if not os.path.exists(_CP) or os.path.getmtime(_CP) < k: F = fala(); json.dump([[(w, round(float(a), 3), round(float(b), 3)) for w, a, b in F.palavras(i)] for i in range(len(F.bl))], open(_CP, 'w'), ensure_ascii=False)
         _PAL['p'] = json.load(open(_CP))
     return _PAL['p']
+_LM = {}
+def legenda_medida(b):
+    """as palavras da legenda (grafia do roteiro) com a hora MEDIDA na voz. Em tempos.json a hora das palavras da legenda e espalhada por igual
+    dentro de cada trecho (erra ate 1,5 s); aqui cada palavra pega a hora da gemea falada, numero e sigla dividem o trecho falado e palavra que
+    so existe na legenda cola na anterior. E a mesma conta que a legenda queimada faz (legenda_ano.Texto)"""
+    if b not in _LM:
+        import difflib
+        D_ = [w['w'] for w in BL[b]['palavras']]; fa = palavras()[b]; sp = []; mapa = []
+        for i, w in enumerate(D_):
+            for q in re.split(r"[\-'’]+", w):
+                if _norm(q): sp.append(_norm(q)); mapa.append(i)
+        fs = [_norm(w) for w, *_ in fa]; t = [None] * len(D_); e = [None] * len(D_)
+        for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, sp, fs, autojunk=False).get_opcodes():
+            n = a1 - a0
+            for k in range(n):
+                if op == 'equal': q0 = q1 = b0 + k
+                elif b1 > b0: q0 = b0 + (b1 - b0) * k // n; q1 = max(q0, b0 + (b1 - b0) * (k + 1) // n - 1)
+                else: continue
+                i = mapa[a0 + k]; t[i] = fa[q0][1] if t[i] is None else min(t[i], fa[q0][1]); e[i] = fa[q1][2] if e[i] is None else max(e[i], fa[q1][2])
+        o = []
+        for i, w in enumerate(D_):
+            if t[i] is None: t[i] = o[-1][2] if o else (fa[0][1] if fa else BL[b]['t0']); e[i] = t[i] + .05
+            o.append((w, float(t[i]), float(e[i])))
+        _LM[b] = o
+    return _LM[b]
 def p(b, palavra, n=1, fim=False):
     """hora no video em que comeca (ou acaba) a n-esima palavra do bloco b que inicia por `palavra`.
     Procura primeiro no texto da legenda (a `fala` do roteiro, com 1.004 e CPI) e depois no texto falado (mil e quatro, ce pe i)"""
     al = _norm(palavra)
-    for fonte in ([(w['w'], w['ini'], w['fim']) for w in BL[b]['palavras']], palavras()[b]):
+    for fonte in (legenda_medida(b), palavras()[b]):   # legenda com hora medida (30/12/2026: antes usava a hora espalhada de tempos.json)
         k = 0
         for w, a, z in fonte:
             if (_norm(w) == al) if len(al) <= 2 else _norm(w).startswith(al):   # palavrinha: tem de ser igual
