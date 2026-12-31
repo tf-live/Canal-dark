@@ -1,2 +1,1 @@
-transcrito: narracoes/short-cuba-charutos/parte_01.mp3
 transcrito: narracoes/short-cuba-cheque/parte_01.mp3

@@ -1,5 +1,5 @@
 {
- "hash": "ec8e31791d1ee3cb",
+ "hash": "99febea712afbbd2",
  "modelo": "eleven_v4",
  "multivoz": true,
  "partes": [
@@ -19,8 +19,8 @@
    "voz": "narrador",
    "voz_id": "CstacWqMhJQlnfLPxRG4",
    "modo": "com-tempos",
-   "caracteres": 737,
-   "marca": "9964fd9ee2a56fd3"
+   "caracteres": 746,
+   "marca": "6fda6bdb337e87a5"
   }
  ]
 }
