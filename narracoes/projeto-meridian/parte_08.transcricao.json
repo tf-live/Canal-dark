@@ -1,0 +1,72 @@
+{
+ "texto": "Desse eu lembro, em 2012 prometeu uma base na Lua.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.54,
+   "texto": "Desse eu lembro, em 2012 prometeu uma base na Lua.",
+   "palavras": [
+    {
+     "w": "Desse",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.51
+    },
+    {
+     "w": "eu",
+     "ini": 0.46,
+     "fim": 0.56,
+     "p": 0.92
+    },
+    {
+     "w": "lembro,",
+     "ini": 0.56,
+     "fim": 1.0,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 1.48,
+     "fim": 1.66,
+     "p": 0.98
+    },
+    {
+     "w": "2012",
+     "ini": 1.66,
+     "fim": 2.44,
+     "p": 1.0
+    },
+    {
+     "w": "prometeu",
+     "ini": 2.44,
+     "fim": 3.3,
+     "p": 0.88
+    },
+    {
+     "w": "uma",
+     "ini": 3.3,
+     "fim": 3.5,
+     "p": 0.99
+    },
+    {
+     "w": "base",
+     "ini": 3.5,
+     "fim": 3.98,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 3.98,
+     "fim": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "Lua.",
+     "ini": 4.18,
+     "fim": 4.54,
+     "p": 0.8
+    }
+   ]
+  }
+ ]
+}

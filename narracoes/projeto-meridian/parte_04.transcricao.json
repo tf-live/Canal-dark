@@ -1,0 +1,84 @@
+{
+ "texto": "E, segundo o pentágono, a MITRE responde pela análise e pelas recomendações.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.06,
+   "texto": "E, segundo o pentágono, a MITRE responde pela análise e pelas recomendações.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.85
+    },
+    {
+     "w": "segundo",
+     "ini": 0.36,
+     "fim": 0.78,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 0.78,
+     "fim": 0.94,
+     "p": 0.98
+    },
+    {
+     "w": "pentágono,",
+     "ini": 0.94,
+     "fim": 1.52,
+     "p": 0.86
+    },
+    {
+     "w": "a",
+     "ini": 1.88,
+     "fim": 1.96,
+     "p": 0.95
+    },
+    {
+     "w": "MITRE",
+     "ini": 1.96,
+     "fim": 2.42,
+     "p": 0.64
+    },
+    {
+     "w": "responde",
+     "ini": 2.42,
+     "fim": 2.92,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 2.92,
+     "fim": 3.12,
+     "p": 1.0
+    },
+    {
+     "w": "análise",
+     "ini": 3.12,
+     "fim": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 3.84,
+     "fim": 3.96,
+     "p": 1.0
+    },
+    {
+     "w": "pelas",
+     "ini": 3.96,
+     "fim": 4.28,
+     "p": 1.0
+    },
+    {
+     "w": "recomendações.",
+     "ini": 4.28,
+     "fim": 5.06,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

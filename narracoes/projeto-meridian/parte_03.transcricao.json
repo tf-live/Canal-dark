@@ -1,0 +1,2777 @@
+{
+ "texto": "Não vai. E essa é a primeira coisa para entender. Volta para Quântico. É uma base dos fusileiros navais perto de Washington. Quem fala é Pete Hagseff, o secretário de defesa de Donald Trump. O governo agora também usa outro nome para o cargo. Secretário da Guerra. A plateia não é de generais. São sargentos e capitãs. De manhã, o secretário tinha feito exercício físico com a tropa. Na camiseta, isto é guerra. Um ano antes, no mesmo lugar, ele tinha falado para cúpula das forças armadas. O discurso dura 52 minutos e traz seis anúncios. O primeiro é um comando militar novo, só para drones e robôs. O nome? Comando de Guerra Autônoma. A gente volta nele. Tem também uma base nova, energia própria nos quartéis e um escritório de assuntos religiosos. E um corte? 20% a menos de generais e almirantes. Mas o anúncio que rodou o mundo foi o segundo. Hagseff diz que ele olha mais longe, décadas à frente. Para ele, o pentágono não pode prever sozinho a Guerra do Futuro. O motivo, segundo o secretário, lá dentro as mesmas pessoas perguntam e respondem. Por isso, ele chama a gente de fora. O estudo, diz Hagseff, é futurista de propósito. O prazo é de 120 dias. Vence em 28 de janeiro de 2027. No fim, sai um relatório público e um anexo secreto. E a primeira reunião acontece ali mesmo, logo depois do discurso, numa sala protegida contra a escuta a menos de 200 metros do palco. No dia seguinte, já tem a segunda, com dois senadores na mesa. Agora, o que o projeto Meridian não é? Não é um comando. Nenhum dos três manda em tropa. Não é um programa de armas. É um estudo. O próprio Hagseff avisou. Não é para escrever estratégia nem política nova. É para apontar duas coisas. Em que terrenos os Estados Unidos precisam mandar? E que capacidades precisam dominar? O horizonte, segundo o pentágono, é de 10 a 20 anos. E quem chefia o estudo não é nenhum dos três. É Emil Michael, o diretor de tecnologia do pentágono. Ele veio do Vale do Silício. Foi executivo do Uber. Em 2025, o Senado aprovou o nome dele. Foi por 54 votos a 43. Quem escreve o relatório também não são os três. É a MITRE, uma entidade sem fins lucrativos que faz pesquisa para o governo. O texto público pode ter até 30 páginas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.26,
+   "texto": "Não vai. E essa é a primeira coisa para entender.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.85
+    },
+    {
+     "w": "vai.",
+     "ini": 0.22,
+     "fim": 0.5,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 0.9,
+     "fim": 1.08,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 1.08,
+     "fim": 1.42,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 1.42,
+     "fim": 1.66,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 1.66,
+     "fim": 1.72,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 1.72,
+     "fim": 2.26,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 2.26,
+     "fim": 2.74,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 2.74,
+     "fim": 2.92,
+     "p": 0.58
+    },
+    {
+     "w": "entender.",
+     "ini": 2.92,
+     "fim": 3.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.86,
+   "fim": 8.18,
+   "texto": "Volta para Quântico. É uma base dos fusileiros navais perto de Washington.",
+   "palavras": [
+    {
+     "w": "Volta",
+     "ini": 3.86,
+     "fim": 4.18,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 4.18,
+     "fim": 4.32,
+     "p": 0.8
+    },
+    {
+     "w": "Quântico.",
+     "ini": 4.32,
+     "fim": 4.82,
+     "p": 0.86
+    },
+    {
+     "w": "É",
+     "ini": 5.28,
+     "fim": 5.36,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 5.36,
+     "fim": 5.5,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 5.5,
+     "fim": 5.86,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 5.86,
+     "fim": 6.06,
+     "p": 0.99
+    },
+    {
+     "w": "fusileiros",
+     "ini": 6.06,
+     "fim": 6.64,
+     "p": 0.7
+    },
+    {
+     "w": "navais",
+     "ini": 6.64,
+     "fim": 7.12,
+     "p": 0.98
+    },
+    {
+     "w": "perto",
+     "ini": 7.12,
+     "fim": 7.58,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 7.58,
+     "fim": 7.76,
+     "p": 0.93
+    },
+    {
+     "w": "Washington.",
+     "ini": 7.76,
+     "fim": 8.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.7,
+   "fim": 13.1,
+   "texto": "Quem fala é Pete Hagseff, o secretário de defesa de Donald Trump.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 8.7,
+     "fim": 8.84,
+     "p": 0.99
+    },
+    {
+     "w": "fala",
+     "ini": 8.84,
+     "fim": 9.24,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 9.24,
+     "fim": 9.5,
+     "p": 0.99
+    },
+    {
+     "w": "Pete",
+     "ini": 9.5,
+     "fim": 9.88,
+     "p": 0.94
+    },
+    {
+     "w": "Hagseff,",
+     "ini": 9.88,
+     "fim": 10.58,
+     "p": 0.46
+    },
+    {
+     "w": "o",
+     "ini": 10.9,
+     "fim": 10.98,
+     "p": 0.84
+    },
+    {
+     "w": "secretário",
+     "ini": 10.98,
+     "fim": 11.5,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 11.5,
+     "fim": 11.64,
+     "p": 0.99
+    },
+    {
+     "w": "defesa",
+     "ini": 11.64,
+     "fim": 12.16,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 12.16,
+     "fim": 12.34,
+     "p": 0.99
+    },
+    {
+     "w": "Donald",
+     "ini": 12.34,
+     "fim": 12.62,
+     "p": 0.99
+    },
+    {
+     "w": "Trump.",
+     "ini": 12.62,
+     "fim": 13.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.56,
+   "fim": 16.4,
+   "texto": "O governo agora também usa outro nome para o cargo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.56,
+     "fim": 13.7,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 13.7,
+     "fim": 14.04,
+     "p": 0.9
+    },
+    {
+     "w": "agora",
+     "ini": 14.04,
+     "fim": 14.38,
+     "p": 0.73
+    },
+    {
+     "w": "também",
+     "ini": 14.38,
+     "fim": 14.82,
+     "p": 0.98
+    },
+    {
+     "w": "usa",
+     "ini": 14.82,
+     "fim": 15.12,
+     "p": 0.99
+    },
+    {
+     "w": "outro",
+     "ini": 15.12,
+     "fim": 15.5,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 15.5,
+     "fim": 15.86,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 15.86,
+     "fim": 16.02,
+     "p": 0.9
+    },
+    {
+     "w": "o",
+     "ini": 16.02,
+     "fim": 16.08,
+     "p": 0.99
+    },
+    {
+     "w": "cargo.",
+     "ini": 16.08,
+     "fim": 16.4,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 16.98,
+   "fim": 18.24,
+   "texto": "Secretário da Guerra.",
+   "palavras": [
+    {
+     "w": "Secretário",
+     "ini": 16.98,
+     "fim": 17.66,
+     "p": 0.82
+    },
+    {
+     "w": "da",
+     "ini": 17.66,
+     "fim": 17.82,
+     "p": 0.99
+    },
+    {
+     "w": "Guerra.",
+     "ini": 17.82,
+     "fim": 18.24,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 18.82,
+   "fim": 22.82,
+   "texto": "A plateia não é de generais. São sargentos e capitãs.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 18.82,
+     "fim": 18.92,
+     "p": 0.99
+    },
+    {
+     "w": "plateia",
+     "ini": 18.92,
+     "fim": 19.46,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 19.46,
+     "fim": 19.78,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 19.78,
+     "fim": 20.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 20.02,
+     "fim": 20.12,
+     "p": 1.0
+    },
+    {
+     "w": "generais.",
+     "ini": 20.12,
+     "fim": 20.62,
+     "p": 0.95
+    },
+    {
+     "w": "São",
+     "ini": 21.02,
+     "fim": 21.2,
+     "p": 0.99
+    },
+    {
+     "w": "sargentos",
+     "ini": 21.2,
+     "fim": 22.0,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 22.0,
+     "fim": 22.16,
+     "p": 1.0
+    },
+    {
+     "w": "capitãs.",
+     "ini": 22.16,
+     "fim": 22.82,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 23.16,
+   "fim": 26.8,
+   "texto": "De manhã, o secretário tinha feito exercício físico com a tropa.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 23.16,
+     "fim": 23.32,
+     "p": 0.99
+    },
+    {
+     "w": "manhã,",
+     "ini": 23.32,
+     "fim": 23.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 23.86,
+     "fim": 23.98,
+     "p": 1.0
+    },
+    {
+     "w": "secretário",
+     "ini": 23.98,
+     "fim": 24.48,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 24.48,
+     "fim": 24.68,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 24.68,
+     "fim": 24.96,
+     "p": 1.0
+    },
+    {
+     "w": "exercício",
+     "ini": 24.96,
+     "fim": 25.58,
+     "p": 0.84
+    },
+    {
+     "w": "físico",
+     "ini": 25.58,
+     "fim": 26.14,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 26.14,
+     "fim": 26.28,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.28,
+     "fim": 26.4,
+     "p": 0.99
+    },
+    {
+     "w": "tropa.",
+     "ini": 26.4,
+     "fim": 26.8,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 27.12,
+   "fim": 29.22,
+   "texto": "Na camiseta, isto é guerra.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 27.12,
+     "fim": 27.24,
+     "p": 0.99
+    },
+    {
+     "w": "camiseta,",
+     "ini": 27.24,
+     "fim": 27.76,
+     "p": 0.99
+    },
+    {
+     "w": "isto",
+     "ini": 28.2,
+     "fim": 28.58,
+     "p": 0.6
+    },
+    {
+     "w": "é",
+     "ini": 28.58,
+     "fim": 28.88,
+     "p": 1.0
+    },
+    {
+     "w": "guerra.",
+     "ini": 28.88,
+     "fim": 29.22,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 29.22,
+   "fim": 34.62,
+   "texto": "Um ano antes, no mesmo lugar, ele tinha falado para cúpula das forças armadas.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 29.22,
+     "fim": 29.98,
+     "p": 0.21
+    },
+    {
+     "w": "ano",
+     "ini": 29.98,
+     "fim": 30.18,
+     "p": 1.0
+    },
+    {
+     "w": "antes,",
+     "ini": 30.18,
+     "fim": 30.58,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 30.84,
+     "fim": 30.94,
+     "p": 0.94
+    },
+    {
+     "w": "mesmo",
+     "ini": 30.94,
+     "fim": 31.3,
+     "p": 1.0
+    },
+    {
+     "w": "lugar,",
+     "ini": 31.3,
+     "fim": 31.7,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 32.04,
+     "fim": 32.18,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 32.18,
+     "fim": 32.38,
+     "p": 0.99
+    },
+    {
+     "w": "falado",
+     "ini": 32.38,
+     "fim": 32.82,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 32.82,
+     "fim": 33.0,
+     "p": 0.75
+    },
+    {
+     "w": "cúpula",
+     "ini": 33.0,
+     "fim": 33.58,
+     "p": 0.72
+    },
+    {
+     "w": "das",
+     "ini": 33.58,
+     "fim": 33.8,
+     "p": 0.99
+    },
+    {
+     "w": "forças",
+     "ini": 33.8,
+     "fim": 34.14,
+     "p": 0.79
+    },
+    {
+     "w": "armadas.",
+     "ini": 34.14,
+     "fim": 34.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.16,
+   "fim": 39.38,
+   "texto": "O discurso dura 52 minutos e traz seis anúncios.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 35.16,
+     "fim": 35.28,
+     "p": 0.99
+    },
+    {
+     "w": "discurso",
+     "ini": 35.28,
+     "fim": 35.86,
+     "p": 1.0
+    },
+    {
+     "w": "dura",
+     "ini": 35.86,
+     "fim": 36.16,
+     "p": 0.99
+    },
+    {
+     "w": "52",
+     "ini": 36.16,
+     "fim": 36.9,
+     "p": 0.98
+    },
+    {
+     "w": "minutos",
+     "ini": 36.9,
+     "fim": 37.56,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 37.56,
+     "fim": 38.12,
+     "p": 0.84
+    },
+    {
+     "w": "traz",
+     "ini": 38.12,
+     "fim": 38.32,
+     "p": 0.99
+    },
+    {
+     "w": "seis",
+     "ini": 38.32,
+     "fim": 38.82,
+     "p": 0.68
+    },
+    {
+     "w": "anúncios.",
+     "ini": 38.82,
+     "fim": 39.38,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 39.9,
+   "fim": 43.92,
+   "texto": "O primeiro é um comando militar novo, só para drones e robôs.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 39.9,
+     "fim": 40.02,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 40.02,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 40.36,
+     "fim": 40.66,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 40.66,
+     "fim": 40.78,
+     "p": 0.99
+    },
+    {
+     "w": "comando",
+     "ini": 40.78,
+     "fim": 41.12,
+     "p": 0.98
+    },
+    {
+     "w": "militar",
+     "ini": 41.12,
+     "fim": 41.52,
+     "p": 1.0
+    },
+    {
+     "w": "novo,",
+     "ini": 41.52,
+     "fim": 42.04,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 42.28,
+     "fim": 42.6,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 42.6,
+     "fim": 42.78,
+     "p": 0.94
+    },
+    {
+     "w": "drones",
+     "ini": 42.78,
+     "fim": 43.16,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 43.16,
+     "fim": 43.42,
+     "p": 1.0
+    },
+    {
+     "w": "robôs.",
+     "ini": 43.42,
+     "fim": 43.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 44.26,
+   "fim": 46.78,
+   "texto": "O nome? Comando de Guerra Autônoma.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 44.26,
+     "fim": 44.38,
+     "p": 0.98
+    },
+    {
+     "w": "nome?",
+     "ini": 44.38,
+     "fim": 44.64,
+     "p": 1.0
+    },
+    {
+     "w": "Comando",
+     "ini": 45.14,
+     "fim": 45.64,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 45.64,
+     "fim": 45.84,
+     "p": 1.0
+    },
+    {
+     "w": "Guerra",
+     "ini": 45.84,
+     "fim": 46.12,
+     "p": 0.72
+    },
+    {
+     "w": "Autônoma.",
+     "ini": 46.12,
+     "fim": 46.78,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 47.18,
+   "fim": 48.14,
+   "texto": "A gente volta nele.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 47.18,
+     "fim": 47.32,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 47.32,
+     "fim": 47.46,
+     "p": 1.0
+    },
+    {
+     "w": "volta",
+     "ini": 47.46,
+     "fim": 47.72,
+     "p": 1.0
+    },
+    {
+     "w": "nele.",
+     "ini": 47.72,
+     "fim": 48.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 48.56,
+   "fim": 52.1,
+   "texto": "Tem também uma base nova, energia própria nos quartéis",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 48.56,
+     "fim": 48.66,
+     "p": 0.96
+    },
+    {
+     "w": "também",
+     "ini": 48.66,
+     "fim": 49.04,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 49.04,
+     "fim": 49.28,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 49.28,
+     "fim": 49.7,
+     "p": 0.99
+    },
+    {
+     "w": "nova,",
+     "ini": 49.7,
+     "fim": 50.1,
+     "p": 1.0
+    },
+    {
+     "w": "energia",
+     "ini": 50.4,
+     "fim": 50.82,
+     "p": 1.0
+    },
+    {
+     "w": "própria",
+     "ini": 50.82,
+     "fim": 51.36,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 51.36,
+     "fim": 51.58,
+     "p": 1.0
+    },
+    {
+     "w": "quartéis",
+     "ini": 51.58,
+     "fim": 52.1,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 52.1,
+   "fim": 54.64,
+   "texto": "e um escritório de assuntos religiosos.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 52.1,
+     "fim": 52.58,
+     "p": 0.92
+    },
+    {
+     "w": "um",
+     "ini": 52.58,
+     "fim": 52.68,
+     "p": 0.9
+    },
+    {
+     "w": "escritório",
+     "ini": 52.68,
+     "fim": 53.2,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 53.2,
+     "fim": 53.38,
+     "p": 1.0
+    },
+    {
+     "w": "assuntos",
+     "ini": 53.38,
+     "fim": 53.82,
+     "p": 0.97
+    },
+    {
+     "w": "religiosos.",
+     "ini": 53.82,
+     "fim": 54.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.64,
+   "fim": 59.24,
+   "texto": "E um corte? 20% a menos de generais e almirantes.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 54.64,
+     "fim": 55.22,
+     "p": 0.33
+    },
+    {
+     "w": "um",
+     "ini": 55.22,
+     "fim": 55.32,
+     "p": 0.97
+    },
+    {
+     "w": "corte?",
+     "ini": 55.32,
+     "fim": 56.06,
+     "p": 0.99
+    },
+    {
+     "w": "20",
+     "ini": 56.14,
+     "fim": 56.52,
+     "p": 0.7
+    },
+    {
+     "w": "%",
+     "ini": 56.52,
+     "fim": 57.04,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 57.04,
+     "fim": 57.24,
+     "p": 0.98
+    },
+    {
+     "w": "menos",
+     "ini": 57.24,
+     "fim": 57.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 57.52,
+     "fim": 57.84,
+     "p": 0.98
+    },
+    {
+     "w": "generais",
+     "ini": 57.84,
+     "fim": 58.48,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 58.48,
+     "fim": 58.74,
+     "p": 0.99
+    },
+    {
+     "w": "almirantes.",
+     "ini": 58.74,
+     "fim": 59.24,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 59.82,
+   "fim": 62.62,
+   "texto": "Mas o anúncio que rodou o mundo foi o segundo.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 59.82,
+     "fim": 60.04,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 60.04,
+     "fim": 60.18,
+     "p": 0.97
+    },
+    {
+     "w": "anúncio",
+     "ini": 60.18,
+     "fim": 60.58,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 60.58,
+     "fim": 60.74,
+     "p": 0.99
+    },
+    {
+     "w": "rodou",
+     "ini": 60.74,
+     "fim": 61.26,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 61.26,
+     "fim": 61.44,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 61.44,
+     "fim": 61.72,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 61.72,
+     "fim": 62.12,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 62.12,
+     "fim": 62.24,
+     "p": 0.99
+    },
+    {
+     "w": "segundo.",
+     "ini": 62.24,
+     "fim": 62.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 63.14,
+   "fim": 66.86,
+   "texto": "Hagseff diz que ele olha mais longe, décadas à frente.",
+   "palavras": [
+    {
+     "w": "Hagseff",
+     "ini": 63.14,
+     "fim": 63.74,
+     "p": 0.44
+    },
+    {
+     "w": "diz",
+     "ini": 63.74,
+     "fim": 64.02,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 64.02,
+     "fim": 64.16,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 64.16,
+     "fim": 64.28,
+     "p": 0.99
+    },
+    {
+     "w": "olha",
+     "ini": 64.28,
+     "fim": 64.56,
+     "p": 0.89
+    },
+    {
+     "w": "mais",
+     "ini": 64.56,
+     "fim": 64.98,
+     "p": 0.99
+    },
+    {
+     "w": "longe,",
+     "ini": 64.98,
+     "fim": 65.44,
+     "p": 1.0
+    },
+    {
+     "w": "décadas",
+     "ini": 65.82,
+     "fim": 66.44,
+     "p": 0.96
+    },
+    {
+     "w": "à",
+     "ini": 66.44,
+     "fim": 66.62,
+     "p": 0.67
+    },
+    {
+     "w": "frente.",
+     "ini": 66.62,
+     "fim": 66.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.34,
+   "fim": 71.34,
+   "texto": "Para ele, o pentágono não pode prever sozinho a Guerra do Futuro.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 67.34,
+     "fim": 67.5,
+     "p": 0.84
+    },
+    {
+     "w": "ele,",
+     "ini": 67.5,
+     "fim": 67.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 68.04,
+     "fim": 68.12,
+     "p": 0.99
+    },
+    {
+     "w": "pentágono",
+     "ini": 68.12,
+     "fim": 68.66,
+     "p": 0.68
+    },
+    {
+     "w": "não",
+     "ini": 68.66,
+     "fim": 68.96,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 68.96,
+     "fim": 69.36,
+     "p": 1.0
+    },
+    {
+     "w": "prever",
+     "ini": 69.36,
+     "fim": 69.74,
+     "p": 0.98
+    },
+    {
+     "w": "sozinho",
+     "ini": 69.74,
+     "fim": 70.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 70.34,
+     "fim": 70.5,
+     "p": 0.79
+    },
+    {
+     "w": "Guerra",
+     "ini": 70.5,
+     "fim": 70.74,
+     "p": 0.42
+    },
+    {
+     "w": "do",
+     "ini": 70.74,
+     "fim": 70.9,
+     "p": 1.0
+    },
+    {
+     "w": "Futuro.",
+     "ini": 70.9,
+     "fim": 71.34,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 71.68,
+   "fim": 77.52,
+   "texto": "O motivo, segundo o secretário, lá dentro as mesmas pessoas perguntam e respondem.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 71.68,
+     "fim": 71.84,
+     "p": 0.99
+    },
+    {
+     "w": "motivo,",
+     "ini": 71.84,
+     "fim": 72.16,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 72.42,
+     "fim": 72.78,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 72.78,
+     "fim": 72.94,
+     "p": 0.99
+    },
+    {
+     "w": "secretário,",
+     "ini": 72.94,
+     "fim": 73.48,
+     "p": 0.98
+    },
+    {
+     "w": "lá",
+     "ini": 73.84,
+     "fim": 73.98,
+     "p": 0.93
+    },
+    {
+     "w": "dentro",
+     "ini": 73.98,
+     "fim": 74.38,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 74.38,
+     "fim": 74.86,
+     "p": 0.72
+    },
+    {
+     "w": "mesmas",
+     "ini": 74.86,
+     "fim": 75.32,
+     "p": 0.99
+    },
+    {
+     "w": "pessoas",
+     "ini": 75.32,
+     "fim": 75.82,
+     "p": 1.0
+    },
+    {
+     "w": "perguntam",
+     "ini": 75.82,
+     "fim": 76.7,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 76.7,
+     "fim": 76.96,
+     "p": 1.0
+    },
+    {
+     "w": "respondem.",
+     "ini": 76.96,
+     "fim": 77.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 77.84,
+   "fim": 79.84,
+   "texto": "Por isso, ele chama a gente de fora.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 77.84,
+     "fim": 78.04,
+     "p": 1.0
+    },
+    {
+     "w": "isso,",
+     "ini": 78.04,
+     "fim": 78.3,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 78.48,
+     "fim": 78.68,
+     "p": 0.99
+    },
+    {
+     "w": "chama",
+     "ini": 78.68,
+     "fim": 79.0,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 79.0,
+     "fim": 79.12,
+     "p": 0.95
+    },
+    {
+     "w": "gente",
+     "ini": 79.12,
+     "fim": 79.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 79.32,
+     "fim": 79.52,
+     "p": 1.0
+    },
+    {
+     "w": "fora.",
+     "ini": 79.52,
+     "fim": 79.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 80.26,
+   "fim": 83.8,
+   "texto": "O estudo, diz Hagseff, é futurista de propósito.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 80.26,
+     "fim": 80.4,
+     "p": 0.95
+    },
+    {
+     "w": "estudo,",
+     "ini": 80.4,
+     "fim": 80.86,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 80.98,
+     "fim": 81.18,
+     "p": 0.99
+    },
+    {
+     "w": "Hagseff,",
+     "ini": 81.18,
+     "fim": 81.8,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 82.04,
+     "fim": 82.18,
+     "p": 0.99
+    },
+    {
+     "w": "futurista",
+     "ini": 82.18,
+     "fim": 82.86,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 82.86,
+     "fim": 83.04,
+     "p": 0.98
+    },
+    {
+     "w": "propósito.",
+     "ini": 83.04,
+     "fim": 83.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 83.8,
+   "fim": 86.34,
+   "texto": "O prazo é de 120 dias.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 83.8,
+     "fim": 84.34,
+     "p": 0.39
+    },
+    {
+     "w": "prazo",
+     "ini": 84.34,
+     "fim": 84.8,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 84.8,
+     "fim": 85.0,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 85.0,
+     "fim": 85.12,
+     "p": 0.99
+    },
+    {
+     "w": "120",
+     "ini": 85.12,
+     "fim": 85.84,
+     "p": 0.95
+    },
+    {
+     "w": "dias.",
+     "ini": 85.84,
+     "fim": 86.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 86.78,
+   "fim": 90.06,
+   "texto": "Vence em 28 de janeiro de 2027.",
+   "palavras": [
+    {
+     "w": "Vence",
+     "ini": 86.78,
+     "fim": 87.22,
+     "p": 0.82
+    },
+    {
+     "w": "em",
+     "ini": 87.22,
+     "fim": 87.56,
+     "p": 0.97
+    },
+    {
+     "w": "28",
+     "ini": 87.56,
+     "fim": 88.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 88.12,
+     "fim": 88.44,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 88.44,
+     "fim": 88.9,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 88.9,
+     "fim": 89.08,
+     "p": 1.0
+    },
+    {
+     "w": "2027.",
+     "ini": 89.08,
+     "fim": 90.06,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 90.62,
+   "fim": 94.4,
+   "texto": "No fim, sai um relatório público e um anexo secreto.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 90.62,
+     "fim": 90.8,
+     "p": 0.99
+    },
+    {
+     "w": "fim,",
+     "ini": 90.8,
+     "fim": 91.06,
+     "p": 1.0
+    },
+    {
+     "w": "sai",
+     "ini": 91.34,
+     "fim": 91.52,
+     "p": 0.66
+    },
+    {
+     "w": "um",
+     "ini": 91.52,
+     "fim": 91.66,
+     "p": 1.0
+    },
+    {
+     "w": "relatório",
+     "ini": 91.66,
+     "fim": 92.12,
+     "p": 0.99
+    },
+    {
+     "w": "público",
+     "ini": 92.12,
+     "fim": 92.6,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 92.6,
+     "fim": 93.06,
+     "p": 0.76
+    },
+    {
+     "w": "um",
+     "ini": 93.06,
+     "fim": 93.18,
+     "p": 0.99
+    },
+    {
+     "w": "anexo",
+     "ini": 93.18,
+     "fim": 93.72,
+     "p": 0.98
+    },
+    {
+     "w": "secreto.",
+     "ini": 93.72,
+     "fim": 94.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.74,
+   "fim": 98.86,
+   "texto": "E a primeira reunião acontece ali mesmo, logo depois do discurso,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 94.74,
+     "fim": 94.84,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 94.84,
+     "fim": 94.9,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 94.9,
+     "fim": 95.22,
+     "p": 0.99
+    },
+    {
+     "w": "reunião",
+     "ini": 95.22,
+     "fim": 95.72,
+     "p": 1.0
+    },
+    {
+     "w": "acontece",
+     "ini": 95.72,
+     "fim": 96.36,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 96.36,
+     "fim": 96.84,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo,",
+     "ini": 96.84,
+     "fim": 97.22,
+     "p": 0.99
+    },
+    {
+     "w": "logo",
+     "ini": 97.44,
+     "fim": 97.78,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 97.78,
+     "fim": 98.16,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 98.16,
+     "fim": 98.32,
+     "p": 1.0
+    },
+    {
+     "w": "discurso,",
+     "ini": 98.32,
+     "fim": 98.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.16,
+   "fim": 103.92,
+   "texto": "numa sala protegida contra a escuta a menos de 200 metros do palco.",
+   "palavras": [
+    {
+     "w": "numa",
+     "ini": 99.16,
+     "fim": 99.34,
+     "p": 0.84
+    },
+    {
+     "w": "sala",
+     "ini": 99.34,
+     "fim": 99.7,
+     "p": 1.0
+    },
+    {
+     "w": "protegida",
+     "ini": 99.7,
+     "fim": 100.46,
+     "p": 1.0
+    },
+    {
+     "w": "contra",
+     "ini": 100.46,
+     "fim": 100.72,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 100.72,
+     "fim": 100.9,
+     "p": 0.36
+    },
+    {
+     "w": "escuta",
+     "ini": 100.9,
+     "fim": 101.24,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 101.24,
+     "fim": 101.66,
+     "p": 0.68
+    },
+    {
+     "w": "menos",
+     "ini": 101.66,
+     "fim": 101.9,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 101.9,
+     "fim": 102.2,
+     "p": 0.98
+    },
+    {
+     "w": "200",
+     "ini": 102.2,
+     "fim": 102.66,
+     "p": 0.95
+    },
+    {
+     "w": "metros",
+     "ini": 102.66,
+     "fim": 103.22,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 103.22,
+     "fim": 103.52,
+     "p": 0.99
+    },
+    {
+     "w": "palco.",
+     "ini": 103.52,
+     "fim": 103.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 104.24,
+   "fim": 108.18,
+   "texto": "No dia seguinte, já tem a segunda, com dois senadores na mesa.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 104.24,
+     "fim": 104.42,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 104.42,
+     "fim": 104.6,
+     "p": 1.0
+    },
+    {
+     "w": "seguinte,",
+     "ini": 104.6,
+     "fim": 104.94,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 105.3,
+     "fim": 105.48,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 105.48,
+     "fim": 105.66,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 105.66,
+     "fim": 105.74,
+     "p": 1.0
+    },
+    {
+     "w": "segunda,",
+     "ini": 105.74,
+     "fim": 106.1,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 106.5,
+     "fim": 106.72,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 106.72,
+     "fim": 107.1,
+     "p": 0.91
+    },
+    {
+     "w": "senadores",
+     "ini": 107.1,
+     "fim": 107.6,
+     "p": 0.97
+    },
+    {
+     "w": "na",
+     "ini": 107.6,
+     "fim": 107.86,
+     "p": 1.0
+    },
+    {
+     "w": "mesa.",
+     "ini": 107.86,
+     "fim": 108.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 108.48,
+   "fim": 111.04,
+   "texto": "Agora, o que o projeto Meridian não é?",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 108.48,
+     "fim": 108.92,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 109.22,
+     "fim": 109.3,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 109.3,
+     "fim": 109.4,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 109.4,
+     "fim": 109.5,
+     "p": 0.99
+    },
+    {
+     "w": "projeto",
+     "ini": 109.5,
+     "fim": 109.76,
+     "p": 0.89
+    },
+    {
+     "w": "Meridian",
+     "ini": 109.76,
+     "fim": 110.34,
+     "p": 0.89
+    },
+    {
+     "w": "não",
+     "ini": 110.34,
+     "fim": 110.74,
+     "p": 0.97
+    },
+    {
+     "w": "é?",
+     "ini": 110.74,
+     "fim": 111.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 111.04,
+   "fim": 112.5,
+   "texto": "Não é um comando.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 111.04,
+     "fim": 111.66,
+     "p": 0.44
+    },
+    {
+     "w": "é",
+     "ini": 111.66,
+     "fim": 111.94,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 111.94,
+     "fim": 112.02,
+     "p": 0.99
+    },
+    {
+     "w": "comando.",
+     "ini": 112.02,
+     "fim": 112.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 112.84,
+   "fim": 114.86,
+   "texto": "Nenhum dos três manda em tropa.",
+   "palavras": [
+    {
+     "w": "Nenhum",
+     "ini": 112.84,
+     "fim": 113.26,
+     "p": 0.8
+    },
+    {
+     "w": "dos",
+     "ini": 113.26,
+     "fim": 113.46,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 113.46,
+     "fim": 113.82,
+     "p": 0.88
+    },
+    {
+     "w": "manda",
+     "ini": 113.82,
+     "fim": 114.34,
+     "p": 0.93
+    },
+    {
+     "w": "em",
+     "ini": 114.34,
+     "fim": 114.44,
+     "p": 0.52
+    },
+    {
+     "w": "tropa.",
+     "ini": 114.44,
+     "fim": 114.86,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 115.3,
+   "fim": 116.62,
+   "texto": "Não é um programa de armas.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 115.3,
+     "fim": 115.44,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 115.44,
+     "fim": 115.68,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 115.68,
+     "fim": 115.78,
+     "p": 1.0
+    },
+    {
+     "w": "programa",
+     "ini": 115.78,
+     "fim": 116.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 116.12,
+     "fim": 116.36,
+     "p": 1.0
+    },
+    {
+     "w": "armas.",
+     "ini": 116.36,
+     "fim": 116.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 117.16,
+   "fim": 117.92,
+   "texto": "É um estudo.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 117.16,
+     "fim": 117.3,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 117.3,
+     "fim": 117.42,
+     "p": 0.99
+    },
+    {
+     "w": "estudo.",
+     "ini": 117.42,
+     "fim": 117.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 118.4,
+   "fim": 119.8,
+   "texto": "O próprio Hagseff avisou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 118.4,
+     "fim": 118.52,
+     "p": 0.98
+    },
+    {
+     "w": "próprio",
+     "ini": 118.52,
+     "fim": 118.86,
+     "p": 1.0
+    },
+    {
+     "w": "Hagseff",
+     "ini": 118.86,
+     "fim": 119.4,
+     "p": 0.36
+    },
+    {
+     "w": "avisou.",
+     "ini": 119.4,
+     "fim": 119.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 120.22,
+   "fim": 123.12,
+   "texto": "Não é para escrever estratégia nem política nova.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 120.22,
+     "fim": 120.38,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 120.38,
+     "fim": 120.6,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 120.6,
+     "fim": 120.72,
+     "p": 0.7
+    },
+    {
+     "w": "escrever",
+     "ini": 120.72,
+     "fim": 121.1,
+     "p": 1.0
+    },
+    {
+     "w": "estratégia",
+     "ini": 121.1,
+     "fim": 121.98,
+     "p": 0.97
+    },
+    {
+     "w": "nem",
+     "ini": 121.98,
+     "fim": 122.28,
+     "p": 0.84
+    },
+    {
+     "w": "política",
+     "ini": 122.28,
+     "fim": 122.74,
+     "p": 1.0
+    },
+    {
+     "w": "nova.",
+     "ini": 122.74,
+     "fim": 123.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 123.54,
+   "fim": 125.18,
+   "texto": "É para apontar duas coisas.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 123.54,
+     "fim": 123.66,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 123.66,
+     "fim": 123.78,
+     "p": 0.91
+    },
+    {
+     "w": "apontar",
+     "ini": 123.78,
+     "fim": 124.26,
+     "p": 1.0
+    },
+    {
+     "w": "duas",
+     "ini": 124.26,
+     "fim": 124.64,
+     "p": 0.98
+    },
+    {
+     "w": "coisas.",
+     "ini": 124.64,
+     "fim": 125.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 125.68,
+   "fim": 128.68,
+   "texto": "Em que terrenos os Estados Unidos precisam mandar?",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 125.68,
+     "fim": 125.82,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 125.82,
+     "fim": 126.0,
+     "p": 0.99
+    },
+    {
+     "w": "terrenos",
+     "ini": 126.0,
+     "fim": 126.64,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 126.64,
+     "fim": 126.8,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 126.8,
+     "fim": 127.08,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos",
+     "ini": 127.08,
+     "fim": 127.54,
+     "p": 0.99
+    },
+    {
+     "w": "precisam",
+     "ini": 127.54,
+     "fim": 128.26,
+     "p": 1.0
+    },
+    {
+     "w": "mandar?",
+     "ini": 128.26,
+     "fim": 128.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 129.24,
+   "fim": 131.8,
+   "texto": "E que capacidades precisam dominar?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 129.24,
+     "fim": 129.32,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 129.32,
+     "fim": 129.54,
+     "p": 0.98
+    },
+    {
+     "w": "capacidades",
+     "ini": 129.54,
+     "fim": 130.34,
+     "p": 1.0
+    },
+    {
+     "w": "precisam",
+     "ini": 130.34,
+     "fim": 131.08,
+     "p": 1.0
+    },
+    {
+     "w": "dominar?",
+     "ini": 131.08,
+     "fim": 131.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 132.3,
+   "fim": 136.0,
+   "texto": "O horizonte, segundo o pentágono, é de 10 a 20 anos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 132.3,
+     "fim": 132.42,
+     "p": 0.99
+    },
+    {
+     "w": "horizonte,",
+     "ini": 132.42,
+     "fim": 133.0,
+     "p": 0.83
+    },
+    {
+     "w": "segundo",
+     "ini": 133.14,
+     "fim": 133.46,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 133.46,
+     "fim": 133.64,
+     "p": 0.79
+    },
+    {
+     "w": "pentágono,",
+     "ini": 133.64,
+     "fim": 134.12,
+     "p": 0.65
+    },
+    {
+     "w": "é",
+     "ini": 134.4,
+     "fim": 134.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 134.48,
+     "fim": 134.58,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 134.58,
+     "fim": 135.04,
+     "p": 0.64
+    },
+    {
+     "w": "a",
+     "ini": 135.04,
+     "fim": 135.26,
+     "p": 0.96
+    },
+    {
+     "w": "20",
+     "ini": 135.26,
+     "fim": 135.58,
+     "p": 1.0
+    },
+    {
+     "w": "anos.",
+     "ini": 135.58,
+     "fim": 136.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 136.46,
+   "fim": 139.2,
+   "texto": "E quem chefia o estudo não é nenhum dos três.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 136.46,
+     "fim": 136.64,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 136.64,
+     "fim": 136.8,
+     "p": 0.99
+    },
+    {
+     "w": "chefia",
+     "ini": 136.8,
+     "fim": 137.28,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 137.28,
+     "fim": 137.38,
+     "p": 0.98
+    },
+    {
+     "w": "estudo",
+     "ini": 137.38,
+     "fim": 137.8,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 137.8,
+     "fim": 138.18,
+     "p": 0.86
+    },
+    {
+     "w": "é",
+     "ini": 138.18,
+     "fim": 138.36,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 138.36,
+     "fim": 138.7,
+     "p": 0.97
+    },
+    {
+     "w": "dos",
+     "ini": 138.7,
+     "fim": 138.9,
+     "p": 1.0
+    },
+    {
+     "w": "três.",
+     "ini": 138.9,
+     "fim": 139.2,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 139.2,
+   "fim": 143.16,
+   "texto": "É Emil Michael, o diretor de tecnologia do pentágono.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 139.2,
+     "fim": 139.84,
+     "p": 0.41
+    },
+    {
+     "w": "Emil",
+     "ini": 139.84,
+     "fim": 140.22,
+     "p": 0.55
+    },
+    {
+     "w": "Michael,",
+     "ini": 140.22,
+     "fim": 140.64,
+     "p": 0.72
+    },
+    {
+     "w": "o",
+     "ini": 141.06,
+     "fim": 141.12,
+     "p": 0.89
+    },
+    {
+     "w": "diretor",
+     "ini": 141.12,
+     "fim": 141.56,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 141.56,
+     "fim": 141.76,
+     "p": 0.98
+    },
+    {
+     "w": "tecnologia",
+     "ini": 141.76,
+     "fim": 142.38,
+     "p": 0.8
+    },
+    {
+     "w": "do",
+     "ini": 142.38,
+     "fim": 142.58,
+     "p": 0.99
+    },
+    {
+     "w": "pentágono.",
+     "ini": 142.58,
+     "fim": 143.16,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 143.5,
+   "fim": 145.22,
+   "texto": "Ele veio do Vale do Silício.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 143.5,
+     "fim": 143.68,
+     "p": 0.99
+    },
+    {
+     "w": "veio",
+     "ini": 143.68,
+     "fim": 143.96,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 143.96,
+     "fim": 144.16,
+     "p": 0.99
+    },
+    {
+     "w": "Vale",
+     "ini": 144.16,
+     "fim": 144.52,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 144.52,
+     "fim": 144.7,
+     "p": 0.97
+    },
+    {
+     "w": "Silício.",
+     "ini": 144.7,
+     "fim": 145.22,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 145.6,
+   "fim": 146.7,
+   "texto": "Foi executivo do Uber.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 145.6,
+     "fim": 145.64,
+     "p": 0.98
+    },
+    {
+     "w": "executivo",
+     "ini": 145.64,
+     "fim": 146.26,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 146.26,
+     "fim": 146.42,
+     "p": 0.99
+    },
+    {
+     "w": "Uber.",
+     "ini": 146.42,
+     "fim": 146.7,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 147.22,
+   "fim": 150.16,
+   "texto": "Em 2025, o Senado aprovou o nome dele.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 147.22,
+     "fim": 147.32,
+     "p": 0.99
+    },
+    {
+     "w": "2025,",
+     "ini": 147.32,
+     "fim": 147.94,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 148.58,
+     "fim": 148.64,
+     "p": 0.99
+    },
+    {
+     "w": "Senado",
+     "ini": 148.64,
+     "fim": 149.04,
+     "p": 0.8
+    },
+    {
+     "w": "aprovou",
+     "ini": 149.04,
+     "fim": 149.6,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 149.6,
+     "fim": 149.72,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 149.72,
+     "fim": 149.84,
+     "p": 1.0
+    },
+    {
+     "w": "dele.",
+     "ini": 149.84,
+     "fim": 150.16,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 150.52,
+   "fim": 153.08,
+   "texto": "Foi por 54 votos a 43.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 150.52,
+     "fim": 150.66,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 150.66,
+     "fim": 150.84,
+     "p": 1.0
+    },
+    {
+     "w": "54",
+     "ini": 150.84,
+     "fim": 151.52,
+     "p": 0.92
+    },
+    {
+     "w": "votos",
+     "ini": 151.52,
+     "fim": 152.42,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 152.42,
+     "fim": 152.56,
+     "p": 0.89
+    },
+    {
+     "w": "43.",
+     "ini": 152.56,
+     "fim": 153.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 153.92,
+   "fim": 156.64,
+   "texto": "Quem escreve o relatório também não são os três.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 153.92,
+     "fim": 154.08,
+     "p": 0.99
+    },
+    {
+     "w": "escreve",
+     "ini": 154.08,
+     "fim": 154.6,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 154.6,
+     "fim": 154.68,
+     "p": 0.99
+    },
+    {
+     "w": "relatório",
+     "ini": 154.68,
+     "fim": 155.22,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 155.22,
+     "fim": 155.64,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 155.64,
+     "fim": 156.0,
+     "p": 1.0
+    },
+    {
+     "w": "são",
+     "ini": 156.0,
+     "fim": 156.26,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 156.26,
+     "fim": 156.44,
+     "p": 1.0
+    },
+    {
+     "w": "três.",
+     "ini": 156.44,
+     "fim": 156.64,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 157.18,
+   "fim": 161.76,
+   "texto": "É a MITRE, uma entidade sem fins lucrativos que faz pesquisa para o governo.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 157.18,
+     "fim": 157.32,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 157.32,
+     "fim": 157.4,
+     "p": 0.95
+    },
+    {
+     "w": "MITRE,",
+     "ini": 157.4,
+     "fim": 157.92,
+     "p": 0.73
+    },
+    {
+     "w": "uma",
+     "ini": 158.22,
+     "fim": 158.36,
+     "p": 1.0
+    },
+    {
+     "w": "entidade",
+     "ini": 158.36,
+     "fim": 158.82,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 158.82,
+     "fim": 159.16,
+     "p": 0.95
+    },
+    {
+     "w": "fins",
+     "ini": 159.16,
+     "fim": 159.46,
+     "p": 0.99
+    },
+    {
+     "w": "lucrativos",
+     "ini": 159.46,
+     "fim": 160.18,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 160.18,
+     "fim": 160.42,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 160.42,
+     "fim": 160.58,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisa",
+     "ini": 160.58,
+     "fim": 161.2,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 161.2,
+     "fim": 161.32,
+     "p": 0.75
+    },
+    {
+     "w": "o",
+     "ini": 161.32,
+     "fim": 161.4,
+     "p": 1.0
+    },
+    {
+     "w": "governo.",
+     "ini": 161.4,
+     "fim": 161.76,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 162.22,
+   "fim": 165.06,
+   "texto": "O texto público pode ter até 30 páginas.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 162.22,
+     "fim": 162.34,
+     "p": 1.0
+    },
+    {
+     "w": "texto",
+     "ini": 162.34,
+     "fim": 162.58,
+     "p": 0.99
+    },
+    {
+     "w": "público",
+     "ini": 162.58,
+     "fim": 163.02,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 163.02,
+     "fim": 163.44,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 163.44,
+     "fim": 163.7,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 163.7,
+     "fim": 163.92,
+     "p": 1.0
+    },
+    {
+     "w": "30",
+     "ini": 163.92,
+     "fim": 164.38,
+     "p": 0.96
+    },
+    {
+     "w": "páginas.",
+     "ini": 164.38,
+     "fim": 165.06,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "texto": "Hoje, uma revisão de alto escalão dentro do próprio pentágono. A segunda tecnologia é a energia dirigida. Em português claro, laser.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.18,
+   "texto": "Hoje, uma revisão de alto escalão dentro do próprio pentágono.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 0.0,
+     "fim": 0.3,
+     "p": 0.96
+    },
+    {
+     "w": "uma",
+     "ini": 0.6,
+     "fim": 0.74,
+     "p": 1.0
+    },
+    {
+     "w": "revisão",
+     "ini": 0.74,
+     "fim": 1.24,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.24,
+     "fim": 1.42,
+     "p": 1.0
+    },
+    {
+     "w": "alto",
+     "ini": 1.42,
+     "fim": 1.7,
+     "p": 0.68
+    },
+    {
+     "w": "escalão",
+     "ini": 1.7,
+     "fim": 2.26,
+     "p": 0.96
+    },
+    {
+     "w": "dentro",
+     "ini": 2.26,
+     "fim": 2.78,
+     "p": 0.91
+    },
+    {
+     "w": "do",
+     "ini": 2.78,
+     "fim": 3.08,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 3.08,
+     "fim": 3.5,
+     "p": 1.0
+    },
+    {
+     "w": "pentágono.",
+     "ini": 3.5,
+     "fim": 4.18,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 4.64,
+   "fim": 7.66,
+   "texto": "A segunda tecnologia é a energia dirigida.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 4.64,
+     "fim": 4.78,
+     "p": 1.0
+    },
+    {
+     "w": "segunda",
+     "ini": 4.78,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "tecnologia",
+     "ini": 5.06,
+     "fim": 5.82,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 5.82,
+     "fim": 6.2,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.2,
+     "fim": 6.32,
+     "p": 0.99
+    },
+    {
+     "w": "energia",
+     "ini": 6.32,
+     "fim": 6.84,
+     "p": 0.94
+    },
+    {
+     "w": "dirigida.",
+     "ini": 6.84,
+     "fim": 7.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.16,
+   "fim": 9.84,
+   "texto": "Em português claro, laser.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 8.16,
+     "fim": 8.22,
+     "p": 1.0
+    },
+    {
+     "w": "português",
+     "ini": 8.22,
+     "fim": 8.68,
+     "p": 0.97
+    },
+    {
+     "w": "claro,",
+     "ini": 8.68,
+     "fim": 8.98,
+     "p": 0.95
+    },
+    {
+     "w": "laser.",
+     "ini": 9.46,
+     "fim": 9.84,
+     "p": 0.68
+    }
+   ]
+  }
+ ]
+}

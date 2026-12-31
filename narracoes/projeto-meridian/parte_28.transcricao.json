@@ -1,0 +1,120 @@
+{
+ "texto": "Conta nos comentários e se inscreve que a gente segue contando o que tem por trás da notícia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.46,
+   "texto": "Conta nos comentários e se inscreve que a gente segue contando o que tem por trás da notícia.",
+   "palavras": [
+    {
+     "w": "Conta",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.98
+    },
+    {
+     "w": "nos",
+     "ini": 0.28,
+     "fim": 0.38,
+     "p": 0.99
+    },
+    {
+     "w": "comentários",
+     "ini": 0.38,
+     "fim": 0.9,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 0.9,
+     "fim": 1.48,
+     "p": 0.84
+    },
+    {
+     "w": "se",
+     "ini": 1.48,
+     "fim": 1.56,
+     "p": 1.0
+    },
+    {
+     "w": "inscreve",
+     "ini": 1.56,
+     "fim": 2.12,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 2.12,
+     "fim": 2.42,
+     "p": 0.57
+    },
+    {
+     "w": "a",
+     "ini": 2.42,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 2.48,
+     "fim": 2.66,
+     "p": 1.0
+    },
+    {
+     "w": "segue",
+     "ini": 2.66,
+     "fim": 3.12,
+     "p": 0.99
+    },
+    {
+     "w": "contando",
+     "ini": 3.12,
+     "fim": 3.72,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 3.72,
+     "fim": 3.84,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 3.84,
+     "fim": 3.94,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 3.94,
+     "fim": 4.2,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 4.2,
+     "fim": 4.44,
+     "p": 1.0
+    },
+    {
+     "w": "trás",
+     "ini": 4.44,
+     "fim": 4.78,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 4.78,
+     "fim": 4.94,
+     "p": 1.0
+    },
+    {
+     "w": "notícia.",
+     "ini": 4.94,
+     "fim": 5.46,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2057 @@
+{
+ "texto": "Prometeu. Era candidato à presidente e deu até prazo, 2020. Perdeu a disputa dentro do próprio partido, e a base não saiu. Tem outro capítulo na biografia dele. Em 1995, com Gwingritch no comando da Câmara, o Congresso fechou um escritório. Era o que avaliava tecnologia para os parlamentares. Tinha quase 200 especialistas. Agora, 31 anos depois, ele ajuda a avaliar tecnologia para o Pentágono. Quem fez a ligação foi a imprensa americana de defesa. E o que Gwingritch diz do projeto? Que conhecer a arma do futuro é só o começo. O que importa é como usar, porque usar e como definir o sucesso. Um registro. A ação na justiça, que vem aí, não aponta a interesse financeiro dele. E o que esse grupo vai estudar? O Pentágono cita cinco tecnologias. Inteligência artificial, sistemas autônomos, robótica, energia dirigida e biotecnologia. E os terrenos vão do subsolo ao espaço em volta da Lua. Parece ficção. Então vamos ver três dessas coisas no mundo de hoje. A primeira. A máquina que age sozinha. O campo de prova é a guerra da Ucrânia. O governo ucraniano fez uma conta em março de 2026. De cada 100 baixas russas que ele registrou, 96 foram por drone. É um número de um dos lados da guerra, mas dá a medida. A Ucrânia diz que hoje fabrica 10 milhões de drones por ano. No Congresso americano, a lição da Ucrânia virou argumento pro comando novo. E aqui entra uma regra que pouca gente conhece. Desde 2012, o Pentágono tem uma norma para a arma autônoma. Pela norma, a arma autônoma é a que escolhe o alvo e ataca, sem nova ordem de uma pessoa. A norma não proíbe esse tipo de arma. Ela exige níveis apropriados de julgamento humano. A crítica de entidades de direitos humanos, ninguém definiu o que é apropriado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.56,
+   "texto": "Prometeu. Era candidato à presidente e deu até prazo, 2020.",
+   "palavras": [
+    {
+     "w": "Prometeu.",
+     "ini": 0.0,
+     "fim": 0.6,
+     "p": 0.86
+    },
+    {
+     "w": "Era",
+     "ini": 1.0,
+     "fim": 1.2,
+     "p": 1.0
+    },
+    {
+     "w": "candidato",
+     "ini": 1.2,
+     "fim": 1.78,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 1.78,
+     "fim": 1.94,
+     "p": 0.65
+    },
+    {
+     "w": "presidente",
+     "ini": 1.94,
+     "fim": 2.28,
+     "p": 0.9
+    },
+    {
+     "w": "e",
+     "ini": 2.28,
+     "fim": 2.92,
+     "p": 0.74
+    },
+    {
+     "w": "deu",
+     "ini": 2.92,
+     "fim": 3.06,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 3.06,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "prazo,",
+     "ini": 3.24,
+     "fim": 3.7,
+     "p": 0.99
+    },
+    {
+     "w": "2020.",
+     "ini": 4.06,
+     "fim": 4.56,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 5.5,
+   "fim": 9.86,
+   "texto": "Perdeu a disputa dentro do próprio partido, e a base não saiu.",
+   "palavras": [
+    {
+     "w": "Perdeu",
+     "ini": 5.5,
+     "fim": 5.84,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 5.84,
+     "fim": 5.9,
+     "p": 0.95
+    },
+    {
+     "w": "disputa",
+     "ini": 5.9,
+     "fim": 6.42,
+     "p": 1.0
+    },
+    {
+     "w": "dentro",
+     "ini": 6.42,
+     "fim": 6.78,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 6.78,
+     "fim": 7.02,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 7.02,
+     "fim": 7.44,
+     "p": 1.0
+    },
+    {
+     "w": "partido,",
+     "ini": 7.44,
+     "fim": 7.84,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 8.34,
+     "fim": 8.52,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 8.52,
+     "fim": 8.62,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 8.62,
+     "fim": 8.96,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 8.96,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "saiu.",
+     "ini": 9.42,
+     "fim": 9.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.32,
+   "fim": 16.52,
+   "texto": "Tem outro capítulo na biografia dele. Em 1995, com Gwingritch no comando da Câmara,",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 10.32,
+     "fim": 10.5,
+     "p": 0.97
+    },
+    {
+     "w": "outro",
+     "ini": 10.5,
+     "fim": 10.74,
+     "p": 1.0
+    },
+    {
+     "w": "capítulo",
+     "ini": 10.74,
+     "fim": 11.32,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 11.32,
+     "fim": 11.48,
+     "p": 1.0
+    },
+    {
+     "w": "biografia",
+     "ini": 11.48,
+     "fim": 12.02,
+     "p": 1.0
+    },
+    {
+     "w": "dele.",
+     "ini": 12.02,
+     "fim": 12.28,
+     "p": 1.0
+    },
+    {
+     "w": "Em",
+     "ini": 12.72,
+     "fim": 12.92,
+     "p": 1.0
+    },
+    {
+     "w": "1995,",
+     "ini": 12.92,
+     "fim": 14.0,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 14.7,
+     "fim": 14.86,
+     "p": 1.0
+    },
+    {
+     "w": "Gwingritch",
+     "ini": 14.86,
+     "fim": 15.46,
+     "p": 0.48
+    },
+    {
+     "w": "no",
+     "ini": 15.46,
+     "fim": 15.62,
+     "p": 0.98
+    },
+    {
+     "w": "comando",
+     "ini": 15.62,
+     "fim": 15.96,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 15.96,
+     "fim": 16.1,
+     "p": 0.99
+    },
+    {
+     "w": "Câmara,",
+     "ini": 16.1,
+     "fim": 16.52,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 16.88,
+   "fim": 21.56,
+   "texto": "o Congresso fechou um escritório. Era o que avaliava tecnologia para os parlamentares.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 16.88,
+     "fim": 16.94,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 16.94,
+     "fim": 17.34,
+     "p": 0.88
+    },
+    {
+     "w": "fechou",
+     "ini": 17.34,
+     "fim": 17.86,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 17.86,
+     "fim": 17.98,
+     "p": 0.96
+    },
+    {
+     "w": "escritório.",
+     "ini": 17.98,
+     "fim": 18.58,
+     "p": 0.99
+    },
+    {
+     "w": "Era",
+     "ini": 18.9,
+     "fim": 19.06,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 19.06,
+     "fim": 19.18,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 19.18,
+     "fim": 19.22,
+     "p": 1.0
+    },
+    {
+     "w": "avaliava",
+     "ini": 19.22,
+     "fim": 19.76,
+     "p": 0.89
+    },
+    {
+     "w": "tecnologia",
+     "ini": 19.76,
+     "fim": 20.52,
+     "p": 0.94
+    },
+    {
+     "w": "para",
+     "ini": 20.52,
+     "fim": 20.78,
+     "p": 0.74
+    },
+    {
+     "w": "os",
+     "ini": 20.78,
+     "fim": 20.92,
+     "p": 0.99
+    },
+    {
+     "w": "parlamentares.",
+     "ini": 20.92,
+     "fim": 21.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.0,
+   "fim": 24.04,
+   "texto": "Tinha quase 200 especialistas.",
+   "palavras": [
+    {
+     "w": "Tinha",
+     "ini": 22.0,
+     "fim": 22.18,
+     "p": 0.97
+    },
+    {
+     "w": "quase",
+     "ini": 22.18,
+     "fim": 22.52,
+     "p": 1.0
+    },
+    {
+     "w": "200",
+     "ini": 22.52,
+     "fim": 23.06,
+     "p": 0.91
+    },
+    {
+     "w": "especialistas.",
+     "ini": 23.06,
+     "fim": 24.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.04,
+   "fim": 29.7,
+   "texto": "Agora, 31 anos depois, ele ajuda a avaliar tecnologia para o Pentágono.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 24.04,
+     "fim": 24.88,
+     "p": 0.35
+    },
+    {
+     "w": "31",
+     "ini": 25.3,
+     "fim": 25.72,
+     "p": 0.96
+    },
+    {
+     "w": "anos",
+     "ini": 25.72,
+     "fim": 26.04,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 26.04,
+     "fim": 26.44,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 26.94,
+     "fim": 27.06,
+     "p": 0.99
+    },
+    {
+     "w": "ajuda",
+     "ini": 27.06,
+     "fim": 27.38,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 27.38,
+     "fim": 27.54,
+     "p": 1.0
+    },
+    {
+     "w": "avaliar",
+     "ini": 27.54,
+     "fim": 27.96,
+     "p": 0.99
+    },
+    {
+     "w": "tecnologia",
+     "ini": 27.96,
+     "fim": 28.68,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 28.68,
+     "fim": 28.94,
+     "p": 0.79
+    },
+    {
+     "w": "o",
+     "ini": 28.94,
+     "fim": 29.04,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono.",
+     "ini": 29.04,
+     "fim": 29.7,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 30.08,
+   "fim": 33.0,
+   "texto": "Quem fez a ligação foi a imprensa americana de defesa.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 30.08,
+     "fim": 30.22,
+     "p": 0.99
+    },
+    {
+     "w": "fez",
+     "ini": 30.22,
+     "fim": 30.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 30.46,
+     "fim": 30.58,
+     "p": 1.0
+    },
+    {
+     "w": "ligação",
+     "ini": 30.58,
+     "fim": 31.0,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 31.0,
+     "fim": 31.32,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 31.32,
+     "fim": 31.42,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa",
+     "ini": 31.42,
+     "fim": 31.84,
+     "p": 0.94
+    },
+    {
+     "w": "americana",
+     "ini": 31.84,
+     "fim": 32.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 32.3,
+     "fim": 32.5,
+     "p": 1.0
+    },
+    {
+     "w": "defesa.",
+     "ini": 32.5,
+     "fim": 33.0,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 33.34,
+   "fim": 35.12,
+   "texto": "E o que Gwingritch diz do projeto?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 33.34,
+     "fim": 33.48,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 33.48,
+     "fim": 33.58,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 33.58,
+     "fim": 33.68,
+     "p": 0.99
+    },
+    {
+     "w": "Gwingritch",
+     "ini": 33.68,
+     "fim": 34.26,
+     "p": 0.51
+    },
+    {
+     "w": "diz",
+     "ini": 34.26,
+     "fim": 34.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 34.58,
+     "fim": 34.74,
+     "p": 0.99
+    },
+    {
+     "w": "projeto?",
+     "ini": 34.74,
+     "fim": 35.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 35.72,
+   "fim": 38.48,
+   "texto": "Que conhecer a arma do futuro é só o começo.",
+   "palavras": [
+    {
+     "w": "Que",
+     "ini": 35.72,
+     "fim": 35.8,
+     "p": 0.8
+    },
+    {
+     "w": "conhecer",
+     "ini": 35.8,
+     "fim": 36.28,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 36.28,
+     "fim": 36.5,
+     "p": 0.97
+    },
+    {
+     "w": "arma",
+     "ini": 36.5,
+     "fim": 36.68,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 36.68,
+     "fim": 36.84,
+     "p": 0.99
+    },
+    {
+     "w": "futuro",
+     "ini": 36.84,
+     "fim": 37.3,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 37.3,
+     "fim": 37.66,
+     "p": 0.98
+    },
+    {
+     "w": "só",
+     "ini": 37.66,
+     "fim": 37.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 37.96,
+     "fim": 38.06,
+     "p": 1.0
+    },
+    {
+     "w": "começo.",
+     "ini": 38.06,
+     "fim": 38.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.92,
+   "fim": 43.8,
+   "texto": "O que importa é como usar, porque usar e como definir o sucesso.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 38.92,
+     "fim": 39.06,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 39.06,
+     "fim": 39.16,
+     "p": 1.0
+    },
+    {
+     "w": "importa",
+     "ini": 39.16,
+     "fim": 39.48,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 39.48,
+     "fim": 39.92,
+     "p": 0.97
+    },
+    {
+     "w": "como",
+     "ini": 39.92,
+     "fim": 40.32,
+     "p": 0.97
+    },
+    {
+     "w": "usar,",
+     "ini": 40.32,
+     "fim": 40.78,
+     "p": 1.0
+    },
+    {
+     "w": "porque",
+     "ini": 41.16,
+     "fim": 41.46,
+     "p": 0.51
+    },
+    {
+     "w": "usar",
+     "ini": 41.46,
+     "fim": 41.98,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 41.98,
+     "fim": 42.38,
+     "p": 0.87
+    },
+    {
+     "w": "como",
+     "ini": 42.38,
+     "fim": 42.78,
+     "p": 0.99
+    },
+    {
+     "w": "definir",
+     "ini": 42.78,
+     "fim": 43.32,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 43.32,
+     "fim": 43.42,
+     "p": 1.0
+    },
+    {
+     "w": "sucesso.",
+     "ini": 43.42,
+     "fim": 43.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.36,
+   "fim": 49.58,
+   "texto": "Um registro. A ação na justiça, que vem aí, não aponta a interesse financeiro dele.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 44.36,
+     "fim": 44.54,
+     "p": 0.96
+    },
+    {
+     "w": "registro.",
+     "ini": 44.54,
+     "fim": 45.1,
+     "p": 1.0
+    },
+    {
+     "w": "A",
+     "ini": 45.4,
+     "fim": 45.56,
+     "p": 0.96
+    },
+    {
+     "w": "ação",
+     "ini": 45.56,
+     "fim": 45.84,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 45.84,
+     "fim": 45.98,
+     "p": 0.89
+    },
+    {
+     "w": "justiça,",
+     "ini": 45.98,
+     "fim": 46.56,
+     "p": 0.91
+    },
+    {
+     "w": "que",
+     "ini": 46.68,
+     "fim": 46.76,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 46.76,
+     "fim": 46.98,
+     "p": 0.98
+    },
+    {
+     "w": "aí,",
+     "ini": 46.98,
+     "fim": 47.2,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 47.58,
+     "fim": 47.72,
+     "p": 1.0
+    },
+    {
+     "w": "aponta",
+     "ini": 47.72,
+     "fim": 48.2,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 48.2,
+     "fim": 48.36,
+     "p": 0.49
+    },
+    {
+     "w": "interesse",
+     "ini": 48.36,
+     "fim": 48.7,
+     "p": 0.99
+    },
+    {
+     "w": "financeiro",
+     "ini": 48.7,
+     "fim": 49.32,
+     "p": 1.0
+    },
+    {
+     "w": "dele.",
+     "ini": 49.32,
+     "fim": 49.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.96,
+   "fim": 51.62,
+   "texto": "E o que esse grupo vai estudar?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 49.96,
+     "fim": 50.18,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 50.18,
+     "fim": 50.24,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 50.24,
+     "fim": 50.4,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 50.4,
+     "fim": 50.6,
+     "p": 0.94
+    },
+    {
+     "w": "grupo",
+     "ini": 50.6,
+     "fim": 50.92,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 50.92,
+     "fim": 51.2,
+     "p": 1.0
+    },
+    {
+     "w": "estudar?",
+     "ini": 51.2,
+     "fim": 51.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 51.62,
+   "fim": 54.38,
+   "texto": "O Pentágono cita cinco tecnologias.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 51.62,
+     "fim": 52.08,
+     "p": 0.35
+    },
+    {
+     "w": "Pentágono",
+     "ini": 52.08,
+     "fim": 52.66,
+     "p": 0.85
+    },
+    {
+     "w": "cita",
+     "ini": 52.66,
+     "fim": 53.04,
+     "p": 1.0
+    },
+    {
+     "w": "cinco",
+     "ini": 53.04,
+     "fim": 53.5,
+     "p": 0.82
+    },
+    {
+     "w": "tecnologias.",
+     "ini": 53.5,
+     "fim": 54.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.78,
+   "fim": 61.52,
+   "texto": "Inteligência artificial, sistemas autônomos, robótica, energia dirigida e biotecnologia.",
+   "palavras": [
+    {
+     "w": "Inteligência",
+     "ini": 54.78,
+     "fim": 55.36,
+     "p": 0.83
+    },
+    {
+     "w": "artificial,",
+     "ini": 55.36,
+     "fim": 56.04,
+     "p": 0.94
+    },
+    {
+     "w": "sistemas",
+     "ini": 56.4,
+     "fim": 56.84,
+     "p": 0.95
+    },
+    {
+     "w": "autônomos,",
+     "ini": 56.84,
+     "fim": 57.68,
+     "p": 0.93
+    },
+    {
+     "w": "robótica,",
+     "ini": 58.0,
+     "fim": 58.62,
+     "p": 0.97
+    },
+    {
+     "w": "energia",
+     "ini": 58.96,
+     "fim": 59.36,
+     "p": 1.0
+    },
+    {
+     "w": "dirigida",
+     "ini": 59.36,
+     "fim": 60.06,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 60.06,
+     "fim": 60.42,
+     "p": 0.86
+    },
+    {
+     "w": "biotecnologia.",
+     "ini": 60.42,
+     "fim": 61.52,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 62.0,
+   "fim": 65.74,
+   "texto": "E os terrenos vão do subsolo ao espaço em volta da Lua.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 62.0,
+     "fim": 62.04,
+     "p": 0.95
+    },
+    {
+     "w": "os",
+     "ini": 62.04,
+     "fim": 62.16,
+     "p": 0.99
+    },
+    {
+     "w": "terrenos",
+     "ini": 62.16,
+     "fim": 62.64,
+     "p": 0.99
+    },
+    {
+     "w": "vão",
+     "ini": 62.64,
+     "fim": 62.88,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 62.88,
+     "fim": 63.06,
+     "p": 0.97
+    },
+    {
+     "w": "subsolo",
+     "ini": 63.06,
+     "fim": 63.8,
+     "p": 0.94
+    },
+    {
+     "w": "ao",
+     "ini": 63.8,
+     "fim": 64.1,
+     "p": 0.93
+    },
+    {
+     "w": "espaço",
+     "ini": 64.1,
+     "fim": 64.54,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 64.54,
+     "fim": 64.86,
+     "p": 0.98
+    },
+    {
+     "w": "volta",
+     "ini": 64.86,
+     "fim": 65.16,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 65.16,
+     "fim": 65.4,
+     "p": 1.0
+    },
+    {
+     "w": "Lua.",
+     "ini": 65.4,
+     "fim": 65.74,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 66.04,
+   "fim": 67.04,
+   "texto": "Parece ficção.",
+   "palavras": [
+    {
+     "w": "Parece",
+     "ini": 66.04,
+     "fim": 66.42,
+     "p": 0.98
+    },
+    {
+     "w": "ficção.",
+     "ini": 66.42,
+     "fim": 67.04,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 67.42,
+   "fim": 70.32,
+   "texto": "Então vamos ver três dessas coisas no mundo de hoje.",
+   "palavras": [
+    {
+     "w": "Então",
+     "ini": 67.42,
+     "fim": 67.66,
+     "p": 0.99
+    },
+    {
+     "w": "vamos",
+     "ini": 67.66,
+     "fim": 67.9,
+     "p": 0.78
+    },
+    {
+     "w": "ver",
+     "ini": 67.9,
+     "fim": 68.18,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 68.18,
+     "fim": 68.64,
+     "p": 0.94
+    },
+    {
+     "w": "dessas",
+     "ini": 68.64,
+     "fim": 68.86,
+     "p": 0.99
+    },
+    {
+     "w": "coisas",
+     "ini": 68.86,
+     "fim": 69.38,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 69.38,
+     "fim": 69.6,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 69.6,
+     "fim": 69.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 69.86,
+     "fim": 70.06,
+     "p": 1.0
+    },
+    {
+     "w": "hoje.",
+     "ini": 70.06,
+     "fim": 70.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 70.7,
+   "fim": 73.28,
+   "texto": "A primeira. A máquina que age sozinha.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 70.7,
+     "fim": 70.84,
+     "p": 0.95
+    },
+    {
+     "w": "primeira.",
+     "ini": 70.84,
+     "fim": 71.12,
+     "p": 0.98
+    },
+    {
+     "w": "A",
+     "ini": 71.62,
+     "fim": 71.7,
+     "p": 0.96
+    },
+    {
+     "w": "máquina",
+     "ini": 71.7,
+     "fim": 72.14,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 72.14,
+     "fim": 72.46,
+     "p": 0.98
+    },
+    {
+     "w": "age",
+     "ini": 72.46,
+     "fim": 72.66,
+     "p": 0.96
+    },
+    {
+     "w": "sozinha.",
+     "ini": 72.66,
+     "fim": 73.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.78,
+   "fim": 75.98,
+   "texto": "O campo de prova é a guerra da Ucrânia.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 73.78,
+     "fim": 73.86,
+     "p": 0.99
+    },
+    {
+     "w": "campo",
+     "ini": 73.86,
+     "fim": 74.08,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 74.08,
+     "fim": 74.26,
+     "p": 0.99
+    },
+    {
+     "w": "prova",
+     "ini": 74.26,
+     "fim": 74.58,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 74.58,
+     "fim": 74.9,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 74.9,
+     "fim": 75.0,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 75.0,
+     "fim": 75.3,
+     "p": 0.53
+    },
+    {
+     "w": "da",
+     "ini": 75.3,
+     "fim": 75.46,
+     "p": 1.0
+    },
+    {
+     "w": "Ucrânia.",
+     "ini": 75.46,
+     "fim": 75.98,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 76.32,
+   "fim": 79.86,
+   "texto": "O governo ucraniano fez uma conta em março de 2026.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 76.32,
+     "fim": 76.4,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 76.4,
+     "fim": 76.68,
+     "p": 0.91
+    },
+    {
+     "w": "ucraniano",
+     "ini": 76.68,
+     "fim": 77.26,
+     "p": 0.86
+    },
+    {
+     "w": "fez",
+     "ini": 77.26,
+     "fim": 77.54,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 77.54,
+     "fim": 77.74,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 77.74,
+     "fim": 78.16,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 78.16,
+     "fim": 78.48,
+     "p": 0.63
+    },
+    {
+     "w": "março",
+     "ini": 78.48,
+     "fim": 78.86,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 78.86,
+     "fim": 79.0,
+     "p": 1.0
+    },
+    {
+     "w": "2026.",
+     "ini": 79.0,
+     "fim": 79.86,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 79.86,
+   "fim": 85.22,
+   "texto": "De cada 100 baixas russas que ele registrou, 96 foram por drone.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 79.86,
+     "fim": 80.5,
+     "p": 0.45
+    },
+    {
+     "w": "cada",
+     "ini": 80.5,
+     "fim": 80.7,
+     "p": 1.0
+    },
+    {
+     "w": "100",
+     "ini": 80.7,
+     "fim": 81.14,
+     "p": 0.93
+    },
+    {
+     "w": "baixas",
+     "ini": 81.14,
+     "fim": 81.62,
+     "p": 0.94
+    },
+    {
+     "w": "russas",
+     "ini": 81.62,
+     "fim": 82.1,
+     "p": 0.84
+    },
+    {
+     "w": "que",
+     "ini": 82.1,
+     "fim": 82.26,
+     "p": 0.94
+    },
+    {
+     "w": "ele",
+     "ini": 82.26,
+     "fim": 82.36,
+     "p": 0.99
+    },
+    {
+     "w": "registrou,",
+     "ini": 82.36,
+     "fim": 82.92,
+     "p": 1.0
+    },
+    {
+     "w": "96",
+     "ini": 83.28,
+     "fim": 84.16,
+     "p": 0.99
+    },
+    {
+     "w": "foram",
+     "ini": 84.16,
+     "fim": 84.58,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 84.58,
+     "fim": 84.84,
+     "p": 1.0
+    },
+    {
+     "w": "drone.",
+     "ini": 84.84,
+     "fim": 85.22,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 85.64,
+   "fim": 88.78,
+   "texto": "É um número de um dos lados da guerra, mas dá a medida.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 85.64,
+     "fim": 85.76,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 85.76,
+     "fim": 85.88,
+     "p": 0.85
+    },
+    {
+     "w": "número",
+     "ini": 85.88,
+     "fim": 86.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 86.22,
+     "fim": 86.44,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 86.44,
+     "fim": 86.68,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 86.68,
+     "fim": 86.86,
+     "p": 1.0
+    },
+    {
+     "w": "lados",
+     "ini": 86.86,
+     "fim": 87.12,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 87.12,
+     "fim": 87.34,
+     "p": 1.0
+    },
+    {
+     "w": "guerra,",
+     "ini": 87.34,
+     "fim": 87.66,
+     "p": 0.99
+    },
+    {
+     "w": "mas",
+     "ini": 87.92,
+     "fim": 88.18,
+     "p": 0.99
+    },
+    {
+     "w": "dá",
+     "ini": 88.18,
+     "fim": 88.4,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 88.4,
+     "fim": 88.5,
+     "p": 0.57
+    },
+    {
+     "w": "medida.",
+     "ini": 88.5,
+     "fim": 88.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 89.22,
+   "fim": 93.24,
+   "texto": "A Ucrânia diz que hoje fabrica 10 milhões de drones por ano.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 89.22,
+     "fim": 89.34,
+     "p": 0.97
+    },
+    {
+     "w": "Ucrânia",
+     "ini": 89.34,
+     "fim": 89.82,
+     "p": 0.93
+    },
+    {
+     "w": "diz",
+     "ini": 89.82,
+     "fim": 90.02,
+     "p": 0.81
+    },
+    {
+     "w": "que",
+     "ini": 90.02,
+     "fim": 90.2,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 90.2,
+     "fim": 90.48,
+     "p": 0.97
+    },
+    {
+     "w": "fabrica",
+     "ini": 90.48,
+     "fim": 91.06,
+     "p": 0.97
+    },
+    {
+     "w": "10",
+     "ini": 91.06,
+     "fim": 91.48,
+     "p": 0.87
+    },
+    {
+     "w": "milhões",
+     "ini": 91.48,
+     "fim": 91.94,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 91.94,
+     "fim": 92.24,
+     "p": 1.0
+    },
+    {
+     "w": "drones",
+     "ini": 92.24,
+     "fim": 92.56,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 92.56,
+     "fim": 92.96,
+     "p": 1.0
+    },
+    {
+     "w": "ano.",
+     "ini": 92.96,
+     "fim": 93.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 93.6,
+   "fim": 97.86,
+   "texto": "No Congresso americano, a lição da Ucrânia virou argumento pro comando novo.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 93.6,
+     "fim": 93.76,
+     "p": 0.99
+    },
+    {
+     "w": "Congresso",
+     "ini": 93.76,
+     "fim": 94.08,
+     "p": 0.95
+    },
+    {
+     "w": "americano,",
+     "ini": 94.08,
+     "fim": 94.66,
+     "p": 0.82
+    },
+    {
+     "w": "a",
+     "ini": 95.02,
+     "fim": 95.06,
+     "p": 0.99
+    },
+    {
+     "w": "lição",
+     "ini": 95.06,
+     "fim": 95.42,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 95.42,
+     "fim": 95.56,
+     "p": 0.99
+    },
+    {
+     "w": "Ucrânia",
+     "ini": 95.56,
+     "fim": 96.06,
+     "p": 0.99
+    },
+    {
+     "w": "virou",
+     "ini": 96.06,
+     "fim": 96.32,
+     "p": 0.99
+    },
+    {
+     "w": "argumento",
+     "ini": 96.32,
+     "fim": 97.02,
+     "p": 0.86
+    },
+    {
+     "w": "pro",
+     "ini": 97.02,
+     "fim": 97.16,
+     "p": 0.41
+    },
+    {
+     "w": "comando",
+     "ini": 97.16,
+     "fim": 97.52,
+     "p": 0.88
+    },
+    {
+     "w": "novo.",
+     "ini": 97.52,
+     "fim": 97.86,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 98.24,
+   "fim": 101.08,
+   "texto": "E aqui entra uma regra que pouca gente conhece.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 98.24,
+     "fim": 98.38,
+     "p": 0.98
+    },
+    {
+     "w": "aqui",
+     "ini": 98.38,
+     "fim": 98.64,
+     "p": 0.96
+    },
+    {
+     "w": "entra",
+     "ini": 98.64,
+     "fim": 98.96,
+     "p": 0.91
+    },
+    {
+     "w": "uma",
+     "ini": 98.96,
+     "fim": 99.14,
+     "p": 1.0
+    },
+    {
+     "w": "regra",
+     "ini": 99.14,
+     "fim": 99.52,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 99.52,
+     "fim": 99.7,
+     "p": 0.99
+    },
+    {
+     "w": "pouca",
+     "ini": 99.7,
+     "fim": 100.2,
+     "p": 0.99
+    },
+    {
+     "w": "gente",
+     "ini": 100.2,
+     "fim": 100.44,
+     "p": 0.98
+    },
+    {
+     "w": "conhece.",
+     "ini": 100.44,
+     "fim": 101.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 101.4,
+   "fim": 105.44,
+   "texto": "Desde 2012, o Pentágono tem uma norma para a arma autônoma.",
+   "palavras": [
+    {
+     "w": "Desde",
+     "ini": 101.4,
+     "fim": 101.7,
+     "p": 0.99
+    },
+    {
+     "w": "2012,",
+     "ini": 101.7,
+     "fim": 102.42,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 102.86,
+     "fim": 102.92,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 102.92,
+     "fim": 103.46,
+     "p": 0.82
+    },
+    {
+     "w": "tem",
+     "ini": 103.46,
+     "fim": 103.68,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 103.68,
+     "fim": 103.86,
+     "p": 1.0
+    },
+    {
+     "w": "norma",
+     "ini": 103.86,
+     "fim": 104.34,
+     "p": 0.92
+    },
+    {
+     "w": "para",
+     "ini": 104.34,
+     "fim": 104.52,
+     "p": 0.44
+    },
+    {
+     "w": "a",
+     "ini": 104.52,
+     "fim": 104.68,
+     "p": 0.42
+    },
+    {
+     "w": "arma",
+     "ini": 104.68,
+     "fim": 104.84,
+     "p": 0.93
+    },
+    {
+     "w": "autônoma.",
+     "ini": 104.84,
+     "fim": 105.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 105.44,
+   "fim": 111.5,
+   "texto": "Pela norma, a arma autônoma é a que escolhe o alvo e ataca, sem nova ordem de uma pessoa.",
+   "palavras": [
+    {
+     "w": "Pela",
+     "ini": 105.44,
+     "fim": 105.98,
+     "p": 0.82
+    },
+    {
+     "w": "norma,",
+     "ini": 105.98,
+     "fim": 106.44,
+     "p": 0.93
+    },
+    {
+     "w": "a",
+     "ini": 106.66,
+     "fim": 106.74,
+     "p": 0.21
+    },
+    {
+     "w": "arma",
+     "ini": 106.74,
+     "fim": 106.88,
+     "p": 0.97
+    },
+    {
+     "w": "autônoma",
+     "ini": 106.88,
+     "fim": 107.44,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 107.44,
+     "fim": 107.7,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 107.7,
+     "fim": 107.76,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 107.76,
+     "fim": 107.9,
+     "p": 1.0
+    },
+    {
+     "w": "escolhe",
+     "ini": 107.9,
+     "fim": 108.44,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 108.44,
+     "fim": 108.54,
+     "p": 0.99
+    },
+    {
+     "w": "alvo",
+     "ini": 108.54,
+     "fim": 108.88,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 108.88,
+     "fim": 109.1,
+     "p": 0.98
+    },
+    {
+     "w": "ataca,",
+     "ini": 109.1,
+     "fim": 109.62,
+     "p": 0.97
+    },
+    {
+     "w": "sem",
+     "ini": 109.84,
+     "fim": 110.14,
+     "p": 1.0
+    },
+    {
+     "w": "nova",
+     "ini": 110.14,
+     "fim": 110.46,
+     "p": 0.98
+    },
+    {
+     "w": "ordem",
+     "ini": 110.46,
+     "fim": 110.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 110.9,
+     "fim": 111.0,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 111.0,
+     "fim": 111.12,
+     "p": 0.99
+    },
+    {
+     "w": "pessoa.",
+     "ini": 111.12,
+     "fim": 111.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 111.94,
+   "fim": 114.1,
+   "texto": "A norma não proíbe esse tipo de arma.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 111.94,
+     "fim": 112.06,
+     "p": 0.99
+    },
+    {
+     "w": "norma",
+     "ini": 112.06,
+     "fim": 112.48,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 112.48,
+     "fim": 112.68,
+     "p": 1.0
+    },
+    {
+     "w": "proíbe",
+     "ini": 112.68,
+     "fim": 113.24,
+     "p": 0.98
+    },
+    {
+     "w": "esse",
+     "ini": 113.24,
+     "fim": 113.42,
+     "p": 0.97
+    },
+    {
+     "w": "tipo",
+     "ini": 113.42,
+     "fim": 113.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 113.66,
+     "fim": 113.84,
+     "p": 1.0
+    },
+    {
+     "w": "arma.",
+     "ini": 113.84,
+     "fim": 114.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 114.36,
+   "fim": 117.54,
+   "texto": "Ela exige níveis apropriados de julgamento humano.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 114.36,
+     "fim": 114.52,
+     "p": 0.99
+    },
+    {
+     "w": "exige",
+     "ini": 114.52,
+     "fim": 115.06,
+     "p": 0.99
+    },
+    {
+     "w": "níveis",
+     "ini": 115.06,
+     "fim": 115.44,
+     "p": 1.0
+    },
+    {
+     "w": "apropriados",
+     "ini": 115.44,
+     "fim": 116.38,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 116.38,
+     "fim": 116.58,
+     "p": 1.0
+    },
+    {
+     "w": "julgamento",
+     "ini": 116.58,
+     "fim": 117.1,
+     "p": 1.0
+    },
+    {
+     "w": "humano.",
+     "ini": 117.1,
+     "fim": 117.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 117.96,
+   "fim": 123.12,
+   "texto": "A crítica de entidades de direitos humanos, ninguém definiu o que é apropriado.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 117.96,
+     "fim": 118.04,
+     "p": 0.96
+    },
+    {
+     "w": "crítica",
+     "ini": 118.04,
+     "fim": 118.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 118.52,
+     "fim": 118.64,
+     "p": 1.0
+    },
+    {
+     "w": "entidades",
+     "ini": 118.64,
+     "fim": 119.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 119.12,
+     "fim": 119.36,
+     "p": 1.0
+    },
+    {
+     "w": "direitos",
+     "ini": 119.36,
+     "fim": 119.72,
+     "p": 0.96
+    },
+    {
+     "w": "humanos,",
+     "ini": 119.72,
+     "fim": 120.1,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 120.56,
+     "fim": 120.96,
+     "p": 0.99
+    },
+    {
+     "w": "definiu",
+     "ini": 120.96,
+     "fim": 121.76,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 121.76,
+     "fim": 121.96,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 121.96,
+     "fim": 122.26,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 122.26,
+     "fim": 122.46,
+     "p": 0.99
+    },
+    {
+     "w": "apropriado.",
+     "ini": 122.46,
+     "fim": 123.12,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

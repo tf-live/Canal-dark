@@ -1,0 +1,170 @@
+{
+ "texto": "O argumento delas. Esse grupo tem interesse direto no que vai recomendar. E os críticos lembram, nenhum dos três codiretores serviu nas forças armadas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.06,
+   "texto": "O argumento delas.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.92
+    },
+    {
+     "w": "argumento",
+     "ini": 0.12,
+     "fim": 0.62,
+     "p": 0.99
+    },
+    {
+     "w": "delas.",
+     "ini": 0.62,
+     "fim": 1.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.46,
+   "fim": 4.4,
+   "texto": "Esse grupo tem interesse direto no que vai recomendar.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 1.46,
+     "fim": 1.66,
+     "p": 0.89
+    },
+    {
+     "w": "grupo",
+     "ini": 1.66,
+     "fim": 1.98,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 1.98,
+     "fim": 2.28,
+     "p": 0.99
+    },
+    {
+     "w": "interesse",
+     "ini": 2.28,
+     "fim": 2.74,
+     "p": 0.97
+    },
+    {
+     "w": "direto",
+     "ini": 2.74,
+     "fim": 3.44,
+     "p": 0.96
+    },
+    {
+     "w": "no",
+     "ini": 3.44,
+     "fim": 3.56,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 3.56,
+     "fim": 3.7,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 3.7,
+     "fim": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "recomendar.",
+     "ini": 3.84,
+     "fim": 4.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.0,
+   "fim": 10.0,
+   "texto": "E os críticos lembram, nenhum dos três codiretores serviu nas forças armadas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 5.0,
+     "fim": 5.06,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 5.06,
+     "fim": 5.2,
+     "p": 0.98
+    },
+    {
+     "w": "críticos",
+     "ini": 5.2,
+     "fim": 5.68,
+     "p": 0.99
+    },
+    {
+     "w": "lembram,",
+     "ini": 5.68,
+     "fim": 6.18,
+     "p": 0.98
+    },
+    {
+     "w": "nenhum",
+     "ini": 6.52,
+     "fim": 6.88,
+     "p": 0.96
+    },
+    {
+     "w": "dos",
+     "ini": 6.88,
+     "fim": 7.24,
+     "p": 0.97
+    },
+    {
+     "w": "três",
+     "ini": 7.24,
+     "fim": 7.56,
+     "p": 0.83
+    },
+    {
+     "w": "codiretores",
+     "ini": 7.56,
+     "fim": 8.36,
+     "p": 0.78
+    },
+    {
+     "w": "serviu",
+     "ini": 8.36,
+     "fim": 8.94,
+     "p": 0.98
+    },
+    {
+     "w": "nas",
+     "ini": 8.94,
+     "fim": 9.1,
+     "p": 0.99
+    },
+    {
+     "w": "forças",
+     "ini": 9.1,
+     "fim": 9.48,
+     "p": 0.84
+    },
+    {
+     "w": "armadas.",
+     "ini": 9.48,
+     "fim": 10.0,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

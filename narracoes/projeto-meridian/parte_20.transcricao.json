@@ -1,0 +1,1877 @@
+{
+ "texto": "É sobre como o departamento fecha contratos e acordos. Ela não cita a Spicy X. E o Meridian não é o único anúncio de quântico que travou. Lembra do primeiro? O comando só para drones e robôs? O prazo de Hegseff para ele funcionar. Outubro de 2027. Seria o 12º grande comando militar americano. Só que comando desse tipo depende de lei. E a lei travou. A lei de defesa do ano foi derrotada quatro vezes em dezembro. Na última, no Senado, faltaram quatro votos. O nó principal nem era o comando. A maioria dos democratas queria um limite. Era para o dinheiro das operações contra o Irã. O texto ficou para o Congresso Novo, com posse marcada para 3 de janeiro. Essa lei anual saiu por 65 anos seguidos. Agora, a sequência está em risco. E tem crítica ao próprio comando. O deputado que presidia a Comissão de Defesa foi direto. Prematuro demais. Analistas dizem que ele pode atrasar os drones em vez de acelerar e criar generais bem na hora em que Hegseff corta 20% deles. E o resto do mundo? A China prestou atenção. Em outubro, um instituto de Pekín publicou uma análise do Meridian. A recomendação? A China devia aprender com um modelo americano. Mas evitar, palavras do instituto, os conflitos de interesse dele. Na ONU, a conversa é outra. Por regra na arma autônoma. O secretário-geral tinha pedido um tratado. O prazo era 2026. Em novembro, 128 países se reuniram em Genebra. Não saiu o tratado. As regras ficaram para 2028. A cruz vermelha diz que regular essas armas ficou ainda mais urgente.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.32,
+   "texto": "É sobre como o departamento fecha contratos e acordos.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.36
+    },
+    {
+     "w": "sobre",
+     "ini": 0.12,
+     "fim": 0.34,
+     "p": 0.97
+    },
+    {
+     "w": "como",
+     "ini": 0.34,
+     "fim": 0.74,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 0.74,
+     "fim": 0.84,
+     "p": 0.99
+    },
+    {
+     "w": "departamento",
+     "ini": 0.84,
+     "fim": 1.42,
+     "p": 0.9
+    },
+    {
+     "w": "fecha",
+     "ini": 1.42,
+     "fim": 1.88,
+     "p": 0.99
+    },
+    {
+     "w": "contratos",
+     "ini": 1.88,
+     "fim": 2.5,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 2.5,
+     "fim": 2.7,
+     "p": 1.0
+    },
+    {
+     "w": "acordos.",
+     "ini": 2.7,
+     "fim": 3.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 3.66,
+   "fim": 5.48,
+   "texto": "Ela não cita a Spicy X.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 3.66,
+     "fim": 3.88,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 3.88,
+     "fim": 4.18,
+     "p": 0.99
+    },
+    {
+     "w": "cita",
+     "ini": 4.18,
+     "fim": 4.66,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.66,
+     "fim": 4.76,
+     "p": 0.74
+    },
+    {
+     "w": "Spicy",
+     "ini": 4.76,
+     "fim": 5.16,
+     "p": 0.27
+    },
+    {
+     "w": "X.",
+     "ini": 5.16,
+     "fim": 5.48,
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "ini": 6.04,
+   "fim": 9.18,
+   "texto": "E o Meridian não é o único anúncio de quântico que travou.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 6.04,
+     "fim": 6.16,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 6.16,
+     "fim": 6.24,
+     "p": 0.99
+    },
+    {
+     "w": "Meridian",
+     "ini": 6.24,
+     "fim": 6.62,
+     "p": 0.91
+    },
+    {
+     "w": "não",
+     "ini": 6.62,
+     "fim": 6.98,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 6.98,
+     "fim": 7.2,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 7.2,
+     "fim": 7.36,
+     "p": 1.0
+    },
+    {
+     "w": "único",
+     "ini": 7.36,
+     "fim": 7.56,
+     "p": 1.0
+    },
+    {
+     "w": "anúncio",
+     "ini": 7.56,
+     "fim": 7.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.98,
+     "fim": 8.12,
+     "p": 0.98
+    },
+    {
+     "w": "quântico",
+     "ini": 8.12,
+     "fim": 8.6,
+     "p": 0.86
+    },
+    {
+     "w": "que",
+     "ini": 8.6,
+     "fim": 8.78,
+     "p": 1.0
+    },
+    {
+     "w": "travou.",
+     "ini": 8.78,
+     "fim": 9.18,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 9.58,
+   "fim": 10.32,
+   "texto": "Lembra do primeiro?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 9.58,
+     "fim": 9.9,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 9.9,
+     "fim": 10.04,
+     "p": 0.97
+    },
+    {
+     "w": "primeiro?",
+     "ini": 10.04,
+     "fim": 10.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 10.78,
+   "fim": 12.84,
+   "texto": "O comando só para drones e robôs?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 10.78,
+     "fim": 10.9,
+     "p": 0.98
+    },
+    {
+     "w": "comando",
+     "ini": 10.9,
+     "fim": 11.24,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 11.24,
+     "fim": 11.6,
+     "p": 0.91
+    },
+    {
+     "w": "para",
+     "ini": 11.6,
+     "fim": 11.76,
+     "p": 0.7
+    },
+    {
+     "w": "drones",
+     "ini": 11.76,
+     "fim": 12.18,
+     "p": 0.71
+    },
+    {
+     "w": "e",
+     "ini": 12.18,
+     "fim": 12.38,
+     "p": 0.99
+    },
+    {
+     "w": "robôs?",
+     "ini": 12.38,
+     "fim": 12.84,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 13.14,
+   "fim": 15.4,
+   "texto": "O prazo de Hegseff para ele funcionar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.14,
+     "fim": 13.34,
+     "p": 0.99
+    },
+    {
+     "w": "prazo",
+     "ini": 13.34,
+     "fim": 13.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 13.68,
+     "fim": 13.84,
+     "p": 0.99
+    },
+    {
+     "w": "Hegseff",
+     "ini": 13.84,
+     "fim": 14.46,
+     "p": 0.54
+    },
+    {
+     "w": "para",
+     "ini": 14.46,
+     "fim": 14.64,
+     "p": 0.58
+    },
+    {
+     "w": "ele",
+     "ini": 14.64,
+     "fim": 14.76,
+     "p": 0.99
+    },
+    {
+     "w": "funcionar.",
+     "ini": 14.76,
+     "fim": 15.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 15.74,
+   "fim": 17.66,
+   "texto": "Outubro de 2027.",
+   "palavras": [
+    {
+     "w": "Outubro",
+     "ini": 15.74,
+     "fim": 16.36,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 16.36,
+     "fim": 16.54,
+     "p": 1.0
+    },
+    {
+     "w": "2027.",
+     "ini": 16.54,
+     "fim": 17.66,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 18.14,
+   "fim": 21.9,
+   "texto": "Seria o 12º grande comando militar americano.",
+   "palavras": [
+    {
+     "w": "Seria",
+     "ini": 18.14,
+     "fim": 18.58,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 18.58,
+     "fim": 18.66,
+     "p": 0.99
+    },
+    {
+     "w": "12º",
+     "ini": 18.66,
+     "fim": 19.74,
+     "p": 0.78
+    },
+    {
+     "w": "grande",
+     "ini": 19.74,
+     "fim": 20.2,
+     "p": 0.78
+    },
+    {
+     "w": "comando",
+     "ini": 20.2,
+     "fim": 20.8,
+     "p": 0.92
+    },
+    {
+     "w": "militar",
+     "ini": 20.8,
+     "fim": 21.26,
+     "p": 1.0
+    },
+    {
+     "w": "americano.",
+     "ini": 21.26,
+     "fim": 21.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.18,
+   "fim": 25.06,
+   "texto": "Só que comando desse tipo depende de lei.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 22.18,
+     "fim": 22.46,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 22.46,
+     "fim": 22.62,
+     "p": 1.0
+    },
+    {
+     "w": "comando",
+     "ini": 22.62,
+     "fim": 23.26,
+     "p": 0.75
+    },
+    {
+     "w": "desse",
+     "ini": 23.26,
+     "fim": 23.48,
+     "p": 0.98
+    },
+    {
+     "w": "tipo",
+     "ini": 23.48,
+     "fim": 23.9,
+     "p": 1.0
+    },
+    {
+     "w": "depende",
+     "ini": 23.9,
+     "fim": 24.4,
+     "p": 0.82
+    },
+    {
+     "w": "de",
+     "ini": 24.4,
+     "fim": 24.76,
+     "p": 1.0
+    },
+    {
+     "w": "lei.",
+     "ini": 24.76,
+     "fim": 25.06,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 25.56,
+   "fim": 26.72,
+   "texto": "E a lei travou.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 25.56,
+     "fim": 25.68,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 25.68,
+     "fim": 25.74,
+     "p": 0.99
+    },
+    {
+     "w": "lei",
+     "ini": 25.74,
+     "fim": 26.0,
+     "p": 0.96
+    },
+    {
+     "w": "travou.",
+     "ini": 26.0,
+     "fim": 26.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.72,
+   "fim": 30.94,
+   "texto": "A lei de defesa do ano foi derrotada quatro vezes em dezembro.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 26.72,
+     "fim": 27.22,
+     "p": 0.32
+    },
+    {
+     "w": "lei",
+     "ini": 27.22,
+     "fim": 27.44,
+     "p": 0.87
+    },
+    {
+     "w": "de",
+     "ini": 27.44,
+     "fim": 27.58,
+     "p": 0.99
+    },
+    {
+     "w": "defesa",
+     "ini": 27.58,
+     "fim": 28.02,
+     "p": 0.84
+    },
+    {
+     "w": "do",
+     "ini": 28.02,
+     "fim": 28.22,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 28.22,
+     "fim": 28.44,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 28.44,
+     "fim": 28.64,
+     "p": 0.99
+    },
+    {
+     "w": "derrotada",
+     "ini": 28.64,
+     "fim": 29.18,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 29.18,
+     "fim": 29.7,
+     "p": 0.81
+    },
+    {
+     "w": "vezes",
+     "ini": 29.7,
+     "fim": 30.2,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 30.2,
+     "fim": 30.44,
+     "p": 0.98
+    },
+    {
+     "w": "dezembro.",
+     "ini": 30.44,
+     "fim": 30.94,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 31.2,
+   "fim": 34.36,
+   "texto": "Na última, no Senado, faltaram quatro votos.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 31.2,
+     "fim": 31.38,
+     "p": 0.99
+    },
+    {
+     "w": "última,",
+     "ini": 31.38,
+     "fim": 31.74,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 31.98,
+     "fim": 32.1,
+     "p": 0.99
+    },
+    {
+     "w": "Senado,",
+     "ini": 32.1,
+     "fim": 32.54,
+     "p": 0.86
+    },
+    {
+     "w": "faltaram",
+     "ini": 32.8,
+     "fim": 33.22,
+     "p": 0.99
+    },
+    {
+     "w": "quatro",
+     "ini": 33.22,
+     "fim": 33.72,
+     "p": 0.95
+    },
+    {
+     "w": "votos.",
+     "ini": 33.72,
+     "fim": 34.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.72,
+   "fim": 36.84,
+   "texto": "O nó principal nem era o comando.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 34.72,
+     "fim": 34.82,
+     "p": 0.97
+    },
+    {
+     "w": "nó",
+     "ini": 34.82,
+     "fim": 35.0,
+     "p": 0.95
+    },
+    {
+     "w": "principal",
+     "ini": 35.0,
+     "fim": 35.44,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 35.44,
+     "fim": 36.04,
+     "p": 0.98
+    },
+    {
+     "w": "era",
+     "ini": 36.04,
+     "fim": 36.3,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 36.3,
+     "fim": 36.4,
+     "p": 0.99
+    },
+    {
+     "w": "comando.",
+     "ini": 36.4,
+     "fim": 36.84,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 37.18,
+   "fim": 39.58,
+   "texto": "A maioria dos democratas queria um limite.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 37.18,
+     "fim": 37.3,
+     "p": 0.99
+    },
+    {
+     "w": "maioria",
+     "ini": 37.3,
+     "fim": 37.6,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 37.6,
+     "fim": 37.9,
+     "p": 0.98
+    },
+    {
+     "w": "democratas",
+     "ini": 37.9,
+     "fim": 38.58,
+     "p": 0.89
+    },
+    {
+     "w": "queria",
+     "ini": 38.58,
+     "fim": 38.86,
+     "p": 0.93
+    },
+    {
+     "w": "um",
+     "ini": 38.86,
+     "fim": 39.08,
+     "p": 1.0
+    },
+    {
+     "w": "limite.",
+     "ini": 39.08,
+     "fim": 39.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 39.94,
+   "fim": 42.34,
+   "texto": "Era para o dinheiro das operações contra o Irã.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 39.94,
+     "fim": 40.14,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 40.14,
+     "fim": 40.3,
+     "p": 0.83
+    },
+    {
+     "w": "o",
+     "ini": 40.3,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "dinheiro",
+     "ini": 40.36,
+     "fim": 40.62,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 40.62,
+     "fim": 40.96,
+     "p": 1.0
+    },
+    {
+     "w": "operações",
+     "ini": 40.96,
+     "fim": 41.54,
+     "p": 1.0
+    },
+    {
+     "w": "contra",
+     "ini": 41.54,
+     "fim": 41.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 41.96,
+     "fim": 42.08,
+     "p": 1.0
+    },
+    {
+     "w": "Irã.",
+     "ini": 42.08,
+     "fim": 42.34,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 42.72,
+   "fim": 47.18,
+   "texto": "O texto ficou para o Congresso Novo, com posse marcada para 3 de janeiro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 42.72,
+     "fim": 42.84,
+     "p": 0.99
+    },
+    {
+     "w": "texto",
+     "ini": 42.84,
+     "fim": 43.12,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 43.12,
+     "fim": 43.58,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 43.58,
+     "fim": 43.72,
+     "p": 0.9
+    },
+    {
+     "w": "o",
+     "ini": 43.72,
+     "fim": 43.76,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 43.76,
+     "fim": 44.12,
+     "p": 0.91
+    },
+    {
+     "w": "Novo,",
+     "ini": 44.12,
+     "fim": 44.74,
+     "p": 0.89
+    },
+    {
+     "w": "com",
+     "ini": 44.96,
+     "fim": 45.1,
+     "p": 0.96
+    },
+    {
+     "w": "posse",
+     "ini": 45.1,
+     "fim": 45.44,
+     "p": 0.96
+    },
+    {
+     "w": "marcada",
+     "ini": 45.44,
+     "fim": 45.9,
+     "p": 0.96
+    },
+    {
+     "w": "para",
+     "ini": 45.9,
+     "fim": 46.1,
+     "p": 0.94
+    },
+    {
+     "w": "3",
+     "ini": 46.1,
+     "fim": 46.52,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 46.52,
+     "fim": 46.7,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro.",
+     "ini": 46.7,
+     "fim": 47.18,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 47.5,
+   "fim": 51.06,
+   "texto": "Essa lei anual saiu por 65 anos seguidos.",
+   "palavras": [
+    {
+     "w": "Essa",
+     "ini": 47.5,
+     "fim": 47.74,
+     "p": 0.98
+    },
+    {
+     "w": "lei",
+     "ini": 47.74,
+     "fim": 47.98,
+     "p": 0.99
+    },
+    {
+     "w": "anual",
+     "ini": 47.98,
+     "fim": 48.3,
+     "p": 0.98
+    },
+    {
+     "w": "saiu",
+     "ini": 48.3,
+     "fim": 48.8,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 48.8,
+     "fim": 49.0,
+     "p": 1.0
+    },
+    {
+     "w": "65",
+     "ini": 49.0,
+     "fim": 49.66,
+     "p": 0.92
+    },
+    {
+     "w": "anos",
+     "ini": 49.66,
+     "fim": 50.4,
+     "p": 1.0
+    },
+    {
+     "w": "seguidos.",
+     "ini": 50.4,
+     "fim": 51.06,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 51.5,
+   "fim": 53.58,
+   "texto": "Agora, a sequência está em risco.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 51.5,
+     "fim": 51.94,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 52.3,
+     "fim": 52.36,
+     "p": 1.0
+    },
+    {
+     "w": "sequência",
+     "ini": 52.36,
+     "fim": 52.88,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 52.88,
+     "fim": 53.06,
+     "p": 0.84
+    },
+    {
+     "w": "em",
+     "ini": 53.06,
+     "fim": 53.22,
+     "p": 1.0
+    },
+    {
+     "w": "risco.",
+     "ini": 53.22,
+     "fim": 53.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 53.96,
+   "fim": 55.8,
+   "texto": "E tem crítica ao próprio comando.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 53.96,
+     "fim": 54.06,
+     "p": 0.97
+    },
+    {
+     "w": "tem",
+     "ini": 54.06,
+     "fim": 54.16,
+     "p": 0.99
+    },
+    {
+     "w": "crítica",
+     "ini": 54.16,
+     "fim": 54.7,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 54.7,
+     "fim": 54.88,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 54.88,
+     "fim": 55.28,
+     "p": 1.0
+    },
+    {
+     "w": "comando.",
+     "ini": 55.28,
+     "fim": 55.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 55.8,
+   "fim": 59.54,
+   "texto": "O deputado que presidia a Comissão de Defesa foi direto.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 55.8,
+     "fim": 56.2,
+     "p": 0.28
+    },
+    {
+     "w": "deputado",
+     "ini": 56.2,
+     "fim": 56.68,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 56.68,
+     "fim": 56.86,
+     "p": 0.98
+    },
+    {
+     "w": "presidia",
+     "ini": 56.86,
+     "fim": 57.48,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 57.48,
+     "fim": 57.6,
+     "p": 0.97
+    },
+    {
+     "w": "Comissão",
+     "ini": 57.6,
+     "fim": 58.0,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 58.0,
+     "fim": 58.12,
+     "p": 1.0
+    },
+    {
+     "w": "Defesa",
+     "ini": 58.12,
+     "fim": 58.64,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 58.64,
+     "fim": 58.94,
+     "p": 0.96
+    },
+    {
+     "w": "direto.",
+     "ini": 58.94,
+     "fim": 59.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 59.84,
+   "fim": 60.94,
+   "texto": "Prematuro demais.",
+   "palavras": [
+    {
+     "w": "Prematuro",
+     "ini": 59.84,
+     "fim": 60.5,
+     "p": 0.9
+    },
+    {
+     "w": "demais.",
+     "ini": 60.5,
+     "fim": 60.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 61.58,
+   "fim": 70.8,
+   "texto": "Analistas dizem que ele pode atrasar os drones em vez de acelerar e criar generais bem na hora em que Hegseff corta 20% deles.",
+   "palavras": [
+    {
+     "w": "Analistas",
+     "ini": 61.58,
+     "fim": 62.1,
+     "p": 0.96
+    },
+    {
+     "w": "dizem",
+     "ini": 62.1,
+     "fim": 62.56,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 62.56,
+     "fim": 62.68,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 62.68,
+     "fim": 62.8,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 62.8,
+     "fim": 62.96,
+     "p": 1.0
+    },
+    {
+     "w": "atrasar",
+     "ini": 62.96,
+     "fim": 63.7,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 63.7,
+     "fim": 63.86,
+     "p": 1.0
+    },
+    {
+     "w": "drones",
+     "ini": 63.86,
+     "fim": 64.16,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 64.16,
+     "fim": 64.6,
+     "p": 0.91
+    },
+    {
+     "w": "vez",
+     "ini": 64.6,
+     "fim": 64.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 64.76,
+     "fim": 64.92,
+     "p": 1.0
+    },
+    {
+     "w": "acelerar",
+     "ini": 64.92,
+     "fim": 65.52,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 65.52,
+     "fim": 65.94,
+     "p": 0.62
+    },
+    {
+     "w": "criar",
+     "ini": 65.94,
+     "fim": 66.26,
+     "p": 0.99
+    },
+    {
+     "w": "generais",
+     "ini": 66.26,
+     "fim": 66.94,
+     "p": 0.97
+    },
+    {
+     "w": "bem",
+     "ini": 66.94,
+     "fim": 67.66,
+     "p": 0.82
+    },
+    {
+     "w": "na",
+     "ini": 67.66,
+     "fim": 67.9,
+     "p": 1.0
+    },
+    {
+     "w": "hora",
+     "ini": 67.9,
+     "fim": 68.14,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 68.14,
+     "fim": 68.28,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 68.28,
+     "fim": 68.34,
+     "p": 1.0
+    },
+    {
+     "w": "Hegseff",
+     "ini": 68.34,
+     "fim": 68.94,
+     "p": 0.46
+    },
+    {
+     "w": "corta",
+     "ini": 68.94,
+     "fim": 69.32,
+     "p": 0.99
+    },
+    {
+     "w": "20",
+     "ini": 69.32,
+     "fim": 69.84,
+     "p": 0.98
+    },
+    {
+     "w": "%",
+     "ini": 69.84,
+     "fim": 70.4,
+     "p": 0.98
+    },
+    {
+     "w": "deles.",
+     "ini": 70.4,
+     "fim": 70.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.38,
+   "fim": 72.26,
+   "texto": "E o resto do mundo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 71.38,
+     "fim": 71.5,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 71.5,
+     "fim": 71.6,
+     "p": 0.99
+    },
+    {
+     "w": "resto",
+     "ini": 71.6,
+     "fim": 71.8,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 71.8,
+     "fim": 72.0,
+     "p": 1.0
+    },
+    {
+     "w": "mundo?",
+     "ini": 72.0,
+     "fim": 72.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 72.68,
+   "fim": 73.98,
+   "texto": "A China prestou atenção.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 72.68,
+     "fim": 72.8,
+     "p": 0.98
+    },
+    {
+     "w": "China",
+     "ini": 72.8,
+     "fim": 73.14,
+     "p": 0.99
+    },
+    {
+     "w": "prestou",
+     "ini": 73.14,
+     "fim": 73.66,
+     "p": 0.93
+    },
+    {
+     "w": "atenção.",
+     "ini": 73.66,
+     "fim": 73.98,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 74.5,
+   "fim": 78.22,
+   "texto": "Em outubro, um instituto de Pekín publicou uma análise do Meridian.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 74.5,
+     "fim": 74.58,
+     "p": 0.99
+    },
+    {
+     "w": "outubro,",
+     "ini": 74.58,
+     "fim": 75.1,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 75.34,
+     "fim": 75.38,
+     "p": 0.74
+    },
+    {
+     "w": "instituto",
+     "ini": 75.38,
+     "fim": 75.88,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 75.88,
+     "fim": 76.02,
+     "p": 1.0
+    },
+    {
+     "w": "Pekín",
+     "ini": 76.02,
+     "fim": 76.38,
+     "p": 0.79
+    },
+    {
+     "w": "publicou",
+     "ini": 76.38,
+     "fim": 76.96,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 76.96,
+     "fim": 77.14,
+     "p": 1.0
+    },
+    {
+     "w": "análise",
+     "ini": 77.14,
+     "fim": 77.66,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 77.66,
+     "fim": 77.78,
+     "p": 0.94
+    },
+    {
+     "w": "Meridian.",
+     "ini": 77.78,
+     "fim": 78.22,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 78.54,
+   "fim": 79.34,
+   "texto": "A recomendação?",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 78.54,
+     "fim": 78.68,
+     "p": 0.98
+    },
+    {
+     "w": "recomendação?",
+     "ini": 78.68,
+     "fim": 79.34,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 79.76,
+   "fim": 82.6,
+   "texto": "A China devia aprender com um modelo americano.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 79.76,
+     "fim": 79.88,
+     "p": 0.98
+    },
+    {
+     "w": "China",
+     "ini": 79.88,
+     "fim": 80.18,
+     "p": 0.99
+    },
+    {
+     "w": "devia",
+     "ini": 80.18,
+     "fim": 80.62,
+     "p": 0.99
+    },
+    {
+     "w": "aprender",
+     "ini": 80.62,
+     "fim": 81.18,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 81.18,
+     "fim": 81.5,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 81.5,
+     "fim": 81.64,
+     "p": 0.55
+    },
+    {
+     "w": "modelo",
+     "ini": 81.64,
+     "fim": 81.96,
+     "p": 1.0
+    },
+    {
+     "w": "americano.",
+     "ini": 81.96,
+     "fim": 82.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 82.6,
+   "fim": 87.34,
+   "texto": "Mas evitar, palavras do instituto, os conflitos de interesse dele.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 82.6,
+     "fim": 83.06,
+     "p": 0.16
+    },
+    {
+     "w": "evitar,",
+     "ini": 83.06,
+     "fim": 83.7,
+     "p": 0.89
+    },
+    {
+     "w": "palavras",
+     "ini": 83.94,
+     "fim": 84.3,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 84.3,
+     "fim": 84.6,
+     "p": 0.99
+    },
+    {
+     "w": "instituto,",
+     "ini": 84.6,
+     "fim": 85.12,
+     "p": 0.71
+    },
+    {
+     "w": "os",
+     "ini": 85.46,
+     "fim": 85.6,
+     "p": 0.98
+    },
+    {
+     "w": "conflitos",
+     "ini": 85.6,
+     "fim": 86.22,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 86.22,
+     "fim": 86.44,
+     "p": 1.0
+    },
+    {
+     "w": "interesse",
+     "ini": 86.44,
+     "fim": 87.02,
+     "p": 0.99
+    },
+    {
+     "w": "dele.",
+     "ini": 87.02,
+     "fim": 87.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 87.78,
+   "fim": 89.56,
+   "texto": "Na ONU, a conversa é outra.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 87.78,
+     "fim": 88.02,
+     "p": 0.99
+    },
+    {
+     "w": "ONU,",
+     "ini": 88.02,
+     "fim": 88.48,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 88.58,
+     "fim": 88.66,
+     "p": 1.0
+    },
+    {
+     "w": "conversa",
+     "ini": 88.66,
+     "fim": 89.18,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 89.18,
+     "fim": 89.28,
+     "p": 1.0
+    },
+    {
+     "w": "outra.",
+     "ini": 89.28,
+     "fim": 89.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 90.0,
+   "fim": 91.68,
+   "texto": "Por regra na arma autônoma.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 90.0,
+     "fim": 90.14,
+     "p": 0.96
+    },
+    {
+     "w": "regra",
+     "ini": 90.14,
+     "fim": 90.68,
+     "p": 0.94
+    },
+    {
+     "w": "na",
+     "ini": 90.68,
+     "fim": 90.84,
+     "p": 0.99
+    },
+    {
+     "w": "arma",
+     "ini": 90.84,
+     "fim": 91.1,
+     "p": 0.89
+    },
+    {
+     "w": "autônoma.",
+     "ini": 91.1,
+     "fim": 91.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 92.04,
+   "fim": 94.4,
+   "texto": "O secretário-geral tinha pedido um tratado.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 92.04,
+     "fim": 92.12,
+     "p": 1.0
+    },
+    {
+     "w": "secretário",
+     "ini": 92.12,
+     "fim": 92.62,
+     "p": 0.98
+    },
+    {
+     "w": "-geral",
+     "ini": 92.62,
+     "fim": 93.0,
+     "p": 0.98
+    },
+    {
+     "w": "tinha",
+     "ini": 93.0,
+     "fim": 93.26,
+     "p": 0.99
+    },
+    {
+     "w": "pedido",
+     "ini": 93.26,
+     "fim": 93.72,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 93.72,
+     "fim": 93.84,
+     "p": 1.0
+    },
+    {
+     "w": "tratado.",
+     "ini": 93.84,
+     "fim": 94.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.76,
+   "fim": 96.86,
+   "texto": "O prazo era 2026.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 94.76,
+     "fim": 94.88,
+     "p": 0.99
+    },
+    {
+     "w": "prazo",
+     "ini": 94.88,
+     "fim": 95.3,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 95.3,
+     "fim": 95.6,
+     "p": 0.99
+    },
+    {
+     "w": "2026.",
+     "ini": 95.6,
+     "fim": 96.86,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 97.48,
+   "fim": 101.24,
+   "texto": "Em novembro, 128 países se reuniram em Genebra.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 97.48,
+     "fim": 97.6,
+     "p": 0.99
+    },
+    {
+     "w": "novembro,",
+     "ini": 97.6,
+     "fim": 98.1,
+     "p": 0.99
+    },
+    {
+     "w": "128",
+     "ini": 98.4,
+     "fim": 99.0,
+     "p": 0.8
+    },
+    {
+     "w": "países",
+     "ini": 99.0,
+     "fim": 99.88,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 99.88,
+     "fim": 100.1,
+     "p": 1.0
+    },
+    {
+     "w": "reuniram",
+     "ini": 100.1,
+     "fim": 100.62,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 100.62,
+     "fim": 100.78,
+     "p": 1.0
+    },
+    {
+     "w": "Genebra.",
+     "ini": 100.78,
+     "fim": 101.24,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 101.58,
+   "fim": 102.84,
+   "texto": "Não saiu o tratado.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 101.58,
+     "fim": 101.86,
+     "p": 0.99
+    },
+    {
+     "w": "saiu",
+     "ini": 101.86,
+     "fim": 102.28,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 102.28,
+     "fim": 102.38,
+     "p": 0.67
+    },
+    {
+     "w": "tratado.",
+     "ini": 102.38,
+     "fim": 102.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 103.18,
+   "fim": 105.56,
+   "texto": "As regras ficaram para 2028.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 103.18,
+     "fim": 103.34,
+     "p": 0.98
+    },
+    {
+     "w": "regras",
+     "ini": 103.34,
+     "fim": 103.78,
+     "p": 0.97
+    },
+    {
+     "w": "ficaram",
+     "ini": 103.78,
+     "fim": 104.24,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 104.24,
+     "fim": 104.38,
+     "p": 0.95
+    },
+    {
+     "w": "2028.",
+     "ini": 104.38,
+     "fim": 105.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 106.04,
+   "fim": 110.5,
+   "texto": "A cruz vermelha diz que regular essas armas ficou ainda mais urgente.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 106.04,
+     "fim": 106.18,
+     "p": 1.0
+    },
+    {
+     "w": "cruz",
+     "ini": 106.18,
+     "fim": 106.46,
+     "p": 0.8
+    },
+    {
+     "w": "vermelha",
+     "ini": 106.46,
+     "fim": 106.9,
+     "p": 0.98
+    },
+    {
+     "w": "diz",
+     "ini": 106.9,
+     "fim": 107.16,
+     "p": 0.87
+    },
+    {
+     "w": "que",
+     "ini": 107.16,
+     "fim": 107.3,
+     "p": 1.0
+    },
+    {
+     "w": "regular",
+     "ini": 107.3,
+     "fim": 107.82,
+     "p": 0.71
+    },
+    {
+     "w": "essas",
+     "ini": 107.82,
+     "fim": 108.14,
+     "p": 0.96
+    },
+    {
+     "w": "armas",
+     "ini": 108.14,
+     "fim": 108.54,
+     "p": 0.99
+    },
+    {
+     "w": "ficou",
+     "ini": 108.54,
+     "fim": 109.04,
+     "p": 1.0
+    },
+    {
+     "w": "ainda",
+     "ini": 109.04,
+     "fim": 109.48,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 109.48,
+     "fim": 110.0,
+     "p": 1.0
+    },
+    {
+     "w": "urgente.",
+     "ini": 110.0,
+     "fim": 110.5,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

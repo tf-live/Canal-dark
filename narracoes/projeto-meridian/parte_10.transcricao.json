@@ -1,0 +1,54 @@
+{
+ "texto": "e quem decide o que é apropriado.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.1,
+   "texto": "e quem decide o que é apropriado.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.66
+    },
+    {
+     "w": "quem",
+     "ini": 0.14,
+     "fim": 0.34,
+     "p": 0.98
+    },
+    {
+     "w": "decide",
+     "ini": 0.34,
+     "fim": 0.9,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 0.9,
+     "fim": 1.12,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.12,
+     "fim": 1.28,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 1.28,
+     "fim": 1.46,
+     "p": 0.99
+    },
+    {
+     "w": "apropriado.",
+     "ini": 1.46,
+     "fim": 2.1,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2533 @@
+{
+ "texto": "Aconteceu com uma comissão de inteligência artificial criada pelo Congresso em 2018. Quem presidia era um ex-chefe do Google. Uma entidade processou. A comissão trabalhava quase toda em segredo. Em 2020, um juiz mandou abrir as reuniões. Detalhe, esse juiz tinha sido indicado por Trump. E tem um nó no calendário. O relatório do Meridian pode ficar pronto antes de a juiz a decidir. Quem notou foi a imprensa militar americana. E aí, na última semana de dezembro, apareceu um papel novo. No dia 29, uma entidade que vigia o setor de inteligência artificial publicou um achado. Ela revisou acordos do Pentágono e achou um com a SpiceX, assinado em 22 de setembro pelo escritório de inteligência artificial do Pentágono, sem concorrência e sem anúncio. O Pentágono segura dados de contrato por 90 dias. Por isso, o papel só apareceu agora. O valor inicial é de 20 milhões de dólares. Mas tem um teto, se todas as opções forem usadas. Vai até 2031 e chega a 2,84 bilhões de dólares. Segundo a entidade, é o maior acordo conhecido desse escritório. Cinco vezes o segundo. Agora, olha o calendário. Dia 22 de setembro, o acordo. Dia 30, masque de pé em quântico. Oito dias. Aqui, precisa cuidado. Nenhum registro público liga uma coisa à outra. O site que apurou a história procurou. Não achou sinal de participação de masque na decisão. Um funcionário do Pentágono respondeu que o escritório consultou vários fornecedores antes e que o programa pode ser encerrado depois dos primeiros 20 milhões. A SpaceX não respondeu. O que ainda não se sabe, o que a empresa vai entregar. A descrição do registro cabe numa linha. Compras experimentais. Uma professora de direito de contratos públicos comentou o caso. Para ela, é muito dinheiro para uma lei pensada para experimento. Tem mais uma peça solta. Entre setembro e outubro, a SpaceX abriu 23 vagas na área de inteligência artificial. Os anúncios falavam em centros de dados ultra-secretos. De novo, nenhum registro liga as vagas ao acordo. E dois dias depois da SpaceX, o Google levou um acordo parecido, também sem concorrência, de até 500 milhões de dólares. Em novembro, o fiscal interno do Pentágono abriu uma auditoria.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.02,
+   "texto": "Aconteceu com uma comissão de inteligência artificial criada pelo Congresso em 2018.",
+   "palavras": [
+    {
+     "w": "Aconteceu",
+     "ini": 0.0,
+     "fim": 0.72,
+     "p": 0.78
+    },
+    {
+     "w": "com",
+     "ini": 0.72,
+     "fim": 1.32,
+     "p": 0.38
+    },
+    {
+     "w": "uma",
+     "ini": 1.32,
+     "fim": 1.54,
+     "p": 0.99
+    },
+    {
+     "w": "comissão",
+     "ini": 1.54,
+     "fim": 2.08,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 2.08,
+     "fim": 2.22,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 2.22,
+     "fim": 2.84,
+     "p": 0.9
+    },
+    {
+     "w": "artificial",
+     "ini": 2.84,
+     "fim": 3.48,
+     "p": 0.99
+    },
+    {
+     "w": "criada",
+     "ini": 3.48,
+     "fim": 4.12,
+     "p": 0.98
+    },
+    {
+     "w": "pelo",
+     "ini": 4.12,
+     "fim": 4.34,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 4.34,
+     "fim": 4.88,
+     "p": 0.9
+    },
+    {
+     "w": "em",
+     "ini": 4.88,
+     "fim": 5.08,
+     "p": 0.97
+    },
+    {
+     "w": "2018.",
+     "ini": 5.08,
+     "fim": 6.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.56,
+   "fim": 8.88,
+   "texto": "Quem presidia era um ex-chefe do Google.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 6.56,
+     "fim": 6.7,
+     "p": 0.97
+    },
+    {
+     "w": "presidia",
+     "ini": 6.7,
+     "fim": 7.34,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 7.34,
+     "fim": 7.64,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 7.64,
+     "fim": 7.86,
+     "p": 0.95
+    },
+    {
+     "w": "ex",
+     "ini": 7.86,
+     "fim": 8.06,
+     "p": 0.89
+    },
+    {
+     "w": "-chefe",
+     "ini": 8.06,
+     "fim": 8.42,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 8.42,
+     "fim": 8.56,
+     "p": 0.98
+    },
+    {
+     "w": "Google.",
+     "ini": 8.56,
+     "fim": 8.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.32,
+   "fim": 10.72,
+   "texto": "Uma entidade processou.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 9.32,
+     "fim": 9.52,
+     "p": 0.99
+    },
+    {
+     "w": "entidade",
+     "ini": 9.52,
+     "fim": 10.0,
+     "p": 0.99
+    },
+    {
+     "w": "processou.",
+     "ini": 10.0,
+     "fim": 10.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.16,
+   "fim": 13.86,
+   "texto": "A comissão trabalhava quase toda em segredo.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 11.16,
+     "fim": 11.26,
+     "p": 0.99
+    },
+    {
+     "w": "comissão",
+     "ini": 11.26,
+     "fim": 11.68,
+     "p": 0.93
+    },
+    {
+     "w": "trabalhava",
+     "ini": 11.68,
+     "fim": 12.22,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 12.22,
+     "fim": 12.66,
+     "p": 1.0
+    },
+    {
+     "w": "toda",
+     "ini": 12.66,
+     "fim": 13.04,
+     "p": 0.92
+    },
+    {
+     "w": "em",
+     "ini": 13.04,
+     "fim": 13.26,
+     "p": 1.0
+    },
+    {
+     "w": "segredo.",
+     "ini": 13.26,
+     "fim": 13.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 14.18,
+   "fim": 17.08,
+   "texto": "Em 2020, um juiz mandou abrir as reuniões.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 14.18,
+     "fim": 14.3,
+     "p": 0.98
+    },
+    {
+     "w": "2020,",
+     "ini": 14.3,
+     "fim": 14.88,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 15.26,
+     "fim": 15.44,
+     "p": 0.99
+    },
+    {
+     "w": "juiz",
+     "ini": 15.44,
+     "fim": 15.7,
+     "p": 0.98
+    },
+    {
+     "w": "mandou",
+     "ini": 15.7,
+     "fim": 16.06,
+     "p": 1.0
+    },
+    {
+     "w": "abrir",
+     "ini": 16.06,
+     "fim": 16.44,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 16.44,
+     "fim": 16.64,
+     "p": 0.99
+    },
+    {
+     "w": "reuniões.",
+     "ini": 16.64,
+     "fim": 17.08,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 17.6,
+   "fim": 20.94,
+   "texto": "Detalhe, esse juiz tinha sido indicado por Trump.",
+   "palavras": [
+    {
+     "w": "Detalhe,",
+     "ini": 17.6,
+     "fim": 18.14,
+     "p": 0.96
+    },
+    {
+     "w": "esse",
+     "ini": 18.44,
+     "fim": 18.64,
+     "p": 0.96
+    },
+    {
+     "w": "juiz",
+     "ini": 18.64,
+     "fim": 19.08,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 19.08,
+     "fim": 19.42,
+     "p": 0.99
+    },
+    {
+     "w": "sido",
+     "ini": 19.42,
+     "fim": 19.7,
+     "p": 1.0
+    },
+    {
+     "w": "indicado",
+     "ini": 19.7,
+     "fim": 20.32,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 20.32,
+     "fim": 20.56,
+     "p": 1.0
+    },
+    {
+     "w": "Trump.",
+     "ini": 20.56,
+     "fim": 20.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.4,
+   "fim": 22.88,
+   "texto": "E tem um nó no calendário.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 21.4,
+     "fim": 21.6,
+     "p": 0.94
+    },
+    {
+     "w": "tem",
+     "ini": 21.6,
+     "fim": 21.74,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 21.74,
+     "fim": 21.9,
+     "p": 0.99
+    },
+    {
+     "w": "nó",
+     "ini": 21.9,
+     "fim": 22.2,
+     "p": 0.87
+    },
+    {
+     "w": "no",
+     "ini": 22.2,
+     "fim": 22.3,
+     "p": 1.0
+    },
+    {
+     "w": "calendário.",
+     "ini": 22.3,
+     "fim": 22.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.22,
+   "fim": 27.18,
+   "texto": "O relatório do Meridian pode ficar pronto antes de a juiz a decidir.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 23.22,
+     "fim": 23.34,
+     "p": 0.99
+    },
+    {
+     "w": "relatório",
+     "ini": 23.34,
+     "fim": 23.8,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 23.8,
+     "fim": 23.94,
+     "p": 0.98
+    },
+    {
+     "w": "Meridian",
+     "ini": 23.94,
+     "fim": 24.34,
+     "p": 0.94
+    },
+    {
+     "w": "pode",
+     "ini": 24.34,
+     "fim": 24.66,
+     "p": 1.0
+    },
+    {
+     "w": "ficar",
+     "ini": 24.66,
+     "fim": 24.98,
+     "p": 1.0
+    },
+    {
+     "w": "pronto",
+     "ini": 24.98,
+     "fim": 25.34,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 25.34,
+     "fim": 25.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 25.98,
+     "fim": 26.22,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 26.22,
+     "fim": 26.3,
+     "p": 0.99
+    },
+    {
+     "w": "juiz",
+     "ini": 26.3,
+     "fim": 26.6,
+     "p": 0.71
+    },
+    {
+     "w": "a",
+     "ini": 26.6,
+     "fim": 26.68,
+     "p": 0.76
+    },
+    {
+     "w": "decidir.",
+     "ini": 26.68,
+     "fim": 27.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.18,
+   "fim": 30.18,
+   "texto": "Quem notou foi a imprensa militar americana.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 27.18,
+     "fim": 27.68,
+     "p": 0.36
+    },
+    {
+     "w": "notou",
+     "ini": 27.68,
+     "fim": 28.14,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 28.14,
+     "fim": 28.46,
+     "p": 0.72
+    },
+    {
+     "w": "a",
+     "ini": 28.46,
+     "fim": 28.56,
+     "p": 0.99
+    },
+    {
+     "w": "imprensa",
+     "ini": 28.56,
+     "fim": 29.04,
+     "p": 0.88
+    },
+    {
+     "w": "militar",
+     "ini": 29.04,
+     "fim": 29.58,
+     "p": 0.99
+    },
+    {
+     "w": "americana.",
+     "ini": 29.58,
+     "fim": 30.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.5,
+   "fim": 34.5,
+   "texto": "E aí, na última semana de dezembro, apareceu um papel novo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 30.5,
+     "fim": 30.76,
+     "p": 0.95
+    },
+    {
+     "w": "aí,",
+     "ini": 30.76,
+     "fim": 30.96,
+     "p": 0.96
+    },
+    {
+     "w": "na",
+     "ini": 31.22,
+     "fim": 31.34,
+     "p": 1.0
+    },
+    {
+     "w": "última",
+     "ini": 31.34,
+     "fim": 31.68,
+     "p": 1.0
+    },
+    {
+     "w": "semana",
+     "ini": 31.68,
+     "fim": 32.12,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 32.12,
+     "fim": 32.32,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 32.32,
+     "fim": 32.88,
+     "p": 0.97
+    },
+    {
+     "w": "apareceu",
+     "ini": 33.02,
+     "fim": 33.58,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 33.58,
+     "fim": 33.74,
+     "p": 0.99
+    },
+    {
+     "w": "papel",
+     "ini": 33.74,
+     "fim": 33.98,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 33.98,
+     "fim": 34.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 34.96,
+   "fim": 40.68,
+   "texto": "No dia 29, uma entidade que vigia o setor de inteligência artificial publicou um achado.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 34.96,
+     "fim": 35.1,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 35.1,
+     "fim": 35.28,
+     "p": 1.0
+    },
+    {
+     "w": "29,",
+     "ini": 35.28,
+     "fim": 35.82,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 36.24,
+     "fim": 36.38,
+     "p": 1.0
+    },
+    {
+     "w": "entidade",
+     "ini": 36.38,
+     "fim": 36.84,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 36.84,
+     "fim": 37.1,
+     "p": 0.99
+    },
+    {
+     "w": "vigia",
+     "ini": 37.1,
+     "fim": 37.54,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 37.54,
+     "fim": 37.68,
+     "p": 0.99
+    },
+    {
+     "w": "setor",
+     "ini": 37.68,
+     "fim": 38.02,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 38.02,
+     "fim": 38.16,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 38.16,
+     "fim": 38.66,
+     "p": 0.82
+    },
+    {
+     "w": "artificial",
+     "ini": 38.66,
+     "fim": 39.34,
+     "p": 0.99
+    },
+    {
+     "w": "publicou",
+     "ini": 39.34,
+     "fim": 40.02,
+     "p": 0.85
+    },
+    {
+     "w": "um",
+     "ini": 40.02,
+     "fim": 40.16,
+     "p": 0.92
+    },
+    {
+     "w": "achado.",
+     "ini": 40.16,
+     "fim": 40.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.0,
+   "fim": 45.78,
+   "texto": "Ela revisou acordos do Pentágono e achou um com a SpiceX,",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 41.0,
+     "fim": 41.18,
+     "p": 0.99
+    },
+    {
+     "w": "revisou",
+     "ini": 41.18,
+     "fim": 41.76,
+     "p": 0.99
+    },
+    {
+     "w": "acordos",
+     "ini": 41.76,
+     "fim": 42.42,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 42.42,
+     "fim": 42.54,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 42.54,
+     "fim": 43.16,
+     "p": 0.84
+    },
+    {
+     "w": "e",
+     "ini": 43.16,
+     "fim": 43.62,
+     "p": 0.71
+    },
+    {
+     "w": "achou",
+     "ini": 43.62,
+     "fim": 43.94,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 43.94,
+     "fim": 44.2,
+     "p": 0.92
+    },
+    {
+     "w": "com",
+     "ini": 44.2,
+     "fim": 44.64,
+     "p": 0.58
+    },
+    {
+     "w": "a",
+     "ini": 44.64,
+     "fim": 44.76,
+     "p": 0.97
+    },
+    {
+     "w": "SpiceX,",
+     "ini": 44.76,
+     "fim": 45.78,
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "ini": 46.02,
+   "fim": 51.42,
+   "texto": "assinado em 22 de setembro pelo escritório de inteligência artificial do Pentágono,",
+   "palavras": [
+    {
+     "w": "assinado",
+     "ini": 46.02,
+     "fim": 46.7,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 46.7,
+     "fim": 46.86,
+     "p": 0.99
+    },
+    {
+     "w": "22",
+     "ini": 46.86,
+     "fim": 47.44,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 47.44,
+     "fim": 47.7,
+     "p": 1.0
+    },
+    {
+     "w": "setembro",
+     "ini": 47.7,
+     "fim": 48.22,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 48.22,
+     "fim": 48.54,
+     "p": 0.86
+    },
+    {
+     "w": "escritório",
+     "ini": 48.54,
+     "fim": 49.12,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 49.12,
+     "fim": 49.3,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 49.3,
+     "fim": 49.9,
+     "p": 0.91
+    },
+    {
+     "w": "artificial",
+     "ini": 49.9,
+     "fim": 50.6,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 50.6,
+     "fim": 50.78,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono,",
+     "ini": 50.78,
+     "fim": 51.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 51.7,
+   "fim": 54.04,
+   "texto": "sem concorrência e sem anúncio.",
+   "palavras": [
+    {
+     "w": "sem",
+     "ini": 51.7,
+     "fim": 52.04,
+     "p": 0.98
+    },
+    {
+     "w": "concorrência",
+     "ini": 52.04,
+     "fim": 52.76,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 52.76,
+     "fim": 53.24,
+     "p": 0.74
+    },
+    {
+     "w": "sem",
+     "ini": 53.24,
+     "fim": 53.48,
+     "p": 0.99
+    },
+    {
+     "w": "anúncio.",
+     "ini": 53.48,
+     "fim": 54.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.04,
+   "fim": 57.64,
+   "texto": "O Pentágono segura dados de contrato por 90 dias.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 54.04,
+     "fim": 54.5,
+     "p": 0.73
+    },
+    {
+     "w": "Pentágono",
+     "ini": 54.5,
+     "fim": 55.08,
+     "p": 0.72
+    },
+    {
+     "w": "segura",
+     "ini": 55.08,
+     "fim": 55.46,
+     "p": 0.94
+    },
+    {
+     "w": "dados",
+     "ini": 55.46,
+     "fim": 55.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 55.8,
+     "fim": 56.02,
+     "p": 1.0
+    },
+    {
+     "w": "contrato",
+     "ini": 56.02,
+     "fim": 56.52,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 56.52,
+     "fim": 56.74,
+     "p": 1.0
+    },
+    {
+     "w": "90",
+     "ini": 56.74,
+     "fim": 57.22,
+     "p": 0.93
+    },
+    {
+     "w": "dias.",
+     "ini": 57.22,
+     "fim": 57.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 57.96,
+   "fim": 60.22,
+   "texto": "Por isso, o papel só apareceu agora.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 57.96,
+     "fim": 58.22,
+     "p": 0.98
+    },
+    {
+     "w": "isso,",
+     "ini": 58.22,
+     "fim": 58.44,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 58.64,
+     "fim": 58.76,
+     "p": 1.0
+    },
+    {
+     "w": "papel",
+     "ini": 58.76,
+     "fim": 59.02,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 59.02,
+     "fim": 59.4,
+     "p": 0.99
+    },
+    {
+     "w": "apareceu",
+     "ini": 59.4,
+     "fim": 59.88,
+     "p": 0.97
+    },
+    {
+     "w": "agora.",
+     "ini": 59.88,
+     "fim": 60.22,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 60.68,
+   "fim": 63.56,
+   "texto": "O valor inicial é de 20 milhões de dólares.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 60.68,
+     "fim": 60.74,
+     "p": 0.94
+    },
+    {
+     "w": "valor",
+     "ini": 60.74,
+     "fim": 61.0,
+     "p": 1.0
+    },
+    {
+     "w": "inicial",
+     "ini": 61.0,
+     "fim": 61.46,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 61.46,
+     "fim": 61.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 61.82,
+     "fim": 61.96,
+     "p": 1.0
+    },
+    {
+     "w": "20",
+     "ini": 61.96,
+     "fim": 62.38,
+     "p": 0.92
+    },
+    {
+     "w": "milhões",
+     "ini": 62.38,
+     "fim": 62.86,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 62.86,
+     "fim": 63.16,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 63.16,
+     "fim": 63.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.0,
+   "fim": 66.98,
+   "texto": "Mas tem um teto, se todas as opções forem usadas.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 64.0,
+     "fim": 64.2,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 64.2,
+     "fim": 64.38,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 64.38,
+     "fim": 64.54,
+     "p": 0.99
+    },
+    {
+     "w": "teto,",
+     "ini": 64.54,
+     "fim": 64.86,
+     "p": 0.98
+    },
+    {
+     "w": "se",
+     "ini": 65.0,
+     "fim": 65.16,
+     "p": 0.99
+    },
+    {
+     "w": "todas",
+     "ini": 65.16,
+     "fim": 65.54,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 65.54,
+     "fim": 65.8,
+     "p": 1.0
+    },
+    {
+     "w": "opções",
+     "ini": 65.8,
+     "fim": 66.2,
+     "p": 1.0
+    },
+    {
+     "w": "forem",
+     "ini": 66.2,
+     "fim": 66.56,
+     "p": 1.0
+    },
+    {
+     "w": "usadas.",
+     "ini": 66.56,
+     "fim": 66.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.38,
+   "fim": 73.42,
+   "texto": "Vai até 2031 e chega a 2,84 bilhões de dólares.",
+   "palavras": [
+    {
+     "w": "Vai",
+     "ini": 67.38,
+     "fim": 67.6,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 67.6,
+     "fim": 67.88,
+     "p": 1.0
+    },
+    {
+     "w": "2031",
+     "ini": 67.88,
+     "fim": 68.96,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 68.96,
+     "fim": 69.64,
+     "p": 0.68
+    },
+    {
+     "w": "chega",
+     "ini": 69.64,
+     "fim": 69.92,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 69.92,
+     "fim": 70.24,
+     "p": 0.96
+    },
+    {
+     "w": "2",
+     "ini": 70.24,
+     "fim": 70.62,
+     "p": 0.94
+    },
+    {
+     "w": ",84",
+     "ini": 70.62,
+     "fim": 71.78,
+     "p": 0.99
+    },
+    {
+     "w": "bilhões",
+     "ini": 71.78,
+     "fim": 72.82,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 72.82,
+     "fim": 73.02,
+     "p": 0.99
+    },
+    {
+     "w": "dólares.",
+     "ini": 73.02,
+     "fim": 73.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.94,
+   "fim": 77.92,
+   "texto": "Segundo a entidade, é o maior acordo conhecido desse escritório.",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 73.94,
+     "fim": 74.38,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 74.38,
+     "fim": 74.48,
+     "p": 0.99
+    },
+    {
+     "w": "entidade,",
+     "ini": 74.48,
+     "fim": 75.0,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 75.28,
+     "fim": 75.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 75.34,
+     "fim": 75.46,
+     "p": 0.97
+    },
+    {
+     "w": "maior",
+     "ini": 75.46,
+     "fim": 75.76,
+     "p": 1.0
+    },
+    {
+     "w": "acordo",
+     "ini": 75.76,
+     "fim": 76.32,
+     "p": 1.0
+    },
+    {
+     "w": "conhecido",
+     "ini": 76.32,
+     "fim": 77.08,
+     "p": 1.0
+    },
+    {
+     "w": "desse",
+     "ini": 77.08,
+     "fim": 77.34,
+     "p": 0.84
+    },
+    {
+     "w": "escritório.",
+     "ini": 77.34,
+     "fim": 77.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 78.26,
+   "fim": 79.68,
+   "texto": "Cinco vezes o segundo.",
+   "palavras": [
+    {
+     "w": "Cinco",
+     "ini": 78.26,
+     "fim": 78.76,
+     "p": 0.75
+    },
+    {
+     "w": "vezes",
+     "ini": 78.76,
+     "fim": 79.1,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 79.1,
+     "fim": 79.34,
+     "p": 0.98
+    },
+    {
+     "w": "segundo.",
+     "ini": 79.34,
+     "fim": 79.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 80.1,
+   "fim": 81.6,
+   "texto": "Agora, olha o calendário.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 80.1,
+     "fim": 80.48,
+     "p": 0.99
+    },
+    {
+     "w": "olha",
+     "ini": 80.74,
+     "fim": 80.96,
+     "p": 0.47
+    },
+    {
+     "w": "o",
+     "ini": 80.96,
+     "fim": 81.06,
+     "p": 1.0
+    },
+    {
+     "w": "calendário.",
+     "ini": 81.06,
+     "fim": 81.6,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 81.6,
+   "fim": 84.24,
+   "texto": "Dia 22 de setembro, o acordo.",
+   "palavras": [
+    {
+     "w": "Dia",
+     "ini": 81.6,
+     "fim": 82.1,
+     "p": 0.44
+    },
+    {
+     "w": "22",
+     "ini": 82.1,
+     "fim": 82.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 82.68,
+     "fim": 82.98,
+     "p": 0.98
+    },
+    {
+     "w": "setembro,",
+     "ini": 82.98,
+     "fim": 83.5,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 83.8,
+     "fim": 83.88,
+     "p": 0.65
+    },
+    {
+     "w": "acordo.",
+     "ini": 83.88,
+     "fim": 84.24,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 84.8,
+   "fim": 87.46,
+   "texto": "Dia 30, masque de pé em quântico.",
+   "palavras": [
+    {
+     "w": "Dia",
+     "ini": 84.8,
+     "fim": 84.86,
+     "p": 0.91
+    },
+    {
+     "w": "30,",
+     "ini": 84.86,
+     "fim": 85.26,
+     "p": 1.0
+    },
+    {
+     "w": "masque",
+     "ini": 85.82,
+     "fim": 86.16,
+     "p": 0.7
+    },
+    {
+     "w": "de",
+     "ini": 86.16,
+     "fim": 86.32,
+     "p": 0.99
+    },
+    {
+     "w": "pé",
+     "ini": 86.32,
+     "fim": 86.6,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 86.6,
+     "fim": 86.98,
+     "p": 0.72
+    },
+    {
+     "w": "quântico.",
+     "ini": 86.98,
+     "fim": 87.46,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 87.92,
+   "fim": 88.5,
+   "texto": "Oito dias.",
+   "palavras": [
+    {
+     "w": "Oito",
+     "ini": 87.92,
+     "fim": 88.18,
+     "p": 0.82
+    },
+    {
+     "w": "dias.",
+     "ini": 88.18,
+     "fim": 88.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 89.06,
+   "fim": 90.38,
+   "texto": "Aqui, precisa cuidado.",
+   "palavras": [
+    {
+     "w": "Aqui,",
+     "ini": 89.06,
+     "fim": 89.42,
+     "p": 0.93
+    },
+    {
+     "w": "precisa",
+     "ini": 89.54,
+     "fim": 89.92,
+     "p": 0.99
+    },
+    {
+     "w": "cuidado.",
+     "ini": 89.92,
+     "fim": 90.38,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 90.94,
+   "fim": 93.86,
+   "texto": "Nenhum registro público liga uma coisa à outra.",
+   "palavras": [
+    {
+     "w": "Nenhum",
+     "ini": 90.94,
+     "fim": 91.32,
+     "p": 0.95
+    },
+    {
+     "w": "registro",
+     "ini": 91.32,
+     "fim": 91.9,
+     "p": 1.0
+    },
+    {
+     "w": "público",
+     "ini": 91.9,
+     "fim": 92.32,
+     "p": 0.99
+    },
+    {
+     "w": "liga",
+     "ini": 92.32,
+     "fim": 92.8,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 92.8,
+     "fim": 92.98,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 92.98,
+     "fim": 93.3,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 93.3,
+     "fim": 93.56,
+     "p": 0.56
+    },
+    {
+     "w": "outra.",
+     "ini": 93.56,
+     "fim": 93.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 94.22,
+   "fim": 96.34,
+   "texto": "O site que apurou a história procurou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 94.22,
+     "fim": 94.38,
+     "p": 0.99
+    },
+    {
+     "w": "site",
+     "ini": 94.38,
+     "fim": 94.58,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 94.58,
+     "fim": 94.84,
+     "p": 0.92
+    },
+    {
+     "w": "apurou",
+     "ini": 94.84,
+     "fim": 95.2,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 95.2,
+     "fim": 95.34,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 95.34,
+     "fim": 95.7,
+     "p": 1.0
+    },
+    {
+     "w": "procurou.",
+     "ini": 95.7,
+     "fim": 96.34,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 96.66,
+   "fim": 99.7,
+   "texto": "Não achou sinal de participação de masque na decisão.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 96.66,
+     "fim": 96.82,
+     "p": 0.97
+    },
+    {
+     "w": "achou",
+     "ini": 96.82,
+     "fim": 97.2,
+     "p": 1.0
+    },
+    {
+     "w": "sinal",
+     "ini": 97.2,
+     "fim": 97.56,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 97.56,
+     "fim": 97.76,
+     "p": 0.99
+    },
+    {
+     "w": "participação",
+     "ini": 97.76,
+     "fim": 98.54,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 98.54,
+     "fim": 98.74,
+     "p": 1.0
+    },
+    {
+     "w": "masque",
+     "ini": 98.74,
+     "fim": 99.12,
+     "p": 0.8
+    },
+    {
+     "w": "na",
+     "ini": 99.12,
+     "fim": 99.24,
+     "p": 1.0
+    },
+    {
+     "w": "decisão.",
+     "ini": 99.24,
+     "fim": 99.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 100.06,
+   "fim": 104.98,
+   "texto": "Um funcionário do Pentágono respondeu que o escritório consultou vários fornecedores antes",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 100.06,
+     "fim": 100.2,
+     "p": 0.99
+    },
+    {
+     "w": "funcionário",
+     "ini": 100.2,
+     "fim": 100.74,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 100.74,
+     "fim": 100.86,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 100.86,
+     "fim": 101.44,
+     "p": 0.87
+    },
+    {
+     "w": "respondeu",
+     "ini": 101.44,
+     "fim": 101.98,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 101.98,
+     "fim": 102.14,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 102.14,
+     "fim": 102.22,
+     "p": 0.99
+    },
+    {
+     "w": "escritório",
+     "ini": 102.22,
+     "fim": 102.7,
+     "p": 0.98
+    },
+    {
+     "w": "consultou",
+     "ini": 102.7,
+     "fim": 103.36,
+     "p": 1.0
+    },
+    {
+     "w": "vários",
+     "ini": 103.36,
+     "fim": 103.82,
+     "p": 0.99
+    },
+    {
+     "w": "fornecedores",
+     "ini": 103.82,
+     "fim": 104.58,
+     "p": 1.0
+    },
+    {
+     "w": "antes",
+     "ini": 104.58,
+     "fim": 104.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 104.98,
+   "fim": 109.0,
+   "texto": "e que o programa pode ser encerrado depois dos primeiros 20 milhões.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 104.98,
+     "fim": 105.46,
+     "p": 0.41
+    },
+    {
+     "w": "que",
+     "ini": 105.46,
+     "fim": 105.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 105.56,
+     "fim": 105.64,
+     "p": 1.0
+    },
+    {
+     "w": "programa",
+     "ini": 105.64,
+     "fim": 105.98,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 105.98,
+     "fim": 106.34,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 106.34,
+     "fim": 106.58,
+     "p": 0.99
+    },
+    {
+     "w": "encerrado",
+     "ini": 106.58,
+     "fim": 107.12,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 107.12,
+     "fim": 107.54,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 107.54,
+     "fim": 107.8,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 107.8,
+     "fim": 108.3,
+     "p": 0.98
+    },
+    {
+     "w": "20",
+     "ini": 108.3,
+     "fim": 108.68,
+     "p": 0.98
+    },
+    {
+     "w": "milhões.",
+     "ini": 108.68,
+     "fim": 109.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 109.0,
+   "fim": 111.5,
+   "texto": "A SpaceX não respondeu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 109.0,
+     "fim": 109.72,
+     "p": 0.29
+    },
+    {
+     "w": "SpaceX",
+     "ini": 109.72,
+     "fim": 110.14,
+     "p": 0.08
+    },
+    {
+     "w": "não",
+     "ini": 110.14,
+     "fim": 110.94,
+     "p": 0.96
+    },
+    {
+     "w": "respondeu.",
+     "ini": 110.94,
+     "fim": 111.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 111.86,
+   "fim": 115.34,
+   "texto": "O que ainda não se sabe, o que a empresa vai entregar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 111.86,
+     "fim": 111.98,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 111.98,
+     "fim": 112.12,
+     "p": 0.99
+    },
+    {
+     "w": "ainda",
+     "ini": 112.12,
+     "fim": 112.36,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 112.36,
+     "fim": 112.68,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 112.68,
+     "fim": 112.84,
+     "p": 1.0
+    },
+    {
+     "w": "sabe,",
+     "ini": 112.84,
+     "fim": 113.2,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 113.46,
+     "fim": 113.62,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 113.62,
+     "fim": 113.92,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 113.92,
+     "fim": 114.04,
+     "p": 0.99
+    },
+    {
+     "w": "empresa",
+     "ini": 114.04,
+     "fim": 114.4,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 114.4,
+     "fim": 114.8,
+     "p": 0.99
+    },
+    {
+     "w": "entregar.",
+     "ini": 114.8,
+     "fim": 115.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 115.72,
+   "fim": 118.06,
+   "texto": "A descrição do registro cabe numa linha.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 115.72,
+     "fim": 115.84,
+     "p": 0.95
+    },
+    {
+     "w": "descrição",
+     "ini": 115.84,
+     "fim": 116.26,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 116.26,
+     "fim": 116.5,
+     "p": 1.0
+    },
+    {
+     "w": "registro",
+     "ini": 116.5,
+     "fim": 117.1,
+     "p": 1.0
+    },
+    {
+     "w": "cabe",
+     "ini": 117.1,
+     "fim": 117.36,
+     "p": 0.96
+    },
+    {
+     "w": "numa",
+     "ini": 117.36,
+     "fim": 117.64,
+     "p": 0.9
+    },
+    {
+     "w": "linha.",
+     "ini": 117.64,
+     "fim": 118.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 118.52,
+   "fim": 119.72,
+   "texto": "Compras experimentais.",
+   "palavras": [
+    {
+     "w": "Compras",
+     "ini": 118.52,
+     "fim": 118.86,
+     "p": 0.7
+    },
+    {
+     "w": "experimentais.",
+     "ini": 118.86,
+     "fim": 119.72,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 120.22,
+   "fim": 123.64,
+   "texto": "Uma professora de direito de contratos públicos comentou o caso.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 120.22,
+     "fim": 120.4,
+     "p": 0.98
+    },
+    {
+     "w": "professora",
+     "ini": 120.4,
+     "fim": 120.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 120.96,
+     "fim": 121.12,
+     "p": 0.99
+    },
+    {
+     "w": "direito",
+     "ini": 121.12,
+     "fim": 121.44,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 121.44,
+     "fim": 121.68,
+     "p": 1.0
+    },
+    {
+     "w": "contratos",
+     "ini": 121.68,
+     "fim": 122.1,
+     "p": 0.98
+    },
+    {
+     "w": "públicos",
+     "ini": 122.1,
+     "fim": 122.76,
+     "p": 1.0
+    },
+    {
+     "w": "comentou",
+     "ini": 122.76,
+     "fim": 123.3,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 123.3,
+     "fim": 123.44,
+     "p": 1.0
+    },
+    {
+     "w": "caso.",
+     "ini": 123.44,
+     "fim": 123.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 124.06,
+   "fim": 127.94,
+   "texto": "Para ela, é muito dinheiro para uma lei pensada para experimento.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 124.06,
+     "fim": 124.2,
+     "p": 0.7
+    },
+    {
+     "w": "ela,",
+     "ini": 124.2,
+     "fim": 124.46,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 124.66,
+     "fim": 124.84,
+     "p": 0.99
+    },
+    {
+     "w": "muito",
+     "ini": 124.84,
+     "fim": 125.28,
+     "p": 0.98
+    },
+    {
+     "w": "dinheiro",
+     "ini": 125.28,
+     "fim": 125.72,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 125.72,
+     "fim": 126.02,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 126.02,
+     "fim": 126.18,
+     "p": 1.0
+    },
+    {
+     "w": "lei",
+     "ini": 126.18,
+     "fim": 126.44,
+     "p": 0.99
+    },
+    {
+     "w": "pensada",
+     "ini": 126.44,
+     "fim": 127.04,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 127.04,
+     "fim": 127.22,
+     "p": 0.98
+    },
+    {
+     "w": "experimento.",
+     "ini": 127.22,
+     "fim": 127.94,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 128.24,
+   "fim": 129.7,
+   "texto": "Tem mais uma peça solta.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 128.24,
+     "fim": 128.4,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 128.4,
+     "fim": 128.72,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 128.72,
+     "fim": 128.92,
+     "p": 1.0
+    },
+    {
+     "w": "peça",
+     "ini": 128.92,
+     "fim": 129.22,
+     "p": 1.0
+    },
+    {
+     "w": "solta.",
+     "ini": 129.22,
+     "fim": 129.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 130.04,
+   "fim": 135.9,
+   "texto": "Entre setembro e outubro, a SpaceX abriu 23 vagas na área de inteligência artificial.",
+   "palavras": [
+    {
+     "w": "Entre",
+     "ini": 130.04,
+     "fim": 130.28,
+     "p": 0.99
+    },
+    {
+     "w": "setembro",
+     "ini": 130.28,
+     "fim": 130.86,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 130.86,
+     "fim": 131.0,
+     "p": 1.0
+    },
+    {
+     "w": "outubro,",
+     "ini": 131.0,
+     "fim": 131.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 131.68,
+     "fim": 131.74,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 131.74,
+     "fim": 132.42,
+     "p": 0.96
+    },
+    {
+     "w": "abriu",
+     "ini": 132.42,
+     "fim": 132.86,
+     "p": 0.99
+    },
+    {
+     "w": "23",
+     "ini": 132.86,
+     "fim": 133.3,
+     "p": 0.94
+    },
+    {
+     "w": "vagas",
+     "ini": 133.3,
+     "fim": 134.04,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 134.04,
+     "fim": 134.26,
+     "p": 1.0
+    },
+    {
+     "w": "área",
+     "ini": 134.26,
+     "fim": 134.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 134.5,
+     "fim": 134.7,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 134.7,
+     "fim": 135.28,
+     "p": 0.92
+    },
+    {
+     "w": "artificial.",
+     "ini": 135.28,
+     "fim": 135.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 135.9,
+   "fim": 139.9,
+   "texto": "Os anúncios falavam em centros de dados ultra-secretos.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 135.9,
+     "fim": 136.42,
+     "p": 0.0
+    },
+    {
+     "w": "anúncios",
+     "ini": 136.42,
+     "fim": 136.92,
+     "p": 0.99
+    },
+    {
+     "w": "falavam",
+     "ini": 136.92,
+     "fim": 137.46,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 137.46,
+     "fim": 137.62,
+     "p": 1.0
+    },
+    {
+     "w": "centros",
+     "ini": 137.62,
+     "fim": 138.12,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 138.12,
+     "fim": 138.28,
+     "p": 0.99
+    },
+    {
+     "w": "dados",
+     "ini": 138.28,
+     "fim": 138.6,
+     "p": 1.0
+    },
+    {
+     "w": "ultra",
+     "ini": 138.6,
+     "fim": 139.1,
+     "p": 0.49
+    },
+    {
+     "w": "-secretos.",
+     "ini": 139.1,
+     "fim": 139.9,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 140.22,
+   "fim": 143.48,
+   "texto": "De novo, nenhum registro liga as vagas ao acordo.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 140.22,
+     "fim": 140.34,
+     "p": 0.99
+    },
+    {
+     "w": "novo,",
+     "ini": 140.34,
+     "fim": 140.58,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 140.92,
+     "fim": 141.3,
+     "p": 1.0
+    },
+    {
+     "w": "registro",
+     "ini": 141.3,
+     "fim": 142.06,
+     "p": 1.0
+    },
+    {
+     "w": "liga",
+     "ini": 142.06,
+     "fim": 142.4,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 142.4,
+     "fim": 142.58,
+     "p": 0.97
+    },
+    {
+     "w": "vagas",
+     "ini": 142.58,
+     "fim": 142.98,
+     "p": 0.97
+    },
+    {
+     "w": "ao",
+     "ini": 142.98,
+     "fim": 143.1,
+     "p": 1.0
+    },
+    {
+     "w": "acordo.",
+     "ini": 143.1,
+     "fim": 143.48,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 144.02,
+   "fim": 150.12,
+   "texto": "E dois dias depois da SpaceX, o Google levou um acordo parecido, também sem concorrência,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 144.02,
+     "fim": 144.08,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 144.08,
+     "fim": 144.36,
+     "p": 0.69
+    },
+    {
+     "w": "dias",
+     "ini": 144.36,
+     "fim": 144.7,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 144.7,
+     "fim": 145.16,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 145.16,
+     "fim": 145.42,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 145.42,
+     "fim": 145.96,
+     "p": 0.59
+    },
+    {
+     "w": "o",
+     "ini": 146.42,
+     "fim": 146.5,
+     "p": 1.0
+    },
+    {
+     "w": "Google",
+     "ini": 146.5,
+     "fim": 146.78,
+     "p": 1.0
+    },
+    {
+     "w": "levou",
+     "ini": 146.78,
+     "fim": 147.22,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 147.22,
+     "fim": 147.32,
+     "p": 1.0
+    },
+    {
+     "w": "acordo",
+     "ini": 147.32,
+     "fim": 147.68,
+     "p": 1.0
+    },
+    {
+     "w": "parecido,",
+     "ini": 147.68,
+     "fim": 148.42,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 148.68,
+     "fim": 149.06,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 149.06,
+     "fim": 149.4,
+     "p": 1.0
+    },
+    {
+     "w": "concorrência,",
+     "ini": 149.4,
+     "fim": 150.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 150.42,
+   "fim": 152.72,
+   "texto": "de até 500 milhões de dólares.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 150.42,
+     "fim": 150.54,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 150.54,
+     "fim": 150.78,
+     "p": 1.0
+    },
+    {
+     "w": "500",
+     "ini": 150.78,
+     "fim": 151.46,
+     "p": 0.85
+    },
+    {
+     "w": "milhões",
+     "ini": 151.46,
+     "fim": 151.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 151.98,
+     "fim": 152.3,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 152.3,
+     "fim": 152.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 153.26,
+   "fim": 157.18,
+   "texto": "Em novembro, o fiscal interno do Pentágono abriu uma auditoria.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 153.26,
+     "fim": 153.42,
+     "p": 0.99
+    },
+    {
+     "w": "novembro,",
+     "ini": 153.42,
+     "fim": 153.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 154.18,
+     "fim": 154.2,
+     "p": 0.99
+    },
+    {
+     "w": "fiscal",
+     "ini": 154.2,
+     "fim": 154.48,
+     "p": 0.44
+    },
+    {
+     "w": "interno",
+     "ini": 154.48,
+     "fim": 155.16,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 155.16,
+     "fim": 155.24,
+     "p": 1.0
+    },
+    {
+     "w": "Pentágono",
+     "ini": 155.24,
+     "fim": 155.86,
+     "p": 0.87
+    },
+    {
+     "w": "abriu",
+     "ini": 155.86,
+     "fim": 156.44,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 156.44,
+     "fim": 156.52,
+     "p": 0.99
+    },
+    {
+     "w": "auditoria.",
+     "ini": 156.52,
+     "fim": 157.18,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

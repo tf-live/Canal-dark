@@ -1,0 +1,84 @@
+{
+ "texto": "E você, deixava quem fabrica a arma ajudar a escolher a arma?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.62,
+   "texto": "E você, deixava quem fabrica a arma ajudar a escolher a arma?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.85
+    },
+    {
+     "w": "você,",
+     "ini": 0.12,
+     "fim": 0.36,
+     "p": 1.0
+    },
+    {
+     "w": "deixava",
+     "ini": 0.66,
+     "fim": 1.2,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 1.2,
+     "fim": 1.36,
+     "p": 0.98
+    },
+    {
+     "w": "fabrica",
+     "ini": 1.36,
+     "fim": 1.92,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 1.92,
+     "fim": 2.04,
+     "p": 0.91
+    },
+    {
+     "w": "arma",
+     "ini": 2.04,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "ajudar",
+     "ini": 2.26,
+     "fim": 2.7,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 2.7,
+     "fim": 2.94,
+     "p": 0.99
+    },
+    {
+     "w": "escolher",
+     "ini": 2.94,
+     "fim": 3.3,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 3.3,
+     "fim": 3.42,
+     "p": 0.98
+    },
+    {
+     "w": "arma?",
+     "ini": 3.42,
+     "fim": 3.62,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

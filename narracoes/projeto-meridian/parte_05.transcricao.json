@@ -1,0 +1,48 @@
+{
+ "texto": "Então, os três fazem o quê?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.74,
+   "texto": "Então, os três fazem o quê?",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.38,
+     "p": 0.72
+    },
+    {
+     "w": "os",
+     "ini": 0.52,
+     "fim": 0.8,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 0.8,
+     "fim": 1.02,
+     "p": 0.87
+    },
+    {
+     "w": "fazem",
+     "ini": 1.02,
+     "fim": 1.44,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 1.44,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "quê?",
+     "ini": 1.6,
+     "fim": 1.74,
+     "p": 0.71
+    }
+   ]
+  }
+ ]
+}

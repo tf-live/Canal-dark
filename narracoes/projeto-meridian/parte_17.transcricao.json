@@ -1,0 +1,218 @@
+{
+ "texto": "Na ordem, ela descreve as atividades do grupo como inteiramente opacas. O governo pediu o arquivamento do caso. Até o fechamento deste vídeo, a juíza não decidiu se o grupo é legal.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.88,
+   "texto": "Na ordem, ela descreve as atividades do grupo como inteiramente opacas.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.98
+    },
+    {
+     "w": "ordem,",
+     "ini": 0.16,
+     "fim": 0.68,
+     "p": 0.97
+    },
+    {
+     "w": "ela",
+     "ini": 0.9,
+     "fim": 1.04,
+     "p": 0.99
+    },
+    {
+     "w": "descreve",
+     "ini": 1.04,
+     "fim": 1.6,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 1.6,
+     "fim": 1.68,
+     "p": 0.98
+    },
+    {
+     "w": "atividades",
+     "ini": 1.68,
+     "fim": 2.22,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 2.22,
+     "fim": 2.44,
+     "p": 1.0
+    },
+    {
+     "w": "grupo",
+     "ini": 2.44,
+     "fim": 2.8,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 2.8,
+     "fim": 3.12,
+     "p": 0.99
+    },
+    {
+     "w": "inteiramente",
+     "ini": 3.12,
+     "fim": 4.16,
+     "p": 0.98
+    },
+    {
+     "w": "opacas.",
+     "ini": 4.16,
+     "fim": 4.88,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 5.46,
+   "fim": 7.78,
+   "texto": "O governo pediu o arquivamento do caso.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 5.46,
+     "fim": 5.6,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 5.6,
+     "fim": 6.04,
+     "p": 0.95
+    },
+    {
+     "w": "pediu",
+     "ini": 6.04,
+     "fim": 6.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 6.56,
+     "fim": 6.68,
+     "p": 0.95
+    },
+    {
+     "w": "arquivamento",
+     "ini": 6.68,
+     "fim": 7.32,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 7.32,
+     "fim": 7.46,
+     "p": 1.0
+    },
+    {
+     "w": "caso.",
+     "ini": 7.46,
+     "fim": 7.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.2,
+   "fim": 12.52,
+   "texto": "Até o fechamento deste vídeo, a juíza não decidiu se o grupo é legal.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 8.2,
+     "fim": 8.52,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 8.52,
+     "fim": 8.64,
+     "p": 1.0
+    },
+    {
+     "w": "fechamento",
+     "ini": 8.64,
+     "fim": 9.14,
+     "p": 1.0
+    },
+    {
+     "w": "deste",
+     "ini": 9.14,
+     "fim": 9.44,
+     "p": 0.98
+    },
+    {
+     "w": "vídeo,",
+     "ini": 9.44,
+     "fim": 9.86,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 10.24,
+     "fim": 10.28,
+     "p": 0.99
+    },
+    {
+     "w": "juíza",
+     "ini": 10.28,
+     "fim": 10.68,
+     "p": 0.88
+    },
+    {
+     "w": "não",
+     "ini": 10.68,
+     "fim": 10.98,
+     "p": 1.0
+    },
+    {
+     "w": "decidiu",
+     "ini": 10.98,
+     "fim": 11.62,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 11.62,
+     "fim": 11.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 11.76,
+     "fim": 11.88,
+     "p": 1.0
+    },
+    {
+     "w": "grupo",
+     "ini": 11.88,
+     "fim": 12.12,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 12.12,
+     "fim": 12.28,
+     "p": 0.91
+    },
+    {
+     "w": "legal.",
+     "ini": 12.28,
+     "fim": 12.52,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

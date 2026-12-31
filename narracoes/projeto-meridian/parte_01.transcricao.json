@@ -1,0 +1,1684 @@
+{
+ "texto": "Quântico, Virginia, 30 de setembro de 2026. Uns 600 militares americanos escutam o chefe do Pentágono. No minuto 30 do discurso, ele pede que três homens da plateia fiquem de pé. O primeiro é Elon Musk, dono da SpaceX. O segundo é um inventor de 30 poucos anos que fabrica caça sem piloto. O terceiro é um ex-presidente da Câmara, que um dia prometeu uma base na lua. A missão dos três? Dizer, em 120 dias, como vai ser a Guerra do Futuro. Nas palavras do secretário, de debaixo da Terra até além da lua. Só tem um detalhe. Dois desses três fundaram empresas que hoje vendem pro próprio Pentágono. O nome disso é Projeto Meridian. E sim, aconteceu de verdade. Em dezembro, a notícia voltou a circular nas redes. Só que sem a data. E a história é bem maior do que cabe num post. Então, bora por partes. O que é esse projeto? Quem são os três? O que eles podem fazer e o que não podem? Por que o estudo foi parar na justiça antes de ficar pronto? E o que o Brasil tem a ver com isso? Aviso logo, aqui não tem torcida. Tem data, tem número e tem fonte. Tudo aqui vale até 31 de dezembro de 2026. A história tá andando. E guarda uma coisa pro final. O presidente americano que fez o estudo secreto mais famoso desse tipo foi o mesmo que, 8 anos depois, avisou do perigo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.74,
+   "texto": "Quântico, Virginia, 30 de setembro de 2026.",
+   "palavras": [
+    {
+     "w": "Quântico,",
+     "ini": 0.0,
+     "fim": 0.48,
+     "p": 0.91
+    },
+    {
+     "w": "Virginia,",
+     "ini": 0.76,
+     "fim": 1.24,
+     "p": 0.65
+    },
+    {
+     "w": "30",
+     "ini": 1.64,
+     "fim": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 1.98,
+     "fim": 2.2,
+     "p": 0.99
+    },
+    {
+     "w": "setembro",
+     "ini": 2.2,
+     "fim": 2.68,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 2.68,
+     "fim": 2.84,
+     "p": 0.99
+    },
+    {
+     "w": "2026.",
+     "ini": 2.84,
+     "fim": 3.74,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 4.52,
+   "fim": 8.52,
+   "texto": "Uns 600 militares americanos escutam o chefe do Pentágono.",
+   "palavras": [
+    {
+     "w": "Uns",
+     "ini": 4.52,
+     "fim": 4.74,
+     "p": 0.57
+    },
+    {
+     "w": "600",
+     "ini": 4.74,
+     "fim": 5.22,
+     "p": 0.96
+    },
+    {
+     "w": "militares",
+     "ini": 5.22,
+     "fim": 5.98,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 5.98,
+     "fim": 6.74,
+     "p": 0.99
+    },
+    {
+     "w": "escutam",
+     "ini": 6.74,
+     "fim": 7.36,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 7.36,
+     "fim": 7.58,
+     "p": 0.97
+    },
+    {
+     "w": "chefe",
+     "ini": 7.58,
+     "fim": 7.86,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 7.86,
+     "fim": 7.98,
+     "p": 1.0
+    },
+    {
+     "w": "Pentágono.",
+     "ini": 7.98,
+     "fim": 8.52,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 8.94,
+   "fim": 13.52,
+   "texto": "No minuto 30 do discurso, ele pede que três homens da plateia fiquem de pé.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 8.94,
+     "fim": 9.06,
+     "p": 0.98
+    },
+    {
+     "w": "minuto",
+     "ini": 9.06,
+     "fim": 9.34,
+     "p": 0.98
+    },
+    {
+     "w": "30",
+     "ini": 9.34,
+     "fim": 9.72,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 9.72,
+     "fim": 9.98,
+     "p": 0.98
+    },
+    {
+     "w": "discurso,",
+     "ini": 9.98,
+     "fim": 10.56,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 10.88,
+     "fim": 10.98,
+     "p": 1.0
+    },
+    {
+     "w": "pede",
+     "ini": 10.98,
+     "fim": 11.24,
+     "p": 0.96
+    },
+    {
+     "w": "que",
+     "ini": 11.24,
+     "fim": 11.42,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 11.42,
+     "fim": 11.74,
+     "p": 0.76
+    },
+    {
+     "w": "homens",
+     "ini": 11.74,
+     "fim": 12.14,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 12.14,
+     "fim": 12.28,
+     "p": 0.98
+    },
+    {
+     "w": "plateia",
+     "ini": 12.28,
+     "fim": 12.76,
+     "p": 0.94
+    },
+    {
+     "w": "fiquem",
+     "ini": 12.76,
+     "fim": 13.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 13.16,
+     "fim": 13.32,
+     "p": 1.0
+    },
+    {
+     "w": "pé.",
+     "ini": 13.32,
+     "fim": 13.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.92,
+   "fim": 16.54,
+   "texto": "O primeiro é Elon Musk, dono da SpaceX.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.92,
+     "fim": 14.04,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 14.04,
+     "fim": 14.36,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 14.36,
+     "fim": 14.72,
+     "p": 0.98
+    },
+    {
+     "w": "Elon",
+     "ini": 14.72,
+     "fim": 14.96,
+     "p": 0.98
+    },
+    {
+     "w": "Musk,",
+     "ini": 14.96,
+     "fim": 15.4,
+     "p": 0.99
+    },
+    {
+     "w": "dono",
+     "ini": 15.74,
+     "fim": 16.02,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 16.02,
+     "fim": 16.12,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 16.12,
+     "fim": 16.54,
+     "p": 0.29
+    }
+   ]
+  },
+  {
+   "ini": 17.38,
+   "fim": 21.82,
+   "texto": "O segundo é um inventor de 30 poucos anos que fabrica caça sem piloto.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 17.38,
+     "fim": 17.52,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 17.52,
+     "fim": 17.9,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 17.9,
+     "fim": 18.24,
+     "p": 0.96
+    },
+    {
+     "w": "um",
+     "ini": 18.24,
+     "fim": 18.34,
+     "p": 0.98
+    },
+    {
+     "w": "inventor",
+     "ini": 18.34,
+     "fim": 18.68,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 18.68,
+     "fim": 18.96,
+     "p": 1.0
+    },
+    {
+     "w": "30",
+     "ini": 18.96,
+     "fim": 19.32,
+     "p": 0.95
+    },
+    {
+     "w": "poucos",
+     "ini": 19.32,
+     "fim": 19.76,
+     "p": 0.76
+    },
+    {
+     "w": "anos",
+     "ini": 19.76,
+     "fim": 20.04,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 20.04,
+     "fim": 20.28,
+     "p": 0.93
+    },
+    {
+     "w": "fabrica",
+     "ini": 20.28,
+     "fim": 20.7,
+     "p": 0.98
+    },
+    {
+     "w": "caça",
+     "ini": 20.7,
+     "fim": 21.2,
+     "p": 0.96
+    },
+    {
+     "w": "sem",
+     "ini": 21.2,
+     "fim": 21.42,
+     "p": 0.99
+    },
+    {
+     "w": "piloto.",
+     "ini": 21.42,
+     "fim": 21.82,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 22.24,
+   "fim": 27.0,
+   "texto": "O terceiro é um ex-presidente da Câmara, que um dia prometeu uma base na lua.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 22.24,
+     "fim": 22.38,
+     "p": 0.99
+    },
+    {
+     "w": "terceiro",
+     "ini": 22.38,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 22.92,
+     "fim": 23.2,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 23.2,
+     "fim": 23.34,
+     "p": 0.99
+    },
+    {
+     "w": "ex",
+     "ini": 23.34,
+     "fim": 23.54,
+     "p": 0.99
+    },
+    {
+     "w": "-presidente",
+     "ini": 23.54,
+     "fim": 24.02,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 24.02,
+     "fim": 24.26,
+     "p": 1.0
+    },
+    {
+     "w": "Câmara,",
+     "ini": 24.26,
+     "fim": 24.68,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 24.86,
+     "fim": 24.96,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 24.96,
+     "fim": 25.08,
+     "p": 0.97
+    },
+    {
+     "w": "dia",
+     "ini": 25.08,
+     "fim": 25.3,
+     "p": 1.0
+    },
+    {
+     "w": "prometeu",
+     "ini": 25.3,
+     "fim": 25.88,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 25.88,
+     "fim": 26.08,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 26.08,
+     "fim": 26.5,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 26.5,
+     "fim": 26.66,
+     "p": 1.0
+    },
+    {
+     "w": "lua.",
+     "ini": 26.66,
+     "fim": 27.0,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 27.0,
+   "fim": 28.28,
+   "texto": "A missão dos três?",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 27.0,
+     "fim": 27.54,
+     "p": 0.41
+    },
+    {
+     "w": "missão",
+     "ini": 27.54,
+     "fim": 27.9,
+     "p": 0.88
+    },
+    {
+     "w": "dos",
+     "ini": 27.9,
+     "fim": 28.06,
+     "p": 0.99
+    },
+    {
+     "w": "três?",
+     "ini": 28.06,
+     "fim": 28.28,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 28.82,
+   "fim": 32.96,
+   "texto": "Dizer, em 120 dias, como vai ser a Guerra do Futuro.",
+   "palavras": [
+    {
+     "w": "Dizer,",
+     "ini": 28.82,
+     "fim": 29.26,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 29.52,
+     "fim": 29.66,
+     "p": 1.0
+    },
+    {
+     "w": "120",
+     "ini": 29.66,
+     "fim": 30.34,
+     "p": 0.99
+    },
+    {
+     "w": "dias,",
+     "ini": 30.34,
+     "fim": 30.74,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 31.16,
+     "fim": 31.36,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 31.36,
+     "fim": 31.6,
+     "p": 0.98
+    },
+    {
+     "w": "ser",
+     "ini": 31.6,
+     "fim": 31.88,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 31.88,
+     "fim": 31.98,
+     "p": 0.99
+    },
+    {
+     "w": "Guerra",
+     "ini": 31.98,
+     "fim": 32.34,
+     "p": 0.45
+    },
+    {
+     "w": "do",
+     "ini": 32.34,
+     "fim": 32.5,
+     "p": 0.99
+    },
+    {
+     "w": "Futuro.",
+     "ini": 32.5,
+     "fim": 32.96,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 33.3,
+   "fim": 37.58,
+   "texto": "Nas palavras do secretário, de debaixo da Terra até além da lua.",
+   "palavras": [
+    {
+     "w": "Nas",
+     "ini": 33.3,
+     "fim": 33.46,
+     "p": 0.96
+    },
+    {
+     "w": "palavras",
+     "ini": 33.46,
+     "fim": 33.8,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 33.8,
+     "fim": 34.08,
+     "p": 0.99
+    },
+    {
+     "w": "secretário,",
+     "ini": 34.08,
+     "fim": 34.68,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 35.02,
+     "fim": 35.1,
+     "p": 0.87
+    },
+    {
+     "w": "debaixo",
+     "ini": 35.1,
+     "fim": 35.58,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 35.58,
+     "fim": 35.74,
+     "p": 1.0
+    },
+    {
+     "w": "Terra",
+     "ini": 35.74,
+     "fim": 36.06,
+     "p": 0.68
+    },
+    {
+     "w": "até",
+     "ini": 36.06,
+     "fim": 36.66,
+     "p": 0.68
+    },
+    {
+     "w": "além",
+     "ini": 36.66,
+     "fim": 37.12,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 37.12,
+     "fim": 37.32,
+     "p": 1.0
+    },
+    {
+     "w": "lua.",
+     "ini": 37.32,
+     "fim": 37.58,
+     "p": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 38.06,
+   "fim": 39.38,
+   "texto": "Só tem um detalhe.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 38.06,
+     "fim": 38.28,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 38.28,
+     "fim": 38.54,
+     "p": 0.96
+    },
+    {
+     "w": "um",
+     "ini": 38.54,
+     "fim": 38.88,
+     "p": 0.99
+    },
+    {
+     "w": "detalhe.",
+     "ini": 38.88,
+     "fim": 39.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.82,
+   "fim": 44.24,
+   "texto": "Dois desses três fundaram empresas que hoje vendem pro próprio Pentágono.",
+   "palavras": [
+    {
+     "w": "Dois",
+     "ini": 39.82,
+     "fim": 40.14,
+     "p": 0.98
+    },
+    {
+     "w": "desses",
+     "ini": 40.14,
+     "fim": 40.38,
+     "p": 0.97
+    },
+    {
+     "w": "três",
+     "ini": 40.38,
+     "fim": 40.72,
+     "p": 0.98
+    },
+    {
+     "w": "fundaram",
+     "ini": 40.72,
+     "fim": 41.4,
+     "p": 0.98
+    },
+    {
+     "w": "empresas",
+     "ini": 41.4,
+     "fim": 41.84,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 41.84,
+     "fim": 42.18,
+     "p": 1.0
+    },
+    {
+     "w": "hoje",
+     "ini": 42.18,
+     "fim": 42.46,
+     "p": 0.98
+    },
+    {
+     "w": "vendem",
+     "ini": 42.46,
+     "fim": 42.96,
+     "p": 0.86
+    },
+    {
+     "w": "pro",
+     "ini": 42.96,
+     "fim": 43.14,
+     "p": 0.44
+    },
+    {
+     "w": "próprio",
+     "ini": 43.14,
+     "fim": 43.62,
+     "p": 1.0
+    },
+    {
+     "w": "Pentágono.",
+     "ini": 43.62,
+     "fim": 44.24,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 44.62,
+   "fim": 46.72,
+   "texto": "O nome disso é Projeto Meridian.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 44.62,
+     "fim": 44.74,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 44.74,
+     "fim": 44.94,
+     "p": 1.0
+    },
+    {
+     "w": "disso",
+     "ini": 44.94,
+     "fim": 45.3,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 45.3,
+     "fim": 45.66,
+     "p": 0.98
+    },
+    {
+     "w": "Projeto",
+     "ini": 45.66,
+     "fim": 46.26,
+     "p": 0.88
+    },
+    {
+     "w": "Meridian.",
+     "ini": 46.26,
+     "fim": 46.72,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 47.14,
+   "fim": 49.22,
+   "texto": "E sim, aconteceu de verdade.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 47.14,
+     "fim": 47.36,
+     "p": 0.98
+    },
+    {
+     "w": "sim,",
+     "ini": 47.36,
+     "fim": 47.54,
+     "p": 0.97
+    },
+    {
+     "w": "aconteceu",
+     "ini": 47.96,
+     "fim": 48.44,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 48.44,
+     "fim": 48.86,
+     "p": 1.0
+    },
+    {
+     "w": "verdade.",
+     "ini": 48.86,
+     "fim": 49.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.76,
+   "fim": 52.64,
+   "texto": "Em dezembro, a notícia voltou a circular nas redes.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 49.76,
+     "fim": 49.92,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 49.92,
+     "fim": 50.42,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 50.62,
+     "fim": 50.68,
+     "p": 1.0
+    },
+    {
+     "w": "notícia",
+     "ini": 50.68,
+     "fim": 51.06,
+     "p": 0.99
+    },
+    {
+     "w": "voltou",
+     "ini": 51.06,
+     "fim": 51.58,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 51.58,
+     "fim": 51.74,
+     "p": 0.98
+    },
+    {
+     "w": "circular",
+     "ini": 51.74,
+     "fim": 52.02,
+     "p": 0.97
+    },
+    {
+     "w": "nas",
+     "ini": 52.02,
+     "fim": 52.36,
+     "p": 1.0
+    },
+    {
+     "w": "redes.",
+     "ini": 52.36,
+     "fim": 52.64,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.06,
+   "fim": 54.24,
+   "texto": "Só que sem a data.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 53.06,
+     "fim": 53.32,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 53.32,
+     "fim": 53.5,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 53.5,
+     "fim": 53.82,
+     "p": 0.47
+    },
+    {
+     "w": "a",
+     "ini": 53.82,
+     "fim": 53.96,
+     "p": 0.98
+    },
+    {
+     "w": "data.",
+     "ini": 53.96,
+     "fim": 54.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 54.24,
+   "fim": 57.32,
+   "texto": "E a história é bem maior do que cabe num post.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 54.24,
+     "fim": 54.74,
+     "p": 0.26
+    },
+    {
+     "w": "a",
+     "ini": 54.74,
+     "fim": 54.82,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 54.82,
+     "fim": 55.18,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 55.18,
+     "fim": 55.54,
+     "p": 0.99
+    },
+    {
+     "w": "bem",
+     "ini": 55.54,
+     "fim": 55.9,
+     "p": 1.0
+    },
+    {
+     "w": "maior",
+     "ini": 55.9,
+     "fim": 56.38,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 56.38,
+     "fim": 56.52,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 56.52,
+     "fim": 56.64,
+     "p": 1.0
+    },
+    {
+     "w": "cabe",
+     "ini": 56.64,
+     "fim": 56.88,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 56.88,
+     "fim": 57.02,
+     "p": 0.58
+    },
+    {
+     "w": "post.",
+     "ini": 57.02,
+     "fim": 57.32,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 57.68,
+   "fim": 59.04,
+   "texto": "Então, bora por partes.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 57.68,
+     "fim": 58.08,
+     "p": 0.98
+    },
+    {
+     "w": "bora",
+     "ini": 58.32,
+     "fim": 58.48,
+     "p": 0.97
+    },
+    {
+     "w": "por",
+     "ini": 58.48,
+     "fim": 58.64,
+     "p": 1.0
+    },
+    {
+     "w": "partes.",
+     "ini": 58.64,
+     "fim": 59.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 59.52,
+   "fim": 60.54,
+   "texto": "O que é esse projeto?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 59.52,
+     "fim": 59.66,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 59.66,
+     "fim": 59.82,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 59.82,
+     "fim": 60.0,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 60.0,
+     "fim": 60.2,
+     "p": 0.93
+    },
+    {
+     "w": "projeto?",
+     "ini": 60.2,
+     "fim": 60.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 61.08,
+   "fim": 61.96,
+   "texto": "Quem são os três?",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 61.08,
+     "fim": 61.26,
+     "p": 0.99
+    },
+    {
+     "w": "são",
+     "ini": 61.26,
+     "fim": 61.58,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 61.58,
+     "fim": 61.78,
+     "p": 1.0
+    },
+    {
+     "w": "três?",
+     "ini": 61.78,
+     "fim": 61.96,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 62.48,
+   "fim": 65.16,
+   "texto": "O que eles podem fazer e o que não podem?",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 62.48,
+     "fim": 62.64,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 62.64,
+     "fim": 62.84,
+     "p": 1.0
+    },
+    {
+     "w": "eles",
+     "ini": 62.84,
+     "fim": 63.02,
+     "p": 1.0
+    },
+    {
+     "w": "podem",
+     "ini": 63.02,
+     "fim": 63.36,
+     "p": 1.0
+    },
+    {
+     "w": "fazer",
+     "ini": 63.36,
+     "fim": 63.78,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 63.78,
+     "fim": 64.24,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 64.24,
+     "fim": 64.34,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 64.34,
+     "fim": 64.44,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 64.44,
+     "fim": 64.7,
+     "p": 1.0
+    },
+    {
+     "w": "podem?",
+     "ini": 64.7,
+     "fim": 65.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 65.48,
+   "fim": 68.82,
+   "texto": "Por que o estudo foi parar na justiça antes de ficar pronto?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 65.48,
+     "fim": 65.66,
+     "p": 0.79
+    },
+    {
+     "w": "que",
+     "ini": 65.66,
+     "fim": 65.82,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 65.82,
+     "fim": 65.94,
+     "p": 1.0
+    },
+    {
+     "w": "estudo",
+     "ini": 65.94,
+     "fim": 66.28,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 66.28,
+     "fim": 66.48,
+     "p": 1.0
+    },
+    {
+     "w": "parar",
+     "ini": 66.48,
+     "fim": 66.78,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 66.78,
+     "fim": 66.98,
+     "p": 1.0
+    },
+    {
+     "w": "justiça",
+     "ini": 66.98,
+     "fim": 67.66,
+     "p": 0.91
+    },
+    {
+     "w": "antes",
+     "ini": 67.66,
+     "fim": 68.1,
+     "p": 0.7
+    },
+    {
+     "w": "de",
+     "ini": 68.1,
+     "fim": 68.26,
+     "p": 1.0
+    },
+    {
+     "w": "ficar",
+     "ini": 68.26,
+     "fim": 68.5,
+     "p": 1.0
+    },
+    {
+     "w": "pronto?",
+     "ini": 68.5,
+     "fim": 68.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 69.26,
+   "fim": 71.1,
+   "texto": "E o que o Brasil tem a ver com isso?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 69.26,
+     "fim": 69.38,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 69.38,
+     "fim": 69.48,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 69.48,
+     "fim": 69.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 69.62,
+     "fim": 69.78,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 69.78,
+     "fim": 70.12,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 70.12,
+     "fim": 70.38,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 70.38,
+     "fim": 70.52,
+     "p": 0.98
+    },
+    {
+     "w": "ver",
+     "ini": 70.52,
+     "fim": 70.64,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 70.64,
+     "fim": 70.8,
+     "p": 1.0
+    },
+    {
+     "w": "isso?",
+     "ini": 70.8,
+     "fim": 71.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 71.54,
+   "fim": 74.12,
+   "texto": "Aviso logo, aqui não tem torcida.",
+   "palavras": [
+    {
+     "w": "Aviso",
+     "ini": 71.54,
+     "fim": 71.96,
+     "p": 0.77
+    },
+    {
+     "w": "logo,",
+     "ini": 71.96,
+     "fim": 72.2,
+     "p": 0.98
+    },
+    {
+     "w": "aqui",
+     "ini": 72.52,
+     "fim": 72.9,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 72.9,
+     "fim": 73.38,
+     "p": 0.92
+    },
+    {
+     "w": "tem",
+     "ini": 73.38,
+     "fim": 73.64,
+     "p": 0.99
+    },
+    {
+     "w": "torcida.",
+     "ini": 73.64,
+     "fim": 74.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 74.5,
+   "fim": 76.7,
+   "texto": "Tem data, tem número e tem fonte.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 74.5,
+     "fim": 74.66,
+     "p": 0.97
+    },
+    {
+     "w": "data,",
+     "ini": 74.66,
+     "fim": 75.02,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 75.34,
+     "fim": 75.46,
+     "p": 0.99
+    },
+    {
+     "w": "número",
+     "ini": 75.46,
+     "fim": 75.84,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 75.84,
+     "fim": 76.18,
+     "p": 0.88
+    },
+    {
+     "w": "tem",
+     "ini": 76.18,
+     "fim": 76.32,
+     "p": 1.0
+    },
+    {
+     "w": "fonte.",
+     "ini": 76.32,
+     "fim": 76.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 77.14,
+   "fim": 80.64,
+   "texto": "Tudo aqui vale até 31 de dezembro de 2026.",
+   "palavras": [
+    {
+     "w": "Tudo",
+     "ini": 77.14,
+     "fim": 77.36,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 77.36,
+     "fim": 77.68,
+     "p": 1.0
+    },
+    {
+     "w": "vale",
+     "ini": 77.68,
+     "fim": 78.0,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 78.0,
+     "fim": 78.26,
+     "p": 1.0
+    },
+    {
+     "w": "31",
+     "ini": 78.26,
+     "fim": 78.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 78.68,
+     "fim": 79.12,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro",
+     "ini": 79.12,
+     "fim": 79.58,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 79.58,
+     "fim": 79.74,
+     "p": 1.0
+    },
+    {
+     "w": "2026.",
+     "ini": 79.74,
+     "fim": 80.64,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 81.18,
+   "fim": 82.54,
+   "texto": "A história tá andando.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 81.18,
+     "fim": 81.3,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 81.3,
+     "fim": 81.72,
+     "p": 0.99
+    },
+    {
+     "w": "tá",
+     "ini": 81.72,
+     "fim": 82.04,
+     "p": 0.66
+    },
+    {
+     "w": "andando.",
+     "ini": 82.04,
+     "fim": 82.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 82.54,
+   "fim": 84.24,
+   "texto": "E guarda uma coisa pro final.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 82.54,
+     "fim": 83.02,
+     "p": 0.7
+    },
+    {
+     "w": "guarda",
+     "ini": 83.02,
+     "fim": 83.38,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 83.38,
+     "fim": 83.48,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 83.48,
+     "fim": 83.78,
+     "p": 1.0
+    },
+    {
+     "w": "pro",
+     "ini": 83.78,
+     "fim": 83.94,
+     "p": 0.33
+    },
+    {
+     "w": "final.",
+     "ini": 83.94,
+     "fim": 84.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 84.68,
+   "fim": 91.1,
+   "texto": "O presidente americano que fez o estudo secreto mais famoso desse tipo foi o mesmo que, 8 anos",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 84.68,
+     "fim": 84.78,
+     "p": 1.0
+    },
+    {
+     "w": "presidente",
+     "ini": 84.78,
+     "fim": 85.16,
+     "p": 0.94
+    },
+    {
+     "w": "americano",
+     "ini": 85.16,
+     "fim": 85.88,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 85.88,
+     "fim": 86.06,
+     "p": 0.72
+    },
+    {
+     "w": "fez",
+     "ini": 86.06,
+     "fim": 86.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 86.28,
+     "fim": 86.38,
+     "p": 0.92
+    },
+    {
+     "w": "estudo",
+     "ini": 86.38,
+     "fim": 86.72,
+     "p": 0.99
+    },
+    {
+     "w": "secreto",
+     "ini": 86.72,
+     "fim": 87.32,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 87.32,
+     "fim": 87.7,
+     "p": 0.99
+    },
+    {
+     "w": "famoso",
+     "ini": 87.7,
+     "fim": 88.22,
+     "p": 1.0
+    },
+    {
+     "w": "desse",
+     "ini": 88.22,
+     "fim": 88.54,
+     "p": 0.97
+    },
+    {
+     "w": "tipo",
+     "ini": 88.54,
+     "fim": 88.98,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 88.98,
+     "fim": 89.44,
+     "p": 0.92
+    },
+    {
+     "w": "o",
+     "ini": 89.44,
+     "fim": 89.56,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 89.56,
+     "fim": 89.86,
+     "p": 1.0
+    },
+    {
+     "w": "que,",
+     "ini": 89.86,
+     "fim": 90.2,
+     "p": 0.99
+    },
+    {
+     "w": "8",
+     "ini": 90.54,
+     "fim": 90.78,
+     "p": 0.66
+    },
+    {
+     "w": "anos",
+     "ini": 90.78,
+     "fim": 91.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 91.1,
+   "fim": 93.14,
+   "texto": "depois, avisou do perigo.",
+   "palavras": [
+    {
+     "w": "depois,",
+     "ini": 91.1,
+     "fim": 91.54,
+     "p": 1.0
+    },
+    {
+     "w": "avisou",
+     "ini": 92.06,
+     "fim": 92.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 92.58,
+     "fim": 92.68,
+     "p": 0.98
+    },
+    {
+     "w": "perigo.",
+     "ini": 92.68,
+     "fim": 93.14,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "texto": "o comandante do dia D na Segunda Guerra.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.7,
+   "texto": "o comandante do dia D na Segunda Guerra.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.69
+    },
+    {
+     "w": "comandante",
+     "ini": 0.12,
+     "fim": 0.78,
+     "p": 0.9
+    },
+    {
+     "w": "do",
+     "ini": 0.78,
+     "fim": 0.98,
+     "p": 0.99
+    },
+    {
+     "w": "dia",
+     "ini": 0.98,
+     "fim": 1.3,
+     "p": 0.78
+    },
+    {
+     "w": "D",
+     "ini": 1.3,
+     "fim": 1.56,
+     "p": 0.87
+    },
+    {
+     "w": "na",
+     "ini": 1.56,
+     "fim": 1.98,
+     "p": 0.53
+    },
+    {
+     "w": "Segunda",
+     "ini": 1.98,
+     "fim": 2.44,
+     "p": 0.82
+    },
+    {
+     "w": "Guerra.",
+     "ini": 2.44,
+     "fim": 2.7,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

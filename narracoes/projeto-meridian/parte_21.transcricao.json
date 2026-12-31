@@ -1,0 +1,42 @@
+{
+ "texto": "Tá. E o Brasil nisso?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.68,
+   "texto": "Tá. E o Brasil nisso?",
+   "palavras": [
+    {
+     "w": "Tá.",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.86
+    },
+    {
+     "w": "E",
+     "ini": 0.68,
+     "fim": 0.76,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 0.76,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 0.82,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "nisso?",
+     "ini": 1.22,
+     "fim": 1.68,
+     "p": 0.84
+    }
+   ]
+  }
+ ]
+}

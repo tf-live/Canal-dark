@@ -1,0 +1,84 @@
+{
+ "texto": "Ou acha que só quem fabrica sabe o que dá pra fazer.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.94,
+   "texto": "Ou acha que só quem fabrica sabe o que dá pra fazer.",
+   "palavras": [
+    {
+     "w": "Ou",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.75
+    },
+    {
+     "w": "acha",
+     "ini": 0.16,
+     "fim": 0.42,
+     "p": 0.91
+    },
+    {
+     "w": "que",
+     "ini": 0.42,
+     "fim": 0.62,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 0.62,
+     "fim": 0.9,
+     "p": 0.97
+    },
+    {
+     "w": "quem",
+     "ini": 0.9,
+     "fim": 1.08,
+     "p": 0.99
+    },
+    {
+     "w": "fabrica",
+     "ini": 1.08,
+     "fim": 1.82,
+     "p": 0.95
+    },
+    {
+     "w": "sabe",
+     "ini": 1.82,
+     "fim": 2.14,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 2.14,
+     "fim": 2.3,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 2.3,
+     "fim": 2.36,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 2.36,
+     "fim": 2.48,
+     "p": 0.97
+    },
+    {
+     "w": "pra",
+     "ini": 2.48,
+     "fim": 2.6,
+     "p": 0.77
+    },
+    {
+     "w": "fazer.",
+     "ini": 2.6,
+     "fim": 2.94,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

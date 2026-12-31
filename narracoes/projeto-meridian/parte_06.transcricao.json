@@ -1,0 +1,2638 @@
+{
+ "texto": "São os co-diretores. Puxam um grupo de 21 pessoas. Segundo a Meiter, as ideias do grupo orientam o relatório. E as forças armadas foram avisadas. Preparem-se para ligar as próprias pesquisas ao Meridian. Até o público pode mandar ideia. A Meiter abriu uma chamada até 12 de novembro. Guarda esse número 21. Ele volta. Agora, os três. Começando pelo mais famoso. Elon Musk já passou pelo governo Trump. Em 2025, ele comandou o DOD, o Departamento Criado para Cortar Gasto Público. Entrou como funcionário especial. Esse tipo de cargo tem limite 130 dias. Saiu no fim de maio. E em junho brigou com Trump, em público. O motivo foi o pacote de orçamento do presidente. Depois, os dois fizeram as pazes. O Meridian é o primeiro papel oficial de Musk desde a briga. Nesse meio tempo, a empresa dele mudou de tamanho. Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk. Em junho, estreou na bolsa. E só em 2026 fechou mais de 8 bilhões de dólares em contratos de defesa. A conta é da Rádio Pública Americana, feita com anúncios oficiais. Tem satélite para rastrear avião e míssil. Tem rede de comunicação militar. Tem lançamento de foguete. A SpaceX tem até uma divisão só para governo. Boa parte vai para o Domodioro, o escudo antimício de Trump. O custo estimado do escudo, 185 bilhões de dólares. E os críticos lembram do doge. Na época, diziam que Musk ganhou influência sobre órgãos que fiscalizam as empresas dele. O segundo nome é Palmerlake. Com 20 poucos anos, ele vendeu para o Facebook a óculos, de óculos de realidade virtual. O negócio foi de uns 2 bilhões de dólares. Em 2017, ele saiu do Facebook, demitido. No mesmo ano, fundou a Andúriel. A Andúriel fabrica drone, míssil e um caça sem piloto chamado Fiuri. O Fiuri é um caça-robô feito para voar ao lado de um piloto humano. A empresa faz também um submarino robô que a Austrália encomendou. E o programa de computador que comanda tudo isso junto. A fábrica principal fica em Ohio. A promessa é de 4 mil empregos. Em maio de 2026, investidores avaliaram a empresa em 61 bilhões de dólares. Lá que foge do figurino de executivo. Camisa aviana, bermuda e chinelo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.28,
+   "texto": "São os co-diretores.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.59
+    },
+    {
+     "w": "os",
+     "ini": 0.24,
+     "fim": 0.5,
+     "p": 0.99
+    },
+    {
+     "w": "co",
+     "ini": 0.5,
+     "fim": 0.72,
+     "p": 0.83
+    },
+    {
+     "w": "-diretores.",
+     "ini": 0.72,
+     "fim": 1.28,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 1.78,
+   "fim": 3.94,
+   "texto": "Puxam um grupo de 21 pessoas.",
+   "palavras": [
+    {
+     "w": "Puxam",
+     "ini": 1.78,
+     "fim": 2.14,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 2.14,
+     "fim": 2.3,
+     "p": 0.79
+    },
+    {
+     "w": "grupo",
+     "ini": 2.3,
+     "fim": 2.52,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.52,
+     "fim": 2.78,
+     "p": 1.0
+    },
+    {
+     "w": "21",
+     "ini": 2.78,
+     "fim": 3.3,
+     "p": 0.89
+    },
+    {
+     "w": "pessoas.",
+     "ini": 3.3,
+     "fim": 3.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.44,
+   "fim": 8.2,
+   "texto": "Segundo a Meiter, as ideias do grupo orientam o relatório.",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 4.44,
+     "fim": 4.9,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.9,
+     "fim": 5.04,
+     "p": 0.97
+    },
+    {
+     "w": "Meiter,",
+     "ini": 5.04,
+     "fim": 5.36,
+     "p": 0.68
+    },
+    {
+     "w": "as",
+     "ini": 5.66,
+     "fim": 5.78,
+     "p": 0.99
+    },
+    {
+     "w": "ideias",
+     "ini": 5.78,
+     "fim": 6.24,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 6.24,
+     "fim": 6.38,
+     "p": 1.0
+    },
+    {
+     "w": "grupo",
+     "ini": 6.38,
+     "fim": 6.7,
+     "p": 1.0
+    },
+    {
+     "w": "orientam",
+     "ini": 6.7,
+     "fim": 7.52,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 7.52,
+     "fim": 7.64,
+     "p": 0.93
+    },
+    {
+     "w": "relatório.",
+     "ini": 7.64,
+     "fim": 8.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.56,
+   "fim": 10.66,
+   "texto": "E as forças armadas foram avisadas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 8.56,
+     "fim": 8.68,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 8.68,
+     "fim": 8.82,
+     "p": 0.99
+    },
+    {
+     "w": "forças",
+     "ini": 8.82,
+     "fim": 9.14,
+     "p": 0.9
+    },
+    {
+     "w": "armadas",
+     "ini": 9.14,
+     "fim": 9.68,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 9.68,
+     "fim": 10.06,
+     "p": 1.0
+    },
+    {
+     "w": "avisadas.",
+     "ini": 10.06,
+     "fim": 10.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.12,
+   "fim": 14.32,
+   "texto": "Preparem-se para ligar as próprias pesquisas ao Meridian.",
+   "palavras": [
+    {
+     "w": "Preparem",
+     "ini": 11.12,
+     "fim": 11.7,
+     "p": 0.75
+    },
+    {
+     "w": "-se",
+     "ini": 11.7,
+     "fim": 11.86,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 11.86,
+     "fim": 12.04,
+     "p": 0.76
+    },
+    {
+     "w": "ligar",
+     "ini": 12.04,
+     "fim": 12.34,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 12.34,
+     "fim": 12.54,
+     "p": 0.97
+    },
+    {
+     "w": "próprias",
+     "ini": 12.54,
+     "fim": 13.06,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisas",
+     "ini": 13.06,
+     "fim": 13.7,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 13.7,
+     "fim": 13.92,
+     "p": 0.74
+    },
+    {
+     "w": "Meridian.",
+     "ini": 13.92,
+     "fim": 14.32,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 14.74,
+   "fim": 16.58,
+   "texto": "Até o público pode mandar ideia.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 14.74,
+     "fim": 15.0,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 15.0,
+     "fim": 15.14,
+     "p": 1.0
+    },
+    {
+     "w": "público",
+     "ini": 15.14,
+     "fim": 15.58,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 15.58,
+     "fim": 15.92,
+     "p": 0.69
+    },
+    {
+     "w": "mandar",
+     "ini": 15.92,
+     "fim": 16.2,
+     "p": 0.99
+    },
+    {
+     "w": "ideia.",
+     "ini": 16.2,
+     "fim": 16.58,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 16.98,
+   "fim": 20.2,
+   "texto": "A Meiter abriu uma chamada até 12 de novembro.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 16.98,
+     "fim": 17.1,
+     "p": 0.98
+    },
+    {
+     "w": "Meiter",
+     "ini": 17.1,
+     "fim": 17.4,
+     "p": 1.0
+    },
+    {
+     "w": "abriu",
+     "ini": 17.4,
+     "fim": 17.84,
+     "p": 0.93
+    },
+    {
+     "w": "uma",
+     "ini": 17.84,
+     "fim": 17.96,
+     "p": 1.0
+    },
+    {
+     "w": "chamada",
+     "ini": 17.96,
+     "fim": 18.5,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 18.5,
+     "fim": 18.98,
+     "p": 0.49
+    },
+    {
+     "w": "12",
+     "ini": 18.98,
+     "fim": 19.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 19.5,
+     "fim": 19.68,
+     "p": 1.0
+    },
+    {
+     "w": "novembro.",
+     "ini": 19.68,
+     "fim": 20.2,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 20.58,
+   "fim": 21.64,
+   "texto": "Guarda esse número 21.",
+   "palavras": [
+    {
+     "w": "Guarda",
+     "ini": 20.58,
+     "fim": 20.88,
+     "p": 0.86
+    },
+    {
+     "w": "esse",
+     "ini": 20.88,
+     "fim": 21.0,
+     "p": 0.92
+    },
+    {
+     "w": "número",
+     "ini": 21.0,
+     "fim": 21.3,
+     "p": 1.0
+    },
+    {
+     "w": "21.",
+     "ini": 21.3,
+     "fim": 21.64,
+     "p": 0.55
+    }
+   ]
+  },
+  {
+   "ini": 22.16,
+   "fim": 22.6,
+   "texto": "Ele volta.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 22.16,
+     "fim": 22.32,
+     "p": 0.98
+    },
+    {
+     "w": "volta.",
+     "ini": 22.32,
+     "fim": 22.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.32,
+   "fim": 24.44,
+   "texto": "Agora, os três.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 23.32,
+     "fim": 23.7,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 24.1,
+     "fim": 24.24,
+     "p": 1.0
+    },
+    {
+     "w": "três.",
+     "ini": 24.24,
+     "fim": 24.44,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 24.96,
+   "fim": 26.46,
+   "texto": "Começando pelo mais famoso.",
+   "palavras": [
+    {
+     "w": "Começando",
+     "ini": 24.96,
+     "fim": 25.48,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 25.48,
+     "fim": 25.72,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 25.72,
+     "fim": 26.08,
+     "p": 1.0
+    },
+    {
+     "w": "famoso.",
+     "ini": 26.08,
+     "fim": 26.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.08,
+   "fim": 29.46,
+   "texto": "Elon Musk já passou pelo governo Trump.",
+   "palavras": [
+    {
+     "w": "Elon",
+     "ini": 27.08,
+     "fim": 27.22,
+     "p": 0.97
+    },
+    {
+     "w": "Musk",
+     "ini": 27.22,
+     "fim": 27.66,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 27.66,
+     "fim": 28.0,
+     "p": 0.99
+    },
+    {
+     "w": "passou",
+     "ini": 28.0,
+     "fim": 28.4,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 28.4,
+     "fim": 28.66,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 28.66,
+     "fim": 29.06,
+     "p": 0.94
+    },
+    {
+     "w": "Trump.",
+     "ini": 29.06,
+     "fim": 29.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 29.46,
+   "fim": 35.62,
+   "texto": "Em 2025, ele comandou o DOD, o Departamento Criado para Cortar Gasto Público.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 29.46,
+     "fim": 30.04,
+     "p": 0.06
+    },
+    {
+     "w": "2025,",
+     "ini": 30.04,
+     "fim": 30.68,
+     "p": 0.96
+    },
+    {
+     "w": "ele",
+     "ini": 31.2,
+     "fim": 31.36,
+     "p": 0.99
+    },
+    {
+     "w": "comandou",
+     "ini": 31.36,
+     "fim": 31.84,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 31.84,
+     "fim": 31.98,
+     "p": 0.98
+    },
+    {
+     "w": "DOD,",
+     "ini": 31.98,
+     "fim": 32.36,
+     "p": 0.68
+    },
+    {
+     "w": "o",
+     "ini": 32.62,
+     "fim": 32.82,
+     "p": 0.94
+    },
+    {
+     "w": "Departamento",
+     "ini": 32.82,
+     "fim": 33.36,
+     "p": 0.8
+    },
+    {
+     "w": "Criado",
+     "ini": 33.36,
+     "fim": 33.9,
+     "p": 0.96
+    },
+    {
+     "w": "para",
+     "ini": 33.9,
+     "fim": 34.08,
+     "p": 0.67
+    },
+    {
+     "w": "Cortar",
+     "ini": 34.08,
+     "fim": 34.62,
+     "p": 0.77
+    },
+    {
+     "w": "Gasto",
+     "ini": 34.62,
+     "fim": 35.0,
+     "p": 0.61
+    },
+    {
+     "w": "Público.",
+     "ini": 35.0,
+     "fim": 35.62,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 35.86,
+   "fim": 37.68,
+   "texto": "Entrou como funcionário especial.",
+   "palavras": [
+    {
+     "w": "Entrou",
+     "ini": 35.86,
+     "fim": 36.24,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 36.24,
+     "fim": 36.5,
+     "p": 1.0
+    },
+    {
+     "w": "funcionário",
+     "ini": 36.5,
+     "fim": 37.26,
+     "p": 0.83
+    },
+    {
+     "w": "especial.",
+     "ini": 37.26,
+     "fim": 37.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.24,
+   "fim": 41.34,
+   "texto": "Esse tipo de cargo tem limite 130 dias.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 38.24,
+     "fim": 38.4,
+     "p": 0.97
+    },
+    {
+     "w": "tipo",
+     "ini": 38.4,
+     "fim": 38.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 38.66,
+     "fim": 38.78,
+     "p": 1.0
+    },
+    {
+     "w": "cargo",
+     "ini": 38.78,
+     "fim": 39.12,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 39.12,
+     "fim": 39.36,
+     "p": 0.99
+    },
+    {
+     "w": "limite",
+     "ini": 39.36,
+     "fim": 39.84,
+     "p": 0.99
+    },
+    {
+     "w": "130",
+     "ini": 39.84,
+     "fim": 40.84,
+     "p": 0.57
+    },
+    {
+     "w": "dias.",
+     "ini": 40.84,
+     "fim": 41.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.8,
+   "fim": 43.1,
+   "texto": "Saiu no fim de maio.",
+   "palavras": [
+    {
+     "w": "Saiu",
+     "ini": 41.8,
+     "fim": 42.22,
+     "p": 0.83
+    },
+    {
+     "w": "no",
+     "ini": 42.22,
+     "fim": 42.34,
+     "p": 1.0
+    },
+    {
+     "w": "fim",
+     "ini": 42.34,
+     "fim": 42.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 42.62,
+     "fim": 42.74,
+     "p": 1.0
+    },
+    {
+     "w": "maio.",
+     "ini": 42.74,
+     "fim": 43.1,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 43.5,
+   "fim": 46.18,
+   "texto": "E em junho brigou com Trump, em público.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 43.5,
+     "fim": 43.58,
+     "p": 0.81
+    },
+    {
+     "w": "em",
+     "ini": 43.58,
+     "fim": 43.68,
+     "p": 0.73
+    },
+    {
+     "w": "junho",
+     "ini": 43.68,
+     "fim": 44.1,
+     "p": 0.98
+    },
+    {
+     "w": "brigou",
+     "ini": 44.1,
+     "fim": 44.7,
+     "p": 0.85
+    },
+    {
+     "w": "com",
+     "ini": 44.7,
+     "fim": 44.9,
+     "p": 1.0
+    },
+    {
+     "w": "Trump,",
+     "ini": 44.9,
+     "fim": 45.26,
+     "p": 0.84
+    },
+    {
+     "w": "em",
+     "ini": 45.56,
+     "fim": 45.74,
+     "p": 0.99
+    },
+    {
+     "w": "público.",
+     "ini": 45.74,
+     "fim": 46.18,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 46.7,
+   "fim": 49.26,
+   "texto": "O motivo foi o pacote de orçamento do presidente.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 46.7,
+     "fim": 46.82,
+     "p": 0.98
+    },
+    {
+     "w": "motivo",
+     "ini": 46.82,
+     "fim": 47.14,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 47.14,
+     "fim": 47.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 47.48,
+     "fim": 47.58,
+     "p": 0.99
+    },
+    {
+     "w": "pacote",
+     "ini": 47.58,
+     "fim": 48.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 48.04,
+     "fim": 48.22,
+     "p": 0.99
+    },
+    {
+     "w": "orçamento",
+     "ini": 48.22,
+     "fim": 48.68,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 48.68,
+     "fim": 48.9,
+     "p": 1.0
+    },
+    {
+     "w": "presidente.",
+     "ini": 48.9,
+     "fim": 49.26,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 49.84,
+   "fim": 52.02,
+   "texto": "Depois, os dois fizeram as pazes.",
+   "palavras": [
+    {
+     "w": "Depois,",
+     "ini": 49.84,
+     "fim": 50.24,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 50.64,
+     "fim": 50.74,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 50.74,
+     "fim": 50.94,
+     "p": 0.99
+    },
+    {
+     "w": "fizeram",
+     "ini": 50.94,
+     "fim": 51.42,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 51.42,
+     "fim": 51.56,
+     "p": 0.99
+    },
+    {
+     "w": "pazes.",
+     "ini": 51.56,
+     "fim": 52.02,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 52.44,
+   "fim": 56.5,
+   "texto": "O Meridian é o primeiro papel oficial de Musk desde a briga.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 52.44,
+     "fim": 52.6,
+     "p": 0.92
+    },
+    {
+     "w": "Meridian",
+     "ini": 52.6,
+     "fim": 53.04,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 53.04,
+     "fim": 53.3,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 53.3,
+     "fim": 53.42,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 53.42,
+     "fim": 53.86,
+     "p": 1.0
+    },
+    {
+     "w": "papel",
+     "ini": 53.86,
+     "fim": 54.24,
+     "p": 1.0
+    },
+    {
+     "w": "oficial",
+     "ini": 54.24,
+     "fim": 54.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 54.96,
+     "fim": 55.18,
+     "p": 0.99
+    },
+    {
+     "w": "Musk",
+     "ini": 55.18,
+     "fim": 55.5,
+     "p": 0.84
+    },
+    {
+     "w": "desde",
+     "ini": 55.5,
+     "fim": 55.98,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 55.98,
+     "fim": 56.22,
+     "p": 0.98
+    },
+    {
+     "w": "briga.",
+     "ini": 56.22,
+     "fim": 56.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 56.5,
+   "fim": 59.84,
+   "texto": "Nesse meio tempo, a empresa dele mudou de tamanho.",
+   "palavras": [
+    {
+     "w": "Nesse",
+     "ini": 56.5,
+     "fim": 57.18,
+     "p": 0.75
+    },
+    {
+     "w": "meio",
+     "ini": 57.18,
+     "fim": 57.36,
+     "p": 0.99
+    },
+    {
+     "w": "tempo,",
+     "ini": 57.36,
+     "fim": 57.7,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 58.04,
+     "fim": 58.06,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 58.06,
+     "fim": 58.4,
+     "p": 1.0
+    },
+    {
+     "w": "dele",
+     "ini": 58.4,
+     "fim": 58.8,
+     "p": 1.0
+    },
+    {
+     "w": "mudou",
+     "ini": 58.8,
+     "fim": 59.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 59.32,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "tamanho.",
+     "ini": 59.48,
+     "fim": 59.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 60.32,
+   "fim": 66.96,
+   "texto": "Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 60.32,
+     "fim": 60.48,
+     "p": 0.99
+    },
+    {
+     "w": "fevereiro",
+     "ini": 60.48,
+     "fim": 61.02,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 61.02,
+     "fim": 61.18,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 61.18,
+     "fim": 62.0,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 62.48,
+     "fim": 62.54,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 62.54,
+     "fim": 63.1,
+     "p": 0.22
+    },
+    {
+     "w": "comprou",
+     "ini": 63.1,
+     "fim": 63.9,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 63.9,
+     "fim": 64.06,
+     "p": 0.99
+    },
+    {
+     "w": "empresa",
+     "ini": 64.06,
+     "fim": 64.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 64.38,
+     "fim": 64.6,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 64.6,
+     "fim": 65.14,
+     "p": 0.88
+    },
+    {
+     "w": "artificial",
+     "ini": 65.14,
+     "fim": 65.8,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 65.8,
+     "fim": 66.08,
+     "p": 0.98
+    },
+    {
+     "w": "próprio",
+     "ini": 66.08,
+     "fim": 66.58,
+     "p": 0.99
+    },
+    {
+     "w": "Musk.",
+     "ini": 66.58,
+     "fim": 66.96,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 67.4,
+   "fim": 69.24,
+   "texto": "Em junho, estreou na bolsa.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 67.4,
+     "fim": 67.58,
+     "p": 0.99
+    },
+    {
+     "w": "junho,",
+     "ini": 67.58,
+     "fim": 68.04,
+     "p": 0.98
+    },
+    {
+     "w": "estreou",
+     "ini": 68.18,
+     "fim": 68.68,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 68.68,
+     "fim": 68.84,
+     "p": 0.99
+    },
+    {
+     "w": "bolsa.",
+     "ini": 68.84,
+     "fim": 69.24,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 69.64,
+   "fim": 75.76,
+   "texto": "E só em 2026 fechou mais de 8 bilhões de dólares em contratos de defesa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 69.64,
+     "fim": 69.74,
+     "p": 0.97
+    },
+    {
+     "w": "só",
+     "ini": 69.74,
+     "fim": 70.06,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 70.06,
+     "fim": 70.24,
+     "p": 0.97
+    },
+    {
+     "w": "2026",
+     "ini": 70.24,
+     "fim": 71.3,
+     "p": 0.99
+    },
+    {
+     "w": "fechou",
+     "ini": 71.3,
+     "fim": 72.0,
+     "p": 0.95
+    },
+    {
+     "w": "mais",
+     "ini": 72.0,
+     "fim": 72.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 72.22,
+     "fim": 72.44,
+     "p": 1.0
+    },
+    {
+     "w": "8",
+     "ini": 72.44,
+     "fim": 72.9,
+     "p": 0.86
+    },
+    {
+     "w": "bilhões",
+     "ini": 72.9,
+     "fim": 73.66,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 73.66,
+     "fim": 73.88,
+     "p": 1.0
+    },
+    {
+     "w": "dólares",
+     "ini": 73.88,
+     "fim": 74.3,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 74.3,
+     "fim": 74.6,
+     "p": 1.0
+    },
+    {
+     "w": "contratos",
+     "ini": 74.6,
+     "fim": 75.08,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 75.08,
+     "fim": 75.28,
+     "p": 1.0
+    },
+    {
+     "w": "defesa.",
+     "ini": 75.28,
+     "fim": 75.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 76.12,
+   "fim": 80.38,
+   "texto": "A conta é da Rádio Pública Americana, feita com anúncios oficiais.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 76.12,
+     "fim": 76.28,
+     "p": 0.97
+    },
+    {
+     "w": "conta",
+     "ini": 76.28,
+     "fim": 76.6,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 76.6,
+     "fim": 76.88,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 76.88,
+     "fim": 76.98,
+     "p": 1.0
+    },
+    {
+     "w": "Rádio",
+     "ini": 76.98,
+     "fim": 77.32,
+     "p": 0.9
+    },
+    {
+     "w": "Pública",
+     "ini": 77.32,
+     "fim": 77.74,
+     "p": 0.81
+    },
+    {
+     "w": "Americana,",
+     "ini": 77.74,
+     "fim": 78.36,
+     "p": 0.95
+    },
+    {
+     "w": "feita",
+     "ini": 78.64,
+     "fim": 78.94,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 78.94,
+     "fim": 79.1,
+     "p": 1.0
+    },
+    {
+     "w": "anúncios",
+     "ini": 79.1,
+     "fim": 79.58,
+     "p": 1.0
+    },
+    {
+     "w": "oficiais.",
+     "ini": 79.58,
+     "fim": 80.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 80.76,
+   "fim": 83.46,
+   "texto": "Tem satélite para rastrear avião e míssil.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 80.76,
+     "fim": 80.9,
+     "p": 0.96
+    },
+    {
+     "w": "satélite",
+     "ini": 80.9,
+     "fim": 81.56,
+     "p": 0.95
+    },
+    {
+     "w": "para",
+     "ini": 81.56,
+     "fim": 81.76,
+     "p": 0.83
+    },
+    {
+     "w": "rastrear",
+     "ini": 81.76,
+     "fim": 82.24,
+     "p": 0.84
+    },
+    {
+     "w": "avião",
+     "ini": 82.24,
+     "fim": 82.7,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 82.7,
+     "fim": 83.04,
+     "p": 0.71
+    },
+    {
+     "w": "míssil.",
+     "ini": 83.04,
+     "fim": 83.46,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 83.76,
+   "fim": 85.54,
+   "texto": "Tem rede de comunicação militar.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 83.76,
+     "fim": 83.92,
+     "p": 0.97
+    },
+    {
+     "w": "rede",
+     "ini": 83.92,
+     "fim": 84.3,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 84.3,
+     "fim": 84.46,
+     "p": 1.0
+    },
+    {
+     "w": "comunicação",
+     "ini": 84.46,
+     "fim": 85.08,
+     "p": 0.99
+    },
+    {
+     "w": "militar.",
+     "ini": 85.08,
+     "fim": 85.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 85.54,
+   "fim": 87.46,
+   "texto": "Tem lançamento de foguete.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 85.54,
+     "fim": 85.9,
+     "p": 0.02
+    },
+    {
+     "w": "lançamento",
+     "ini": 85.9,
+     "fim": 86.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 86.8,
+     "fim": 87.0,
+     "p": 1.0
+    },
+    {
+     "w": "foguete.",
+     "ini": 87.0,
+     "fim": 87.46,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 87.84,
+   "fim": 91.14,
+   "texto": "A SpaceX tem até uma divisão só para governo.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 87.84,
+     "fim": 88.06,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 88.06,
+     "fim": 88.48,
+     "p": 0.22
+    },
+    {
+     "w": "tem",
+     "ini": 88.48,
+     "fim": 89.1,
+     "p": 0.98
+    },
+    {
+     "w": "até",
+     "ini": 89.1,
+     "fim": 89.42,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 89.42,
+     "fim": 89.58,
+     "p": 1.0
+    },
+    {
+     "w": "divisão",
+     "ini": 89.58,
+     "fim": 90.1,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 90.1,
+     "fim": 90.54,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 90.54,
+     "fim": 90.7,
+     "p": 0.59
+    },
+    {
+     "w": "governo.",
+     "ini": 90.7,
+     "fim": 91.14,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 91.58,
+   "fim": 95.5,
+   "texto": "Boa parte vai para o Domodioro, o escudo antimício de Trump.",
+   "palavras": [
+    {
+     "w": "Boa",
+     "ini": 91.58,
+     "fim": 91.94,
+     "p": 1.0
+    },
+    {
+     "w": "parte",
+     "ini": 91.94,
+     "fim": 92.32,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 92.32,
+     "fim": 92.6,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 92.6,
+     "fim": 92.78,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 92.78,
+     "fim": 92.86,
+     "p": 0.99
+    },
+    {
+     "w": "Domodioro,",
+     "ini": 92.86,
+     "fim": 93.72,
+     "p": 0.52
+    },
+    {
+     "w": "o",
+     "ini": 93.94,
+     "fim": 93.98,
+     "p": 0.98
+    },
+    {
+     "w": "escudo",
+     "ini": 93.98,
+     "fim": 94.38,
+     "p": 0.99
+    },
+    {
+     "w": "antimício",
+     "ini": 94.38,
+     "fim": 95.02,
+     "p": 0.64
+    },
+    {
+     "w": "de",
+     "ini": 95.02,
+     "fim": 95.2,
+     "p": 0.99
+    },
+    {
+     "w": "Trump.",
+     "ini": 95.2,
+     "fim": 95.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 95.96,
+   "fim": 100.58,
+   "texto": "O custo estimado do escudo, 185 bilhões de dólares.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 95.96,
+     "fim": 96.08,
+     "p": 0.99
+    },
+    {
+     "w": "custo",
+     "ini": 96.08,
+     "fim": 96.42,
+     "p": 1.0
+    },
+    {
+     "w": "estimado",
+     "ini": 96.42,
+     "fim": 96.88,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 96.88,
+     "fim": 97.06,
+     "p": 0.99
+    },
+    {
+     "w": "escudo,",
+     "ini": 97.06,
+     "fim": 97.44,
+     "p": 1.0
+    },
+    {
+     "w": "185",
+     "ini": 97.9,
+     "fim": 99.2,
+     "p": 0.89
+    },
+    {
+     "w": "bilhões",
+     "ini": 99.2,
+     "fim": 99.98,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 99.98,
+     "fim": 100.2,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 100.2,
+     "fim": 100.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 101.16,
+   "fim": 103.02,
+   "texto": "E os críticos lembram do doge.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 101.16,
+     "fim": 101.34,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 101.34,
+     "fim": 101.46,
+     "p": 0.99
+    },
+    {
+     "w": "críticos",
+     "ini": 101.46,
+     "fim": 101.94,
+     "p": 0.99
+    },
+    {
+     "w": "lembram",
+     "ini": 101.94,
+     "fim": 102.46,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 102.46,
+     "fim": 102.62,
+     "p": 0.99
+    },
+    {
+     "w": "doge.",
+     "ini": 102.62,
+     "fim": 103.02,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 103.34,
+   "fim": 108.92,
+   "texto": "Na época, diziam que Musk ganhou influência sobre órgãos que fiscalizam as empresas dele.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 103.34,
+     "fim": 103.52,
+     "p": 0.99
+    },
+    {
+     "w": "época,",
+     "ini": 103.52,
+     "fim": 103.86,
+     "p": 1.0
+    },
+    {
+     "w": "diziam",
+     "ini": 104.18,
+     "fim": 104.54,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 104.54,
+     "fim": 104.7,
+     "p": 1.0
+    },
+    {
+     "w": "Musk",
+     "ini": 104.7,
+     "fim": 104.96,
+     "p": 0.92
+    },
+    {
+     "w": "ganhou",
+     "ini": 104.96,
+     "fim": 105.42,
+     "p": 1.0
+    },
+    {
+     "w": "influência",
+     "ini": 105.42,
+     "fim": 106.12,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 106.12,
+     "fim": 106.4,
+     "p": 1.0
+    },
+    {
+     "w": "órgãos",
+     "ini": 106.4,
+     "fim": 106.88,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 106.88,
+     "fim": 107.08,
+     "p": 1.0
+    },
+    {
+     "w": "fiscalizam",
+     "ini": 107.08,
+     "fim": 107.96,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 107.96,
+     "fim": 108.12,
+     "p": 0.99
+    },
+    {
+     "w": "empresas",
+     "ini": 108.12,
+     "fim": 108.52,
+     "p": 0.99
+    },
+    {
+     "w": "dele.",
+     "ini": 108.52,
+     "fim": 108.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 109.46,
+   "fim": 111.62,
+   "texto": "O segundo nome é Palmerlake.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 109.46,
+     "fim": 109.7,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 109.7,
+     "fim": 110.0,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 110.0,
+     "fim": 110.38,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 110.38,
+     "fim": 110.72,
+     "p": 0.99
+    },
+    {
+     "w": "Palmerlake.",
+     "ini": 110.72,
+     "fim": 111.62,
+     "p": 0.43
+    }
+   ]
+  },
+  {
+   "ini": 111.62,
+   "fim": 117.4,
+   "texto": "Com 20 poucos anos, ele vendeu para o Facebook a óculos, de óculos de realidade virtual.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 111.62,
+     "fim": 112.18,
+     "p": 0.19
+    },
+    {
+     "w": "20",
+     "ini": 112.18,
+     "fim": 112.48,
+     "p": 0.71
+    },
+    {
+     "w": "poucos",
+     "ini": 112.48,
+     "fim": 112.84,
+     "p": 0.95
+    },
+    {
+     "w": "anos,",
+     "ini": 112.84,
+     "fim": 113.2,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 113.46,
+     "fim": 113.62,
+     "p": 0.98
+    },
+    {
+     "w": "vendeu",
+     "ini": 113.62,
+     "fim": 113.92,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 113.92,
+     "fim": 114.1,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 114.1,
+     "fim": 114.16,
+     "p": 0.98
+    },
+    {
+     "w": "Facebook",
+     "ini": 114.16,
+     "fim": 114.62,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 114.62,
+     "fim": 115.04,
+     "p": 0.82
+    },
+    {
+     "w": "óculos,",
+     "ini": 115.04,
+     "fim": 115.46,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 115.74,
+     "fim": 115.96,
+     "p": 0.99
+    },
+    {
+     "w": "óculos",
+     "ini": 115.96,
+     "fim": 116.28,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 116.28,
+     "fim": 116.48,
+     "p": 0.99
+    },
+    {
+     "w": "realidade",
+     "ini": 116.48,
+     "fim": 116.96,
+     "p": 0.99
+    },
+    {
+     "w": "virtual.",
+     "ini": 116.96,
+     "fim": 117.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 117.92,
+   "fim": 120.72,
+   "texto": "O negócio foi de uns 2 bilhões de dólares.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 117.92,
+     "fim": 118.04,
+     "p": 0.98
+    },
+    {
+     "w": "negócio",
+     "ini": 118.04,
+     "fim": 118.34,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 118.34,
+     "fim": 118.74,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 118.74,
+     "fim": 118.88,
+     "p": 0.99
+    },
+    {
+     "w": "uns",
+     "ini": 118.88,
+     "fim": 119.04,
+     "p": 0.98
+    },
+    {
+     "w": "2",
+     "ini": 119.04,
+     "fim": 119.4,
+     "p": 0.76
+    },
+    {
+     "w": "bilhões",
+     "ini": 119.4,
+     "fim": 120.12,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 120.12,
+     "fim": 120.36,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 120.36,
+     "fim": 120.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.32,
+   "fim": 124.84,
+   "texto": "Em 2017, ele saiu do Facebook, demitido.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 121.32,
+     "fim": 121.44,
+     "p": 0.98
+    },
+    {
+     "w": "2017,",
+     "ini": 121.44,
+     "fim": 122.26,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 122.58,
+     "fim": 122.78,
+     "p": 1.0
+    },
+    {
+     "w": "saiu",
+     "ini": 122.78,
+     "fim": 123.2,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 123.2,
+     "fim": 123.3,
+     "p": 0.99
+    },
+    {
+     "w": "Facebook,",
+     "ini": 123.3,
+     "fim": 123.76,
+     "p": 0.97
+    },
+    {
+     "w": "demitido.",
+     "ini": 124.16,
+     "fim": 124.84,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 125.24,
+   "fim": 127.36,
+   "texto": "No mesmo ano, fundou a Andúriel.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 125.24,
+     "fim": 125.36,
+     "p": 0.98
+    },
+    {
+     "w": "mesmo",
+     "ini": 125.36,
+     "fim": 125.68,
+     "p": 1.0
+    },
+    {
+     "w": "ano,",
+     "ini": 125.68,
+     "fim": 126.04,
+     "p": 1.0
+    },
+    {
+     "w": "fundou",
+     "ini": 126.34,
+     "fim": 126.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 126.68,
+     "fim": 126.84,
+     "p": 0.99
+    },
+    {
+     "w": "Andúriel.",
+     "ini": 126.84,
+     "fim": 127.36,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 127.74,
+   "fim": 132.66,
+   "texto": "A Andúriel fabrica drone, míssil e um caça sem piloto chamado Fiuri.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 127.74,
+     "fim": 127.86,
+     "p": 0.99
+    },
+    {
+     "w": "Andúriel",
+     "ini": 127.86,
+     "fim": 128.32,
+     "p": 0.99
+    },
+    {
+     "w": "fabrica",
+     "ini": 128.32,
+     "fim": 128.82,
+     "p": 0.96
+    },
+    {
+     "w": "drone,",
+     "ini": 128.82,
+     "fim": 129.2,
+     "p": 0.82
+    },
+    {
+     "w": "míssil",
+     "ini": 129.64,
+     "fim": 130.04,
+     "p": 0.88
+    },
+    {
+     "w": "e",
+     "ini": 130.04,
+     "fim": 130.32,
+     "p": 0.83
+    },
+    {
+     "w": "um",
+     "ini": 130.32,
+     "fim": 130.46,
+     "p": 0.99
+    },
+    {
+     "w": "caça",
+     "ini": 130.46,
+     "fim": 130.8,
+     "p": 0.98
+    },
+    {
+     "w": "sem",
+     "ini": 130.8,
+     "fim": 131.12,
+     "p": 0.98
+    },
+    {
+     "w": "piloto",
+     "ini": 131.12,
+     "fim": 131.56,
+     "p": 0.95
+    },
+    {
+     "w": "chamado",
+     "ini": 131.56,
+     "fim": 131.94,
+     "p": 0.97
+    },
+    {
+     "w": "Fiuri.",
+     "ini": 131.94,
+     "fim": 132.66,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 133.04,
+   "fim": 137.32,
+   "texto": "O Fiuri é um caça-robô feito para voar ao lado de um piloto humano.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 133.04,
+     "fim": 133.18,
+     "p": 0.98
+    },
+    {
+     "w": "Fiuri",
+     "ini": 133.18,
+     "fim": 133.62,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 133.62,
+     "fim": 133.88,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 133.88,
+     "fim": 134.0,
+     "p": 0.99
+    },
+    {
+     "w": "caça",
+     "ini": 134.0,
+     "fim": 134.36,
+     "p": 1.0
+    },
+    {
+     "w": "-robô",
+     "ini": 134.36,
+     "fim": 134.8,
+     "p": 0.85
+    },
+    {
+     "w": "feito",
+     "ini": 134.8,
+     "fim": 135.26,
+     "p": 0.62
+    },
+    {
+     "w": "para",
+     "ini": 135.26,
+     "fim": 135.48,
+     "p": 0.86
+    },
+    {
+     "w": "voar",
+     "ini": 135.48,
+     "fim": 135.84,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 135.84,
+     "fim": 136.02,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 136.02,
+     "fim": 136.28,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 136.28,
+     "fim": 136.48,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 136.48,
+     "fim": 136.56,
+     "p": 1.0
+    },
+    {
+     "w": "piloto",
+     "ini": 136.56,
+     "fim": 136.9,
+     "p": 0.99
+    },
+    {
+     "w": "humano.",
+     "ini": 136.9,
+     "fim": 137.32,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 137.32,
+   "fim": 141.66,
+   "texto": "A empresa faz também um submarino robô que a Austrália encomendou.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 137.32,
+     "fim": 137.84,
+     "p": 0.34
+    },
+    {
+     "w": "empresa",
+     "ini": 137.84,
+     "fim": 138.14,
+     "p": 1.0
+    },
+    {
+     "w": "faz",
+     "ini": 138.14,
+     "fim": 138.52,
+     "p": 0.92
+    },
+    {
+     "w": "também",
+     "ini": 138.52,
+     "fim": 138.9,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 138.9,
+     "fim": 139.08,
+     "p": 0.99
+    },
+    {
+     "w": "submarino",
+     "ini": 139.08,
+     "fim": 139.78,
+     "p": 0.95
+    },
+    {
+     "w": "robô",
+     "ini": 139.78,
+     "fim": 140.2,
+     "p": 0.81
+    },
+    {
+     "w": "que",
+     "ini": 140.2,
+     "fim": 140.48,
+     "p": 0.75
+    },
+    {
+     "w": "a",
+     "ini": 140.48,
+     "fim": 140.58,
+     "p": 0.99
+    },
+    {
+     "w": "Austrália",
+     "ini": 140.58,
+     "fim": 141.1,
+     "p": 0.9
+    },
+    {
+     "w": "encomendou.",
+     "ini": 141.1,
+     "fim": 141.66,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 142.02,
+   "fim": 145.12,
+   "texto": "E o programa de computador que comanda tudo isso junto.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 142.02,
+     "fim": 142.12,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 142.12,
+     "fim": 142.18,
+     "p": 0.99
+    },
+    {
+     "w": "programa",
+     "ini": 142.18,
+     "fim": 142.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 142.54,
+     "fim": 142.72,
+     "p": 1.0
+    },
+    {
+     "w": "computador",
+     "ini": 142.72,
+     "fim": 143.28,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 143.28,
+     "fim": 143.5,
+     "p": 0.97
+    },
+    {
+     "w": "comanda",
+     "ini": 143.5,
+     "fim": 143.98,
+     "p": 0.97
+    },
+    {
+     "w": "tudo",
+     "ini": 143.98,
+     "fim": 144.4,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 144.4,
+     "fim": 144.76,
+     "p": 1.0
+    },
+    {
+     "w": "junto.",
+     "ini": 144.76,
+     "fim": 145.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 145.58,
+   "fim": 147.38,
+   "texto": "A fábrica principal fica em Ohio.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 145.58,
+     "fim": 145.7,
+     "p": 0.99
+    },
+    {
+     "w": "fábrica",
+     "ini": 145.7,
+     "fim": 146.08,
+     "p": 0.97
+    },
+    {
+     "w": "principal",
+     "ini": 146.08,
+     "fim": 146.62,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 146.62,
+     "fim": 146.94,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 146.94,
+     "fim": 147.16,
+     "p": 1.0
+    },
+    {
+     "w": "Ohio.",
+     "ini": 147.16,
+     "fim": 147.38,
+     "p": 0.28
+    }
+   ]
+  },
+  {
+   "ini": 147.94,
+   "fim": 150.44,
+   "texto": "A promessa é de 4 mil empregos.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 147.94,
+     "fim": 148.04,
+     "p": 1.0
+    },
+    {
+     "w": "promessa",
+     "ini": 148.04,
+     "fim": 148.56,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 148.56,
+     "fim": 148.84,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 148.84,
+     "fim": 148.96,
+     "p": 1.0
+    },
+    {
+     "w": "4",
+     "ini": 148.96,
+     "fim": 149.44,
+     "p": 0.64
+    },
+    {
+     "w": "mil",
+     "ini": 149.44,
+     "fim": 149.8,
+     "p": 0.88
+    },
+    {
+     "w": "empregos.",
+     "ini": 149.8,
+     "fim": 150.44,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 150.88,
+   "fim": 157.12,
+   "texto": "Em maio de 2026, investidores avaliaram a empresa em 61 bilhões de dólares.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 150.88,
+     "fim": 151.02,
+     "p": 1.0
+    },
+    {
+     "w": "maio",
+     "ini": 151.02,
+     "fim": 151.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 151.38,
+     "fim": 151.48,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 151.48,
+     "fim": 152.36,
+     "p": 0.92
+    },
+    {
+     "w": "investidores",
+     "ini": 152.76,
+     "fim": 153.3,
+     "p": 1.0
+    },
+    {
+     "w": "avaliaram",
+     "ini": 153.3,
+     "fim": 153.98,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 153.98,
+     "fim": 154.06,
+     "p": 0.99
+    },
+    {
+     "w": "empresa",
+     "ini": 154.06,
+     "fim": 154.44,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 154.44,
+     "fim": 154.8,
+     "p": 0.99
+    },
+    {
+     "w": "61",
+     "ini": 154.8,
+     "fim": 155.58,
+     "p": 0.82
+    },
+    {
+     "w": "bilhões",
+     "ini": 155.58,
+     "fim": 156.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 156.48,
+     "fim": 156.68,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 156.68,
+     "fim": 157.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 157.52,
+   "fim": 159.98,
+   "texto": "Lá que foge do figurino de executivo.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 157.52,
+     "fim": 157.9,
+     "p": 0.88
+    },
+    {
+     "w": "que",
+     "ini": 157.9,
+     "fim": 158.04,
+     "p": 0.99
+    },
+    {
+     "w": "foge",
+     "ini": 158.04,
+     "fim": 158.54,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 158.54,
+     "fim": 158.68,
+     "p": 0.99
+    },
+    {
+     "w": "figurino",
+     "ini": 158.68,
+     "fim": 159.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 159.18,
+     "fim": 159.32,
+     "p": 0.99
+    },
+    {
+     "w": "executivo.",
+     "ini": 159.32,
+     "fim": 159.98,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 160.32,
+   "fim": 162.8,
+   "texto": "Camisa aviana, bermuda e chinelo.",
+   "palavras": [
+    {
+     "w": "Camisa",
+     "ini": 160.32,
+     "fim": 160.64,
+     "p": 0.92
+    },
+    {
+     "w": "aviana,",
+     "ini": 160.64,
+     "fim": 161.16,
+     "p": 0.41
+    },
+    {
+     "w": "bermuda",
+     "ini": 161.48,
+     "fim": 162.04,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 162.04,
+     "fim": 162.36,
+     "p": 0.96
+    },
+    {
+     "w": "chinelo.",
+     "ini": 162.36,
+     "fim": 162.8,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

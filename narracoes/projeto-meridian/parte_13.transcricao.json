@@ -1,0 +1,2667 @@
+{
+ "texto": "O cálculo é do serviço de pesquisa do Congresso Americano. Num teste divulgado em fevereiro de 2026, um navio americano derrubou quatro drones com laser. Semanas depois, segundo a imprensa, a mesma arma foi usada contra drones do Irã. Só que laser tem ponto fraco. Chuva, fumaça e neblina espalham o feixe. E o equipamento custa caro. A marinha estima perto de 100 milhões de dólares por sistema. A terceira é a mais distante, o espaço entre a terra e a lua. O nome técnico é espaço cis-lunar. A força espacial americana criou um escritório só para essa região e estuda a mandar cinco satélites militares para lá. A China tem meta, pousar astronautas na lua antes de 2030. Os americanos deram a volta na lua em abril, com a missão Artemis II. E existe um tratado de 1967 que proíbe base militar na lua. É nesse terreno que o estudo vai pisar. E costurando tudo, a inteligência artificial. O pentágono já usa o GROC, o robô de conversa da empresa de Musk. No grupo do Meridian tem até a chefe de uma fábrica de robô humanoide. E o diretor Emil Michael já disse o que quer ver. Mais cinco empresas como a Andúriel, a Palantir e a SpaceX. Esse é o argumento de quem defende o projeto. A tecnologia de ponta hoje está nas empresas, não nos quartéis. A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos. Nem sempre foi assim. Em 1958, depois do susto do Sputnik, o governo criou a própria agência de pesquisa militar. Dela saiu a rede que virou a internet. Até aqui, parece só um grupo de gente experiente pensando no futuro. Mas olha de novo quem está na sala. Parte de quem vai dizer do que o pentágono precisa, vende para o pentágono. E foi isso que levou o estudo para a justiça. Lembra do número 21? Dos 21 participantes, 19 vem do setor privado. A conta é de três entidades que fiscalizam o governo americano. Do governo, só dois. Emil Michael e a cientista-chefe da Força Aérea. Na lista tem uma executiva da Oracle, um fundador da Palantir e um fabricante de barco robô. As entidades somaram os contratos de cada empresa com o pentágono. A Andúrio, segundo elas, tem perto de 25 bilhões de dólares. A SpaceX, perto de 8 bilhões.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.32,
+   "texto": "O cálculo é do serviço de pesquisa do Congresso Americano.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.92
+    },
+    {
+     "w": "cálculo",
+     "ini": 0.16,
+     "fim": 0.6,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 0.6,
+     "fim": 0.8,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 0.8,
+     "fim": 0.9,
+     "p": 0.99
+    },
+    {
+     "w": "serviço",
+     "ini": 0.9,
+     "fim": 1.36,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 1.36,
+     "fim": 1.48,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisa",
+     "ini": 1.48,
+     "fim": 2.0,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 2.0,
+     "fim": 2.14,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 2.14,
+     "fim": 2.56,
+     "p": 0.94
+    },
+    {
+     "w": "Americano.",
+     "ini": 2.56,
+     "fim": 3.32,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 3.64,
+   "fim": 9.42,
+   "texto": "Num teste divulgado em fevereiro de 2026, um navio americano derrubou quatro drones com",
+   "palavras": [
+    {
+     "w": "Num",
+     "ini": 3.64,
+     "fim": 3.74,
+     "p": 0.88
+    },
+    {
+     "w": "teste",
+     "ini": 3.74,
+     "fim": 4.04,
+     "p": 1.0
+    },
+    {
+     "w": "divulgado",
+     "ini": 4.04,
+     "fim": 4.56,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 4.56,
+     "fim": 4.78,
+     "p": 0.96
+    },
+    {
+     "w": "fevereiro",
+     "ini": 4.78,
+     "fim": 5.36,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 5.36,
+     "fim": 5.54,
+     "p": 0.99
+    },
+    {
+     "w": "2026,",
+     "ini": 5.54,
+     "fim": 6.34,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 6.84,
+     "fim": 6.96,
+     "p": 0.99
+    },
+    {
+     "w": "navio",
+     "ini": 6.96,
+     "fim": 7.2,
+     "p": 1.0
+    },
+    {
+     "w": "americano",
+     "ini": 7.2,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "derrubou",
+     "ini": 7.76,
+     "fim": 8.2,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 8.2,
+     "fim": 8.74,
+     "p": 0.89
+    },
+    {
+     "w": "drones",
+     "ini": 8.74,
+     "fim": 9.16,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 9.16,
+     "fim": 9.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.42,
+   "fim": 9.72,
+   "texto": "laser.",
+   "palavras": [
+    {
+     "w": "laser.",
+     "ini": 9.42,
+     "fim": 9.72,
+     "p": 0.64
+    }
+   ]
+  },
+  {
+   "ini": 10.22,
+   "fim": 15.38,
+   "texto": "Semanas depois, segundo a imprensa, a mesma arma foi usada contra drones do Irã.",
+   "palavras": [
+    {
+     "w": "Semanas",
+     "ini": 10.22,
+     "fim": 10.66,
+     "p": 0.96
+    },
+    {
+     "w": "depois,",
+     "ini": 10.66,
+     "fim": 10.98,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 11.42,
+     "fim": 11.74,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 11.74,
+     "fim": 11.88,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa,",
+     "ini": 11.88,
+     "fim": 12.32,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 12.68,
+     "fim": 12.78,
+     "p": 1.0
+    },
+    {
+     "w": "mesma",
+     "ini": 12.78,
+     "fim": 13.08,
+     "p": 1.0
+    },
+    {
+     "w": "arma",
+     "ini": 13.08,
+     "fim": 13.52,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 13.52,
+     "fim": 13.74,
+     "p": 1.0
+    },
+    {
+     "w": "usada",
+     "ini": 13.74,
+     "fim": 14.12,
+     "p": 1.0
+    },
+    {
+     "w": "contra",
+     "ini": 14.12,
+     "fim": 14.44,
+     "p": 1.0
+    },
+    {
+     "w": "drones",
+     "ini": 14.44,
+     "fim": 14.86,
+     "p": 0.89
+    },
+    {
+     "w": "do",
+     "ini": 14.86,
+     "fim": 15.1,
+     "p": 0.97
+    },
+    {
+     "w": "Irã.",
+     "ini": 15.1,
+     "fim": 15.38,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 15.7,
+   "fim": 17.6,
+   "texto": "Só que laser tem ponto fraco.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 15.7,
+     "fim": 15.92,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 15.92,
+     "fim": 16.06,
+     "p": 1.0
+    },
+    {
+     "w": "laser",
+     "ini": 16.06,
+     "fim": 16.4,
+     "p": 0.77
+    },
+    {
+     "w": "tem",
+     "ini": 16.4,
+     "fim": 16.74,
+     "p": 0.99
+    },
+    {
+     "w": "ponto",
+     "ini": 16.74,
+     "fim": 17.08,
+     "p": 0.99
+    },
+    {
+     "w": "fraco.",
+     "ini": 17.08,
+     "fim": 17.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.06,
+   "fim": 21.24,
+   "texto": "Chuva, fumaça e neblina espalham o feixe.",
+   "palavras": [
+    {
+     "w": "Chuva,",
+     "ini": 18.06,
+     "fim": 18.56,
+     "p": 0.73
+    },
+    {
+     "w": "fumaça",
+     "ini": 18.78,
+     "fim": 19.32,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 19.32,
+     "fim": 19.48,
+     "p": 0.91
+    },
+    {
+     "w": "neblina",
+     "ini": 19.48,
+     "fim": 19.96,
+     "p": 0.97
+    },
+    {
+     "w": "espalham",
+     "ini": 19.96,
+     "fim": 20.72,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 20.72,
+     "fim": 20.9,
+     "p": 0.97
+    },
+    {
+     "w": "feixe.",
+     "ini": 20.9,
+     "fim": 21.24,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 21.7,
+   "fim": 23.28,
+   "texto": "E o equipamento custa caro.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 21.7,
+     "fim": 21.76,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 21.76,
+     "fim": 21.82,
+     "p": 0.99
+    },
+    {
+     "w": "equipamento",
+     "ini": 21.82,
+     "fim": 22.3,
+     "p": 0.99
+    },
+    {
+     "w": "custa",
+     "ini": 22.3,
+     "fim": 22.76,
+     "p": 0.98
+    },
+    {
+     "w": "caro.",
+     "ini": 22.76,
+     "fim": 23.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.54,
+   "fim": 27.26,
+   "texto": "A marinha estima perto de 100 milhões de dólares por sistema.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 23.54,
+     "fim": 23.64,
+     "p": 1.0
+    },
+    {
+     "w": "marinha",
+     "ini": 23.64,
+     "fim": 24.04,
+     "p": 0.88
+    },
+    {
+     "w": "estima",
+     "ini": 24.04,
+     "fim": 24.44,
+     "p": 0.95
+    },
+    {
+     "w": "perto",
+     "ini": 24.44,
+     "fim": 24.72,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 24.72,
+     "fim": 24.96,
+     "p": 1.0
+    },
+    {
+     "w": "100",
+     "ini": 24.96,
+     "fim": 25.34,
+     "p": 0.83
+    },
+    {
+     "w": "milhões",
+     "ini": 25.34,
+     "fim": 25.76,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 25.76,
+     "fim": 26.0,
+     "p": 1.0
+    },
+    {
+     "w": "dólares",
+     "ini": 26.0,
+     "fim": 26.38,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 26.38,
+     "fim": 26.76,
+     "p": 1.0
+    },
+    {
+     "w": "sistema.",
+     "ini": 26.76,
+     "fim": 27.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.9,
+   "fim": 32.6,
+   "texto": "A terceira é a mais distante, o espaço entre a terra e a lua.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 27.7,
+     "fim": 28.04,
+     "p": 0.44
+    },
+    {
+     "w": "terceira",
+     "ini": 28.04,
+     "fim": 28.62,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 28.62,
+     "fim": 28.88,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 28.88,
+     "fim": 28.98,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 28.98,
+     "fim": 29.3,
+     "p": 0.97
+    },
+    {
+     "w": "distante,",
+     "ini": 29.3,
+     "fim": 29.86,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 30.24,
+     "fim": 30.38,
+     "p": 0.97
+    },
+    {
+     "w": "espaço",
+     "ini": 30.38,
+     "fim": 30.78,
+     "p": 0.97
+    },
+    {
+     "w": "entre",
+     "ini": 30.78,
+     "fim": 31.22,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 31.22,
+     "fim": 31.4,
+     "p": 1.0
+    },
+    {
+     "w": "terra",
+     "ini": 31.4,
+     "fim": 31.76,
+     "p": 0.35
+    },
+    {
+     "w": "e",
+     "ini": 31.76,
+     "fim": 32.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 32.16,
+     "fim": 32.32,
+     "p": 0.99
+    },
+    {
+     "w": "lua.",
+     "ini": 32.32,
+     "fim": 32.6,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 32.98,
+   "fim": 35.54,
+   "texto": "O nome técnico é espaço cis-lunar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 32.98,
+     "fim": 33.12,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 33.12,
+     "fim": 33.26,
+     "p": 0.99
+    },
+    {
+     "w": "técnico",
+     "ini": 33.26,
+     "fim": 33.86,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 33.86,
+     "fim": 34.12,
+     "p": 1.0
+    },
+    {
+     "w": "espaço",
+     "ini": 34.12,
+     "fim": 34.68,
+     "p": 0.34
+    },
+    {
+     "w": "cis",
+     "ini": 34.68,
+     "fim": 35.06,
+     "p": 0.69
+    },
+    {
+     "w": "-lunar.",
+     "ini": 35.06,
+     "fim": 35.54,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 35.92,
+   "fim": 41.24,
+   "texto": "A força espacial americana criou um escritório só para essa região e estuda a mandar cinco",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 35.92,
+     "fim": 36.04,
+     "p": 1.0
+    },
+    {
+     "w": "força",
+     "ini": 36.04,
+     "fim": 36.26,
+     "p": 0.59
+    },
+    {
+     "w": "espacial",
+     "ini": 36.26,
+     "fim": 36.72,
+     "p": 0.99
+    },
+    {
+     "w": "americana",
+     "ini": 36.72,
+     "fim": 37.32,
+     "p": 0.99
+    },
+    {
+     "w": "criou",
+     "ini": 37.32,
+     "fim": 37.74,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 37.74,
+     "fim": 37.9,
+     "p": 1.0
+    },
+    {
+     "w": "escritório",
+     "ini": 37.9,
+     "fim": 38.44,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 38.44,
+     "fim": 38.82,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 38.82,
+     "fim": 39.0,
+     "p": 0.65
+    },
+    {
+     "w": "essa",
+     "ini": 39.0,
+     "fim": 39.24,
+     "p": 0.95
+    },
+    {
+     "w": "região",
+     "ini": 39.24,
+     "fim": 39.62,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 39.62,
+     "fim": 40.12,
+     "p": 0.54
+    },
+    {
+     "w": "estuda",
+     "ini": 40.12,
+     "fim": 40.42,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 40.42,
+     "fim": 40.54,
+     "p": 0.93
+    },
+    {
+     "w": "mandar",
+     "ini": 40.54,
+     "fim": 40.7,
+     "p": 0.99
+    },
+    {
+     "w": "cinco",
+     "ini": 40.7,
+     "fim": 41.24,
+     "p": 0.73
+    }
+   ]
+  },
+  {
+   "ini": 41.24,
+   "fim": 42.92,
+   "texto": "satélites militares para lá.",
+   "palavras": [
+    {
+     "w": "satélites",
+     "ini": 41.24,
+     "fim": 41.9,
+     "p": 0.99
+    },
+    {
+     "w": "militares",
+     "ini": 41.9,
+     "fim": 42.52,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 42.52,
+     "fim": 42.72,
+     "p": 0.84
+    },
+    {
+     "w": "lá.",
+     "ini": 42.72,
+     "fim": 42.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.32,
+   "fim": 47.74,
+   "texto": "A China tem meta, pousar astronautas na lua antes de 2030.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 43.32,
+     "fim": 43.48,
+     "p": 0.98
+    },
+    {
+     "w": "China",
+     "ini": 43.48,
+     "fim": 43.76,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 43.76,
+     "fim": 44.0,
+     "p": 0.99
+    },
+    {
+     "w": "meta,",
+     "ini": 44.0,
+     "fim": 44.34,
+     "p": 0.96
+    },
+    {
+     "w": "pousar",
+     "ini": 44.68,
+     "fim": 45.14,
+     "p": 0.98
+    },
+    {
+     "w": "astronautas",
+     "ini": 45.14,
+     "fim": 45.78,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 45.78,
+     "fim": 45.94,
+     "p": 1.0
+    },
+    {
+     "w": "lua",
+     "ini": 45.94,
+     "fim": 46.22,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 46.22,
+     "fim": 46.68,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 46.68,
+     "fim": 46.88,
+     "p": 1.0
+    },
+    {
+     "w": "2030.",
+     "ini": 46.88,
+     "fim": 47.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 48.36,
+   "fim": 52.62,
+   "texto": "Os americanos deram a volta na lua em abril, com a missão Artemis II.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 48.36,
+     "fim": 48.48,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 48.48,
+     "fim": 49.12,
+     "p": 0.98
+    },
+    {
+     "w": "deram",
+     "ini": 49.12,
+     "fim": 49.48,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 49.48,
+     "fim": 49.58,
+     "p": 0.96
+    },
+    {
+     "w": "volta",
+     "ini": 49.58,
+     "fim": 49.88,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 49.88,
+     "fim": 50.12,
+     "p": 0.99
+    },
+    {
+     "w": "lua",
+     "ini": 50.12,
+     "fim": 50.42,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 50.42,
+     "fim": 50.58,
+     "p": 0.98
+    },
+    {
+     "w": "abril,",
+     "ini": 50.58,
+     "fim": 51.02,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 51.16,
+     "fim": 51.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 51.34,
+     "fim": 51.42,
+     "p": 0.99
+    },
+    {
+     "w": "missão",
+     "ini": 51.42,
+     "fim": 51.78,
+     "p": 0.88
+    },
+    {
+     "w": "Artemis",
+     "ini": 51.78,
+     "fim": 52.42,
+     "p": 0.88
+    },
+    {
+     "w": "II.",
+     "ini": 52.42,
+     "fim": 52.62,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 52.62,
+   "fim": 58.4,
+   "texto": "E existe um tratado de 1967 que proíbe base militar na lua.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 52.62,
+     "fim": 53.26,
+     "p": 0.3
+    },
+    {
+     "w": "existe",
+     "ini": 53.26,
+     "fim": 53.58,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 53.58,
+     "fim": 53.72,
+     "p": 1.0
+    },
+    {
+     "w": "tratado",
+     "ini": 53.72,
+     "fim": 54.24,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 54.24,
+     "fim": 54.42,
+     "p": 1.0
+    },
+    {
+     "w": "1967",
+     "ini": 54.42,
+     "fim": 55.6,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 55.6,
+     "fim": 56.52,
+     "p": 0.92
+    },
+    {
+     "w": "proíbe",
+     "ini": 56.52,
+     "fim": 57.08,
+     "p": 0.83
+    },
+    {
+     "w": "base",
+     "ini": 57.08,
+     "fim": 57.46,
+     "p": 0.99
+    },
+    {
+     "w": "militar",
+     "ini": 57.46,
+     "fim": 57.9,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 57.9,
+     "fim": 58.1,
+     "p": 0.99
+    },
+    {
+     "w": "lua.",
+     "ini": 58.1,
+     "fim": 58.4,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 58.68,
+   "fim": 61.0,
+   "texto": "É nesse terreno que o estudo vai pisar.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 58.68,
+     "fim": 58.86,
+     "p": 0.99
+    },
+    {
+     "w": "nesse",
+     "ini": 58.86,
+     "fim": 59.24,
+     "p": 0.95
+    },
+    {
+     "w": "terreno",
+     "ini": 59.24,
+     "fim": 59.74,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 59.74,
+     "fim": 60.0,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 60.0,
+     "fim": 60.08,
+     "p": 1.0
+    },
+    {
+     "w": "estudo",
+     "ini": 60.08,
+     "fim": 60.4,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 60.4,
+     "fim": 60.56,
+     "p": 1.0
+    },
+    {
+     "w": "pisar.",
+     "ini": 60.56,
+     "fim": 61.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 61.38,
+   "fim": 64.46,
+   "texto": "E costurando tudo, a inteligência artificial.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 61.38,
+     "fim": 61.56,
+     "p": 0.98
+    },
+    {
+     "w": "costurando",
+     "ini": 61.56,
+     "fim": 62.1,
+     "p": 0.9
+    },
+    {
+     "w": "tudo,",
+     "ini": 62.1,
+     "fim": 62.44,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 62.88,
+     "fim": 63.0,
+     "p": 0.92
+    },
+    {
+     "w": "inteligência",
+     "ini": 63.0,
+     "fim": 63.84,
+     "p": 0.95
+    },
+    {
+     "w": "artificial.",
+     "ini": 63.84,
+     "fim": 64.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 64.96,
+   "fim": 68.86,
+   "texto": "O pentágono já usa o GROC, o robô de conversa da empresa de Musk.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 64.96,
+     "fim": 65.06,
+     "p": 1.0
+    },
+    {
+     "w": "pentágono",
+     "ini": 65.06,
+     "fim": 65.62,
+     "p": 0.74
+    },
+    {
+     "w": "já",
+     "ini": 65.62,
+     "fim": 65.86,
+     "p": 0.99
+    },
+    {
+     "w": "usa",
+     "ini": 65.86,
+     "fim": 66.1,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 66.1,
+     "fim": 66.26,
+     "p": 0.97
+    },
+    {
+     "w": "GROC,",
+     "ini": 66.26,
+     "fim": 66.62,
+     "p": 0.58
+    },
+    {
+     "w": "o",
+     "ini": 66.86,
+     "fim": 67.04,
+     "p": 0.98
+    },
+    {
+     "w": "robô",
+     "ini": 67.04,
+     "fim": 67.3,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 67.3,
+     "fim": 67.42,
+     "p": 1.0
+    },
+    {
+     "w": "conversa",
+     "ini": 67.42,
+     "fim": 68.0,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 68.0,
+     "fim": 68.08,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 68.08,
+     "fim": 68.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 68.4,
+     "fim": 68.58,
+     "p": 0.99
+    },
+    {
+     "w": "Musk.",
+     "ini": 68.58,
+     "fim": 68.86,
+     "p": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 69.24,
+   "fim": 73.18,
+   "texto": "No grupo do Meridian tem até a chefe de uma fábrica de robô humanoide.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 69.24,
+     "fim": 69.44,
+     "p": 0.98
+    },
+    {
+     "w": "grupo",
+     "ini": 69.44,
+     "fim": 69.66,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 69.66,
+     "fim": 69.8,
+     "p": 0.99
+    },
+    {
+     "w": "Meridian",
+     "ini": 69.8,
+     "fim": 70.2,
+     "p": 0.94
+    },
+    {
+     "w": "tem",
+     "ini": 70.2,
+     "fim": 70.52,
+     "p": 0.8
+    },
+    {
+     "w": "até",
+     "ini": 70.52,
+     "fim": 70.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 70.78,
+     "fim": 70.88,
+     "p": 0.99
+    },
+    {
+     "w": "chefe",
+     "ini": 70.88,
+     "fim": 71.3,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 71.3,
+     "fim": 71.44,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 71.44,
+     "fim": 71.56,
+     "p": 1.0
+    },
+    {
+     "w": "fábrica",
+     "ini": 71.56,
+     "fim": 72.06,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 72.06,
+     "fim": 72.2,
+     "p": 1.0
+    },
+    {
+     "w": "robô",
+     "ini": 72.2,
+     "fim": 72.56,
+     "p": 0.98
+    },
+    {
+     "w": "humanoide.",
+     "ini": 72.56,
+     "fim": 73.18,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 73.5,
+   "fim": 76.16,
+   "texto": "E o diretor Emil Michael já disse o que quer ver.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 73.5,
+     "fim": 73.6,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 73.6,
+     "fim": 73.64,
+     "p": 0.99
+    },
+    {
+     "w": "diretor",
+     "ini": 73.64,
+     "fim": 74.06,
+     "p": 0.98
+    },
+    {
+     "w": "Emil",
+     "ini": 74.06,
+     "fim": 74.34,
+     "p": 0.34
+    },
+    {
+     "w": "Michael",
+     "ini": 74.34,
+     "fim": 74.8,
+     "p": 0.63
+    },
+    {
+     "w": "já",
+     "ini": 74.8,
+     "fim": 75.16,
+     "p": 0.98
+    },
+    {
+     "w": "disse",
+     "ini": 75.16,
+     "fim": 75.52,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 75.52,
+     "fim": 75.66,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 75.66,
+     "fim": 75.72,
+     "p": 1.0
+    },
+    {
+     "w": "quer",
+     "ini": 75.72,
+     "fim": 75.9,
+     "p": 0.99
+    },
+    {
+     "w": "ver.",
+     "ini": 75.9,
+     "fim": 76.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 76.48,
+   "fim": 80.34,
+   "texto": "Mais cinco empresas como a Andúriel, a Palantir e a SpaceX.",
+   "palavras": [
+    {
+     "w": "Mais",
+     "ini": 76.48,
+     "fim": 76.74,
+     "p": 0.94
+    },
+    {
+     "w": "cinco",
+     "ini": 76.74,
+     "fim": 77.1,
+     "p": 0.67
+    },
+    {
+     "w": "empresas",
+     "ini": 77.1,
+     "fim": 77.58,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 77.58,
+     "fim": 77.94,
+     "p": 0.7
+    },
+    {
+     "w": "a",
+     "ini": 77.94,
+     "fim": 78.06,
+     "p": 0.85
+    },
+    {
+     "w": "Andúriel,",
+     "ini": 78.06,
+     "fim": 78.54,
+     "p": 0.77
+    },
+    {
+     "w": "a",
+     "ini": 78.84,
+     "fim": 78.92,
+     "p": 0.96
+    },
+    {
+     "w": "Palantir",
+     "ini": 78.92,
+     "fim": 79.48,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 79.48,
+     "fim": 79.78,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 79.78,
+     "fim": 79.86,
+     "p": 0.97
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 79.86,
+     "fim": 80.34,
+     "p": 0.26
+    }
+   ]
+  },
+  {
+   "ini": 81.06,
+   "fim": 83.34,
+   "texto": "Esse é o argumento de quem defende o projeto.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 81.04,
+     "fim": 81.4,
+     "p": 0.04
+    },
+    {
+     "w": "é",
+     "ini": 81.4,
+     "fim": 81.6,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 81.6,
+     "fim": 81.68,
+     "p": 0.99
+    },
+    {
+     "w": "argumento",
+     "ini": 81.68,
+     "fim": 82.2,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 82.2,
+     "fim": 82.3,
+     "p": 0.99
+    },
+    {
+     "w": "quem",
+     "ini": 82.3,
+     "fim": 82.42,
+     "p": 1.0
+    },
+    {
+     "w": "defende",
+     "ini": 82.42,
+     "fim": 82.92,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 82.92,
+     "fim": 83.02,
+     "p": 1.0
+    },
+    {
+     "w": "projeto.",
+     "ini": 83.02,
+     "fim": 83.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 83.84,
+   "fim": 88.02,
+   "texto": "A tecnologia de ponta hoje está nas empresas, não nos quartéis.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 83.84,
+     "fim": 83.98,
+     "p": 0.99
+    },
+    {
+     "w": "tecnologia",
+     "ini": 83.98,
+     "fim": 84.46,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 84.46,
+     "fim": 84.7,
+     "p": 0.99
+    },
+    {
+     "w": "ponta",
+     "ini": 84.7,
+     "fim": 85.26,
+     "p": 0.98
+    },
+    {
+     "w": "hoje",
+     "ini": 85.26,
+     "fim": 85.74,
+     "p": 0.59
+    },
+    {
+     "w": "está",
+     "ini": 85.74,
+     "fim": 86.1,
+     "p": 0.76
+    },
+    {
+     "w": "nas",
+     "ini": 86.1,
+     "fim": 86.26,
+     "p": 1.0
+    },
+    {
+     "w": "empresas,",
+     "ini": 86.26,
+     "fim": 86.72,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 87.18,
+     "fim": 87.4,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 87.4,
+     "fim": 87.6,
+     "p": 0.99
+    },
+    {
+     "w": "quartéis.",
+     "ini": 87.6,
+     "fim": 88.02,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 88.52,
+   "fim": 93.98,
+   "texto": "A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 88.52,
+     "fim": 88.62,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 88.62,
+     "fim": 89.06,
+     "p": 0.63
+    },
+    {
+     "w": "por",
+     "ini": 89.44,
+     "fim": 89.54,
+     "p": 1.0
+    },
+    {
+     "w": "exemplo,",
+     "ini": 89.54,
+     "fim": 89.86,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 90.22,
+     "fim": 90.3,
+     "p": 1.0
+    },
+    {
+     "w": "vista",
+     "ini": 90.3,
+     "fim": 90.54,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 90.54,
+     "fim": 90.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 90.82,
+     "fim": 90.9,
+     "p": 0.88
+    },
+    {
+     "w": "espinha",
+     "ini": 90.9,
+     "fim": 91.32,
+     "p": 0.97
+    },
+    {
+     "w": "dorsal",
+     "ini": 91.32,
+     "fim": 91.88,
+     "p": 0.96
+    },
+    {
+     "w": "dos",
+     "ini": 91.88,
+     "fim": 92.08,
+     "p": 0.99
+    },
+    {
+     "w": "lançamentos",
+     "ini": 92.08,
+     "fim": 92.6,
+     "p": 1.0
+    },
+    {
+     "w": "militares",
+     "ini": 92.6,
+     "fim": 93.2,
+     "p": 0.99
+    },
+    {
+     "w": "americanos.",
+     "ini": 93.2,
+     "fim": 93.98,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 94.22,
+   "fim": 95.48,
+   "texto": "Nem sempre foi assim.",
+   "palavras": [
+    {
+     "w": "Nem",
+     "ini": 94.22,
+     "fim": 94.58,
+     "p": 0.98
+    },
+    {
+     "w": "sempre",
+     "ini": 94.58,
+     "fim": 95.0,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 95.0,
+     "fim": 95.18,
+     "p": 1.0
+    },
+    {
+     "w": "assim.",
+     "ini": 95.18,
+     "fim": 95.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 95.9,
+   "fim": 102.82,
+   "texto": "Em 1958, depois do susto do Sputnik, o governo criou a própria agência de pesquisa militar.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 95.9,
+     "fim": 96.06,
+     "p": 1.0
+    },
+    {
+     "w": "1958,",
+     "ini": 96.06,
+     "fim": 97.16,
+     "p": 0.98
+    },
+    {
+     "w": "depois",
+     "ini": 97.82,
+     "fim": 98.14,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 98.14,
+     "fim": 98.36,
+     "p": 0.99
+    },
+    {
+     "w": "susto",
+     "ini": 98.36,
+     "fim": 98.88,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 98.88,
+     "fim": 98.98,
+     "p": 0.99
+    },
+    {
+     "w": "Sputnik,",
+     "ini": 98.98,
+     "fim": 99.5,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 99.94,
+     "fim": 100.06,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 100.06,
+     "fim": 100.34,
+     "p": 0.97
+    },
+    {
+     "w": "criou",
+     "ini": 100.34,
+     "fim": 100.82,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 100.82,
+     "fim": 100.98,
+     "p": 1.0
+    },
+    {
+     "w": "própria",
+     "ini": 100.98,
+     "fim": 101.32,
+     "p": 1.0
+    },
+    {
+     "w": "agência",
+     "ini": 101.32,
+     "fim": 101.84,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 101.84,
+     "fim": 102.0,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisa",
+     "ini": 102.0,
+     "fim": 102.44,
+     "p": 1.0
+    },
+    {
+     "w": "militar.",
+     "ini": 102.44,
+     "fim": 102.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 103.32,
+   "fim": 105.64,
+   "texto": "Dela saiu a rede que virou a internet.",
+   "palavras": [
+    {
+     "w": "Dela",
+     "ini": 103.32,
+     "fim": 103.68,
+     "p": 0.98
+    },
+    {
+     "w": "saiu",
+     "ini": 103.68,
+     "fim": 104.14,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 104.14,
+     "fim": 104.26,
+     "p": 0.64
+    },
+    {
+     "w": "rede",
+     "ini": 104.26,
+     "fim": 104.52,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 104.52,
+     "fim": 104.78,
+     "p": 0.96
+    },
+    {
+     "w": "virou",
+     "ini": 104.78,
+     "fim": 105.14,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 105.14,
+     "fim": 105.26,
+     "p": 0.91
+    },
+    {
+     "w": "internet.",
+     "ini": 105.26,
+     "fim": 105.64,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 106.2,
+   "fim": 110.28,
+   "texto": "Até aqui, parece só um grupo de gente experiente pensando no futuro.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 106.14,
+     "fim": 106.44,
+     "p": 0.59
+    },
+    {
+     "w": "aqui,",
+     "ini": 106.44,
+     "fim": 106.76,
+     "p": 0.99
+    },
+    {
+     "w": "parece",
+     "ini": 106.96,
+     "fim": 107.14,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 107.14,
+     "fim": 107.56,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 107.56,
+     "fim": 107.68,
+     "p": 1.0
+    },
+    {
+     "w": "grupo",
+     "ini": 107.68,
+     "fim": 107.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 107.9,
+     "fim": 108.12,
+     "p": 1.0
+    },
+    {
+     "w": "gente",
+     "ini": 108.12,
+     "fim": 108.38,
+     "p": 1.0
+    },
+    {
+     "w": "experiente",
+     "ini": 108.38,
+     "fim": 109.06,
+     "p": 0.98
+    },
+    {
+     "w": "pensando",
+     "ini": 109.06,
+     "fim": 109.66,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 109.66,
+     "fim": 109.86,
+     "p": 0.95
+    },
+    {
+     "w": "futuro.",
+     "ini": 109.86,
+     "fim": 110.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 110.68,
+   "fim": 112.86,
+   "texto": "Mas olha de novo quem está na sala.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 110.68,
+     "fim": 110.86,
+     "p": 0.98
+    },
+    {
+     "w": "olha",
+     "ini": 110.86,
+     "fim": 111.16,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 111.16,
+     "fim": 111.36,
+     "p": 0.94
+    },
+    {
+     "w": "novo",
+     "ini": 111.36,
+     "fim": 111.7,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 111.7,
+     "fim": 112.12,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 112.12,
+     "fim": 112.36,
+     "p": 0.61
+    },
+    {
+     "w": "na",
+     "ini": 112.36,
+     "fim": 112.46,
+     "p": 0.99
+    },
+    {
+     "w": "sala.",
+     "ini": 112.46,
+     "fim": 112.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 113.2,
+   "fim": 117.8,
+   "texto": "Parte de quem vai dizer do que o pentágono precisa, vende para o pentágono.",
+   "palavras": [
+    {
+     "w": "Parte",
+     "ini": 113.2,
+     "fim": 113.52,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 113.52,
+     "fim": 113.72,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 113.72,
+     "fim": 113.84,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 113.84,
+     "fim": 114.14,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 114.14,
+     "fim": 114.52,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 114.52,
+     "fim": 114.74,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 114.74,
+     "fim": 114.92,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 114.92,
+     "fim": 115.02,
+     "p": 0.99
+    },
+    {
+     "w": "pentágono",
+     "ini": 115.02,
+     "fim": 115.52,
+     "p": 0.78
+    },
+    {
+     "w": "precisa,",
+     "ini": 115.52,
+     "fim": 116.0,
+     "p": 1.0
+    },
+    {
+     "w": "vende",
+     "ini": 116.5,
+     "fim": 117.0,
+     "p": 0.91
+    },
+    {
+     "w": "para",
+     "ini": 117.0,
+     "fim": 117.2,
+     "p": 0.58
+    },
+    {
+     "w": "o",
+     "ini": 117.2,
+     "fim": 117.24,
+     "p": 1.0
+    },
+    {
+     "w": "pentágono.",
+     "ini": 117.24,
+     "fim": 117.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 118.16,
+   "fim": 120.6,
+   "texto": "E foi isso que levou o estudo para a justiça.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 118.16,
+     "fim": 118.32,
+     "p": 0.93
+    },
+    {
+     "w": "foi",
+     "ini": 118.32,
+     "fim": 118.5,
+     "p": 0.99
+    },
+    {
+     "w": "isso",
+     "ini": 118.5,
+     "fim": 118.86,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 118.86,
+     "fim": 119.06,
+     "p": 0.86
+    },
+    {
+     "w": "levou",
+     "ini": 119.06,
+     "fim": 119.42,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 119.42,
+     "fim": 119.56,
+     "p": 0.99
+    },
+    {
+     "w": "estudo",
+     "ini": 119.56,
+     "fim": 119.86,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 119.86,
+     "fim": 120.08,
+     "p": 0.84
+    },
+    {
+     "w": "a",
+     "ini": 120.08,
+     "fim": 120.12,
+     "p": 0.67
+    },
+    {
+     "w": "justiça.",
+     "ini": 120.12,
+     "fim": 120.6,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 121.0,
+   "fim": 122.14,
+   "texto": "Lembra do número 21?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 121.0,
+     "fim": 121.3,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 121.3,
+     "fim": 121.44,
+     "p": 0.99
+    },
+    {
+     "w": "número",
+     "ini": 121.44,
+     "fim": 121.64,
+     "p": 0.99
+    },
+    {
+     "w": "21?",
+     "ini": 121.64,
+     "fim": 122.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 122.54,
+   "fim": 126.48,
+   "texto": "Dos 21 participantes, 19 vem do setor privado.",
+   "palavras": [
+    {
+     "w": "Dos",
+     "ini": 122.54,
+     "fim": 122.72,
+     "p": 0.86
+    },
+    {
+     "w": "21",
+     "ini": 122.72,
+     "fim": 123.24,
+     "p": 1.0
+    },
+    {
+     "w": "participantes,",
+     "ini": 123.24,
+     "fim": 124.06,
+     "p": 0.98
+    },
+    {
+     "w": "19",
+     "ini": 124.44,
+     "fim": 125.02,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 125.02,
+     "fim": 125.44,
+     "p": 0.56
+    },
+    {
+     "w": "do",
+     "ini": 125.44,
+     "fim": 125.58,
+     "p": 0.99
+    },
+    {
+     "w": "setor",
+     "ini": 125.58,
+     "fim": 125.94,
+     "p": 0.97
+    },
+    {
+     "w": "privado.",
+     "ini": 125.94,
+     "fim": 126.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 126.78,
+   "fim": 130.74,
+   "texto": "A conta é de três entidades que fiscalizam o governo americano.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 126.78,
+     "fim": 126.94,
+     "p": 0.98
+    },
+    {
+     "w": "conta",
+     "ini": 126.94,
+     "fim": 127.28,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 127.28,
+     "fim": 127.56,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 127.56,
+     "fim": 127.7,
+     "p": 1.0
+    },
+    {
+     "w": "três",
+     "ini": 127.7,
+     "fim": 128.06,
+     "p": 0.64
+    },
+    {
+     "w": "entidades",
+     "ini": 128.06,
+     "fim": 128.62,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 128.62,
+     "fim": 128.9,
+     "p": 1.0
+    },
+    {
+     "w": "fiscalizam",
+     "ini": 128.9,
+     "fim": 129.72,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 129.72,
+     "fim": 129.86,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 129.86,
+     "fim": 130.12,
+     "p": 0.97
+    },
+    {
+     "w": "americano.",
+     "ini": 130.12,
+     "fim": 130.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 130.74,
+   "fim": 132.54,
+   "texto": "Do governo, só dois.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 130.74,
+     "fim": 130.94,
+     "p": 0.03
+    },
+    {
+     "w": "governo,",
+     "ini": 130.94,
+     "fim": 131.72,
+     "p": 0.9
+    },
+    {
+     "w": "só",
+     "ini": 132.02,
+     "fim": 132.26,
+     "p": 0.99
+    },
+    {
+     "w": "dois.",
+     "ini": 132.26,
+     "fim": 132.54,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 133.02,
+   "fim": 136.02,
+   "texto": "Emil Michael e a cientista-chefe da Força Aérea.",
+   "palavras": [
+    {
+     "w": "Emil",
+     "ini": 133.02,
+     "fim": 133.28,
+     "p": 0.42
+    },
+    {
+     "w": "Michael",
+     "ini": 133.28,
+     "fim": 133.74,
+     "p": 0.59
+    },
+    {
+     "w": "e",
+     "ini": 133.74,
+     "fim": 134.1,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 134.1,
+     "fim": 134.2,
+     "p": 0.98
+    },
+    {
+     "w": "cientista",
+     "ini": 134.2,
+     "fim": 134.72,
+     "p": 0.9
+    },
+    {
+     "w": "-chefe",
+     "ini": 134.72,
+     "fim": 135.14,
+     "p": 0.89
+    },
+    {
+     "w": "da",
+     "ini": 135.14,
+     "fim": 135.28,
+     "p": 1.0
+    },
+    {
+     "w": "Força",
+     "ini": 135.28,
+     "fim": 135.64,
+     "p": 0.86
+    },
+    {
+     "w": "Aérea.",
+     "ini": 135.64,
+     "fim": 136.02,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 136.32,
+   "fim": 142.2,
+   "texto": "Na lista tem uma executiva da Oracle, um fundador da Palantir e um fabricante de barco robô.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 136.32,
+     "fim": 136.46,
+     "p": 0.98
+    },
+    {
+     "w": "lista",
+     "ini": 136.46,
+     "fim": 136.76,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 136.76,
+     "fim": 137.08,
+     "p": 0.74
+    },
+    {
+     "w": "uma",
+     "ini": 137.08,
+     "fim": 137.24,
+     "p": 1.0
+    },
+    {
+     "w": "executiva",
+     "ini": 137.24,
+     "fim": 137.84,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 137.84,
+     "fim": 137.98,
+     "p": 1.0
+    },
+    {
+     "w": "Oracle,",
+     "ini": 137.98,
+     "fim": 138.34,
+     "p": 0.75
+    },
+    {
+     "w": "um",
+     "ini": 138.76,
+     "fim": 138.88,
+     "p": 0.98
+    },
+    {
+     "w": "fundador",
+     "ini": 138.88,
+     "fim": 139.38,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 139.38,
+     "fim": 139.58,
+     "p": 1.0
+    },
+    {
+     "w": "Palantir",
+     "ini": 139.58,
+     "fim": 140.16,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 140.16,
+     "fim": 140.5,
+     "p": 0.62
+    },
+    {
+     "w": "um",
+     "ini": 140.5,
+     "fim": 140.6,
+     "p": 0.99
+    },
+    {
+     "w": "fabricante",
+     "ini": 140.6,
+     "fim": 141.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 141.18,
+     "fim": 141.38,
+     "p": 1.0
+    },
+    {
+     "w": "barco",
+     "ini": 141.38,
+     "fim": 141.82,
+     "p": 0.98
+    },
+    {
+     "w": "robô.",
+     "ini": 141.82,
+     "fim": 142.2,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 142.58,
+   "fim": 146.3,
+   "texto": "As entidades somaram os contratos de cada empresa com o pentágono.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 142.58,
+     "fim": 142.7,
+     "p": 0.99
+    },
+    {
+     "w": "entidades",
+     "ini": 142.7,
+     "fim": 143.24,
+     "p": 1.0
+    },
+    {
+     "w": "somaram",
+     "ini": 143.24,
+     "fim": 143.8,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 143.8,
+     "fim": 143.98,
+     "p": 0.99
+    },
+    {
+     "w": "contratos",
+     "ini": 143.98,
+     "fim": 144.5,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 144.5,
+     "fim": 144.7,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 144.7,
+     "fim": 145.02,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 145.02,
+     "fim": 145.44,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 145.44,
+     "fim": 145.68,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 145.68,
+     "fim": 145.76,
+     "p": 0.7
+    },
+    {
+     "w": "pentágono.",
+     "ini": 145.76,
+     "fim": 146.3,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 146.72,
+   "fim": 151.1,
+   "texto": "A Andúrio, segundo elas, tem perto de 25 bilhões de dólares.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 146.72,
+     "fim": 146.78,
+     "p": 0.99
+    },
+    {
+     "w": "Andúrio,",
+     "ini": 146.78,
+     "fim": 147.26,
+     "p": 0.64
+    },
+    {
+     "w": "segundo",
+     "ini": 147.38,
+     "fim": 147.7,
+     "p": 1.0
+    },
+    {
+     "w": "elas,",
+     "ini": 147.7,
+     "fim": 148.04,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 148.4,
+     "fim": 148.5,
+     "p": 0.99
+    },
+    {
+     "w": "perto",
+     "ini": 148.5,
+     "fim": 148.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 148.8,
+     "fim": 149.04,
+     "p": 1.0
+    },
+    {
+     "w": "25",
+     "ini": 149.04,
+     "fim": 149.8,
+     "p": 0.81
+    },
+    {
+     "w": "bilhões",
+     "ini": 149.8,
+     "fim": 150.54,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 150.54,
+     "fim": 150.72,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 150.72,
+     "fim": 151.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 151.64,
+   "fim": 154.16,
+   "texto": "A SpaceX, perto de 8 bilhões.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 151.64,
+     "fim": 151.74,
+     "p": 0.97
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 151.74,
+     "fim": 152.26,
+     "p": 0.44
+    },
+    {
+     "w": "perto",
+     "ini": 152.74,
+     "fim": 153.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 153.04,
+     "fim": 153.28,
+     "p": 1.0
+    },
+    {
+     "w": "8",
+     "ini": 153.28,
+     "fim": 153.66,
+     "p": 0.91
+    },
+    {
+     "w": "bilhões.",
+     "ini": 153.66,
+     "fim": 154.16,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

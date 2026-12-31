@@ -1,0 +1,145 @@
+{
+ "texto": "A conta é simples. Um disparo de laser custa de 1 a 10 dólares. É quase só o combustível do gerador.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.58,
+   "texto": "A conta é simples. Um disparo de laser custa de 1 a 10 dólares. É quase só o combustível",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.95
+    },
+    {
+     "w": "conta",
+     "ini": 0.14,
+     "fim": 0.34,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 0.34,
+     "fim": 0.5,
+     "p": 1.0
+    },
+    {
+     "w": "simples.",
+     "ini": 0.5,
+     "fim": 0.94,
+     "p": 1.0
+    },
+    {
+     "w": "Um",
+     "ini": 1.32,
+     "fim": 1.54,
+     "p": 0.97
+    },
+    {
+     "w": "disparo",
+     "ini": 1.54,
+     "fim": 2.02,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 2.02,
+     "fim": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "laser",
+     "ini": 2.1,
+     "fim": 2.48,
+     "p": 0.79
+    },
+    {
+     "w": "custa",
+     "ini": 2.48,
+     "fim": 2.98,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 2.98,
+     "fim": 3.14,
+     "p": 0.98
+    },
+    {
+     "w": "1",
+     "ini": 3.14,
+     "fim": 3.52,
+     "p": 0.62
+    },
+    {
+     "w": "a",
+     "ini": 3.52,
+     "fim": 3.76,
+     "p": 0.97
+    },
+    {
+     "w": "10",
+     "ini": 3.76,
+     "fim": 4.12,
+     "p": 0.93
+    },
+    {
+     "w": "dólares.",
+     "ini": 4.12,
+     "fim": 4.48,
+     "p": 0.98
+    },
+    {
+     "w": "É",
+     "ini": 4.98,
+     "fim": 5.14,
+     "p": 0.97
+    },
+    {
+     "w": "quase",
+     "ini": 5.14,
+     "fim": 5.4,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 5.4,
+     "fim": 5.84,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 5.84,
+     "fim": 5.94,
+     "p": 0.96
+    },
+    {
+     "w": "combustível",
+     "ini": 5.94,
+     "fim": 6.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.58,
+   "fim": 7.16,
+   "texto": "do gerador.",
+   "palavras": [
+    {
+     "w": "do",
+     "ini": 6.58,
+     "fim": 6.72,
+     "p": 1.0
+    },
+    {
+     "w": "gerador.",
+     "ini": 6.72,
+     "fim": 7.16,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

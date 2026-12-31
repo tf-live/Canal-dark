@@ -1,0 +1,30 @@
+{
+ "texto": "E isso pode?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 0.72,
+   "texto": "E isso pode?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.88
+    },
+    {
+     "w": "isso",
+     "ini": 0.2,
+     "fim": 0.44,
+     "p": 0.98
+    },
+    {
+     "w": "pode?",
+     "ini": 0.44,
+     "fim": 0.72,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,486 @@
+{
+ "texto": "E seis dias depois de Quântico, Trump foi a um evento da Andúriel. Perto de Baltimore, a empresa lançou um estaleiro para peças de submarino nuclear. O governo prometeu comprar o que sair dali. São dois bilhões e novecentos milhões de dólares. O terceiro nome é o que menos combina com os outros dois. Nielte Gwingrich não tem fábrica, tem décadas de política. Foi presidente da Câmara dos Deputados nos anos 90.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.08,
+   "texto": "E seis dias depois de Quântico, Trump foi a um evento da Andúriel.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.16,
+     "p": 0.96
+    },
+    {
+     "w": "seis",
+     "ini": 0.16,
+     "fim": 0.46,
+     "p": 0.81
+    },
+    {
+     "w": "dias",
+     "ini": 0.46,
+     "fim": 0.8,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 0.8,
+     "fim": 1.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 1.16,
+     "fim": 1.36,
+     "p": 0.98
+    },
+    {
+     "w": "Quântico,",
+     "ini": 1.36,
+     "fim": 1.86,
+     "p": 0.84
+    },
+    {
+     "w": "Trump",
+     "ini": 2.28,
+     "fim": 2.48,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 2.48,
+     "fim": 2.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 2.78,
+     "fim": 2.88,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 2.88,
+     "fim": 3.0,
+     "p": 1.0
+    },
+    {
+     "w": "evento",
+     "ini": 3.0,
+     "fim": 3.34,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 3.34,
+     "fim": 3.58,
+     "p": 0.99
+    },
+    {
+     "w": "Andúriel.",
+     "ini": 3.58,
+     "fim": 4.08,
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 4.54,
+   "fim": 9.38,
+   "texto": "Perto de Baltimore, a empresa lançou um estaleiro para peças de submarino nuclear.",
+   "palavras": [
+    {
+     "w": "Perto",
+     "ini": 4.54,
+     "fim": 4.76,
+     "p": 0.92
+    },
+    {
+     "w": "de",
+     "ini": 4.76,
+     "fim": 4.94,
+     "p": 1.0
+    },
+    {
+     "w": "Baltimore,",
+     "ini": 4.94,
+     "fim": 5.4,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 5.82,
+     "fim": 5.86,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 5.86,
+     "fim": 6.06,
+     "p": 1.0
+    },
+    {
+     "w": "lançou",
+     "ini": 6.06,
+     "fim": 6.64,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.64,
+     "fim": 6.78,
+     "p": 0.99
+    },
+    {
+     "w": "estaleiro",
+     "ini": 6.78,
+     "fim": 7.36,
+     "p": 0.96
+    },
+    {
+     "w": "para",
+     "ini": 7.36,
+     "fim": 7.54,
+     "p": 0.89
+    },
+    {
+     "w": "peças",
+     "ini": 7.54,
+     "fim": 7.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.98,
+     "fim": 8.2,
+     "p": 1.0
+    },
+    {
+     "w": "submarino",
+     "ini": 8.2,
+     "fim": 8.92,
+     "p": 0.97
+    },
+    {
+     "w": "nuclear.",
+     "ini": 8.92,
+     "fim": 9.38,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 9.92,
+   "fim": 12.5,
+   "texto": "O governo prometeu comprar o que sair dali.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 9.92,
+     "fim": 10.04,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 10.04,
+     "fim": 10.38,
+     "p": 0.95
+    },
+    {
+     "w": "prometeu",
+     "ini": 10.38,
+     "fim": 10.94,
+     "p": 0.99
+    },
+    {
+     "w": "comprar",
+     "ini": 10.94,
+     "fim": 11.34,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 11.34,
+     "fim": 11.56,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 11.56,
+     "fim": 11.74,
+     "p": 0.98
+    },
+    {
+     "w": "sair",
+     "ini": 11.74,
+     "fim": 12.16,
+     "p": 0.99
+    },
+    {
+     "w": "dali.",
+     "ini": 12.16,
+     "fim": 12.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 12.96,
+   "fim": 16.56,
+   "texto": "São dois bilhões e novecentos milhões de dólares.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 12.96,
+     "fim": 13.18,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 13.18,
+     "fim": 13.58,
+     "p": 0.57
+    },
+    {
+     "w": "bilhões",
+     "ini": 13.58,
+     "fim": 14.22,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 14.22,
+     "fim": 14.52,
+     "p": 1.0
+    },
+    {
+     "w": "novecentos",
+     "ini": 14.52,
+     "fim": 15.28,
+     "p": 0.79
+    },
+    {
+     "w": "milhões",
+     "ini": 15.28,
+     "fim": 15.72,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.72,
+     "fim": 16.16,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 16.16,
+     "fim": 16.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.48,
+   "fim": 20.7,
+   "texto": "O terceiro nome é o que menos combina com os outros dois.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 17.48,
+     "fim": 17.68,
+     "p": 0.99
+    },
+    {
+     "w": "terceiro",
+     "ini": 17.68,
+     "fim": 18.04,
+     "p": 1.0
+    },
+    {
+     "w": "nome",
+     "ini": 18.04,
+     "fim": 18.42,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 18.42,
+     "fim": 18.7,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 18.7,
+     "fim": 18.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.76,
+     "fim": 18.88,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 18.88,
+     "fim": 19.26,
+     "p": 1.0
+    },
+    {
+     "w": "combina",
+     "ini": 19.26,
+     "fim": 19.82,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 19.82,
+     "fim": 20.0,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 20.0,
+     "fim": 20.18,
+     "p": 1.0
+    },
+    {
+     "w": "outros",
+     "ini": 20.18,
+     "fim": 20.36,
+     "p": 1.0
+    },
+    {
+     "w": "dois.",
+     "ini": 20.36,
+     "fim": 20.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.24,
+   "fim": 25.36,
+   "texto": "Nielte Gwingrich não tem fábrica, tem décadas de política.",
+   "palavras": [
+    {
+     "w": "Nielte",
+     "ini": 21.24,
+     "fim": 21.7,
+     "p": 0.31
+    },
+    {
+     "w": "Gwingrich",
+     "ini": 21.7,
+     "fim": 22.2,
+     "p": 0.79
+    },
+    {
+     "w": "não",
+     "ini": 22.2,
+     "fim": 22.66,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 22.66,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "fábrica,",
+     "ini": 22.92,
+     "fim": 23.44,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 23.88,
+     "fim": 23.98,
+     "p": 0.98
+    },
+    {
+     "w": "décadas",
+     "ini": 23.98,
+     "fim": 24.62,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 24.62,
+     "fim": 24.86,
+     "p": 1.0
+    },
+    {
+     "w": "política.",
+     "ini": 24.86,
+     "fim": 25.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.92,
+   "fim": 28.78,
+   "texto": "Foi presidente da Câmara dos Deputados nos anos 90.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 25.92,
+     "fim": 25.98,
+     "p": 0.99
+    },
+    {
+     "w": "presidente",
+     "ini": 25.98,
+     "fim": 26.42,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 26.42,
+     "fim": 26.72,
+     "p": 1.0
+    },
+    {
+     "w": "Câmara",
+     "ini": 26.72,
+     "fim": 27.14,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 27.14,
+     "fim": 27.34,
+     "p": 0.99
+    },
+    {
+     "w": "Deputados",
+     "ini": 27.34,
+     "fim": 27.9,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 27.9,
+     "fim": 28.24,
+     "p": 0.96
+    },
+    {
+     "w": "anos",
+     "ini": 28.24,
+     "fim": 28.42,
+     "p": 1.0
+    },
+    {
+     "w": "90.",
+     "ini": 28.42,
+     "fim": 28.78,
+     "p": 0.88
+    }
+   ]
+  }
+ ]
+}

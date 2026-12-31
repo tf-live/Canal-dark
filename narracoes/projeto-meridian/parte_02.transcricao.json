@@ -1,0 +1,54 @@
+{
+ "texto": "Pera, o Elon Musk vai comandar soldado?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.86,
+   "texto": "Pera, o Elon Musk vai comandar soldado?",
+   "palavras": [
+    {
+     "w": "Pera,",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.71
+    },
+    {
+     "w": "o",
+     "ini": 0.7,
+     "fim": 0.84,
+     "p": 0.96
+    },
+    {
+     "w": "Elon",
+     "ini": 0.84,
+     "fim": 1.06,
+     "p": 0.88
+    },
+    {
+     "w": "Musk",
+     "ini": 1.06,
+     "fim": 1.54,
+     "p": 0.99
+    },
+    {
+     "w": "vai",
+     "ini": 1.54,
+     "fim": 1.74,
+     "p": 0.99
+    },
+    {
+     "w": "comandar",
+     "ini": 1.74,
+     "fim": 2.2,
+     "p": 0.94
+    },
+    {
+     "w": "soldado?",
+     "ini": 2.2,
+     "fim": 2.86,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}
