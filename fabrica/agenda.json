@@ -138,5 +138,5 @@
     "estado": "pauta",
     "nota": "A produção abre 3 dias antes. Antes dele saem os agendados de 31/12, 05/01 e 10/01."
   },
-  "aviso_rodada": "31/12 (EUA vs Cuba, qZS548ZR1Yg): programado para as 11h pela conversa com o Tiago em 30/12. Rodada automática: só conferir os agendados (31/12, 05/01 e 10/01) e anotar no diário. Não mexer no vídeo de 31/12 (título, hora ou privacidade): se o Tiago pedir para abrir antes, quem faz é aquela conversa."
+  "aviso_rodada": "31/12 (EUA vs Cuba, qZS548ZR1Yg): programado para as 11h pela conversa com o Tiago em 30/12. Rodada automática: só conferir os agendados (31/12, 05/01 e 10/01) e anotar no diário. Não mexer no vídeo de 31/12 (título, hora ou privacidade): se o Tiago pedir para abrir antes, quem faz é aquela conversa. Os dois Shorts deste vídeo (roteiros/short-cuba-cheque.json e short-cuba-charutos.json) estão em produção naquela mesma conversa desde 30/12 23h: a rodada automática não assume, não monta e não programa esses Shorts."
 }
