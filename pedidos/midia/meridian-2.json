@@ -1,0 +1,487 @@
+{
+ "video": "projeto-meridian",
+ "itens": [
+  {
+   "id": "m_tres",
+   "commons": "Elon Musk, Palmer Luckey and Newt Gingrich listen to Pete Hegseth in 2026 - 260930-D-XO220-2492.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_hegseth_camp",
+   "commons": "Secretary of Defense Pete Hegseth visit to Fort Campbell, Kentucky on May 18, 2026 - 8.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_hegseth_balt",
+   "commons": "American Shipbuilding, October 6, 2026 - 5.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_hegseth_balt2",
+   "commons": "American Shipbuilding, October 6, 2026 - 3.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_navio_balt",
+   "commons": "American Shipbuilding, October 6, 2026 - 1.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_trump_balt",
+   "commons": "American Shipbuilding, October 6, 2026 - 7.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_trump_balt2",
+   "commons": "American Shipbuilding, October 6, 2026 - 11.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_musk_oval",
+   "commons": "President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk (cropped).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_musk_oval2",
+   "commons": "P20250530DT-0013 President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk (cropped).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_musk_gab",
+   "commons": "Elon Musk speaks while President Donald Trump holds the first cabinet meeting of his second term on February 26, 2025 in the Cabinet Room of the White House.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_domo",
+   "commons": "Donald Trump announces the Golden Dome missile defense system inside the White House Oval Office, May 20, 2025.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_domo_mapa",
+   "commons": "\"Golden Dome For America\" missile defense system map inside the White House Oval Office on May 20, 2025 (cropped).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_domo_sala",
+   "commons": "President Donald Trump announces the Golden Dome missile defense system P20250520JB-0081 (54536146884).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_falcon",
+   "commons": "NROL-77 Launches from Cape Canaveral Space Force Station (9432085).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_falcon2",
+   "commons": "NROL-95 Launches from Cape Canaveral Space Force Station (9840795).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_starlink_mil",
+   "commons": "Task Force 61-2 connects to StarLink (8022146).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_luckey",
+   "commons": "CES 2026 - Palmer Luckey 01 (cropped).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_luckey2",
+   "commons": "CES 2026 - Palmer Luckey 07.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_luckey15",
+   "commons": "Palmer Luckey holding up Oculus Touch prototype (June 11, 2015).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_fury",
+   "commons": "U.S. Air Force F-15EX Eagle II flies alongside a U.S. Air Force YFQ-44A during Emerald Flag - Tyndall Air Force Base, Florida - Dec 9 2026.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_fury2",
+   "commons": "YFQ-44A - Collaborative Combat Aircraft (CCA) program.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_fury3",
+   "commons": "Drone Anduril YFQ-44 au Salon du Bourget 2025.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_sub",
+   "commons": "The attack submarine Minnesota under construction. (8414176878).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_gingrich95",
+   "commons": "Newt Gingrich official portrait.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_gingrich_sotu",
+   "commons": "President Bill Clinton delivering the State of the Union Address with Vice President Al Gore and Minority Whip Newt Gingrich sitting behind him LCCN2015646976.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_gingrich11",
+   "commons": "Newt Gingrich by Gage Skidmore 4.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_gingrich11b",
+   "commons": "Newt Gingrich (6183047914).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_michael",
+   "commons": "2025 Emil Michael (cropped).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_michael2",
+   "commons": "250716-D-PM193-1053 SecDef Pete Hegseth, USD(R&E) Tour Multi-Domain Autonomous Displays at Pentagon.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_michael3",
+   "commons": "250716-D-PM193-1260 SecDef Pete Hegseth, USD(R&E) Tour Multi-Domain Autonomous Displays at Pentagon.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_mitre",
+   "commons": "MITRE McLean 2017b.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ucr1",
+   "commons": "Fpv operator 91st optb.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ucr2",
+   "commons": "Ukrainian woman drone operator Miroslava.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ucr3",
+   "commons": "Drone carrier ugv to uav.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_laser",
+   "commons": "Laser Weapon System aboard USS Ponce (ASB(I)-15) in November 2014 (01).JPG",
+   "lado": 2800
+  },
+  {
+   "id": "m_laser2",
+   "commons": "The Laser Weapon System (LaWS) is temporarily installed aboard USS Dewey. (8634864589).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_laser3",
+   "commons": "Laser Weapon System aboard USS Ponce (AFSB(I)-15) in November 2014 (05).JPG",
+   "lado": 2800
+  },
+  {
+   "id": "m_preble",
+   "commons": "US Navy 101101-N-1004S-002 The Arleigh Burke-class guided-missile destroyer USS Preble (DDG 88) provides protection for the aircraft carrier USS Ro.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_artemis",
+   "commons": "Artemis II Launch (NHQ202604010307).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_artemis_lua",
+   "commons": "Moon - Artemis II - April 6 2026 (55192088201).png",
+   "lado": 2800
+  },
+  {
+   "id": "m_terra_lua",
+   "commons": "Earth and the Moon 2016-07-05 0428Z.png",
+   "lado": 2800
+  },
+  {
+   "id": "m_tratado67",
+   "commons": "Signing Outer Space Treaty.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_spaceforce",
+   "commons": "Combined Space Operations Center (CSpOC) staff monitor workstations (9169416).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_spaceforce2",
+   "commons": "U S Space Force Guardian monitors space domain awareness systems at operations center (9718621).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_china_lua",
+   "commons": "ChangE-4 - PCAM.png",
+   "lado": 2800
+  },
+  {
+   "id": "m_sputnik",
+   "commons": "Sputnik 1 at the National Air and Space Museum, Dec 2017.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_arpanet",
+   "commons": "Arpanet-geographic-map-may-1977-diagram.png",
+   "lado": 2800
+  },
+  {
+   "id": "m_arpanet69",
+   "commons": "A sketch of the ARPANET in December 1969.png",
+   "lado": 2800
+  },
+  {
+   "id": "m_tribunal",
+   "commons": "E. Barrett Prettyman United States Courthouse - 2026 (55266857098).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_tribunal2",
+   "commons": "E Barrett Prettyman court house front Washington DC 2026-07-31 11-10-38.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_capitolio",
+   "commons": "The US Capitol Building 10-23-2026.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_capitolio2",
+   "commons": "United States Capitol, April 2026.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_datacenter",
+   "commons": "Quick Thinking Saves USAFE Data Center (6361168).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_genebra",
+   "commons": "Palace of Nations Geneva 20102014 02.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_genebra2",
+   "commons": "Palais des Nations, United Nations, Geneva.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_genebra3",
+   "commons": "United Nations Geneva Council Chamber.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_guterres",
+   "commons": "COP31 - António Guterres 01.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_minacu",
+   "commons": "1673542321edRwyLnlCj.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_congresso_br",
+   "commons": "Imagens de Brasília - Congresso Nacional (50059647053).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_congresso_br2",
+   "commons": "Congresso Nacional, Brasília-DF, Brasil.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_rogers",
+   "commons": "U S Representative Mike Rogers, chairman of the HASC, visits National Space Defense Center (9636744).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_pentagono",
+   "commons": "The Pentagon January 2008.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_pentagono2",
+   "commons": "US Navy 030926-F-2828D-405 Aerial view of the Pentagon.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike53",
+   "commons": "President Dwight D. Eisenhower in the Oval Office with Muslim delegates in 1953.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike_posse",
+   "commons": "Photograph of President Dwight D. Eisenhower and First Lady Mamie Eisenhower waving to crowds as they ride in the... - NARA - 200425.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike_gen",
+   "commons": "Dwight D. Eisenhower as General of the Army crop.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike61_folha",
+   "commons": "Farewell address by President Dwight D. Eisenhower, 01-17-1961 (5285428635).jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike61_tv",
+   "commons": "Eisenhower farewell.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike61_mic",
+   "commons": "Mil-ind complex.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike_dulles",
+   "commons": "President Eisenhower and John Foster Dulles in 1956.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_ike_dulles2",
+   "commons": "Dwight D. Eisenhower, Charles Erwin Wilson and John Foster Dulles aboard USS Helena (CA-75), in December 1952.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_warcollege",
+   "commons": "SOUTH REAR - Army War College, Fort Lesley J. McNair, entrance on P Street between Third and Fourth Streets Southwest, Washington, District of Columbia, DC HABS DC,WASH,393-5.tif",
+   "lado": 2800
+  },
+  {
+   "id": "m_warcollege2",
+   "commons": "Roosevelt Hall 01 - National War College - National Defense University - Ft Leslie J McNair - Washington DC - 2010-09-16.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "m_solario",
+   "commons": "President Eisenhower Cooking Quail on the Solarium of the White House - DPLA - 6712470de6920b8ac8f2048801286f32.jpg",
+   "lado": 2800
+  },
+  {
+   "id": "mapa_leste",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=34,-84,43,-70&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4200&HEIGHT=2700",
+   "autor": "NASA Blue Marble",
+   "lado": 4400
+  },
+  {
+   "id": "mapa_goias",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=-20,-56,-8,-40&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4000&HEIGHT=3000",
+   "autor": "NASA Blue Marble",
+   "lado": 4400
+  },
+  {
+   "id": "q2_evento",
+   "busca": "260930-D-XO220",
+   "quantos": 24
+  },
+  {
+   "id": "q2_stateforce",
+   "busca": "State of the Force address Quantico",
+   "quantos": 24
+  },
+  {
+   "id": "q2_hegseth_q",
+   "busca": "Hegseth Quantico September 2026",
+   "quantos": 24
+  },
+  {
+   "id": "q2_diad",
+   "busca": "Eisenhower paratroopers June 1944",
+   "quantos": 24
+  },
+  {
+   "id": "q2_starlink",
+   "busca": "Starlink dish antenna",
+   "quantos": 24
+  },
+  {
+   "id": "q2_starlink_br",
+   "busca": "Starlink Brasil",
+   "quantos": 24
+  },
+  {
+   "id": "q2_ima",
+   "busca": "neodymium magnet",
+   "quantos": 24
+  },
+  {
+   "id": "q2_oxidos",
+   "busca": "rare earth oxides",
+   "quantos": 24
+  },
+  {
+   "id": "q2_ike61",
+   "busca": "Eisenhower farewell address 1961 television",
+   "quantos": 24
+  },
+  {
+   "id": "q2_ota",
+   "busca": "Office of Technology Assessment",
+   "quantos": 24
+  },
+  {
+   "id": "q2_helios",
+   "busca": "high energy laser Navy destroyer HELIOS",
+   "quantos": 24
+  },
+  {
+   "id": "q2_serraverde",
+   "busca": "Serra Verde mineração terras raras",
+   "quantos": 24
+  },
+  {
+   "id": "q2_oculus",
+   "busca": "Oculus Rift headset",
+   "quantos": 24
+  },
+  {
+   "id": "q2_gingrich",
+   "busca": "Newt Gingrich 2025",
+   "quantos": 24
+  },
+  {
+   "id": "q2_ghost",
+   "busca": "Ghost Shark autonomous undersea vehicle",
+   "quantos": 24
+  },
+  {
+   "id": "q2_enxame",
+   "busca": "drone swarm autonomous test",
+   "quantos": 24
+  },
+  {
+   "id": "q2_ndaa",
+   "busca": "National Defense Authorization Act signing",
+   "quantos": 24
+  },
+  {
+   "id": "q2_eua_onu",
+   "busca": "Convention on Certain Conventional Weapons Geneva meeting",
+   "quantos": 24
+  },
+  {
+   "id": "q2_anduril_fab",
+   "busca": "Anduril Arsenal Ohio",
+   "quantos": 24
+  },
+  {
+   "id": "q2_hegseth_pt",
+   "busca": "Hegseth physical training troops",
+   "quantos": 24
+  }
+ ]
+}
