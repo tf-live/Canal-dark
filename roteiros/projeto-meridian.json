@@ -22,7 +22,7 @@
    "voz": "narrador",
    "fala": "Quantico, Virgínia. 30 de setembro de 2026.",
    "fala_voz": "Quântico, Virgínia. trinta de setembro de dois mil e vinte e seis.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 1,
    "secao": "gancho"
   },
@@ -30,70 +30,70 @@
    "voz": "narrador",
    "fala": "Uns 600 militares americanos escutam o chefe do Pentágono.",
    "fala_voz": "Uns seiscentos militares americanos escutam o chefe do Pentágono.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "No minuto 30 do discurso, ele pede que três homens da plateia fiquem de pé.",
    "fala_voz": "No minuto trinta do discurso, ele pede que três homens da plateia fiquem de pé.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "O primeiro é Elon Musk, dono da SpaceX.",
    "fala_voz": "O primeiro é Elon Musk, dono da Spêice Éx.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "O segundo é um inventor de trinta e poucos anos, que fabrica caça sem piloto.",
    "fala_voz": "O segundo é um inventor de trinta e poucos anos, que fabrica caça sem piloto.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "O terceiro é um ex-presidente da Câmara, que um dia prometeu uma base na Lua.",
    "fala_voz": "O terceiro é um ex-presidente da Câmara, que um dia prometeu uma base na Lua.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "A missão dos três: dizer, em 120 dias, como vai ser a guerra do futuro.",
    "fala_voz": "A missão dos três: dizer, em cento e vinte dias, como vai ser a guerra do futuro.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "Nas palavras do secretário: de debaixo da terra até além da Lua.",
    "fala_voz": "Nas palavras do secretário: de debaixo da terra até além da Lua.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "Só tem um detalhe.",
    "fala_voz": "Só tem um detalhe.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "Dois desses três fundaram empresas que hoje vendem pro próprio Pentágono.",
    "fala_voz": "Dois desses três fundaram empresas que hoje vendem pro próprio Pentágono.",
-   "pausa": 1.0,
+   "pausa": 1.1,
    "cena": 1
   },
   {
    "voz": "narrador",
    "fala": "O nome disso é Projeto Meridian. E sim: aconteceu de verdade.",
    "fala_voz": "O nome disso é Projeto Merídian. E sim: aconteceu de verdade.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 2,
    "secao": "promessa"
   },
@@ -101,98 +101,98 @@
    "voz": "narrador",
    "fala": "Em dezembro, a notícia voltou a circular nas redes. Só que sem a data.",
    "fala_voz": "Em dezembro, a notícia voltou a circular nas redes. Só que sem a data.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "E a história é bem maior do que cabe num post.",
    "fala_voz": "E a história é bem maior do que cabe num post.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Então bora por partes. O que é esse projeto? Quem são os três?",
    "fala_voz": "Então bora por partes. O que é esse projeto? Quem são os três?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "O que eles podem fazer, e o que não podem?",
    "fala_voz": "O que eles podem fazer, e o que não podem?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Por que o estudo foi parar na Justiça, antes de ficar pronto?",
    "fala_voz": "Por que o estudo foi parar na Justiça, antes de ficar pronto?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "E o que o Brasil tem a ver com isso?",
    "fala_voz": "E o que o Brasil tem a ver com isso?",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Aviso logo: aqui não tem torcida. Tem data, tem número e tem fonte.",
    "fala_voz": "Aviso logo: aqui não tem torcida. Tem data, tem número e tem fonte.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Tudo aqui vale até 31 de dezembro de 2026. A história tá andando.",
    "fala_voz": "Tudo aqui vale até trinta e um de dezembro, de dois mil e vinte e seis. A história tá andando.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "E guarda uma coisa pro final.",
    "fala_voz": "E guarda uma coisa pro final.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "O presidente americano que fez o estudo secreto mais famoso desse tipo...",
    "fala_voz": "O presidente americano que fez o estudo secreto mais famoso desse tipo...",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "...foi o mesmo que, oito anos depois, avisou do perigo.",
    "fala_voz": "...foi o mesmo que, oito anos depois, avisou do perigo.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 2
   },
   {
    "voz": "polly",
    "fala": "Pera. O Elon Musk vai comandar soldado?",
    "fala_voz": "Pera. O Elon Musk vai comandar soldado?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Não vai. E essa é a primeira coisa pra entender.",
    "fala_voz": "Não vai. E essa é a primeira coisa pra entender.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 2
   },
   {
    "voz": "narrador",
    "fala": "Volta pra Quantico. É uma base dos fuzileiros navais, perto de Washington.",
    "fala_voz": "Volta pra Quântico. É uma base dos fuzileiros navais, perto de Washington.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3,
    "secao": "quantico"
   },
@@ -200,154 +200,154 @@
    "voz": "narrador",
    "fala": "Quem fala é Pete Hegseth, o secretário de Defesa de Donald Trump.",
    "fala_voz": "Quem fala é Pít Régsef, o secretário de Defesa de Donald Trump.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O governo agora também usa outro nome pro cargo: secretário da Guerra.",
    "fala_voz": "O governo agora também usa outro nome pro cargo: secretário da Guerra.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "A plateia não é de generais. São sargentos e capitães.",
    "fala_voz": "A plateia não é de generais. São sargentos e capitães.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "De manhã, o secretário tinha feito exercício físico com a tropa. Na camiseta: “Isto é guerra”.",
    "fala_voz": "De manhã, o secretário tinha feito exercício físico com a tropa. Na camiseta: Isto é guerra.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Um ano antes, no mesmo lugar, ele tinha falado pra cúpula das Forças Armadas.",
    "fala_voz": "Um ano antes, no mesmo lugar, ele tinha falado pra cúpula das Forças Armadas.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O discurso dura 52 minutos, e traz seis anúncios.",
    "fala_voz": "O discurso dura cinquenta e dois minutos, e traz seis anúncios.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O primeiro é um comando militar novo, só pra drones e robôs.",
    "fala_voz": "O primeiro é um comando militar novo, só pra drones e robôs.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O nome: Comando de Guerra Autônoma. A gente volta nele.",
    "fala_voz": "O nome: Comando de Guerra Autônoma. A gente volta nele.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Tem também uma base nova, energia própria nos quartéis, e um escritório de assuntos religiosos.",
    "fala_voz": "Tem também uma base nova, energia própria nos quartéis, e um escritório de assuntos religiosos.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "E um corte: 20% a menos de generais e almirantes.",
    "fala_voz": "E um corte: vinte por cento a menos de generais e almirantes.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Mas o anúncio que rodou o mundo foi o segundo.",
    "fala_voz": "Mas o anúncio que rodou o mundo foi o segundo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Hegseth diz que ele olha mais longe. Décadas à frente.",
    "fala_voz": "Régsef diz que ele olha mais longe. Décadas à frente.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Pra ele, o Pentágono não pode prever sozinho a guerra do futuro.",
    "fala_voz": "Pra ele, o Pentágono não pode prever sozinho a guerra do futuro.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O motivo, segundo o secretário: lá dentro, as mesmas pessoas perguntam e respondem.",
    "fala_voz": "O motivo, segundo o secretário: lá dentro, as mesmas pessoas perguntam e respondem.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Por isso, ele chama gente de fora.",
    "fala_voz": "Por isso, ele chama gente de fora.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O estudo, diz Hegseth, é “futurista de propósito”.",
    "fala_voz": "O estudo, diz Régsef, é futurista de propósito.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "O prazo é de 120 dias. Vence em 28 de janeiro de 2027.",
    "fala_voz": "O prazo é de cento e vinte dias. Vence em vinte e oito de janeiro, de dois mil e vinte e sete.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "No fim, sai um relatório público, e um anexo secreto.",
    "fala_voz": "No fim, sai um relatório público, e um anexo secreto.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "E a primeira reunião acontece ali mesmo, logo depois do discurso.",
    "fala_voz": "E a primeira reunião acontece ali mesmo, logo depois do discurso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Numa sala protegida contra escuta, a menos de 200 metros do palco.",
    "fala_voz": "Numa sala protegida contra escuta, a menos de duzentos metros do palco.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "No dia seguinte, já tem a segunda. Com dois senadores na mesa.",
    "fala_voz": "No dia seguinte, já tem a segunda. Com dois senadores na mesa.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 3
   },
   {
    "voz": "narrador",
    "fala": "Agora, o que o Projeto Meridian não é.",
    "fala_voz": "Agora, o que o Projeto Merídian não é.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4,
    "secao": "estudo"
   },
@@ -355,147 +355,147 @@
    "voz": "narrador",
    "fala": "Não é um comando. Nenhum dos três manda em tropa.",
    "fala_voz": "Não é um comando. Nenhum dos três manda em tropa.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Não é um programa de armas. É um estudo.",
    "fala_voz": "Não é um programa de armas. É um estudo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "O próprio Hegseth avisou: não é pra escrever estratégia, nem política nova.",
    "fala_voz": "O próprio Régsef avisou: não é pra escrever estratégia, nem política nova.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "É pra apontar duas coisas.",
    "fala_voz": "É pra apontar duas coisas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Em que terrenos os Estados Unidos precisam mandar. E que capacidades precisam dominar.",
    "fala_voz": "Em que terrenos os Estados Unidos precisam mandar. E que capacidades precisam dominar.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "O horizonte, segundo o Pentágono, é de dez a vinte anos.",
    "fala_voz": "O horizonte, segundo o Pentágono, é de dez a vinte anos.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "E quem chefia o estudo não é nenhum dos três.",
    "fala_voz": "E quem chefia o estudo não é nenhum dos três.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "É Emil Michael, o diretor de tecnologia do Pentágono.",
    "fala_voz": "É Emíl Máicol, o diretor de tecnologia do Pentágono.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Ele veio do Vale do Silício. Foi executivo do Uber.",
    "fala_voz": "Ele veio do Vale do Silício. Foi executivo do Úber.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Em 2025, o Senado aprovou o nome dele. Foi por 54 votos a 43.",
    "fala_voz": "Em dois mil e vinte e cinco, o Senado aprovou o nome dele. Foi por cinquenta e quatro votos a quarenta e três.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Quem escreve o relatório também não são os três.",
    "fala_voz": "Quem escreve o relatório também não são os três.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "É a MITRE, uma entidade sem fins lucrativos, que faz pesquisa pro governo.",
    "fala_voz": "É a Máiter, uma entidade sem fins lucrativos, que faz pesquisa pro governo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "O texto público pode ter até 30 páginas.",
    "fala_voz": "O texto público pode ter até trinta páginas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "E, segundo o Pentágono, a MITRE responde pela análise e pelas recomendações.",
    "fala_voz": "E, segundo o Pentágono, a Máiter responde pela análise e pelas recomendações.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 4
   },
   {
    "voz": "teo",
    "fala": "Então os três fazem o quê?",
    "fala_voz": "Então os três fazem o quê?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "São os codiretores. Puxam um grupo de 21 pessoas.",
    "fala_voz": "São os codiretores. Puxam um grupo de vinte e uma pessoas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Segundo a MITRE, as ideias do grupo orientam o relatório.",
    "fala_voz": "Segundo a Máiter, as ideias do grupo orientam o relatório.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "E as Forças Armadas foram avisadas: preparem-se pra ligar as próprias pesquisas ao Meridian.",
    "fala_voz": "E as Forças Armadas foram avisadas: preparem-se pra ligar as próprias pesquisas ao Merídian.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Até o público pôde mandar ideia. A MITRE abriu uma chamada, até 12 de novembro.",
    "fala_voz": "Até o público pôde mandar ideia. A Máiter abriu uma chamada, até doze de novembro.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Guarda esse número, 21. Ele volta.",
    "fala_voz": "Guarda esse número, vinte e um. Ele volta.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 4
   },
   {
    "voz": "narrador",
    "fala": "Agora, os três. Começando pelo mais famoso.",
    "fala_voz": "Agora, os três. Começando pelo mais famoso.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5,
    "secao": "musk"
   },
@@ -503,133 +503,133 @@
    "voz": "narrador",
    "fala": "Elon Musk já passou pelo governo Trump.",
    "fala_voz": "Elon Musk já passou pelo governo Trump.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Em 2025, ele comandou o DOGE, o departamento criado pra cortar gasto público.",
    "fala_voz": "Em dois mil e vinte e cinco, ele comandou o Dóji, o departamento criado pra cortar gasto público.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Entrou como funcionário especial. Esse tipo de cargo tem limite: 130 dias.",
    "fala_voz": "Entrou como funcionário especial. Esse tipo de cargo tem limite: cento e trinta dias.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Saiu no fim de maio. E em junho brigou com Trump, em público.",
    "fala_voz": "Saiu no fim de maio. E em junho brigou com Trump, em público.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "O motivo foi o pacote de orçamento do presidente.",
    "fala_voz": "O motivo foi o pacote de orçamento do presidente.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Depois, os dois fizeram as pazes.",
    "fala_voz": "Depois, os dois fizeram as pazes.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "O Meridian é o primeiro papel oficial de Musk, desde a briga.",
    "fala_voz": "O Merídian é o primeiro papel oficial de Musk, desde a briga.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Nesse meio tempo, a empresa dele mudou de tamanho.",
    "fala_voz": "Nesse meio tempo, a empresa dele mudou de tamanho.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk.",
    "fala_voz": "Em fevereiro de dois mil e vinte e seis, a Spêice Éx comprou a empresa de inteligência artificial do próprio Musk.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Em junho, estreou na bolsa.",
    "fala_voz": "Em junho, estreou na bolsa.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "E só em 2026, fechou mais de 8 bilhões de dólares em contratos de defesa.",
    "fala_voz": "E só em dois mil e vinte e seis, fechou mais de oito bilhões de dólares em contratos de defesa.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "A conta é da rádio pública americana, feita com anúncios oficiais.",
    "fala_voz": "A conta é da rádio pública americana, feita com anúncios oficiais.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Tem satélite pra rastrear avião e míssil. Tem rede de comunicação militar. Tem lançamento de foguete.",
    "fala_voz": "Tem satélite pra rastrear avião e míssil. Tem rede de comunicação militar. Tem lançamento de foguete.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "A SpaceX tem até uma divisão só pra governo.",
    "fala_voz": "A Spêice Éx tem até uma divisão só pra governo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Boa parte vai pro Domo de Ouro, o escudo antimíssil de Trump.",
    "fala_voz": "Boa parte vai pro Domo de Ouro, o escudo antimíssil de Trump.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "O custo estimado do escudo: 185 bilhões de dólares.",
    "fala_voz": "O custo estimado do escudo: cento e oitenta e cinco bilhões de dólares.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "E os críticos lembram do DOGE.",
    "fala_voz": "E os críticos lembram do Dóji.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "Na época, diziam que Musk ganhou influência sobre órgãos que fiscalizam as empresas dele.",
    "fala_voz": "Na época, diziam que Musk ganhou influência sobre órgãos que fiscalizam as empresas dele.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 5
   },
   {
    "voz": "narrador",
    "fala": "O segundo nome é Palmer Luckey.",
    "fala_voz": "O segundo nome é Pálmer Lâqui.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6,
    "secao": "luckey"
   },
@@ -637,98 +637,98 @@
    "voz": "narrador",
    "fala": "Com vinte e poucos anos, ele vendeu pro Facebook a Oculus, de óculos de realidade virtual.",
    "fala_voz": "Com vinte e poucos anos, ele vendeu pro Facebook a Óculus, de óculos de realidade virtual.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "O negócio foi de uns 2 bilhões de dólares.",
    "fala_voz": "O negócio foi de uns dois bilhões de dólares.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "Em 2017, ele saiu do Facebook, demitido. No mesmo ano, fundou a Anduril.",
    "fala_voz": "Em dois mil e dezessete, ele saiu do Facebook, demitido. No mesmo ano, fundou a Andúril.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "A Anduril fabrica drone, míssil, e um caça sem piloto chamado Fury.",
    "fala_voz": "A Andúril fabrica drone, míssil, e um caça sem piloto chamado Fiúri.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "O Fury é um caça-robô, feito pra voar ao lado de um piloto humano.",
    "fala_voz": "O Fiúri é um caça-robô, feito pra voar ao lado de um piloto humano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "A empresa faz também um submarino-robô, que a Austrália encomendou.",
    "fala_voz": "A empresa faz também um submarino-robô, que a Austrália encomendou.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "E o programa de computador que comanda tudo isso junto.",
    "fala_voz": "E o programa de computador que comanda tudo isso junto.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "A fábrica principal fica em Ohio. A promessa é de 4 mil empregos.",
    "fala_voz": "A fábrica principal fica em Ohio. A promessa é de quatro mil empregos.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "Em maio de 2026, investidores avaliaram a empresa em 61 bilhões de dólares.",
    "fala_voz": "Em maio de dois mil e vinte e seis, investidores avaliaram a empresa em sessenta e um bilhões de dólares.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "Luckey foge do figurino de executivo: camisa havaiana, bermuda e chinelo.",
    "fala_voz": "Lâqui foge do figurino de executivo: camisa havaiana, bermuda e chinelo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "E seis dias depois de Quantico, Trump foi a um evento da Anduril.",
    "fala_voz": "E seis dias depois de Quântico, Trump foi a um evento da Andúril.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "Perto de Baltimore, a empresa lançou um estaleiro pra peças de submarino nuclear.",
    "fala_voz": "Perto de Báltimor, a empresa lançou um estaleiro pra peças de submarino nuclear.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "O governo prometeu comprar o que sair dali. São 2 bilhões e 900 milhões de dólares.",
    "fala_voz": "O governo prometeu comprar o que sair dali. São dois bilhões e novecentos milhões de dólares.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 6
   },
   {
    "voz": "narrador",
    "fala": "O terceiro nome é o que menos combina com os outros dois.",
    "fala_voz": "O terceiro nome é o que menos combina com os outros dois.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7,
    "secao": "gingrich"
   },
@@ -736,105 +736,105 @@
    "voz": "narrador",
    "fala": "Newt Gingrich não tem fábrica. Tem décadas de política.",
    "fala_voz": "Niút Guíngritch não tem fábrica. Tem décadas de política.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Foi presidente da Câmara dos Deputados, nos anos 90.",
    "fala_voz": "Foi presidente da Câmara dos Deputados, nos anos noventa.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 7
   },
   {
    "voz": "nino",
    "fala": "Desse eu lembro. Em 2012, prometeu uma base na Lua.",
    "fala_voz": "Desse eu lembro. Em dois mil e doze, prometeu uma base na Lua.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Prometeu. Era candidato a presidente, e deu até prazo: 2020.",
    "fala_voz": "Prometeu. Era candidato a presidente, e deu até prazo: dois mil e vinte.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Perdeu a disputa dentro do próprio partido. E a base não saiu.",
    "fala_voz": "Perdeu a disputa dentro do próprio partido. E a base não saiu.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Tem outro capítulo na biografia dele.",
    "fala_voz": "Tem outro capítulo na biografia dele.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Em 1995, com Gingrich no comando da Câmara, o Congresso fechou um escritório.",
    "fala_voz": "Em mil novecentos e noventa e cinco, com Guíngritch no comando da Câmara, o Congresso fechou um escritório.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Era o que avaliava tecnologia pros parlamentares. Tinha quase 200 especialistas.",
    "fala_voz": "Era o que avaliava tecnologia pros parlamentares. Tinha quase duzentos especialistas.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Agora, 31 anos depois, ele ajuda a avaliar tecnologia pro Pentágono.",
    "fala_voz": "Agora, trinta e um anos depois, ele ajuda a avaliar tecnologia pro Pentágono.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Quem fez a ligação foi a imprensa americana de defesa.",
    "fala_voz": "Quem fez a ligação foi a imprensa americana de defesa.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "E o que Gingrich diz do projeto?",
    "fala_voz": "E o que Guíngritch diz do projeto?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Que conhecer a arma do futuro é só o começo.",
    "fala_voz": "Que conhecer a arma do futuro é só o começo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "O que importa é como usar, por que usar, e como definir o sucesso.",
    "fala_voz": "O que importa é como usar, por que usar, e como definir o sucesso.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "Um registro. A ação na Justiça, que vem aí, não aponta interesse financeiro dele.",
    "fala_voz": "Um registro. A ação na Justiça, que vem aí, não aponta interesse financeiro dele.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 7
   },
   {
    "voz": "narrador",
    "fala": "E o que esse grupo vai estudar?",
    "fala_voz": "E o que esse grupo vai estudar?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8,
    "secao": "armas"
   },
@@ -842,329 +842,343 @@
    "voz": "narrador",
    "fala": "O Pentágono cita cinco tecnologias.",
    "fala_voz": "O Pentágono cita cinco tecnologias.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Inteligência artificial. Sistemas autônomos. Robótica. Energia dirigida. E biotecnologia.",
    "fala_voz": "Inteligência artificial. Sistemas autônomos. Robótica. Energia dirigida. E biotecnologia.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E os terrenos vão do subsolo ao espaço em volta da Lua.",
    "fala_voz": "E os terrenos vão do subsolo ao espaço em volta da Lua.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Parece ficção. Então vamos ver três dessas coisas no mundo de hoje.",
    "fala_voz": "Parece ficção. Então vamos ver três dessas coisas no mundo de hoje.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A primeira: a máquina que age sozinha.",
    "fala_voz": "A primeira: a máquina que age sozinha.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "O campo de prova é a guerra da Ucrânia.",
    "fala_voz": "O campo de prova é a guerra da Ucrânia.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "O governo ucraniano fez uma conta, em março de 2026.",
    "fala_voz": "O governo ucraniano fez uma conta, em março de dois mil e vinte e seis.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "De cada 100 baixas russas que ele registrou, 96 foram por drone.",
    "fala_voz": "De cada cem baixas russas que ele registrou, noventa e seis foram por drone.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "É número de um dos lados da guerra. Mas dá a medida.",
    "fala_voz": "É número de um dos lados da guerra. Mas dá a medida.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A Ucrânia diz que hoje fabrica 10 milhões de drones por ano.",
    "fala_voz": "A Ucrânia diz que hoje fabrica dez milhões de drones por ano.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "No Congresso americano, a lição da Ucrânia virou argumento pro comando novo.",
    "fala_voz": "No Congresso americano, a lição da Ucrânia virou argumento pro comando novo.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E aqui entra uma regra que pouca gente conhece.",
    "fala_voz": "E aqui entra uma regra que pouca gente conhece.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Desde 2012, o Pentágono tem uma norma pra arma autônoma.",
    "fala_voz": "Desde dois mil e doze, o Pentágono tem uma norma pra arma autônoma.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Pela norma, arma autônoma é a que escolhe o alvo e ataca, sem nova ordem de uma pessoa.",
    "fala_voz": "Pela norma, arma autônoma é a que escolhe o alvo e ataca, sem nova ordem de uma pessoa.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A norma não proíbe esse tipo de arma.",
    "fala_voz": "A norma não proíbe esse tipo de arma.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Ela exige “níveis apropriados de julgamento humano”.",
    "fala_voz": "Ela exige níveis apropriados de julgamento humano.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A crítica de entidades de direitos humanos: ninguém definiu o que é “apropriado”.",
    "fala_voz": "A crítica de entidades de direitos humanos: ninguém definiu o que é apropriado.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "polly",
    "fala": "E quem decide o que é apropriado?",
    "fala_voz": "E quem decide o que é apropriado?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Hoje, uma revisão de alto escalão, dentro do próprio Pentágono.",
    "fala_voz": "Hoje, uma revisão de alto escalão, dentro do próprio Pentágono.",
-   "pausa": 0.7,
+   "pausa": 0.5,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2019, um porta-voz disse à imprensa: nenhuma arma tinha precisado passar por ela.",
+   "fala_voz": "Em dois mil e dezenove, um porta-voz disse à imprensa: nenhuma arma tinha precisado passar por ela.",
+   "pausa": 0.4,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O registro é de uma entidade de direitos humanos.",
+   "fala_voz": "O registro é de uma entidade de direitos humanos.",
+   "pausa": 0.8,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A segunda tecnologia é a energia dirigida. Em português claro: laser.",
    "fala_voz": "A segunda tecnologia é a energia dirigida. Em português claro: laser.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "nara",
    "fala": "A conta é simples. Um disparo de laser custa de 1 a 10 dólares.",
    "fala_voz": "A conta é simples. Um disparo de laser custa de um a dez dólares.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "nara",
    "fala": "É quase só o combustível do gerador.",
    "fala_voz": "É quase só o combustível do gerador.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "O cálculo é do serviço de pesquisa do Congresso americano.",
    "fala_voz": "O cálculo é do serviço de pesquisa do Congresso americano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Num teste divulgado em fevereiro de 2026, um navio americano derrubou quatro drones com laser.",
    "fala_voz": "Num teste divulgado em fevereiro de dois mil e vinte e seis, um navio americano derrubou quatro drones com laser.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Semanas depois, segundo a imprensa, a mesma arma foi usada contra drones do Irã.",
    "fala_voz": "Semanas depois, segundo a imprensa, a mesma arma foi usada contra drones do Irã.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Só que laser tem ponto fraco. Chuva, fumaça e neblina espalham o feixe.",
    "fala_voz": "Só que laser tem ponto fraco. Chuva, fumaça e neblina espalham o feixe.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E o equipamento custa caro. A Marinha estima perto de 100 milhões de dólares por sistema.",
    "fala_voz": "E o equipamento custa caro. A Marinha estima perto de cem milhões de dólares por sistema.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A terceira é a mais distante. O espaço entre a Terra e a Lua.",
    "fala_voz": "A terceira é a mais distante. O espaço entre a Terra e a Lua.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "O nome técnico é espaço cislunar.",
    "fala_voz": "O nome técnico é espaço cislunar.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A Força Espacial americana criou um escritório só pra essa região.",
    "fala_voz": "A Força Espacial americana criou um escritório só pra essa região.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E estuda mandar cinco satélites militares pra lá.",
    "fala_voz": "E estuda mandar cinco satélites militares pra lá.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A China tem meta: pousar astronautas na Lua antes de 2030.",
    "fala_voz": "A China tem meta: pousar astronautas na Lua antes de dois mil e trinta.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Os americanos deram a volta na Lua em abril, com a missão Artemis 2.",
    "fala_voz": "Os americanos deram a volta na Lua em abril, com a missão Ártemis dois.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E existe um tratado de 1967, que proíbe base militar na Lua.",
    "fala_voz": "E existe um tratado de mil novecentos e sessenta e sete, que proíbe base militar na Lua.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "É nesse terreno que o estudo vai pisar.",
    "fala_voz": "É nesse terreno que o estudo vai pisar.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E costurando tudo, a inteligência artificial.",
    "fala_voz": "E costurando tudo, a inteligência artificial.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "O Pentágono já usa o Grok, o robô de conversa da empresa de Musk.",
    "fala_voz": "O Pentágono já usa o Gróque, o robô de conversa da empresa de Musk.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "No grupo do Meridian, tem até a chefe de uma fábrica de robô humanoide.",
    "fala_voz": "No grupo do Merídian, tem até a chefe de uma fábrica de robô humanoide.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "E o diretor Emil Michael já disse o que quer ver.",
    "fala_voz": "E o diretor Emíl Máicol já disse o que quer ver.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Mais cinco empresas como a Anduril, a Palantir e a SpaceX.",
    "fala_voz": "Mais cinco empresas como a Andúril, a Pálantir e a Spêice Éx.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Esse é o argumento de quem defende o projeto.",
    "fala_voz": "Esse é o argumento de quem defende o projeto.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A tecnologia de ponta, hoje, tá nas empresas. Não nos quartéis.",
    "fala_voz": "A tecnologia de ponta, hoje, tá nas empresas. Não nos quartéis.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos.",
    "fala_voz": "A Spêice Éx, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Nem sempre foi assim.",
    "fala_voz": "Nem sempre foi assim.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Em 1958, depois do susto do Sputnik, o governo criou a própria agência de pesquisa militar.",
    "fala_voz": "Em mil novecentos e cinquenta e oito, depois do susto do Spútinik, o governo criou a própria agência de pesquisa militar.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Dela saiu a rede que virou a internet.",
    "fala_voz": "Dela saiu a rede que virou a internet.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 8
   },
   {
    "voz": "narrador",
    "fala": "Até aqui, parece só um grupo de gente experiente pensando no futuro.",
    "fala_voz": "Até aqui, parece só um grupo de gente experiente pensando no futuro.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 9,
    "secao": "virada"
   },
@@ -1172,35 +1186,35 @@
    "voz": "narrador",
    "fala": "Mas olha de novo quem tá na sala.",
    "fala_voz": "Mas olha de novo quem tá na sala.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 9
   },
   {
    "voz": "narrador",
    "fala": "Parte de quem vai dizer do que o Pentágono precisa...",
    "fala_voz": "Parte de quem vai dizer do que o Pentágono precisa...",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 9
   },
   {
    "voz": "narrador",
    "fala": "...vende pro Pentágono.",
    "fala_voz": "...vende pro Pentágono.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 9
   },
   {
    "voz": "narrador",
    "fala": "E foi isso que levou o estudo pra Justiça.",
    "fala_voz": "E foi isso que levou o estudo pra Justiça.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 9
   },
   {
    "voz": "narrador",
    "fala": "Lembra do número 21?",
    "fala_voz": "Lembra do número vinte e um?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10,
    "secao": "conflito"
   },
@@ -1208,217 +1222,217 @@
    "voz": "narrador",
    "fala": "Dos 21 participantes, 19 vêm do setor privado.",
    "fala_voz": "Dos vinte e um participantes, dezenove vêm do setor privado.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "A conta é de três entidades que fiscalizam o governo americano.",
    "fala_voz": "A conta é de três entidades que fiscalizam o governo americano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Do governo, só dois: Emil Michael, e a cientista-chefe da Força Aérea.",
    "fala_voz": "Do governo, só dois: Emíl Máicol, e a cientista-chefe da Força Aérea.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Na lista tem uma executiva da Oracle, um fundador da Palantir, e um fabricante de barco-robô.",
    "fala_voz": "Na lista tem uma executiva da Óracol, um fundador da Pálantir, e um fabricante de barco-robô.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "As entidades somaram os contratos de cada empresa com o Pentágono.",
    "fala_voz": "As entidades somaram os contratos de cada empresa com o Pentágono.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "A Anduril, segundo elas, tem perto de 25 bilhões de dólares.",
    "fala_voz": "A Andúril, segundo elas, tem perto de vinte e cinco bilhões de dólares.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "A SpaceX, perto de 8 bilhões.",
    "fala_voz": "A Spêice Éx, perto de oito bilhões.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "O argumento delas: esse grupo tem interesse direto no que vai recomendar.",
    "fala_voz": "O argumento delas: esse grupo tem interesse direto no que vai recomendar.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "E os críticos lembram: nenhum dos três codiretores serviu nas Forças Armadas.",
    "fala_voz": "E os críticos lembram: nenhum dos três codiretores serviu nas Forças Armadas.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 10
   },
   {
    "voz": "teo",
    "fala": "E isso pode?",
    "fala_voz": "E isso pode?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Depende de uma coisa que o Pentágono não respondeu.",
    "fala_voz": "Depende de uma coisa que o Pentágono não respondeu.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Nos Estados Unidos, funcionário público não pode participar de decisão que mexe no próprio bolso.",
    "fala_voz": "Nos Estados Unidos, funcionário público não pode participar de decisão que mexe no próprio bolso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "É crime.",
    "fala_voz": "É crime.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Só que essa lei vale pra funcionário. Pra empresa contratada, não.",
    "fala_voz": "Só que essa lei vale pra funcionário. Pra empresa contratada, não.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "E o Pentágono não disse em qual caso entram Musk e Luckey.",
    "fala_voz": "E o Pentágono não disse em qual caso entram Musk e Lâqui.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Quem perguntou foi a rádio pública americana.",
    "fala_voz": "Quem perguntou foi a rádio pública americana.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "A mesma reportagem ouviu um ex-chefe de ética da Casa Branca.",
    "fala_voz": "A mesma reportagem ouviu um ex-chefe de ética da Casa Branca.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Pra ele, proposta de Musk não pode ser lida como serviço público neutro.",
    "fala_voz": "Pra ele, proposta de Musk não pode ser lida como serviço público neutro.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Ele lembra do governo Bush. Quem entrava no Pentágono vendia as ações de empresas de defesa.",
    "fala_voz": "Ele lembra do governo Bush. Quem entrava no Pentágono vendia as ações de empresas de defesa.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Um ex-funcionário do Pentágono chamou de “enorme conflito de interesses”.",
    "fala_voz": "Um ex-funcionário do Pentágono chamou de enorme conflito de interesses.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "E deu um exemplo. O estudo pode puxar pra drone e pra satélite, que eles fabricam.",
    "fala_voz": "E deu um exemplo. O estudo pode puxar pra drone e pra satélite, que eles fabricam.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "E não pra tanque, que eles não fabricam.",
    "fala_voz": "E não pra tanque, que eles não fabricam.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Agora, o outro lado.",
    "fala_voz": "Agora, o outro lado.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Outro ex-funcionário, ouvido pela mesma rádio, vê menos risco.",
    "fala_voz": "Outro ex-funcionário, ouvido pela mesma rádio, vê menos risco.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Pra ele, dar conselho é uma coisa.",
    "fala_voz": "Pra ele, dar conselho é uma coisa.",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Escrever a encomenda de uma arma, e depois concorrer a ela, é outra.",
    "fala_voz": "Escrever a encomenda de uma arma, e depois concorrer a ela, é outra.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "O Pentágono promete proteções contra conflito de interesses, aplicadas pela MITRE.",
    "fala_voz": "O Pentágono promete proteções contra conflito de interesses, aplicadas pela Máiter.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "A MITRE afirma que o estudo não escolhe fornecedor, nem escreve pedido de compra.",
    "fala_voz": "A Máiter afirma que o estudo não escolhe fornecedor, nem escreve pedido de compra.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "E Hegseth mantém o argumento do começo.",
    "fala_voz": "E Régsef mantém o argumento do começo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "Deixar a pergunta só com quem tá dentro também tem viés.",
    "fala_voz": "Deixar a pergunta só com quem tá dentro também tem viés.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 10
   },
   {
    "voz": "narrador",
    "fala": "As entidades não se convenceram.",
    "fala_voz": "As entidades não se convenceram.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11,
    "secao": "justica"
   },
@@ -1426,210 +1440,210 @@
    "voz": "narrador",
    "fala": "Antes de processar, dizem que ofereceram especialistas próprios pro grupo. Sem resposta.",
    "fala_voz": "Antes de processar, dizem que ofereceram especialistas próprios pro grupo. Sem resposta.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Em 2 de novembro, foram à Justiça federal, em Washington.",
    "fala_voz": "Em dois de novembro, foram à Justiça federal, em Washington.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "A base é uma lei de 1972, sobre comitês que aconselham o governo.",
    "fala_voz": "A base é uma lei de mil novecentos e setenta e dois, sobre comitês que aconselham o governo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Ela diz que comitê com gente de fora precisa de estatuto.",
    "fala_voz": "Ela diz que comitê com gente de fora precisa de estatuto.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Precisa avisar das reuniões. Precisa abrir a porta. Precisa guardar e mostrar os papéis.",
    "fala_voz": "Precisa avisar das reuniões. Precisa abrir a porta. Precisa guardar e mostrar os papéis.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "E precisa ter composição equilibrada.",
    "fala_voz": "E precisa ter composição equilibrada.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Segundo a ação, o Meridian não fez nada disso.",
    "fala_voz": "Segundo a ação, o Merídian não fez nada disso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "No grupo tem também um general da reserva, e pesquisadores.",
    "fala_voz": "No grupo tem também um general da reserva, e pesquisadores.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Pras entidades, eles não equilibram a mesa.",
    "fala_voz": "Pras entidades, eles não equilibram a mesa.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "As entidades lembram outra coisa. O Pentágono já tem um conselho oficial de tecnologia.",
    "fala_voz": "As entidades lembram outra coisa. O Pentágono já tem um conselho oficial de tecnologia.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Ele foi criado em fevereiro, com estatuto.",
    "fala_voz": "Ele foi criado em fevereiro, com estatuto.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "O pedido ao tribunal: anular o projeto, e proibir o uso das recomendações.",
    "fala_voz": "O pedido ao tribunal: anular o projeto, e proibir o uso das recomendações.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Um registro importante. A ação não acusa ninguém de direcionar contrato.",
    "fala_voz": "Um registro importante. A ação não acusa ninguém de direcionar contrato.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "A briga é sobre regra e transparência.",
    "fala_voz": "A briga é sobre regra e transparência.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Em 23 de novembro, veio a primeira decisão.",
    "fala_voz": "Em vinte e três de novembro, veio a primeira decisão.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "A juíza Amy Berman Jackson mandou guardar tudo.",
    "fala_voz": "A juíza Êimi Bérman Jackson mandou guardar tudo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Ata, rascunho, e-mail, mensagem de texto. Nada pode ser apagado.",
    "fala_voz": "Ata, rascunho, e-mail, mensagem de texto. Nada pode ser apagado.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Na ordem, ela descreve as atividades do grupo como “inteiramente opacas”.",
    "fala_voz": "Na ordem, ela descreve as atividades do grupo como inteiramente opacas.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "O governo pediu o arquivamento do caso.",
    "fala_voz": "O governo pediu o arquivamento do caso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Até o fechamento deste vídeo, a juíza não decidiu se o grupo é legal.",
    "fala_voz": "Até o fechamento deste vídeo, a juíza não decidiu se o grupo é legal.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 11
   },
   {
    "voz": "nino",
    "fala": "Isso já aconteceu uma vez.",
    "fala_voz": "Isso já aconteceu uma vez.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Aconteceu. Com uma comissão de inteligência artificial, criada pelo Congresso em 2018.",
    "fala_voz": "Aconteceu. Com uma comissão de inteligência artificial, criada pelo Congresso em dois mil e dezoito.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Quem presidia era um ex-chefe do Google.",
    "fala_voz": "Quem presidia era um ex-chefe do Google.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Uma entidade processou: a comissão trabalhava quase toda em segredo.",
    "fala_voz": "Uma entidade processou: a comissão trabalhava quase toda em segredo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Em 2020, um juiz mandou abrir as reuniões.",
    "fala_voz": "Em dois mil e vinte, um juiz mandou abrir as reuniões.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Detalhe: esse juiz tinha sido indicado por Trump.",
    "fala_voz": "Detalhe: esse juiz tinha sido indicado por Trump.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "E tem um nó no calendário.",
    "fala_voz": "E tem um nó no calendário.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "O relatório do Meridian pode ficar pronto antes de a juíza decidir.",
    "fala_voz": "O relatório do Merídian pode ficar pronto antes de a juíza decidir.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "Quem notou foi a imprensa militar americana.",
    "fala_voz": "Quem notou foi a imprensa militar americana.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 11
   },
   {
    "voz": "narrador",
    "fala": "E aí, na última semana de dezembro, apareceu um papel novo.",
    "fala_voz": "E aí, na última semana de dezembro, apareceu um papel novo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12,
    "secao": "oito"
   },
@@ -1637,217 +1651,238 @@
    "voz": "narrador",
    "fala": "No dia 29, uma entidade que vigia o setor de inteligência artificial publicou um achado.",
    "fala_voz": "No dia vinte e nove, uma entidade que vigia o setor de inteligência artificial publicou um achado.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Ela revisou acordos do Pentágono. E achou um, com a SpaceX.",
    "fala_voz": "Ela revisou acordos do Pentágono. E achou um, com a Spêice Éx.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Assinado em 22 de setembro, pelo escritório de inteligência artificial do Pentágono.",
    "fala_voz": "Assinado em vinte e dois de setembro, pelo escritório de inteligência artificial do Pentágono.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Sem concorrência. E sem anúncio.",
    "fala_voz": "Sem concorrência. E sem anúncio.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "O Pentágono segura dados de contrato por 90 dias. Por isso, o papel só apareceu agora.",
    "fala_voz": "O Pentágono segura dados de contrato por noventa dias. Por isso, o papel só apareceu agora.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "O valor inicial é de 20 milhões de dólares.",
    "fala_voz": "O valor inicial é de vinte milhões de dólares.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Mas tem um teto, se todas as opções forem usadas.",
    "fala_voz": "Mas tem um teto, se todas as opções forem usadas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Vai até 2031, e chega a 2,84 bilhões de dólares.",
    "fala_voz": "Vai até dois mil e trinta e um, e chega a dois vírgula oitenta e quatro bilhões de dólares.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Segundo a entidade, é o maior acordo conhecido desse escritório. Cinco vezes o segundo.",
    "fala_voz": "Segundo a entidade, é o maior acordo conhecido desse escritório. Cinco vezes o segundo.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Agora olha o calendário.",
    "fala_voz": "Agora olha o calendário.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Dia 22 de setembro: o acordo.",
    "fala_voz": "Dia vinte e dois de setembro: o acordo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Dia 30: Musk de pé, em Quantico.",
    "fala_voz": "Dia trinta: Musk de pé, em Quântico.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Oito dias.",
    "fala_voz": "Oito dias.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Aqui precisa cuidado.",
    "fala_voz": "Aqui precisa cuidado.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Nenhum registro público liga uma coisa à outra.",
    "fala_voz": "Nenhum registro público liga uma coisa à outra.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "O site que apurou a história procurou. Não achou sinal de participação de Musk na decisão.",
    "fala_voz": "O site que apurou a história procurou. Não achou sinal de participação de Musk na decisão.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Um funcionário do Pentágono respondeu que o escritório consultou vários fornecedores antes.",
    "fala_voz": "Um funcionário do Pentágono respondeu que o escritório consultou vários fornecedores antes.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "E que o programa pode ser encerrado depois dos primeiros 20 milhões.",
    "fala_voz": "E que o programa pode ser encerrado depois dos primeiros vinte milhões.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "A SpaceX não respondeu.",
    "fala_voz": "A Spêice Éx não respondeu.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "O que ainda não se sabe: o que a empresa vai entregar.",
    "fala_voz": "O que ainda não se sabe: o que a empresa vai entregar.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "A descrição do registro cabe numa linha: “compras experimentais”.",
    "fala_voz": "A descrição do registro cabe numa linha: compras experimentais.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Uma professora de direito de contratos públicos comentou o caso.",
    "fala_voz": "Uma professora de direito de contratos públicos comentou o caso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Pra ela, é muito dinheiro pra uma lei pensada pra experimento.",
    "fala_voz": "Pra ela, é muito dinheiro pra uma lei pensada pra experimento.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Tem mais uma peça solta. Entre setembro e outubro, a SpaceX abriu 23 vagas, na área de inteligência artificial.",
    "fala_voz": "Tem mais uma peça solta. Entre setembro e outubro, a Spêice Éx abriu vinte e três vagas, na área de inteligência artificial.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Os anúncios falavam em centros de dados ultrassecretos.",
    "fala_voz": "Os anúncios falavam em centros de dados ultrassecretos.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "De novo: nenhum registro liga as vagas ao acordo.",
    "fala_voz": "De novo: nenhum registro liga as vagas ao acordo.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "E dois dias depois da SpaceX, o Google levou um acordo parecido.",
    "fala_voz": "E dois dias depois da Spêice Éx, o Google levou um acordo parecido.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Também sem concorrência. De até 500 milhões de dólares.",
    "fala_voz": "Também sem concorrência. De até quinhentos milhões de dólares.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "Em novembro, o fiscal interno do Pentágono abriu uma auditoria.",
    "fala_voz": "Em novembro, o fiscal interno do Pentágono abriu uma auditoria.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "É sobre como o departamento fecha contratos e acordos. Ela não cita a SpaceX.",
    "fala_voz": "É sobre como o departamento fecha contratos e acordos. Ela não cita a Spêice Éx.",
-   "pausa": 0.8,
+   "pausa": 0.6,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "E um mesmo nome aparece nas duas pontas: Emil Michael.",
+   "fala_voz": "E um mesmo nome aparece nas duas pontas: Emíl Máicol.",
+   "pausa": 0.4,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ele chefia o estudo. E, desde 2025, o escritório que assinou o acordo responde a ele.",
+   "fala_voz": "Ele chefia o estudo. E, desde dois mil e vinte e cinco, o escritório que assinou o acordo responde a ele.",
+   "pausa": 0.4,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "De novo: nenhum registro público mostra participação dele na decisão.",
+   "fala_voz": "De novo: nenhum registro público mostra participação dele na decisão.",
+   "pausa": 0.9,
    "cena": 12
   },
   {
    "voz": "narrador",
    "fala": "E o Meridian não é o único anúncio de Quantico que travou.",
    "fala_voz": "E o Merídian não é o único anúncio de Quântico que travou.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13,
    "secao": "comando"
   },
@@ -1855,105 +1890,154 @@
    "voz": "narrador",
    "fala": "Lembra do primeiro? O comando só pra drones e robôs?",
    "fala_voz": "Lembra do primeiro? O comando só pra drones e robôs?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "O prazo de Hegseth pra ele funcionar: outubro de 2027.",
    "fala_voz": "O prazo de Régsef pra ele funcionar: outubro de dois mil e vinte e sete.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "Seria o décimo segundo grande comando militar americano.",
    "fala_voz": "Seria o décimo segundo grande comando militar americano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem muito dinheiro na mesa.",
+   "fala_voz": "E tem muito dinheiro na mesa.",
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "No orçamento de 2027, o governo pediu 54,6 bilhões de dólares, pro grupo de guerra autônoma.",
+   "fala_voz": "No orçamento de dois mil e vinte e sete, o governo pediu cinquenta e quatro vírgula seis bilhões de dólares, pro grupo de guerra autônoma.",
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um ano antes, eram perto de 226 milhões.",
+   "fala_voz": "Um ano antes, eram perto de duzentos e vinte e seis milhões.",
+   "pausa": 0.6,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "Só que comando desse tipo depende de lei. E a lei travou.",
    "fala_voz": "Só que comando desse tipo depende de lei. E a lei travou.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "A lei de defesa do ano foi derrotada quatro vezes em dezembro.",
    "fala_voz": "A lei de defesa do ano foi derrotada quatro vezes em dezembro.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "Na última, no Senado, faltaram quatro votos.",
    "fala_voz": "Na última, no Senado, faltaram quatro votos.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "O nó principal nem era o comando.",
    "fala_voz": "O nó principal nem era o comando.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "A maioria dos democratas queria um limite. Era pro dinheiro das operações contra o Irã.",
    "fala_voz": "A maioria dos democratas queria um limite. Era pro dinheiro das operações contra o Irã.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "O texto ficou pro Congresso novo, com posse marcada pra 3 de janeiro.",
    "fala_voz": "O texto ficou pro Congresso novo, com posse marcada pra três de janeiro.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "Essa lei anual saiu por 65 anos seguidos. Agora, a sequência tá em risco.",
    "fala_voz": "Essa lei anual saiu por sessenta e cinco anos seguidos. Agora, a sequência tá em risco.",
-   "pausa": 0.5,
+   "pausa": 0.6,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o Pentágono tinha um calendário próprio.",
+   "fala_voz": "E o Pentágono tinha um calendário próprio.",
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um memorando interno marcava o passo seguinte.",
+   "fala_voz": "Um memorando interno marcava o passo seguinte.",
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mandar a Trump, até 7 de janeiro, o nome do primeiro comandante.",
+   "fala_voz": "Mandar a Trump, até sete de janeiro, o nome do primeiro comandante.",
+   "pausa": 0.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem mostrou o papel foi a imprensa de defesa americana.",
+   "fala_voz": "Quem mostrou o papel foi a imprensa de defesa americana.",
+   "pausa": 0.6,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "E tem crítica ao próprio comando.",
    "fala_voz": "E tem crítica ao próprio comando.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "O deputado que presidia a comissão de defesa foi direto: “prematuro demais”.",
    "fala_voz": "O deputado que presidia a comissão de defesa foi direto: prematuro demais.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "Analistas dizem que ele pode atrasar os drones, em vez de acelerar.",
    "fala_voz": "Analistas dizem que ele pode atrasar os drones, em vez de acelerar.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "E criar generais... bem na hora em que Hegseth corta 20% deles.",
    "fala_voz": "E criar generais... bem na hora em que Régsef corta vinte por cento deles.",
-   "pausa": 0.8,
+   "pausa": 0.9,
    "cena": 13
   },
   {
    "voz": "narrador",
    "fala": "E o resto do mundo? A China prestou atenção.",
    "fala_voz": "E o resto do mundo? A China prestou atenção.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14,
    "secao": "mundo"
   },
@@ -1961,63 +2045,63 @@
    "voz": "narrador",
    "fala": "Em outubro, um instituto de Pequim publicou uma análise do Meridian.",
    "fala_voz": "Em outubro, um instituto de Pequim publicou uma análise do Merídian.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "A recomendação: a China devia aprender com o modelo americano.",
    "fala_voz": "A recomendação: a China devia aprender com o modelo americano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "Mas evitar, palavras do instituto, os “conflitos de interesse” dele.",
    "fala_voz": "Mas evitar, palavras do instituto, os conflitos de interesse dele.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "Na ONU, a conversa é outra: pôr regra na arma autônoma.",
    "fala_voz": "Na ONU, a conversa é outra: pôr regra na arma autônoma.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "O secretário-geral tinha pedido um tratado. O prazo era 2026.",
    "fala_voz": "O secretário-geral tinha pedido um tratado. O prazo era dois mil e vinte e seis.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "Em novembro, 128 países se reuniram em Genebra. Não saiu tratado.",
    "fala_voz": "Em novembro, cento e vinte e oito países se reuniram em Genebra. Não saiu tratado.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "As regras ficaram pra 2028.",
    "fala_voz": "As regras ficaram pra dois mil e vinte e oito.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 14
   },
   {
    "voz": "narrador",
    "fala": "A Cruz Vermelha diz que regular essas armas ficou ainda mais urgente.",
    "fala_voz": "A Cruz Vermelha diz que regular essas armas ficou ainda mais urgente.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 14
   },
   {
    "voz": "polly",
    "fala": "Tá. E o Brasil nisso?",
    "fala_voz": "Tá. E o Brasil nisso?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15,
    "secao": "brasil"
   },
@@ -2025,189 +2109,210 @@
    "voz": "narrador",
    "fala": "O Brasil aparece em três pontos dessa história.",
    "fala_voz": "O Brasil aparece em três pontos dessa história.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O primeiro é a própria ONU.",
    "fala_voz": "O primeiro é a própria ONU.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O Brasil tá no grupo que quer regra obrigatória pra arma autônoma.",
    "fala_voz": "O Brasil tá no grupo que quer regra obrigatória pra arma autônoma.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Em novembro, se juntou a outros seis países pra acelerar a negociação.",
    "fala_voz": "Em novembro, se juntou a outros seis países pra acelerar a negociação.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "E defendeu que o uso dessas armas fique sob controle humano.",
    "fala_voz": "E defendeu que o uso dessas armas fique sob controle humano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Os Estados Unidos resistem a um acordo obrigatório.",
    "fala_voz": "Os Estados Unidos resistem a um acordo obrigatório.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O segundo ponto tá no céu do Brasil.",
    "fala_voz": "O segundo ponto tá no céu do Brasil.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "A Starlink, a internet por satélite da SpaceX, passou de 1 milhão de assinantes aqui.",
    "fala_voz": "A Starlink, a internet por satélite da Spêice Éx, passou de um milhão de assinantes aqui.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O número é da Anatel, de outubro de 2026.",
    "fala_voz": "O número é da Anatel, de outubro de dois mil e vinte e seis.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O Brasil é o segundo maior mercado da empresa no mundo.",
    "fala_voz": "O Brasil é o segundo maior mercado da empresa no mundo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Só perde pros Estados Unidos.",
    "fala_voz": "Só perde pros Estados Unidos.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Ou seja. O codiretor do estudo de guerra do Pentágono...",
    "fala_voz": "Ou seja. O codiretor do estudo de guerra do Pentágono...",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "...comanda a empresa que conecta um milhão de endereços no Brasil.",
    "fala_voz": "...comanda a empresa que conecta um milhão de endereços no Brasil.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "É um fato. O peso dele, cada um avalia.",
    "fala_voz": "É um fato. O peso dele, cada um avalia.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O terceiro ponto tá debaixo do chão de Goiás.",
    "fala_voz": "O terceiro ponto tá debaixo do chão de Goiás.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "No discurso de Quantico, Hegseth pediu cadeias de suprimento em solo americano.",
    "fala_voz": "No discurso de Quântico, Régsef pediu cadeias de suprimento em solo americano.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Na lista dele estavam as terras raras.",
    "fala_voz": "Na lista dele estavam as terras raras.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "São minerais usados em ímãs. E o ímã vai em motor, em robô e em equipamento militar.",
    "fala_voz": "São minerais usados em ímãs. E o ímã vai em motor, em robô e em equipamento militar.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Só uma mina do Brasil produz isso em escala comercial. Fica em Minaçu, Goiás.",
    "fala_voz": "Só uma mina do Brasil produz isso em escala comercial. Fica em Minaçu, Goiás.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Em setembro de 2026, ela passou pro controle de uma empresa americana.",
    "fala_voz": "Em setembro de dois mil e vinte e seis, ela passou pro controle de uma empresa americana.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O negócio: cerca de 2,8 bilhões de dólares.",
    "fala_voz": "O negócio: cerca de dois vírgula oito bilhões de dólares.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Antes disso, uma agência do governo americano já tinha financiado a ampliação da mina.",
    "fala_voz": "Antes disso, uma agência do governo americano já tinha financiado a ampliação da mina.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Foram 565 milhões de dólares.",
    "fala_voz": "Foram quinhentos e sessenta e cinco milhões de dólares.",
+   "pausa": 0.5,
+   "cena": 15
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a produção da primeira fase já tem comprador, por 15 anos.",
+   "fala_voz": "E a produção da primeira fase já tem comprador, por quinze anos.",
    "pausa": 0.4,
+   "cena": 15
+  },
+  {
+   "voz": "narrador",
+   "fala": "É uma empresa criada só pra isso.",
+   "fala_voz": "É uma empresa criada só pra isso.",
+   "pausa": 0.4,
+   "cena": 15
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nela, o Pentágono prometeu investir 750 milhões de dólares.",
+   "fala_voz": "Nela, o Pentágono prometeu investir setecentos e cinquenta milhões de dólares.",
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "O Brasil tem a segunda maior reserva conhecida de terras raras. Só a China tem mais.",
    "fala_voz": "O Brasil tem a segunda maior reserva conhecida de terras raras. Só a China tem mais.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "E o Congresso brasileiro aprovou, em 2026, uma lei pros minerais críticos.",
    "fala_voz": "E o Congresso brasileiro aprovou, em dois mil e vinte e seis, uma lei pros minerais críticos.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "É por isso que essa história, que parece distante, encosta no Brasil.",
    "fala_voz": "É por isso que essa história, que parece distante, encosta no Brasil.",
-   "pausa": 0.9,
+   "pausa": 1.0,
    "cena": 15
   },
   {
    "voz": "narrador",
    "fala": "Agora, a promessa do começo.",
    "fala_voz": "Agora, a promessa do começo.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 16,
    "secao": "final"
   },
@@ -2215,203 +2320,203 @@
    "voz": "narrador",
    "fala": "Volta pra 1953. O presidente americano é um general: Dwight Eisenhower.",
    "fala_voz": "Volta pra mil novecentos e cinquenta e três. O presidente americano é um general: Duáit Áizen-ráuer.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "nino",
    "fala": "O comandante do Dia D, na Segunda Guerra.",
    "fala_voz": "O comandante do Dia Dê, na Segunda Guerra.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Ele precisa decidir como enfrentar a União Soviética.",
    "fala_voz": "Ele precisa decidir como enfrentar a União Soviética.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "E monta um estudo em segredo máximo.",
    "fala_voz": "E monta um estudo em segredo máximo.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "São três equipes, num porão de uma escola militar, em Washington.",
    "fala_voz": "São três equipes, num porão de uma escola militar, em Washington.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Tem gente do governo e gente de fora, das universidades.",
    "fala_voz": "Tem gente do governo e gente de fora, das universidades.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Cada equipe defende um caminho diferente. O trabalho dura seis semanas.",
    "fala_voz": "Cada equipe defende um caminho diferente. O trabalho dura seis semanas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "O nome era Projeto Solarium.",
    "fala_voz": "O nome era Projeto Solárium.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "A diretriz que saiu dali guiou o país, durante a Guerra Fria.",
    "fala_voz": "A diretriz que saiu dali guiou o país, durante a Guerra Fria.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Então chamar gente de fora, em segredo, pra pensar a guerra do futuro...",
    "fala_voz": "Então chamar gente de fora, em segredo, pra pensar a guerra do futuro...",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "...não começou em 2026.",
    "fala_voz": "...não começou em dois mil e vinte e seis.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Só que a história tem uma segunda parte.",
    "fala_voz": "Só que a história tem uma segunda parte.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Janeiro de 1961. Eisenhower se despede da presidência, na televisão.",
    "fala_voz": "Janeiro de mil novecentos e sessenta e um. Áizen-ráuer se despede da presidência, na televisão.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "E deixa um aviso.",
    "fala_voz": "E deixa um aviso.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "O país tinha criado uma indústria de armas permanente, e enorme.",
    "fala_voz": "O país tinha criado uma indústria de armas permanente, e enorme.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "E o governo precisava se guardar da influência indevida dela.",
    "fala_voz": "E o governo precisava se guardar da influência indevida dela.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Ele deu nome a isso: “complexo industrial-militar”.",
    "fala_voz": "Ele deu nome a isso: complexo industrial-militar.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "No mesmo discurso, tem um trecho menos lembrado.",
    "fala_voz": "No mesmo discurso, tem um trecho menos lembrado.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Ele avisa de outro risco. A política pública virar refém de uma elite científica e tecnológica.",
    "fala_voz": "Ele avisa de outro risco. A política pública virar refém de uma elite científica e tecnológica.",
-   "pausa": 0.6,
+   "pausa": 0.7,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "O mesmo homem fez as duas coisas.",
    "fala_voz": "O mesmo homem fez as duas coisas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Ouviu os especialistas. E avisou do poder deles.",
    "fala_voz": "Ouviu os especialistas. E avisou do poder deles.",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Sessenta e cinco anos depois do aviso, a pergunta continua de pé.",
    "fala_voz": "Sessenta e cinco anos depois do aviso, a pergunta continua de pé.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Como ouvir quem mais entende do assunto...",
    "fala_voz": "Como ouvir quem mais entende do assunto...",
-   "pausa": 0.2,
+   "pausa": 0.3,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "...sem deixar a resposta nas mãos de quem pode lucrar com ela?",
    "fala_voz": "...sem deixar a resposta nas mãos de quem pode lucrar com ela?",
-   "pausa": 0.7,
+   "pausa": 0.8,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "O Pentágono responde: a MITRE assina a análise, e o relatório vai ser público.",
    "fala_voz": "O Pentágono responde: a Máiter assina a análise, e o relatório vai ser público.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Os críticos respondem: reunião fechada, e 19 em 21, não é equilíbrio.",
    "fala_voz": "Os críticos respondem: reunião fechada, e dezenove em vinte e um, não é equilíbrio.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Quem desempata não é este canal.",
    "fala_voz": "Quem desempata não é este canal.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "É uma juíza, um Congresso novo, e um relatório de até 30 páginas.",
    "fala_voz": "É uma juíza, um Congresso novo, e um relatório de até trinta páginas.",
-   "pausa": 0.9,
+   "pausa": 1.0,
    "cena": 16
   },
   {
    "voz": "narrador",
    "fala": "Então anota as datas.",
    "fala_voz": "Então anota as datas.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 17,
    "secao": "fecho"
   },
@@ -2419,56 +2524,56 @@
    "voz": "narrador",
    "fala": "3 de janeiro: posse do Congresso que vai decidir o comando dos robôs.",
    "fala_voz": "três de janeiro: posse do Congresso que vai decidir o comando dos robôs.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 17
   },
   {
    "voz": "narrador",
    "fala": "28 de janeiro: vence o prazo do relatório.",
    "fala_voz": "vinte e oito de janeiro: vence o prazo do relatório.",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 17
   },
   {
    "voz": "narrador",
    "fala": "E a qualquer momento: a decisão da juíza.",
    "fala_voz": "E a qualquer momento: a decisão da juíza.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 17
   },
   {
    "voz": "narrador",
    "fala": "Este vídeo foi fechado em 31 de dezembro de 2026. Se a história mudar, a gente volta.",
    "fala_voz": "Este vídeo foi fechado em trinta e um de dezembro, de dois mil e vinte e seis. Se a história mudar, a gente volta.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 17
   },
   {
    "voz": "tico",
    "fala": "E você? Deixava quem fabrica a arma ajudar a escolher a arma?",
    "fala_voz": "E você? Deixava quem fabrica a arma ajudar a escolher a arma?",
-   "pausa": 0.3,
+   "pausa": 0.4,
    "cena": 17
   },
   {
    "voz": "polly",
    "fala": "Ou acha que só quem fabrica sabe o que dá pra fazer?",
    "fala_voz": "Ou acha que só quem fabrica sabe o que dá pra fazer?",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 17
   },
   {
    "voz": "nino",
    "fala": "Pode checar: é tudo verdade. As fontes tão na descrição.",
    "fala_voz": "Pode checar: é tudo verdade. As fontes tão na descrição.",
-   "pausa": 0.5,
+   "pausa": 0.6,
    "cena": 17
   },
   {
    "voz": "narrador",
    "fala": "Conta nos comentários. E se inscreve, que a gente segue contando o que tem por trás da notícia.",
    "fala_voz": "Conta nos comentários. E se inscreve, que a gente segue contando o que tem por trás da notícia.",
-   "pausa": 0.4,
+   "pausa": 0.5,
    "cena": 17
   }
  ]
