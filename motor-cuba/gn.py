@@ -186,15 +186,15 @@ def _tampo_sp(h=170):
     for i in range(70): o[h + i, :, 3] = int(150 * (1 - i / 70) ** 2)
     return o
 @functools.lru_cache(120)
-def cheque(ano, w=430, h=196, carimbo='', valor='US$ 4.085', co_c=VRM):
+def cheque(ano, w=430, h=196, carimbo='', valor='US$ 4.085', co_c=VRM, linha='ALUGUEL DA BASE DE GUANTÁNAMO', rodape='por ano'):
     """cheque desenhado por nos (em portugues, para ninguem tomar por documento de verdade)"""
     m = 26; s, c = _tela(w + 2 * m, h + 2 * m); _papel(c, m, m, w, h, 6, '#dcebdd', '#8fae98', 2.); c.save(); redondo(c, m, m, w, h, 6); c.clip(); c.set_source_rgba(*cor('#b9d4bf', .55)); c.set_line_width(1.2)
     for i in range(-h, w, 13): c.move_to(m + i, m + h); c.line_to(m + i + h, m)
     c.stroke(); c.rectangle(m, m, w, 44); c.set_source_rgba(*cor('#2f5d46')); c.fill(); c.restore()
-    tx(c, 'CHEQUE', m + 16, m + 23, 30, '#ffffff', ali=-1); tx(c, str(ano), m + w - 16, m + 23, 30, '#ffe9a8', FM, ali=1)
-    tx(c, 'ALUGUEL DA BASE DE GUANTÁNAMO', m + 16, m + 72, cabe('ALUGUEL DA BASE DE GUANTÁNAMO', 23, w - 32, FC), '#20382c', FC, ali=-1)
+    tx(c, 'CHEQUE', m + 16, m + 23, 30, '#ffffff', ali=-1); ano and tx(c, str(ano), m + w - 16, m + 23, 30, '#ffe9a8', FM, ali=1)
+    linha and tx(c, linha, m + 16, m + 72, cabe(linha, 23, w - 32, FC), '#20382c', FC, ali=-1)
     redondo(c, m + 16, m + 96, 236, 62, 6); c.set_source_rgba(1, 1, 1, .78); c.fill_preserve(); c.set_source_rgba(*cor('#2f5d46')); c.set_line_width(2); c.stroke(); valor and tx(c, valor, m + 16 + 118, m + 128, cabe(valor, 46, 216), '#20382c')
-    c.set_source_rgba(*cor('#20382c')); c.set_line_width(2.2); c.move_to(m + 274, m + 150); c.curve_to(m + 300, m + 112, m + 318, m + 168, m + 340, m + 132); c.curve_to(m + 356, m + 108, m + 372, m + 160, m + 408, m + 128); c.stroke(); c.set_line_width(1.2); c.move_to(m + 270, m + 158); c.line_to(m + w - 16, m + 158); c.stroke(); tx(c, 'por ano', m + 16 + 118, m + 176, 18, '#3f6a55', FC)
+    c.set_source_rgba(*cor('#20382c')); c.set_line_width(2.2); c.move_to(m + 274, m + 150); c.curve_to(m + 300, m + 112, m + 318, m + 168, m + 340, m + 132); c.curve_to(m + 356, m + 108, m + 372, m + 160, m + 408, m + 128); c.stroke(); c.set_line_width(1.2); c.move_to(m + 270, m + 158); c.line_to(m + w - 16, m + 158); c.stroke(); rodape and tx(c, rodape, m + 16 + 118, m + 176, 18, '#3f6a55', FC)
     sp = _img(s)
     if carimbo:
         q = selo_tinta(carimbo, 40, co_c); sp = cola(np.ascontiguousarray(sp), q[..., :4], sp.shape[1] / 2 + 60, sp.shape[0] / 2 + 14, 1., -12) if False else _sobre_rot(sp, q, sp.shape[1] / 2 + 50, sp.shape[0] / 2 + 16, -11)

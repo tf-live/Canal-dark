@@ -125,6 +125,26 @@
       "pai": "bVUvrz-9hDA",
       "publicado_em": "2026-12-27T14:42-03:00",
       "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
+    },
+    {
+      "dia": "2026-12-31",
+      "hora": "05:19",
+      "tema": "EUA vs Cuba: o aluguel de Guantánamo que Cuba não desconta",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-cuba-cheque.json",
+      "youtube": "okS6cZJuFEA",
+      "pai": "qZS548ZR1Yg",
+      "nota": "Publicado com o ok do Tiago em 31/12 05h15"
+    },
+    {
+      "dia": "2026-12-31",
+      "hora": "05:19",
+      "tema": "EUA vs Cuba: Kennedy comprou 1.200 charutos e depois assinou o embargo",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-cuba-charutos.json",
+      "youtube": "rh0HxEJAs0k",
+      "pai": "qZS548ZR1Yg",
+      "nota": "Publicado com o ok do Tiago em 31/12 05h15"
     }
   ],
   "ja_feitos": [
@@ -146,5 +166,5 @@
     "producao_a_partir_de": "2027-01-12",
     "nota": "A produção abre 3 dias antes (12/01). Antes dele saem os agendados de 05/01 e 10/01. A vaga de 31/12 já foi publicada."
   },
-  "aviso_rodada": "31/12 00h50 — rodada de conferência, nada produzido. O longo da vaga de 31/12 (EUA vs Cuba, qZS548ZR1Yg) JÁ ESTÁ PÚBLICO desde 30/12 22h58: a vaga está cumprida e o vídeo não se mexe. Continuam privados e na hora certa: Lzuzf_C-jmM (05/01 11h) e mM7YkyE5ZEo (10/01 11h). Próxima produção: '2027: o que já tem data marcada', dia 15/01, abre em 12/01 — conferir o tema contra as altas antes de produzir (lição 1). Os dois Shorts de Cuba (roteiros/short-cuba-cheque.json e short-cuba-charutos.json) têm roteiro e narração no repositório mas NÃO estão no YouTube; são da conversa do Tiago, a rodada automática não assume."
+  "aviso_rodada": "31/12 00h50 — rodada de conferência, nada produzido. O longo da vaga de 31/12 (EUA vs Cuba, qZS548ZR1Yg) JÁ ESTÁ PÚBLICO desde 30/12 22h58: a vaga está cumprida e o vídeo não se mexe. Continuam privados e na hora certa: Lzuzf_C-jmM (05/01 11h) e mM7YkyE5ZEo (10/01 11h). Próxima produção: '2027: o que já tem data marcada', dia 15/01, abre em 12/01 — conferir o tema contra as altas antes de produzir (lição 1). Os dois Shorts de Cuba (roteiros/short-cuba-cheque.json e short-cuba-charutos.json) têm roteiro e narração no repositório mas NÃO estão no YouTube; são da conversa do Tiago, a rodada automática não assume. | 31/12 05h: os dois Shorts de Cuba foram PUBLICADOS (okS6cZJuFEA e rh0HxEJAs0k). O longo foi aberto pelo próprio Tiago."
 }

@@ -1,0 +1,556 @@
+{
+ "video": "short-cuba-cheque",
+ "canal": "dark",
+ "duracao": 52.4,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 7.745,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 8.095,
+   "de": 8.095,
+   "ate": 15.075,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 15.405,
+   "de": 15.405,
+   "ate": 21.28,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 21.67,
+   "de": 21.67,
+   "ate": 26.375,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 26.725,
+   "de": 26.725,
+   "ate": 33.255,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 33.545,
+   "de": 33.545,
+   "ate": 35.74,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 35.99,
+   "de": 35.99,
+   "ate": 41.525,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 41.935,
+   "de": 41.935,
+   "ate": 47.26,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-cuba-cheque/vozes/narrador.wav",
+   "em": 47.71,
+   "de": 47.71,
+   "ate": 51.225,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "noite",
+   "de": 0.0,
+   "ate": 5.283,
+   "nivel": -6
+  },
+  {
+   "nome": "estudio",
+   "de": 5.283,
+   "ate": 7.983,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 7.983,
+   "ate": 10.033,
+   "nivel": -9
+  },
+  {
+   "nome": "biblioteca",
+   "de": 10.033,
+   "ate": 15.333,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 15.333,
+   "ate": 23.55,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 23.55,
+   "ate": 26.633,
+   "nivel": -9
+  },
+  {
+   "nome": "saguao",
+   "de": 26.633,
+   "ate": 27.9,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 27.9,
+   "ate": 43.533,
+   "nivel": -3
+  },
+  {
+   "nome": "praia",
+   "de": 43.533,
+   "ate": 47.633,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 47.633,
+   "ate": 52.4,
+   "nivel": -3
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.05,
+   "ate": 5.243,
+   "forca": [
+    0.3,
+    0.46
+   ],
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 4
+  },
+  {
+   "clima": "curioso",
+   "de": 5.283,
+   "ate": 22.245,
+   "forca": [
+    0.3,
+    0.48
+   ],
+   "marcos": [
+    7.983,
+    10.033,
+    15.333
+   ],
+   "fecho": "seco",
+   "semente": 6
+  },
+  {
+   "clima": "suspense",
+   "de": 23.55,
+   "ate": 33.383,
+   "forca": [
+    0.26,
+    0.44
+   ],
+   "marcos": [
+    26.633,
+    27.9
+   ],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "curioso",
+   "de": 33.433,
+   "ate": 52.32,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    35.883,
+    41.833,
+    43.533,
+    47.633
+   ],
+   "fecho": "nota",
+   "semente": 5
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "ar-passa",
+   "t": 0.06,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 5.603,
+   "nivel": -1,
+   "lado": 0,
+   "dur": 1.2,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 5.82,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 6.97,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 8.023,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 8.725,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 10.333,
+   "nivel": 0,
+   "lado": 0,
+   "dur": 1.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 12.435,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 13.6,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 15.39,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 15.653,
+   "nivel": -1,
+   "lado": 0,
+   "dur": 1.2,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 15.965,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 18.075,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 18.79,
+   "nivel": -3,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 22.525,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 23.59,
+   "nivel": -4,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 24.745,
+   "nivel": -3,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "camera",
+   "t": 26.753,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 27.98,
+   "nivel": -3,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 28.22,
+   "nivel": -1,
+   "lado": 0,
+   "dur": 1.2,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 29.145,
+   "nivel": 0,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 29.995,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "plop",
+   "t": 32.475,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "madeira-range",
+   "t": 33.473,
+   "nivel": 7,
+   "lado": 0,
+   "dur": 1.0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 34.183,
+   "nivel": 0,
+   "lado": 0,
+   "dur": 1.3,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 34.675,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 34.833,
+   "nivel": 0,
+   "lado": 0,
+   "dur": 1.3,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 36.203,
+   "nivel": -1,
+   "lado": 0,
+   "dur": 1.2,
+   "var": 3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 36.49,
+   "nivel": -4,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 37.09,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 39.615,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 42.545,
+   "nivel": 0,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 43.573,
+   "nivel": -3,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 43.633,
+   "nivel": -3,
+   "lado": 0,
+   "var": 3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 44.44,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 45.575,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 47.72,
+   "nivel": -1,
+   "lado": 0,
+   "var": 1,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 47.92,
+   "nivel": 0,
+   "lado": 0,
+   "dur": 1.3,
+   "var": 3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 48.44,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 49.215,
+   "nivel": -1,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 50.005,
+   "nivel": -2,
+   "lado": 0,
+   "var": 2,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 22.085,
+   "ate": 22.385
+  },
+  {
+   "de": 49.585,
+   "ate": 49.965
+  }
+ ],
+ "fim": 0.6
+}

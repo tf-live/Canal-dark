@@ -194,3 +194,10 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - **Conferir o tema contra as altas antes de produzir** (lição 1 do caderno): a pauta é de 28/12 e o ângulo "eclipse de 2/8/2027" precisa valer ainda em janeiro.
 - **Crédito é o gargalo**: 133 no vidIQ até 23/01, sem balde renovável. Um vídeo inteiro cabe (transcrição 10 + envio e conferência), mas não há folga para pesquisa à toa.
 - Pendência velha, ainda aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo `bVUvrz-9hDA`.
+
+## 31/12/2026, 05h — os dois Shorts de EUA vs Cuba (conversa com o Tiago)
+
+- Publicados com o ok dele: `okS6cZJuFEA` (aluguel de Guantánamo, 52 s) e `rh0HxEJAs0k` (charutos de Kennedy, 49 s). Ele confirmou que foi ele quem abriu o longo `qZS548ZR1Yg`.
+- Pedido dele: "EUA" e "Cuba" bem evidentes. Selo "EUA vs CUBA" no primeiro quadro, título e descrição começando assim.
+- Exame: 5 travas e 7 ajustes (`motor-cuba/shorts/laudo_shorts.md`). As travas foram consertadas e conferidas por quem fez (`mede_legenda.py`, `mede_borda.py`, folhas do arquivo final); o examinador separado NÃO reexaminou.
+- Lições: papel de cena não traz a resposta antes da voz; ano em objeto desenhado é fato; papel assinado volta assinado; ao regravar narração, apagar `parte_01.sons.json`, senão a tabela de palavras sai da voz antiga; status de vídeo se confere na hora de responder.
