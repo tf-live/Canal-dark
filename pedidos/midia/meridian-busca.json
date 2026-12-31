@@ -1,0 +1,365 @@
+{
+ "video": "meridian-busca",
+ "itens": [
+  {
+   "id": "q_discurso",
+   "busca": "Hegseth State of the Force Quantico 2026",
+   "quantos": 40
+  },
+  {
+   "id": "q_hegseth",
+   "busca": "Pete Hegseth Secretary 2026",
+   "quantos": 40
+  },
+  {
+   "id": "q_quantico",
+   "busca": "Marine Corps Base Quantico aerial",
+   "quantos": 30
+  },
+  {
+   "id": "q_pentagono",
+   "busca": "The Pentagon aerial view",
+   "quantos": 30
+  },
+  {
+   "id": "q_musk25",
+   "busca": "Elon Musk Oval Office 2025",
+   "quantos": 40
+  },
+  {
+   "id": "q_musk",
+   "busca": "Elon Musk 2026",
+   "quantos": 40
+  },
+  {
+   "id": "q_musk_trump",
+   "busca": "Elon Musk Donald Trump White House",
+   "quantos": 30
+  },
+  {
+   "id": "q_falcon",
+   "busca": "Falcon 9 launch national security Space Force",
+   "quantos": 30
+  },
+  {
+   "id": "q_starlink_sat",
+   "busca": "Starlink satellites deployment",
+   "quantos": 30
+  },
+  {
+   "id": "q_starship",
+   "busca": "SpaceX Starship launch 2026",
+   "quantos": 30
+  },
+  {
+   "id": "q_goldendome",
+   "busca": "Golden Dome missile defense announcement Oval Office",
+   "quantos": 30
+  },
+  {
+   "id": "q_luckey",
+   "busca": "Palmer Luckey",
+   "quantos": 40
+  },
+  {
+   "id": "q_fury",
+   "busca": "YFQ-44A Fury Anduril",
+   "quantos": 40
+  },
+  {
+   "id": "q_ghostshark",
+   "busca": "Ghost Shark autonomous undersea vehicle Anduril",
+   "quantos": 30
+  },
+  {
+   "id": "q_oculus",
+   "busca": "Oculus Rift headset",
+   "quantos": 30
+  },
+  {
+   "id": "q_anduril",
+   "busca": "Anduril Industries",
+   "quantos": 40
+  },
+  {
+   "id": "q_submarino",
+   "busca": "Virginia-class submarine construction",
+   "quantos": 30
+  },
+  {
+   "id": "q_gingrich",
+   "busca": "Newt Gingrich 2025",
+   "quantos": 40
+  },
+  {
+   "id": "q_gingrich95",
+   "busca": "Newt Gingrich Speaker of the House 1995",
+   "quantos": 40
+  },
+  {
+   "id": "q_gingrich12",
+   "busca": "Newt Gingrich 2012 campaign Florida",
+   "quantos": 30
+  },
+  {
+   "id": "q_ota",
+   "busca": "Office of Technology Assessment",
+   "quantos": 30
+  },
+  {
+   "id": "q_michael",
+   "busca": "Emil Michael Under Secretary",
+   "quantos": 30
+  },
+  {
+   "id": "q_mitre",
+   "busca": "MITRE Corporation",
+   "quantos": 30
+  },
+  {
+   "id": "q_ucrania_drone",
+   "busca": "Ukraine FPV drone operator",
+   "quantos": 40
+  },
+  {
+   "id": "q_ucrania_fab",
+   "busca": "Ukraine drone production",
+   "quantos": 30
+  },
+  {
+   "id": "q_helios",
+   "busca": "HELIOS laser USS Preble",
+   "quantos": 30
+  },
+  {
+   "id": "q_laser",
+   "busca": "Navy laser weapon system",
+   "quantos": 30
+  },
+  {
+   "id": "q_artemis2",
+   "busca": "Artemis II Moon Orion 2026",
+   "quantos": 40
+  },
+  {
+   "id": "q_terra_lua",
+   "busca": "Earth and Moon from space DSCOVR",
+   "quantos": 30
+  },
+  {
+   "id": "q_tratado67",
+   "busca": "Outer Space Treaty signing 1967",
+   "quantos": 30
+  },
+  {
+   "id": "q_spaceforce",
+   "busca": "United States Space Force Guardians operations center",
+   "quantos": 30
+  },
+  {
+   "id": "q_cca",
+   "busca": "Collaborative Combat Aircraft",
+   "quantos": 30
+  },
+  {
+   "id": "q_sputnik",
+   "busca": "Sputnik 1 replica",
+   "quantos": 30
+  },
+  {
+   "id": "q_arpanet",
+   "busca": "ARPANET map",
+   "quantos": 30
+  },
+  {
+   "id": "q_tribunal",
+   "busca": "E. Barrett Prettyman United States Courthouse",
+   "quantos": 30
+  },
+  {
+   "id": "q_juiza",
+   "busca": "Amy Berman Jackson",
+   "quantos": 20
+  },
+  {
+   "id": "q_schmidt",
+   "busca": "Eric Schmidt National Security Commission on Artificial Intelligence",
+   "quantos": 30
+  },
+  {
+   "id": "q_painter",
+   "busca": "Richard Painter",
+   "quantos": 20
+  },
+  {
+   "id": "q_capitolio",
+   "busca": "United States Capitol 2026",
+   "quantos": 30
+  },
+  {
+   "id": "q_senado",
+   "busca": "United States Senate chamber",
+   "quantos": 30
+  },
+  {
+   "id": "q_datacenter",
+   "busca": "data center servers government",
+   "quantos": 30
+  },
+  {
+   "id": "q_genebra",
+   "busca": "Palais des Nations Geneva",
+   "quantos": 30
+  },
+  {
+   "id": "q_ccw",
+   "busca": "Convention on Certain Conventional Weapons meeting Geneva autonomous weapons",
+   "quantos": 30
+  },
+  {
+   "id": "q_guterres",
+   "busca": "António Guterres 2026",
+   "quantos": 30
+  },
+  {
+   "id": "q_antena",
+   "busca": "Starlink dish antenna",
+   "quantos": 40
+  },
+  {
+   "id": "q_antena_br",
+   "busca": "Starlink Brasil Amazônia",
+   "quantos": 30
+  },
+  {
+   "id": "q_minacu",
+   "busca": "Minaçu Goiás",
+   "quantos": 30
+  },
+  {
+   "id": "q_terras_raras",
+   "busca": "rare earth oxides",
+   "quantos": 30
+  },
+  {
+   "id": "q_ima",
+   "busca": "neodymium magnet",
+   "quantos": 30
+  },
+  {
+   "id": "q_congresso_br",
+   "busca": "Congresso Nacional Brasília",
+   "quantos": 30
+  },
+  {
+   "id": "q_itamaraty",
+   "busca": "Brazil United Nations delegation",
+   "quantos": 30
+  },
+  {
+   "id": "q_ike53",
+   "busca": "Dwight Eisenhower 1953",
+   "quantos": 40
+  },
+  {
+   "id": "q_ike61",
+   "busca": "Eisenhower farewell address 1961",
+   "quantos": 30
+  },
+  {
+   "id": "q_ike_dulles",
+   "busca": "Eisenhower John Foster Dulles",
+   "quantos": 30
+  },
+  {
+   "id": "q_diad",
+   "busca": "Eisenhower paratroopers D-Day 1944",
+   "quantos": 20
+  },
+  {
+   "id": "q_warcollege",
+   "busca": "National War College Roosevelt Hall Fort McNair",
+   "quantos": 30
+  },
+  {
+   "id": "q_solario",
+   "busca": "White House solarium",
+   "quantos": 30
+  },
+  {
+   "id": "q_trump26",
+   "busca": "Donald Trump 2026",
+   "quantos": 40
+  },
+  {
+   "id": "q_trump_anduril",
+   "busca": "Trump Sparrows Point Anduril shipyard",
+   "quantos": 20
+  },
+  {
+   "id": "q_doge",
+   "busca": "Department of Government Efficiency Musk 2025",
+   "quantos": 30
+  },
+  {
+   "id": "q_xai",
+   "busca": "Grok xAI",
+   "quantos": 20
+  },
+  {
+   "id": "q_humanoide",
+   "busca": "Agility Robotics Digit humanoid robot",
+   "quantos": 30
+  },
+  {
+   "id": "q_china_lua",
+   "busca": "Chang'e lunar lander",
+   "quantos": 30
+  },
+  {
+   "id": "q_preble",
+   "busca": "USS Preble DDG-88",
+   "quantos": 30
+  },
+  {
+   "id": "q_ira_drone",
+   "busca": "Shahed drone",
+   "quantos": 20
+  },
+  {
+   "id": "q_caine",
+   "busca": "Dan Caine Hegseth",
+   "quantos": 30
+  },
+  {
+   "id": "q_cotton",
+   "busca": "Tom Cotton Tim Sheehy",
+   "quantos": 20
+  },
+  {
+   "id": "q_coleman",
+   "busca": "Victoria Coleman chief scientist Air Force",
+   "quantos": 20
+  },
+  {
+   "id": "q_catz",
+   "busca": "Safra Catz",
+   "quantos": 20
+  },
+  {
+   "id": "q_lonsdale",
+   "busca": "Joe Lonsdale",
+   "quantos": 20
+  },
+  {
+   "id": "q_bush",
+   "busca": "George W. Bush Oval Office 2005",
+   "quantos": 20
+  },
+  {
+   "id": "q_rogers",
+   "busca": "Mike Rogers House Armed Services Committee chairman",
+   "quantos": 20
+  }
+ ]
+}
