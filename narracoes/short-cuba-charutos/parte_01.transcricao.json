@@ -1,0 +1,774 @@
+{
+ "texto": "O presidente dos Estados Unidos mandou comprar mil charutos cubanos. Na manhã seguinte, proibiu os charutos cubanos. Fevereiro de 1962, John Kennedy chama o assessor de imprensa e faz um pedido urgente. Uns mil charutos cubanos. Para amanhã de manhã, o assessor corre às lojas de Washington e volta com 1.200. Kennedy ouve o número, abre a gaveta e tira um papel. Era o decreto do embargo total à Cuba. Ele assina ali mesmo. Da lindiante, nenhum produto cubano entrava mais no país. Nem charuto. Quem contou a história foi o próprio assessor 30 anos depois. 64 anos se passaram e o embargo continua de pé. Primeiro o estoque, depois a lei.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.94,
+   "texto": "O presidente dos Estados Unidos mandou comprar mil charutos cubanos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.95
+    },
+    {
+     "w": "presidente",
+     "ini": 0.12,
+     "fim": 0.5,
+     "p": 0.86
+    },
+    {
+     "w": "dos",
+     "ini": 0.5,
+     "fim": 0.82,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 0.82,
+     "fim": 1.12,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos",
+     "ini": 1.12,
+     "fim": 1.54,
+     "p": 1.0
+    },
+    {
+     "w": "mandou",
+     "ini": 1.54,
+     "fim": 1.98,
+     "p": 0.99
+    },
+    {
+     "w": "comprar",
+     "ini": 1.98,
+     "fim": 2.38,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 2.38,
+     "fim": 2.88,
+     "p": 0.8
+    },
+    {
+     "w": "charutos",
+     "ini": 2.88,
+     "fim": 3.4,
+     "p": 0.97
+    },
+    {
+     "w": "cubanos.",
+     "ini": 3.4,
+     "fim": 3.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.4,
+   "fim": 7.06,
+   "texto": "Na manhã seguinte, proibiu os charutos cubanos.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 4.4,
+     "fim": 4.56,
+     "p": 0.99
+    },
+    {
+     "w": "manhã",
+     "ini": 4.56,
+     "fim": 4.76,
+     "p": 0.99
+    },
+    {
+     "w": "seguinte,",
+     "ini": 4.76,
+     "fim": 5.04,
+     "p": 1.0
+    },
+    {
+     "w": "proibiu",
+     "ini": 5.62,
+     "fim": 6.12,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 6.12,
+     "fim": 6.28,
+     "p": 0.98
+    },
+    {
+     "w": "charutos",
+     "ini": 6.28,
+     "fim": 6.56,
+     "p": 0.98
+    },
+    {
+     "w": "cubanos.",
+     "ini": 6.56,
+     "fim": 7.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.8,
+   "fim": 14.88,
+   "texto": "Fevereiro de 1962, John Kennedy chama o assessor de imprensa e faz um pedido urgente.",
+   "palavras": [
+    {
+     "w": "Fevereiro",
+     "ini": 7.8,
+     "fim": 8.36,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 8.36,
+     "fim": 8.56,
+     "p": 0.99
+    },
+    {
+     "w": "1962,",
+     "ini": 8.56,
+     "fim": 10.0,
+     "p": 1.0
+    },
+    {
+     "w": "John",
+     "ini": 11.02,
+     "fim": 11.24,
+     "p": 0.98
+    },
+    {
+     "w": "Kennedy",
+     "ini": 11.24,
+     "fim": 11.62,
+     "p": 0.96
+    },
+    {
+     "w": "chama",
+     "ini": 11.62,
+     "fim": 12.06,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 12.06,
+     "fim": 12.24,
+     "p": 0.99
+    },
+    {
+     "w": "assessor",
+     "ini": 12.24,
+     "fim": 12.64,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 12.64,
+     "fim": 12.76,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa",
+     "ini": 12.76,
+     "fim": 13.26,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 13.26,
+     "fim": 13.56,
+     "p": 0.94
+    },
+    {
+     "w": "faz",
+     "ini": 13.56,
+     "fim": 13.7,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 13.7,
+     "fim": 13.86,
+     "p": 1.0
+    },
+    {
+     "w": "pedido",
+     "ini": 13.86,
+     "fim": 14.24,
+     "p": 1.0
+    },
+    {
+     "w": "urgente.",
+     "ini": 14.24,
+     "fim": 14.88,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 15.44,
+   "fim": 16.98,
+   "texto": "Uns mil charutos cubanos.",
+   "palavras": [
+    {
+     "w": "Uns",
+     "ini": 15.44,
+     "fim": 15.64,
+     "p": 0.92
+    },
+    {
+     "w": "mil",
+     "ini": 15.64,
+     "fim": 15.98,
+     "p": 0.97
+    },
+    {
+     "w": "charutos",
+     "ini": 15.98,
+     "fim": 16.44,
+     "p": 0.99
+    },
+    {
+     "w": "cubanos.",
+     "ini": 16.44,
+     "fim": 16.98,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.36,
+   "fim": 22.5,
+   "texto": "Para amanhã de manhã, o assessor corre às lojas de Washington e volta com 1.200.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 17.36,
+     "fim": 17.48,
+     "p": 0.65
+    },
+    {
+     "w": "amanhã",
+     "ini": 17.48,
+     "fim": 17.82,
+     "p": 0.81
+    },
+    {
+     "w": "de",
+     "ini": 17.82,
+     "fim": 17.92,
+     "p": 0.99
+    },
+    {
+     "w": "manhã,",
+     "ini": 17.92,
+     "fim": 18.22,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.64,
+     "fim": 18.82,
+     "p": 0.98
+    },
+    {
+     "w": "assessor",
+     "ini": 18.82,
+     "fim": 19.3,
+     "p": 1.0
+    },
+    {
+     "w": "corre",
+     "ini": 19.3,
+     "fim": 19.72,
+     "p": 0.99
+    },
+    {
+     "w": "às",
+     "ini": 19.72,
+     "fim": 19.92,
+     "p": 0.56
+    },
+    {
+     "w": "lojas",
+     "ini": 19.92,
+     "fim": 20.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 20.24,
+     "fim": 20.42,
+     "p": 0.99
+    },
+    {
+     "w": "Washington",
+     "ini": 20.42,
+     "fim": 20.8,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 20.8,
+     "fim": 21.32,
+     "p": 0.82
+    },
+    {
+     "w": "volta",
+     "ini": 21.32,
+     "fim": 21.58,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 21.58,
+     "fim": 21.86,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 21.86,
+     "fim": 22.14,
+     "p": 0.58
+    },
+    {
+     "w": ".200.",
+     "ini": 22.14,
+     "fim": 22.5,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 23.42,
+   "fim": 26.76,
+   "texto": "Kennedy ouve o número, abre a gaveta e tira um papel.",
+   "palavras": [
+    {
+     "w": "Kennedy",
+     "ini": 23.42,
+     "fim": 23.86,
+     "p": 0.99
+    },
+    {
+     "w": "ouve",
+     "ini": 23.86,
+     "fim": 24.24,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 24.24,
+     "fim": 24.34,
+     "p": 0.96
+    },
+    {
+     "w": "número,",
+     "ini": 24.34,
+     "fim": 24.62,
+     "p": 1.0
+    },
+    {
+     "w": "abre",
+     "ini": 25.04,
+     "fim": 25.22,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 25.22,
+     "fim": 25.36,
+     "p": 0.99
+    },
+    {
+     "w": "gaveta",
+     "ini": 25.36,
+     "fim": 25.74,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 25.74,
+     "fim": 26.1,
+     "p": 0.97
+    },
+    {
+     "w": "tira",
+     "ini": 26.1,
+     "fim": 26.36,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 26.36,
+     "fim": 26.46,
+     "p": 0.99
+    },
+    {
+     "w": "papel.",
+     "ini": 26.46,
+     "fim": 26.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.76,
+   "fim": 29.68,
+   "texto": "Era o decreto do embargo total à Cuba.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 26.76,
+     "fim": 27.42,
+     "p": 0.06
+    },
+    {
+     "w": "o",
+     "ini": 27.42,
+     "fim": 27.52,
+     "p": 0.98
+    },
+    {
+     "w": "decreto",
+     "ini": 27.52,
+     "fim": 28.06,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 28.06,
+     "fim": 28.18,
+     "p": 1.0
+    },
+    {
+     "w": "embargo",
+     "ini": 28.18,
+     "fim": 28.66,
+     "p": 0.66
+    },
+    {
+     "w": "total",
+     "ini": 28.66,
+     "fim": 29.12,
+     "p": 0.94
+    },
+    {
+     "w": "à",
+     "ini": 29.12,
+     "fim": 29.44,
+     "p": 0.87
+    },
+    {
+     "w": "Cuba.",
+     "ini": 29.44,
+     "fim": 29.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.14,
+   "fim": 31.3,
+   "texto": "Ele assina ali mesmo.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 30.14,
+     "fim": 30.32,
+     "p": 1.0
+    },
+    {
+     "w": "assina",
+     "ini": 30.32,
+     "fim": 30.72,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 30.72,
+     "fim": 31.02,
+     "p": 0.99
+    },
+    {
+     "w": "mesmo.",
+     "ini": 31.02,
+     "fim": 31.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.78,
+   "fim": 35.4,
+   "texto": "Da lindiante, nenhum produto cubano entrava mais no país.",
+   "palavras": [
+    {
+     "w": "Da",
+     "ini": 31.78,
+     "fim": 31.88,
+     "p": 0.53
+    },
+    {
+     "w": "lindiante,",
+     "ini": 31.88,
+     "fim": 32.48,
+     "p": 0.59
+    },
+    {
+     "w": "nenhum",
+     "ini": 32.82,
+     "fim": 33.16,
+     "p": 0.99
+    },
+    {
+     "w": "produto",
+     "ini": 33.16,
+     "fim": 33.7,
+     "p": 1.0
+    },
+    {
+     "w": "cubano",
+     "ini": 33.7,
+     "fim": 34.24,
+     "p": 0.99
+    },
+    {
+     "w": "entrava",
+     "ini": 34.24,
+     "fim": 34.78,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 34.78,
+     "fim": 35.02,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 35.02,
+     "fim": 35.14,
+     "p": 0.98
+    },
+    {
+     "w": "país.",
+     "ini": 35.14,
+     "fim": 35.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 35.94,
+   "fim": 36.76,
+   "texto": "Nem charuto.",
+   "palavras": [
+    {
+     "w": "Nem",
+     "ini": 35.94,
+     "fim": 36.26,
+     "p": 0.96
+    },
+    {
+     "w": "charuto.",
+     "ini": 36.26,
+     "fim": 36.76,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 37.18,
+   "fim": 40.58,
+   "texto": "Quem contou a história foi o próprio assessor 30 anos depois.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 37.18,
+     "fim": 37.3,
+     "p": 0.99
+    },
+    {
+     "w": "contou",
+     "ini": 37.3,
+     "fim": 37.62,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 37.62,
+     "fim": 37.7,
+     "p": 1.0
+    },
+    {
+     "w": "história",
+     "ini": 37.7,
+     "fim": 38.04,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 38.04,
+     "fim": 38.36,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 38.36,
+     "fim": 38.48,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 38.48,
+     "fim": 38.82,
+     "p": 1.0
+    },
+    {
+     "w": "assessor",
+     "ini": 38.82,
+     "fim": 39.38,
+     "p": 0.83
+    },
+    {
+     "w": "30",
+     "ini": 39.38,
+     "fim": 39.92,
+     "p": 0.66
+    },
+    {
+     "w": "anos",
+     "ini": 39.92,
+     "fim": 40.26,
+     "p": 1.0
+    },
+    {
+     "w": "depois.",
+     "ini": 40.26,
+     "fim": 40.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.3,
+   "fim": 45.48,
+   "texto": "64 anos se passaram e o embargo continua de pé.",
+   "palavras": [
+    {
+     "w": "64",
+     "ini": 41.3,
+     "fim": 41.96,
+     "p": 0.71
+    },
+    {
+     "w": "anos",
+     "ini": 41.96,
+     "fim": 42.66,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 42.66,
+     "fim": 42.84,
+     "p": 1.0
+    },
+    {
+     "w": "passaram",
+     "ini": 42.84,
+     "fim": 43.36,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 43.36,
+     "fim": 43.7,
+     "p": 0.52
+    },
+    {
+     "w": "o",
+     "ini": 43.7,
+     "fim": 43.78,
+     "p": 1.0
+    },
+    {
+     "w": "embargo",
+     "ini": 43.78,
+     "fim": 44.3,
+     "p": 0.9
+    },
+    {
+     "w": "continua",
+     "ini": 44.3,
+     "fim": 45.04,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 45.04,
+     "fim": 45.24,
+     "p": 1.0
+    },
+    {
+     "w": "pé.",
+     "ini": 45.24,
+     "fim": 45.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.88,
+   "fim": 48.28,
+   "texto": "Primeiro o estoque, depois a lei.",
+   "palavras": [
+    {
+     "w": "Primeiro",
+     "ini": 45.88,
+     "fim": 46.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 46.34,
+     "fim": 46.44,
+     "p": 0.93
+    },
+    {
+     "w": "estoque,",
+     "ini": 46.44,
+     "fim": 46.9,
+     "p": 0.95
+    },
+    {
+     "w": "depois",
+     "ini": 47.2,
+     "fim": 47.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 47.68,
+     "fim": 48.08,
+     "p": 0.98
+    },
+    {
+     "w": "lei.",
+     "ini": 48.08,
+     "fim": 48.28,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

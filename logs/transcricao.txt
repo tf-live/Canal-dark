@@ -1,5 +1,2 @@
-transcrito: narracoes/eua-cuba/parte_12.mp3
-transcrito: narracoes/eua-cuba/parte_16.mp3
-transcrito: narracoes/eua-cuba/parte_18.mp3
-transcrito: narracoes/eua-cuba/parte_24.mp3
-transcrito: narracoes/eua-cuba/parte_25.mp3
+transcrito: narracoes/short-cuba-charutos/parte_01.mp3
+transcrito: narracoes/short-cuba-cheque/parte_01.mp3

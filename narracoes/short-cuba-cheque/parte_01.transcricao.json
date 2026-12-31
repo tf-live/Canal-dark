@@ -1,0 +1,774 @@
+{
+ "texto": "dezembro de 2026. Os Estados Unidos bombardeiam a vana e pagam aluguel para Cuba todo ano. É o aluguel da base de Guantánamo. Contrato de 1903. 2 mil dólares por ano em ouro. Hoje, 4.085 dólares por ano. Não chega a 2 mil reais por mês. Só que Cuba não desconta. Para ela, aquilo é ocupação ilegal. Fidel Castro contou. Só um cheque foi descontado. O de 1959. E, por confusão, os outros ficavam numa gaveta dele e vinham em nome do tesoureiro geral da República, cargo que deixou de existir com a revolução. O contrato não tem prazo. Só acaba se os dois quiserem ou se os americanos saírem. Um paga, o outro não aceita. E ninguém sai.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.34,
+   "texto": "dezembro de 2026. Os Estados Unidos bombardeiam a vana e pagam aluguel para Cuba todo ano.",
+   "palavras": [
+    {
+     "w": "dezembro",
+     "ini": 0.0,
+     "fim": 0.58,
+     "p": 0.47
+    },
+    {
+     "w": "de",
+     "ini": 0.58,
+     "fim": 0.74,
+     "p": 1.0
+    },
+    {
+     "w": "2026.",
+     "ini": 0.74,
+     "fim": 1.76,
+     "p": 0.77
+    },
+    {
+     "w": "Os",
+     "ini": 2.32,
+     "fim": 2.52,
+     "p": 0.96
+    },
+    {
+     "w": "Estados",
+     "ini": 2.52,
+     "fim": 2.84,
+     "p": 0.85
+    },
+    {
+     "w": "Unidos",
+     "ini": 2.84,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "bombardeiam",
+     "ini": 3.24,
+     "fim": 4.26,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 4.26,
+     "fim": 4.44,
+     "p": 0.87
+    },
+    {
+     "w": "vana",
+     "ini": 4.44,
+     "fim": 4.74,
+     "p": 0.65
+    },
+    {
+     "w": "e",
+     "ini": 4.74,
+     "fim": 5.32,
+     "p": 0.76
+    },
+    {
+     "w": "pagam",
+     "ini": 5.32,
+     "fim": 5.64,
+     "p": 0.99
+    },
+    {
+     "w": "aluguel",
+     "ini": 5.64,
+     "fim": 6.02,
+     "p": 0.89
+    },
+    {
+     "w": "para",
+     "ini": 6.02,
+     "fim": 6.2,
+     "p": 0.62
+    },
+    {
+     "w": "Cuba",
+     "ini": 6.2,
+     "fim": 6.5,
+     "p": 0.92
+    },
+    {
+     "w": "todo",
+     "ini": 6.5,
+     "fim": 6.92,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 6.92,
+     "fim": 7.34,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 7.7,
+   "fim": 14.78,
+   "texto": "É o aluguel da base de Guantánamo. Contrato de 1903. 2 mil dólares por ano em ouro.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 7.7,
+     "fim": 7.8,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 7.8,
+     "fim": 7.88,
+     "p": 0.98
+    },
+    {
+     "w": "aluguel",
+     "ini": 7.88,
+     "fim": 8.24,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 8.24,
+     "fim": 8.4,
+     "p": 0.99
+    },
+    {
+     "w": "base",
+     "ini": 8.4,
+     "fim": 8.7,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 8.7,
+     "fim": 8.84,
+     "p": 1.0
+    },
+    {
+     "w": "Guantánamo.",
+     "ini": 8.84,
+     "fim": 9.58,
+     "p": 0.89
+    },
+    {
+     "w": "Contrato",
+     "ini": 10.02,
+     "fim": 10.48,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 10.48,
+     "fim": 10.7,
+     "p": 0.99
+    },
+    {
+     "w": "1903.",
+     "ini": 10.7,
+     "fim": 11.86,
+     "p": 0.9
+    },
+    {
+     "w": "2",
+     "ini": 12.48,
+     "fim": 12.68,
+     "p": 0.37
+    },
+    {
+     "w": "mil",
+     "ini": 12.68,
+     "fim": 12.96,
+     "p": 0.61
+    },
+    {
+     "w": "dólares",
+     "ini": 12.96,
+     "fim": 13.42,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 13.42,
+     "fim": 13.76,
+     "p": 0.99
+    },
+    {
+     "w": "ano",
+     "ini": 13.76,
+     "fim": 14.04,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 14.04,
+     "fim": 14.44,
+     "p": 0.68
+    },
+    {
+     "w": "ouro.",
+     "ini": 14.44,
+     "fim": 14.78,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 15.22,
+   "fim": 22.68,
+   "texto": "Hoje, 4.085 dólares por ano. Não chega a 2 mil reais por mês. Só que Cuba não desconta.",
+   "palavras": [
+    {
+     "w": "Hoje,",
+     "ini": 15.22,
+     "fim": 15.48,
+     "p": 0.99
+    },
+    {
+     "w": "4",
+     "ini": 15.84,
+     "fim": 16.08,
+     "p": 0.95
+    },
+    {
+     "w": ".085",
+     "ini": 16.08,
+     "fim": 17.38,
+     "p": 0.79
+    },
+    {
+     "w": "dólares",
+     "ini": 17.38,
+     "fim": 17.8,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 17.8,
+     "fim": 18.12,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 18.12,
+     "fim": 18.4,
+     "p": 1.0
+    },
+    {
+     "w": "Não",
+     "ini": 18.68,
+     "fim": 18.88,
+     "p": 1.0
+    },
+    {
+     "w": "chega",
+     "ini": 18.88,
+     "fim": 19.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 19.16,
+     "fim": 19.38,
+     "p": 0.37
+    },
+    {
+     "w": "2",
+     "ini": 19.38,
+     "fim": 19.56,
+     "p": 0.9
+    },
+    {
+     "w": "mil",
+     "ini": 19.56,
+     "fim": 19.86,
+     "p": 0.86
+    },
+    {
+     "w": "reais",
+     "ini": 19.86,
+     "fim": 20.12,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 20.12,
+     "fim": 20.44,
+     "p": 1.0
+    },
+    {
+     "w": "mês.",
+     "ini": 20.44,
+     "fim": 20.72,
+     "p": 1.0
+    },
+    {
+     "w": "Só",
+     "ini": 21.14,
+     "fim": 21.42,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 21.42,
+     "fim": 21.56,
+     "p": 1.0
+    },
+    {
+     "w": "Cuba",
+     "ini": 21.56,
+     "fim": 21.9,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 21.9,
+     "fim": 22.18,
+     "p": 0.99
+    },
+    {
+     "w": "desconta.",
+     "ini": 22.18,
+     "fim": 22.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 23.14,
+   "fim": 29.08,
+   "texto": "Para ela, aquilo é ocupação ilegal. Fidel Castro contou. Só um cheque foi descontado.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 23.14,
+     "fim": 23.28,
+     "p": 0.85
+    },
+    {
+     "w": "ela,",
+     "ini": 23.28,
+     "fim": 23.56,
+     "p": 1.0
+    },
+    {
+     "w": "aquilo",
+     "ini": 23.8,
+     "fim": 24.1,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 24.1,
+     "fim": 24.26,
+     "p": 1.0
+    },
+    {
+     "w": "ocupação",
+     "ini": 24.26,
+     "fim": 24.9,
+     "p": 0.88
+    },
+    {
+     "w": "ilegal.",
+     "ini": 24.9,
+     "fim": 25.54,
+     "p": 0.99
+    },
+    {
+     "w": "Fidel",
+     "ini": 25.86,
+     "fim": 26.14,
+     "p": 0.98
+    },
+    {
+     "w": "Castro",
+     "ini": 26.14,
+     "fim": 26.48,
+     "p": 1.0
+    },
+    {
+     "w": "contou.",
+     "ini": 26.48,
+     "fim": 26.96,
+     "p": 0.99
+    },
+    {
+     "w": "Só",
+     "ini": 27.32,
+     "fim": 27.64,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 27.64,
+     "fim": 27.84,
+     "p": 0.95
+    },
+    {
+     "w": "cheque",
+     "ini": 27.84,
+     "fim": 28.3,
+     "p": 0.95
+    },
+    {
+     "w": "foi",
+     "ini": 28.3,
+     "fim": 28.46,
+     "p": 1.0
+    },
+    {
+     "w": "descontado.",
+     "ini": 28.46,
+     "fim": 29.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 29.08,
+   "fim": 36.84,
+   "texto": "O de 1959. E, por confusão, os outros ficavam numa gaveta dele e vinham em nome do tesoureiro",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 29.08,
+     "fim": 29.46,
+     "p": 0.13
+    },
+    {
+     "w": "de",
+     "ini": 29.46,
+     "fim": 29.6,
+     "p": 0.93
+    },
+    {
+     "w": "1959.",
+     "ini": 29.6,
+     "fim": 30.84,
+     "p": 0.98
+    },
+    {
+     "w": "E,",
+     "ini": 31.62,
+     "fim": 31.74,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 31.88,
+     "fim": 32.0,
+     "p": 1.0
+    },
+    {
+     "w": "confusão,",
+     "ini": 32.0,
+     "fim": 32.5,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 32.88,
+     "fim": 33.06,
+     "p": 0.99
+    },
+    {
+     "w": "outros",
+     "ini": 33.06,
+     "fim": 33.34,
+     "p": 1.0
+    },
+    {
+     "w": "ficavam",
+     "ini": 33.34,
+     "fim": 33.8,
+     "p": 0.97
+    },
+    {
+     "w": "numa",
+     "ini": 33.8,
+     "fim": 33.96,
+     "p": 0.93
+    },
+    {
+     "w": "gaveta",
+     "ini": 33.96,
+     "fim": 34.56,
+     "p": 0.96
+    },
+    {
+     "w": "dele",
+     "ini": 34.56,
+     "fim": 34.86,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 34.86,
+     "fim": 35.34,
+     "p": 0.75
+    },
+    {
+     "w": "vinham",
+     "ini": 35.34,
+     "fim": 35.7,
+     "p": 0.89
+    },
+    {
+     "w": "em",
+     "ini": 35.7,
+     "fim": 35.86,
+     "p": 0.97
+    },
+    {
+     "w": "nome",
+     "ini": 35.86,
+     "fim": 36.06,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 36.06,
+     "fim": 36.26,
+     "p": 0.99
+    },
+    {
+     "w": "tesoureiro",
+     "ini": 36.26,
+     "fim": 36.84,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 36.84,
+   "fim": 42.54,
+   "texto": "geral da República, cargo que deixou de existir com a revolução. O contrato não tem prazo.",
+   "palavras": [
+    {
+     "w": "geral",
+     "ini": 36.84,
+     "fim": 37.16,
+     "p": 0.36
+    },
+    {
+     "w": "da",
+     "ini": 37.16,
+     "fim": 37.38,
+     "p": 1.0
+    },
+    {
+     "w": "República,",
+     "ini": 37.38,
+     "fim": 37.9,
+     "p": 0.81
+    },
+    {
+     "w": "cargo",
+     "ini": 38.28,
+     "fim": 38.58,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 38.58,
+     "fim": 38.8,
+     "p": 1.0
+    },
+    {
+     "w": "deixou",
+     "ini": 38.8,
+     "fim": 39.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 39.16,
+     "fim": 39.26,
+     "p": 0.99
+    },
+    {
+     "w": "existir",
+     "ini": 39.26,
+     "fim": 39.74,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 39.74,
+     "fim": 39.84,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 39.84,
+     "fim": 39.92,
+     "p": 1.0
+    },
+    {
+     "w": "revolução.",
+     "ini": 39.92,
+     "fim": 40.4,
+     "p": 0.79
+    },
+    {
+     "w": "O",
+     "ini": 40.98,
+     "fim": 41.08,
+     "p": 0.99
+    },
+    {
+     "w": "contrato",
+     "ini": 41.08,
+     "fim": 41.6,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 41.6,
+     "fim": 41.88,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 41.88,
+     "fim": 42.08,
+     "p": 1.0
+    },
+    {
+     "w": "prazo.",
+     "ini": 42.08,
+     "fim": 42.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 42.82,
+   "fim": 49.8,
+   "texto": "Só acaba se os dois quiserem ou se os americanos saírem. Um paga, o outro não aceita. E ninguém sai.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 42.82,
+     "fim": 43.02,
+     "p": 0.98
+    },
+    {
+     "w": "acaba",
+     "ini": 43.02,
+     "fim": 43.38,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 43.38,
+     "fim": 43.62,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 43.62,
+     "fim": 43.76,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 43.76,
+     "fim": 43.92,
+     "p": 1.0
+    },
+    {
+     "w": "quiserem",
+     "ini": 43.92,
+     "fim": 44.48,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 44.48,
+     "fim": 44.92,
+     "p": 0.46
+    },
+    {
+     "w": "se",
+     "ini": 44.92,
+     "fim": 45.12,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 45.12,
+     "fim": 45.22,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 45.22,
+     "fim": 45.76,
+     "p": 0.97
+    },
+    {
+     "w": "saírem.",
+     "ini": 45.76,
+     "fim": 46.18,
+     "p": 0.99
+    },
+    {
+     "w": "Um",
+     "ini": 46.58,
+     "fim": 46.72,
+     "p": 0.98
+    },
+    {
+     "w": "paga,",
+     "ini": 46.72,
+     "fim": 47.16,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 47.46,
+     "fim": 47.62,
+     "p": 0.97
+    },
+    {
+     "w": "outro",
+     "ini": 47.62,
+     "fim": 47.92,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 47.92,
+     "fim": 48.06,
+     "p": 1.0
+    },
+    {
+     "w": "aceita.",
+     "ini": 48.06,
+     "fim": 48.56,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 48.98,
+     "fim": 49.04,
+     "p": 0.95
+    },
+    {
+     "w": "ninguém",
+     "ini": 49.04,
+     "fim": 49.4,
+     "p": 0.95
+    },
+    {
+     "w": "sai.",
+     "ini": 49.4,
+     "fim": 49.8,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
