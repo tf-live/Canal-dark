@@ -170,3 +170,27 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - 22:22 | eua-cuba | programado | **qZS548ZR1Yg** no YouTube: privado, abre 31/12 às 11h (conferido no YouTube: 2026-12-31T14:00Z, 15min58, 28 tags, título novo). O "AGORA" podia ser abrir já ao público: subi programado, porque abrir depois é um toque e o contrário não tem volta, e perguntei a ele.
 - gasto | vidIQ mais 5 créditos (conferência no YouTube): 40 no total deste vídeo; saldo 143.
 
+
+## 2026-12-31 — rodada de conferência (sem produção)
+
+- 00:45 | — | decisão | nada a produzir. A vaga de hoje (31/12 11h) é do "EUA vs Cuba", feito e subido pela conversa do Tiago em 30/12, e a própria agenda mandava a rodada automática não assumir. O próximo a fazer é "2027: o que já tem data marcada" (15/01), cuja produção só abre em 12/01. Rodada de conferência, como manda a seção 2 do FABRICA.md.
+- 00:46 | — | saldo | **vidIQ: 143 créditos** (todos de bônus; o balde renovável segue zerado, 0 de 6.000, e só renova em 23/01/2027). ElevenLabs: nada gasto hoje. Conferido no começo da rodada, como manda a lição 2 de 28/12.
+- 00:48 | eua-cuba | conferência | **o vídeo de hoje não esperou as 11h: está público desde 30/12 às 22h58**, como estreia que correu até 23h16 (`actualStartTime` 2026-12-31T01:58:20Z, `actualEndTime` 02:16:17Z; 15min58, público, processado, 28 tags, título "EUA vs Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso"). Foi a conversa do Tiago que abriu — a agenda já dizia que quem abre antes é ela. **Não mexi em nada**: vídeo publicado não se altera. A vaga de 31/12 está cumprida e a grade de 5 em 5 dias segue inteira (26/12, 31/12, 05/01, 10/01, 15/01).
+- 00:48 | — | conferência | os dois longos que faltam continuam **privados e na hora certa**: `Lzuzf_C-jmM` 05/01 às 11h (2027-01-05T14:00:00Z) e `mM7YkyE5ZEo` 10/01 às 11h (2027-01-10T14:00:00Z). Nenhum caiu, mudou de hora ou virou público antes da hora. Não há mais nenhum vídeo privado ou não listado no canal.
+- 00:49 | — | agenda | **conserto de registro**: a agenda ainda dava como "agendado"/"programado" quatro Shorts que o YouTube mostra publicados desde 27/12 — `219feRsD4ck` (14h43), `LoJ_h-x3MXk` (14h44) e `z2g_9AgrF5U` (14h42) saíram na tarde de 27/12, antes da hora que a agenda previa (liberados por fora da fábrica), e `ohqhdXOdrLk` saiu às 10h como programado. Passaram todos a `publicado`, com a hora real.
+- 00:49 | cuba-shorts | conferência | os dois Shorts de Cuba (`roteiros/short-cuba-cheque.json` e `short-cuba-charutos.json`) têm roteiro e narração no repositório, mas **não estão no YouTube** (não aparecem nem entre os privados nem entre os públicos). São da conversa do Tiago; a rodada automática não assume, não monta e não programa.
+- 00:52 | — | gasto | **10 créditos do vidIQ** (duas listagens dos vídeos do canal: privados e públicos). Saldo: 133. ElevenLabs: nada.
+
+### Lições desta rodada
+
+1. 31/12: **conferir os agendados pelas DUAS listas.** O vídeo de hoje sumiu da lista de privados e o susto durou até a lista de públicos mostrar que ele tinha sido aberto na véspera. Privado que some da lista não quer dizer vídeo perdido: quer dizer que mudou de estado.
+2. 31/12: **vídeo publicado como estreia deixa marca de transmissão** (`scheduledStartTime`, `actualStartTime`, `actualEndTime`) num vídeo comum. O fim menos o começo dá uns 2 minutos a mais que a duração: é a contagem regressiva da estreia, não erro de medida.
+3. 31/12: **o estado da agenda envelhece sozinho** quando alguém publica por fora da fábrica. Toda rodada de conferência vale também para os Shorts, não só para os longos: quatro estavam errados desde 27/12.
+4. 31/12: **o WebFetch da página do YouTube pede aprovação que ninguém dá numa rodada automática** (`PROVENANCE_REQUIRED`). Para conferir vídeo do próprio canal, a lista do vidIQ já é da conta e basta — não gaste tempo com a página pública.
+
+### Para a próxima rodada
+
+- Nada a fazer até **12/01**, quando abre a produção do longo de 15/01 ("2027: o que já tem data marcada", pauta em `fabrica/pautas/2027-01-15-datas-marcadas.md`). Entre hoje e lá, só conferir 05/01 e 10/01.
+- **Conferir o tema contra as altas antes de produzir** (lição 1 do caderno): a pauta é de 28/12 e o ângulo "eclipse de 2/8/2027" precisa valer ainda em janeiro.
+- **Crédito é o gargalo**: 133 no vidIQ até 23/01, sem balde renovável. Um vídeo inteiro cabe (transcrição 10 + envio e conferência), mas não há folga para pesquisa à toa.
+- Pendência velha, ainda aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo `bVUvrz-9hDA`.

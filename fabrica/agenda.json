@@ -33,14 +33,14 @@
     {
       "dia": "2026-12-31",
       "tema": "EUA vs Cuba: como a briga começou, o dinheiro em jogo e o Brasil nisso",
-      "estado": "agendado",
-      "desde": "2026-12-30T12:10-03:00",
-      "nota": "PEDIDO DO TIAGO em 30/12 12h04, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele, como o MERS). Review completo: como começou, interesse financeiro além de 'libertar o povo', aliados de Cuba. Pode passar de 12 min. Travas: só fato com fonte lida no dia, data da informação dita no vídeo, os dois lados, nenhuma opinião nossa sobre o ataque, nada de política partidária brasileira. PRODUZIDO NAQUELA CONVERSA: a rodada automática NÃO assume nem produz outro vídeo para 31/12. | 30/12 22h10: VÍDEO PRONTO (15min57). Laudo de som LIBERADO; exame 2 do Doutor deu VOLTA (1 trava, 17 ajustes), consertos feitos e reexame LIBERADO. Vídeo e capa estão na biblioteca do vidIQ e o RASCUNHO está montado para 31/12 11h. Falta só o 'ok' do Tiago naquela conversa, e só ela programa. A rodada automática NÃO programa, NÃO publica, NÃO refaz e NÃO sobe outro vídeo para 31/12. | 30/12 22h19: o Tiago pediu 'EUA vs Cuba' no título e mandou subir ('Sobe AGORA'). 22h22: está no YouTube como privado e abre 31/12 às 11h (conferido no YouTube: 2026-12-31T14:00Z). Se ele pedir para abrir antes, quem abre é aquela conversa.",
+      "estado": "publicado",
+      "nota": "PEDIDO DO TIAGO em 30/12 12h04, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele, como o MERS). Review completo: como começou, interesse financeiro além de 'libertar o povo', aliados de Cuba. Pode passar de 12 min. Travas: só fato com fonte lida no dia, data da informação dita no vídeo, os dois lados, nenhuma opinião nossa sobre o ataque, nada de política partidária brasileira. PRODUZIDO NAQUELA CONVERSA: a rodada automática NÃO assume nem produz outro vídeo para 31/12. | 30/12 22h10: VÍDEO PRONTO (15min57). Laudo de som LIBERADO; exame 2 do Doutor deu VOLTA (1 trava, 17 ajustes), consertos feitos e reexame LIBERADO. Vídeo e capa estão na biblioteca do vidIQ e o RASCUNHO está montado para 31/12 11h. Falta só o 'ok' do Tiago naquela conversa, e só ela programa. A rodada automática NÃO programa, NÃO publica, NÃO refaz e NÃO sobe outro vídeo para 31/12. | 30/12 22h19: o Tiago pediu 'EUA vs Cuba' no título e mandou subir ('Sobe AGORA'). 22h22: está no YouTube como privado e abre 31/12 às 11h (conferido no YouTube: 2026-12-31T14:00Z). Se ele pedir para abrir antes, quem abre é aquela conversa. | 31/12 00h50 (rodada automática, só conferência): o vídeo NÃO esperou as 11h — está público desde 30/12 22h58 (estreia que correu até 23h16), pela conversa do Tiago. Nada a fazer: vídeo publicado não se mexe. A vaga de 31/12 está cumprida.",
       "roteiro": "roteiros/eua-cuba.json",
       "motor": "motor-cuba",
       "pacote": "motor-cuba/youtube-cuba.txt",
       "exames": "motor-cuba/exame",
-      "youtube": "qZS548ZR1Yg"
+      "youtube": "qZS548ZR1Yg",
+      "publicado_em": "2026-12-30T22:58-03:00"
     },
     {
       "dia": "2027-01-05",
@@ -92,32 +92,39 @@
     {
       "dia": "2026-12-27",
       "hora": "21:00",
-      "estado": "agendado",
-      "youtube": "219feRsD4ck"
+      "estado": "publicado",
+      "youtube": "219feRsD4ck",
+      "publicado_em": "2026-12-27T14:43-03:00",
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
     },
     {
       "dia": "2026-12-28",
       "hora": "21:00",
-      "estado": "agendado",
-      "youtube": "LoJ_h-x3MXk"
+      "estado": "publicado",
+      "youtube": "LoJ_h-x3MXk",
+      "publicado_em": "2026-12-27T14:44-03:00",
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
     },
     {
       "dia": "2026-12-27",
       "hora": "10:00",
       "tema": "MERS: mata quase 4 em cada 10 e nunca virou pandemia (a fechadura DPP4)",
-      "estado": "programado",
+      "estado": "publicado",
       "youtube": "ohqhdXOdrLk",
       "arquivo": "roteiros/short-mers-fechadura.json",
-      "pai": "bVUvrz-9hDA"
+      "pai": "bVUvrz-9hDA",
+      "publicado_em": "2026-12-27T10:00-03:00"
     },
     {
       "dia": "2026-12-28",
       "hora": "10:00",
       "tema": "Acharam um primo do MERS morando em morcego no Ceará",
-      "estado": "programado",
+      "estado": "publicado",
       "youtube": "z2g_9AgrF5U",
       "arquivo": "roteiros/short-mers-ceara.json",
-      "pai": "bVUvrz-9hDA"
+      "pai": "bVUvrz-9hDA",
+      "publicado_em": "2026-12-27T14:42-03:00",
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
     }
   ],
   "ja_feitos": [
@@ -136,7 +143,8 @@
     "dia": "2027-01-15",
     "tema": "2027: o que já tem data marcada",
     "estado": "pauta",
-    "nota": "A produção abre 3 dias antes. Antes dele saem os agendados de 31/12, 05/01 e 10/01."
+    "producao_a_partir_de": "2027-01-12",
+    "nota": "A produção abre 3 dias antes (12/01). Antes dele saem os agendados de 05/01 e 10/01. A vaga de 31/12 já foi publicada."
   },
-  "aviso_rodada": "31/12 (EUA vs Cuba, qZS548ZR1Yg): programado para as 11h pela conversa com o Tiago em 30/12. Rodada automática: só conferir os agendados (31/12, 05/01 e 10/01) e anotar no diário. Não mexer no vídeo de 31/12 (título, hora ou privacidade): se o Tiago pedir para abrir antes, quem faz é aquela conversa. Os dois Shorts deste vídeo (roteiros/short-cuba-cheque.json e short-cuba-charutos.json) estão em produção naquela mesma conversa desde 30/12 23h: a rodada automática não assume, não monta e não programa esses Shorts."
+  "aviso_rodada": "31/12 00h50 — rodada de conferência, nada produzido. O longo da vaga de 31/12 (EUA vs Cuba, qZS548ZR1Yg) JÁ ESTÁ PÚBLICO desde 30/12 22h58: a vaga está cumprida e o vídeo não se mexe. Continuam privados e na hora certa: Lzuzf_C-jmM (05/01 11h) e mM7YkyE5ZEo (10/01 11h). Próxima produção: '2027: o que já tem data marcada', dia 15/01, abre em 12/01 — conferir o tema contra as altas antes de produzir (lição 1). Os dois Shorts de Cuba (roteiros/short-cuba-cheque.json e short-cuba-charutos.json) têm roteiro e narração no repositório mas NÃO estão no YouTube; são da conversa do Tiago, a rodada automática não assume."
 }
