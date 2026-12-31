@@ -77,7 +77,9 @@
       "estado": "publicado",
       "arquivo": "roteiros/short-nino-menino.json",
       "youtube": "HLiJI3xLktE",
-      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12"
+      "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12",
+      "pai": "ZJCMPmrOqPY",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-26",
@@ -87,7 +89,9 @@
       "arquivo": "roteiros/short-nino-vinte.json",
       "youtube": "Q3TruJJUeA4",
       "nota": "Short do vídeo ZJCMPmrOqPY, pedido do Tiago em 26/12",
-      "publicado_em": "2026-12-26T21:00-03:00"
+      "publicado_em": "2026-12-26T21:00-03:00",
+      "pai": "ZJCMPmrOqPY",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-27",
@@ -95,7 +99,9 @@
       "estado": "publicado",
       "youtube": "219feRsD4ck",
       "publicado_em": "2026-12-27T14:43-03:00",
-      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica).",
+      "pai": "elsFqsQ1YtA",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-28",
@@ -103,7 +109,9 @@
       "estado": "publicado",
       "youtube": "LoJ_h-x3MXk",
       "publicado_em": "2026-12-27T14:44-03:00",
-      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica).",
+      "pai": "95VlMnNE1CM",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-27",
@@ -113,7 +121,8 @@
       "youtube": "ohqhdXOdrLk",
       "arquivo": "roteiros/short-mers-fechadura.json",
       "pai": "bVUvrz-9hDA",
-      "publicado_em": "2026-12-27T10:00-03:00"
+      "publicado_em": "2026-12-27T10:00-03:00",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-28",
@@ -124,7 +133,8 @@
       "arquivo": "roteiros/short-mers-ceara.json",
       "pai": "bVUvrz-9hDA",
       "publicado_em": "2026-12-27T14:42-03:00",
-      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica)."
+      "nota": "Conferido em 31/12: saiu em 27/12 à tarde, antes da hora da agenda (liberado por fora da fábrica).",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-31",
@@ -134,7 +144,8 @@
       "arquivo": "roteiros/short-cuba-cheque.json",
       "youtube": "okS6cZJuFEA",
       "pai": "qZS548ZR1Yg",
-      "nota": "Publicado com o ok do Tiago em 31/12 05h15"
+      "nota": "Publicado com o ok do Tiago em 31/12 05h15",
+      "relacionado_conferido": "2026-12-31"
     },
     {
       "dia": "2026-12-31",
@@ -144,7 +155,8 @@
       "arquivo": "roteiros/short-cuba-charutos.json",
       "youtube": "rh0HxEJAs0k",
       "pai": "qZS548ZR1Yg",
-      "nota": "Publicado com o ok do Tiago em 31/12 05h15"
+      "nota": "Publicado com o ok do Tiago em 31/12 05h15",
+      "relacionado_conferido": "2026-12-31"
     }
   ],
   "ja_feitos": [

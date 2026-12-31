@@ -201,3 +201,4 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - Pedido dele: "EUA" e "Cuba" bem evidentes. Selo "EUA vs CUBA" no primeiro quadro, título e descrição começando assim.
 - Exame: 5 travas e 7 ajustes (`motor-cuba/shorts/laudo_shorts.md`). As travas foram consertadas e conferidas por quem fez (`mede_legenda.py`, `mede_borda.py`, folhas do arquivo final); o examinador separado NÃO reexaminou.
 - Lições: papel de cena não traz a resposta antes da voz; ano em objeto desenhado é fato; papel assinado volta assinado; ao regravar narração, apagar `parte_01.sons.json`, senão a tabela de palavras sai da voz antiga; status de vídeo se confere na hora de responder.
+- 05h30: conferidos os 11 Shorts do canal. Sete já tinham o vídeo relacionado; faltava em quatro (dois do MERS, dois de Cuba). Ligados no Studio e vistos na página pública. Lição: o passo foi jogado para o Tiago por engano; agora ele faz parte do "publicado".

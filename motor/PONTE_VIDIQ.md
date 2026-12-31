@@ -39,4 +39,6 @@ O vidIQ e a API do YouTube não têm esse campo. O Tiago pediu (25/12/2026) que 
 1. Depois de publicar ou programar o Short, abrir `https://studio.youtube.com/video/<ID>/edit` no navegador na nuvem. Funciona com o Short ainda programado.
 2. Se pedir login do Google, usar o cartão de login do navegador (ele digita, ninguém vê a senha). Conta do canal Infinito_X.
 3. Clicar em **Vídeo relacionado**, escolher o vídeo longo da mesma história (precisa estar público) e **Salvar**.
+   - **Short sem este passo não está pronto.** É tarefa do Claude, nunca do Tiago (ordem de 25/12, cobrada em 31/12/2026). Antes de dizer "publicado", abrir `https://www.youtube.com/shorts/<ID>` e ver o botão do vídeo longo embaixo do título (não precisa de login). Anotar `relacionado_conferido` na agenda.
+   - A conta é a do canal, não a pessoal: a pessoal entra, mas não tem o Infinito_X.
 4. Não mexer em mais nada. O Studio na nuvem mostra as datas em UTC: 21h de Brasília aparece como o dia seguinte.
