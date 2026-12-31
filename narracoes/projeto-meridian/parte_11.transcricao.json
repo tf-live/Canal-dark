@@ -1,150 +1,308 @@
 {
- "texto": "Hoje, uma revisão de alto escalão dentro do próprio pentágono. A segunda tecnologia é a energia dirigida. Em português claro, laser.",
+ "texto": "Hoje, uma revisão de alto escalão dentro do próprio pentágono. Em 2019, um porta-voz disse à imprensa, nenhuma arma tinha precisado passar por ela. O registro é de uma entidade de direitos humanos. A segunda tecnologia é a energia dirigida. Em português claro, laser.",
  "segmentos": [
   {
    "ini": 0.0,
-   "fim": 4.18,
+   "fim": 4.24,
    "texto": "Hoje, uma revisão de alto escalão dentro do próprio pentágono.",
    "palavras": [
     {
      "w": "Hoje,",
      "ini": 0.0,
-     "fim": 0.3,
-     "p": 0.96
+     "fim": 0.34,
+     "p": 0.97
     },
     {
      "w": "uma",
-     "ini": 0.6,
-     "fim": 0.74,
-     "p": 1.0
+     "ini": 0.62,
+     "fim": 0.78,
+     "p": 0.99
     },
     {
      "w": "revisão",
-     "ini": 0.74,
+     "ini": 0.78,
      "fim": 1.24,
      "p": 0.99
     },
     {
      "w": "de",
      "ini": 1.24,
-     "fim": 1.42,
+     "fim": 1.4,
      "p": 1.0
     },
     {
      "w": "alto",
-     "ini": 1.42,
-     "fim": 1.7,
-     "p": 0.68
+     "ini": 1.4,
+     "fim": 1.78,
+     "p": 0.35
     },
     {
      "w": "escalão",
-     "ini": 1.7,
-     "fim": 2.26,
+     "ini": 1.78,
+     "fim": 2.34,
      "p": 0.96
     },
     {
      "w": "dentro",
-     "ini": 2.26,
-     "fim": 2.78,
-     "p": 0.91
+     "ini": 2.34,
+     "fim": 2.84,
+     "p": 0.72
     },
     {
      "w": "do",
-     "ini": 2.78,
-     "fim": 3.08,
+     "ini": 2.84,
+     "fim": 3.12,
      "p": 1.0
     },
     {
      "w": "próprio",
-     "ini": 3.08,
-     "fim": 3.5,
+     "ini": 3.12,
+     "fim": 3.58,
      "p": 1.0
     },
     {
      "w": "pentágono.",
-     "ini": 3.5,
-     "fim": 4.18,
-     "p": 0.87
+     "ini": 3.58,
+     "fim": 4.24,
+     "p": 0.84
     }
    ]
   },
   {
-   "ini": 4.64,
-   "fim": 7.66,
+   "ini": 4.76,
+   "fim": 10.7,
+   "texto": "Em 2019, um porta-voz disse à imprensa, nenhuma arma tinha precisado passar por ela.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 4.76,
+     "fim": 4.92,
+     "p": 0.99
+    },
+    {
+     "w": "2019,",
+     "ini": 4.92,
+     "fim": 5.74,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 6.16,
+     "fim": 6.26,
+     "p": 0.98
+    },
+    {
+     "w": "porta",
+     "ini": 6.26,
+     "fim": 6.48,
+     "p": 0.96
+    },
+    {
+     "w": "-voz",
+     "ini": 6.48,
+     "fim": 6.9,
+     "p": 0.96
+    },
+    {
+     "w": "disse",
+     "ini": 6.9,
+     "fim": 7.12,
+     "p": 0.98
+    },
+    {
+     "w": "à",
+     "ini": 7.12,
+     "fim": 7.3,
+     "p": 0.82
+    },
+    {
+     "w": "imprensa,",
+     "ini": 7.3,
+     "fim": 7.82,
+     "p": 0.99
+    },
+    {
+     "w": "nenhuma",
+     "ini": 8.18,
+     "fim": 8.52,
+     "p": 0.81
+    },
+    {
+     "w": "arma",
+     "ini": 8.52,
+     "fim": 9.06,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 9.06,
+     "fim": 9.3,
+     "p": 0.99
+    },
+    {
+     "w": "precisado",
+     "ini": 9.3,
+     "fim": 9.92,
+     "p": 0.99
+    },
+    {
+     "w": "passar",
+     "ini": 9.92,
+     "fim": 10.16,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 10.16,
+     "fim": 10.46,
+     "p": 1.0
+    },
+    {
+     "w": "ela.",
+     "ini": 10.46,
+     "fim": 10.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.18,
+   "fim": 13.58,
+   "texto": "O registro é de uma entidade de direitos humanos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 11.18,
+     "fim": 11.26,
+     "p": 0.99
+    },
+    {
+     "w": "registro",
+     "ini": 11.26,
+     "fim": 11.84,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 11.84,
+     "fim": 11.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 11.94,
+     "fim": 12.02,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 12.02,
+     "fim": 12.16,
+     "p": 1.0
+    },
+    {
+     "w": "entidade",
+     "ini": 12.16,
+     "fim": 12.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 12.66,
+     "fim": 12.84,
+     "p": 1.0
+    },
+    {
+     "w": "direitos",
+     "ini": 12.84,
+     "fim": 13.24,
+     "p": 0.93
+    },
+    {
+     "w": "humanos.",
+     "ini": 13.24,
+     "fim": 13.58,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 14.36,
+   "fim": 17.36,
    "texto": "A segunda tecnologia é a energia dirigida.",
    "palavras": [
     {
      "w": "A",
-     "ini": 4.64,
-     "fim": 4.78,
-     "p": 1.0
+     "ini": 14.36,
+     "fim": 14.5,
+     "p": 0.99
     },
     {
      "w": "segunda",
-     "ini": 4.78,
-     "fim": 5.06,
+     "ini": 14.5,
+     "fim": 14.78,
      "p": 1.0
     },
     {
      "w": "tecnologia",
-     "ini": 5.06,
-     "fim": 5.82,
-     "p": 0.99
+     "ini": 14.78,
+     "fim": 15.5,
+     "p": 1.0
     },
     {
      "w": "é",
-     "ini": 5.82,
-     "fim": 6.2,
+     "ini": 15.5,
+     "fim": 15.96,
      "p": 0.99
     },
     {
      "w": "a",
-     "ini": 6.2,
-     "fim": 6.32,
+     "ini": 15.96,
+     "fim": 16.08,
      "p": 0.99
     },
     {
      "w": "energia",
-     "ini": 6.32,
-     "fim": 6.84,
-     "p": 0.94
+     "ini": 16.08,
+     "fim": 16.6,
+     "p": 0.85
     },
     {
      "w": "dirigida.",
-     "ini": 6.84,
-     "fim": 7.66,
-     "p": 1.0
+     "ini": 16.6,
+     "fim": 17.36,
+     "p": 0.99
     }
    ]
   },
   {
-   "ini": 8.16,
-   "fim": 9.84,
+   "ini": 17.82,
+   "fim": 19.4,
    "texto": "Em português claro, laser.",
    "palavras": [
     {
      "w": "Em",
-     "ini": 8.16,
-     "fim": 8.22,
+     "ini": 17.82,
+     "fim": 17.86,
      "p": 1.0
     },
     {
      "w": "português",
-     "ini": 8.22,
-     "fim": 8.68,
+     "ini": 17.86,
+     "fim": 18.3,
      "p": 0.97
     },
     {
      "w": "claro,",
-     "ini": 8.68,
-     "fim": 8.98,
-     "p": 0.95
+     "ini": 18.3,
+     "fim": 18.6,
+     "p": 0.89
     },
     {
      "w": "laser.",
-     "ini": 9.46,
-     "fim": 9.84,
-     "p": 0.68
+     "ini": 19.06,
+     "fim": 19.4,
+     "p": 0.63
     }
    ]
   }
