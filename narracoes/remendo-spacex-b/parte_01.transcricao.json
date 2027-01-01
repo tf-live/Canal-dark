@@ -1,0 +1,1096 @@
+{
+ "texto": "O primeiro é Elon Musk, dono da SpaceX. Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk. A SpaceX tem até uma divisão só para governo, mais cinco empresas como a Andúriel, a Palantir e a SpaceX. A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos. A SpaceX, perto de 8 bilhões. Ela revisou acordos do Pentágono e achou um com a SpaceX. A SpaceX não respondeu. Tem mais uma peça solta. Entre setembro e outubro, a SpaceX abriu 23 vagas na área de inteligência artificial. E dois dias depois da SpaceX, o Google levou um acordo parecido. É sobre como o departamento fecha contratos e acordos. Ela não cita a SpaceX. A Starlink, a internet por satélite da SpaceX, passou de um milhão de assinantes aqui. O Pentágono fechou com a SpaceX de Elon Musk um acordo que pode chegar a 2,84 bilhões de dólares. A SpaceX não respondeu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.08,
+   "texto": "O primeiro é Elon Musk, dono da SpaceX.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.67
+    },
+    {
+     "w": "primeiro",
+     "ini": 0.12,
+     "fim": 0.44,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 0.44,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "Elon",
+     "ini": 0.82,
+     "fim": 1.18,
+     "p": 0.98
+    },
+    {
+     "w": "Musk,",
+     "ini": 1.18,
+     "fim": 1.66,
+     "p": 1.0
+    },
+    {
+     "w": "dono",
+     "ini": 2.12,
+     "fim": 2.42,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 2.42,
+     "fim": 2.56,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 2.56,
+     "fim": 3.08,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 3.92,
+   "fim": 10.4,
+   "texto": "Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 3.92,
+     "fim": 4.06,
+     "p": 0.99
+    },
+    {
+     "w": "fevereiro",
+     "ini": 4.06,
+     "fim": 4.6,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 4.6,
+     "fim": 4.74,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 4.74,
+     "fim": 5.6,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 6.12,
+     "fim": 6.18,
+     "p": 1.0
+    },
+    {
+     "w": "SpaceX",
+     "ini": 6.18,
+     "fim": 6.86,
+     "p": 1.0
+    },
+    {
+     "w": "comprou",
+     "ini": 6.86,
+     "fim": 7.48,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 7.48,
+     "fim": 7.64,
+     "p": 0.99
+    },
+    {
+     "w": "empresa",
+     "ini": 7.64,
+     "fim": 7.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 7.98,
+     "fim": 8.18,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 8.18,
+     "fim": 8.66,
+     "p": 0.9
+    },
+    {
+     "w": "artificial",
+     "ini": 8.66,
+     "fim": 9.24,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 9.24,
+     "fim": 9.56,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 9.56,
+     "fim": 10.02,
+     "p": 0.99
+    },
+    {
+     "w": "Musk.",
+     "ini": 10.02,
+     "fim": 10.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.84,
+   "fim": 17.22,
+   "texto": "A SpaceX tem até uma divisão só para governo, mais cinco empresas como a Andúriel, a Palantir",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 10.84,
+     "fim": 10.94,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 10.94,
+     "fim": 11.56,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 11.56,
+     "fim": 11.88,
+     "p": 0.98
+    },
+    {
+     "w": "até",
+     "ini": 11.88,
+     "fim": 12.04,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 12.04,
+     "fim": 12.2,
+     "p": 1.0
+    },
+    {
+     "w": "divisão",
+     "ini": 12.2,
+     "fim": 12.7,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 12.7,
+     "fim": 13.1,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 13.1,
+     "fim": 13.24,
+     "p": 0.61
+    },
+    {
+     "w": "governo,",
+     "ini": 13.24,
+     "fim": 13.74,
+     "p": 0.92
+    },
+    {
+     "w": "mais",
+     "ini": 14.1,
+     "fim": 14.38,
+     "p": 0.91
+    },
+    {
+     "w": "cinco",
+     "ini": 14.38,
+     "fim": 14.78,
+     "p": 0.63
+    },
+    {
+     "w": "empresas",
+     "ini": 14.78,
+     "fim": 15.26,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 15.26,
+     "fim": 15.66,
+     "p": 0.89
+    },
+    {
+     "w": "a",
+     "ini": 15.66,
+     "fim": 15.8,
+     "p": 0.89
+    },
+    {
+     "w": "Andúriel,",
+     "ini": 15.8,
+     "fim": 16.26,
+     "p": 0.66
+    },
+    {
+     "w": "a",
+     "ini": 16.56,
+     "fim": 16.64,
+     "p": 0.98
+    },
+    {
+     "w": "Palantir",
+     "ini": 16.64,
+     "fim": 17.22,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 17.22,
+   "fim": 18.08,
+   "texto": "e a SpaceX.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 17.22,
+     "fim": 17.48,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 17.48,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 17.56,
+     "fim": 18.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.7,
+   "fim": 24.32,
+   "texto": "A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 18.7,
+     "fim": 18.84,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 18.84,
+     "fim": 19.42,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 19.58,
+     "fim": 19.68,
+     "p": 1.0
+    },
+    {
+     "w": "exemplo,",
+     "ini": 19.68,
+     "fim": 20.0,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 20.36,
+     "fim": 20.46,
+     "p": 1.0
+    },
+    {
+     "w": "vista",
+     "ini": 20.46,
+     "fim": 20.68,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 20.68,
+     "fim": 20.98,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 20.98,
+     "fim": 21.08,
+     "p": 0.85
+    },
+    {
+     "w": "espinha",
+     "ini": 21.08,
+     "fim": 21.5,
+     "p": 0.97
+    },
+    {
+     "w": "dorsal",
+     "ini": 21.5,
+     "fim": 22.2,
+     "p": 0.88
+    },
+    {
+     "w": "dos",
+     "ini": 22.2,
+     "fim": 22.4,
+     "p": 0.99
+    },
+    {
+     "w": "lançamentos",
+     "ini": 22.4,
+     "fim": 22.94,
+     "p": 0.99
+    },
+    {
+     "w": "militares",
+     "ini": 22.94,
+     "fim": 23.6,
+     "p": 0.99
+    },
+    {
+     "w": "americanos.",
+     "ini": 23.6,
+     "fim": 24.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 24.7,
+   "fim": 27.58,
+   "texto": "A SpaceX, perto de 8 bilhões.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 24.7,
+     "fim": 24.86,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 24.86,
+     "fim": 25.56,
+     "p": 1.0
+    },
+    {
+     "w": "perto",
+     "ini": 25.84,
+     "fim": 26.08,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 26.08,
+     "fim": 26.34,
+     "p": 1.0
+    },
+    {
+     "w": "8",
+     "ini": 26.34,
+     "fim": 26.88,
+     "p": 0.69
+    },
+    {
+     "w": "bilhões.",
+     "ini": 26.88,
+     "fim": 27.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.58,
+   "fim": 31.96,
+   "texto": "Ela revisou acordos do Pentágono e achou um com a SpaceX.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 27.58,
+     "fim": 28.3,
+     "p": 0.01
+    },
+    {
+     "w": "revisou",
+     "ini": 28.3,
+     "fim": 28.86,
+     "p": 0.99
+    },
+    {
+     "w": "acordos",
+     "ini": 28.86,
+     "fim": 29.42,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 29.42,
+     "fim": 29.54,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 29.54,
+     "fim": 30.1,
+     "p": 0.85
+    },
+    {
+     "w": "e",
+     "ini": 30.1,
+     "fim": 30.58,
+     "p": 0.65
+    },
+    {
+     "w": "achou",
+     "ini": 30.58,
+     "fim": 30.9,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 30.9,
+     "fim": 31.12,
+     "p": 0.92
+    },
+    {
+     "w": "com",
+     "ini": 31.12,
+     "fim": 31.54,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 31.54,
+     "fim": 31.64,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 31.64,
+     "fim": 31.96,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 32.76,
+   "fim": 34.5,
+   "texto": "A SpaceX não respondeu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 32.76,
+     "fim": 32.88,
+     "p": 0.97
+    },
+    {
+     "w": "SpaceX",
+     "ini": 32.88,
+     "fim": 33.48,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 33.48,
+     "fim": 33.96,
+     "p": 0.99
+    },
+    {
+     "w": "respondeu.",
+     "ini": 33.96,
+     "fim": 34.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 34.98,
+   "fim": 36.44,
+   "texto": "Tem mais uma peça solta.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 34.98,
+     "fim": 35.14,
+     "p": 0.83
+    },
+    {
+     "w": "mais",
+     "ini": 35.14,
+     "fim": 35.5,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 35.5,
+     "fim": 35.68,
+     "p": 0.99
+    },
+    {
+     "w": "peça",
+     "ini": 35.68,
+     "fim": 35.98,
+     "p": 1.0
+    },
+    {
+     "w": "solta.",
+     "ini": 35.98,
+     "fim": 36.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.86,
+   "fim": 42.9,
+   "texto": "Entre setembro e outubro, a SpaceX abriu 23 vagas na área de inteligência artificial.",
+   "palavras": [
+    {
+     "w": "Entre",
+     "ini": 36.86,
+     "fim": 37.08,
+     "p": 0.99
+    },
+    {
+     "w": "setembro",
+     "ini": 37.08,
+     "fim": 37.72,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 37.72,
+     "fim": 37.88,
+     "p": 1.0
+    },
+    {
+     "w": "outubro,",
+     "ini": 37.88,
+     "fim": 38.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 38.66,
+     "fim": 38.68,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX",
+     "ini": 38.68,
+     "fim": 39.28,
+     "p": 1.0
+    },
+    {
+     "w": "abriu",
+     "ini": 39.28,
+     "fim": 39.86,
+     "p": 0.99
+    },
+    {
+     "w": "23",
+     "ini": 39.86,
+     "fim": 40.34,
+     "p": 0.96
+    },
+    {
+     "w": "vagas",
+     "ini": 40.34,
+     "fim": 41.1,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 41.1,
+     "fim": 41.28,
+     "p": 1.0
+    },
+    {
+     "w": "área",
+     "ini": 41.28,
+     "fim": 41.48,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 41.48,
+     "fim": 41.66,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 41.66,
+     "fim": 42.24,
+     "p": 0.88
+    },
+    {
+     "w": "artificial.",
+     "ini": 42.24,
+     "fim": 42.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 43.4,
+   "fim": 47.92,
+   "texto": "E dois dias depois da SpaceX, o Google levou um acordo parecido.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 43.4,
+     "fim": 43.48,
+     "p": 0.98
+    },
+    {
+     "w": "dois",
+     "ini": 43.48,
+     "fim": 43.8,
+     "p": 0.75
+    },
+    {
+     "w": "dias",
+     "ini": 43.8,
+     "fim": 44.14,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 44.14,
+     "fim": 44.56,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 44.56,
+     "fim": 44.84,
+     "p": 0.97
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 44.84,
+     "fim": 45.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 45.9,
+     "fim": 46.02,
+     "p": 0.99
+    },
+    {
+     "w": "Google",
+     "ini": 46.02,
+     "fim": 46.3,
+     "p": 1.0
+    },
+    {
+     "w": "levou",
+     "ini": 46.3,
+     "fim": 46.74,
+     "p": 0.9
+    },
+    {
+     "w": "um",
+     "ini": 46.74,
+     "fim": 46.86,
+     "p": 1.0
+    },
+    {
+     "w": "acordo",
+     "ini": 46.86,
+     "fim": 47.2,
+     "p": 1.0
+    },
+    {
+     "w": "parecido.",
+     "ini": 47.2,
+     "fim": 47.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.3,
+   "fim": 51.52,
+   "texto": "É sobre como o departamento fecha contratos e acordos.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 48.3,
+     "fim": 48.42,
+     "p": 0.99
+    },
+    {
+     "w": "sobre",
+     "ini": 48.42,
+     "fim": 48.64,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 48.64,
+     "fim": 49.0,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 49.0,
+     "fim": 49.2,
+     "p": 1.0
+    },
+    {
+     "w": "departamento",
+     "ini": 49.2,
+     "fim": 49.76,
+     "p": 0.88
+    },
+    {
+     "w": "fecha",
+     "ini": 49.76,
+     "fim": 50.14,
+     "p": 0.99
+    },
+    {
+     "w": "contratos",
+     "ini": 50.14,
+     "fim": 50.8,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 50.8,
+     "fim": 50.98,
+     "p": 1.0
+    },
+    {
+     "w": "acordos.",
+     "ini": 50.98,
+     "fim": 51.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 51.86,
+   "fim": 53.44,
+   "texto": "Ela não cita a SpaceX.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 51.86,
+     "fim": 52.12,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 52.12,
+     "fim": 52.44,
+     "p": 1.0
+    },
+    {
+     "w": "cita",
+     "ini": 52.44,
+     "fim": 52.88,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 52.88,
+     "fim": 52.98,
+     "p": 0.95
+    },
+    {
+     "w": "SpaceX.",
+     "ini": 52.98,
+     "fim": 53.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 53.44,
+   "fim": 59.86,
+   "texto": "A Starlink, a internet por satélite da SpaceX, passou de um milhão de assinantes aqui.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 53.44,
+     "fim": 54.2,
+     "p": 0.49
+    },
+    {
+     "w": "Starlink,",
+     "ini": 54.2,
+     "fim": 54.86,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 55.14,
+     "fim": 55.22,
+     "p": 0.99
+    },
+    {
+     "w": "internet",
+     "ini": 55.22,
+     "fim": 55.52,
+     "p": 0.95
+    },
+    {
+     "w": "por",
+     "ini": 55.52,
+     "fim": 55.88,
+     "p": 0.98
+    },
+    {
+     "w": "satélite",
+     "ini": 55.88,
+     "fim": 56.54,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 56.54,
+     "fim": 56.68,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX,",
+     "ini": 56.68,
+     "fim": 57.14,
+     "p": 0.94
+    },
+    {
+     "w": "passou",
+     "ini": 57.52,
+     "fim": 57.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 57.9,
+     "fim": 58.14,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 58.14,
+     "fim": 58.5,
+     "p": 0.41
+    },
+    {
+     "w": "milhão",
+     "ini": 58.5,
+     "fim": 58.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 58.96,
+     "fim": 59.08,
+     "p": 1.0
+    },
+    {
+     "w": "assinantes",
+     "ini": 59.08,
+     "fim": 59.56,
+     "p": 1.0
+    },
+    {
+     "w": "aqui.",
+     "ini": 59.56,
+     "fim": 59.86,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 60.32,
+   "fim": 67.54,
+   "texto": "O Pentágono fechou com a SpaceX de Elon Musk um acordo que pode chegar a 2,84 bilhões",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 60.32,
+     "fim": 60.4,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 60.4,
+     "fim": 61.0,
+     "p": 0.82
+    },
+    {
+     "w": "fechou",
+     "ini": 61.0,
+     "fim": 61.46,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 61.46,
+     "fim": 61.62,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 61.62,
+     "fim": 61.72,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX",
+     "ini": 61.72,
+     "fim": 62.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 62.34,
+     "fim": 62.62,
+     "p": 0.84
+    },
+    {
+     "w": "Elon",
+     "ini": 62.62,
+     "fim": 62.84,
+     "p": 1.0
+    },
+    {
+     "w": "Musk",
+     "ini": 62.84,
+     "fim": 63.26,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 63.26,
+     "fim": 63.62,
+     "p": 0.81
+    },
+    {
+     "w": "acordo",
+     "ini": 63.62,
+     "fim": 64.0,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 64.0,
+     "fim": 64.2,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 64.2,
+     "fim": 64.4,
+     "p": 1.0
+    },
+    {
+     "w": "chegar",
+     "ini": 64.4,
+     "fim": 64.7,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 64.7,
+     "fim": 64.92,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 64.92,
+     "fim": 65.28,
+     "p": 0.46
+    },
+    {
+     "w": ",84",
+     "ini": 65.28,
+     "fim": 66.58,
+     "p": 0.99
+    },
+    {
+     "w": "bilhões",
+     "ini": 66.58,
+     "fim": 67.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.54,
+   "fim": 68.08,
+   "texto": "de dólares.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 67.54,
+     "fim": 67.68,
+     "p": 0.99
+    },
+    {
+     "w": "dólares.",
+     "ini": 67.68,
+     "fim": 68.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.64,
+   "fim": 70.42,
+   "texto": "A SpaceX não respondeu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 68.64,
+     "fim": 68.76,
+     "p": 0.98
+    },
+    {
+     "w": "SpaceX",
+     "ini": 68.76,
+     "fim": 69.3,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 69.3,
+     "fim": 69.86,
+     "p": 0.99
+    },
+    {
+     "w": "respondeu.",
+     "ini": 69.86,
+     "fim": 70.42,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

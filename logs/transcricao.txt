@@ -1,2 +1,3 @@
-transcrito: narracoes/short-meridian-brasil/parte_01.mp3
-transcrito: narracoes/short-meridian-oito/parte_01.mp3
+transcrito: narracoes/remendo-spacex-a/parte_01.mp3
+transcrito: narracoes/remendo-spacex-b/parte_01.mp3
+transcrito: narracoes/remendo-spacex-c/parte_01.mp3
