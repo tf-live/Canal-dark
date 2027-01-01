@@ -1,0 +1,84 @@
+{
+ "titulo": "Remendo de pronúncia do Projeto Meridian: o nome SpaceX, grafia b",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P",
+  "nara": "tafm7ExcoJRarAhYvRDv",
+  "nino": "zJ72ys7tsUtDi2rbhNPg",
+  "teo": "7i7dgyCkKt4c16dLtwT3"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "O primeiro é Elon Musk, dono da SpaceX.",
+   "fala_voz": "O primeiro é Elon Musk, dono da Spêis Éx."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em fevereiro de 2026, a SpaceX comprou a empresa de inteligência artificial do próprio Musk.",
+   "fala_voz": "Em fevereiro de dois mil e vinte e seis, a Spêis Éx comprou a empresa de inteligência artificial do próprio Musk."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A SpaceX tem até uma divisão só pra governo.",
+   "fala_voz": "A Spêis Éx tem até uma divisão só pra governo."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mais cinco empresas como a Anduril, a Palantir e a SpaceX.",
+   "fala_voz": "Mais cinco empresas como a Andúril, a Pálantir e a Spêis Éx."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A SpaceX, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos.",
+   "fala_voz": "A Spêis Éx, por exemplo, é vista como a espinha dorsal dos lançamentos militares americanos."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A SpaceX, perto de 8 bilhões.",
+   "fala_voz": "A Spêis Éx, perto de oito bilhões."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela revisou acordos do Pentágono. E achou um, com a SpaceX.",
+   "fala_voz": "Ela revisou acordos do Pentágono. E achou um, com a Spêis Éx."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A SpaceX não respondeu.",
+   "fala_voz": "A Spêis Éx não respondeu."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem mais uma peça solta. Entre setembro e outubro, a SpaceX abriu 23 vagas, na área de inteligência artificial.",
+   "fala_voz": "Tem mais uma peça solta. Entre setembro e outubro, a Spêis Éx abriu vinte e três vagas, na área de inteligência artificial."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E dois dias depois da SpaceX, o Google levou um acordo parecido.",
+   "fala_voz": "E dois dias depois da Spêis Éx, o Google levou um acordo parecido."
+  },
+  {
+   "voz": "narrador",
+   "fala": "É sobre como o departamento fecha contratos e acordos. Ela não cita a SpaceX.",
+   "fala_voz": "É sobre como o departamento fecha contratos e acordos. Ela não cita a Spêis Éx."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Starlink, a internet por satélite da SpaceX, passou de 1 milhão de assinantes aqui.",
+   "fala_voz": "A Starlink, a internet por satélite da Spêis Éx, passou de um milhão de assinantes aqui."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Pentágono fechou com a SpaceX, de Elon Musk, um acordo que pode chegar a 2,84 bilhões de dólares.",
+   "fala_voz": "O Pentágono fechou com a Spêis Éx, de Elon Musk, um acordo que pode chegar a dois vírgula oitenta e quatro bilhões de dólares."
+  },
+  {
+   "voz": "narrador",
+   "fala": "A SpaceX não respondeu.",
+   "fala_voz": "A Spêis Éx não respondeu."
+  }
+ ]
+}
