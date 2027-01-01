@@ -1,0 +1,908 @@
+{
+ "texto": "O Pentágono fechou com a Spice X de Elon Musk um acordo que pode chegar a 2,84 bilhões de dólares. Sem concorrência. E sem anúncio. Isso em 22 de setembro de 2026. Oito dias depois, o chefe do Pentágono pediu que Musk ficasse de pé numa plateia de militares, e anunciou. Ele seria um dos líderes de um estudo sobre a Guerra do Futuro, o projeto Meridian. O acordo só veio a público no fim de dezembro, mas atenção, não existe registro público ligando uma coisa a outra. Um funcionário do Pentágono disse que vários fornecedores foram consultados antes, e que tudo pode ser encerrado depois dos primeiros 20 milhões de dólares. A Spice X não respondeu. Oito dias. Se uma coisa tem a ver com a outra, nenhum documento público diz.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.36,
+   "texto": "O Pentágono fechou com a Spice X de Elon Musk um acordo que pode chegar a 2,84 bilhões",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.56
+    },
+    {
+     "w": "Pentágono",
+     "ini": 0.14,
+     "fim": 0.64,
+     "p": 0.9
+    },
+    {
+     "w": "fechou",
+     "ini": 0.64,
+     "fim": 1.12,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 1.12,
+     "fim": 1.32,
+     "p": 0.82
+    },
+    {
+     "w": "a",
+     "ini": 1.32,
+     "fim": 1.44,
+     "p": 0.98
+    },
+    {
+     "w": "Spice",
+     "ini": 1.44,
+     "fim": 1.88,
+     "p": 0.6
+    },
+    {
+     "w": "X",
+     "ini": 1.88,
+     "fim": 2.32,
+     "p": 0.42
+    },
+    {
+     "w": "de",
+     "ini": 2.32,
+     "fim": 2.62,
+     "p": 0.8
+    },
+    {
+     "w": "Elon",
+     "ini": 2.62,
+     "fim": 2.82,
+     "p": 0.89
+    },
+    {
+     "w": "Musk",
+     "ini": 2.82,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 3.24,
+     "fim": 3.64,
+     "p": 0.77
+    },
+    {
+     "w": "acordo",
+     "ini": 3.64,
+     "fim": 4.02,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 4.02,
+     "fim": 4.22,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 4.22,
+     "fim": 4.42,
+     "p": 1.0
+    },
+    {
+     "w": "chegar",
+     "ini": 4.42,
+     "fim": 4.76,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 4.76,
+     "fim": 4.98,
+     "p": 0.98
+    },
+    {
+     "w": "2",
+     "ini": 4.98,
+     "fim": 5.36,
+     "p": 0.61
+    },
+    {
+     "w": ",84",
+     "ini": 5.36,
+     "fim": 6.48,
+     "p": 0.99
+    },
+    {
+     "w": "bilhões",
+     "ini": 6.48,
+     "fim": 7.36,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 7.36,
+   "fim": 7.96,
+   "texto": "de dólares.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 7.36,
+     "fim": 7.56,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 7.56,
+     "fim": 7.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.44,
+   "fim": 9.64,
+   "texto": "Sem concorrência.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 8.44,
+     "fim": 8.88,
+     "p": 0.98
+    },
+    {
+     "w": "concorrência.",
+     "ini": 8.88,
+     "fim": 9.64,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 10.12,
+   "fim": 11.04,
+   "texto": "E sem anúncio.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.12,
+     "fim": 10.2,
+     "p": 0.73
+    },
+    {
+     "w": "sem",
+     "ini": 10.2,
+     "fim": 10.44,
+     "p": 0.97
+    },
+    {
+     "w": "anúncio.",
+     "ini": 10.44,
+     "fim": 11.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.46,
+   "fim": 14.44,
+   "texto": "Isso em 22 de setembro de 2026.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 11.46,
+     "fim": 11.76,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 11.76,
+     "fim": 12.1,
+     "p": 0.89
+    },
+    {
+     "w": "22",
+     "ini": 12.1,
+     "fim": 12.68,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 12.68,
+     "fim": 12.96,
+     "p": 0.99
+    },
+    {
+     "w": "setembro",
+     "ini": 12.96,
+     "fim": 13.44,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 13.44,
+     "fim": 13.62,
+     "p": 0.99
+    },
+    {
+     "w": "2026.",
+     "ini": 13.62,
+     "fim": 14.44,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 15.22,
+   "fim": 20.9,
+   "texto": "Oito dias depois, o chefe do Pentágono pediu que Musk ficasse de pé numa plateia de militares,",
+   "palavras": [
+    {
+     "w": "Oito",
+     "ini": 15.22,
+     "fim": 15.52,
+     "p": 0.92
+    },
+    {
+     "w": "dias",
+     "ini": 15.52,
+     "fim": 15.74,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 15.74,
+     "fim": 16.06,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 16.54,
+     "fim": 16.58,
+     "p": 0.99
+    },
+    {
+     "w": "chefe",
+     "ini": 16.58,
+     "fim": 16.9,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 16.9,
+     "fim": 17.0,
+     "p": 0.98
+    },
+    {
+     "w": "Pentágono",
+     "ini": 17.0,
+     "fim": 17.56,
+     "p": 0.98
+    },
+    {
+     "w": "pediu",
+     "ini": 17.56,
+     "fim": 17.9,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 17.9,
+     "fim": 18.02,
+     "p": 1.0
+    },
+    {
+     "w": "Musk",
+     "ini": 18.02,
+     "fim": 18.36,
+     "p": 0.99
+    },
+    {
+     "w": "ficasse",
+     "ini": 18.36,
+     "fim": 18.82,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 18.82,
+     "fim": 19.0,
+     "p": 1.0
+    },
+    {
+     "w": "pé",
+     "ini": 19.0,
+     "fim": 19.32,
+     "p": 1.0
+    },
+    {
+     "w": "numa",
+     "ini": 19.32,
+     "fim": 19.64,
+     "p": 0.68
+    },
+    {
+     "w": "plateia",
+     "ini": 19.64,
+     "fim": 20.18,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 20.18,
+     "fim": 20.3,
+     "p": 1.0
+    },
+    {
+     "w": "militares,",
+     "ini": 20.3,
+     "fim": 20.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.1,
+   "fim": 21.92,
+   "texto": "e anunciou.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 21.1,
+     "fim": 21.4,
+     "p": 0.99
+    },
+    {
+     "w": "anunciou.",
+     "ini": 21.4,
+     "fim": 21.92,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 22.26,
+   "fim": 27.5,
+   "texto": "Ele seria um dos líderes de um estudo sobre a Guerra do Futuro, o projeto Meridian.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 22.26,
+     "fim": 22.44,
+     "p": 0.96
+    },
+    {
+     "w": "seria",
+     "ini": 22.44,
+     "fim": 22.72,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 22.72,
+     "fim": 23.06,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 23.06,
+     "fim": 23.24,
+     "p": 1.0
+    },
+    {
+     "w": "líderes",
+     "ini": 23.24,
+     "fim": 23.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.8,
+     "fim": 23.9,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 23.9,
+     "fim": 24.02,
+     "p": 1.0
+    },
+    {
+     "w": "estudo",
+     "ini": 24.02,
+     "fim": 24.42,
+     "p": 1.0
+    },
+    {
+     "w": "sobre",
+     "ini": 24.42,
+     "fim": 24.76,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 24.76,
+     "fim": 24.9,
+     "p": 0.99
+    },
+    {
+     "w": "Guerra",
+     "ini": 24.9,
+     "fim": 25.24,
+     "p": 0.45
+    },
+    {
+     "w": "do",
+     "ini": 25.24,
+     "fim": 25.42,
+     "p": 0.99
+    },
+    {
+     "w": "Futuro,",
+     "ini": 25.42,
+     "fim": 25.92,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 26.28,
+     "fim": 26.42,
+     "p": 0.98
+    },
+    {
+     "w": "projeto",
+     "ini": 26.42,
+     "fim": 26.84,
+     "p": 0.7
+    },
+    {
+     "w": "Meridian.",
+     "ini": 26.84,
+     "fim": 27.5,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 28.1,
+   "fim": 34.0,
+   "texto": "O acordo só veio a público no fim de dezembro, mas atenção, não existe registro público",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 27.96,
+     "fim": 28.28,
+     "p": 0.45
+    },
+    {
+     "w": "acordo",
+     "ini": 28.28,
+     "fim": 28.68,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 28.68,
+     "fim": 28.94,
+     "p": 0.98
+    },
+    {
+     "w": "veio",
+     "ini": 28.94,
+     "fim": 29.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 29.16,
+     "fim": 29.3,
+     "p": 0.55
+    },
+    {
+     "w": "público",
+     "ini": 29.3,
+     "fim": 29.62,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 29.62,
+     "fim": 29.9,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 29.9,
+     "fim": 30.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.22,
+     "fim": 30.32,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 30.32,
+     "fim": 30.86,
+     "p": 0.94
+    },
+    {
+     "w": "mas",
+     "ini": 31.28,
+     "fim": 31.34,
+     "p": 1.0
+    },
+    {
+     "w": "atenção,",
+     "ini": 31.34,
+     "fim": 31.66,
+     "p": 0.91
+    },
+    {
+     "w": "não",
+     "ini": 32.18,
+     "fim": 32.46,
+     "p": 0.98
+    },
+    {
+     "w": "existe",
+     "ini": 32.46,
+     "fim": 32.96,
+     "p": 1.0
+    },
+    {
+     "w": "registro",
+     "ini": 32.96,
+     "fim": 33.6,
+     "p": 1.0
+    },
+    {
+     "w": "público",
+     "ini": 33.6,
+     "fim": 34.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 34.0,
+   "fim": 35.5,
+   "texto": "ligando uma coisa a outra.",
+   "palavras": [
+    {
+     "w": "ligando",
+     "ini": 34.0,
+     "fim": 34.6,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 34.6,
+     "fim": 34.78,
+     "p": 0.98
+    },
+    {
+     "w": "coisa",
+     "ini": 34.78,
+     "fim": 35.02,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 35.02,
+     "fim": 35.24,
+     "p": 0.44
+    },
+    {
+     "w": "outra.",
+     "ini": 35.24,
+     "fim": 35.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.9,
+   "fim": 41.0,
+   "texto": "Um funcionário do Pentágono disse que vários fornecedores foram consultados antes, e que",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 35.9,
+     "fim": 36.04,
+     "p": 0.99
+    },
+    {
+     "w": "funcionário",
+     "ini": 36.04,
+     "fim": 36.62,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 36.62,
+     "fim": 36.72,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 36.72,
+     "fim": 37.28,
+     "p": 0.87
+    },
+    {
+     "w": "disse",
+     "ini": 37.28,
+     "fim": 37.58,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 37.58,
+     "fim": 37.8,
+     "p": 1.0
+    },
+    {
+     "w": "vários",
+     "ini": 37.8,
+     "fim": 38.24,
+     "p": 0.98
+    },
+    {
+     "w": "fornecedores",
+     "ini": 38.24,
+     "fim": 39.02,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 39.02,
+     "fim": 39.32,
+     "p": 1.0
+    },
+    {
+     "w": "consultados",
+     "ini": 39.32,
+     "fim": 40.0,
+     "p": 1.0
+    },
+    {
+     "w": "antes,",
+     "ini": 40.0,
+     "fim": 40.36,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 40.8,
+     "fim": 40.9,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 40.9,
+     "fim": 41.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.0,
+   "fim": 44.94,
+   "texto": "tudo pode ser encerrado depois dos primeiros 20 milhões de dólares.",
+   "palavras": [
+    {
+     "w": "tudo",
+     "ini": 41.0,
+     "fim": 41.34,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 41.34,
+     "fim": 41.66,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 41.66,
+     "fim": 41.88,
+     "p": 0.99
+    },
+    {
+     "w": "encerrado",
+     "ini": 41.88,
+     "fim": 42.42,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 42.42,
+     "fim": 42.8,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 42.8,
+     "fim": 43.08,
+     "p": 0.99
+    },
+    {
+     "w": "primeiros",
+     "ini": 43.08,
+     "fim": 43.56,
+     "p": 0.98
+    },
+    {
+     "w": "20",
+     "ini": 43.56,
+     "fim": 43.98,
+     "p": 0.94
+    },
+    {
+     "w": "milhões",
+     "ini": 43.98,
+     "fim": 44.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 44.38,
+     "fim": 44.58,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 44.58,
+     "fim": 44.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.48,
+   "fim": 47.42,
+   "texto": "A Spice X não respondeu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 45.48,
+     "fim": 45.58,
+     "p": 0.99
+    },
+    {
+     "w": "Spice",
+     "ini": 45.58,
+     "fim": 46.02,
+     "p": 0.54
+    },
+    {
+     "w": "X",
+     "ini": 46.02,
+     "fim": 46.34,
+     "p": 0.41
+    },
+    {
+     "w": "não",
+     "ini": 46.34,
+     "fim": 46.84,
+     "p": 0.99
+    },
+    {
+     "w": "respondeu.",
+     "ini": 46.84,
+     "fim": 47.42,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 48.02,
+   "fim": 48.66,
+   "texto": "Oito dias.",
+   "palavras": [
+    {
+     "w": "Oito",
+     "ini": 48.02,
+     "fim": 48.32,
+     "p": 0.81
+    },
+    {
+     "w": "dias.",
+     "ini": 48.32,
+     "fim": 48.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 49.2,
+   "fim": 53.3,
+   "texto": "Se uma coisa tem a ver com a outra, nenhum documento público diz.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 49.2,
+     "fim": 49.38,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 49.38,
+     "fim": 49.54,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 49.54,
+     "fim": 49.98,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 49.98,
+     "fim": 50.24,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 50.24,
+     "fim": 50.36,
+     "p": 0.96
+    },
+    {
+     "w": "ver",
+     "ini": 50.36,
+     "fim": 50.58,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 50.58,
+     "fim": 50.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 50.78,
+     "fim": 50.92,
+     "p": 0.97
+    },
+    {
+     "w": "outra,",
+     "ini": 50.92,
+     "fim": 51.2,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 51.64,
+     "fim": 51.96,
+     "p": 0.88
+    },
+    {
+     "w": "documento",
+     "ini": 51.96,
+     "fim": 52.68,
+     "p": 0.99
+    },
+    {
+     "w": "público",
+     "ini": 52.68,
+     "fim": 52.96,
+     "p": 0.99
+    },
+    {
+     "w": "diz.",
+     "ini": 52.96,
+     "fim": 53.3,
+     "p": 0.91
+    }
+   ]
+  }
+ ]
+}

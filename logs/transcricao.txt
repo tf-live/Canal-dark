@@ -1,3 +1,2 @@
-transcrito: narracoes/projeto-meridian/parte_11.mp3
-transcrito: narracoes/projeto-meridian/parte_20.mp3
-transcrito: narracoes/projeto-meridian/parte_22.mp3
+transcrito: narracoes/short-meridian-brasil/parte_01.mp3
+transcrito: narracoes/short-meridian-oito/parte_01.mp3

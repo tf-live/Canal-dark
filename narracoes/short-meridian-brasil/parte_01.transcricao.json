@@ -1,0 +1,962 @@
+{
+ "texto": "O Pentágono chamou Elon Musk para ajudar numa missão, dizer como vai ser a guerra do futuro. E o Brasil aparece duas vezes nessa história. A primeira é no céu. A Starlink da empresa dele passou de 1 milhão de assinantes aqui, segundo a Anatel. O Brasil é o segundo maior mercado dela no mundo. A segunda não tem Musk. Tem uma mina, em Minasur, Goiás. A única do país que produz terras raras em escala comercial. Terra rara vira Iman. E Iman vai em motor, em robô e em equipamento militar. Em setembro de 2026, a mina passou pro controle de uma empresa americana. E a produção da primeira fase já tem comprador, por 15 anos. Uma empresa em que o Pentágono prometeu investir 750 milhões de dólares. Uma vez no céu, outra no chão. O peso disso, cada um avalia.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.02,
+   "texto": "O Pentágono chamou Elon Musk para ajudar numa missão, dizer como vai ser a guerra do futuro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.77
+    },
+    {
+     "w": "Pentágono",
+     "ini": 0.12,
+     "fim": 0.68,
+     "p": 0.87
+    },
+    {
+     "w": "chamou",
+     "ini": 0.68,
+     "fim": 1.1,
+     "p": 0.98
+    },
+    {
+     "w": "Elon",
+     "ini": 1.1,
+     "fim": 1.38,
+     "p": 0.9
+    },
+    {
+     "w": "Musk",
+     "ini": 1.38,
+     "fim": 1.78,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 1.78,
+     "fim": 2.04,
+     "p": 0.81
+    },
+    {
+     "w": "ajudar",
+     "ini": 2.04,
+     "fim": 2.38,
+     "p": 0.99
+    },
+    {
+     "w": "numa",
+     "ini": 2.38,
+     "fim": 2.62,
+     "p": 0.68
+    },
+    {
+     "w": "missão,",
+     "ini": 2.62,
+     "fim": 3.1,
+     "p": 0.99
+    },
+    {
+     "w": "dizer",
+     "ini": 3.46,
+     "fim": 3.84,
+     "p": 0.97
+    },
+    {
+     "w": "como",
+     "ini": 3.84,
+     "fim": 4.4,
+     "p": 0.97
+    },
+    {
+     "w": "vai",
+     "ini": 4.4,
+     "fim": 4.68,
+     "p": 0.98
+    },
+    {
+     "w": "ser",
+     "ini": 4.68,
+     "fim": 4.96,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.96,
+     "fim": 5.06,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 5.06,
+     "fim": 5.4,
+     "p": 0.74
+    },
+    {
+     "w": "do",
+     "ini": 5.4,
+     "fim": 5.58,
+     "p": 0.99
+    },
+    {
+     "w": "futuro.",
+     "ini": 5.58,
+     "fim": 6.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.46,
+   "fim": 9.2,
+   "texto": "E o Brasil aparece duas vezes nessa história.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 6.46,
+     "fim": 6.62,
+     "p": 0.92
+    },
+    {
+     "w": "o",
+     "ini": 6.62,
+     "fim": 6.68,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 6.68,
+     "fim": 7.0,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 7.0,
+     "fim": 7.42,
+     "p": 0.98
+    },
+    {
+     "w": "duas",
+     "ini": 7.42,
+     "fim": 8.02,
+     "p": 0.99
+    },
+    {
+     "w": "vezes",
+     "ini": 8.02,
+     "fim": 8.48,
+     "p": 1.0
+    },
+    {
+     "w": "nessa",
+     "ini": 8.48,
+     "fim": 8.74,
+     "p": 0.91
+    },
+    {
+     "w": "história.",
+     "ini": 8.74,
+     "fim": 9.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.62,
+   "fim": 10.8,
+   "texto": "A primeira é no céu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 9.62,
+     "fim": 9.74,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 9.74,
+     "fim": 10.08,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 10.08,
+     "fim": 10.48,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 10.48,
+     "fim": 10.58,
+     "p": 0.99
+    },
+    {
+     "w": "céu.",
+     "ini": 10.58,
+     "fim": 10.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.3,
+   "fim": 16.32,
+   "texto": "A Starlink da empresa dele passou de 1 milhão de assinantes aqui, segundo a Anatel.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 11.3,
+     "fim": 11.38,
+     "p": 0.98
+    },
+    {
+     "w": "Starlink",
+     "ini": 11.38,
+     "fim": 11.96,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 11.96,
+     "fim": 12.18,
+     "p": 0.64
+    },
+    {
+     "w": "empresa",
+     "ini": 12.18,
+     "fim": 12.5,
+     "p": 0.99
+    },
+    {
+     "w": "dele",
+     "ini": 12.5,
+     "fim": 12.86,
+     "p": 1.0
+    },
+    {
+     "w": "passou",
+     "ini": 12.86,
+     "fim": 13.34,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 13.34,
+     "fim": 13.58,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 13.58,
+     "fim": 13.98,
+     "p": 0.62
+    },
+    {
+     "w": "milhão",
+     "ini": 13.98,
+     "fim": 14.4,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 14.4,
+     "fim": 14.52,
+     "p": 0.99
+    },
+    {
+     "w": "assinantes",
+     "ini": 14.52,
+     "fim": 15.0,
+     "p": 0.99
+    },
+    {
+     "w": "aqui,",
+     "ini": 15.0,
+     "fim": 15.32,
+     "p": 0.97
+    },
+    {
+     "w": "segundo",
+     "ini": 15.54,
+     "fim": 15.86,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 15.86,
+     "fim": 15.98,
+     "p": 0.86
+    },
+    {
+     "w": "Anatel.",
+     "ini": 15.98,
+     "fim": 16.32,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 16.68,
+   "fim": 19.94,
+   "texto": "O Brasil é o segundo maior mercado dela no mundo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 16.68,
+     "fim": 16.82,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 16.82,
+     "fim": 17.1,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 17.1,
+     "fim": 17.5,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 17.5,
+     "fim": 17.6,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 17.6,
+     "fim": 18.02,
+     "p": 0.98
+    },
+    {
+     "w": "maior",
+     "ini": 18.02,
+     "fim": 18.46,
+     "p": 0.98
+    },
+    {
+     "w": "mercado",
+     "ini": 18.46,
+     "fim": 19.0,
+     "p": 1.0
+    },
+    {
+     "w": "dela",
+     "ini": 19.0,
+     "fim": 19.34,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 19.34,
+     "fim": 19.54,
+     "p": 0.95
+    },
+    {
+     "w": "mundo.",
+     "ini": 19.54,
+     "fim": 19.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.52,
+   "fim": 22.12,
+   "texto": "A segunda não tem Musk.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 20.52,
+     "fim": 20.66,
+     "p": 0.99
+    },
+    {
+     "w": "segunda",
+     "ini": 20.66,
+     "fim": 21.06,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 21.06,
+     "fim": 21.56,
+     "p": 0.97
+    },
+    {
+     "w": "tem",
+     "ini": 21.56,
+     "fim": 21.74,
+     "p": 1.0
+    },
+    {
+     "w": "Musk.",
+     "ini": 21.74,
+     "fim": 22.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.52,
+   "fim": 24.76,
+   "texto": "Tem uma mina, em Minasur, Goiás.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 22.52,
+     "fim": 22.68,
+     "p": 0.92
+    },
+    {
+     "w": "uma",
+     "ini": 22.68,
+     "fim": 22.86,
+     "p": 1.0
+    },
+    {
+     "w": "mina,",
+     "ini": 22.86,
+     "fim": 23.22,
+     "p": 0.88
+    },
+    {
+     "w": "em",
+     "ini": 23.5,
+     "fim": 23.64,
+     "p": 1.0
+    },
+    {
+     "w": "Minasur,",
+     "ini": 23.64,
+     "fim": 24.16,
+     "p": 0.71
+    },
+    {
+     "w": "Goiás.",
+     "ini": 24.36,
+     "fim": 24.76,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 25.18,
+   "fim": 28.7,
+   "texto": "A única do país que produz terras raras em escala comercial.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 25.18,
+     "fim": 25.36,
+     "p": 0.99
+    },
+    {
+     "w": "única",
+     "ini": 25.36,
+     "fim": 25.7,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 25.7,
+     "fim": 25.9,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 25.9,
+     "fim": 26.16,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 26.16,
+     "fim": 26.42,
+     "p": 1.0
+    },
+    {
+     "w": "produz",
+     "ini": 26.42,
+     "fim": 26.66,
+     "p": 1.0
+    },
+    {
+     "w": "terras",
+     "ini": 26.66,
+     "fim": 27.18,
+     "p": 0.94
+    },
+    {
+     "w": "raras",
+     "ini": 27.18,
+     "fim": 27.58,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 27.58,
+     "fim": 27.78,
+     "p": 0.99
+    },
+    {
+     "w": "escala",
+     "ini": 27.78,
+     "fim": 28.14,
+     "p": 0.99
+    },
+    {
+     "w": "comercial.",
+     "ini": 28.14,
+     "fim": 28.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.7,
+   "fim": 30.66,
+   "texto": "Terra rara vira Iman.",
+   "palavras": [
+    {
+     "w": "Terra",
+     "ini": 28.7,
+     "fim": 29.4,
+     "p": 0.05
+    },
+    {
+     "w": "rara",
+     "ini": 29.4,
+     "fim": 29.84,
+     "p": 0.86
+    },
+    {
+     "w": "vira",
+     "ini": 29.84,
+     "fim": 30.32,
+     "p": 0.77
+    },
+    {
+     "w": "Iman.",
+     "ini": 30.32,
+     "fim": 30.66,
+     "p": 0.47
+    }
+   ]
+  },
+  {
+   "ini": 31.06,
+   "fim": 34.52,
+   "texto": "E Iman vai em motor, em robô e em equipamento militar.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 31.06,
+     "fim": 31.16,
+     "p": 0.91
+    },
+    {
+     "w": "Iman",
+     "ini": 31.16,
+     "fim": 31.46,
+     "p": 0.98
+    },
+    {
+     "w": "vai",
+     "ini": 31.46,
+     "fim": 31.76,
+     "p": 0.93
+    },
+    {
+     "w": "em",
+     "ini": 31.76,
+     "fim": 31.94,
+     "p": 0.94
+    },
+    {
+     "w": "motor,",
+     "ini": 31.94,
+     "fim": 32.24,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 32.62,
+     "fim": 32.66,
+     "p": 0.94
+    },
+    {
+     "w": "robô",
+     "ini": 32.66,
+     "fim": 33.08,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 33.08,
+     "fim": 33.44,
+     "p": 0.85
+    },
+    {
+     "w": "em",
+     "ini": 33.44,
+     "fim": 33.56,
+     "p": 1.0
+    },
+    {
+     "w": "equipamento",
+     "ini": 33.56,
+     "fim": 34.14,
+     "p": 0.98
+    },
+    {
+     "w": "militar.",
+     "ini": 34.14,
+     "fim": 34.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.02,
+   "fim": 39.38,
+   "texto": "Em setembro de 2026, a mina passou pro controle de uma empresa americana.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 35.02,
+     "fim": 35.16,
+     "p": 1.0
+    },
+    {
+     "w": "setembro",
+     "ini": 35.16,
+     "fim": 35.6,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 35.6,
+     "fim": 35.74,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 35.74,
+     "fim": 36.56,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 37.08,
+     "fim": 37.08,
+     "p": 0.88
+    },
+    {
+     "w": "mina",
+     "ini": 37.08,
+     "fim": 37.22,
+     "p": 0.63
+    },
+    {
+     "w": "passou",
+     "ini": 37.22,
+     "fim": 37.58,
+     "p": 1.0
+    },
+    {
+     "w": "pro",
+     "ini": 37.58,
+     "fim": 37.74,
+     "p": 0.46
+    },
+    {
+     "w": "controle",
+     "ini": 37.74,
+     "fim": 38.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 38.16,
+     "fim": 38.36,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 38.36,
+     "fim": 38.46,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 38.46,
+     "fim": 38.72,
+     "p": 1.0
+    },
+    {
+     "w": "americana.",
+     "ini": 38.72,
+     "fim": 39.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 39.78,
+   "fim": 43.7,
+   "texto": "E a produção da primeira fase já tem comprador, por 15 anos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 39.78,
+     "fim": 39.82,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 39.82,
+     "fim": 39.88,
+     "p": 0.99
+    },
+    {
+     "w": "produção",
+     "ini": 39.88,
+     "fim": 40.22,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 40.22,
+     "fim": 40.5,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 40.5,
+     "fim": 40.76,
+     "p": 0.99
+    },
+    {
+     "w": "fase",
+     "ini": 40.76,
+     "fim": 41.26,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 41.26,
+     "fim": 41.62,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 41.62,
+     "fim": 41.94,
+     "p": 1.0
+    },
+    {
+     "w": "comprador,",
+     "ini": 41.94,
+     "fim": 42.46,
+     "p": 0.81
+    },
+    {
+     "w": "por",
+     "ini": 42.68,
+     "fim": 42.96,
+     "p": 1.0
+    },
+    {
+     "w": "15",
+     "ini": 42.96,
+     "fim": 43.34,
+     "p": 0.94
+    },
+    {
+     "w": "anos.",
+     "ini": 43.34,
+     "fim": 43.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.16,
+   "fim": 49.22,
+   "texto": "Uma empresa em que o Pentágono prometeu investir 750 milhões de dólares.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 44.16,
+     "fim": 44.32,
+     "p": 1.0
+    },
+    {
+     "w": "empresa",
+     "ini": 44.32,
+     "fim": 44.66,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 44.66,
+     "fim": 44.9,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 44.9,
+     "fim": 44.98,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 44.98,
+     "fim": 45.06,
+     "p": 0.99
+    },
+    {
+     "w": "Pentágono",
+     "ini": 45.06,
+     "fim": 45.58,
+     "p": 0.8
+    },
+    {
+     "w": "prometeu",
+     "ini": 45.58,
+     "fim": 46.04,
+     "p": 0.99
+    },
+    {
+     "w": "investir",
+     "ini": 46.04,
+     "fim": 46.42,
+     "p": 1.0
+    },
+    {
+     "w": "750",
+     "ini": 46.42,
+     "fim": 47.4,
+     "p": 0.79
+    },
+    {
+     "w": "milhões",
+     "ini": 47.4,
+     "fim": 48.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 48.5,
+     "fim": 48.8,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 48.8,
+     "fim": 49.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.82,
+   "fim": 51.8,
+   "texto": "Uma vez no céu, outra no chão.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 49.82,
+     "fim": 50.0,
+     "p": 0.99
+    },
+    {
+     "w": "vez",
+     "ini": 50.0,
+     "fim": 50.26,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 50.26,
+     "fim": 50.38,
+     "p": 0.99
+    },
+    {
+     "w": "céu,",
+     "ini": 50.38,
+     "fim": 50.64,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 51.12,
+     "fim": 51.32,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 51.32,
+     "fim": 51.5,
+     "p": 1.0
+    },
+    {
+     "w": "chão.",
+     "ini": 51.5,
+     "fim": 51.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.22,
+   "fim": 54.28,
+   "texto": "O peso disso, cada um avalia.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 52.22,
+     "fim": 52.34,
+     "p": 0.99
+    },
+    {
+     "w": "peso",
+     "ini": 52.34,
+     "fim": 52.68,
+     "p": 1.0
+    },
+    {
+     "w": "disso,",
+     "ini": 52.68,
+     "fim": 53.1,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 53.32,
+     "fim": 53.7,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 53.7,
+     "fim": 53.94,
+     "p": 0.93
+    },
+    {
+     "w": "avalia.",
+     "ini": 53.94,
+     "fim": 54.28,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}
