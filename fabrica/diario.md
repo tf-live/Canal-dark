@@ -213,3 +213,10 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - **Crédito do vidIQ: 39** até 23/01, sem balde renovável. Envio, rascunho e publicação custam zero. Não deu para pontuar título.
 - Lições para o caderno (a propor ao Tiago): nome estrangeiro conhecido se escreve como é, e toda grafia inventada para a voz se mede numa frase de teste antes de narrar o vídeo; medir 200 ms antes de cada entrada de fala; carimbo também entrega a resposta; somar todo gráfico de contagem antes de ir para a tela; tópico numerado fica na tela tanto quanto o anterior; gráfico precisa de 2 s inteiro antes do corte; número comprido no nome de um arquivo pode ser a data de verdade da foto.
 - Pendência: nenhuma pessoa ouviu o vídeo antes de subir (os exames são por medida e transcritor). Se o Tiago apontar algo no som, o minuto de cada emenda está em `narracoes/projeto-meridian/remendo/relatorio.json`.
+
+## 01/01/2027, 18h10 — os dois Shorts do Projeto Meridian no ar (conversa com o Tiago)
+
+- Ok do Tiago às 18h05 ("Publica tudo"). Publicados, públicos: `0onM7w4qWuE` (os oito dias, 55 s) e `ojNPefswnMk` (o Brasil aparece duas vezes, 55 s).
+- Vídeo relacionado ligado ao longo `lAoPXLQ0SfM` no Studio e visto na página pública dos dois Shorts.
+- O longo, duas horas depois de subir: 32 visualizações, 4 gostei, capítulos aparecendo no player.
+- Nada pendente deste tema. Próximo da agenda: conferir os agendados de 05/01 e 10/01; a produção do longo de 15/01 abre em 12/01.

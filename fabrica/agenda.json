@@ -171,20 +171,24 @@
     {
       "dia": "2027-01-01",
       "tema": "Musk no Pentágono: o acordo de até US$ 2,84 bilhões assinado 8 dias antes",
-      "estado": "rascunho",
+      "estado": "publicado",
       "arquivo": "roteiros/short-meridian-oito.json",
-      "youtube": null,
+      "youtube": "0onM7w4qWuE",
       "pai": "lAoPXLQ0SfM",
-      "nota": "Pronto e examinado (exame com 2 travas, consertos, reexame LIBERADO por agente separado; som LIBERADO). Está na biblioteca do vidIQ com o rascunho montado (público, sem data). FALTA O OK DO TIAGO para publicar; depois de publicar, ligar o vídeo relacionado no Studio e conferir na página pública."
+      "nota": "Publicado com o ok do Tiago ('Publica tudo', 01/01/2027 18h05), público. Exame com 2 travas, consertos e reexame LIBERADO por agente separado; som LIBERADO. Vídeo relacionado ligado ao longo lAoPXLQ0SfM no Studio e visto na página pública do Short no mesmo dia.",
+      "publicado_em": "2027-01-01T18:05:00-03:00",
+      "relacionado_conferido": "2027-01-01"
     },
     {
       "dia": "2027-01-01",
       "tema": "Musk no Pentágono: as 2 vezes em que o Brasil aparece nessa história",
-      "estado": "rascunho",
+      "estado": "publicado",
       "arquivo": "roteiros/short-meridian-brasil.json",
-      "youtube": null,
+      "youtube": "ojNPefswnMk",
       "pai": "lAoPXLQ0SfM",
-      "nota": "Pronto e examinado (exame com 2 travas, consertos, reexame LIBERADO por agente separado; som LIBERADO). Está na biblioteca do vidIQ com o rascunho montado (público, sem data). FALTA O OK DO TIAGO para publicar; depois de publicar, ligar o vídeo relacionado no Studio e conferir na página pública."
+      "nota": "Publicado com o ok do Tiago ('Publica tudo', 01/01/2027 18h05), público. Exame com 2 travas, consertos e reexame LIBERADO por agente separado; som LIBERADO. Vídeo relacionado ligado ao longo lAoPXLQ0SfM no Studio e visto na página pública do Short no mesmo dia.",
+      "publicado_em": "2027-01-01T18:05:00-03:00",
+      "relacionado_conferido": "2027-01-01"
     }
   ],
   "ja_feitos": [
