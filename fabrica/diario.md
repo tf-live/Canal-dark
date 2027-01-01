@@ -202,3 +202,14 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - Exame: 5 travas e 7 ajustes (`motor-cuba/shorts/laudo_shorts.md`). As travas foram consertadas e conferidas por quem fez (`mede_legenda.py`, `mede_borda.py`, folhas do arquivo final); o examinador separado NÃO reexaminou.
 - Lições: papel de cena não traz a resposta antes da voz; ano em objeto desenhado é fato; papel assinado volta assinado; ao regravar narração, apagar `parte_01.sons.json`, senão a tabela de palavras sai da voz antiga; status de vídeo se confere na hora de responder.
 - 05h30: conferidos os 11 Shorts do canal. Sete já tinham o vídeo relacionado; faltava em quatro (dois do MERS, dois de Cuba). Ligados no Studio e vistos na página pública. Lição: o passo foi jogado para o Tiago por engano; agora ele faz parte do "publicado".
+
+## 01/01/2027, 16h — Projeto Meridian: vídeo longo publicado, Shorts esperando o ok (conversa com o Tiago)
+
+- **Publicado:** `lAoPXLQ0SfM`, "Elon Musk no Pentágono: o Projeto Meridian, a Justiça e o Brasil nisso", 28min17s, público às 15h59. Ordem do Tiago às 23h18 de 31/12: "hora que terminar já sobe pro canal e faça os shorts". Motor e laudos em `motor-meridian/`.
+- **Shorts prontos, em rascunho no vidIQ, sem publicar:** "os oito dias" e "o Brasil aparece duas vezes" (`roteiros/short-meridian-*.json`). Falta o ok do Tiago; depois, ligar o vídeo relacionado no Studio e conferir na página pública.
+- **Exames, todos por agente separado:** longo = exame (13 travas), reexame LIBERADO, segundo reexame LIBERADO; Shorts = exame (2 travas em cada), reexame LIBERADO. Som: LIBERADO nos três.
+- **Pronúncia:** a grafia "Spêice Éx" saía "Spáice X". Foi pista do exame dos Shorts (dois transcritores escreviam "Spice X") e confirmou na medida da vogal. Regravadas 14 frases (5.595 caracteres do ElevenLabs) e trocada só a palavra em 13 pontos, sem mexer no tempo de nada (`motor-meridian/LEIA-ME.md`).
+- **Foto aérea de Minaçu fora** do longo e do Short: a data da ficha (2024) não fecha com o nome do arquivo (janeiro de 2023).
+- **Crédito do vidIQ: 39** até 23/01, sem balde renovável. Envio, rascunho e publicação custam zero. Não deu para pontuar título.
+- Lições para o caderno (a propor ao Tiago): nome estrangeiro conhecido se escreve como é, e toda grafia inventada para a voz se mede numa frase de teste antes de narrar o vídeo; medir 200 ms antes de cada entrada de fala; carimbo também entrega a resposta; somar todo gráfico de contagem antes de ir para a tela; tópico numerado fica na tela tanto quanto o anterior; gráfico precisa de 2 s inteiro antes do corte; número comprido no nome de um arquivo pode ser a data de verdade da foto.
+- Pendência: nenhuma pessoa ouviu o vídeo antes de subir (os exames são por medida e transcritor). Se o Tiago apontar algo no som, o minuto de cada emenda está em `narracoes/projeto-meridian/remendo/relatorio.json`.

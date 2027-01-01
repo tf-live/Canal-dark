@@ -43,6 +43,16 @@
       "publicado_em": "2026-12-30T22:58-03:00"
     },
     {
+      "dia": "2027-01-01",
+      "tema": "Elon Musk no Pentágono: o Projeto Meridian, a Justiça e o Brasil nisso",
+      "estado": "publicado",
+      "arquivo": "roteiros/projeto-meridian.json",
+      "youtube": "lAoPXLQ0SfM",
+      "nota": "PEDIDO DO TIAGO em 31/12/2026 19h59, na conversa 'Chat do canal Dark' (tema fora da lista da fábrica, vale por pedido dele): conferir uma postagem sobre Musk no Pentágono e, sendo verdade, fazer um vídeo de uns 30 minutos. Ficou com 28min17s (o narrador falou mais depressa e não se encheu linguiça). Ordem dele às 23h18: 'hora que terminar já sobe pro canal e faça os shorts'. Exame final com 13 travas, todas consertadas; reexame LIBERADO; segundo reexame (plano trocado e palavra 'SpaceX' regravada em 11 pontos) LIBERADO; laudo de som LIBERADO. Publicado em 01/01/2027 às 15h59, público. PRODUZIDO NAQUELA CONVERSA: a rodada automática não mexe.",
+      "publicado_em": "2027-01-01T15:59:00-03:00",
+      "motor": "motor-meridian"
+    },
+    {
       "dia": "2027-01-05",
       "tema": "5 bichos que a ciência demorou séculos pra achar",
       "estado": "agendado",
@@ -157,14 +167,34 @@
       "pai": "qZS548ZR1Yg",
       "nota": "Publicado com o ok do Tiago em 31/12 05h15",
       "relacionado_conferido": "2026-12-31"
+    },
+    {
+      "dia": "2027-01-01",
+      "tema": "Musk no Pentágono: o acordo de até US$ 2,84 bilhões assinado 8 dias antes",
+      "estado": "rascunho",
+      "arquivo": "roteiros/short-meridian-oito.json",
+      "youtube": null,
+      "pai": "lAoPXLQ0SfM",
+      "nota": "Pronto e examinado (exame com 2 travas, consertos, reexame LIBERADO por agente separado; som LIBERADO). Está na biblioteca do vidIQ com o rascunho montado (público, sem data). FALTA O OK DO TIAGO para publicar; depois de publicar, ligar o vídeo relacionado no Studio e conferir na página pública."
+    },
+    {
+      "dia": "2027-01-01",
+      "tema": "Musk no Pentágono: as 2 vezes em que o Brasil aparece nessa história",
+      "estado": "rascunho",
+      "arquivo": "roteiros/short-meridian-brasil.json",
+      "youtube": null,
+      "pai": "lAoPXLQ0SfM",
+      "nota": "Pronto e examinado (exame com 2 travas, consertos, reexame LIBERADO por agente separado; som LIBERADO). Está na biblioteca do vidIQ com o rascunho montado (público, sem data). FALTA O OK DO TIAGO para publicar; depois de publicar, ligar o vídeo relacionado no Studio e conferir na página pública."
     }
   ],
   "ja_feitos": [
     "5 bichos",
     "Caga Tió",
     "Carnaval muda de data",
+    "EUA vs Cuba (31/12/2026)",
     "Itaipu e a cheia do Paraná",
     "MERS na China e o primo cearense (26/12/2026)",
+    "Projeto Meridian: Musk no Pentágono (01/01/2027)",
     "Starship voo 16",
     "ano de 445 dias",
     "bode de Natal",

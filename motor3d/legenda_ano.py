@@ -27,11 +27,17 @@ def quebra(ws, maxi=46, maxp=12):
     o = []; j = n
     while j: o.append((ant[j], j)); j = ant[j]
     return o[::-1]
+FORCA = {}   # bloco -> palavras antes das quais a legenda quebra sempre: a linha da virada so aparece quando a voz chega nela (vazio = nada muda)
 def monta_legendas(blocos):
     o = []
     for b in blocos:
-        ws = b['palavras']
-        for i, j in quebra(ws): q = ws[i:j]; o.append(dict(voz=b['voz'], palavras=[x['w'] for x in q], tempos=[x['ini'] for x in q], ini=q[0]['ini'] - .05, fim=q[-1]['fim'] + .35, bloco=b['i']))
+        ws = b['palavras']; ct = [0]
+        for alvo in FORCA.get(b['i'], ()):
+            k = next((i for i, x in enumerate(ws) if i > ct[-1] and _norm(x['w']) == _norm(alvo)), None)
+            if k: ct.append(k)
+        ct.append(len(ws))
+        for a0, a1 in zip(ct, ct[1:]):
+            for i, j in quebra(ws[a0:a1]): q = ws[a0 + i:a0 + j]; o.append(dict(voz=b['voz'], palavras=[x['w'] for x in q], tempos=[x['ini'] for x in q], ini=q[0]['ini'] - .05, fim=q[-1]['fim'] + .35, bloco=b['i']))
     for a, b in zip(o, o[1:]): a['fim'] = min(a['fim'], b['ini'] - .02) if b['ini'] - a['fim'] < .25 or a['fim'] > b['ini'] else a['fim']
     return o
 class Texto:

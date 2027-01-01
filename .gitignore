@@ -6,3 +6,5 @@ vanhalen/acervo
 vanhalen/__pycache__/
 saida/
 *.sons.json
+# partes de narracao remendadas: sao refeitas por motor-meridian/remendo_spacex.py
+narracoes/*/remendo/*.flac

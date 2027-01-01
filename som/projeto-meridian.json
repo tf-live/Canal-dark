@@ -1,0 +1,7919 @@
+{
+ "video": "projeto-meridian",
+ "canal": "dark",
+ "duracao": 1697.023,
+ "semente": 31,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 4.212,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 5.857,
+   "de": 4.537,
+   "ate": 8.728,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 10.709,
+   "de": 8.929,
+   "ate": 13.711,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 16.237,
+   "de": 13.897,
+   "ate": 17.239,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 20.103,
+   "de": 17.39,
+   "ate": 22.153,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 25.29,
+   "de": 22.257,
+   "ate": 27.198,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 31.11,
+   "de": 27.417,
+   "ate": 33.122,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 37.45,
+   "de": 33.31,
+   "ate": 38.109,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 43.009,
+   "de": 38.109,
+   "ate": 39.64,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 44.86,
+   "de": 39.64,
+   "ate": 44.441,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 55.097,
+   "de": 44.617,
+   "ate": 49.575,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 60.631,
+   "de": 49.731,
+   "ate": 54.481,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 65.89,
+   "de": 54.63,
+   "ate": 57.663,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 69.53,
+   "de": 57.79,
+   "ate": 62.358,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 74.57,
+   "de": 62.47,
+   "ate": 65.35,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 77.889,
+   "de": 65.469,
+   "ate": 69.179,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 82.049,
+   "de": 69.269,
+   "ate": 71.48,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 84.806,
+   "de": 71.48,
+   "ate": 77.029,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 90.977,
+   "de": 77.177,
+   "ate": 82.86,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 97.206,
+   "de": 82.86,
+   "ate": 84.62,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 99.34,
+   "de": 84.62,
+   "ate": 89.19,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_01.flac",
+   "em": 104.19,
+   "de": 89.19,
+   "ate": 93.334,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/projeto-meridian/parte_02.mp3",
+   "em": 109.3,
+   "de": 0.0,
+   "ate": 3.2,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 22
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 112.98,
+   "de": 0.0,
+   "ate": 3.557,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 117.926,
+   "de": 3.826,
+   "ate": 8.49,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 123.084,
+   "de": 8.684,
+   "ate": 13.438,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 127.956,
+   "de": 13.556,
+   "ate": 18.51,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 133.537,
+   "de": 18.777,
+   "ate": 23.004,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 138.104,
+   "de": 23.144,
+   "ate": 29.554,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 145.012,
+   "de": 29.792,
+   "ate": 34.965,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 150.668,
+   "de": 35.148,
+   "ate": 39.711,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 155.692,
+   "de": 39.872,
+   "ate": 44.1,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 160.29,
+   "de": 44.23,
+   "ate": 48.283,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 164.973,
+   "de": 48.513,
+   "ate": 54.894,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 171.757,
+   "de": 55.097,
+   "ate": 59.63,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 176.876,
+   "de": 59.856,
+   "ate": 62.924,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 180.257,
+   "de": 63.137,
+   "ate": 67.198,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 184.797,
+   "de": 67.337,
+   "ate": 71.512,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 189.355,
+   "de": 71.695,
+   "ate": 77.681,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 195.698,
+   "de": 77.858,
+   "ate": 80.072,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 198.4,
+   "de": 80.26,
+   "ate": 84.004,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 202.623,
+   "de": 84.183,
+   "ate": 90.45,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 209.197,
+   "de": 90.657,
+   "ate": 94.545,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 213.587,
+   "de": 94.707,
+   "ate": 99.054,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 218.293,
+   "de": 99.173,
+   "ate": 104.093,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 223.687,
+   "de": 104.267,
+   "ate": 108.374,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 229.37,
+   "de": 108.55,
+   "ate": 111.192,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 232.451,
+   "de": 111.371,
+   "ate": 115.013,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 236.434,
+   "de": 115.154,
+   "ate": 118.169,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 239.927,
+   "de": 118.347,
+   "ate": 123.372,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 245.417,
+   "de": 123.537,
+   "ate": 125.511,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 247.738,
+   "de": 125.618,
+   "ate": 132.094,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 254.799,
+   "de": 132.279,
+   "ate": 136.343,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 259.417,
+   "de": 136.497,
+   "ate": 139.553,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 262.81,
+   "de": 139.69,
+   "ate": 143.335,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 266.86,
+   "de": 143.5,
+   "ate": 147.034,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 270.767,
+   "de": 147.167,
+   "ate": 153.777,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 277.928,
+   "de": 153.928,
+   "ate": 157.037,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 281.402,
+   "de": 157.162,
+   "ate": 162.006,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_03.mp3",
+   "em": 286.85,
+   "de": 162.19,
+   "ate": 165.28,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_04.mp3",
+   "em": 290.42,
+   "de": 0.0,
+   "ate": 5.44,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 60
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/projeto-meridian/parte_05.mp3",
+   "em": 296.54,
+   "de": 0.0,
+   "ate": 2.0,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 299.02,
+   "de": 0.0,
+   "ate": 4.337,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 303.744,
+   "de": 4.524,
+   "ate": 8.381,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 308.097,
+   "de": 8.537,
+   "ate": 14.571,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 314.498,
+   "de": 14.758,
+   "ate": 20.353,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 320.417,
+   "de": 20.497,
+   "ate": 22.929,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 324.282,
+   "de": 23.322,
+   "ate": 26.808,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 67
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 328.118,
+   "de": 26.978,
+   "ate": 29.82,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 331.136,
+   "de": 29.916,
+   "ate": 35.726,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 337.28,
+   "de": 35.88,
+   "ate": 41.677,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 343.481,
+   "de": 41.741,
+   "ate": 46.549,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 348.677,
+   "de": 46.697,
+   "ate": 49.715,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 352.134,
+   "de": 49.854,
+   "ate": 52.203,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 354.815,
+   "de": 52.435,
+   "ate": 56.697,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 359.81,
+   "de": 56.91,
+   "ate": 60.138,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 363.532,
+   "de": 60.312,
+   "ate": 67.232,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 370.682,
+   "de": 67.382,
+   "ate": 69.43,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 77
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 373.19,
+   "de": 69.55,
+   "ate": 75.953,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 380.11,
+   "de": 76.11,
+   "ate": 80.573,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 385.051,
+   "de": 80.751,
+   "ate": 87.742,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 392.445,
+   "de": 87.905,
+   "ate": 91.437,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 396.278,
+   "de": 91.558,
+   "ate": 95.814,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 400.734,
+   "de": 95.934,
+   "ate": 101.0,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 406.541,
+   "de": 101.181,
+   "ate": 103.218,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 84
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 409.015,
+   "de": 103.335,
+   "ate": 109.13,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 85
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 416.537,
+   "de": 109.537,
+   "ate": 111.883,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 86
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 419.377,
+   "de": 112.057,
+   "ate": 117.757,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 87
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 425.609,
+   "de": 117.929,
+   "ate": 121.137,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 88
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 429.392,
+   "de": 121.292,
+   "ate": 127.586,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 89
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 436.279,
+   "de": 127.719,
+   "ate": 132.909,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 90
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 441.936,
+   "de": 133.056,
+   "ate": 137.565,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 91
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 446.958,
+   "de": 137.718,
+   "ate": 141.854,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 92
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 451.577,
+   "de": 141.977,
+   "ate": 145.415,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 93
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 455.517,
+   "de": 145.577,
+   "ate": 150.711,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 94
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 461.113,
+   "de": 150.833,
+   "ate": 157.485,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 95
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_06.flac",
+   "em": 468.37,
+   "de": 157.63,
+   "ate": 163.013,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 96
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 474.36,
+   "de": 0.0,
+   "ate": 4.318,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 97
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 479.102,
+   "de": 4.542,
+   "ate": 9.686,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 98
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 484.657,
+   "de": 9.897,
+   "ate": 17.001,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 99
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 493.408,
+   "de": 17.548,
+   "ate": 21.066,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 100
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 497.255,
+   "de": 21.235,
+   "ate": 25.671,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 101
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_07.mp3",
+   "em": 502.214,
+   "de": 25.834,
+   "ate": 29.178,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 102
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/projeto-meridian/parte_08.mp3",
+   "em": 506.16,
+   "de": 0.0,
+   "ate": 4.8,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 103
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 511.475,
+   "de": 0.035,
+   "ate": 5.525,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 104
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 517.385,
+   "de": 5.525,
+   "ate": 10.064,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 105
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 522.318,
+   "de": 10.338,
+   "ate": 12.527,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 106
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 524.76,
+   "de": 12.7,
+   "ate": 18.785,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 107
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 531.197,
+   "de": 18.897,
+   "ate": 24.424,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 108
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 537.205,
+   "de": 24.605,
+   "ate": 29.904,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 109
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 542.913,
+   "de": 30.073,
+   "ate": 33.181,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 110
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 546.617,
+   "de": 33.337,
+   "ate": 35.497,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 111
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 549.033,
+   "de": 35.673,
+   "ate": 38.773,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 112
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 552.497,
+   "de": 38.897,
+   "ate": 44.127,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 113
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 558.15,
+   "de": 44.35,
+   "ate": 49.819,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 114
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 565.225,
+   "de": 50.025,
+   "ate": 51.865,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 115
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 567.399,
+   "de": 51.959,
+   "ate": 54.619,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 116
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 570.419,
+   "de": 54.739,
+   "ate": 61.761,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 117
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 578.022,
+   "de": 61.902,
+   "ate": 65.939,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 118
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 582.517,
+   "de": 66.057,
+   "ate": 70.53,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 119
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 587.597,
+   "de": 70.697,
+   "ate": 73.526,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 120
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 590.914,
+   "de": 73.714,
+   "ate": 76.136,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 121
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 593.705,
+   "de": 76.265,
+   "ate": 80.275,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 122
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 597.847,
+   "de": 80.327,
+   "ate": 85.471,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 123
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 603.345,
+   "de": 85.645,
+   "ate": 89.096,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 124
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 607.224,
+   "de": 89.184,
+   "ate": 93.427,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 125
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 611.957,
+   "de": 93.617,
+   "ate": 98.09,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 126
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 617.002,
+   "de": 98.222,
+   "ate": 101.267,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 127
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 620.377,
+   "de": 101.357,
+   "ate": 105.646,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 128
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 624.957,
+   "de": 105.777,
+   "ate": 111.774,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 129
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 631.512,
+   "de": 111.912,
+   "ate": 114.306,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 130
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 634.311,
+   "de": 114.364,
+   "ate": 117.784,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 131
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_09.mp3",
+   "em": 638.338,
+   "de": 117.931,
+   "ate": 123.338,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 132
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/projeto-meridian/parte_10.mp3",
+   "em": 644.347,
+   "de": 0.0,
+   "ate": 2.4,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 133
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_11.mp3",
+   "em": 647.227,
+   "de": 0.0,
+   "ate": 4.426,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 134
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_11.mp3",
+   "em": 652.008,
+   "de": 4.761,
+   "ate": 10.891,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 135
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_11.mp3",
+   "em": 658.368,
+   "de": 11.121,
+   "ate": 14.026,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 136
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_11.mp3",
+   "em": 662.127,
+   "de": 14.36,
+   "ate": 19.822,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 137
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/projeto-meridian/parte_12.mp3",
+   "em": 668.187,
+   "de": 0.0,
+   "ate": 4.864,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 138
+  },
+  {
+   "quem": "nara",
+   "arquivo": "narracoes/projeto-meridian/parte_12.mp3",
+   "em": 673.423,
+   "de": 4.996,
+   "ate": 7.464,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 139
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 676.527,
+   "de": 0.0,
+   "ate": 3.399,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 140
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 680.425,
+   "de": 3.578,
+   "ate": 10.017,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 141
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 687.497,
+   "de": 10.19,
+   "ate": 15.521,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 142
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 693.491,
+   "de": 15.724,
+   "ate": 21.43,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 143
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 699.77,
+   "de": 21.63,
+   "ate": 27.529,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 144
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 706.471,
+   "de": 27.911,
+   "ate": 32.795,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 145
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 711.753,
+   "de": 32.993,
+   "ate": 35.729,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 146
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 715.12,
+   "de": 35.9,
+   "ate": 39.884,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 147
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 719.557,
+   "de": 39.977,
+   "ate": 43.119,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 148
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 723.355,
+   "de": 43.315,
+   "ate": 48.165,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 149
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 728.697,
+   "de": 48.337,
+   "ate": 53.031,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 150
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 733.579,
+   "de": 53.139,
+   "ate": 58.576,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 151
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 739.561,
+   "de": 58.701,
+   "ate": 61.165,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 152
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 742.554,
+   "de": 61.394,
+   "ate": 64.807,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 153
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 746.337,
+   "de": 64.937,
+   "ate": 69.134,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 154
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 751.08,
+   "de": 69.26,
+   "ate": 73.345,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 155
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 755.791,
+   "de": 73.498,
+   "ate": 76.361,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 156
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 758.837,
+   "de": 76.464,
+   "ate": 80.985,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 157
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 763.918,
+   "de": 81.185,
+   "ate": 83.714,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 158
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 766.71,
+   "de": 83.817,
+   "ate": 88.383,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 159
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 771.73,
+   "de": 88.497,
+   "ate": 94.165,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 160
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 777.829,
+   "de": 94.296,
+   "ate": 95.721,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 161
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 779.47,
+   "de": 95.857,
+   "ate": 103.165,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 162
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 787.183,
+   "de": 103.25,
+   "ate": 106.024,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 163
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 791.526,
+   "de": 106.233,
+   "ate": 110.496,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 164
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 796.114,
+   "de": 110.641,
+   "ate": 113.063,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 165
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 798.87,
+   "de": 113.217,
+   "ate": 116.59,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 166
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 802.503,
+   "de": 116.59,
+   "ate": 117.97,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 167
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 804.79,
+   "de": 118.177,
+   "ate": 120.813,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 168
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 808.894,
+   "de": 120.981,
+   "ate": 122.406,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 169
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 810.703,
+   "de": 122.51,
+   "ate": 126.657,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 170
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 815.23,
+   "de": 126.777,
+   "ate": 130.973,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 171
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 819.647,
+   "de": 131.114,
+   "ate": 136.144,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 172
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 825.232,
+   "de": 136.279,
+   "ate": 142.398,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 173
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 831.91,
+   "de": 142.537,
+   "ate": 146.486,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 174
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 836.312,
+   "de": 146.619,
+   "ate": 151.509,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 175
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_13.flac",
+   "em": 841.61,
+   "de": 151.597,
+   "ate": 154.48,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 176
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_14.mp3",
+   "em": 845.073,
+   "de": 0.0,
+   "ate": 4.679,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 177
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_14.mp3",
+   "em": 850.27,
+   "de": 4.937,
+   "ate": 10.346,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 178
+  },
+  {
+   "quem": "teo",
+   "arquivo": "narracoes/projeto-meridian/parte_15.mp3",
+   "em": 856.337,
+   "de": 0.004,
+   "ate": 1.12,
+   "jeito": "narracao",
+   "lado": -0.06,
+   "cena": 179
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 857.853,
+   "de": 0.0,
+   "ate": 3.25,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 180
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 861.472,
+   "de": 3.519,
+   "ate": 9.748,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 181
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 868.085,
+   "de": 9.892,
+   "ate": 10.672,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 182
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 869.316,
+   "de": 10.963,
+   "ate": 15.617,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 183
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 874.315,
+   "de": 15.862,
+   "ate": 19.968,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 184
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 878.846,
+   "de": 20.193,
+   "ate": 22.929,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 185
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 882.13,
+   "de": 23.177,
+   "ate": 27.101,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 186
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 886.46,
+   "de": 27.267,
+   "ate": 32.506,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 187
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 891.929,
+   "de": 32.656,
+   "ate": 38.835,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 188
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 898.47,
+   "de": 39.017,
+   "ate": 43.71,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 189
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 903.51,
+   "de": 43.817,
+   "ate": 49.136,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 190
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 909.114,
+   "de": 49.261,
+   "ate": 51.983,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 191
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 912.589,
+   "de": 52.316,
+   "ate": 53.995,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 192
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 914.727,
+   "de": 54.154,
+   "ate": 58.552,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 193
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 919.521,
+   "de": 58.708,
+   "ate": 61.268,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 194
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 922.307,
+   "de": 61.354,
+   "ate": 66.282,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 195
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 927.563,
+   "de": 66.51,
+   "ate": 71.702,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 196
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 933.011,
+   "de": 71.878,
+   "ate": 77.327,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 197
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 938.987,
+   "de": 77.434,
+   "ate": 80.113,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 198
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 942.059,
+   "de": 80.266,
+   "ate": 84.457,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 199
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 947.763,
+   "de": 84.71,
+   "ate": 87.003,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 200
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 950.43,
+   "de": 87.137,
+   "ate": 92.86,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 201
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 956.562,
+   "de": 93.069,
+   "ate": 96.856,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 202
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 960.775,
+   "de": 97.022,
+   "ate": 102.841,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 203
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 966.993,
+   "de": 103.0,
+   "ate": 107.069,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 204
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 971.293,
+   "de": 107.14,
+   "ate": 113.555,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 205
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 977.93,
+   "de": 113.697,
+   "ate": 116.27,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 206
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 980.978,
+   "de": 116.445,
+   "ate": 119.776,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 207
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 984.55,
+   "de": 119.937,
+   "ate": 123.797,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 208
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 988.67,
+   "de": 123.977,
+   "ate": 126.979,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 209
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 992.03,
+   "de": 127.237,
+   "ate": 133.34,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 210
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 998.499,
+   "de": 133.466,
+   "ate": 136.24,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 211
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1001.634,
+   "de": 136.421,
+   "ate": 141.758,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 212
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1007.451,
+   "de": 141.938,
+   "ate": 147.05,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 213
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1012.836,
+   "de": 147.163,
+   "ate": 150.134,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 214
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1016.413,
+   "de": 150.38,
+   "ate": 153.646,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 215
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1020.189,
+   "de": 153.796,
+   "ate": 157.588,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 216
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_16.mp3",
+   "em": 1024.373,
+   "de": 157.78,
+   "ate": 163.235,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 217
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_17.mp3",
+   "em": 1030.453,
+   "de": 0.0,
+   "ate": 5.235,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 218
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_17.mp3",
+   "em": 1036.187,
+   "de": 5.474,
+   "ate": 8.031,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 219
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_17.mp3",
+   "em": 1039.33,
+   "de": 8.297,
+   "ate": 12.8,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 220
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/projeto-meridian/parte_18.mp3",
+   "em": 1044.513,
+   "de": 0.0,
+   "ate": 2.309,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 221
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1047.313,
+   "de": 0.0,
+   "ate": 6.383,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 222
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1053.946,
+   "de": 6.553,
+   "ate": 9.128,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 223
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1057.049,
+   "de": 9.309,
+   "ate": 13.999,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 224
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1062.209,
+   "de": 14.149,
+   "ate": 17.454,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 225
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1065.962,
+   "de": 17.582,
+   "ate": 21.301,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 226
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1070.317,
+   "de": 21.417,
+   "ate": 23.081,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 227
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1072.477,
+   "de": 23.217,
+   "ate": 27.384,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 228
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1077.165,
+   "de": 27.545,
+   "ate": 30.423,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 229
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1081.786,
+   "de": 30.606,
+   "ate": 34.773,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 230
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1086.542,
+   "de": 34.942,
+   "ate": 40.869,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 231
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1092.937,
+   "de": 40.99,
+   "ate": 46.041,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 232
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1098.409,
+   "de": 46.162,
+   "ate": 51.594,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 233
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1104.143,
+   "de": 51.696,
+   "ate": 54.24,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 234
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1107.179,
+   "de": 54.372,
+   "ate": 60.472,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 235
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1113.767,
+   "de": 60.62,
+   "ate": 63.942,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 236
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1117.404,
+   "de": 64.017,
+   "ate": 67.284,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 237
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1120.969,
+   "de": 67.342,
+   "ate": 73.828,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 238
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1127.957,
+   "de": 73.95,
+   "ate": 79.965,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 239
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1134.664,
+   "de": 80.137,
+   "ate": 81.783,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 240
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1136.718,
+   "de": 81.871,
+   "ate": 84.67,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 241
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1139.837,
+   "de": 84.67,
+   "ate": 87.685,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 242
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1143.397,
+   "de": 87.87,
+   "ate": 88.899,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 243
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1145.267,
+   "de": 89.04,
+   "ate": 90.732,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 244
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1147.391,
+   "de": 90.844,
+   "ate": 94.101,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 245
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1151.085,
+   "de": 94.218,
+   "ate": 99.939,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 246
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1157.361,
+   "de": 100.034,
+   "ate": 105.321,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 247
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1163.028,
+   "de": 105.341,
+   "ate": 109.491,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 248
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1167.631,
+   "de": 109.584,
+   "ate": 111.675,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 249
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1170.303,
+   "de": 111.856,
+   "ate": 115.602,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 250
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1174.39,
+   "de": 115.703,
+   "ate": 120.094,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 251
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1179.237,
+   "de": 120.21,
+   "ate": 123.936,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 252
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1183.212,
+   "de": 124.025,
+   "ate": 128.117,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 253
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1187.747,
+   "de": 128.26,
+   "ate": 136.178,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 254
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1196.099,
+   "de": 136.292,
+   "ate": 140.074,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 255
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1200.357,
+   "de": 140.19,
+   "ate": 143.748,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 256
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1204.637,
+   "de": 143.95,
+   "ate": 148.613,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 257
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1209.676,
+   "de": 148.696,
+   "ate": 153.109,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 258
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_19.flac",
+   "em": 1214.66,
+   "de": 153.26,
+   "ate": 157.36,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 259
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1219.24,
+   "de": 0.0,
+   "ate": 5.704,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 260
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1225.536,
+   "de": 5.896,
+   "ate": 10.366,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 261
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1230.387,
+   "de": 10.507,
+   "ate": 17.258,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 262
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1237.537,
+   "de": 17.457,
+   "ate": 22.723,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 263
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1244.417,
+   "de": 22.937,
+   "ate": 26.498,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 264
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1248.349,
+   "de": 26.669,
+   "ate": 30.055,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 265
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1251.944,
+   "de": 30.184,
+   "ate": 35.021,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 266
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1256.942,
+   "de": 35.102,
+   "ate": 39.055,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 267
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1261.259,
+   "de": 39.179,
+   "ate": 41.274,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 268
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1263.737,
+   "de": 41.417,
+   "ate": 49.576,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 269
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1272.269,
+   "de": 49.709,
+   "ate": 53.806,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 270
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1276.895,
+   "de": 53.935,
+   "ate": 58.344,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 271
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1281.859,
+   "de": 58.479,
+   "ate": 62.616,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 272
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1286.432,
+   "de": 62.732,
+   "ate": 66.12,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 273
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1290.162,
+   "de": 66.222,
+   "ate": 68.565,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 274
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1292.811,
+   "de": 68.711,
+   "ate": 74.377,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 275
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1298.786,
+   "de": 74.506,
+   "ate": 79.185,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 276
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1303.829,
+   "de": 79.309,
+   "ate": 85.671,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 277
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1310.74,
+   "de": 85.78,
+   "ate": 88.293,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 278
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1313.545,
+   "de": 88.345,
+   "ate": 91.373,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 279
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1316.873,
+   "de": 91.433,
+   "ate": 96.027,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 280
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1321.772,
+   "de": 96.172,
+   "ate": 99.458,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 281
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1325.63,
+   "de": 99.59,
+   "ate": 101.751,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 282
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1328.137,
+   "de": 101.857,
+   "ate": 107.11,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 283
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1333.62,
+   "de": 107.26,
+   "ate": 111.382,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 284
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1338.057,
+   "de": 111.457,
+   "ate": 116.831,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 285
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1345.017,
+   "de": 117.057,
+   "ate": 120.073,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 286
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1348.453,
+   "de": 120.253,
+   "ate": 124.323,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 287
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1352.882,
+   "de": 124.442,
+   "ate": 128.586,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 288
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1357.276,
+   "de": 128.676,
+   "ate": 133.391,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 289
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1362.395,
+   "de": 133.595,
+   "ate": 137.689,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 290
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1366.828,
+   "de": 137.788,
+   "ate": 142.975,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 291
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1372.46,
+   "de": 143.1,
+   "ate": 148.523,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 292
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1378.315,
+   "de": 148.635,
+   "ate": 151.489,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 293
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_20.mp3",
+   "em": 1381.637,
+   "de": 151.597,
+   "ate": 156.316,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 294
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/projeto-meridian/parte_21.mp3",
+   "em": 1387.86,
+   "de": 0.0,
+   "ate": 2.0,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 295
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1390.34,
+   "de": 0.0,
+   "ate": 2.878,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 296
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1393.703,
+   "de": 3.063,
+   "ate": 5.07,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 297
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1395.954,
+   "de": 5.234,
+   "ate": 9.171,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 298
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1400.287,
+   "de": 9.327,
+   "ate": 13.941,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 299
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1405.257,
+   "de": 14.097,
+   "ate": 17.914,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 300
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1409.377,
+   "de": 18.057,
+   "ate": 21.526,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 301
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1413.507,
+   "de": 21.867,
+   "ate": 24.337,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 302
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1416.239,
+   "de": 24.519,
+   "ate": 30.878,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 303
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1422.977,
+   "de": 31.017,
+   "ate": 34.565,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 304
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1427.017,
+   "de": 34.697,
+   "ate": 38.497,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 305
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1431.27,
+   "de": 38.59,
+   "ate": 40.619,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 306
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1433.597,
+   "de": 40.817,
+   "ate": 44.62,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 307
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1437.67,
+   "de": 44.67,
+   "ate": 48.647,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 308
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1442.107,
+   "de": 48.807,
+   "ate": 52.024,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 309
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1445.857,
+   "de": 52.337,
+   "ate": 55.503,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 310
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1449.416,
+   "de": 55.656,
+   "ate": 60.471,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 311
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1454.737,
+   "de": 60.617,
+   "ate": 63.355,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 312
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1457.817,
+   "de": 63.457,
+   "ate": 69.58,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 313
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1464.36,
+   "de": 69.58,
+   "ate": 75.615,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 314
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1470.757,
+   "de": 75.737,
+   "ate": 80.307,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 315
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1475.695,
+   "de": 80.435,
+   "ate": 84.902,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 316
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1480.65,
+   "de": 85.07,
+   "ate": 90.113,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 317
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1486.089,
+   "de": 90.189,
+   "ate": 94.014,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 318
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1490.483,
+   "de": 94.11,
+   "ate": 98.731,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 319
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1495.59,
+   "de": 98.857,
+   "ate": 100.996,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 320
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1498.243,
+   "de": 101.15,
+   "ate": 106.587,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 321
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1504.316,
+   "de": 106.75,
+   "ate": 112.511,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 322
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1510.544,
+   "de": 112.618,
+   "ate": 117.937,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 323
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1516.403,
+   "de": 118.057,
+   "ate": 122.529,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 324
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1522.634,
+   "de": 122.868,
+   "ate": 124.937,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 325
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/remendo/parte_22.flac",
+   "em": 1525.042,
+   "de": 125.096,
+   "ate": 131.996,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 326
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/projeto-meridian/parte_23.mp3",
+   "em": 1532.426,
+   "de": 0.0,
+   "ate": 3.156,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 327
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1536.106,
+   "de": 0.0,
+   "ate": 3.474,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 328
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1540.123,
+   "de": 3.657,
+   "ate": 6.169,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 329
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1543.11,
+   "de": 6.324,
+   "ate": 10.418,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 330
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1547.687,
+   "de": 10.581,
+   "ate": 14.065,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 331
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1551.717,
+   "de": 14.251,
+   "ate": 19.291,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 332
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1557.246,
+   "de": 19.42,
+   "ate": 21.796,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 333
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1560.163,
+   "de": 21.977,
+   "ate": 25.936,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 334
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1564.803,
+   "de": 26.097,
+   "ate": 30.814,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 335
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1569.969,
+   "de": 30.99,
+   "ate": 32.997,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 336
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1572.869,
+   "de": 33.23,
+   "ate": 35.77,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 337
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1575.628,
+   "de": 35.989,
+   "ate": 42.163,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 338
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1582.147,
+   "de": 42.268,
+   "ate": 43.541,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 339
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1583.664,
+   "de": 43.705,
+   "ate": 48.152,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 340
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1588.618,
+   "de": 48.299,
+   "ate": 52.187,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 341
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1592.776,
+   "de": 52.297,
+   "ate": 55.901,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 342
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1596.816,
+   "de": 56.057,
+   "ate": 59.086,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 343
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1600.066,
+   "de": 59.147,
+   "ate": 65.986,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 344
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1607.593,
+   "de": 66.134,
+   "ate": 68.779,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 345
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1610.399,
+   "de": 68.86,
+   "ate": 72.382,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 346
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1614.447,
+   "de": 72.588,
+   "ate": 77.112,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 347
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1619.316,
+   "de": 77.217,
+   "ate": 79.87,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 348
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1622.216,
+   "de": 79.87,
+   "ate": 83.513,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 349
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1626.657,
+   "de": 83.711,
+   "ate": 89.085,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 350
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1632.243,
+   "de": 89.217,
+   "ate": 94.863,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 351
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1638.508,
+   "de": 95.022,
+   "ate": 97.362,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 352
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1641.108,
+   "de": 97.462,
+   "ate": 102.199,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 353
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1647.368,
+   "de": 102.342,
+   "ate": 104.184,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 354
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1649.559,
+   "de": 104.333,
+   "ate": 108.969,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 355
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1654.48,
+   "de": 109.054,
+   "ate": 112.464,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 356
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1658.376,
+   "de": 112.59,
+   "ate": 115.65,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 357
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_24.mp3",
+   "em": 1662.036,
+   "de": 115.87,
+   "ate": 122.238,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 358
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/projeto-meridian/parte_25.mp3",
+   "em": 1669.086,
+   "de": 0.0,
+   "ate": 3.84,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 359
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/projeto-meridian/parte_26.mp3",
+   "em": 1673.406,
+   "de": 0.0,
+   "ate": 3.2,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 360
+  },
+  {
+   "quem": "nino",
+   "arquivo": "narracoes/projeto-meridian/parte_27.mp3",
+   "em": 1677.186,
+   "de": 0.0,
+   "ate": 4.462,
+   "jeito": "narracao",
+   "lado": 0.12,
+   "cena": 361
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/projeto-meridian/parte_28.mp3",
+   "em": 1682.346,
+   "de": 0.0,
+   "ate": 5.675,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 362
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "espaco",
+   "de": 0,
+   "ate": 5.717,
+   "nivel": -4
+  },
+  {
+   "nome": "plateia",
+   "de": 5.717,
+   "ate": 19.933,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 19.933,
+   "ate": 25.117,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 25.117,
+   "ate": 30.933,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 30.933,
+   "ate": 42.867,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 42.867,
+   "ate": 44.9,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 44.9,
+   "ate": 50.317,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 50.317,
+   "ate": 54.817,
+   "nivel": 0
+  },
+  {
+   "nome": "estudio",
+   "de": 54.817,
+   "ate": 112.783,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 112.783,
+   "ate": 117.783,
+   "nivel": -10
+  },
+  {
+   "nome": "espaco",
+   "de": 117.783,
+   "ate": 122.883,
+   "nivel": -4
+  },
+  {
+   "nome": "rua",
+   "de": 122.883,
+   "ate": 133.317,
+   "nivel": -10
+  },
+  {
+   "nome": "plateia",
+   "de": 133.317,
+   "ate": 137.917,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 137.917,
+   "ate": 176.7,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 176.7,
+   "ate": 180.083,
+   "nivel": -4
+  },
+  {
+   "nome": "rua",
+   "de": 180.083,
+   "ate": 189.183,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 189.183,
+   "ate": 239.733,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 239.733,
+   "ate": 245.233,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 245.233,
+   "ate": 259.233,
+   "nivel": -3
+  },
+  {
+   "nome": "plateia",
+   "de": 259.233,
+   "ate": 262.633,
+   "nivel": -11
+  },
+  {
+   "nome": "rua",
+   "de": 262.633,
+   "ate": 286.667,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 286.667,
+   "ate": 324.083,
+   "nivel": -3
+  },
+  {
+   "nome": "plateia",
+   "de": 324.083,
+   "ate": 327.933,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 327.933,
+   "ate": 359.7,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 359.7,
+   "ate": 363.383,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 363.383,
+   "ate": 416.367,
+   "nivel": -3
+  },
+  {
+   "nome": "plateia",
+   "de": 416.367,
+   "ate": 419.233,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 419.233,
+   "ate": 446.8,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 446.8,
+   "ate": 451.4,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 451.4,
+   "ate": 455.3,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 455.3,
+   "ate": 460.917,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 460.917,
+   "ate": 474.117,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 474.117,
+   "ate": 478.883,
+   "nivel": -10
+  },
+  {
+   "nome": "espaco",
+   "de": 478.883,
+   "ate": 484.433,
+   "nivel": -4
+  },
+  {
+   "nome": "mar",
+   "de": 484.433,
+   "ate": 493.217,
+   "nivel": -10
+  },
+  {
+   "nome": "plateia",
+   "de": 493.217,
+   "ate": 497.133,
+   "nivel": -11
+  },
+  {
+   "nome": "rua",
+   "de": 497.133,
+   "ate": 505.933,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 505.933,
+   "ate": 522.133,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 522.133,
+   "ate": 524.533,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 524.533,
+   "ate": 546.4,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 546.4,
+   "ate": 552.317,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 552.317,
+   "ate": 565.033,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 565.033,
+   "ate": 570.233,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 570.233,
+   "ate": 582.3,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 582.3,
+   "ate": 587.383,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 587.383,
+   "ate": 590.717,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 590.717,
+   "ate": 593.517,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 593.517,
+   "ate": 611.783,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 611.783,
+   "ate": 616.783,
+   "nivel": -10
+  },
+  {
+   "nome": "biblioteca",
+   "de": 616.783,
+   "ate": 624.7,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 624.7,
+   "ate": 647.033,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 647.033,
+   "ate": 661.933,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 661.933,
+   "ate": 680.283,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 680.283,
+   "ate": 693.333,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 693.333,
+   "ate": 706.233,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 706.233,
+   "ate": 733.4,
+   "nivel": -4
+  },
+  {
+   "nome": "biblioteca",
+   "de": 733.4,
+   "ate": 739.417,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 739.417,
+   "ate": 742.367,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 742.367,
+   "ate": 746.117,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 746.117,
+   "ate": 750.933,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 750.933,
+   "ate": 771.55,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 771.55,
+   "ate": 777.7,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 777.7,
+   "ate": 779.3,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 779.3,
+   "ate": 787.05,
+   "nivel": -4
+  },
+  {
+   "nome": "biblioteca",
+   "de": 787.05,
+   "ate": 791.367,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 791.367,
+   "ate": 804.617,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 804.617,
+   "ate": 808.717,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 808.717,
+   "ate": 850.05,
+   "nivel": -3
+  },
+  {
+   "nome": "plateia",
+   "de": 850.05,
+   "ate": 856.117,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 856.117,
+   "ate": 857.667,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 857.667,
+   "ate": 861.233,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 861.233,
+   "ate": 938.833,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 938.833,
+   "ate": 947.617,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 947.617,
+   "ate": 956.367,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 956.367,
+   "ate": 960.55,
+   "nivel": -10
+  },
+  {
+   "nome": "biblioteca",
+   "de": 960.55,
+   "ate": 966.8,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 966.8,
+   "ate": 1016.267,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1016.267,
+   "ate": 1020.033,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1020.033,
+   "ate": 1276.717,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1276.717,
+   "ate": 1281.7,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1281.7,
+   "ate": 1325.4,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1325.4,
+   "ate": 1333.4,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1333.4,
+   "ate": 1344.833,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1344.833,
+   "ate": 1348.2,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1348.2,
+   "ate": 1362.233,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1362.233,
+   "ate": 1369.333,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1369.333,
+   "ate": 1372.317,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1372.317,
+   "ate": 1378.167,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1378.167,
+   "ate": 1390.133,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1390.133,
+   "ate": 1393.517,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1393.517,
+   "ate": 1413.317,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1413.317,
+   "ate": 1416.033,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1416.033,
+   "ate": 1445.683,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1445.683,
+   "ate": 1449.2,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1449.2,
+   "ate": 1464.383,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1464.383,
+   "ate": 1470.533,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1470.533,
+   "ate": 1504.15,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1504.15,
+   "ate": 1510.367,
+   "nivel": -4
+  },
+  {
+   "nome": "rua",
+   "de": 1510.367,
+   "ate": 1516.267,
+   "nivel": -10
+  },
+  {
+   "nome": "espaco",
+   "de": 1516.267,
+   "ate": 1522.483,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1522.483,
+   "ate": 1532.183,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1532.183,
+   "ate": 1539.95,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1539.95,
+   "ate": 1542.95,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1542.95,
+   "ate": 1547.5,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1547.5,
+   "ate": 1581.967,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 1581.967,
+   "ate": 1607.383,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1607.383,
+   "ate": 1682.15,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1682.15,
+   "ate": 1697.017,
+   "nivel": -10
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "suspense",
+   "de": 0.15,
+   "ate": 30.633,
+   "forca": [
+    0.26,
+    0.44
+   ],
+   "marcos": [
+    10.533,
+    16.067,
+    19.933,
+    25.117
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 30.933,
+   "ate": 50.167,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    37.317,
+    42.867,
+    44.9
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 50.317,
+   "ate": 54.817,
+   "forca": 0.8,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "curioso",
+   "de": 54.917,
+   "ate": 117.483,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    60.5,
+    69.467,
+    84.8,
+    97.167,
+    109.083
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 117.783,
+   "ate": 176.4,
+   "forca": [
+    0.24,
+    0.44
+   ],
+   "marcos": [
+    122.883,
+    137.917,
+    150.483,
+    155.5,
+    164.783
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 176.7,
+   "ate": 228.917,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    180.083,
+    189.183,
+    202.433,
+    213.367
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 229.217,
+   "ate": 298.567,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    245.233,
+    259.233,
+    270.567,
+    277.767
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 298.817,
+   "ate": 323.783,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    307.883,
+    314.3,
+    320.233
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 324.083,
+   "ate": 359.4,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    327.933,
+    337.083,
+    343.333,
+    348.467,
+    351.967
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 359.7,
+   "ate": 416.067,
+   "forca": [
+    0.3,
+    0.52
+   ],
+   "marcos": [
+    363.383,
+    373.0,
+    384.867,
+    396.167,
+    406.367
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 416.367,
+   "ate": 441.467,
+   "forca": [
+    0.3,
+    0.46
+   ],
+   "marcos": [
+    419.233,
+    429.217,
+    436.117
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tecnico",
+   "de": 441.767,
+   "ate": 467.917,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    446.8,
+    451.4,
+    455.3,
+    460.917
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 468.217,
+   "ate": 492.917,
+   "forca": [
+    0.3,
+    0.46
+   ],
+   "marcos": [
+    474.117,
+    478.883,
+    484.433
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 493.217,
+   "ate": 524.233,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    497.133,
+    502.017,
+    507.433,
+    517.217,
+    522.133
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 524.533,
+   "ate": 564.733,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    537.0,
+    546.4,
+    552.317,
+    557.967
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 565.033,
+   "ate": 611.483,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    570.233,
+    577.8,
+    582.3,
+    590.717,
+    593.517,
+    607.083
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 611.783,
+   "ate": 646.783,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    616.783,
+    624.7,
+    634.167,
+    638.133
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 647.033,
+   "ate": 661.633,
+   "forca": [
+    0.28,
+    0.44
+   ],
+   "marcos": [
+    651.8
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 661.933,
+   "ate": 705.933,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    667.967,
+    669.517,
+    680.283,
+    693.333,
+    699.6
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "espaco",
+   "de": 706.233,
+   "ate": 742.067,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    714.933,
+    723.2,
+    728.517,
+    733.4,
+    739.417
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 742.367,
+   "ate": 763.467,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    746.117,
+    750.933,
+    755.6
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "epoca",
+   "de": 763.767,
+   "ate": 791.067,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    771.55,
+    777.7,
+    779.3,
+    787.05
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 791.367,
+   "ate": 808.417,
+   "forca": [
+    0.3,
+    0.54
+   ],
+   "marcos": [
+    795.95,
+    798.7,
+    804.617
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 808.717,
+   "ate": 857.417,
+   "forca": [
+    0.28,
+    0.52
+   ],
+   "marcos": [
+    815.017,
+    819.5,
+    825.117,
+    831.767,
+    844.833,
+    850.05
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 857.667,
+   "ate": 867.463,
+   "forca": [
+    0.22,
+    0.32
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 869.393,
+   "ate": 897.95,
+   "forca": [
+    0.26,
+    0.46
+   ],
+   "marcos": [
+    874.133,
+    881.917,
+    891.75
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 898.25,
+   "ate": 927.067,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    903.3,
+    912.433,
+    914.567
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 927.367,
+   "ate": 947.317,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    932.817,
+    938.833
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 947.617,
+   "ate": 984.067,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    956.367,
+    960.55,
+    966.8,
+    980.85
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 984.367,
+   "ate": 1015.967,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    991.833,
+    1001.45,
+    1007.267
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 1016.267,
+   "ate": 1046.867,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    1020.033,
+    1030.217,
+    1036.0
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 1047.117,
+   "ate": 1081.317,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    1062.067,
+    1070.183
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 1081.617,
+   "ate": 1134.233,
+   "forca": [
+    0.23,
+    0.37
+   ],
+   "marcos": [
+    1092.8,
+    1104.05,
+    1107.0,
+    1113.55,
+    1127.883
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1134.533,
+   "ate": 1142.837,
+   "forca": [
+    0.34,
+    0.62
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1144.897,
+   "ate": 1169.833,
+   "forca": [
+    0.24,
+    0.42
+   ],
+   "marcos": [
+    1150.95,
+    1157.2,
+    1167.45
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1170.133,
+   "ate": 1214.217,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    1179.033,
+    1187.567,
+    1204.533
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 1214.517,
+   "ate": 1243.9,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    1225.317
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 1244.2,
+   "ate": 1298.3,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    1251.767,
+    1261.033,
+    1276.717,
+    1281.7,
+    1289.933
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 1298.6,
+   "ate": 1344.533,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    1310.567,
+    1325.4,
+    1333.4
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 1344.833,
+   "ate": 1361.933,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    1348.2
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 1362.233,
+   "ate": 1387.333,
+   "forca": [
+    0.28,
+    0.44
+   ],
+   "marcos": [
+    1369.333,
+    1372.317,
+    1378.167,
+    1381.433
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 1390.133,
+   "ate": 1413.017,
+   "forca": [
+    0.28,
+    0.46
+   ],
+   "marcos": [
+    1393.517,
+    1400.083,
+    1405.083,
+    1409.167
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1413.317,
+   "ate": 1445.383,
+   "forca": [
+    0.28,
+    0.48
+   ],
+   "marcos": [
+    1416.033,
+    1426.833,
+    1433.417,
+    1441.933
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1445.683,
+   "ate": 1503.85,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    1449.2,
+    1457.633,
+    1464.383,
+    1470.533,
+    1475.5,
+    1480.533,
+    1490.317,
+    1498.1
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 1504.15,
+   "ate": 1522.183,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    1510.367,
+    1516.267
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 1522.483,
+   "ate": 1564.333,
+   "forca": [
+    0.28,
+    0.5
+   ],
+   "marcos": [
+    1524.9,
+    1527.783,
+    1535.867,
+    1542.95,
+    1551.5,
+    1557.067,
+    1559.983
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 1564.633,
+   "ate": 1575.283,
+   "forca": [
+    0.28,
+    0.44
+   ],
+   "marcos": [
+    1572.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 1575.483,
+   "ate": 1607.083,
+   "forca": [
+    0.26,
+    0.48
+   ],
+   "marcos": [
+    1581.967,
+    1592.567,
+    1596.6
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 1607.383,
+   "ate": 1646.883,
+   "forca": [
+    0.3,
+    0.6
+   ],
+   "marcos": [
+    1614.333,
+    1619.133,
+    1626.467,
+    1638.333
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "curioso",
+   "de": 1647.183,
+   "ate": 1681.9,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [
+    1661.967,
+    1668.867,
+    1676.983
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 1682.15,
+   "ate": 1692.023,
+   "forca": [
+    0.42,
+    0.55
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "curioso",
+   "de": 1692.123,
+   "ate": 1696.923,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "ar-sobe",
+   "t": 0.75,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 5.84,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 10.733,
+   "nivel": 4,
+   "lado": 0.2,
+   "cena": false,
+   "dur": 3.4
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 13.125,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 16.8,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 20.053,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 25.867,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 31.143,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 33.243,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 43.117,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 46.505,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 55.91,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 58.27,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 64.38,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 71.3,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 74.84,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 79.02,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 82.145,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 88.286,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 91.42,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 100.03,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 101.8,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 106.85,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 113.11,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 118.533,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 123.143,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 135.755,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 137.455,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 145.137,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 151.435,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 153.75,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 158.485,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 163.46,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 165.67,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 169.035,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 172.555,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 178.745,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 182.775,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 185.179,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "pagina",
+   "t": 200.084,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 203.43,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 209.94,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 211.88,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 223.76,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "botao",
+   "t": 225.95,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 233.239,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 237.209,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 242.84,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 244.02,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 247.92,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 251.475,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 261.144,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 274.25,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 275.959,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 279.834,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 288.529,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 292.34,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 301.574,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 304.639,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 314.56,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 317.464,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 318.539,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 321.075,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 322.199,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 326.774,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 331.044,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 332.984,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 337.759,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 341.254,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 345.184,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 349.239,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 352.237,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 354.664,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 355.649,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 360.45,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 365.604,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 370.864,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 376.029,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 385.159,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 388.194,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 390.339,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 393.974,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 402.329,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 410.984,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 417.709,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 421.459,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 426.549,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 429.467,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 434.124,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 437.319,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 441.887,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 445.149,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 448.159,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 456.05,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 458.834,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 464.844,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 470.839,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 472.894,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 479.633,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 484.553,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 487.789,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 493.344,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 498.514,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 502.199,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 504.439,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 507.633,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 512.469,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 515.249,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 517.59,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 519.794,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 522.383,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque",
+   "t": 524.783,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 529.009,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 530.029,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 534.629,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 537.27,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 539.469,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 549.019,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 553.519,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 555.959,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 559.119,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 561.119,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 568.309,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 570.434,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 572.064,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 574.569,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 582.679,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 587.503,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 591.467,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 600.529,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 603.999,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 608.909,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 613.209,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 620.549,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 622.684,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 626.964,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 628.919,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 631.617,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 632.284,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 634.846,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 640.826,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 647.746,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 651.916,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 655.271,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "ar-fino",
+   "t": 662.053,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 666.666,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 670.626,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 680.403,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 684.996,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 693.593,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 695.591,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 699.72,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 702.929,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 706.983,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 713.134,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 715.064,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 720.219,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 723.95,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 729.267,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 733.65,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 737.014,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 746.437,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 752.719,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 758.757,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 769.107,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 772.3,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 777.95,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 780.05,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 787.35,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 799.542,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 802.393,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 806.252,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 812.332,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 815.437,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 821.422,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 826.107,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 829.431,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 838.431,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 843.166,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 846.401,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 851.871,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 857.867,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 862.416,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 868.162,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 870.472,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 873.457,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 875.132,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 877.117,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 887.016,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 892.11,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 895.197,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 900.702,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "botao",
+   "t": 905.927,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 908.032,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 910.631,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 912.633,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 920.176,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 922.213,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 928.696,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 933.846,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "papel",
+   "t": 941.836,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 947.887,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 951.941,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 955.046,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 961.511,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 970.081,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 973.581,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 975.241,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 978.591,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 982.681,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 995.611,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1000.376,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1002.901,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1004.511,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1007.787,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1009.641,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1013.826,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1016.376,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 1024.353,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1028.016,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1033.576,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1036.32,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1039.331,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "trava",
+   "t": 1041.481,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1048.546,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque",
+   "t": 1052.176,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1054.991,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1057.613,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1062.317,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1070.563,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1075.158,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1084.608,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 1086.673,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 1092.91,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1095.37,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "caneta-risco",
+   "t": 1098.387,
+   "nivel": 1,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1104.13,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1105.715,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1109.305,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1114.945,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1123.665,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1129.14,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1132.195,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 1134.833,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false,
+   "dur": 3.6
+  },
+  {
+   "nome": "botao",
+   "t": 1136.835,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1139.965,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1143.387,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1145.65,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1147.327,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1151.21,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1153.375,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 1159.685,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1163.685,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1168.8,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1172.92,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1174.205,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 1183.685,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 1192.06,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1200.935,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1204.803,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1207.345,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1209.923,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1211.528,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1217.758,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 1223.193,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1228.698,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1230.523,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1233.973,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1238.223,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1249.343,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1254.333,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 1257.228,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1266.458,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1273.833,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1277.017,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "grave-cai",
+   "t": 1280.657,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1283.997,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1287.773,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1293.192,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1297.323,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1302.152,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 1305.108,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1309.233,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1313.407,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 1317.997,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "pagina",
+   "t": 1331.587,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 1334.913,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1338.452,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1341.467,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1345.583,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1349.172,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 1354.797,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1359.832,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1364.398,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1370.233,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1373.027,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1376.442,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1378.317,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1379.468,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1382.987,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1391.002,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1393.717,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1395.867,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1400.997,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1402.972,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1405.403,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1407.772,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1409.387,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1410.417,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1413.517,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1416.312,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1420.412,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1427.737,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1432.017,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1433.737,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1437.72,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1442.103,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "cascalho",
+   "t": 1445.933,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.4
+  },
+  {
+   "nome": "papel",
+   "t": 1451.477,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 1454.847,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1457.903,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1460.597,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1462.357,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1465.133,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1470.743,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1472.692,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1476.927,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1481.557,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1486.187,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1490.637,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1493.77,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1495.715,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1498.37,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1500.2,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1504.9,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1508.688,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1513.663,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 1517.017,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 1519.363,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1523.163,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1525.398,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1530.123,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1532.933,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 1536.617,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1540.508,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1541.283,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1543.278,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1547.75,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1551.7,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1555.288,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1558.818,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1561.648,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1565.333,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1568.058,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1569.896,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1572.917,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1573.986,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1575.743,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "tecla",
+   "t": 1579.306,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1582.267,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1584.906,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1589.776,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1594.466,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "papel",
+   "t": 1596.9,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 1601.776,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 1610.249,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1612.046,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1614.479,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1619.229,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1622.169,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1623.923,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1628.188,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1630.183,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1633.573,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1639.478,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1641.143,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1643.323,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1649.388,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "papel",
+   "t": 1654.386,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 1658.233,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1663.208,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 1682.35,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 44.69,
+   "ate": 45.08
+  },
+  {
+   "de": 112.53,
+   "ate": 112.92
+  },
+  {
+   "de": 802.143,
+   "ate": 802.533
+  },
+  {
+   "de": 812.132,
+   "ate": 812.522
+  },
+  {
+   "de": 867.563,
+   "ate": 869.293
+  },
+  {
+   "de": 954.666,
+   "ate": 955.056
+  },
+  {
+   "de": 1103.837,
+   "ate": 1104.227
+  },
+  {
+   "de": 1131.795,
+   "ate": 1132.185
+  },
+  {
+   "de": 1142.937,
+   "ate": 1144.797
+  },
+  {
+   "de": 1147.057,
+   "ate": 1147.447
+  },
+  {
+   "de": 1168.37,
+   "ate": 1168.76
+  },
+  {
+   "de": 1376.112,
+   "ate": 1376.502
+  },
+  {
+   "de": 1593.946,
+   "ate": 1594.336
+  },
+  {
+   "de": 1618.929,
+   "ate": 1619.319
+  },
+  {
+   "de": 1639.108,
+   "ate": 1639.498
+  }
+ ],
+ "fim": 0.7
+}
