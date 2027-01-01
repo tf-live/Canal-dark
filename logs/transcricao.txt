@@ -1,3 +1,2 @@
-transcrito: narracoes/remendo-spacex-a/parte_01.mp3
-transcrito: narracoes/remendo-spacex-b/parte_01.mp3
-transcrito: narracoes/remendo-spacex-c/parte_01.mp3
+transcrito: narracoes/remendo-spacex-d/parte_01.mp3
+transcrito: narracoes/remendo-spacex-d/parte_02.mp3

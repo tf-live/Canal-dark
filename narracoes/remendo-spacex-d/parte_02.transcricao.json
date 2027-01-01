@@ -1,0 +1,396 @@
+{
+ "texto": "O Pentágono fechou com a SpaceX de Elon Musk um acordo que pode chegar a 2,84 bilhões de dólares. Sem concorrência e sem anúncio. E que tudo pode ser encerrado depois dos primeiros 20 milhões de dólares. A SpaceX não respondeu. Oito dias. Se uma coisa tem a ver com a outra, nenhum documento público diz.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 7.6,
+   "texto": "O Pentágono fechou com a SpaceX de Elon Musk um acordo que pode chegar a 2,84 bilhões",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.82
+    },
+    {
+     "w": "Pentágono",
+     "ini": 0.12,
+     "fim": 0.66,
+     "p": 0.87
+    },
+    {
+     "w": "fechou",
+     "ini": 0.66,
+     "fim": 1.1,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 1.1,
+     "fim": 1.28,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 1.28,
+     "fim": 1.42,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX",
+     "ini": 1.42,
+     "fim": 1.9,
+     "p": 0.76
+    },
+    {
+     "w": "de",
+     "ini": 1.9,
+     "fim": 2.52,
+     "p": 0.47
+    },
+    {
+     "w": "Elon",
+     "ini": 2.52,
+     "fim": 2.76,
+     "p": 1.0
+    },
+    {
+     "w": "Musk",
+     "ini": 2.76,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 3.2,
+     "fim": 3.62,
+     "p": 0.84
+    },
+    {
+     "w": "acordo",
+     "ini": 3.62,
+     "fim": 4.0,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 4.0,
+     "fim": 4.22,
+     "p": 0.99
+    },
+    {
+     "w": "pode",
+     "ini": 4.22,
+     "fim": 4.42,
+     "p": 1.0
+    },
+    {
+     "w": "chegar",
+     "ini": 4.42,
+     "fim": 4.76,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 4.76,
+     "fim": 4.98,
+     "p": 0.99
+    },
+    {
+     "w": "2",
+     "ini": 4.98,
+     "fim": 5.36,
+     "p": 0.64
+    },
+    {
+     "w": ",84",
+     "ini": 5.36,
+     "fim": 6.6,
+     "p": 0.99
+    },
+    {
+     "w": "bilhões",
+     "ini": 6.6,
+     "fim": 7.6,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 7.6,
+   "fim": 8.22,
+   "texto": "de dólares.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 7.6,
+     "fim": 7.76,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 7.76,
+     "fim": 8.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.64,
+   "fim": 11.26,
+   "texto": "Sem concorrência e sem anúncio.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 8.64,
+     "fim": 9.16,
+     "p": 0.99
+    },
+    {
+     "w": "concorrência",
+     "ini": 9.16,
+     "fim": 9.96,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 9.96,
+     "fim": 10.4,
+     "p": 0.69
+    },
+    {
+     "w": "sem",
+     "ini": 10.4,
+     "fim": 10.7,
+     "p": 0.99
+    },
+    {
+     "w": "anúncio.",
+     "ini": 10.7,
+     "fim": 11.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 11.66,
+   "fim": 15.68,
+   "texto": "E que tudo pode ser encerrado depois dos primeiros 20 milhões de dólares.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 11.66,
+     "fim": 11.72,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 11.72,
+     "fim": 11.82,
+     "p": 0.94
+    },
+    {
+     "w": "tudo",
+     "ini": 11.82,
+     "fim": 12.14,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 12.14,
+     "fim": 12.46,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 12.46,
+     "fim": 12.68,
+     "p": 0.99
+    },
+    {
+     "w": "encerrado",
+     "ini": 12.68,
+     "fim": 13.24,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 13.24,
+     "fim": 13.48,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 13.48,
+     "fim": 13.74,
+     "p": 1.0
+    },
+    {
+     "w": "primeiros",
+     "ini": 13.74,
+     "fim": 14.2,
+     "p": 0.98
+    },
+    {
+     "w": "20",
+     "ini": 14.2,
+     "fim": 14.66,
+     "p": 0.99
+    },
+    {
+     "w": "milhões",
+     "ini": 14.66,
+     "fim": 15.1,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.1,
+     "fim": 15.3,
+     "p": 1.0
+    },
+    {
+     "w": "dólares.",
+     "ini": 15.3,
+     "fim": 15.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.32,
+   "fim": 18.2,
+   "texto": "A SpaceX não respondeu.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 16.32,
+     "fim": 16.44,
+     "p": 0.99
+    },
+    {
+     "w": "SpaceX",
+     "ini": 16.44,
+     "fim": 17.12,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 17.12,
+     "fim": 17.64,
+     "p": 1.0
+    },
+    {
+     "w": "respondeu.",
+     "ini": 17.64,
+     "fim": 18.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.76,
+   "fim": 19.4,
+   "texto": "Oito dias.",
+   "palavras": [
+    {
+     "w": "Oito",
+     "ini": 18.76,
+     "fim": 19.06,
+     "p": 0.77
+    },
+    {
+     "w": "dias.",
+     "ini": 19.06,
+     "fim": 19.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 20.02,
+   "fim": 23.68,
+   "texto": "Se uma coisa tem a ver com a outra, nenhum documento público diz.",
+   "palavras": [
+    {
+     "w": "Se",
+     "ini": 20.02,
+     "fim": 20.22,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 20.22,
+     "fim": 20.36,
+     "p": 0.99
+    },
+    {
+     "w": "coisa",
+     "ini": 20.36,
+     "fim": 20.7,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 20.7,
+     "fim": 20.94,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 20.94,
+     "fim": 21.02,
+     "p": 0.97
+    },
+    {
+     "w": "ver",
+     "ini": 21.02,
+     "fim": 21.18,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 21.18,
+     "fim": 21.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.34,
+     "fim": 21.46,
+     "p": 0.99
+    },
+    {
+     "w": "outra,",
+     "ini": 21.46,
+     "fim": 21.76,
+     "p": 1.0
+    },
+    {
+     "w": "nenhum",
+     "ini": 22.18,
+     "fim": 22.46,
+     "p": 0.99
+    },
+    {
+     "w": "documento",
+     "ini": 22.46,
+     "fim": 23.08,
+     "p": 1.0
+    },
+    {
+     "w": "público",
+     "ini": 23.08,
+     "fim": 23.38,
+     "p": 0.99
+    },
+    {
+     "w": "diz.",
+     "ini": 23.38,
+     "fim": 23.68,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}
