@@ -220,3 +220,22 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - Vídeo relacionado ligado ao longo `lAoPXLQ0SfM` no Studio e visto na página pública dos dois Shorts.
 - O longo, duas horas depois de subir: 32 visualizações, 4 gostei, capítulos aparecendo no player.
 - Nada pendente deste tema. Próximo da agenda: conferir os agendados de 05/01 e 10/01; a produção do longo de 15/01 abre em 12/01.
+
+## 2027-01-02 — rodada de conferência (sem produção)
+
+- 00:44 | — | decisão | nada a produzir. O próximo item da agenda é o longo de **05/01**, que já está agendado no YouTube, e o próximo a **fazer** é "2027: o que já tem data marcada" (15/01), cuja produção só abre em 12/01. Nenhum vídeo `em_producao` nem `pauta` com dia hoje ou amanhã. Rodada de conferência, como manda a seção 2 do FABRICA.md.
+- 00:45 | — | saldo | **vidIQ: 39 créditos**, todos de bônus (o balde renovável segue zerado, 0 de 6.000, e só renova em 23/01/2027). Conferido no começo da rodada, como manda a lição 2 de 28/12. ElevenLabs: nada gasto hoje.
+- 00:46 | — | conferência | os dois longos agendados continuam **privados, processados e na hora certa**: `Lzuzf_C-jmM` ("5 bichos que a ciência demorou séculos pra achar no Brasil", 9min11) em **05/01 às 11h** (`scheduledPublishAt` 2027-01-05T14:00:00Z) e `mM7YkyE5ZEo` ("Por que o Carnaval muda de data todo ano?", 8min52) em **10/01 às 11h** (2027-01-10T14:00:00Z). Nenhum caiu, mudou de hora ou virou público antes da hora. **Não há mais nenhum vídeo privado ou não listado no canal**: nada apareceu nem sumiu desde 31/12.
+- 00:46 | — | agenda | nada a consertar: longos e Shorts já publicados continuam como `publicado` desde a reconciliação de 31/12 e da conversa de 01/01. Nenhum estado envelheceu por publicação feita fora da fábrica (lição 3 de 31/12).
+- 00:47 | — | gasto | **5 créditos do vidIQ** (uma listagem só, de privados e não listados). Saldo: **34**. ElevenLabs: nada.
+
+### Lição desta rodada
+
+1. 02/01: a lição 1 de 31/12 (conferir pelas **duas** listas) só cobra a segunda lista quando um agendado **some** da lista de privados — aí é preciso ver se ele virou público. Os dois apareceram onde deviam, então não havia o que procurar entre os públicos: uma listagem de privados/não listados basta e custa 5 créditos em vez de 10. Com 34 créditos até 23/01, a conferência de rotina não pode custar mais que isso.
+
+### Para a próxima rodada
+
+- Nada a fazer até **12/01**, quando abre a produção do longo de 15/01 ("2027: o que já tem data marcada", pauta em `fabrica/pautas/2027-01-15-datas-marcadas.md`). Entre hoje e lá, só conferir 05/01 e 10/01 — e, depois que saírem, passá-los a `publicado` na agenda.
+- **Conferir o tema contra as altas antes de produzir** (lição 1 do caderno): a pauta é de 28/12 e o ângulo "eclipse de 2/8/2027" precisa valer ainda em janeiro.
+- **Crédito é o gargalo**: 34 no vidIQ até 23/01, sem balde renovável. Um vídeo inteiro ainda cabe (2 transcrições = 10; envio, capa, rascunho, programação e conferência custam 0), mas não sobra para pesquisa à toa nem para pontuar título.
+- Pendência velha, ainda aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo `bVUvrz-9hDA`.
