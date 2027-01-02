@@ -1,0 +1,93 @@
+{
+"video": "fordow-1",
+"itens": [
+{
+"id": "f_insp1",
+"commons": "Training Safeguards Inspectors (03210788).jpg",
+"lado": 2600
+},
+{
+"id": "f_insp2",
+"commons": "Training Safeguards Inspectors (03210790).jpg",
+"lado": 2600
+},
+{
+"id": "f_insp3",
+"commons": "Training Safeguards Inspectors (03210789).jpg",
+"lado": 2600
+},
+{
+"id": "f_insp4",
+"commons": "Training Safeguards Inspectors (03210784).jpg",
+"lado": 2600
+},
+{
+"id": "f_tambores",
+"commons": "IAEA Safeguards Inspectors (03210182) (4724035780).jpg",
+"lado": 2600
+},
+{
+"id": "f_libia",
+"commons": "Libya centrifuges 2003 (at Y12).jpg",
+"lado": 1024
+},
+{
+"id": "f_cascata",
+"commons": "Gas centrifuge cascade.jpg",
+"lado": 2600
+},
+{
+"id": "f_reuniao",
+"commons": "12th Meeting of the International Atomic Energy Agency (IAEA) Representatives of Competent Authority held at IAEA headquarters in Vienna, Austria on 3 June 2024 - 18.jpg",
+"lado": 2600
+},
+{
+"id": "f_viena",
+"commons": "IAEA and the Flags - panoramio.jpg",
+"lado": 2600
+},
+{
+"id": "f_viena2",
+"commons": "UNO Wien – Flaggen.jpg",
+"lado": 2600
+},
+{
+"id": "f_qom",
+"commons": "Qom panorama.jpg",
+"lado": 3400
+},
+{
+"id": "f_qom2",
+"commons": "Qom City - Qom Province- Iran Country - Urban photos - Canon Photos- Creative Commons - mostafa meraji 12.jpg",
+"lado": 2600
+},
+{
+"id": "f_b2verde",
+"commons": "The B-2 Spirit supports Operation MIDNIGHT HAMMER.jpg",
+"lado": 2600
+},
+{
+"id": "f_baia",
+"commons": "MOP in the B-2 bomb bay.jpg",
+"lado": 2100
+},
+{
+"id": "f_domocal",
+"commons": "Santuario de Fátima bint Musa, Qom, Irán, 2016-09-19, DD 14.jpg",
+"lado": 2400
+},
+{
+"id": "v_b2hammer",
+"commons": "The B-2 Spirit supports Operation MIDNIGHT HAMMER.webm"
+},
+{
+"id": "v_b2mop",
+"commons": "Whiteman Air Force Base B-2 Spirit GBU-57 Massive Ordnance Penetrator (MOP) Pump Up Video.webm"
+},
+{
+"id": "mapa_natanz",
+"url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=32.2,48.6,36.4,54.2&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3200&HEIGHT=2400",
+"autor": "NASA Blue Marble"
+}
+]
+}
