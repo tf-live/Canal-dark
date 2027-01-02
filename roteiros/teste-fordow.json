@@ -1,0 +1,65 @@
+{
+ "titulo": "Teste de nomes, Fordow",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Em inglês, chamam de Pickaxe: picareta, a ferramenta. Ela é mais funda que Fôrdou.",
+   "fala_voz": "Em inglês, chamam de Pickaxe: picareta, a ferramenta. Ela é mais funda que Fôrdou.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em inglês, chamam de Pícaks: picareta, a ferramenta. Ela é mais funda que Fôrdou.",
+   "fala_voz": "Em inglês, chamam de Pícaks: picareta, a ferramenta. Ela é mais funda que Fôrdou.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O chanceler de Israel, Yair Lapid, deu o motivo da operação.",
+   "fala_voz": "O chanceler de Israel, Yair Lapid, deu o motivo da operação.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O chanceler de Israel, Iaír Lapíd, deu o motivo da operação.",
+   "fala_voz": "O chanceler de Israel, Iaír Lapíd, deu o motivo da operação.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O general Dan Caine, chefe militar dos Estados Unidos, disse outra coisa.",
+   "fala_voz": "O general Dan Caine, chefe militar dos Estados Unidos, disse outra coisa.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pelos papéis, a obra tinha nome de código: Al Ghadir.",
+   "fala_voz": "Pelos papéis, a obra tinha nome de código: Al Ghadir.",
+   "pausa": 0.8,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pelos papéis, a obra tinha nome de código: Al Gadir.",
+   "fala_voz": "Pelos papéis, a obra tinha nome de código: Al Gadir.",
+   "pausa": 0.8,
+   "cena": 1
+  }
+ ]
+}
