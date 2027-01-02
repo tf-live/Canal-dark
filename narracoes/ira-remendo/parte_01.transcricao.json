@@ -1,0 +1,1696 @@
+{
+ "texto": "Na primeira hora do ataque, no meio do golfo pérsico, um avião de carga abriu a rampa traseira. Tudo aqui vale até a madrugada de 2 de janeiro de 2027, no horário de Brasília. Dentro dele estaria o líder supremo do Irã, Mostaba Hameinei. Trump disse que a chance de ele ter morrido é de 50%. Talvez 70%. O Irã não confirmou. No Irã, a TV estatal confirmou a morte de Saíd Jalili, um dos nomes mais duros do regime. E, em Bandar Abbas, autoridades falaram em quatro mortos. E agora, 2027. O Comando Central Americano confirmou. Na primeira hora do ataque, a bomba caiu sobre uma ilha do Irã. O comunicado não disse qual. A CNN comparou o vídeo oficial com o mapa e chegou à ilha de Farsi, no meio do golfo pérsico, onde a guarda revolucionária mantém uma base naval. A MOAB é outra coisa. É uma bomba de superfície. Por que ela, agora? O Comando Central diz que a ilha era usada para ameaçar navios em Ormus, só que ela fica uns 600 quilômetros do estreito. E o Bunker do líder supremo? A imprensa americana e israelense atribui o ataque a Israel. Trump disse que foi americano. Na mesma noite, a Casa Branca liberou documentos secretos, cheios de tarjas. Eles dizem que o Irã ampliou os planos de ataque no exterior e que em poucas semanas teria material químico ou biológico para armar um míssil. São avaliações. As provas por trás delas continuam cobertas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.24,
+   "texto": "Na primeira hora do ataque, no meio do golfo pérsico, um avião de carga abriu a rampa",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.79
+    },
+    {
+     "w": "primeira",
+     "ini": 0.14,
+     "fim": 0.42,
+     "p": 0.99
+    },
+    {
+     "w": "hora",
+     "ini": 0.42,
+     "fim": 0.74,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 0.74,
+     "fim": 0.88,
+     "p": 0.99
+    },
+    {
+     "w": "ataque,",
+     "ini": 0.88,
+     "fim": 1.28,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 1.54,
+     "fim": 1.66,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 1.66,
+     "fim": 2.02,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 2.02,
+     "fim": 2.18,
+     "p": 0.99
+    },
+    {
+     "w": "golfo",
+     "ini": 2.18,
+     "fim": 2.5,
+     "p": 0.71
+    },
+    {
+     "w": "pérsico,",
+     "ini": 2.5,
+     "fim": 3.04,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 3.4,
+     "fim": 3.5,
+     "p": 0.99
+    },
+    {
+     "w": "avião",
+     "ini": 3.5,
+     "fim": 3.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 3.76,
+     "fim": 3.92,
+     "p": 0.99
+    },
+    {
+     "w": "carga",
+     "ini": 3.92,
+     "fim": 4.24,
+     "p": 1.0
+    },
+    {
+     "w": "abriu",
+     "ini": 4.24,
+     "fim": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 4.86,
+     "fim": 4.94,
+     "p": 0.99
+    },
+    {
+     "w": "rampa",
+     "ini": 4.94,
+     "fim": 5.24,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 5.24,
+   "fim": 5.74,
+   "texto": "traseira.",
+   "palavras": [
+    {
+     "w": "traseira.",
+     "ini": 5.24,
+     "fim": 5.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.14,
+   "fim": 11.58,
+   "texto": "Tudo aqui vale até a madrugada de 2 de janeiro de 2027, no horário de Brasília.",
+   "palavras": [
+    {
+     "w": "Tudo",
+     "ini": 6.14,
+     "fim": 6.3,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 6.3,
+     "fim": 6.6,
+     "p": 0.99
+    },
+    {
+     "w": "vale",
+     "ini": 6.6,
+     "fim": 6.92,
+     "p": 0.97
+    },
+    {
+     "w": "até",
+     "ini": 6.92,
+     "fim": 7.28,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 7.28,
+     "fim": 7.38,
+     "p": 0.86
+    },
+    {
+     "w": "madrugada",
+     "ini": 7.38,
+     "fim": 7.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.86,
+     "fim": 8.14,
+     "p": 0.85
+    },
+    {
+     "w": "2",
+     "ini": 8.14,
+     "fim": 8.46,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 8.46,
+     "fim": 8.66,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 8.66,
+     "fim": 9.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 9.12,
+     "fim": 9.26,
+     "p": 0.99
+    },
+    {
+     "w": "2027,",
+     "ini": 9.26,
+     "fim": 10.26,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 10.6,
+     "fim": 10.7,
+     "p": 0.99
+    },
+    {
+     "w": "horário",
+     "ini": 10.7,
+     "fim": 10.96,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 10.96,
+     "fim": 11.1,
+     "p": 0.99
+    },
+    {
+     "w": "Brasília.",
+     "ini": 11.1,
+     "fim": 11.58,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 12.06,
+   "fim": 16.12,
+   "texto": "Dentro dele estaria o líder supremo do Irã, Mostaba Hameinei.",
+   "palavras": [
+    {
+     "w": "Dentro",
+     "ini": 12.06,
+     "fim": 12.4,
+     "p": 0.98
+    },
+    {
+     "w": "dele",
+     "ini": 12.4,
+     "fim": 12.72,
+     "p": 1.0
+    },
+    {
+     "w": "estaria",
+     "ini": 12.72,
+     "fim": 13.3,
+     "p": 0.73
+    },
+    {
+     "w": "o",
+     "ini": 13.3,
+     "fim": 13.4,
+     "p": 1.0
+    },
+    {
+     "w": "líder",
+     "ini": 13.4,
+     "fim": 13.62,
+     "p": 0.99
+    },
+    {
+     "w": "supremo",
+     "ini": 13.62,
+     "fim": 14.3,
+     "p": 0.91
+    },
+    {
+     "w": "do",
+     "ini": 14.3,
+     "fim": 14.38,
+     "p": 0.97
+    },
+    {
+     "w": "Irã,",
+     "ini": 14.38,
+     "fim": 14.64,
+     "p": 0.76
+    },
+    {
+     "w": "Mostaba",
+     "ini": 14.94,
+     "fim": 15.4,
+     "p": 0.74
+    },
+    {
+     "w": "Hameinei.",
+     "ini": 15.4,
+     "fim": 16.12,
+     "p": 0.42
+    }
+   ]
+  },
+  {
+   "ini": 16.48,
+   "fim": 20.38,
+   "texto": "Trump disse que a chance de ele ter morrido é de 50%.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 16.48,
+     "fim": 16.78,
+     "p": 0.99
+    },
+    {
+     "w": "disse",
+     "ini": 16.78,
+     "fim": 17.14,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 17.14,
+     "fim": 17.38,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 17.38,
+     "fim": 17.46,
+     "p": 0.99
+    },
+    {
+     "w": "chance",
+     "ini": 17.46,
+     "fim": 17.8,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 17.8,
+     "fim": 18.02,
+     "p": 0.93
+    },
+    {
+     "w": "ele",
+     "ini": 18.02,
+     "fim": 18.12,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 18.12,
+     "fim": 18.3,
+     "p": 0.99
+    },
+    {
+     "w": "morrido",
+     "ini": 18.3,
+     "fim": 18.8,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 18.8,
+     "fim": 19.06,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 19.06,
+     "fim": 19.16,
+     "p": 0.99
+    },
+    {
+     "w": "50%.",
+     "ini": 19.16,
+     "fim": 20.38,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 20.38,
+   "fim": 21.9,
+   "texto": "Talvez 70%.",
+   "palavras": [
+    {
+     "w": "Talvez",
+     "ini": 20.38,
+     "fim": 20.88,
+     "p": 0.98
+    },
+    {
+     "w": "70%.",
+     "ini": 20.88,
+     "fim": 21.9,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 21.9,
+   "fim": 23.32,
+   "texto": "O Irã não confirmou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 21.9,
+     "fim": 22.1,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 22.1,
+     "fim": 22.34,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 22.34,
+     "fim": 22.76,
+     "p": 0.99
+    },
+    {
+     "w": "confirmou.",
+     "ini": 22.76,
+     "fim": 23.32,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.78,
+   "fim": 29.6,
+   "texto": "No Irã, a TV estatal confirmou a morte de Saíd Jalili, um dos nomes mais duros",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 23.78,
+     "fim": 23.96,
+     "p": 0.99
+    },
+    {
+     "w": "Irã,",
+     "ini": 23.96,
+     "fim": 24.24,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 24.58,
+     "fim": 24.64,
+     "p": 0.98
+    },
+    {
+     "w": "TV",
+     "ini": 24.64,
+     "fim": 24.9,
+     "p": 0.97
+    },
+    {
+     "w": "estatal",
+     "ini": 24.9,
+     "fim": 25.48,
+     "p": 0.84
+    },
+    {
+     "w": "confirmou",
+     "ini": 25.48,
+     "fim": 26.14,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 26.14,
+     "fim": 26.26,
+     "p": 0.98
+    },
+    {
+     "w": "morte",
+     "ini": 26.26,
+     "fim": 26.58,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 26.58,
+     "fim": 26.8,
+     "p": 0.99
+    },
+    {
+     "w": "Saíd",
+     "ini": 26.8,
+     "fim": 27.24,
+     "p": 0.43
+    },
+    {
+     "w": "Jalili,",
+     "ini": 27.24,
+     "fim": 27.72,
+     "p": 0.76
+    },
+    {
+     "w": "um",
+     "ini": 28.06,
+     "fim": 28.26,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 28.26,
+     "fim": 28.36,
+     "p": 1.0
+    },
+    {
+     "w": "nomes",
+     "ini": 28.36,
+     "fim": 28.74,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 28.74,
+     "fim": 29.04,
+     "p": 1.0
+    },
+    {
+     "w": "duros",
+     "ini": 29.04,
+     "fim": 29.6,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 29.6,
+   "fim": 30.06,
+   "texto": "do regime.",
+   "palavras": [
+    {
+     "w": "do",
+     "ini": 29.6,
+     "fim": 29.72,
+     "p": 0.55
+    },
+    {
+     "w": "regime.",
+     "ini": 29.72,
+     "fim": 30.06,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 30.5,
+   "fim": 34.5,
+   "texto": "E, em Bandar Abbas, autoridades falaram em quatro mortos.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 30.5,
+     "fim": 30.74,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 30.92,
+     "fim": 31.06,
+     "p": 1.0
+    },
+    {
+     "w": "Bandar",
+     "ini": 31.06,
+     "fim": 31.46,
+     "p": 0.69
+    },
+    {
+     "w": "Abbas,",
+     "ini": 31.46,
+     "fim": 31.8,
+     "p": 0.71
+    },
+    {
+     "w": "autoridades",
+     "ini": 32.2,
+     "fim": 32.76,
+     "p": 1.0
+    },
+    {
+     "w": "falaram",
+     "ini": 32.76,
+     "fim": 33.32,
+     "p": 0.95
+    },
+    {
+     "w": "em",
+     "ini": 33.32,
+     "fim": 33.52,
+     "p": 1.0
+    },
+    {
+     "w": "quatro",
+     "ini": 33.52,
+     "fim": 33.92,
+     "p": 0.57
+    },
+    {
+     "w": "mortos.",
+     "ini": 33.92,
+     "fim": 34.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.06,
+   "fim": 36.86,
+   "texto": "E agora, 2027.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 35.06,
+     "fim": 35.2,
+     "p": 0.97
+    },
+    {
+     "w": "agora,",
+     "ini": 35.2,
+     "fim": 35.52,
+     "p": 0.96
+    },
+    {
+     "w": "2027.",
+     "ini": 35.86,
+     "fim": 36.86,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 37.54,
+   "fim": 39.66,
+   "texto": "O Comando Central Americano confirmou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 37.54,
+     "fim": 37.66,
+     "p": 0.98
+    },
+    {
+     "w": "Comando",
+     "ini": 37.66,
+     "fim": 37.94,
+     "p": 0.83
+    },
+    {
+     "w": "Central",
+     "ini": 37.94,
+     "fim": 38.26,
+     "p": 0.98
+    },
+    {
+     "w": "Americano",
+     "ini": 38.26,
+     "fim": 39.06,
+     "p": 0.82
+    },
+    {
+     "w": "confirmou.",
+     "ini": 39.06,
+     "fim": 39.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.02,
+   "fim": 43.82,
+   "texto": "Na primeira hora do ataque, a bomba caiu sobre uma ilha do Irã.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 40.02,
+     "fim": 40.14,
+     "p": 0.93
+    },
+    {
+     "w": "primeira",
+     "ini": 40.14,
+     "fim": 40.58,
+     "p": 0.99
+    },
+    {
+     "w": "hora",
+     "ini": 40.58,
+     "fim": 40.94,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 40.94,
+     "fim": 41.08,
+     "p": 1.0
+    },
+    {
+     "w": "ataque,",
+     "ini": 41.08,
+     "fim": 41.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 41.82,
+     "fim": 41.9,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 41.9,
+     "fim": 42.3,
+     "p": 1.0
+    },
+    {
+     "w": "caiu",
+     "ini": 42.3,
+     "fim": 42.66,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 42.66,
+     "fim": 42.92,
+     "p": 0.94
+    },
+    {
+     "w": "uma",
+     "ini": 42.92,
+     "fim": 43.12,
+     "p": 1.0
+    },
+    {
+     "w": "ilha",
+     "ini": 43.12,
+     "fim": 43.42,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 43.42,
+     "fim": 43.58,
+     "p": 0.98
+    },
+    {
+     "w": "Irã.",
+     "ini": 43.58,
+     "fim": 43.82,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 44.18,
+   "fim": 46.04,
+   "texto": "O comunicado não disse qual.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 44.18,
+     "fim": 44.34,
+     "p": 1.0
+    },
+    {
+     "w": "comunicado",
+     "ini": 44.34,
+     "fim": 44.96,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 44.96,
+     "fim": 45.42,
+     "p": 0.99
+    },
+    {
+     "w": "disse",
+     "ini": 45.42,
+     "fim": 45.7,
+     "p": 1.0
+    },
+    {
+     "w": "qual.",
+     "ini": 45.7,
+     "fim": 46.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.46,
+   "fim": 52.32,
+   "texto": "A CNN comparou o vídeo oficial com o mapa e chegou à ilha de Farsi, no meio do golfo",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 46.46,
+     "fim": 46.6,
+     "p": 0.99
+    },
+    {
+     "w": "CNN",
+     "ini": 46.6,
+     "fim": 47.0,
+     "p": 0.92
+    },
+    {
+     "w": "comparou",
+     "ini": 47.0,
+     "fim": 47.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 47.96,
+     "fim": 48.08,
+     "p": 0.99
+    },
+    {
+     "w": "vídeo",
+     "ini": 48.08,
+     "fim": 48.28,
+     "p": 0.98
+    },
+    {
+     "w": "oficial",
+     "ini": 48.28,
+     "fim": 48.78,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 48.78,
+     "fim": 49.06,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 49.06,
+     "fim": 49.16,
+     "p": 0.96
+    },
+    {
+     "w": "mapa",
+     "ini": 49.16,
+     "fim": 49.44,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 49.44,
+     "fim": 49.88,
+     "p": 0.72
+    },
+    {
+     "w": "chegou",
+     "ini": 49.88,
+     "fim": 50.1,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 50.1,
+     "fim": 50.36,
+     "p": 0.88
+    },
+    {
+     "w": "ilha",
+     "ini": 50.36,
+     "fim": 50.54,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 50.54,
+     "fim": 50.68,
+     "p": 0.99
+    },
+    {
+     "w": "Farsi,",
+     "ini": 50.68,
+     "fim": 51.14,
+     "p": 0.94
+    },
+    {
+     "w": "no",
+     "ini": 51.44,
+     "fim": 51.56,
+     "p": 1.0
+    },
+    {
+     "w": "meio",
+     "ini": 51.56,
+     "fim": 51.84,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 51.84,
+     "fim": 52.02,
+     "p": 0.99
+    },
+    {
+     "w": "golfo",
+     "ini": 52.02,
+     "fim": 52.32,
+     "p": 0.61
+    }
+   ]
+  },
+  {
+   "ini": 52.32,
+   "fim": 55.76,
+   "texto": "pérsico, onde a guarda revolucionária mantém uma base naval.",
+   "palavras": [
+    {
+     "w": "pérsico,",
+     "ini": 52.32,
+     "fim": 52.84,
+     "p": 0.95
+    },
+    {
+     "w": "onde",
+     "ini": 53.14,
+     "fim": 53.32,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 53.32,
+     "fim": 53.46,
+     "p": 0.99
+    },
+    {
+     "w": "guarda",
+     "ini": 53.46,
+     "fim": 53.82,
+     "p": 0.81
+    },
+    {
+     "w": "revolucionária",
+     "ini": 53.82,
+     "fim": 54.54,
+     "p": 1.0
+    },
+    {
+     "w": "mantém",
+     "ini": 54.54,
+     "fim": 55.0,
+     "p": 0.96
+    },
+    {
+     "w": "uma",
+     "ini": 55.0,
+     "fim": 55.2,
+     "p": 1.0
+    },
+    {
+     "w": "base",
+     "ini": 55.2,
+     "fim": 55.5,
+     "p": 1.0
+    },
+    {
+     "w": "naval.",
+     "ini": 55.5,
+     "fim": 55.76,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 56.3,
+   "fim": 58.12,
+   "texto": "A MOAB é outra coisa.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 56.3,
+     "fim": 56.46,
+     "p": 0.98
+    },
+    {
+     "w": "MOAB",
+     "ini": 56.46,
+     "fim": 56.96,
+     "p": 0.85
+    },
+    {
+     "w": "é",
+     "ini": 56.96,
+     "fim": 57.32,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 57.32,
+     "fim": 57.64,
+     "p": 1.0
+    },
+    {
+     "w": "coisa.",
+     "ini": 57.64,
+     "fim": 58.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 58.12,
+   "fim": 60.06,
+   "texto": "É uma bomba de superfície.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 58.12,
+     "fim": 58.56,
+     "p": 0.22
+    },
+    {
+     "w": "uma",
+     "ini": 58.56,
+     "fim": 58.7,
+     "p": 0.98
+    },
+    {
+     "w": "bomba",
+     "ini": 58.7,
+     "fim": 59.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 59.16,
+     "fim": 59.26,
+     "p": 1.0
+    },
+    {
+     "w": "superfície.",
+     "ini": 59.26,
+     "fim": 60.06,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 60.4,
+   "fim": 61.66,
+   "texto": "Por que ela, agora?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 60.4,
+     "fim": 60.64,
+     "p": 0.62
+    },
+    {
+     "w": "que",
+     "ini": 60.64,
+     "fim": 60.84,
+     "p": 0.95
+    },
+    {
+     "w": "ela,",
+     "ini": 60.84,
+     "fim": 61.12,
+     "p": 0.88
+    },
+    {
+     "w": "agora?",
+     "ini": 61.34,
+     "fim": 61.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.28,
+   "fim": 67.54,
+   "texto": "O Comando Central diz que a ilha era usada para ameaçar navios em Ormus, só que ela fica",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 62.28,
+     "fim": 62.36,
+     "p": 0.96
+    },
+    {
+     "w": "Comando",
+     "ini": 62.36,
+     "fim": 62.66,
+     "p": 0.71
+    },
+    {
+     "w": "Central",
+     "ini": 62.66,
+     "fim": 63.12,
+     "p": 0.97
+    },
+    {
+     "w": "diz",
+     "ini": 63.12,
+     "fim": 63.5,
+     "p": 0.87
+    },
+    {
+     "w": "que",
+     "ini": 63.5,
+     "fim": 63.66,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 63.66,
+     "fim": 63.74,
+     "p": 0.77
+    },
+    {
+     "w": "ilha",
+     "ini": 63.74,
+     "fim": 64.0,
+     "p": 0.55
+    },
+    {
+     "w": "era",
+     "ini": 64.0,
+     "fim": 64.16,
+     "p": 0.99
+    },
+    {
+     "w": "usada",
+     "ini": 64.16,
+     "fim": 64.56,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 64.56,
+     "fim": 64.76,
+     "p": 0.85
+    },
+    {
+     "w": "ameaçar",
+     "ini": 64.76,
+     "fim": 65.26,
+     "p": 0.99
+    },
+    {
+     "w": "navios",
+     "ini": 65.26,
+     "fim": 65.78,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 65.78,
+     "fim": 66.0,
+     "p": 1.0
+    },
+    {
+     "w": "Ormus,",
+     "ini": 66.0,
+     "fim": 66.36,
+     "p": 0.57
+    },
+    {
+     "w": "só",
+     "ini": 66.88,
+     "fim": 67.08,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 67.08,
+     "fim": 67.18,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 67.18,
+     "fim": 67.3,
+     "p": 0.97
+    },
+    {
+     "w": "fica",
+     "ini": 67.3,
+     "fim": 67.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.54,
+   "fim": 69.78,
+   "texto": "uns 600 quilômetros do estreito.",
+   "palavras": [
+    {
+     "w": "uns",
+     "ini": 67.54,
+     "fim": 67.78,
+     "p": 0.81
+    },
+    {
+     "w": "600",
+     "ini": 67.78,
+     "fim": 68.38,
+     "p": 0.96
+    },
+    {
+     "w": "quilômetros",
+     "ini": 68.38,
+     "fim": 69.12,
+     "p": 0.85
+    },
+    {
+     "w": "do",
+     "ini": 69.12,
+     "fim": 69.32,
+     "p": 0.98
+    },
+    {
+     "w": "estreito.",
+     "ini": 69.32,
+     "fim": 69.78,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 70.2,
+   "fim": 71.88,
+   "texto": "E o Bunker do líder supremo?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 70.2,
+     "fim": 70.36,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 70.36,
+     "fim": 70.44,
+     "p": 0.99
+    },
+    {
+     "w": "Bunker",
+     "ini": 70.44,
+     "fim": 70.88,
+     "p": 0.72
+    },
+    {
+     "w": "do",
+     "ini": 70.88,
+     "fim": 71.02,
+     "p": 0.87
+    },
+    {
+     "w": "líder",
+     "ini": 71.02,
+     "fim": 71.22,
+     "p": 0.94
+    },
+    {
+     "w": "supremo?",
+     "ini": 71.22,
+     "fim": 71.88,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 72.18,
+   "fim": 75.94,
+   "texto": "A imprensa americana e israelense atribui o ataque a Israel.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 72.18,
+     "fim": 72.28,
+     "p": 0.98
+    },
+    {
+     "w": "imprensa",
+     "ini": 72.28,
+     "fim": 72.64,
+     "p": 0.98
+    },
+    {
+     "w": "americana",
+     "ini": 72.64,
+     "fim": 73.14,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 73.14,
+     "fim": 73.36,
+     "p": 0.85
+    },
+    {
+     "w": "israelense",
+     "ini": 73.36,
+     "fim": 74.02,
+     "p": 0.77
+    },
+    {
+     "w": "atribui",
+     "ini": 74.02,
+     "fim": 74.72,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 74.72,
+     "fim": 74.84,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 74.84,
+     "fim": 75.18,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 75.18,
+     "fim": 75.54,
+     "p": 0.74
+    },
+    {
+     "w": "Israel.",
+     "ini": 75.54,
+     "fim": 75.94,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 76.4,
+   "fim": 78.14,
+   "texto": "Trump disse que foi americano.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 76.4,
+     "fim": 76.72,
+     "p": 0.98
+    },
+    {
+     "w": "disse",
+     "ini": 76.72,
+     "fim": 77.16,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 77.16,
+     "fim": 77.38,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 77.38,
+     "fim": 77.58,
+     "p": 1.0
+    },
+    {
+     "w": "americano.",
+     "ini": 77.58,
+     "fim": 78.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 78.58,
+   "fim": 83.4,
+   "texto": "Na mesma noite, a Casa Branca liberou documentos secretos, cheios de tarjas.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 78.58,
+     "fim": 78.74,
+     "p": 0.97
+    },
+    {
+     "w": "mesma",
+     "ini": 78.74,
+     "fim": 78.96,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 78.96,
+     "fim": 79.4,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 79.66,
+     "fim": 79.74,
+     "p": 0.97
+    },
+    {
+     "w": "Casa",
+     "ini": 79.74,
+     "fim": 79.92,
+     "p": 0.99
+    },
+    {
+     "w": "Branca",
+     "ini": 79.92,
+     "fim": 80.28,
+     "p": 0.99
+    },
+    {
+     "w": "liberou",
+     "ini": 80.28,
+     "fim": 80.68,
+     "p": 1.0
+    },
+    {
+     "w": "documentos",
+     "ini": 80.68,
+     "fim": 81.28,
+     "p": 1.0
+    },
+    {
+     "w": "secretos,",
+     "ini": 81.28,
+     "fim": 82.02,
+     "p": 0.99
+    },
+    {
+     "w": "cheios",
+     "ini": 82.14,
+     "fim": 82.74,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 82.74,
+     "fim": 82.88,
+     "p": 1.0
+    },
+    {
+     "w": "tarjas.",
+     "ini": 82.88,
+     "fim": 83.4,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 83.4,
+   "fim": 88.88,
+   "texto": "Eles dizem que o Irã ampliou os planos de ataque no exterior e que em poucas semanas",
+   "palavras": [
+    {
+     "w": "Eles",
+     "ini": 83.4,
+     "fim": 84.06,
+     "p": 0.24
+    },
+    {
+     "w": "dizem",
+     "ini": 84.06,
+     "fim": 84.54,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 84.54,
+     "fim": 84.7,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.7,
+     "fim": 84.78,
+     "p": 1.0
+    },
+    {
+     "w": "Irã",
+     "ini": 84.78,
+     "fim": 85.06,
+     "p": 0.63
+    },
+    {
+     "w": "ampliou",
+     "ini": 85.06,
+     "fim": 85.68,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 85.68,
+     "fim": 85.88,
+     "p": 1.0
+    },
+    {
+     "w": "planos",
+     "ini": 85.88,
+     "fim": 86.26,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 86.26,
+     "fim": 86.36,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 86.36,
+     "fim": 86.7,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 86.7,
+     "fim": 86.86,
+     "p": 0.99
+    },
+    {
+     "w": "exterior",
+     "ini": 86.86,
+     "fim": 87.26,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 87.26,
+     "fim": 87.8,
+     "p": 0.74
+    },
+    {
+     "w": "que",
+     "ini": 87.8,
+     "fim": 87.96,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 87.96,
+     "fim": 88.06,
+     "p": 0.86
+    },
+    {
+     "w": "poucas",
+     "ini": 88.06,
+     "fim": 88.5,
+     "p": 0.98
+    },
+    {
+     "w": "semanas",
+     "ini": 88.5,
+     "fim": 88.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 88.88,
+   "fim": 92.76,
+   "texto": "teria material químico ou biológico para armar um míssil.",
+   "palavras": [
+    {
+     "w": "teria",
+     "ini": 88.88,
+     "fim": 89.46,
+     "p": 0.98
+    },
+    {
+     "w": "material",
+     "ini": 89.46,
+     "fim": 89.94,
+     "p": 0.95
+    },
+    {
+     "w": "químico",
+     "ini": 89.94,
+     "fim": 90.62,
+     "p": 1.0
+    },
+    {
+     "w": "ou",
+     "ini": 90.62,
+     "fim": 90.88,
+     "p": 0.99
+    },
+    {
+     "w": "biológico",
+     "ini": 90.88,
+     "fim": 91.58,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 91.58,
+     "fim": 91.78,
+     "p": 0.86
+    },
+    {
+     "w": "armar",
+     "ini": 91.78,
+     "fim": 92.18,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 92.18,
+     "fim": 92.28,
+     "p": 0.99
+    },
+    {
+     "w": "míssil.",
+     "ini": 92.28,
+     "fim": 92.76,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 93.14,
+   "fim": 93.94,
+   "texto": "São avaliações.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 93.14,
+     "fim": 93.34,
+     "p": 0.99
+    },
+    {
+     "w": "avaliações.",
+     "ini": 93.34,
+     "fim": 93.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 94.5,
+   "fim": 97.42,
+   "texto": "As provas por trás delas continuam cobertas.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 94.5,
+     "fim": 94.68,
+     "p": 0.99
+    },
+    {
+     "w": "provas",
+     "ini": 94.68,
+     "fim": 95.16,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 95.16,
+     "fim": 95.32,
+     "p": 0.98
+    },
+    {
+     "w": "trás",
+     "ini": 95.32,
+     "fim": 95.58,
+     "p": 0.99
+    },
+    {
+     "w": "delas",
+     "ini": 95.58,
+     "fim": 96.04,
+     "p": 1.0
+    },
+    {
+     "w": "continuam",
+     "ini": 96.04,
+     "fim": 96.86,
+     "p": 0.99
+    },
+    {
+     "w": "cobertas.",
+     "ini": 96.86,
+     "fim": 97.42,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
