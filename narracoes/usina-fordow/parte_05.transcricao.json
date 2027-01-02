@@ -1,0 +1,2595 @@
+{
+ "texto": "Duas semanas depois, não tinha mais um cano. E cano, ali, conta história. Pelo desenho dele, um especialista descobre até onde queriam enriquecer o urânio. Vários inspeitores saíram de lá com a mesma desconfiança. Ali, o urânio era pra bomba. Em 2018, agentes de Israel levaram de um galpão em Teheran o arquivo nuclear do país. Um instituto de Washington especializado no assunto estudou os papéis. Pelos papéis, a obra tinha nome de código, Al-Gadir, e tinha meta, material para uma ou duas bombas atômicas por ano. O urânio diz que esse arquivo é falso, mas a planta bate com as entradas que o satélite vê na montanha. Então, vamos entrar. Um aviso. As curvas e o tamanho vem da planta. Cor, luz, cano e o lugar exato dos poços são estimativa nossa. O túnel não vai reto. Ele faz curva, e nas curvas tem bolsoem sem saída. É de propósito. Se uma bomba explode na porta, a pancada de ar entra no bolsão e morre ali. No fim do caminho, o salão principal. São 250 metros de comprimento por 13 de largura. No comprimento, cabem mais de dois campos de futebol em fila. E aqui estão elas, as centrífugas. Por fora, um tubo de metal, parado. Por dentro, outro gira na velocidade do som, ou mais. As mais antigas têm a altura de uma pessoa. O urânio entra como gás. O giro joga a parte pesada para a parede. No meio, fica leve, que é a que interessa. Cada máquina separa um tiquinho. Por isso, elas trabalham em fila, as centenas, uma passando para outra. O que importa é a porcentagem dessa parte leve. Usina de energia usa de 3 a 5%. Bomba, 90%. Fordow chegou a 60%. E em 2023, inspeores acharam ali partículas a 83,7%. O IRAN disse que foi oscilação, sem querer. Em junho de 2025, eram 16 conjuntos montados. Umas 2780 máquinas. Na conta daquele instituto de Washington, com o urânio que o IRAN já tinha, dava para tirar da ali material para 9 bombas em 3 semanas. Material, não bomba pronta. Em março de 2025, os serviços de inteligência dos Estados Unidos diziam. O IRAN não está fabricando uma. O IRAN sempre disse que o programa é pacífico, e que enterrou a usina com medo de ataque.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.24,
+   "texto": "Duas semanas depois, não tinha mais um cano.",
+   "palavras": [
+    {
+     "w": "Duas",
+     "ini": 0.0,
+     "fim": 0.36,
+     "p": 0.67
+    },
+    {
+     "w": "semanas",
+     "ini": 0.36,
+     "fim": 0.66,
+     "p": 0.99
+    },
+    {
+     "w": "depois,",
+     "ini": 0.66,
+     "fim": 1.14,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 1.56,
+     "fim": 1.84,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 1.84,
+     "fim": 2.22,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 2.22,
+     "fim": 2.64,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 2.64,
+     "fim": 2.8,
+     "p": 0.99
+    },
+    {
+     "w": "cano.",
+     "ini": 2.8,
+     "fim": 3.24,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 3.7,
+   "fim": 5.96,
+   "texto": "E cano, ali, conta história.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 3.7,
+     "fim": 3.78,
+     "p": 0.96
+    },
+    {
+     "w": "cano,",
+     "ini": 3.78,
+     "fim": 4.34,
+     "p": 0.82
+    },
+    {
+     "w": "ali,",
+     "ini": 4.46,
+     "fim": 4.84,
+     "p": 0.94
+    },
+    {
+     "w": "conta",
+     "ini": 5.32,
+     "fim": 5.48,
+     "p": 0.99
+    },
+    {
+     "w": "história.",
+     "ini": 5.48,
+     "fim": 5.96,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 6.44,
+   "fim": 11.18,
+   "texto": "Pelo desenho dele, um especialista descobre até onde queriam enriquecer o urânio.",
+   "palavras": [
+    {
+     "w": "Pelo",
+     "ini": 6.44,
+     "fim": 6.64,
+     "p": 0.95
+    },
+    {
+     "w": "desenho",
+     "ini": 6.64,
+     "fim": 7.08,
+     "p": 1.0
+    },
+    {
+     "w": "dele,",
+     "ini": 7.08,
+     "fim": 7.34,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 7.64,
+     "fim": 7.72,
+     "p": 0.99
+    },
+    {
+     "w": "especialista",
+     "ini": 7.72,
+     "fim": 8.34,
+     "p": 0.99
+    },
+    {
+     "w": "descobre",
+     "ini": 8.34,
+     "fim": 8.88,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 8.88,
+     "fim": 9.14,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 9.14,
+     "fim": 9.48,
+     "p": 0.96
+    },
+    {
+     "w": "queriam",
+     "ini": 9.48,
+     "fim": 10.02,
+     "p": 0.84
+    },
+    {
+     "w": "enriquecer",
+     "ini": 10.02,
+     "fim": 10.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 10.66,
+     "fim": 10.8,
+     "p": 0.97
+    },
+    {
+     "w": "urânio.",
+     "ini": 10.8,
+     "fim": 11.18,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 11.58,
+   "fim": 14.96,
+   "texto": "Vários inspeitores saíram de lá com a mesma desconfiança.",
+   "palavras": [
+    {
+     "w": "Vários",
+     "ini": 11.58,
+     "fim": 11.96,
+     "p": 0.99
+    },
+    {
+     "w": "inspeitores",
+     "ini": 11.96,
+     "fim": 12.62,
+     "p": 0.57
+    },
+    {
+     "w": "saíram",
+     "ini": 12.62,
+     "fim": 13.0,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 13.0,
+     "fim": 13.18,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 13.18,
+     "fim": 13.38,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 13.38,
+     "fim": 13.56,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 13.56,
+     "fim": 13.68,
+     "p": 0.99
+    },
+    {
+     "w": "mesma",
+     "ini": 13.68,
+     "fim": 14.1,
+     "p": 1.0
+    },
+    {
+     "w": "desconfiança.",
+     "ini": 14.1,
+     "fim": 14.96,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 15.44,
+   "fim": 17.82,
+   "texto": "Ali, o urânio era pra bomba.",
+   "palavras": [
+    {
+     "w": "Ali,",
+     "ini": 15.44,
+     "fim": 15.78,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 16.22,
+     "fim": 16.36,
+     "p": 0.99
+    },
+    {
+     "w": "urânio",
+     "ini": 16.36,
+     "fim": 16.82,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 16.82,
+     "fim": 17.14,
+     "p": 0.98
+    },
+    {
+     "w": "pra",
+     "ini": 17.14,
+     "fim": 17.32,
+     "p": 0.68
+    },
+    {
+     "w": "bomba.",
+     "ini": 17.32,
+     "fim": 17.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.44,
+   "fim": 24.4,
+   "texto": "Em 2018, agentes de Israel levaram de um galpão em Teheran o arquivo nuclear do país.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 18.44,
+     "fim": 18.6,
+     "p": 0.99
+    },
+    {
+     "w": "2018,",
+     "ini": 18.6,
+     "fim": 19.36,
+     "p": 0.99
+    },
+    {
+     "w": "agentes",
+     "ini": 19.78,
+     "fim": 20.22,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 20.22,
+     "fim": 20.44,
+     "p": 0.97
+    },
+    {
+     "w": "Israel",
+     "ini": 20.44,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "levaram",
+     "ini": 20.76,
+     "fim": 21.4,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 21.4,
+     "fim": 21.52,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 21.52,
+     "fim": 21.64,
+     "p": 1.0
+    },
+    {
+     "w": "galpão",
+     "ini": 21.64,
+     "fim": 22.1,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 22.1,
+     "fim": 22.28,
+     "p": 0.83
+    },
+    {
+     "w": "Teheran",
+     "ini": 22.28,
+     "fim": 22.66,
+     "p": 0.61
+    },
+    {
+     "w": "o",
+     "ini": 22.66,
+     "fim": 22.94,
+     "p": 0.89
+    },
+    {
+     "w": "arquivo",
+     "ini": 22.94,
+     "fim": 23.44,
+     "p": 0.92
+    },
+    {
+     "w": "nuclear",
+     "ini": 23.44,
+     "fim": 23.88,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 23.88,
+     "fim": 24.14,
+     "p": 1.0
+    },
+    {
+     "w": "país.",
+     "ini": 24.14,
+     "fim": 24.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 24.98,
+   "fim": 28.94,
+   "texto": "Um instituto de Washington especializado no assunto estudou os papéis.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 24.98,
+     "fim": 25.16,
+     "p": 0.98
+    },
+    {
+     "w": "instituto",
+     "ini": 25.16,
+     "fim": 25.58,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 25.58,
+     "fim": 25.74,
+     "p": 0.99
+    },
+    {
+     "w": "Washington",
+     "ini": 25.74,
+     "fim": 26.22,
+     "p": 1.0
+    },
+    {
+     "w": "especializado",
+     "ini": 26.22,
+     "fim": 27.08,
+     "p": 0.92
+    },
+    {
+     "w": "no",
+     "ini": 27.08,
+     "fim": 27.28,
+     "p": 0.99
+    },
+    {
+     "w": "assunto",
+     "ini": 27.28,
+     "fim": 27.7,
+     "p": 1.0
+    },
+    {
+     "w": "estudou",
+     "ini": 27.7,
+     "fim": 28.4,
+     "p": 0.86
+    },
+    {
+     "w": "os",
+     "ini": 28.4,
+     "fim": 28.52,
+     "p": 1.0
+    },
+    {
+     "w": "papéis.",
+     "ini": 28.52,
+     "fim": 28.94,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 28.94,
+   "fim": 38.1,
+   "texto": "Pelos papéis, a obra tinha nome de código, Al-Gadir, e tinha meta, material para uma ou duas bombas atômicas por ano.",
+   "palavras": [
+    {
+     "w": "Pelos",
+     "ini": 28.94,
+     "fim": 29.68,
+     "p": 0.58
+    },
+    {
+     "w": "papéis,",
+     "ini": 29.68,
+     "fim": 30.18,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 30.42,
+     "fim": 30.54,
+     "p": 0.99
+    },
+    {
+     "w": "obra",
+     "ini": 30.54,
+     "fim": 30.8,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 30.8,
+     "fim": 31.06,
+     "p": 0.97
+    },
+    {
+     "w": "nome",
+     "ini": 31.06,
+     "fim": 31.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 31.42,
+     "fim": 31.58,
+     "p": 1.0
+    },
+    {
+     "w": "código,",
+     "ini": 31.58,
+     "fim": 32.02,
+     "p": 0.97
+    },
+    {
+     "w": "Al",
+     "ini": 32.32,
+     "fim": 32.68,
+     "p": 0.27
+    },
+    {
+     "w": "-Gadir,",
+     "ini": 32.68,
+     "fim": 33.14,
+     "p": 0.71
+    },
+    {
+     "w": "e",
+     "ini": 33.54,
+     "fim": 33.62,
+     "p": 0.98
+    },
+    {
+     "w": "tinha",
+     "ini": 33.62,
+     "fim": 33.82,
+     "p": 0.99
+    },
+    {
+     "w": "meta,",
+     "ini": 33.82,
+     "fim": 34.18,
+     "p": 0.95
+    },
+    {
+     "w": "material",
+     "ini": 34.54,
+     "fim": 35.08,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 35.08,
+     "fim": 35.4,
+     "p": 0.77
+    },
+    {
+     "w": "uma",
+     "ini": 35.4,
+     "fim": 35.76,
+     "p": 0.96
+    },
+    {
+     "w": "ou",
+     "ini": 35.76,
+     "fim": 36.12,
+     "p": 0.83
+    },
+    {
+     "w": "duas",
+     "ini": 36.12,
+     "fim": 36.62,
+     "p": 1.0
+    },
+    {
+     "w": "bombas",
+     "ini": 36.62,
+     "fim": 37.04,
+     "p": 1.0
+    },
+    {
+     "w": "atômicas",
+     "ini": 37.04,
+     "fim": 37.58,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 37.58,
+     "fim": 37.88,
+     "p": 0.99
+    },
+    {
+     "w": "ano.",
+     "ini": 37.88,
+     "fim": 38.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 38.52,
+   "fim": 44.3,
+   "texto": "O urânio diz que esse arquivo é falso, mas a planta bate com as entradas que o satélite vê na montanha.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 38.52,
+     "fim": 38.72,
+     "p": 0.99
+    },
+    {
+     "w": "urânio",
+     "ini": 38.72,
+     "fim": 39.1,
+     "p": 0.01
+    },
+    {
+     "w": "diz",
+     "ini": 39.1,
+     "fim": 39.26,
+     "p": 0.82
+    },
+    {
+     "w": "que",
+     "ini": 39.26,
+     "fim": 39.36,
+     "p": 1.0
+    },
+    {
+     "w": "esse",
+     "ini": 39.36,
+     "fim": 39.48,
+     "p": 0.84
+    },
+    {
+     "w": "arquivo",
+     "ini": 39.48,
+     "fim": 39.84,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 39.84,
+     "fim": 39.98,
+     "p": 1.0
+    },
+    {
+     "w": "falso,",
+     "ini": 39.98,
+     "fim": 40.44,
+     "p": 0.99
+    },
+    {
+     "w": "mas",
+     "ini": 40.68,
+     "fim": 40.96,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 40.96,
+     "fim": 41.14,
+     "p": 1.0
+    },
+    {
+     "w": "planta",
+     "ini": 41.14,
+     "fim": 41.5,
+     "p": 0.98
+    },
+    {
+     "w": "bate",
+     "ini": 41.5,
+     "fim": 41.9,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 41.9,
+     "fim": 42.14,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 42.14,
+     "fim": 42.26,
+     "p": 1.0
+    },
+    {
+     "w": "entradas",
+     "ini": 42.26,
+     "fim": 42.7,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 42.7,
+     "fim": 42.94,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 42.94,
+     "fim": 43.02,
+     "p": 0.99
+    },
+    {
+     "w": "satélite",
+     "ini": 43.02,
+     "fim": 43.46,
+     "p": 0.98
+    },
+    {
+     "w": "vê",
+     "ini": 43.46,
+     "fim": 43.74,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 43.74,
+     "fim": 43.84,
+     "p": 1.0
+    },
+    {
+     "w": "montanha.",
+     "ini": 43.84,
+     "fim": 44.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 44.7,
+   "fim": 45.98,
+   "texto": "Então, vamos entrar.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 44.7,
+     "fim": 45.08,
+     "p": 0.98
+    },
+    {
+     "w": "vamos",
+     "ini": 45.4,
+     "fim": 45.62,
+     "p": 0.99
+    },
+    {
+     "w": "entrar.",
+     "ini": 45.62,
+     "fim": 45.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.56,
+   "fim": 49.68,
+   "texto": "Um aviso. As curvas e o tamanho vem da planta.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 46.56,
+     "fim": 46.76,
+     "p": 0.96
+    },
+    {
+     "w": "aviso.",
+     "ini": 46.76,
+     "fim": 47.1,
+     "p": 0.99
+    },
+    {
+     "w": "As",
+     "ini": 47.54,
+     "fim": 47.78,
+     "p": 0.99
+    },
+    {
+     "w": "curvas",
+     "ini": 47.78,
+     "fim": 48.14,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 48.14,
+     "fim": 48.3,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 48.3,
+     "fim": 48.38,
+     "p": 1.0
+    },
+    {
+     "w": "tamanho",
+     "ini": 48.38,
+     "fim": 48.68,
+     "p": 0.99
+    },
+    {
+     "w": "vem",
+     "ini": 48.68,
+     "fim": 49.06,
+     "p": 0.64
+    },
+    {
+     "w": "da",
+     "ini": 49.06,
+     "fim": 49.2,
+     "p": 0.99
+    },
+    {
+     "w": "planta.",
+     "ini": 49.2,
+     "fim": 49.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 49.96,
+   "fim": 54.72,
+   "texto": "Cor, luz, cano e o lugar exato dos poços são estimativa nossa.",
+   "palavras": [
+    {
+     "w": "Cor,",
+     "ini": 49.96,
+     "fim": 50.32,
+     "p": 0.86
+    },
+    {
+     "w": "luz,",
+     "ini": 50.72,
+     "fim": 50.9,
+     "p": 1.0
+    },
+    {
+     "w": "cano",
+     "ini": 51.38,
+     "fim": 51.78,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 51.78,
+     "fim": 51.96,
+     "p": 0.8
+    },
+    {
+     "w": "o",
+     "ini": 51.96,
+     "fim": 52.04,
+     "p": 0.87
+    },
+    {
+     "w": "lugar",
+     "ini": 52.04,
+     "fim": 52.24,
+     "p": 0.99
+    },
+    {
+     "w": "exato",
+     "ini": 52.24,
+     "fim": 52.74,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 52.74,
+     "fim": 52.96,
+     "p": 1.0
+    },
+    {
+     "w": "poços",
+     "ini": 52.96,
+     "fim": 53.42,
+     "p": 0.93
+    },
+    {
+     "w": "são",
+     "ini": 53.42,
+     "fim": 53.76,
+     "p": 0.98
+    },
+    {
+     "w": "estimativa",
+     "ini": 53.76,
+     "fim": 54.32,
+     "p": 0.96
+    },
+    {
+     "w": "nossa.",
+     "ini": 54.32,
+     "fim": 54.72,
+     "p": 0.48
+    }
+   ]
+  },
+  {
+   "ini": 54.72,
+   "fim": 60.5,
+   "texto": "O túnel não vai reto. Ele faz curva, e nas curvas tem bolsoem sem saída.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 54.72,
+     "fim": 55.28,
+     "p": 0.66
+    },
+    {
+     "w": "túnel",
+     "ini": 55.28,
+     "fim": 55.62,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 55.62,
+     "fim": 56.02,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 56.02,
+     "fim": 56.28,
+     "p": 0.99
+    },
+    {
+     "w": "reto.",
+     "ini": 56.28,
+     "fim": 56.66,
+     "p": 1.0
+    },
+    {
+     "w": "Ele",
+     "ini": 56.92,
+     "fim": 57.08,
+     "p": 0.99
+    },
+    {
+     "w": "faz",
+     "ini": 57.08,
+     "fim": 57.26,
+     "p": 1.0
+    },
+    {
+     "w": "curva,",
+     "ini": 57.26,
+     "fim": 57.78,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 58.14,
+     "fim": 58.18,
+     "p": 1.0
+    },
+    {
+     "w": "nas",
+     "ini": 58.18,
+     "fim": 58.34,
+     "p": 0.99
+    },
+    {
+     "w": "curvas",
+     "ini": 58.34,
+     "fim": 58.78,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 58.78,
+     "fim": 59.18,
+     "p": 0.85
+    },
+    {
+     "w": "bolsoem",
+     "ini": 59.18,
+     "fim": 59.76,
+     "p": 0.63
+    },
+    {
+     "w": "sem",
+     "ini": 59.76,
+     "fim": 60.04,
+     "p": 0.99
+    },
+    {
+     "w": "saída.",
+     "ini": 60.04,
+     "fim": 60.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 60.9,
+   "fim": 66.74,
+   "texto": "É de propósito. Se uma bomba explode na porta, a pancada de ar entra no bolsão e morre ali.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 60.9,
+     "fim": 61.06,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 61.06,
+     "fim": 61.12,
+     "p": 0.99
+    },
+    {
+     "w": "propósito.",
+     "ini": 61.12,
+     "fim": 61.7,
+     "p": 1.0
+    },
+    {
+     "w": "Se",
+     "ini": 62.04,
+     "fim": 62.2,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 62.2,
+     "fim": 62.34,
+     "p": 1.0
+    },
+    {
+     "w": "bomba",
+     "ini": 62.34,
+     "fim": 62.66,
+     "p": 1.0
+    },
+    {
+     "w": "explode",
+     "ini": 62.66,
+     "fim": 63.04,
+     "p": 0.9
+    },
+    {
+     "w": "na",
+     "ini": 63.04,
+     "fim": 63.2,
+     "p": 1.0
+    },
+    {
+     "w": "porta,",
+     "ini": 63.2,
+     "fim": 63.56,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 63.9,
+     "fim": 64.0,
+     "p": 1.0
+    },
+    {
+     "w": "pancada",
+     "ini": 64.0,
+     "fim": 64.44,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 64.44,
+     "fim": 64.68,
+     "p": 0.99
+    },
+    {
+     "w": "ar",
+     "ini": 64.68,
+     "fim": 64.84,
+     "p": 1.0
+    },
+    {
+     "w": "entra",
+     "ini": 64.84,
+     "fim": 65.26,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 65.26,
+     "fim": 65.44,
+     "p": 0.99
+    },
+    {
+     "w": "bolsão",
+     "ini": 65.44,
+     "fim": 65.84,
+     "p": 0.94
+    },
+    {
+     "w": "e",
+     "ini": 65.84,
+     "fim": 66.26,
+     "p": 0.97
+    },
+    {
+     "w": "morre",
+     "ini": 66.26,
+     "fim": 66.54,
+     "p": 0.98
+    },
+    {
+     "w": "ali.",
+     "ini": 66.54,
+     "fim": 66.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.28,
+   "fim": 74.0,
+   "texto": "No fim do caminho, o salão principal. São 250 metros de comprimento por 13 de largura.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 67.28,
+     "fim": 67.44,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 67.44,
+     "fim": 67.6,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 67.6,
+     "fim": 67.72,
+     "p": 0.99
+    },
+    {
+     "w": "caminho,",
+     "ini": 67.72,
+     "fim": 68.04,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 68.44,
+     "fim": 68.52,
+     "p": 0.99
+    },
+    {
+     "w": "salão",
+     "ini": 68.52,
+     "fim": 68.9,
+     "p": 0.98
+    },
+    {
+     "w": "principal.",
+     "ini": 68.9,
+     "fim": 69.42,
+     "p": 1.0
+    },
+    {
+     "w": "São",
+     "ini": 70.02,
+     "fim": 70.18,
+     "p": 1.0
+    },
+    {
+     "w": "250",
+     "ini": 70.18,
+     "fim": 70.86,
+     "p": 0.89
+    },
+    {
+     "w": "metros",
+     "ini": 70.86,
+     "fim": 71.7,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 71.7,
+     "fim": 71.96,
+     "p": 1.0
+    },
+    {
+     "w": "comprimento",
+     "ini": 71.96,
+     "fim": 72.56,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 72.56,
+     "fim": 72.88,
+     "p": 0.97
+    },
+    {
+     "w": "13",
+     "ini": 72.88,
+     "fim": 73.32,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 73.32,
+     "fim": 73.54,
+     "p": 0.99
+    },
+    {
+     "w": "largura.",
+     "ini": 73.54,
+     "fim": 74.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 74.36,
+   "fim": 78.4,
+   "texto": "No comprimento, cabem mais de dois campos de futebol em fila.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 74.36,
+     "fim": 74.48,
+     "p": 0.99
+    },
+    {
+     "w": "comprimento,",
+     "ini": 74.48,
+     "fim": 75.04,
+     "p": 1.0
+    },
+    {
+     "w": "cabem",
+     "ini": 75.22,
+     "fim": 75.54,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 75.54,
+     "fim": 75.78,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 75.78,
+     "fim": 75.98,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 75.98,
+     "fim": 76.34,
+     "p": 0.86
+    },
+    {
+     "w": "campos",
+     "ini": 76.34,
+     "fim": 76.88,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 76.88,
+     "fim": 77.0,
+     "p": 1.0
+    },
+    {
+     "w": "futebol",
+     "ini": 77.0,
+     "fim": 77.46,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 77.46,
+     "fim": 77.9,
+     "p": 0.62
+    },
+    {
+     "w": "fila.",
+     "ini": 77.9,
+     "fim": 78.4,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 78.88,
+   "fim": 81.44,
+   "texto": "E aqui estão elas, as centrífugas.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 78.88,
+     "fim": 78.98,
+     "p": 0.98
+    },
+    {
+     "w": "aqui",
+     "ini": 78.98,
+     "fim": 79.32,
+     "p": 0.97
+    },
+    {
+     "w": "estão",
+     "ini": 79.32,
+     "fim": 79.64,
+     "p": 0.99
+    },
+    {
+     "w": "elas,",
+     "ini": 79.64,
+     "fim": 79.96,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 80.46,
+     "fim": 80.62,
+     "p": 0.87
+    },
+    {
+     "w": "centrífugas.",
+     "ini": 80.62,
+     "fim": 81.44,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 81.44,
+   "fim": 84.38,
+   "texto": "Por fora, um tubo de metal, parado.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 81.44,
+     "fim": 82.06,
+     "p": 0.59
+    },
+    {
+     "w": "fora,",
+     "ini": 82.06,
+     "fim": 82.44,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 82.7,
+     "fim": 82.8,
+     "p": 0.96
+    },
+    {
+     "w": "tubo",
+     "ini": 82.8,
+     "fim": 83.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 83.16,
+     "fim": 83.24,
+     "p": 1.0
+    },
+    {
+     "w": "metal,",
+     "ini": 83.24,
+     "fim": 83.6,
+     "p": 0.97
+    },
+    {
+     "w": "parado.",
+     "ini": 83.82,
+     "fim": 84.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 84.74,
+   "fim": 88.42,
+   "texto": "Por dentro, outro gira na velocidade do som, ou mais.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 84.74,
+     "fim": 84.9,
+     "p": 0.99
+    },
+    {
+     "w": "dentro,",
+     "ini": 84.9,
+     "fim": 85.22,
+     "p": 1.0
+    },
+    {
+     "w": "outro",
+     "ini": 85.58,
+     "fim": 85.94,
+     "p": 0.99
+    },
+    {
+     "w": "gira",
+     "ini": 85.94,
+     "fim": 86.34,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 86.34,
+     "fim": 86.48,
+     "p": 0.99
+    },
+    {
+     "w": "velocidade",
+     "ini": 86.48,
+     "fim": 86.92,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 86.92,
+     "fim": 87.32,
+     "p": 0.99
+    },
+    {
+     "w": "som,",
+     "ini": 87.32,
+     "fim": 87.66,
+     "p": 1.0
+    },
+    {
+     "w": "ou",
+     "ini": 87.88,
+     "fim": 88.1,
+     "p": 1.0
+    },
+    {
+     "w": "mais.",
+     "ini": 88.1,
+     "fim": 88.42,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 88.96,
+   "fim": 91.12,
+   "texto": "As mais antigas têm a altura de uma pessoa.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 88.96,
+     "fim": 89.12,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 89.12,
+     "fim": 89.28,
+     "p": 1.0
+    },
+    {
+     "w": "antigas",
+     "ini": 89.28,
+     "fim": 89.86,
+     "p": 0.99
+    },
+    {
+     "w": "têm",
+     "ini": 89.86,
+     "fim": 90.04,
+     "p": 0.8
+    },
+    {
+     "w": "a",
+     "ini": 90.04,
+     "fim": 90.16,
+     "p": 0.93
+    },
+    {
+     "w": "altura",
+     "ini": 90.16,
+     "fim": 90.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 90.38,
+     "fim": 90.58,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 90.58,
+     "fim": 90.7,
+     "p": 1.0
+    },
+    {
+     "w": "pessoa.",
+     "ini": 90.7,
+     "fim": 91.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 91.62,
+   "fim": 93.22,
+   "texto": "O urânio entra como gás.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 91.62,
+     "fim": 91.78,
+     "p": 0.97
+    },
+    {
+     "w": "urânio",
+     "ini": 91.78,
+     "fim": 92.22,
+     "p": 0.95
+    },
+    {
+     "w": "entra",
+     "ini": 92.22,
+     "fim": 92.58,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 92.58,
+     "fim": 92.82,
+     "p": 0.97
+    },
+    {
+     "w": "gás.",
+     "ini": 92.82,
+     "fim": 93.22,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 93.66,
+   "fim": 96.12,
+   "texto": "O giro joga a parte pesada para a parede.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 93.66,
+     "fim": 93.82,
+     "p": 0.99
+    },
+    {
+     "w": "giro",
+     "ini": 93.82,
+     "fim": 94.16,
+     "p": 0.99
+    },
+    {
+     "w": "joga",
+     "ini": 94.16,
+     "fim": 94.6,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 94.6,
+     "fim": 94.7,
+     "p": 0.98
+    },
+    {
+     "w": "parte",
+     "ini": 94.7,
+     "fim": 94.88,
+     "p": 1.0
+    },
+    {
+     "w": "pesada",
+     "ini": 94.88,
+     "fim": 95.44,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 95.44,
+     "fim": 95.64,
+     "p": 0.81
+    },
+    {
+     "w": "a",
+     "ini": 95.64,
+     "fim": 95.7,
+     "p": 0.98
+    },
+    {
+     "w": "parede.",
+     "ini": 95.7,
+     "fim": 96.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 96.42,
+   "fim": 98.82,
+   "texto": "No meio, fica leve, que é a que interessa.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 96.42,
+     "fim": 96.56,
+     "p": 0.99
+    },
+    {
+     "w": "meio,",
+     "ini": 96.56,
+     "fim": 96.84,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 97.02,
+     "fim": 97.18,
+     "p": 1.0
+    },
+    {
+     "w": "leve,",
+     "ini": 97.18,
+     "fim": 97.58,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 97.9,
+     "fim": 98.02,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 98.02,
+     "fim": 98.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 98.16,
+     "fim": 98.26,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 98.26,
+     "fim": 98.3,
+     "p": 1.0
+    },
+    {
+     "w": "interessa.",
+     "ini": 98.3,
+     "fim": 98.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.2,
+   "fim": 101.2,
+   "texto": "Cada máquina separa um tiquinho.",
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 99.2,
+     "fim": 99.46,
+     "p": 0.99
+    },
+    {
+     "w": "máquina",
+     "ini": 99.46,
+     "fim": 99.92,
+     "p": 1.0
+    },
+    {
+     "w": "separa",
+     "ini": 99.92,
+     "fim": 100.46,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 100.46,
+     "fim": 100.68,
+     "p": 0.99
+    },
+    {
+     "w": "tiquinho.",
+     "ini": 100.68,
+     "fim": 101.2,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 101.58,
+   "fim": 105.74,
+   "texto": "Por isso, elas trabalham em fila, as centenas, uma passando para outra.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 101.58,
+     "fim": 101.76,
+     "p": 1.0
+    },
+    {
+     "w": "isso,",
+     "ini": 101.76,
+     "fim": 101.96,
+     "p": 1.0
+    },
+    {
+     "w": "elas",
+     "ini": 101.98,
+     "fim": 102.14,
+     "p": 1.0
+    },
+    {
+     "w": "trabalham",
+     "ini": 102.14,
+     "fim": 102.54,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 102.54,
+     "fim": 102.7,
+     "p": 1.0
+    },
+    {
+     "w": "fila,",
+     "ini": 102.7,
+     "fim": 103.18,
+     "p": 0.95
+    },
+    {
+     "w": "as",
+     "ini": 103.32,
+     "fim": 103.44,
+     "p": 0.21
+    },
+    {
+     "w": "centenas,",
+     "ini": 103.44,
+     "fim": 104.08,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 104.44,
+     "fim": 104.7,
+     "p": 0.99
+    },
+    {
+     "w": "passando",
+     "ini": 104.7,
+     "fim": 105.26,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 105.26,
+     "fim": 105.44,
+     "p": 0.97
+    },
+    {
+     "w": "outra.",
+     "ini": 105.44,
+     "fim": 105.74,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 106.22,
+   "fim": 109.0,
+   "texto": "O que importa é a porcentagem dessa parte leve.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 106.22,
+     "fim": 106.34,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 106.34,
+     "fim": 106.44,
+     "p": 1.0
+    },
+    {
+     "w": "importa",
+     "ini": 106.44,
+     "fim": 106.72,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 106.72,
+     "fim": 107.14,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 107.14,
+     "fim": 107.26,
+     "p": 1.0
+    },
+    {
+     "w": "porcentagem",
+     "ini": 107.26,
+     "fim": 108.08,
+     "p": 1.0
+    },
+    {
+     "w": "dessa",
+     "ini": 108.08,
+     "fim": 108.3,
+     "p": 0.97
+    },
+    {
+     "w": "parte",
+     "ini": 108.3,
+     "fim": 108.66,
+     "p": 1.0
+    },
+    {
+     "w": "leve.",
+     "ini": 108.66,
+     "fim": 109.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 109.0,
+   "fim": 112.4,
+   "texto": "Usina de energia usa de 3 a 5%.",
+   "palavras": [
+    {
+     "w": "Usina",
+     "ini": 109.0,
+     "fim": 109.86,
+     "p": 0.5
+    },
+    {
+     "w": "de",
+     "ini": 109.86,
+     "fim": 110.0,
+     "p": 0.99
+    },
+    {
+     "w": "energia",
+     "ini": 110.0,
+     "fim": 110.38,
+     "p": 0.96
+    },
+    {
+     "w": "usa",
+     "ini": 110.38,
+     "fim": 110.8,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 110.8,
+     "fim": 111.0,
+     "p": 0.99
+    },
+    {
+     "w": "3",
+     "ini": 111.0,
+     "fim": 111.38,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 111.38,
+     "fim": 111.54,
+     "p": 0.72
+    },
+    {
+     "w": "5%.",
+     "ini": 111.54,
+     "fim": 112.4,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 112.4,
+   "fim": 114.4,
+   "texto": "Bomba, 90%.",
+   "palavras": [
+    {
+     "w": "Bomba,",
+     "ini": 112.4,
+     "fim": 113.24,
+     "p": 0.76
+    },
+    {
+     "w": "90%.",
+     "ini": 113.42,
+     "fim": 114.4,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 114.4,
+   "fim": 116.34,
+   "texto": "Fordow chegou a 60%.",
+   "palavras": [
+    {
+     "w": "Fordow",
+     "ini": 114.4,
+     "fim": 114.96,
+     "p": 0.62
+    },
+    {
+     "w": "chegou",
+     "ini": 114.96,
+     "fim": 115.2,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 115.2,
+     "fim": 115.42,
+     "p": 0.89
+    },
+    {
+     "w": "60%.",
+     "ini": 115.42,
+     "fim": 116.34,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 116.34,
+   "fim": 122.68,
+   "texto": "E em 2023, inspeores acharam ali partículas a 83,7%.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 116.34,
+     "fim": 116.5,
+     "p": 0.81
+    },
+    {
+     "w": "em",
+     "ini": 116.5,
+     "fim": 116.6,
+     "p": 0.7
+    },
+    {
+     "w": "2023,",
+     "ini": 116.6,
+     "fim": 117.3,
+     "p": 1.0
+    },
+    {
+     "w": "inspeores",
+     "ini": 117.98,
+     "fim": 118.48,
+     "p": 0.32
+    },
+    {
+     "w": "acharam",
+     "ini": 118.48,
+     "fim": 118.98,
+     "p": 0.99
+    },
+    {
+     "w": "ali",
+     "ini": 118.98,
+     "fim": 119.26,
+     "p": 0.99
+    },
+    {
+     "w": "partículas",
+     "ini": 119.26,
+     "fim": 120.02,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 120.02,
+     "fim": 120.14,
+     "p": 0.88
+    },
+    {
+     "w": "83",
+     "ini": 120.14,
+     "fim": 120.64,
+     "p": 0.98
+    },
+    {
+     "w": ",7%.",
+     "ini": 120.64,
+     "fim": 122.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 122.68,
+   "fim": 125.5,
+   "texto": "O IRAN disse que foi oscilação, sem querer.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 122.68,
+     "fim": 123.0,
+     "p": 0.98
+    },
+    {
+     "w": "IRAN",
+     "ini": 123.0,
+     "fim": 123.24,
+     "p": 0.54
+    },
+    {
+     "w": "disse",
+     "ini": 123.24,
+     "fim": 123.5,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 123.5,
+     "fim": 123.72,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 123.72,
+     "fim": 123.98,
+     "p": 0.99
+    },
+    {
+     "w": "oscilação,",
+     "ini": 123.98,
+     "fim": 124.78,
+     "p": 0.7
+    },
+    {
+     "w": "sem",
+     "ini": 125.04,
+     "fim": 125.24,
+     "p": 0.99
+    },
+    {
+     "w": "querer.",
+     "ini": 125.24,
+     "fim": 125.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 126.08,
+   "fim": 130.12,
+   "texto": "Em junho de 2025, eram 16 conjuntos montados.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 126.08,
+     "fim": 126.28,
+     "p": 0.98
+    },
+    {
+     "w": "junho",
+     "ini": 126.28,
+     "fim": 126.66,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 126.66,
+     "fim": 126.76,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 126.76,
+     "fim": 127.64,
+     "p": 1.0
+    },
+    {
+     "w": "eram",
+     "ini": 128.02,
+     "fim": 128.18,
+     "p": 0.99
+    },
+    {
+     "w": "16",
+     "ini": 128.18,
+     "fim": 128.82,
+     "p": 0.99
+    },
+    {
+     "w": "conjuntos",
+     "ini": 128.82,
+     "fim": 129.56,
+     "p": 0.99
+    },
+    {
+     "w": "montados.",
+     "ini": 129.56,
+     "fim": 130.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 130.56,
+   "fim": 133.52,
+   "texto": "Umas 2780 máquinas.",
+   "palavras": [
+    {
+     "w": "Umas",
+     "ini": 130.56,
+     "fim": 130.88,
+     "p": 0.82
+    },
+    {
+     "w": "2780",
+     "ini": 130.88,
+     "fim": 132.32,
+     "p": 0.72
+    },
+    {
+     "w": "máquinas.",
+     "ini": 132.32,
+     "fim": 133.52,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 134.02,
+   "fim": 137.9,
+   "texto": "Na conta daquele instituto de Washington, com o urânio que o IRAN já tinha,",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 134.02,
+     "fim": 134.22,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 134.22,
+     "fim": 134.5,
+     "p": 1.0
+    },
+    {
+     "w": "daquele",
+     "ini": 134.5,
+     "fim": 134.84,
+     "p": 0.97
+    },
+    {
+     "w": "instituto",
+     "ini": 134.84,
+     "fim": 135.34,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 135.34,
+     "fim": 135.48,
+     "p": 0.99
+    },
+    {
+     "w": "Washington,",
+     "ini": 135.48,
+     "fim": 135.98,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 136.26,
+     "fim": 136.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 136.38,
+     "fim": 136.52,
+     "p": 0.95
+    },
+    {
+     "w": "urânio",
+     "ini": 136.52,
+     "fim": 136.86,
+     "p": 0.86
+    },
+    {
+     "w": "que",
+     "ini": 136.86,
+     "fim": 136.98,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 136.98,
+     "fim": 137.06,
+     "p": 0.99
+    },
+    {
+     "w": "IRAN",
+     "ini": 137.06,
+     "fim": 137.28,
+     "p": 0.96
+    },
+    {
+     "w": "já",
+     "ini": 137.28,
+     "fim": 137.52,
+     "p": 0.99
+    },
+    {
+     "w": "tinha,",
+     "ini": 137.52,
+     "fim": 137.9,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 137.9,
+   "fim": 141.94,
+   "texto": "dava para tirar da ali material para 9 bombas em 3 semanas.",
+   "palavras": [
+    {
+     "w": "dava",
+     "ini": 137.9,
+     "fim": 138.44,
+     "p": 0.51
+    },
+    {
+     "w": "para",
+     "ini": 138.44,
+     "fim": 138.58,
+     "p": 0.81
+    },
+    {
+     "w": "tirar",
+     "ini": 138.58,
+     "fim": 138.86,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 138.86,
+     "fim": 139.02,
+     "p": 0.43
+    },
+    {
+     "w": "ali",
+     "ini": 139.02,
+     "fim": 139.22,
+     "p": 0.14
+    },
+    {
+     "w": "material",
+     "ini": 139.22,
+     "fim": 139.66,
+     "p": 0.97
+    },
+    {
+     "w": "para",
+     "ini": 139.66,
+     "fim": 139.9,
+     "p": 0.94
+    },
+    {
+     "w": "9",
+     "ini": 139.9,
+     "fim": 140.32,
+     "p": 0.51
+    },
+    {
+     "w": "bombas",
+     "ini": 140.32,
+     "fim": 141.0,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 141.0,
+     "fim": 141.2,
+     "p": 0.99
+    },
+    {
+     "w": "3",
+     "ini": 141.2,
+     "fim": 141.54,
+     "p": 0.85
+    },
+    {
+     "w": "semanas.",
+     "ini": 141.54,
+     "fim": 141.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 142.52,
+   "fim": 144.44,
+   "texto": "Material, não bomba pronta.",
+   "palavras": [
+    {
+     "w": "Material,",
+     "ini": 142.52,
+     "fim": 142.94,
+     "p": 0.83
+    },
+    {
+     "w": "não",
+     "ini": 143.42,
+     "fim": 143.66,
+     "p": 0.96
+    },
+    {
+     "w": "bomba",
+     "ini": 143.66,
+     "fim": 144.1,
+     "p": 0.98
+    },
+    {
+     "w": "pronta.",
+     "ini": 144.1,
+     "fim": 144.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 144.92,
+   "fim": 149.7,
+   "texto": "Em março de 2025, os serviços de inteligência dos Estados Unidos diziam.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 144.92,
+     "fim": 145.06,
+     "p": 0.99
+    },
+    {
+     "w": "março",
+     "ini": 145.06,
+     "fim": 145.44,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 145.44,
+     "fim": 145.56,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 145.56,
+     "fim": 146.46,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 146.9,
+     "fim": 146.96,
+     "p": 0.95
+    },
+    {
+     "w": "serviços",
+     "ini": 146.96,
+     "fim": 147.42,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 147.42,
+     "fim": 147.58,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 147.58,
+     "fim": 148.2,
+     "p": 0.97
+    },
+    {
+     "w": "dos",
+     "ini": 148.2,
+     "fim": 148.34,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 148.34,
+     "fim": 148.66,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos",
+     "ini": 148.66,
+     "fim": 149.12,
+     "p": 1.0
+    },
+    {
+     "w": "diziam.",
+     "ini": 149.12,
+     "fim": 149.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 150.06,
+   "fim": 152.4,
+   "texto": "O IRAN não está fabricando uma.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 150.06,
+     "fim": 150.2,
+     "p": 0.86
+    },
+    {
+     "w": "IRAN",
+     "ini": 150.2,
+     "fim": 150.48,
+     "p": 0.43
+    },
+    {
+     "w": "não",
+     "ini": 150.48,
+     "fim": 150.98,
+     "p": 0.95
+    },
+    {
+     "w": "está",
+     "ini": 150.98,
+     "fim": 151.34,
+     "p": 1.0
+    },
+    {
+     "w": "fabricando",
+     "ini": 151.34,
+     "fim": 152.0,
+     "p": 0.99
+    },
+    {
+     "w": "uma.",
+     "ini": 152.0,
+     "fim": 152.4,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 152.98,
+   "fim": 155.7,
+   "texto": "O IRAN sempre disse que o programa é pacífico,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 152.98,
+     "fim": 153.1,
+     "p": 0.99
+    },
+    {
+     "w": "IRAN",
+     "ini": 153.1,
+     "fim": 153.38,
+     "p": 0.96
+    },
+    {
+     "w": "sempre",
+     "ini": 153.38,
+     "fim": 153.72,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 153.72,
+     "fim": 154.18,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 154.18,
+     "fim": 154.34,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 154.34,
+     "fim": 154.42,
+     "p": 1.0
+    },
+    {
+     "w": "programa",
+     "ini": 154.42,
+     "fim": 154.74,
+     "p": 0.98
+    },
+    {
+     "w": "é",
+     "ini": 154.74,
+     "fim": 154.9,
+     "p": 0.99
+    },
+    {
+     "w": "pacífico,",
+     "ini": 154.9,
+     "fim": 155.7,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 155.76,
+   "fim": 157.86,
+   "texto": "e que enterrou a usina com medo de ataque.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 155.76,
+     "fim": 155.82,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 155.82,
+     "fim": 155.94,
+     "p": 0.99
+    },
+    {
+     "w": "enterrou",
+     "ini": 155.94,
+     "fim": 156.38,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 156.38,
+     "fim": 156.5,
+     "p": 0.97
+    },
+    {
+     "w": "usina",
+     "ini": 156.5,
+     "fim": 156.92,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 156.92,
+     "fim": 157.08,
+     "p": 1.0
+    },
+    {
+     "w": "medo",
+     "ini": 157.08,
+     "fim": 157.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 157.38,
+     "fim": 157.52,
+     "p": 1.0
+    },
+    {
+     "w": "ataque.",
+     "ini": 157.52,
+     "fim": 157.86,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

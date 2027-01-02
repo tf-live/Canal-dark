@@ -1,0 +1,36 @@
+{
+ "texto": "Então, o fordo acabou.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.28,
+   "texto": "Então, o fordo acabou.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.85
+    },
+    {
+     "w": "o",
+     "ini": 0.42,
+     "fim": 0.66,
+     "p": 0.75
+    },
+    {
+     "w": "fordo",
+     "ini": 0.66,
+     "fim": 0.96,
+     "p": 0.79
+    },
+    {
+     "w": "acabou.",
+     "ini": 0.96,
+     "fim": 1.28,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

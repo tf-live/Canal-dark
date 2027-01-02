@@ -1,0 +1,755 @@
+{
+ "texto": "Esta montanha fica no Irã, a uns 30 quilômetros da cidade de KOM. Olhando de cima, não parece nada. Estrada, terra seca, um galpão branco. Agora, olha o que tem embaixo. Uns 80 metros de rocha. De baixo dela, túneis e um salão de 250 metros. Em junho de 2025, tinha ali quase 3 mil máquinas de enriquecer urânio. O nome é Fordow. Naquele mês, os Estados Unidos entraram na guerra entre Israel e Irã, e o alvo principal era ela. Para nós, foi o estopim. E na madrugada deste sábado, 2 de janeiro de 2027, Estados Unidos e Israel atacaram o Irã de novo. Fordow também, segundo o próprio Irã.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.2,
+   "texto": "Esta montanha fica no Irã, a uns 30 quilômetros da cidade de KOM.",
+   "palavras": [
+    {
+     "w": "Esta",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.33
+    },
+    {
+     "w": "montanha",
+     "ini": 0.22,
+     "fim": 0.74,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 0.74,
+     "fim": 1.04,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 1.04,
+     "fim": 1.26,
+     "p": 0.98
+    },
+    {
+     "w": "Irã,",
+     "ini": 1.26,
+     "fim": 1.56,
+     "p": 0.83
+    },
+    {
+     "w": "a",
+     "ini": 1.8,
+     "fim": 1.94,
+     "p": 0.38
+    },
+    {
+     "w": "uns",
+     "ini": 1.94,
+     "fim": 2.14,
+     "p": 0.99
+    },
+    {
+     "w": "30",
+     "ini": 2.14,
+     "fim": 2.5,
+     "p": 0.98
+    },
+    {
+     "w": "quilômetros",
+     "ini": 2.5,
+     "fim": 3.08,
+     "p": 0.77
+    },
+    {
+     "w": "da",
+     "ini": 3.08,
+     "fim": 3.3,
+     "p": 0.99
+    },
+    {
+     "w": "cidade",
+     "ini": 3.3,
+     "fim": 3.66,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.66,
+     "fim": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "KOM.",
+     "ini": 3.84,
+     "fim": 4.2,
+     "p": 0.29
+    }
+   ]
+  },
+  {
+   "ini": 4.68,
+   "fim": 9.92,
+   "texto": "Olhando de cima, não parece nada. Estrada, terra seca, um galpão branco.",
+   "palavras": [
+    {
+     "w": "Olhando",
+     "ini": 4.68,
+     "fim": 4.92,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 4.92,
+     "fim": 5.14,
+     "p": 0.99
+    },
+    {
+     "w": "cima,",
+     "ini": 5.14,
+     "fim": 5.56,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 5.86,
+     "fim": 5.98,
+     "p": 0.98
+    },
+    {
+     "w": "parece",
+     "ini": 5.98,
+     "fim": 6.22,
+     "p": 1.0
+    },
+    {
+     "w": "nada.",
+     "ini": 6.22,
+     "fim": 6.66,
+     "p": 0.99
+    },
+    {
+     "w": "Estrada,",
+     "ini": 7.02,
+     "fim": 7.6,
+     "p": 0.96
+    },
+    {
+     "w": "terra",
+     "ini": 7.98,
+     "fim": 8.16,
+     "p": 0.87
+    },
+    {
+     "w": "seca,",
+     "ini": 8.16,
+     "fim": 8.72,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 9.08,
+     "fim": 9.2,
+     "p": 0.96
+    },
+    {
+     "w": "galpão",
+     "ini": 9.2,
+     "fim": 9.48,
+     "p": 0.99
+    },
+    {
+     "w": "branco.",
+     "ini": 9.48,
+     "fim": 9.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.42,
+   "fim": 14.68,
+   "texto": "Agora, olha o que tem embaixo. Uns 80 metros de rocha.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 10.42,
+     "fim": 10.72,
+     "p": 0.99
+    },
+    {
+     "w": "olha",
+     "ini": 10.94,
+     "fim": 11.18,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 11.18,
+     "fim": 11.3,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 11.3,
+     "fim": 11.4,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 11.4,
+     "fim": 11.6,
+     "p": 0.99
+    },
+    {
+     "w": "embaixo.",
+     "ini": 11.6,
+     "fim": 12.06,
+     "p": 0.96
+    },
+    {
+     "w": "Uns",
+     "ini": 12.54,
+     "fim": 12.78,
+     "p": 0.93
+    },
+    {
+     "w": "80",
+     "ini": 12.78,
+     "fim": 13.3,
+     "p": 0.97
+    },
+    {
+     "w": "metros",
+     "ini": 13.3,
+     "fim": 13.96,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 13.96,
+     "fim": 14.24,
+     "p": 1.0
+    },
+    {
+     "w": "rocha.",
+     "ini": 14.24,
+     "fim": 14.68,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 15.14,
+   "fim": 19.24,
+   "texto": "De baixo dela, túneis e um salão de 250 metros.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 15.14,
+     "fim": 15.22,
+     "p": 0.97
+    },
+    {
+     "w": "baixo",
+     "ini": 15.22,
+     "fim": 15.48,
+     "p": 0.9
+    },
+    {
+     "w": "dela,",
+     "ini": 15.48,
+     "fim": 15.78,
+     "p": 0.99
+    },
+    {
+     "w": "túneis",
+     "ini": 16.2,
+     "fim": 16.68,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 16.68,
+     "fim": 16.84,
+     "p": 0.79
+    },
+    {
+     "w": "um",
+     "ini": 16.84,
+     "fim": 16.96,
+     "p": 1.0
+    },
+    {
+     "w": "salão",
+     "ini": 16.96,
+     "fim": 17.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 17.32,
+     "fim": 17.5,
+     "p": 1.0
+    },
+    {
+     "w": "250",
+     "ini": 17.5,
+     "fim": 18.26,
+     "p": 0.99
+    },
+    {
+     "w": "metros.",
+     "ini": 18.26,
+     "fim": 19.24,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 19.78,
+   "fim": 25.2,
+   "texto": "Em junho de 2025, tinha ali quase 3 mil máquinas de enriquecer urânio.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 19.78,
+     "fim": 19.98,
+     "p": 0.99
+    },
+    {
+     "w": "junho",
+     "ini": 19.98,
+     "fim": 20.32,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 20.32,
+     "fim": 20.44,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 20.44,
+     "fim": 21.18,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 21.58,
+     "fim": 21.9,
+     "p": 0.98
+    },
+    {
+     "w": "ali",
+     "ini": 21.9,
+     "fim": 22.16,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 22.16,
+     "fim": 22.42,
+     "p": 0.97
+    },
+    {
+     "w": "3",
+     "ini": 22.42,
+     "fim": 23.0,
+     "p": 0.92
+    },
+    {
+     "w": "mil",
+     "ini": 23.0,
+     "fim": 23.42,
+     "p": 0.8
+    },
+    {
+     "w": "máquinas",
+     "ini": 23.42,
+     "fim": 23.98,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 23.98,
+     "fim": 24.2,
+     "p": 1.0
+    },
+    {
+     "w": "enriquecer",
+     "ini": 24.2,
+     "fim": 24.72,
+     "p": 0.98
+    },
+    {
+     "w": "urânio.",
+     "ini": 24.72,
+     "fim": 25.2,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 25.52,
+   "fim": 26.86,
+   "texto": "O nome é Fordow.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 25.52,
+     "fim": 25.66,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 25.66,
+     "fim": 25.94,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 25.94,
+     "fim": 26.3,
+     "p": 0.99
+    },
+    {
+     "w": "Fordow.",
+     "ini": 26.3,
+     "fim": 26.86,
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 26.86,
+   "fim": 31.6,
+   "texto": "Naquele mês, os Estados Unidos entraram na guerra entre Israel e Irã,",
+   "palavras": [
+    {
+     "w": "Naquele",
+     "ini": 26.86,
+     "fim": 27.52,
+     "p": 0.92
+    },
+    {
+     "w": "mês,",
+     "ini": 27.52,
+     "fim": 27.8,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 28.12,
+     "fim": 28.22,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 28.22,
+     "fim": 28.54,
+     "p": 0.96
+    },
+    {
+     "w": "Unidos",
+     "ini": 28.54,
+     "fim": 28.96,
+     "p": 1.0
+    },
+    {
+     "w": "entraram",
+     "ini": 28.96,
+     "fim": 29.68,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 29.68,
+     "fim": 29.84,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 29.84,
+     "fim": 30.12,
+     "p": 0.99
+    },
+    {
+     "w": "entre",
+     "ini": 30.12,
+     "fim": 30.44,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 30.44,
+     "fim": 30.92,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 30.92,
+     "fim": 31.3,
+     "p": 1.0
+    },
+    {
+     "w": "Irã,",
+     "ini": 31.3,
+     "fim": 31.6,
+     "p": 0.74
+    }
+   ]
+  },
+  {
+   "ini": 31.92,
+   "fim": 33.94,
+   "texto": "e o alvo principal era ela.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 31.92,
+     "fim": 32.02,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 32.02,
+     "fim": 32.12,
+     "p": 1.0
+    },
+    {
+     "w": "alvo",
+     "ini": 32.12,
+     "fim": 32.36,
+     "p": 0.99
+    },
+    {
+     "w": "principal",
+     "ini": 32.36,
+     "fim": 33.0,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 33.0,
+     "fim": 33.56,
+     "p": 0.99
+    },
+    {
+     "w": "ela.",
+     "ini": 33.56,
+     "fim": 33.94,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 34.34,
+   "fim": 35.9,
+   "texto": "Para nós, foi o estopim.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 34.34,
+     "fim": 34.5,
+     "p": 0.63
+    },
+    {
+     "w": "nós,",
+     "ini": 34.5,
+     "fim": 34.8,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 35.08,
+     "fim": 35.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 35.28,
+     "fim": 35.38,
+     "p": 0.99
+    },
+    {
+     "w": "estopim.",
+     "ini": 35.38,
+     "fim": 35.9,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 36.32,
+   "fim": 40.04,
+   "texto": "E na madrugada deste sábado, 2 de janeiro de 2027,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 36.32,
+     "fim": 36.38,
+     "p": 0.91
+    },
+    {
+     "w": "na",
+     "ini": 36.38,
+     "fim": 36.44,
+     "p": 0.96
+    },
+    {
+     "w": "madrugada",
+     "ini": 36.44,
+     "fim": 36.94,
+     "p": 1.0
+    },
+    {
+     "w": "deste",
+     "ini": 36.94,
+     "fim": 37.34,
+     "p": 0.98
+    },
+    {
+     "w": "sábado,",
+     "ini": 37.34,
+     "fim": 37.9,
+     "p": 1.0
+    },
+    {
+     "w": "2",
+     "ini": 38.14,
+     "fim": 38.32,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 38.32,
+     "fim": 38.54,
+     "p": 0.99
+    },
+    {
+     "w": "janeiro",
+     "ini": 38.54,
+     "fim": 39.0,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 39.0,
+     "fim": 39.14,
+     "p": 0.98
+    },
+    {
+     "w": "2027,",
+     "ini": 39.14,
+     "fim": 40.04,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 40.52,
+   "fim": 43.7,
+   "texto": "Estados Unidos e Israel atacaram o Irã de novo.",
+   "palavras": [
+    {
+     "w": "Estados",
+     "ini": 40.52,
+     "fim": 40.84,
+     "p": 0.96
+    },
+    {
+     "w": "Unidos",
+     "ini": 40.84,
+     "fim": 41.32,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 41.32,
+     "fim": 41.54,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 41.54,
+     "fim": 41.94,
+     "p": 0.99
+    },
+    {
+     "w": "atacaram",
+     "ini": 41.94,
+     "fim": 42.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 42.8,
+     "fim": 42.96,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 42.96,
+     "fim": 43.26,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 43.26,
+     "fim": 43.36,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 43.36,
+     "fim": 43.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.1,
+   "fim": 46.44,
+   "texto": "Fordow também, segundo o próprio Irã.",
+   "palavras": [
+    {
+     "w": "Fordow",
+     "ini": 44.1,
+     "fim": 44.58,
+     "p": 0.45
+    },
+    {
+     "w": "também,",
+     "ini": 44.58,
+     "fim": 44.92,
+     "p": 0.95
+    },
+    {
+     "w": "segundo",
+     "ini": 45.28,
+     "fim": 45.62,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 45.62,
+     "fim": 45.86,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 45.86,
+     "fim": 46.08,
+     "p": 0.99
+    },
+    {
+     "w": "Irã.",
+     "ini": 46.08,
+     "fim": 46.44,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1468 @@
+{
+ "texto": "É o que a gente vai reconstruir, em 3D. O relevo da montanha é o de verdade, medido por satélite. Os túneis seguem a planta que Israel tirou do arquivo nuclear do próprio Irã. E o que não tem planta nem foto, eu vou avisar. É estimativa. Essa história começa escondida. No começo dos anos 2000, o Irã abriu uma obra secreta nesta montanha, numa base da Guarda Revolucionária, a tropa de elite do regime. Não avisou a agência nuclear da ONU. A obra avançou por anos, longe dos inspetores. Só que a espionagem do ocidente estava de olho. Em setembro de 2009, já descoberto, o regime mandou uma carta contando que a usina existia. Quatro dias depois, Estados Unidos, França e Reino Unido mostraram o segredo ao mundo. O Irã garantiu que a obra era recente, de 2007. Não era. Na foto de satélite de 2001, não aparece nada ali. Na de outubro de 2004, já aparece escavação na encosta. E tem uma cena que eu acho inacreditável. Outubro de 2009, os inspetores entram na montanha pela primeira vez. Encontram dois salões. Num deles, os operários estão arrancando a tubulação inteira. Os inspetores perguntam por quê. E ouvem que era para corrigir uns erros. Um, precisavam de equipamento maior. Outro, tinham esquecido de pintar o teto.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.6,
+   "texto": "É o que a gente vai reconstruir, em 3D.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.7
+    },
+    {
+     "w": "o",
+     "ini": 0.14,
+     "fim": 0.24,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 0.24,
+     "fim": 0.3,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 0.3,
+     "fim": 0.42,
+     "p": 0.98
+    },
+    {
+     "w": "gente",
+     "ini": 0.42,
+     "fim": 0.58,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 0.58,
+     "fim": 0.8,
+     "p": 1.0
+    },
+    {
+     "w": "reconstruir,",
+     "ini": 0.8,
+     "fim": 1.58,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 1.76,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "3D.",
+     "ini": 1.94,
+     "fim": 2.6,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 3.16,
+   "fim": 6.54,
+   "texto": "O relevo da montanha é o de verdade, medido por satélite.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 3.16,
+     "fim": 3.16,
+     "p": 0.71
+    },
+    {
+     "w": "relevo",
+     "ini": 3.16,
+     "fim": 3.52,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 3.52,
+     "fim": 3.64,
+     "p": 0.99
+    },
+    {
+     "w": "montanha",
+     "ini": 3.64,
+     "fim": 4.18,
+     "p": 0.93
+    },
+    {
+     "w": "é",
+     "ini": 4.18,
+     "fim": 4.46,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 4.46,
+     "fim": 4.52,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 4.52,
+     "fim": 4.64,
+     "p": 0.99
+    },
+    {
+     "w": "verdade,",
+     "ini": 4.64,
+     "fim": 5.02,
+     "p": 0.99
+    },
+    {
+     "w": "medido",
+     "ini": 5.34,
+     "fim": 5.72,
+     "p": 0.94
+    },
+    {
+     "w": "por",
+     "ini": 5.72,
+     "fim": 5.92,
+     "p": 1.0
+    },
+    {
+     "w": "satélite.",
+     "ini": 5.92,
+     "fim": 6.54,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 7.04,
+   "fim": 11.56,
+   "texto": "Os túneis seguem a planta que Israel tirou do arquivo nuclear do próprio Irã.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 7.04,
+     "fim": 7.24,
+     "p": 0.99
+    },
+    {
+     "w": "túneis",
+     "ini": 7.24,
+     "fim": 7.68,
+     "p": 0.97
+    },
+    {
+     "w": "seguem",
+     "ini": 7.68,
+     "fim": 8.14,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 8.14,
+     "fim": 8.3,
+     "p": 0.99
+    },
+    {
+     "w": "planta",
+     "ini": 8.3,
+     "fim": 8.72,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 8.72,
+     "fim": 8.86,
+     "p": 0.98
+    },
+    {
+     "w": "Israel",
+     "ini": 8.86,
+     "fim": 9.06,
+     "p": 0.98
+    },
+    {
+     "w": "tirou",
+     "ini": 9.06,
+     "fim": 9.62,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 9.62,
+     "fim": 9.74,
+     "p": 1.0
+    },
+    {
+     "w": "arquivo",
+     "ini": 9.74,
+     "fim": 10.12,
+     "p": 0.98
+    },
+    {
+     "w": "nuclear",
+     "ini": 10.12,
+     "fim": 10.54,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 10.54,
+     "fim": 10.78,
+     "p": 0.98
+    },
+    {
+     "w": "próprio",
+     "ini": 10.78,
+     "fim": 11.22,
+     "p": 1.0
+    },
+    {
+     "w": "Irã.",
+     "ini": 11.22,
+     "fim": 11.56,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 12.02,
+   "fim": 16.16,
+   "texto": "E o que não tem planta nem foto, eu vou avisar. É estimativa.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 12.02,
+     "fim": 12.12,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 12.12,
+     "fim": 12.2,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 12.2,
+     "fim": 12.26,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 12.26,
+     "fim": 12.38,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 12.38,
+     "fim": 12.58,
+     "p": 1.0
+    },
+    {
+     "w": "planta",
+     "ini": 12.58,
+     "fim": 13.14,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 13.14,
+     "fim": 13.32,
+     "p": 0.52
+    },
+    {
+     "w": "foto,",
+     "ini": 13.32,
+     "fim": 13.74,
+     "p": 0.99
+    },
+    {
+     "w": "eu",
+     "ini": 14.1,
+     "fim": 14.24,
+     "p": 0.97
+    },
+    {
+     "w": "vou",
+     "ini": 14.24,
+     "fim": 14.4,
+     "p": 1.0
+    },
+    {
+     "w": "avisar.",
+     "ini": 14.4,
+     "fim": 14.86,
+     "p": 0.99
+    },
+    {
+     "w": "É",
+     "ini": 15.2,
+     "fim": 15.32,
+     "p": 0.96
+    },
+    {
+     "w": "estimativa.",
+     "ini": 15.32,
+     "fim": 16.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.82,
+   "fim": 19.0,
+   "texto": "Essa história começa escondida.",
+   "palavras": [
+    {
+     "w": "Essa",
+     "ini": 16.82,
+     "fim": 17.02,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 17.02,
+     "fim": 17.46,
+     "p": 1.0
+    },
+    {
+     "w": "começa",
+     "ini": 17.46,
+     "fim": 17.86,
+     "p": 0.99
+    },
+    {
+     "w": "escondida.",
+     "ini": 17.86,
+     "fim": 19.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.44,
+   "fim": 23.94,
+   "texto": "No começo dos anos 2000, o Irã abriu uma obra secreta nesta montanha,",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 19.44,
+     "fim": 19.56,
+     "p": 0.99
+    },
+    {
+     "w": "começo",
+     "ini": 19.56,
+     "fim": 19.9,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 19.9,
+     "fim": 20.14,
+     "p": 1.0
+    },
+    {
+     "w": "anos",
+     "ini": 20.14,
+     "fim": 20.3,
+     "p": 0.98
+    },
+    {
+     "w": "2000,",
+     "ini": 20.3,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 21.12,
+     "fim": 21.24,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 21.24,
+     "fim": 21.5,
+     "p": 0.96
+    },
+    {
+     "w": "abriu",
+     "ini": 21.5,
+     "fim": 21.88,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 21.88,
+     "fim": 22.04,
+     "p": 1.0
+    },
+    {
+     "w": "obra",
+     "ini": 22.04,
+     "fim": 22.26,
+     "p": 1.0
+    },
+    {
+     "w": "secreta",
+     "ini": 22.26,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "nesta",
+     "ini": 22.92,
+     "fim": 23.3,
+     "p": 0.98
+    },
+    {
+     "w": "montanha,",
+     "ini": 23.3,
+     "fim": 23.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 24.18,
+   "fim": 27.96,
+   "texto": "numa base da Guarda Revolucionária, a tropa de elite do regime.",
+   "palavras": [
+    {
+     "w": "numa",
+     "ini": 24.18,
+     "fim": 24.34,
+     "p": 0.92
+    },
+    {
+     "w": "base",
+     "ini": 24.34,
+     "fim": 24.76,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 24.76,
+     "fim": 24.92,
+     "p": 0.98
+    },
+    {
+     "w": "Guarda",
+     "ini": 24.92,
+     "fim": 25.38,
+     "p": 0.85
+    },
+    {
+     "w": "Revolucionária,",
+     "ini": 25.38,
+     "fim": 26.2,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 26.5,
+     "fim": 26.62,
+     "p": 0.98
+    },
+    {
+     "w": "tropa",
+     "ini": 26.62,
+     "fim": 27.0,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 27.0,
+     "fim": 27.12,
+     "p": 0.99
+    },
+    {
+     "w": "elite",
+     "ini": 27.12,
+     "fim": 27.44,
+     "p": 0.87
+    },
+    {
+     "w": "do",
+     "ini": 27.44,
+     "fim": 27.64,
+     "p": 1.0
+    },
+    {
+     "w": "regime.",
+     "ini": 27.64,
+     "fim": 27.96,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 27.96,
+   "fim": 30.74,
+   "texto": "Não avisou a agência nuclear da ONU.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 27.96,
+     "fim": 28.7,
+     "p": 0.21
+    },
+    {
+     "w": "avisou",
+     "ini": 28.7,
+     "fim": 29.26,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 29.26,
+     "fim": 29.4,
+     "p": 0.9
+    },
+    {
+     "w": "agência",
+     "ini": 29.4,
+     "fim": 29.74,
+     "p": 0.8
+    },
+    {
+     "w": "nuclear",
+     "ini": 29.74,
+     "fim": 30.16,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 30.16,
+     "fim": 30.36,
+     "p": 0.99
+    },
+    {
+     "w": "ONU.",
+     "ini": 30.36,
+     "fim": 30.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.1,
+   "fim": 34.16,
+   "texto": "A obra avançou por anos, longe dos inspetores.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 31.1,
+     "fim": 31.26,
+     "p": 0.98
+    },
+    {
+     "w": "obra",
+     "ini": 31.26,
+     "fim": 31.54,
+     "p": 1.0
+    },
+    {
+     "w": "avançou",
+     "ini": 31.54,
+     "fim": 32.06,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 32.06,
+     "fim": 32.3,
+     "p": 1.0
+    },
+    {
+     "w": "anos,",
+     "ini": 32.3,
+     "fim": 32.64,
+     "p": 1.0
+    },
+    {
+     "w": "longe",
+     "ini": 32.9,
+     "fim": 33.32,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 33.32,
+     "fim": 33.56,
+     "p": 0.99
+    },
+    {
+     "w": "inspetores.",
+     "ini": 33.56,
+     "fim": 34.16,
+     "p": 0.61
+    }
+   ]
+  },
+  {
+   "ini": 34.54,
+   "fim": 37.4,
+   "texto": "Só que a espionagem do ocidente estava de olho.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 34.54,
+     "fim": 34.86,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 34.86,
+     "fim": 34.96,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 34.96,
+     "fim": 35.02,
+     "p": 0.98
+    },
+    {
+     "w": "espionagem",
+     "ini": 35.02,
+     "fim": 35.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 35.58,
+     "fim": 35.8,
+     "p": 1.0
+    },
+    {
+     "w": "ocidente",
+     "ini": 35.8,
+     "fim": 36.22,
+     "p": 0.8
+    },
+    {
+     "w": "estava",
+     "ini": 36.22,
+     "fim": 36.92,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 36.92,
+     "fim": 37.18,
+     "p": 1.0
+    },
+    {
+     "w": "olho.",
+     "ini": 37.18,
+     "fim": 37.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 37.82,
+   "fim": 44.28,
+   "texto": "Em setembro de 2009, já descoberto, o regime mandou uma carta contando que a usina existia.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 37.82,
+     "fim": 37.98,
+     "p": 0.99
+    },
+    {
+     "w": "setembro",
+     "ini": 37.98,
+     "fim": 38.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 38.48,
+     "fim": 38.66,
+     "p": 0.99
+    },
+    {
+     "w": "2009,",
+     "ini": 38.66,
+     "fim": 39.3,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 39.68,
+     "fim": 39.94,
+     "p": 0.99
+    },
+    {
+     "w": "descoberto,",
+     "ini": 39.94,
+     "fim": 40.62,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 40.94,
+     "fim": 41.04,
+     "p": 0.99
+    },
+    {
+     "w": "regime",
+     "ini": 41.04,
+     "fim": 41.3,
+     "p": 0.87
+    },
+    {
+     "w": "mandou",
+     "ini": 41.3,
+     "fim": 41.76,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 41.76,
+     "fim": 41.94,
+     "p": 1.0
+    },
+    {
+     "w": "carta",
+     "ini": 41.94,
+     "fim": 42.36,
+     "p": 1.0
+    },
+    {
+     "w": "contando",
+     "ini": 42.36,
+     "fim": 43.1,
+     "p": 0.75
+    },
+    {
+     "w": "que",
+     "ini": 43.1,
+     "fim": 43.24,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 43.24,
+     "fim": 43.32,
+     "p": 0.99
+    },
+    {
+     "w": "usina",
+     "ini": 43.32,
+     "fim": 43.66,
+     "p": 0.98
+    },
+    {
+     "w": "existia.",
+     "ini": 43.66,
+     "fim": 44.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.7,
+   "fim": 50.6,
+   "texto": "Quatro dias depois, Estados Unidos, França e Reino Unido mostraram o segredo ao mundo.",
+   "palavras": [
+    {
+     "w": "Quatro",
+     "ini": 44.7,
+     "fim": 45.06,
+     "p": 0.89
+    },
+    {
+     "w": "dias",
+     "ini": 45.06,
+     "fim": 45.3,
+     "p": 1.0
+    },
+    {
+     "w": "depois,",
+     "ini": 45.3,
+     "fim": 45.66,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 46.08,
+     "fim": 46.48,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos,",
+     "ini": 46.48,
+     "fim": 46.88,
+     "p": 1.0
+    },
+    {
+     "w": "França",
+     "ini": 47.4,
+     "fim": 47.82,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 47.82,
+     "fim": 48.04,
+     "p": 0.96
+    },
+    {
+     "w": "Reino",
+     "ini": 48.04,
+     "fim": 48.3,
+     "p": 0.96
+    },
+    {
+     "w": "Unido",
+     "ini": 48.3,
+     "fim": 48.66,
+     "p": 0.95
+    },
+    {
+     "w": "mostraram",
+     "ini": 48.66,
+     "fim": 49.64,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 49.64,
+     "fim": 49.76,
+     "p": 0.94
+    },
+    {
+     "w": "segredo",
+     "ini": 49.76,
+     "fim": 50.18,
+     "p": 0.98
+    },
+    {
+     "w": "ao",
+     "ini": 50.18,
+     "fim": 50.3,
+     "p": 0.98
+    },
+    {
+     "w": "mundo.",
+     "ini": 50.3,
+     "fim": 50.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 50.98,
+   "fim": 54.4,
+   "texto": "O Irã garantiu que a obra era recente, de 2007.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 50.98,
+     "fim": 51.12,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 51.12,
+     "fim": 51.38,
+     "p": 0.69
+    },
+    {
+     "w": "garantiu",
+     "ini": 51.38,
+     "fim": 52.06,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 52.06,
+     "fim": 52.22,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 52.22,
+     "fim": 52.32,
+     "p": 1.0
+    },
+    {
+     "w": "obra",
+     "ini": 52.32,
+     "fim": 52.58,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 52.58,
+     "fim": 52.76,
+     "p": 1.0
+    },
+    {
+     "w": "recente,",
+     "ini": 52.76,
+     "fim": 53.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 53.58,
+     "fim": 53.72,
+     "p": 1.0
+    },
+    {
+     "w": "2007.",
+     "ini": 53.72,
+     "fim": 54.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.96,
+   "fim": 59.78,
+   "texto": "Não era. Na foto de satélite de 2001, não aparece nada ali.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 54.96,
+     "fim": 55.36,
+     "p": 0.48
+    },
+    {
+     "w": "era.",
+     "ini": 55.36,
+     "fim": 55.68,
+     "p": 0.99
+    },
+    {
+     "w": "Na",
+     "ini": 56.04,
+     "fim": 56.26,
+     "p": 0.99
+    },
+    {
+     "w": "foto",
+     "ini": 56.26,
+     "fim": 56.52,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 56.52,
+     "fim": 56.7,
+     "p": 0.99
+    },
+    {
+     "w": "satélite",
+     "ini": 56.7,
+     "fim": 57.28,
+     "p": 0.74
+    },
+    {
+     "w": "de",
+     "ini": 57.28,
+     "fim": 57.46,
+     "p": 0.94
+    },
+    {
+     "w": "2001,",
+     "ini": 57.46,
+     "fim": 58.0,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 58.36,
+     "fim": 58.52,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 58.52,
+     "fim": 58.9,
+     "p": 0.99
+    },
+    {
+     "w": "nada",
+     "ini": 58.9,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "ali.",
+     "ini": 59.48,
+     "fim": 59.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 60.18,
+   "fim": 64.12,
+   "texto": "Na de outubro de 2004, já aparece escavação na encosta.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 60.18,
+     "fim": 60.34,
+     "p": 0.8
+    },
+    {
+     "w": "de",
+     "ini": 60.34,
+     "fim": 60.44,
+     "p": 0.99
+    },
+    {
+     "w": "outubro",
+     "ini": 60.44,
+     "fim": 60.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 60.9,
+     "fim": 61.06,
+     "p": 1.0
+    },
+    {
+     "w": "2004,",
+     "ini": 61.06,
+     "fim": 61.72,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 62.06,
+     "fim": 62.46,
+     "p": 0.99
+    },
+    {
+     "w": "aparece",
+     "ini": 62.46,
+     "fim": 62.86,
+     "p": 0.99
+    },
+    {
+     "w": "escavação",
+     "ini": 62.86,
+     "fim": 63.58,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 63.58,
+     "fim": 63.7,
+     "p": 0.99
+    },
+    {
+     "w": "encosta.",
+     "ini": 63.7,
+     "fim": 64.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.56,
+   "fim": 67.42,
+   "texto": "E tem uma cena que eu acho inacreditável.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 64.56,
+     "fim": 64.7,
+     "p": 0.97
+    },
+    {
+     "w": "tem",
+     "ini": 64.7,
+     "fim": 64.84,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 64.84,
+     "fim": 65.0,
+     "p": 1.0
+    },
+    {
+     "w": "cena",
+     "ini": 65.0,
+     "fim": 65.36,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 65.36,
+     "fim": 65.68,
+     "p": 0.96
+    },
+    {
+     "w": "eu",
+     "ini": 65.68,
+     "fim": 65.8,
+     "p": 0.98
+    },
+    {
+     "w": "acho",
+     "ini": 65.8,
+     "fim": 66.08,
+     "p": 0.99
+    },
+    {
+     "w": "inacreditável.",
+     "ini": 66.08,
+     "fim": 67.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.86,
+   "fim": 72.72,
+   "texto": "Outubro de 2009, os inspetores entram na montanha pela primeira vez.",
+   "palavras": [
+    {
+     "w": "Outubro",
+     "ini": 67.86,
+     "fim": 68.48,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 68.48,
+     "fim": 68.66,
+     "p": 1.0
+    },
+    {
+     "w": "2009,",
+     "ini": 68.66,
+     "fim": 69.28,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 69.88,
+     "fim": 69.96,
+     "p": 0.99
+    },
+    {
+     "w": "inspetores",
+     "ini": 69.96,
+     "fim": 70.54,
+     "p": 0.54
+    },
+    {
+     "w": "entram",
+     "ini": 70.54,
+     "fim": 71.04,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 71.04,
+     "fim": 71.22,
+     "p": 1.0
+    },
+    {
+     "w": "montanha",
+     "ini": 71.22,
+     "fim": 71.62,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 71.62,
+     "fim": 71.88,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 71.88,
+     "fim": 72.36,
+     "p": 1.0
+    },
+    {
+     "w": "vez.",
+     "ini": 72.36,
+     "fim": 72.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.24,
+   "fim": 74.52,
+   "texto": "Encontram dois salões.",
+   "palavras": [
+    {
+     "w": "Encontram",
+     "ini": 73.24,
+     "fim": 73.74,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 73.74,
+     "fim": 74.1,
+     "p": 0.97
+    },
+    {
+     "w": "salões.",
+     "ini": 74.1,
+     "fim": 74.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 75.04,
+   "fim": 78.66,
+   "texto": "Num deles, os operários estão arrancando a tubulação inteira.",
+   "palavras": [
+    {
+     "w": "Num",
+     "ini": 75.04,
+     "fim": 75.22,
+     "p": 0.86
+    },
+    {
+     "w": "deles,",
+     "ini": 75.22,
+     "fim": 75.48,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 75.88,
+     "fim": 76.0,
+     "p": 0.99
+    },
+    {
+     "w": "operários",
+     "ini": 76.0,
+     "fim": 76.48,
+     "p": 1.0
+    },
+    {
+     "w": "estão",
+     "ini": 76.48,
+     "fim": 76.8,
+     "p": 1.0
+    },
+    {
+     "w": "arrancando",
+     "ini": 76.8,
+     "fim": 77.32,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 77.32,
+     "fim": 77.48,
+     "p": 0.99
+    },
+    {
+     "w": "tubulação",
+     "ini": 77.48,
+     "fim": 78.08,
+     "p": 0.99
+    },
+    {
+     "w": "inteira.",
+     "ini": 78.08,
+     "fim": 78.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.98,
+   "fim": 80.92,
+   "texto": "Os inspetores perguntam por quê.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 78.98,
+     "fim": 79.16,
+     "p": 0.99
+    },
+    {
+     "w": "inspetores",
+     "ini": 79.16,
+     "fim": 79.72,
+     "p": 0.98
+    },
+    {
+     "w": "perguntam",
+     "ini": 79.72,
+     "fim": 80.34,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 80.34,
+     "fim": 80.66,
+     "p": 0.71
+    },
+    {
+     "w": "quê.",
+     "ini": 80.66,
+     "fim": 80.92,
+     "p": 0.36
+    }
+   ]
+  },
+  {
+   "ini": 80.92,
+   "fim": 84.02,
+   "texto": "E ouvem que era para corrigir uns erros.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 80.92,
+     "fim": 81.46,
+     "p": 0.19
+    },
+    {
+     "w": "ouvem",
+     "ini": 81.46,
+     "fim": 81.8,
+     "p": 0.59
+    },
+    {
+     "w": "que",
+     "ini": 81.8,
+     "fim": 82.0,
+     "p": 1.0
+    },
+    {
+     "w": "era",
+     "ini": 82.0,
+     "fim": 82.18,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 82.18,
+     "fim": 82.4,
+     "p": 0.78
+    },
+    {
+     "w": "corrigir",
+     "ini": 82.4,
+     "fim": 83.34,
+     "p": 0.9
+    },
+    {
+     "w": "uns",
+     "ini": 83.34,
+     "fim": 83.48,
+     "p": 0.93
+    },
+    {
+     "w": "erros.",
+     "ini": 83.48,
+     "fim": 84.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 84.48,
+   "fim": 86.74,
+   "texto": "Um, precisavam de equipamento maior.",
+   "palavras": [
+    {
+     "w": "Um,",
+     "ini": 84.48,
+     "fim": 84.76,
+     "p": 0.83
+    },
+    {
+     "w": "precisavam",
+     "ini": 85.14,
+     "fim": 85.76,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 85.76,
+     "fim": 85.92,
+     "p": 1.0
+    },
+    {
+     "w": "equipamento",
+     "ini": 85.92,
+     "fim": 86.42,
+     "p": 0.99
+    },
+    {
+     "w": "maior.",
+     "ini": 86.42,
+     "fim": 86.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 87.3,
+   "fim": 89.98,
+   "texto": "Outro, tinham esquecido de pintar o teto.",
+   "palavras": [
+    {
+     "w": "Outro,",
+     "ini": 87.3,
+     "fim": 87.7,
+     "p": 1.0
+    },
+    {
+     "w": "tinham",
+     "ini": 88.06,
+     "fim": 88.24,
+     "p": 0.92
+    },
+    {
+     "w": "esquecido",
+     "ini": 88.24,
+     "fim": 88.94,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 88.94,
+     "fim": 89.1,
+     "p": 1.0
+    },
+    {
+     "w": "pintar",
+     "ini": 89.1,
+     "fim": 89.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 89.5,
+     "fim": 89.56,
+     "p": 0.98
+    },
+    {
+     "w": "teto.",
+     "ini": 89.56,
+     "fim": 89.98,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

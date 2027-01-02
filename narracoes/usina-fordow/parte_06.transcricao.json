@@ -1,0 +1,1666 @@
+{
+ "texto": "O general Dan Cain, chefe militar dos Estados Unidos, disse outra coisa. Ninguém constrói um bunker com centrífugas dentro de uma montanha para fim pacífico. E é aqui que Fordle vira o estopim. Junho de 2025. Israel bombardeia o programa nuclear iraniano. Mas em Fordle, só arranha. Para chegar lá embaixo, faltava a bomba certa. E faltava um avião que aguentasse o peso dela. Só um país tinha os dois. E já se preparava fazia tempo. Em 2009, um analista militar americano foi levado a uma sala-cofre. Lá, viu as fotos desta montanha. Ele e um colega passaram mais de 15 anos estudando este lugar. A rocha, a obra, a ventilação. A ventilação. Era por ali que dava para entrar. Na madrugada de 22 de junho, seis bombardeiros B2 chegaram a Fordle depois de 18 horas de voo. Levavam a GBU-57, quase 14 toneladas, feita para furar rocha. O pentágono conta assim. O irã tinha tampado os dois poços de ar com concreto. A primeira bomba arrancou a tampa. As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora. A sexta era a reserva. Seis em cada poço, 12 no total. Lá dentro, o que destrói é a pressão. O ar vira uma parede e corre pelos túneis. Trump disse, totalmente aniquilada. O chefe da agência da ONU disse que quase todo o equipamento sensível foi destruído. E o próprio chanceler do irã falou em instalação destruída.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.68,
+   "texto": "O general Dan Cain, chefe militar dos Estados Unidos, disse outra coisa.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.1,
+     "p": 0.91
+    },
+    {
+     "w": "general",
+     "ini": 0.1,
+     "fim": 0.42,
+     "p": 0.83
+    },
+    {
+     "w": "Dan",
+     "ini": 0.42,
+     "fim": 0.84,
+     "p": 0.94
+    },
+    {
+     "w": "Cain,",
+     "ini": 0.84,
+     "fim": 1.22,
+     "p": 0.6
+    },
+    {
+     "w": "chefe",
+     "ini": 1.58,
+     "fim": 1.82,
+     "p": 0.97
+    },
+    {
+     "w": "militar",
+     "ini": 1.82,
+     "fim": 2.2,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 2.2,
+     "fim": 2.5,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 2.5,
+     "fim": 2.76,
+     "p": 0.95
+    },
+    {
+     "w": "Unidos,",
+     "ini": 2.76,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 3.64,
+     "fim": 3.78,
+     "p": 0.98
+    },
+    {
+     "w": "outra",
+     "ini": 3.78,
+     "fim": 4.22,
+     "p": 0.99
+    },
+    {
+     "w": "coisa.",
+     "ini": 4.22,
+     "fim": 4.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.16,
+   "fim": 10.46,
+   "texto": "Ninguém constrói um bunker com centrífugas dentro de uma montanha para fim pacífico.",
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "ini": 5.16,
+     "fim": 5.62,
+     "p": 0.82
+    },
+    {
+     "w": "constrói",
+     "ini": 5.62,
+     "fim": 6.26,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 6.26,
+     "fim": 6.36,
+     "p": 0.99
+    },
+    {
+     "w": "bunker",
+     "ini": 6.36,
+     "fim": 6.72,
+     "p": 0.75
+    },
+    {
+     "w": "com",
+     "ini": 6.72,
+     "fim": 6.96,
+     "p": 0.99
+    },
+    {
+     "w": "centrífugas",
+     "ini": 6.96,
+     "fim": 7.78,
+     "p": 0.83
+    },
+    {
+     "w": "dentro",
+     "ini": 7.78,
+     "fim": 8.22,
+     "p": 0.7
+    },
+    {
+     "w": "de",
+     "ini": 8.22,
+     "fim": 8.48,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 8.48,
+     "fim": 8.6,
+     "p": 1.0
+    },
+    {
+     "w": "montanha",
+     "ini": 8.6,
+     "fim": 9.14,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 9.14,
+     "fim": 9.48,
+     "p": 0.57
+    },
+    {
+     "w": "fim",
+     "ini": 9.48,
+     "fim": 9.72,
+     "p": 0.85
+    },
+    {
+     "w": "pacífico.",
+     "ini": 9.72,
+     "fim": 10.46,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 10.84,
+   "fim": 13.4,
+   "texto": "E é aqui que Fordle vira o estopim.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 10.84,
+     "fim": 11.12,
+     "p": 0.94
+    },
+    {
+     "w": "é",
+     "ini": 11.12,
+     "fim": 11.22,
+     "p": 1.0
+    },
+    {
+     "w": "aqui",
+     "ini": 11.22,
+     "fim": 11.48,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 11.48,
+     "fim": 11.86,
+     "p": 0.98
+    },
+    {
+     "w": "Fordle",
+     "ini": 11.86,
+     "fim": 12.44,
+     "p": 0.52
+    },
+    {
+     "w": "vira",
+     "ini": 12.44,
+     "fim": 12.84,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 12.84,
+     "fim": 12.92,
+     "p": 0.99
+    },
+    {
+     "w": "estopim.",
+     "ini": 12.92,
+     "fim": 13.4,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 13.96,
+   "fim": 15.54,
+   "texto": "Junho de 2025.",
+   "palavras": [
+    {
+     "w": "Junho",
+     "ini": 13.96,
+     "fim": 14.48,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 14.48,
+     "fim": 14.6,
+     "p": 1.0
+    },
+    {
+     "w": "2025.",
+     "ini": 14.6,
+     "fim": 15.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 16.12,
+   "fim": 19.08,
+   "texto": "Israel bombardeia o programa nuclear iraniano.",
+   "palavras": [
+    {
+     "w": "Israel",
+     "ini": 16.12,
+     "fim": 16.58,
+     "p": 0.97
+    },
+    {
+     "w": "bombardeia",
+     "ini": 16.58,
+     "fim": 17.54,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 17.54,
+     "fim": 17.64,
+     "p": 0.99
+    },
+    {
+     "w": "programa",
+     "ini": 17.64,
+     "fim": 17.96,
+     "p": 0.98
+    },
+    {
+     "w": "nuclear",
+     "ini": 17.96,
+     "fim": 18.48,
+     "p": 0.94
+    },
+    {
+     "w": "iraniano.",
+     "ini": 18.48,
+     "fim": 19.08,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 19.52,
+   "fim": 21.34,
+   "texto": "Mas em Fordle, só arranha.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 19.52,
+     "fim": 19.78,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 19.78,
+     "fim": 19.94,
+     "p": 0.94
+    },
+    {
+     "w": "Fordle,",
+     "ini": 19.94,
+     "fim": 20.46,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 20.64,
+     "fim": 20.9,
+     "p": 0.99
+    },
+    {
+     "w": "arranha.",
+     "ini": 20.9,
+     "fim": 21.34,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 21.74,
+   "fim": 24.34,
+   "texto": "Para chegar lá embaixo, faltava a bomba certa.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 21.74,
+     "fim": 21.86,
+     "p": 0.79
+    },
+    {
+     "w": "chegar",
+     "ini": 21.86,
+     "fim": 22.12,
+     "p": 1.0
+    },
+    {
+     "w": "lá",
+     "ini": 22.12,
+     "fim": 22.38,
+     "p": 1.0
+    },
+    {
+     "w": "embaixo,",
+     "ini": 22.38,
+     "fim": 22.8,
+     "p": 0.99
+    },
+    {
+     "w": "faltava",
+     "ini": 23.0,
+     "fim": 23.38,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 23.38,
+     "fim": 23.56,
+     "p": 0.97
+    },
+    {
+     "w": "bomba",
+     "ini": 23.56,
+     "fim": 23.9,
+     "p": 0.99
+    },
+    {
+     "w": "certa.",
+     "ini": 23.9,
+     "fim": 24.34,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 24.66,
+   "fim": 27.34,
+   "texto": "E faltava um avião que aguentasse o peso dela.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 24.66,
+     "fim": 24.8,
+     "p": 0.95
+    },
+    {
+     "w": "faltava",
+     "ini": 24.8,
+     "fim": 25.22,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 25.22,
+     "fim": 25.38,
+     "p": 0.99
+    },
+    {
+     "w": "avião",
+     "ini": 25.38,
+     "fim": 25.72,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 25.72,
+     "fim": 25.96,
+     "p": 0.99
+    },
+    {
+     "w": "aguentasse",
+     "ini": 25.96,
+     "fim": 26.56,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 26.56,
+     "fim": 26.74,
+     "p": 1.0
+    },
+    {
+     "w": "peso",
+     "ini": 26.74,
+     "fim": 27.02,
+     "p": 1.0
+    },
+    {
+     "w": "dela.",
+     "ini": 27.02,
+     "fim": 27.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.72,
+   "fim": 29.28,
+   "texto": "Só um país tinha os dois.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 27.72,
+     "fim": 28.02,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 28.02,
+     "fim": 28.2,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 28.2,
+     "fim": 28.52,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 28.52,
+     "fim": 28.92,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 28.92,
+     "fim": 29.1,
+     "p": 0.99
+    },
+    {
+     "w": "dois.",
+     "ini": 29.1,
+     "fim": 29.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 29.28,
+   "fim": 31.72,
+   "texto": "E já se preparava fazia tempo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 29.28,
+     "fim": 29.94,
+     "p": 0.24
+    },
+    {
+     "w": "já",
+     "ini": 29.94,
+     "fim": 30.12,
+     "p": 0.95
+    },
+    {
+     "w": "se",
+     "ini": 30.12,
+     "fim": 30.28,
+     "p": 1.0
+    },
+    {
+     "w": "preparava",
+     "ini": 30.28,
+     "fim": 30.84,
+     "p": 0.99
+    },
+    {
+     "w": "fazia",
+     "ini": 30.84,
+     "fim": 31.28,
+     "p": 0.68
+    },
+    {
+     "w": "tempo.",
+     "ini": 31.28,
+     "fim": 31.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.2,
+   "fim": 36.64,
+   "texto": "Em 2009, um analista militar americano foi levado a uma sala-cofre.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 32.2,
+     "fim": 32.38,
+     "p": 0.98
+    },
+    {
+     "w": "2009,",
+     "ini": 32.38,
+     "fim": 32.96,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 33.4,
+     "fim": 33.44,
+     "p": 0.99
+    },
+    {
+     "w": "analista",
+     "ini": 33.44,
+     "fim": 33.82,
+     "p": 0.99
+    },
+    {
+     "w": "militar",
+     "ini": 33.82,
+     "fim": 34.32,
+     "p": 1.0
+    },
+    {
+     "w": "americano",
+     "ini": 34.32,
+     "fim": 34.88,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 34.88,
+     "fim": 35.12,
+     "p": 0.99
+    },
+    {
+     "w": "levado",
+     "ini": 35.12,
+     "fim": 35.52,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 35.52,
+     "fim": 35.62,
+     "p": 0.95
+    },
+    {
+     "w": "uma",
+     "ini": 35.62,
+     "fim": 35.76,
+     "p": 0.99
+    },
+    {
+     "w": "sala",
+     "ini": 35.76,
+     "fim": 36.08,
+     "p": 0.99
+    },
+    {
+     "w": "-cofre.",
+     "ini": 36.08,
+     "fim": 36.64,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 36.86,
+   "fim": 39.34,
+   "texto": "Lá, viu as fotos desta montanha.",
+   "palavras": [
+    {
+     "w": "Lá,",
+     "ini": 36.86,
+     "fim": 37.3,
+     "p": 0.94
+    },
+    {
+     "w": "viu",
+     "ini": 37.5,
+     "fim": 37.72,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 37.72,
+     "fim": 37.92,
+     "p": 1.0
+    },
+    {
+     "w": "fotos",
+     "ini": 37.92,
+     "fim": 38.26,
+     "p": 1.0
+    },
+    {
+     "w": "desta",
+     "ini": 38.26,
+     "fim": 38.76,
+     "p": 0.91
+    },
+    {
+     "w": "montanha.",
+     "ini": 38.76,
+     "fim": 39.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 39.82,
+   "fim": 43.64,
+   "texto": "Ele e um colega passaram mais de 15 anos estudando este lugar.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 39.82,
+     "fim": 40.04,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 40.04,
+     "fim": 40.16,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 40.16,
+     "fim": 40.24,
+     "p": 1.0
+    },
+    {
+     "w": "colega",
+     "ini": 40.24,
+     "fim": 40.7,
+     "p": 0.99
+    },
+    {
+     "w": "passaram",
+     "ini": 40.7,
+     "fim": 41.1,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 41.1,
+     "fim": 41.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 41.32,
+     "fim": 41.52,
+     "p": 1.0
+    },
+    {
+     "w": "15",
+     "ini": 41.52,
+     "fim": 42.0,
+     "p": 0.93
+    },
+    {
+     "w": "anos",
+     "ini": 42.0,
+     "fim": 42.44,
+     "p": 1.0
+    },
+    {
+     "w": "estudando",
+     "ini": 42.44,
+     "fim": 43.08,
+     "p": 0.98
+    },
+    {
+     "w": "este",
+     "ini": 43.08,
+     "fim": 43.3,
+     "p": 0.97
+    },
+    {
+     "w": "lugar.",
+     "ini": 43.3,
+     "fim": 43.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.08,
+   "fim": 46.46,
+   "texto": "A rocha, a obra, a ventilação.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 44.08,
+     "fim": 44.18,
+     "p": 0.97
+    },
+    {
+     "w": "rocha,",
+     "ini": 44.18,
+     "fim": 44.68,
+     "p": 0.85
+    },
+    {
+     "w": "a",
+     "ini": 44.96,
+     "fim": 45.04,
+     "p": 0.99
+    },
+    {
+     "w": "obra,",
+     "ini": 45.04,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 45.76,
+     "fim": 45.8,
+     "p": 1.0
+    },
+    {
+     "w": "ventilação.",
+     "ini": 45.8,
+     "fim": 46.46,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 46.96,
+   "fim": 48.1,
+   "texto": "A ventilação.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 46.96,
+     "fim": 47.06,
+     "p": 0.97
+    },
+    {
+     "w": "ventilação.",
+     "ini": 47.06,
+     "fim": 48.1,
+     "p": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 48.56,
+   "fim": 50.26,
+   "texto": "Era por ali que dava para entrar.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 48.56,
+     "fim": 48.74,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 48.74,
+     "fim": 49.0,
+     "p": 0.98
+    },
+    {
+     "w": "ali",
+     "ini": 49.0,
+     "fim": 49.26,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 49.26,
+     "fim": 49.52,
+     "p": 0.99
+    },
+    {
+     "w": "dava",
+     "ini": 49.52,
+     "fim": 49.78,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 49.78,
+     "fim": 49.96,
+     "p": 0.55
+    },
+    {
+     "w": "entrar.",
+     "ini": 49.96,
+     "fim": 50.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 50.82,
+   "fim": 58.02,
+   "texto": "Na madrugada de 22 de junho, seis bombardeiros B2 chegaram a Fordle depois de 18 horas de voo.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 50.82,
+     "fim": 51.0,
+     "p": 0.99
+    },
+    {
+     "w": "madrugada",
+     "ini": 51.0,
+     "fim": 51.48,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 51.48,
+     "fim": 51.72,
+     "p": 0.88
+    },
+    {
+     "w": "22",
+     "ini": 51.72,
+     "fim": 52.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 52.16,
+     "fim": 52.48,
+     "p": 1.0
+    },
+    {
+     "w": "junho,",
+     "ini": 52.48,
+     "fim": 52.9,
+     "p": 0.95
+    },
+    {
+     "w": "seis",
+     "ini": 53.16,
+     "fim": 53.38,
+     "p": 0.69
+    },
+    {
+     "w": "bombardeiros",
+     "ini": 53.38,
+     "fim": 54.08,
+     "p": 0.97
+    },
+    {
+     "w": "B2",
+     "ini": 54.08,
+     "fim": 54.54,
+     "p": 0.81
+    },
+    {
+     "w": "chegaram",
+     "ini": 54.54,
+     "fim": 55.18,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 55.18,
+     "fim": 55.32,
+     "p": 0.79
+    },
+    {
+     "w": "Fordle",
+     "ini": 55.32,
+     "fim": 55.74,
+     "p": 0.49
+    },
+    {
+     "w": "depois",
+     "ini": 55.74,
+     "fim": 56.32,
+     "p": 0.72
+    },
+    {
+     "w": "de",
+     "ini": 56.32,
+     "fim": 56.48,
+     "p": 1.0
+    },
+    {
+     "w": "18",
+     "ini": 56.48,
+     "fim": 57.06,
+     "p": 0.97
+    },
+    {
+     "w": "horas",
+     "ini": 57.06,
+     "fim": 57.46,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 57.46,
+     "fim": 57.68,
+     "p": 1.0
+    },
+    {
+     "w": "voo.",
+     "ini": 57.68,
+     "fim": 58.02,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 58.02,
+   "fim": 64.52,
+   "texto": "Levavam a GBU-57, quase 14 toneladas, feita para furar rocha.",
+   "palavras": [
+    {
+     "w": "Levavam",
+     "ini": 58.02,
+     "fim": 58.76,
+     "p": 0.59
+    },
+    {
+     "w": "a",
+     "ini": 58.76,
+     "fim": 58.96,
+     "p": 0.84
+    },
+    {
+     "w": "GBU",
+     "ini": 58.96,
+     "fim": 59.74,
+     "p": 0.71
+    },
+    {
+     "w": "-57,",
+     "ini": 59.74,
+     "fim": 60.44,
+     "p": 0.91
+    },
+    {
+     "w": "quase",
+     "ini": 60.94,
+     "fim": 61.26,
+     "p": 0.98
+    },
+    {
+     "w": "14",
+     "ini": 61.26,
+     "fim": 62.0,
+     "p": 0.99
+    },
+    {
+     "w": "toneladas,",
+     "ini": 62.0,
+     "fim": 62.66,
+     "p": 1.0
+    },
+    {
+     "w": "feita",
+     "ini": 62.96,
+     "fim": 63.42,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 63.42,
+     "fim": 63.6,
+     "p": 0.81
+    },
+    {
+     "w": "furar",
+     "ini": 63.6,
+     "fim": 64.02,
+     "p": 1.0
+    },
+    {
+     "w": "rocha.",
+     "ini": 64.02,
+     "fim": 64.52,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 64.88,
+   "fim": 66.28,
+   "texto": "O pentágono conta assim.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 64.88,
+     "fim": 65.04,
+     "p": 0.99
+    },
+    {
+     "w": "pentágono",
+     "ini": 65.04,
+     "fim": 65.56,
+     "p": 0.76
+    },
+    {
+     "w": "conta",
+     "ini": 65.56,
+     "fim": 65.96,
+     "p": 1.0
+    },
+    {
+     "w": "assim.",
+     "ini": 65.96,
+     "fim": 66.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 66.7,
+   "fim": 69.82,
+   "texto": "O irã tinha tampado os dois poços de ar com concreto.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 66.7,
+     "fim": 66.82,
+     "p": 0.98
+    },
+    {
+     "w": "irã",
+     "ini": 66.82,
+     "fim": 67.08,
+     "p": 0.5
+    },
+    {
+     "w": "tinha",
+     "ini": 67.08,
+     "fim": 67.34,
+     "p": 0.99
+    },
+    {
+     "w": "tampado",
+     "ini": 67.34,
+     "fim": 67.88,
+     "p": 0.96
+    },
+    {
+     "w": "os",
+     "ini": 67.88,
+     "fim": 68.08,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 68.08,
+     "fim": 68.32,
+     "p": 0.97
+    },
+    {
+     "w": "poços",
+     "ini": 68.32,
+     "fim": 68.82,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 68.82,
+     "fim": 69.04,
+     "p": 1.0
+    },
+    {
+     "w": "ar",
+     "ini": 69.04,
+     "fim": 69.18,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 69.18,
+     "fim": 69.36,
+     "p": 0.92
+    },
+    {
+     "w": "concreto.",
+     "ini": 69.36,
+     "fim": 69.82,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 70.24,
+   "fim": 72.44,
+   "texto": "A primeira bomba arrancou a tampa.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 70.24,
+     "fim": 70.4,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 70.4,
+     "fim": 70.7,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 70.7,
+     "fim": 71.3,
+     "p": 0.99
+    },
+    {
+     "w": "arrancou",
+     "ini": 71.3,
+     "fim": 71.92,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 71.92,
+     "fim": 72.06,
+     "p": 1.0
+    },
+    {
+     "w": "tampa.",
+     "ini": 72.06,
+     "fim": 72.44,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 72.82,
+   "fim": 77.9,
+   "texto": "As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 72.82,
+     "fim": 72.98,
+     "p": 0.98
+    },
+    {
+     "w": "quatro",
+     "ini": 72.98,
+     "fim": 73.3,
+     "p": 0.96
+    },
+    {
+     "w": "seguintes",
+     "ini": 73.3,
+     "fim": 73.96,
+     "p": 0.99
+    },
+    {
+     "w": "foram",
+     "ini": 73.96,
+     "fim": 74.14,
+     "p": 0.99
+    },
+    {
+     "w": "mandadas",
+     "ini": 74.14,
+     "fim": 74.62,
+     "p": 0.99
+    },
+    {
+     "w": "buraco",
+     "ini": 74.62,
+     "fim": 75.2,
+     "p": 0.96
+    },
+    {
+     "w": "abaixo,",
+     "ini": 75.2,
+     "fim": 75.78,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 75.92,
+     "fim": 76.08,
+     "p": 0.92
+    },
+    {
+     "w": "mais",
+     "ini": 76.08,
+     "fim": 76.32,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 76.32,
+     "fim": 76.48,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 76.48,
+     "fim": 76.8,
+     "p": 0.77
+    },
+    {
+     "w": "quilômetros",
+     "ini": 76.8,
+     "fim": 77.42,
+     "p": 0.98
+    },
+    {
+     "w": "por",
+     "ini": 77.42,
+     "fim": 77.68,
+     "p": 0.99
+    },
+    {
+     "w": "hora.",
+     "ini": 77.68,
+     "fim": 77.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.3,
+   "fim": 79.86,
+   "texto": "A sexta era a reserva.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 78.3,
+     "fim": 78.4,
+     "p": 0.99
+    },
+    {
+     "w": "sexta",
+     "ini": 78.4,
+     "fim": 78.92,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 78.92,
+     "fim": 79.22,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 79.22,
+     "fim": 79.34,
+     "p": 0.91
+    },
+    {
+     "w": "reserva.",
+     "ini": 79.34,
+     "fim": 79.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 80.34,
+   "fim": 82.74,
+   "texto": "Seis em cada poço, 12 no total.",
+   "palavras": [
+    {
+     "w": "Seis",
+     "ini": 80.34,
+     "fim": 80.68,
+     "p": 0.88
+    },
+    {
+     "w": "em",
+     "ini": 80.68,
+     "fim": 80.86,
+     "p": 0.99
+    },
+    {
+     "w": "cada",
+     "ini": 80.86,
+     "fim": 81.08,
+     "p": 1.0
+    },
+    {
+     "w": "poço,",
+     "ini": 81.08,
+     "fim": 81.58,
+     "p": 0.96
+    },
+    {
+     "w": "12",
+     "ini": 81.98,
+     "fim": 82.26,
+     "p": 0.61
+    },
+    {
+     "w": "no",
+     "ini": 82.26,
+     "fim": 82.44,
+     "p": 0.96
+    },
+    {
+     "w": "total.",
+     "ini": 82.44,
+     "fim": 82.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 83.3,
+   "fim": 85.58,
+   "texto": "Lá dentro, o que destrói é a pressão.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 83.3,
+     "fim": 83.42,
+     "p": 0.96
+    },
+    {
+     "w": "dentro,",
+     "ini": 83.42,
+     "fim": 83.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.02,
+     "fim": 84.1,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 84.1,
+     "fim": 84.2,
+     "p": 1.0
+    },
+    {
+     "w": "destrói",
+     "ini": 84.2,
+     "fim": 84.82,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 84.82,
+     "fim": 84.98,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 84.98,
+     "fim": 85.1,
+     "p": 0.99
+    },
+    {
+     "w": "pressão.",
+     "ini": 85.1,
+     "fim": 85.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 85.58,
+   "fim": 88.86,
+   "texto": "O ar vira uma parede e corre pelos túneis.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 85.58,
+     "fim": 86.12,
+     "p": 0.51
+    },
+    {
+     "w": "ar",
+     "ini": 86.12,
+     "fim": 86.34,
+     "p": 0.97
+    },
+    {
+     "w": "vira",
+     "ini": 86.34,
+     "fim": 86.6,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 86.6,
+     "fim": 86.72,
+     "p": 1.0
+    },
+    {
+     "w": "parede",
+     "ini": 86.72,
+     "fim": 87.34,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 87.34,
+     "fim": 87.58,
+     "p": 0.98
+    },
+    {
+     "w": "corre",
+     "ini": 87.58,
+     "fim": 88.0,
+     "p": 0.99
+    },
+    {
+     "w": "pelos",
+     "ini": 88.0,
+     "fim": 88.32,
+     "p": 1.0
+    },
+    {
+     "w": "túneis.",
+     "ini": 88.32,
+     "fim": 88.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.22,
+   "fim": 91.78,
+   "texto": "Trump disse, totalmente aniquilada.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 89.22,
+     "fim": 89.56,
+     "p": 0.99
+    },
+    {
+     "w": "disse,",
+     "ini": 89.56,
+     "fim": 89.96,
+     "p": 0.99
+    },
+    {
+     "w": "totalmente",
+     "ini": 90.34,
+     "fim": 90.96,
+     "p": 0.92
+    },
+    {
+     "w": "aniquilada.",
+     "ini": 90.96,
+     "fim": 91.78,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 92.26,
+   "fim": 97.22,
+   "texto": "O chefe da agência da ONU disse que quase todo o equipamento sensível foi destruído.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 92.26,
+     "fim": 92.32,
+     "p": 0.99
+    },
+    {
+     "w": "chefe",
+     "ini": 92.32,
+     "fim": 92.68,
+     "p": 0.97
+    },
+    {
+     "w": "da",
+     "ini": 92.68,
+     "fim": 92.8,
+     "p": 1.0
+    },
+    {
+     "w": "agência",
+     "ini": 92.8,
+     "fim": 93.22,
+     "p": 0.73
+    },
+    {
+     "w": "da",
+     "ini": 93.22,
+     "fim": 93.36,
+     "p": 0.98
+    },
+    {
+     "w": "ONU",
+     "ini": 93.36,
+     "fim": 93.74,
+     "p": 0.99
+    },
+    {
+     "w": "disse",
+     "ini": 93.74,
+     "fim": 93.98,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 93.98,
+     "fim": 94.18,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 94.18,
+     "fim": 94.48,
+     "p": 0.98
+    },
+    {
+     "w": "todo",
+     "ini": 94.48,
+     "fim": 94.94,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 94.94,
+     "fim": 95.12,
+     "p": 0.91
+    },
+    {
+     "w": "equipamento",
+     "ini": 95.12,
+     "fim": 95.56,
+     "p": 0.98
+    },
+    {
+     "w": "sensível",
+     "ini": 95.56,
+     "fim": 96.22,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 96.22,
+     "fim": 96.46,
+     "p": 1.0
+    },
+    {
+     "w": "destruído.",
+     "ini": 96.46,
+     "fim": 97.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 97.56,
+   "fim": 101.36,
+   "texto": "E o próprio chanceler do irã falou em instalação destruída.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 97.56,
+     "fim": 97.62,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 97.62,
+     "fim": 97.72,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 97.72,
+     "fim": 98.06,
+     "p": 1.0
+    },
+    {
+     "w": "chanceler",
+     "ini": 98.06,
+     "fim": 98.58,
+     "p": 0.94
+    },
+    {
+     "w": "do",
+     "ini": 98.58,
+     "fim": 98.84,
+     "p": 0.95
+    },
+    {
+     "w": "irã",
+     "ini": 98.84,
+     "fim": 99.08,
+     "p": 0.47
+    },
+    {
+     "w": "falou",
+     "ini": 99.08,
+     "fim": 99.48,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 99.48,
+     "fim": 99.76,
+     "p": 0.99
+    },
+    {
+     "w": "instalação",
+     "ini": 99.76,
+     "fim": 100.68,
+     "p": 0.78
+    },
+    {
+     "w": "destruída.",
+     "ini": 100.68,
+     "fim": 101.36,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

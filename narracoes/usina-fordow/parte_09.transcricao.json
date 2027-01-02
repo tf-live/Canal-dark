@@ -1,0 +1,1469 @@
+{
+ "texto": "Então, quem crava hoje que Fordow foi destruída de vez está chutando. Quem diz que não aconteceu nada, também. Agora, a opinião do canal. Um regime que esconde usina dentro de montanha, que mente a data da obra, que em janeiro de 2026 atirou no próprio povo. Esse regime não pode ter a bomba atômica. E com um governo assim, papel assinado, sem força por trás, não segura nada. Tenken discord e o argumento é sério. Em 2015, o Irã assinou um acordo e aceitou limites. Até os Estados Unidos saírem, em 2018, os inspectores diziam que ele cumpria. E Bombardiar, dizem os críticos, não encerra nada. O Irã cava mais fundo. Nisso, eles têm um ponto. Perto de Natanz, desde antes das bombas de 2025, o Irã cava outra montanha. Em inglês, chamam de pickaxe, picareta, a ferramenta. Ela é mais funda que Fordo. Lembra da montanha do começo? Na nossa última foto limpa, de 24 de dezembro, ela voltou a não parecer nada. Estrada, terra seca, um galpão branco. E é por isso que ela assusta. Em Fordo, o perigo nunca foi o que dava pra ver. As fontes estão na descrição. Pode checar. Lá também tá o vídeo da Guerra Enteira. E me conta, pra você, Fordo acabou ou só mudou de endereço?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.84,
+   "texto": "Então, quem crava hoje que Fordow foi destruída de vez está chutando.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.34,
+     "p": 0.95
+    },
+    {
+     "w": "quem",
+     "ini": 0.64,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "crava",
+     "ini": 0.82,
+     "fim": 1.2,
+     "p": 0.98
+    },
+    {
+     "w": "hoje",
+     "ini": 1.2,
+     "fim": 1.62,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 1.62,
+     "fim": 1.82,
+     "p": 0.98
+    },
+    {
+     "w": "Fordow",
+     "ini": 1.82,
+     "fim": 2.38,
+     "p": 0.57
+    },
+    {
+     "w": "foi",
+     "ini": 2.38,
+     "fim": 2.54,
+     "p": 1.0
+    },
+    {
+     "w": "destruída",
+     "ini": 2.54,
+     "fim": 3.14,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.14,
+     "fim": 3.3,
+     "p": 1.0
+    },
+    {
+     "w": "vez",
+     "ini": 3.3,
+     "fim": 3.66,
+     "p": 0.99
+    },
+    {
+     "w": "está",
+     "ini": 3.66,
+     "fim": 4.22,
+     "p": 0.81
+    },
+    {
+     "w": "chutando.",
+     "ini": 4.22,
+     "fim": 4.84,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 5.28,
+   "fim": 7.26,
+   "texto": "Quem diz que não aconteceu nada, também.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 5.28,
+     "fim": 5.42,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 5.42,
+     "fim": 5.64,
+     "p": 0.9
+    },
+    {
+     "w": "que",
+     "ini": 5.64,
+     "fim": 5.78,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 5.78,
+     "fim": 5.9,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu",
+     "ini": 5.9,
+     "fim": 6.28,
+     "p": 0.99
+    },
+    {
+     "w": "nada,",
+     "ini": 6.28,
+     "fim": 6.72,
+     "p": 1.0
+    },
+    {
+     "w": "também.",
+     "ini": 6.92,
+     "fim": 7.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.88,
+   "fim": 9.52,
+   "texto": "Agora, a opinião do canal.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 7.88,
+     "fim": 8.24,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 8.58,
+     "fim": 8.62,
+     "p": 0.93
+    },
+    {
+     "w": "opinião",
+     "ini": 8.62,
+     "fim": 9.1,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 9.1,
+     "fim": 9.22,
+     "p": 1.0
+    },
+    {
+     "w": "canal.",
+     "ini": 9.22,
+     "fim": 9.52,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 10.06,
+   "fim": 14.9,
+   "texto": "Um regime que esconde usina dentro de montanha, que mente a data da obra,",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 10.06,
+     "fim": 10.2,
+     "p": 0.96
+    },
+    {
+     "w": "regime",
+     "ini": 10.2,
+     "fim": 10.62,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 10.62,
+     "fim": 10.9,
+     "p": 1.0
+    },
+    {
+     "w": "esconde",
+     "ini": 10.9,
+     "fim": 11.22,
+     "p": 1.0
+    },
+    {
+     "w": "usina",
+     "ini": 11.22,
+     "fim": 11.8,
+     "p": 0.98
+    },
+    {
+     "w": "dentro",
+     "ini": 11.8,
+     "fim": 12.28,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 12.28,
+     "fim": 12.48,
+     "p": 1.0
+    },
+    {
+     "w": "montanha,",
+     "ini": 12.48,
+     "fim": 13.04,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 13.46,
+     "fim": 13.58,
+     "p": 1.0
+    },
+    {
+     "w": "mente",
+     "ini": 13.58,
+     "fim": 13.88,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 13.88,
+     "fim": 14.18,
+     "p": 0.99
+    },
+    {
+     "w": "data",
+     "ini": 14.18,
+     "fim": 14.42,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 14.42,
+     "fim": 14.58,
+     "p": 1.0
+    },
+    {
+     "w": "obra,",
+     "ini": 14.58,
+     "fim": 14.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 15.24,
+   "fim": 18.96,
+   "texto": "que em janeiro de 2026 atirou no próprio povo.",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 15.24,
+     "fim": 15.46,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 15.46,
+     "fim": 15.58,
+     "p": 0.81
+    },
+    {
+     "w": "janeiro",
+     "ini": 15.58,
+     "fim": 16.04,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 16.04,
+     "fim": 16.18,
+     "p": 1.0
+    },
+    {
+     "w": "2026",
+     "ini": 16.18,
+     "fim": 17.1,
+     "p": 0.92
+    },
+    {
+     "w": "atirou",
+     "ini": 17.1,
+     "fim": 17.92,
+     "p": 0.93
+    },
+    {
+     "w": "no",
+     "ini": 17.92,
+     "fim": 18.06,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 18.06,
+     "fim": 18.5,
+     "p": 1.0
+    },
+    {
+     "w": "povo.",
+     "ini": 18.5,
+     "fim": 18.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.38,
+   "fim": 22.1,
+   "texto": "Esse regime não pode ter a bomba atômica.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 19.38,
+     "fim": 19.6,
+     "p": 0.98
+    },
+    {
+     "w": "regime",
+     "ini": 19.6,
+     "fim": 20.1,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 20.1,
+     "fim": 20.5,
+     "p": 0.97
+    },
+    {
+     "w": "pode",
+     "ini": 20.5,
+     "fim": 20.96,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 20.96,
+     "fim": 21.24,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 21.24,
+     "fim": 21.4,
+     "p": 0.97
+    },
+    {
+     "w": "bomba",
+     "ini": 21.4,
+     "fim": 21.6,
+     "p": 1.0
+    },
+    {
+     "w": "atômica.",
+     "ini": 21.6,
+     "fim": 22.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 22.5,
+   "fim": 27.24,
+   "texto": "E com um governo assim, papel assinado, sem força por trás, não segura nada.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 22.5,
+     "fim": 22.58,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 22.58,
+     "fim": 22.68,
+     "p": 0.87
+    },
+    {
+     "w": "um",
+     "ini": 22.68,
+     "fim": 22.78,
+     "p": 0.46
+    },
+    {
+     "w": "governo",
+     "ini": 22.78,
+     "fim": 23.08,
+     "p": 0.99
+    },
+    {
+     "w": "assim,",
+     "ini": 23.08,
+     "fim": 23.44,
+     "p": 0.98
+    },
+    {
+     "w": "papel",
+     "ini": 23.7,
+     "fim": 23.94,
+     "p": 0.99
+    },
+    {
+     "w": "assinado,",
+     "ini": 23.94,
+     "fim": 24.62,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 24.78,
+     "fim": 24.92,
+     "p": 1.0
+    },
+    {
+     "w": "força",
+     "ini": 24.92,
+     "fim": 25.36,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 25.36,
+     "fim": 25.6,
+     "p": 1.0
+    },
+    {
+     "w": "trás,",
+     "ini": 25.6,
+     "fim": 25.92,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 26.32,
+     "fim": 26.5,
+     "p": 1.0
+    },
+    {
+     "w": "segura",
+     "ini": 26.5,
+     "fim": 26.86,
+     "p": 0.98
+    },
+    {
+     "w": "nada.",
+     "ini": 26.86,
+     "fim": 27.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 27.24,
+   "fim": 29.94,
+   "texto": "Tenken discord e o argumento é sério.",
+   "palavras": [
+    {
+     "w": "Tenken",
+     "ini": 27.24,
+     "fim": 28.08,
+     "p": 0.29
+    },
+    {
+     "w": "discord",
+     "ini": 28.08,
+     "fim": 28.42,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 28.42,
+     "fim": 29.0,
+     "p": 0.31
+    },
+    {
+     "w": "o",
+     "ini": 29.0,
+     "fim": 29.08,
+     "p": 0.96
+    },
+    {
+     "w": "argumento",
+     "ini": 29.08,
+     "fim": 29.5,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 29.5,
+     "fim": 29.58,
+     "p": 0.98
+    },
+    {
+     "w": "sério.",
+     "ini": 29.58,
+     "fim": 29.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.26,
+   "fim": 33.82,
+   "texto": "Em 2015, o Irã assinou um acordo e aceitou limites.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 30.26,
+     "fim": 30.34,
+     "p": 0.96
+    },
+    {
+     "w": "2015,",
+     "ini": 30.34,
+     "fim": 30.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 31.46,
+     "fim": 31.5,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 31.5,
+     "fim": 31.72,
+     "p": 0.61
+    },
+    {
+     "w": "assinou",
+     "ini": 31.72,
+     "fim": 32.08,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 32.08,
+     "fim": 32.22,
+     "p": 0.96
+    },
+    {
+     "w": "acordo",
+     "ini": 32.22,
+     "fim": 32.64,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 32.64,
+     "fim": 32.9,
+     "p": 0.99
+    },
+    {
+     "w": "aceitou",
+     "ini": 32.9,
+     "fim": 33.36,
+     "p": 0.99
+    },
+    {
+     "w": "limites.",
+     "ini": 33.36,
+     "fim": 33.82,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 34.28,
+   "fim": 39.36,
+   "texto": "Até os Estados Unidos saírem, em 2018, os inspectores diziam que ele cumpria.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 34.28,
+     "fim": 34.64,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 34.64,
+     "fim": 34.82,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 34.82,
+     "fim": 35.1,
+     "p": 0.93
+    },
+    {
+     "w": "Unidos",
+     "ini": 35.1,
+     "fim": 35.58,
+     "p": 0.99
+    },
+    {
+     "w": "saírem,",
+     "ini": 35.58,
+     "fim": 36.14,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 36.32,
+     "fim": 36.44,
+     "p": 0.99
+    },
+    {
+     "w": "2018,",
+     "ini": 36.44,
+     "fim": 37.08,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 37.54,
+     "fim": 37.68,
+     "p": 0.99
+    },
+    {
+     "w": "inspectores",
+     "ini": 37.68,
+     "fim": 38.22,
+     "p": 0.69
+    },
+    {
+     "w": "diziam",
+     "ini": 38.22,
+     "fim": 38.7,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 38.7,
+     "fim": 38.84,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 38.84,
+     "fim": 38.92,
+     "p": 0.95
+    },
+    {
+     "w": "cumpria.",
+     "ini": 38.92,
+     "fim": 39.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 39.72,
+   "fim": 42.78,
+   "texto": "E Bombardiar, dizem os críticos, não encerra nada.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 39.72,
+     "fim": 39.88,
+     "p": 0.33
+    },
+    {
+     "w": "Bombardiar,",
+     "ini": 39.88,
+     "fim": 40.54,
+     "p": 0.65
+    },
+    {
+     "w": "dizem",
+     "ini": 40.68,
+     "fim": 41.0,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 41.0,
+     "fim": 41.14,
+     "p": 0.99
+    },
+    {
+     "w": "críticos,",
+     "ini": 41.14,
+     "fim": 41.58,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 41.9,
+     "fim": 42.0,
+     "p": 0.83
+    },
+    {
+     "w": "encerra",
+     "ini": 42.0,
+     "fim": 42.42,
+     "p": 0.99
+    },
+    {
+     "w": "nada.",
+     "ini": 42.42,
+     "fim": 42.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 43.24,
+   "fim": 44.7,
+   "texto": "O Irã cava mais fundo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 43.24,
+     "fim": 43.3,
+     "p": 0.97
+    },
+    {
+     "w": "Irã",
+     "ini": 43.3,
+     "fim": 43.56,
+     "p": 0.95
+    },
+    {
+     "w": "cava",
+     "ini": 43.56,
+     "fim": 43.86,
+     "p": 0.87
+    },
+    {
+     "w": "mais",
+     "ini": 43.86,
+     "fim": 44.28,
+     "p": 1.0
+    },
+    {
+     "w": "fundo.",
+     "ini": 44.28,
+     "fim": 44.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.16,
+   "fim": 46.66,
+   "texto": "Nisso, eles têm um ponto.",
+   "palavras": [
+    {
+     "w": "Nisso,",
+     "ini": 45.16,
+     "fim": 45.64,
+     "p": 0.99
+    },
+    {
+     "w": "eles",
+     "ini": 45.8,
+     "fim": 46.0,
+     "p": 0.98
+    },
+    {
+     "w": "têm",
+     "ini": 46.0,
+     "fim": 46.24,
+     "p": 0.83
+    },
+    {
+     "w": "um",
+     "ini": 46.24,
+     "fim": 46.36,
+     "p": 1.0
+    },
+    {
+     "w": "ponto.",
+     "ini": 46.36,
+     "fim": 46.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 47.12,
+   "fim": 52.78,
+   "texto": "Perto de Natanz, desde antes das bombas de 2025, o Irã cava outra montanha.",
+   "palavras": [
+    {
+     "w": "Perto",
+     "ini": 47.12,
+     "fim": 47.32,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 47.32,
+     "fim": 47.5,
+     "p": 0.98
+    },
+    {
+     "w": "Natanz,",
+     "ini": 47.5,
+     "fim": 47.96,
+     "p": 0.9
+    },
+    {
+     "w": "desde",
+     "ini": 48.26,
+     "fim": 48.44,
+     "p": 0.99
+    },
+    {
+     "w": "antes",
+     "ini": 48.44,
+     "fim": 48.94,
+     "p": 1.0
+    },
+    {
+     "w": "das",
+     "ini": 48.94,
+     "fim": 49.2,
+     "p": 1.0
+    },
+    {
+     "w": "bombas",
+     "ini": 49.2,
+     "fim": 49.6,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 49.6,
+     "fim": 49.76,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 49.76,
+     "fim": 50.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 51.04,
+     "fim": 51.16,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 51.16,
+     "fim": 51.36,
+     "p": 0.97
+    },
+    {
+     "w": "cava",
+     "ini": 51.36,
+     "fim": 51.68,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 51.68,
+     "fim": 52.2,
+     "p": 0.99
+    },
+    {
+     "w": "montanha.",
+     "ini": 52.2,
+     "fim": 52.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.18,
+   "fim": 56.68,
+   "texto": "Em inglês, chamam de pickaxe, picareta, a ferramenta.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 53.18,
+     "fim": 53.34,
+     "p": 0.99
+    },
+    {
+     "w": "inglês,",
+     "ini": 53.34,
+     "fim": 53.72,
+     "p": 0.98
+    },
+    {
+     "w": "chamam",
+     "ini": 53.82,
+     "fim": 54.16,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 54.16,
+     "fim": 54.3,
+     "p": 0.99
+    },
+    {
+     "w": "pickaxe,",
+     "ini": 54.3,
+     "fim": 55.26,
+     "p": 0.65
+    },
+    {
+     "w": "picareta,",
+     "ini": 55.28,
+     "fim": 55.88,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 56.12,
+     "fim": 56.16,
+     "p": 0.89
+    },
+    {
+     "w": "ferramenta.",
+     "ini": 56.16,
+     "fim": 56.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 56.68,
+   "fim": 58.74,
+   "texto": "Ela é mais funda que Fordo.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 56.68,
+     "fim": 57.16,
+     "p": 0.53
+    },
+    {
+     "w": "é",
+     "ini": 57.16,
+     "fim": 57.26,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 57.26,
+     "fim": 57.56,
+     "p": 1.0
+    },
+    {
+     "w": "funda",
+     "ini": 57.56,
+     "fim": 58.08,
+     "p": 0.85
+    },
+    {
+     "w": "que",
+     "ini": 58.08,
+     "fim": 58.2,
+     "p": 0.98
+    },
+    {
+     "w": "Fordo.",
+     "ini": 58.2,
+     "fim": 58.74,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 59.04,
+   "fim": 60.1,
+   "texto": "Lembra da montanha do começo?",
+   "palavras": [
+    {
+     "w": "Lembra",
+     "ini": 59.04,
+     "fim": 59.28,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 59.28,
+     "fim": 59.4,
+     "p": 0.99
+    },
+    {
+     "w": "montanha",
+     "ini": 59.4,
+     "fim": 59.72,
+     "p": 0.77
+    },
+    {
+     "w": "do",
+     "ini": 59.72,
+     "fim": 59.84,
+     "p": 1.0
+    },
+    {
+     "w": "começo?",
+     "ini": 59.84,
+     "fim": 60.1,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 60.6,
+   "fim": 65.68,
+   "texto": "Na nossa última foto limpa, de 24 de dezembro, ela voltou a não parecer nada.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 60.6,
+     "fim": 60.7,
+     "p": 0.98
+    },
+    {
+     "w": "nossa",
+     "ini": 60.7,
+     "fim": 60.92,
+     "p": 1.0
+    },
+    {
+     "w": "última",
+     "ini": 60.92,
+     "fim": 61.3,
+     "p": 0.99
+    },
+    {
+     "w": "foto",
+     "ini": 61.3,
+     "fim": 61.58,
+     "p": 0.92
+    },
+    {
+     "w": "limpa,",
+     "ini": 61.58,
+     "fim": 62.06,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 62.14,
+     "fim": 62.24,
+     "p": 0.98
+    },
+    {
+     "w": "24",
+     "ini": 62.24,
+     "fim": 62.7,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 62.7,
+     "fim": 63.02,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 63.02,
+     "fim": 63.52,
+     "p": 0.93
+    },
+    {
+     "w": "ela",
+     "ini": 63.8,
+     "fim": 63.86,
+     "p": 0.98
+    },
+    {
+     "w": "voltou",
+     "ini": 63.86,
+     "fim": 64.34,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 64.34,
+     "fim": 64.48,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 64.48,
+     "fim": 64.72,
+     "p": 0.99
+    },
+    {
+     "w": "parecer",
+     "ini": 64.72,
+     "fim": 65.12,
+     "p": 0.99
+    },
+    {
+     "w": "nada.",
+     "ini": 65.12,
+     "fim": 65.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 66.08,
+   "fim": 68.82,
+   "texto": "Estrada, terra seca, um galpão branco.",
+   "palavras": [
+    {
+     "w": "Estrada,",
+     "ini": 66.08,
+     "fim": 66.64,
+     "p": 0.95
+    },
+    {
+     "w": "terra",
+     "ini": 66.9,
+     "fim": 67.1,
+     "p": 0.89
+    },
+    {
+     "w": "seca,",
+     "ini": 67.1,
+     "fim": 67.64,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 67.98,
+     "fim": 68.06,
+     "p": 0.99
+    },
+    {
+     "w": "galpão",
+     "ini": 68.06,
+     "fim": 68.36,
+     "p": 0.98
+    },
+    {
+     "w": "branco.",
+     "ini": 68.36,
+     "fim": 68.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 69.22,
+   "fim": 70.7,
+   "texto": "E é por isso que ela assusta.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 69.22,
+     "fim": 69.3,
+     "p": 0.9
+    },
+    {
+     "w": "é",
+     "ini": 69.3,
+     "fim": 69.4,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 69.4,
+     "fim": 69.6,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 69.6,
+     "fim": 69.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 69.92,
+     "fim": 70.08,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 70.08,
+     "fim": 70.2,
+     "p": 1.0
+    },
+    {
+     "w": "assusta.",
+     "ini": 70.2,
+     "fim": 70.7,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 71.14,
+   "fim": 74.22,
+   "texto": "Em Fordo, o perigo nunca foi o que dava pra ver.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 71.14,
+     "fim": 71.26,
+     "p": 0.99
+    },
+    {
+     "w": "Fordo,",
+     "ini": 71.26,
+     "fim": 71.78,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 72.0,
+     "fim": 72.06,
+     "p": 1.0
+    },
+    {
+     "w": "perigo",
+     "ini": 72.06,
+     "fim": 72.38,
+     "p": 1.0
+    },
+    {
+     "w": "nunca",
+     "ini": 72.38,
+     "fim": 72.76,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 72.76,
+     "fim": 73.26,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 73.26,
+     "fim": 73.36,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 73.36,
+     "fim": 73.5,
+     "p": 1.0
+    },
+    {
+     "w": "dava",
+     "ini": 73.5,
+     "fim": 73.8,
+     "p": 1.0
+    },
+    {
+     "w": "pra",
+     "ini": 73.8,
+     "fim": 73.98,
+     "p": 0.78
+    },
+    {
+     "w": "ver.",
+     "ini": 73.98,
+     "fim": 74.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 74.64,
+   "fim": 76.8,
+   "texto": "As fontes estão na descrição. Pode checar.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 74.64,
+     "fim": 74.84,
+     "p": 0.98
+    },
+    {
+     "w": "fontes",
+     "ini": 74.84,
+     "fim": 75.2,
+     "p": 0.98
+    },
+    {
+     "w": "estão",
+     "ini": 75.2,
+     "fim": 75.46,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 75.46,
+     "fim": 75.58,
+     "p": 1.0
+    },
+    {
+     "w": "descrição.",
+     "ini": 75.58,
+     "fim": 75.9,
+     "p": 1.0
+    },
+    {
+     "w": "Pode",
+     "ini": 76.32,
+     "fim": 76.46,
+     "p": 0.99
+    },
+    {
+     "w": "checar.",
+     "ini": 76.46,
+     "fim": 76.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 77.22,
+   "fim": 79.1,
+   "texto": "Lá também tá o vídeo da Guerra Enteira.",
+   "palavras": [
+    {
+     "w": "Lá",
+     "ini": 77.22,
+     "fim": 77.34,
+     "p": 0.94
+    },
+    {
+     "w": "também",
+     "ini": 77.34,
+     "fim": 77.64,
+     "p": 0.97
+    },
+    {
+     "w": "tá",
+     "ini": 77.64,
+     "fim": 77.8,
+     "p": 0.63
+    },
+    {
+     "w": "o",
+     "ini": 77.8,
+     "fim": 77.92,
+     "p": 0.99
+    },
+    {
+     "w": "vídeo",
+     "ini": 77.92,
+     "fim": 78.12,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 78.12,
+     "fim": 78.28,
+     "p": 0.99
+    },
+    {
+     "w": "Guerra",
+     "ini": 78.28,
+     "fim": 78.58,
+     "p": 0.61
+    },
+    {
+     "w": "Enteira.",
+     "ini": 78.58,
+     "fim": 79.1,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 79.46,
+   "fim": 83.64,
+   "texto": "E me conta, pra você, Fordo acabou ou só mudou de endereço?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 79.46,
+     "fim": 79.56,
+     "p": 0.94
+    },
+    {
+     "w": "me",
+     "ini": 79.56,
+     "fim": 79.64,
+     "p": 0.99
+    },
+    {
+     "w": "conta,",
+     "ini": 79.64,
+     "fim": 79.9,
+     "p": 1.0
+    },
+    {
+     "w": "pra",
+     "ini": 80.34,
+     "fim": 80.46,
+     "p": 0.92
+    },
+    {
+     "w": "você,",
+     "ini": 80.46,
+     "fim": 80.78,
+     "p": 1.0
+    },
+    {
+     "w": "Fordo",
+     "ini": 81.22,
+     "fim": 81.52,
+     "p": 0.92
+    },
+    {
+     "w": "acabou",
+     "ini": 81.52,
+     "fim": 81.82,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 81.82,
+     "fim": 82.44,
+     "p": 0.55
+    },
+    {
+     "w": "só",
+     "ini": 82.44,
+     "fim": 82.7,
+     "p": 0.98
+    },
+    {
+     "w": "mudou",
+     "ini": 82.7,
+     "fim": 83.04,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 83.04,
+     "fim": 83.16,
+     "p": 0.99
+    },
+    {
+     "w": "endereço?",
+     "ini": 83.16,
+     "fim": 83.64,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

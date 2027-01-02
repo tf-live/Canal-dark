@@ -1,0 +1,42 @@
+{
+ "texto": "Esqueceram de pintar o teto?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.4,
+   "texto": "Esqueceram de pintar o teto?",
+   "palavras": [
+    {
+     "w": "Esqueceram",
+     "ini": 0.0,
+     "fim": 0.64,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 0.64,
+     "fim": 0.76,
+     "p": 0.99
+    },
+    {
+     "w": "pintar",
+     "ini": 0.76,
+     "fim": 1.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 1.5,
+     "fim": 1.94,
+     "p": 0.79
+    },
+    {
+     "w": "teto?",
+     "ini": 1.94,
+     "fim": 2.4,
+     "p": 0.96
+    }
+   ]
+  }
+ ]
+}
