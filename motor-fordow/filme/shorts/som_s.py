@@ -39,7 +39,13 @@ for t, tp in sorted(EV, key=lambda e: (-PESO[e[1]], e[0])):
     if any(abs(t - u) < .75 for u in oc) or any(c - .42 < t < c for c in calas): continue
     oc.append(t); i = rod.get(tp, 0); rod[tp] = i + 1; nome, nv = FAM[tp][i % len(FAM[tp])]; k = dict(dur=1.2) if nome in ('papel', 'pagina') else {}
     ef.append(dict(nome=nome, t=round(t, 3), nivel=nv, lado=(0, -.2, .2)[i % 3], cena=False, var=i % 3, **k))
-ef.sort(key=lambda e: e['t']); sil = [dict(de=round(c - .38, 3), ate=round(c, 3)) for c in calas]
+ef.sort(key=lambda e: e['t']);
+ef = [e for e in ef if not (e['nome'] == 'tecla' and A['fim'] - .2 < e['t'])]   # no fim, a trilha cobre a tecla: melhor nao tocar
+TROCA = {'ar-fino': ('ar-sobe', -5), 'baque': ('baque-mesa', -6), 'baque-grao': ('baque-mesa', -6)}; CT_ = {}
+for e in ef:   # regra da casa: o mesmo efeito toca ate 4 vezes por minuto
+    CT_[e['nome']] = CT_.get(e['nome'], 0) + 1
+    if CT_[e['nome']] > 4 and e['nome'] in TROCA: CT_[e['nome']] -= 1; e['nome'], e['nivel'] = TROCA[e['nome']]; CT_[e['nome']] = CT_.get(e['nome'], 0) + 1
+sil = [dict(de=round(c - .38, 3), ate=round(c, 3)) for c in calas]
 json.dump(dict(video=f'short-fordow-{n}', canal='dark', duracao=round(TOT, 3), semente=5, vozes=vozes, ambientes=amb, trilha=tr, efeitos=ef, silencios=sil, fim=.6), open(f'{RP}/som/short-fordow-{n}.json', 'w'), ensure_ascii=False, indent=1)
 from collections import Counter
 print(n, len(vozes), 'falas', len(amb), 'lugares', len(tr), 'trilhas', len(ef), 'efeitos', TOT, Counter(e['nome'] for e in ef).most_common(6))

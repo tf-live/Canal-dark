@@ -31,6 +31,13 @@ _LT = LT
 def LT(*a, **k):
     if k.get('sub') and 'ts' not in k: k['ts'] = .56
     return _LT(*a, **k)
+class ZO:
+    """aproximacao bem lenta da tela inteira (mesa e papeis juntos), para nenhum plano parecer foto parada"""
+    def __init__(s, dur, z=1.05, t0=0., c=(.5, .45)): s.p = (dur, z, t0, c)
+    def __call__(s, im, t):
+        d, z, t0, c = s.p; u = min(1., max(0., (t - t0) / max(.1, d - t0)))
+        if u <= 0: return im
+        k = 1 + (z - 1) * u; return cv2.warpAffine(np.ascontiguousarray(im), np.float32([[k, 0, W * c[0] * (1 - k)], [0, k, H * c[1] * (1 - k)]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 class Ate:
     def __init__(s, t1, o): s.t, s.o = t1, o
     def __call__(s, im, t): return s.o(im, t) if t < s.t else im

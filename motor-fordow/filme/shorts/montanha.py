@@ -35,11 +35,11 @@ def buraco(q, m):
 @S.plano(c[6], c[7])
 def inspetor(q): return FF('f_insp1', q, (.5, .5, 1.04), (.5, .5, 1.22), y0=330, y1=1230), J(LV('ARQUIVO', 190, .05, sub='treino de inspetores da ONU, 2017', tam=60, co=CIN), TV('NENHUM INSPETOR\nENTROU LÁ DEPOIS', 1060, q.t(6, 'nenhum') - .1, tam=110))
 @P3(c[7], c[8], 'noite')
-def denovo(q, m): return J(LV('2 JAN 2027', 220, .1, tam=92), LV('ESTADOS UNIDOS E ISRAEL', 380, q.t(7, 'Estados') - .1, tam=56, co=GOV), TV('ATACADA\nDE NOVO', 640, q.t(7, 'atacaram') - .1, tam=180, co=AMB), LV('SEGUNDO O PRÓPRIO IRÃ', 1110, q.t(7, 'segundo') - .1, tam=56, co=IRA_))
+def denovo(q, m): return J(EST(), LV('2 JAN 2027', 290, .1, tam=86), LV('ESTADOS UNIDOS E ISRAEL', 424, q.t(7, 'Estados') - .1, tam=56, co=GOV), TV('ATACADA\nDE NOVO', 694, q.t(7, 'atacaram') - .1, tam=180, co=AMB), LV('SEGUNDO O PRÓPRIO IRÃ', 1110, q.t(7, 'segundo') - .1, tam=56, co=IRA_))
 @P3(c[8], c[9], 'interroga')
 def sobrou(q, m): return J(EST(), TV('O QUE SOBROU?', 360, .05, tam=170), TV('NINGUÉM DE FORA SABE', 1070, q.t(8, 'Ninguém') - .1, tam=92, co=AMB))
 @P3(c[9], TOT, 'tunel')
-def fim(q, m): return J(SELO(170), TV('ENTRE NELA,\nEM 3D', 490, q.t(9, 'entra') - .1, tam=180), LV('O QUE É ESTIMATIVA, A GENTE AVISA', 1100, q.t(9, 'avisa') - .1, tam=50))
+def fim(q, m): return J(SELO(170), EST(290), TV('ENTRE NELA,\nEM 3D', 564, q.t(9, 'entra') - .1, tam=180), LV('O QUE É ESTIMATIVA, A GENTE AVISA', 1100, q.t(9, 'avisa') - .1, tam=50))
 if __name__ == '__main__':
     if sys.argv[1] == 'marcas':
         S.confere(); M_ = '/home/claude/canal-dark/motor-fordow/maquete/'; json.dump(C3, open(M_ + 'dados/marcas_pe.json', 'w')); PS = dict(poco=1.45, corte=1.2); json.dump({'fps': 30, 'maquinas': 19, 'pedaco': 80, 'cenas': [{'cena': 's_' + k, 'dur': v['dur'], 'peso': PS.get(k, 1.)} for k, v in C3.items()]}, open(M_ + 'pedido_pe.json', 'w')); print(C3); print(sum(v['dur'] for v in C3.values()), 's')

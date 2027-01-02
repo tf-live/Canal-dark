@@ -63,6 +63,16 @@
       "motor": "motor-ira"
     },
     {
+      "dia": "2027-01-02",
+      "tema": "EUA vs Irã: usina de Fordow, o estopim dos ataques",
+      "estado": "publicado",
+      "arquivo": "roteiros/usina-fordow.json",
+      "youtube": "w_t9Lo4gGbc",
+      "nota": "PEDIDO DO TIAGO em 02/01/2027 08h12, em conversa à parte (fora da lista da fábrica): vídeo sobre a usina de Fordow com reconstrução em 3D. 11min39s, legendado. Plano aceito por ele às 08h18: longo e 1 Short, direto e público, depois do exame. Exame final com 5 travas de letreiro, consertadas; reexame LIBERADO; mais 2 acabamentos do 3D refeitos e conferidos; som LIBERADO. O vídeo não diz que a usina foi destruída: não há avaliação independente. PRODUZIDO NAQUELA CONVERSA: a rodada automática não mexe.",
+      "publicado_em": "2027-01-02T11:36:00-03:00",
+      "motor": "motor-fordow"
+    },
+    {
       "dia": "2027-01-05",
       "tema": "5 bichos que a ciência demorou séculos pra achar",
       "estado": "agendado",
@@ -229,6 +239,16 @@
       "pai": "rX8fc-UH1Pk",
       "nota": "Publicado por ordem do Tiago (01/01 23h44), público. Exame e som LIBERADO. Vídeo relacionado ligado ao longo rX8fc-UH1Pk no Studio e visto na página pública no mesmo dia.",
       "publicado_em": "2027-01-02T02:59:00-03:00"
+    },
+    {
+      "dia": "2027-01-02",
+      "tema": "EUA vs Irã: o que tem embaixo desta montanha? (Fordow)",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-fordow.json",
+      "youtube": "vE9sHz-ls9A",
+      "pai": "w_t9Lo4gGbc",
+      "nota": "Publicado junto com o longo, pelo plano aceito pelo Tiago às 08h18, público. Exame e som LIBERADO.",
+      "publicado_em": "2027-01-02T11:39:00-03:00"
     }
   ],
   "ja_feitos": [

@@ -493,9 +493,9 @@
    "var": 0
   },
   {
-   "nome": "baque",
+   "nome": "baque-mesa",
    "t": 50.033,
-   "nivel": -5,
+   "nivel": -6,
    "lado": 0,
    "cena": false,
    "var": 0
@@ -510,27 +510,19 @@
   },
   {
    "nome": "ar-sobe",
-   "t": 53.523,
+   "t": 53.733,
    "nivel": -5,
    "lado": -0.2,
    "cena": false,
    "var": 1
   },
   {
-   "nome": "tecla",
-   "t": 55.425,
-   "nivel": -2,
+   "nome": "botao",
+   "t": 57.22,
+   "nivel": -3,
    "lado": 0.2,
    "cena": false,
    "var": 2
-  },
-  {
-   "nome": "ar-fino",
-   "t": 57.22,
-   "nivel": -4,
-   "lado": -0.2,
-   "cena": false,
-   "var": 1
   }
  ],
  "silencios": [

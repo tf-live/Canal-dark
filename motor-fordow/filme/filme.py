@@ -6,8 +6,15 @@ globals().update({k: v for k, v in vars(_c).items() if not k.startswith('__')})
 def monta(i): n, a, z, f, fps = PL[i]; q = Q(a, z); s, ov = f(q); return s, ov, q
 _tx = []
 NOMES = dict(tico=('TICO', '#d9702f'), polly=('POLLY', '#b5438a'), nara=('DRA. NARA', '#1f7f7a'), nino=('VÔ NINO', '#7a6a38'), teo=('TÉO', '#39405a'))
+LONGAS = []   # (plano, ate que segundo do plano a legenda do plano anterior ainda aparecia)
+def _corta_leg(T):
+    """a linha que ja foi dita sai junto com o plano: nada de legenda velha em cima da cena nova"""
+    fins = sorted(z for _, a, z, *_r in PL)
+    for l in T.leg:
+        z = next((z for z in fins if l['tempos'][-1] + .05 < z < l['fim'] - 1e-4), None)
+        if z is not None: LONGAS.append((z, l['fim'] - z)); l['fim'] = z
 def texto_():
-    if not _tx: import legenda_ano as LA; LA.NOMES = NOMES; LA.CA.CAPITULOS = {}; LA.FORCA = getattr(fb._V, 'FORCA', {}); _tx.append(LA.Texto(fala(), ROT, ABRE))
+    if not _tx: import legenda_ano as LA; LA.NOMES = NOMES; LA.CA.CAPITULOS = {}; LA.FORCA = getattr(fb._V, 'FORCA', {}); _tx.append(LA.Texto(fala(), ROT, ABRE)); _corta_leg(_tx[0])
     return _tx[0]
 def quadro(s, ov, a, t, leg=True): im = s(t); im = ov(im, t) if ov else im; return texto_()(im, a + t) if leg else im
 def confere_tempos():
