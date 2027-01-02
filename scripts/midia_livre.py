@@ -27,6 +27,8 @@ UA = "CanalDarkFabrica/1.0 (https://github.com/tf-live/Canal-dark; video com cre
 LICENCAS_OK = re.compile(r"^(public domain|pd\b|pd-|cc0|cc by(-sa)? ?\d|cc-by(-sa)?-\d)", re.I)
 SITES_GOV = re.compile(r"^https://([a-z0-9-]+\.)*(nasa\.gov|noaa\.gov)/")
 SITES_IMPRENSA = re.compile(r"^https://www\.itaipu\.gov\.br/wp-content/uploads/")
+# DVIDS: videos oficiais das Forcas Armadas dos EUA. So entra pagina que diz PUBLIC DOMAIN (conferida antes, na mao); o endereco e o do filme aberto da pagina
+SITES_DVIDS = re.compile(r"^https://(www\.)?dvidshub\.net/video/\d+\.m3u8$")
 LIMITE = 95 * 1024 * 1024
 
 
@@ -215,9 +217,9 @@ def main():
             else:
                 url = it["url"]
                 imprensa = bool(SITES_IMPRENSA.match(url))
-                if not (SITES_GOV.match(url) or imprensa):
-                    raise RuntimeError("endereco fora da NASA/NOAA e da sala de imprensa da Itaipu")
-                mime = "video/mp4" if url.lower().endswith((".mp4", ".mov", ".webm")) else "image/jpeg"
+                if not (SITES_GOV.match(url) or SITES_DVIDS.match(url) or imprensa):
+                    raise RuntimeError("endereco fora da NASA/NOAA, do DVIDS e da sala de imprensa da Itaipu")
+                mime = "video/mp4" if url.lower().endswith((".mp4", ".mov", ".webm", ".m3u8")) else "image/jpeg"
                 cred = {"titulo": it.get("titulo", os.path.basename(url)), "autor": it["autor"],
                         "licenca": "Divulgacao para a imprensa, com credito" if imprensa else "Dominio publico (governo dos EUA)", "pagina": it.get("pagina", url)}
             if "commons" in it and mime.startswith("video") and not it.get("inteiro"):  # "inteiro": pega o arquivo original
@@ -228,7 +230,12 @@ def main():
             ext = os.path.splitext(urllib.parse.urlparse(url).path)[1] or ".bin"
             bruto = f"/tmp/bruto{ext}"
             t0 = time.time()
-            r["baixado"] = baixar(url, bruto)
+            if ext == ".m3u8":   # filme em pedacos: o ffmpeg junta sem mexer na imagem
+                bruto = "/tmp/bruto.mp4"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-user_agent", UA, "-i", url, "-c", "copy", bruto], check=True, timeout=600)
+                r["baixado"] = os.path.getsize(bruto)
+            else:
+                r["baixado"] = baixar(url, bruto)
             r["segundos"] = round(time.time() - t0)
             base = os.path.join(saida, it["id"])
             f = (video if mime.startswith("video") or mime == "application/ogg" else foto)(bruto, base, it)   # .ogv do Commons vem como application/ogg

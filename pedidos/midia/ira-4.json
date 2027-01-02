@@ -1,0 +1,47 @@
+{
+ "video": "ira-4",
+ "itens": [
+  {
+   "id": "v_moab2027",
+   "url": "https://www.dvidshub.net/video/1034786.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "U.S. Forces Drop GBU-43 Massive Ordnance Air Blast Munition on Iranian island",
+   "pagina": "https://www.dvidshub.net/video/1034786"
+  },
+  {
+   "id": "v_tomahawk2027",
+   "url": "https://www.dvidshub.net/video/1034785.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "Destroyers Launch Tomahawk Land Attack Missiles During Operation Epic Fury",
+   "pagina": "https://www.dvidshub.net/video/1034785"
+  },
+  {
+   "id": "v_portaavioes26",
+   "url": "https://www.dvidshub.net/video/997748.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "U.S. Forces Launch Operation Epic Fury (USS Abraham Lincoln, 28/02/2026)",
+   "pagina": "https://www.dvidshub.net/video/997748"
+  },
+  {
+   "id": "v_tomahawk26",
+   "url": "https://www.dvidshub.net/video/997765.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "U.S. Forces Launch Operation Epic Fury (01/03/2026)",
+   "pagina": "https://www.dvidshub.net/video/997765"
+  },
+  {
+   "id": "v_forcas26",
+   "url": "https://www.dvidshub.net/video/998708.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "U.S. Forces Support Operation Epic Fury (05/03/2026)",
+   "pagina": "https://www.dvidshub.net/video/998708"
+  },
+  {
+   "id": "v_julho26",
+   "url": "https://www.dvidshub.net/video/1014869.m3u8",
+   "autor": "U.S. Central Command Public Affairs (DVIDS)",
+   "titulo": "Latest Wave of U.S. Strikes Against Iran Completed (15/07/2026)",
+   "pagina": "https://www.dvidshub.net/video/1014869"
+  }
+ ]
+}
