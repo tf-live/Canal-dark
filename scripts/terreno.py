@@ -16,7 +16,7 @@ import sys
 import numpy as np
 import rasterio
 import requests
-from PIL import Image
+from PIL import Image, ImageFilter
 from rasterio.enums import Resampling
 from rasterio.transform import from_origin
 from rasterio.vrt import WarpedVRT
@@ -38,6 +38,11 @@ def le(href, epsg, tr, n, reamostra=Resampling.cubic, bandas=None):
     with rasterio.open(href) as src:
         with WarpedVRT(src, crs=f"EPSG:{epsg}", transform=tr, width=n, height=n, resampling=reamostra) as v:
             return v.read(bandas)
+
+
+def borda(m, px):
+    """engorda a mascara: o ponto colado na faixa preta ja vem misturado com ela"""
+    return np.asarray(Image.fromarray(m.astype("uint8") * 255).filter(ImageFilter.MaxFilter(2 * px + 1))) > 0
 
 
 def busca(api, col, lon, lat, de, ate, lim=60, extra=None):
@@ -111,19 +116,22 @@ def main(pedido, saida):
             b = pega(f)
             # o Landsat 7 tem faixas pretas desde maio de 2003: completa com a passagem mais perto, no mesmo tom (pratica comum do USGS)
             for g in (fs[1:] if j.get("completa") else []):
-                falta = b.min(0) < 7300
+                falta = borda(b.min(0) < 7300, 5) if g is fs[1] else buraco
                 print("  falta", round(float(falta.mean()), 4), flush=True)
+                buraco = falta
                 if falta.mean() < .0005 or g["properties"].get("eo:cloud_cover", 100) > 10:
                     continue
                 c = pega(g)
-                junto = ~falta & (c.min(0) >= 7300)
+                bom = ~borda(c.min(0) < 7300, 5)
+                junto = ~falta & bom
                 if junto.mean() < .2:
                     continue
                 for i in range(3):
                     x, y = c[i][junto], b[i][junto]
                     c[i] = (c[i] - x.mean()) * (y.std() / max(1e-3, x.std())) + y.mean()
-                usa = falta & (c.min(0) >= 7300)
+                usa = falta & bom
                 b[:, usa] = c[:, usa]
+                buraco = falta & ~usa
                 lista["cenas"].append({"nome": j["nome"] + "_remendo", "data": g["properties"]["datetime"], "nuvem": g["properties"].get("eo:cloud_cover"), "codigo": g["id"]})
             r = np.clip((b * 2.75e-5 - .2) / .45, 0, 1) ** (1 / 1.6)
             dia = f["properties"]["datetime"][:10]
