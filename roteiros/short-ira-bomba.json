@@ -1,0 +1,49 @@
+{
+ "titulo": "Short: a filmagem da Mãe de Todas as Bombas no Irã",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Esta filmagem é real. 1º de janeiro de 2027. Na primeira hora do ataque ao Irã, um avião de carga solta a Mãe de Todas as Bombas.",
+   "fala_voz": "Esta filmagem é real. Primeiro de janeiro de dois mil e vinte e sete. Na primeira hora do ataque ao Irã, um avião de carga solta a Mãe de Todas as Bombas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "São quase dez toneladas. Ela não cabe num bombardeiro: por isso vai num cargueiro e sai pela rampa.",
+   "fala_voz": "São quase dez toneladas. Ela não cabe num bombardeiro: por isso vai num cargueiro e sai pela rampa."
+  },
+  {
+   "voz": "narrador",
+   "fala": "O alvo: uma ilha minúscula do Irã, no meio do Golfo Pérsico. O comunicado não diz o nome dela, nem se houve vítimas.",
+   "fala_voz": "O alvo: uma ilha minúscula do Irã, no meio do Golfo Pérsico. O comunicado não diz o nome dela, nem se houve vítimas."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Parece bomba atômica. Não é. A de Hiroshima era mais de mil vezes mais forte.",
+   "fala_voz": "Parece bomba atômica. Não é. A de Hiroxima era mais de mil vezes mais forte."
+  },
+  {
+   "voz": "narrador",
+   "fala": "E esta nem foi feita pra furar concreto. Ela explode no ar, e o que destrói é a onda de pressão.",
+   "fala_voz": "E esta nem foi feita pra furar concreto. Ela explode no ar, e o que destrói é a onda de pressão."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, pra que usar? Em 2003, quando ela foi testada, o próprio secretário de Defesa americano tratava a bomba também como arma psicológica.",
+   "fala_voz": "Então, pra que usar? Em dois mil e três, quando ela foi testada, o próprio secretário de Defesa americano tratava a bomba também como arma psicológica."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em combate, só tinha sido usada uma vez: em 2017, no Afeganistão.",
+   "fala_voz": "Em combate, só tinha sido usada uma vez: em dois mil e dezessete, no Afeganistão."
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, os Estados Unidos dizem que miraram a Guarda Revolucionária, que ameaçava navios a partir dali. Isso encerra a guerra, ou só aumenta a conta?",
+   "fala_voz": "Agora, os Estados Unidos dizem que miraram a Guarda Revolucionária, que ameaçava navios a partir dali. Isso encerra a guerra, ou só aumenta a conta?"
+  }
+ ]
+}

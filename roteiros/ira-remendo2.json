@@ -1,0 +1,65 @@
+{
+ "titulo": "EUA vs IRÃ: segunda leva de falas refeitas, depois do exame",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Trump disse que a chance de ele ter morrido é de meio a meio, talvez 70 a 30. O Irã não confirmou.",
+   "fala_voz": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Trump disse que a chance de ele ter morrido é de meio a meio, talvez setenta a trinta. O Irã não confirmou.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Irã, a TV estatal noticiou a morte de Saeed Jalili, um dos nomes mais duros do regime. E, em Bandar Abbas, uma autoridade local falou em quatro mortos num bairro residencial: duas mulheres, uma menina e um adolescente.",
+   "fala_voz": "No Irã, a tê vê estatal noticiou a morte de Saíd Jalíli, um dos nomes mais duros do regime. E, em Bândar Abás, uma autoridade local falou em quatro mortos num bairro residencial: duas mulheres, uma menina e um adolescente.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi ela que os bombardeiros B-2 usaram em 2025, na usina de Fordow. Nesta madrugada, o Irã disse que Fordow foi atacada de novo. Ainda não se sabe com qual bomba.",
+   "fala_voz": "Foi ela que os bombardeiros bê dois usaram em dois mil e vinte e cinco, na usina de Fôrdou. Nesta madrugada, o Irã disse que Fôrdou foi atacada de novo. Ainda não se sabe com qual bomba.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "A MOAB é outra coisa. É uma bomba de superfície. Por que ela, agora? O Comando Central diz que a Guarda usava a ilha pra ameaçar países vizinhos e navios que passam por Ormuz. A ilha fica a uns seiscentos quilômetros do estreito, perto da rota dos navios.",
+   "fala_voz": "A môab é outra coisa. É uma bomba de superfície. Por que ela, agora? O Comando Central diz que a Guarda usava a ilha pra ameaçar países vizinhos e navios que passam por Ormuz. A ilha fica a uns seiscentos quilômetros do estreito, perto da rota dos navios.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora, em 2027? Os americanos anunciaram como alvo a Guarda Revolucionária.",
+   "fala_voz": "E agora, em dois mil e vinte e sete? Os americanos anunciaram como alvo a Guarda Revolucionária.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E que, em poucas semanas, teria material pra armar pelo menos um míssil. O nome do material está coberto pela tarja. E o documento não deixa claro se o Irã conseguiria usar essa arma.",
+   "fala_voz": "E que, em poucas semanas, teria material pra armar pelo menos um míssil. O nome do material está coberto pela tarja. E o documento não deixa claro se o Irã conseguiria usar essa arma.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump conta a partir de 1979. O governo do Irã, a partir de 1953.",
+   "fala_voz": "Trump conta a partir de mil novecentos e setenta e nove. O governo do Irã, a partir de mil novecentos e cinquenta e três.",
+   "pausa": 0.35,
+   "cena": 1
+  }
+ ]
+}
