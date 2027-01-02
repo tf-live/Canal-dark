@@ -1,0 +1,151 @@
+{
+"voo": {
+"dur": 11.51667
+},
+"corte": {
+"dur": 17.95,
+"abre": 2.283,
+"entra": 11.863
+},
+"salao": {
+"dur": 11.63333
+},
+"noite": {
+"dur": 11.31667
+},
+"raiox": {
+"dur": 18.11667,
+"rx": 3.225,
+"planta": 8.47,
+"estima": 15.68
+},
+"crista": {
+"dur": 12.16667
+},
+"entrada": {
+"dur": 10.58333
+},
+"arrancado": {
+"dur": 12.83333
+},
+"balde": {
+"dur": 3.66667,
+"sobe": 1.08
+},
+"limpo": {
+"dur": 19.16667,
+"fantasma": 4.208,
+"apaga": 12.573
+},
+"boca": {
+"dur": 10.81667
+},
+"tunel": {
+"dur": 7.0
+},
+"bolsao": {
+"dur": 5.4,
+"explode": 0.775,
+"chega": 3.48,
+"morre": 4.5
+},
+"chegada": {
+"dur": 7.23333
+},
+"campos": {
+"dur": 4.66667,
+"entra": 1.208
+},
+"centri": {
+"dur": 6.2
+},
+"rotor": {
+"dur": 4.23333
+},
+"pessoa": {
+"dur": 3.05
+},
+"giro": {
+"dur": 15.33333,
+"separa": 2.323,
+"leve": 5.908,
+"fila": 11.153
+},
+"conta": {
+"dur": 17.1,
+"ini": 1.955,
+"cheio": 4.87,
+"nove": 8.856
+},
+"lado": {
+"dur": 3.68333
+},
+"arranha": {
+"dur": 9.05,
+"b1": 1.38,
+"b2": 2.03,
+"b3": 2.63
+},
+"ventila": {
+"dur": 7.88333,
+"acende": 1.865
+},
+"poco": {
+"dur": 17.05,
+"tampa": 2.985,
+"b1": 7.17,
+"desce": 8.856,
+"b2": 10.585,
+"b3": 11.435,
+"b4": 12.285,
+"b5": 13.135
+},
+"dois": {
+"dur": 3.73333
+},
+"onda": {
+"dur": 7.95,
+"bate": 2.291,
+"rede": 4.566
+},
+"montes": {
+"dur": 14.93333,
+"muros": 5.681
+},
+"interroga": {
+"dur": 6.96667
+},
+"sucata": {
+"dur": 9.61667
+},
+"caixas": {
+"dur": 5.93333
+},
+"cilindros": {
+"dur": 18.16667
+},
+"caminhoes": {
+"dur": 13.93333
+},
+"hoje": {
+"dur": 15.0
+},
+"duvida": {
+"dur": 5.58333
+},
+"opiniao": {
+"dur": 7.6
+},
+"descida": {
+"dur": 5.88333
+},
+"pickaxe": {
+"dur": 8.06667
+},
+"volta": {
+"dur": 3.96667
+},
+"fim": {
+"dur": 17.11667
+}
+}
