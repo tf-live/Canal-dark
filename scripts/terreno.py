@@ -103,8 +103,28 @@ def main(pedido, saida):
             fs = busca("https://planetarycomputer.microsoft.com/api/stac/v1", "landsat-c2-l2", lon, lat, j["de"], j["ate"], 100)
             fs = [f for f in fs if f["properties"].get("platform") in ("landsat-5", "landsat-7", "landsat-4")]
             fs.sort(key=lambda f: f["properties"].get("eo:cloud_cover", 100))
+            if j.get("perto"):   # a data citada no video manda: a cena mais perto dela vem primeiro
+                fs.sort(key=lambda f: abs(int(f["properties"]["datetime"][:10].replace("-", "")) - int(j["perto"].replace("-", ""))))
+            print(j["nome"], [(f["id"], round(f["properties"].get("eo:cloud_cover", -1))) for f in fs[:12]], flush=True)
+            pega = lambda f: np.concatenate([le(f["assets"][k]["href"] + "?" + tok, epsg, tr, n, Resampling.bilinear if j.get("completa") else Resampling.cubic, [1]) for k in ("red", "green", "blue")]).astype("float32")
             f = fs[0]
-            b = np.concatenate([le(f["assets"][k]["href"] + "?" + tok, epsg, tr, n, bandas=[1]) for k in ("red", "green", "blue")]).astype("float32")
+            b = pega(f)
+            # o Landsat 7 tem faixas pretas desde maio de 2003: completa com a passagem mais perto, no mesmo tom (pratica comum do USGS)
+            for g in (fs[1:] if j.get("completa") else []):
+                falta = b.min(0) < 7300
+                print("  falta", round(float(falta.mean()), 4), flush=True)
+                if falta.mean() < .0005 or g["properties"].get("eo:cloud_cover", 100) > 10:
+                    continue
+                c = pega(g)
+                junto = ~falta & (c.min(0) >= 7300)
+                if junto.mean() < .2:
+                    continue
+                for i in range(3):
+                    x, y = c[i][junto], b[i][junto]
+                    c[i] = (c[i] - x.mean()) * (y.std() / max(1e-3, x.std())) + y.mean()
+                usa = falta & (c.min(0) >= 7300)
+                b[:, usa] = c[:, usa]
+                lista["cenas"].append({"nome": j["nome"] + "_remendo", "data": g["properties"]["datetime"], "nuvem": g["properties"].get("eo:cloud_cover"), "codigo": g["id"]})
             r = np.clip((b * 2.75e-5 - .2) / .45, 0, 1) ** (1 / 1.6)
             dia = f["properties"]["datetime"][:10]
             Image.fromarray((np.moveaxis(r, 0, -1) * 255).astype("uint8")).save(f"{saida}/{j['nome']}_{dia}.png")
@@ -112,6 +132,26 @@ def main(pedido, saida):
             print(j["nome"], f["id"], flush=True)
         except Exception as e:
             print("landsat falhou", j["nome"], repr(e)[:300], flush=True)
+    for j in p.get("aster", []):   # ASTER (NASA/METI), 15 m, uso livre: verde, vermelho e infravermelho
+        try:
+            tok = requests.get("https://planetarycomputer.microsoft.com/api/sas/v1/token/aster-l1t", timeout=60).json()["token"]
+            fs = busca("https://planetarycomputer.microsoft.com/api/stac/v1", "aster-l1t", lon, lat, j["de"], j["ate"], 100)
+            fs = [f for f in fs if "VNIR" in f["assets"]]
+            fs.sort(key=lambda f: f["properties"].get("eo:cloud_cover", 100))
+            print(j["nome"], [(f["properties"]["datetime"][:10], round(f["properties"].get("eo:cloud_cover", -1))) for f in fs[:30]], flush=True)
+            feitas = 0
+            for f in fs:
+                if feitas >= j.get("quantas", 1):
+                    break
+                a = le(f["assets"]["VNIR"]["href"] + "?" + tok, epsg, tr, n, Resampling.cubic).astype("float32")
+                if (a[:3].sum(0) == 0).mean() > .25:
+                    continue
+                dia = f["properties"]["datetime"][:10]
+                np.savez_compressed(f"{saida}/{j['nome']}_{dia}_bruto.npz", b=a[:3].astype("uint8"))
+                lista["cenas"].append({"nome": j["nome"], "data": f["properties"]["datetime"], "nuvem": f["properties"].get("eo:cloud_cover"), "codigo": f["id"]})
+                feitas += 1
+        except Exception as e:
+            print("aster falhou", j["nome"], repr(e)[:300], flush=True)
     json.dump(lista, open(f"{saida}/lista.json", "w"), ensure_ascii=False, indent=1)
 
 
