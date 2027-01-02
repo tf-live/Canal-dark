@@ -1,0 +1,109 @@
+"""Traz o relevo de verdade e fotos de satelite livres de um lugar, para montar a maquete 3D de um video.
+
+Uso (no GitHub Actions):  python scripts/terreno.py pedidos/terreno/<nome>.json /tmp/terreno
+Pedido: {"lat":..,"lon":..,"raio_m":4000,"janelas":[{"nome":"antes","de":"2025-06-01","ate":"2025-06-21","quantas":2}, ...],
+         "landsat":[{"nome":"l2004","de":"2004-04-01","ate":"2004-09-30"}]}
+Fontes, todas de uso livre com credito na descricao:
+  relevo     Copernicus DEM GLO-30 (ESA/Airbus)
+  satelite   Copernicus Sentinel-2 L2A, 10 m (catalogo Earth Search)
+  antigas    Landsat 5/7 (USGS, dominio publico), pelo Planetary Computer
+Saida: relevo.npz (metros, UTM, 10 m), <nome>_<data>.png e lista.json com data, nuvem e codigo da cena."""
+import json
+import math
+import os
+import sys
+
+import numpy as np
+import rasterio
+import requests
+from PIL import Image
+from rasterio.enums import Resampling
+from rasterio.transform import from_origin
+from rasterio.vrt import WarpedVRT
+from rasterio.warp import transform
+
+os.environ.setdefault("AWS_NO_SIGN_REQUEST", "YES")
+os.environ.setdefault("GDAL_DISABLE_READDIR_ON_OPEN", "EMPTY_DIR")
+
+
+def grade(lat, lon, raio, passo):
+    epsg = (32600 if lat >= 0 else 32700) + int((lon + 180) // 6) + 1
+    x, y = transform("EPSG:4326", f"EPSG:{epsg}", [lon], [lat])
+    x, y = x[0], y[0]
+    n = int(2 * raio / passo)
+    return epsg, x, y, from_origin(x - raio, y + raio, passo, passo), n
+
+
+def le(href, epsg, tr, n, reamostra=Resampling.cubic, bandas=None):
+    with rasterio.open(href) as src:
+        with WarpedVRT(src, crs=f"EPSG:{epsg}", transform=tr, width=n, height=n, resampling=reamostra) as v:
+            return v.read(bandas)
+
+
+def busca(api, col, lon, lat, de, ate, lim=60, extra=None):
+    d = 0.01
+    corpo = {"collections": [col], "bbox": [lon - d, lat - d, lon + d, lat + d], "datetime": f"{de}T00:00:00Z/{ate}T23:59:59Z", "limit": lim}
+    if extra:
+        corpo["query"] = extra
+    r = requests.post(api + "/search", json=corpo, timeout=90)
+    r.raise_for_status()
+    return r.json()["features"]
+
+
+def main(pedido, saida):
+    p = json.load(open(pedido))
+    os.makedirs(saida, exist_ok=True)
+    lat, lon, raio = p["lat"], p["lon"], p.get("raio_m", 4000)
+    epsg, x0, y0, tr, n = grade(lat, lon, raio, 10)
+    lista = {"epsg": epsg, "x": x0, "y": y0, "lat": lat, "lon": lon, "raio_m": raio, "cenas": []}
+    la, lo = math.floor(lat), math.floor(lon)
+    nome = f"Copernicus_DSM_COG_10_{'N' if la >= 0 else 'S'}{abs(la):02d}_00_{'E' if lo >= 0 else 'W'}{abs(lo):03d}_00_DEM"
+    z = le(f"/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{nome}/{nome}.tif", epsg, tr, n, bandas=1)
+    np.savez_compressed(f"{saida}/relevo.npz", z=z.astype("float32"))
+    lista["relevo"] = {"min": float(z.min()), "max": float(z.max()), "centro": float(z[n // 2, n // 2])}
+    print("relevo", lista["relevo"], flush=True)
+    for j in p.get("janelas", []):
+        try:
+            fs = busca("https://earth-search.aws.element84.com/v1", "sentinel-2-l2a", lon, lat, j["de"], j["ate"], 100)
+        except Exception as e:
+            print("busca falhou", j["nome"], e)
+            continue
+        fs.sort(key=lambda f: (f["properties"].get("eo:cloud_cover", 100) // 5, f["properties"]["datetime"]) if not j.get("recentes") else -int(f["properties"]["datetime"][:10].replace("-", "")))
+        print(j["nome"], len(fs), [(f["properties"]["datetime"][:10], round(f["properties"].get("eo:cloud_cover", -1))) for f in fs[:14]], flush=True)
+        vistos = set()
+        for f in fs:
+            dia = f["properties"]["datetime"][:10]
+            if dia in vistos or len(vistos) >= j.get("quantas", 1):
+                continue
+            try:
+                a = le(f["assets"]["visual"]["href"], epsg, tr, n, bandas=[1, 2, 3])
+                if (a.sum(0) == 0).mean() > .02:
+                    continue
+                Image.fromarray(np.moveaxis(a, 0, -1)).save(f"{saida}/{j['nome']}_{dia}.png")
+                if j.get("bruto"):
+                    b = np.concatenate([le(f["assets"][k]["href"], epsg, tr, n, bandas=[1]) for k in ("red", "green", "blue", "nir")])
+                    np.savez_compressed(f"{saida}/{j['nome']}_{dia}_bruto.npz", b=b.astype("uint16"))
+                vistos.add(dia)
+                lista["cenas"].append({"nome": j["nome"], "data": f["properties"]["datetime"], "nuvem": f["properties"].get("eo:cloud_cover"), "codigo": f["id"]})
+            except Exception as e:
+                print("cena falhou", f["id"], repr(e)[:200], flush=True)
+    for j in p.get("landsat", []):
+        try:
+            tok = requests.get("https://planetarycomputer.microsoft.com/api/sas/v1/token/landsat-c2-l2", timeout=60).json()["token"]
+            fs = busca("https://planetarycomputer.microsoft.com/api/stac/v1", "landsat-c2-l2", lon, lat, j["de"], j["ate"], 100)
+            fs = [f for f in fs if f["properties"].get("platform") in ("landsat-5", "landsat-7", "landsat-4")]
+            fs.sort(key=lambda f: f["properties"].get("eo:cloud_cover", 100))
+            f = fs[0]
+            b = np.concatenate([le(f["assets"][k]["href"] + "?" + tok, epsg, tr, n, bandas=[1]) for k in ("red", "green", "blue")]).astype("float32")
+            r = np.clip((b * 2.75e-5 - .2) / .45, 0, 1) ** (1 / 1.6)
+            dia = f["properties"]["datetime"][:10]
+            Image.fromarray((np.moveaxis(r, 0, -1) * 255).astype("uint8")).save(f"{saida}/{j['nome']}_{dia}.png")
+            lista["cenas"].append({"nome": j["nome"], "data": f["properties"]["datetime"], "nuvem": f["properties"].get("eo:cloud_cover"), "codigo": f["id"]})
+            print(j["nome"], f["id"], flush=True)
+        except Exception as e:
+            print("landsat falhou", j["nome"], repr(e)[:300], flush=True)
+    json.dump(lista, open(f"{saida}/lista.json", "w"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

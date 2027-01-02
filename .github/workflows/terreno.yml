@@ -1,0 +1,39 @@
+# Traz relevo e fotos de satelite livres (Copernicus, Landsat) de um lugar e deixa no ramo "terreno".
+# Serve para as maquetes 3D dos videos. Disparado pelo Claude (workflow_dispatch). Nao gasta credito de nada.
+name: Buscar terreno
+
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: "Arquivo do pedido, em pedidos/terreno/"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -q rasterio numpy pillow requests
+      - name: Baixar relevo e satelite
+        env:
+          PEDIDO: ${{ inputs.pedido }}
+        run: python scripts/terreno.py "$PEDIDO" /tmp/terreno
+      - name: Guardar no ramo terreno
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd /tmp/terreno
+          ls -l
+          git init -q
+          git checkout -q --orphan terreno
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Terreno da vez"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" terreno
