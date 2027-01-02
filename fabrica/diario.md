@@ -247,7 +247,7 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 
 - 02:46 | eua-vs-ira | publicado | longo `rX8fc-UH1Pk`, 30min08s, público, com capa, capítulos e aviso de conteúdo sintético. Exame e som LIBERADO.
 - 02:59 | short-ira-* | publicado | `xWEhRChsoJE` (bomba), `Pcpg73JEHnc` (datas) e `3846UC_eYr4` (bolso), públicos. Exame e som LIBERADO.
-- **Pendente**: ligar o Vídeo relacionado dos três Shorts ao longo no Studio (precisa do login do Tiago) e conferir na página pública.
+- 03:05 | short-ira-* | conferência | Vídeo relacionado ligado ao longo nos três Shorts e visto na página pública de cada um. Nada pendente deste tema.
 
 ### Lições
 
