@@ -1,0 +1,1 @@
+{"lat": 33.712, "lon": 51.716, "raio_m": 5000, "janelas": [{"nome": "agora", "de": "2026-12-01", "ate": "2026-12-31", "quantas": 2}, {"nome": "outono26", "de": "2026-10-10", "ate": "2026-11-20", "quantas": 1}, {"nome": "v2020", "de": "2020-06-01", "ate": "2020-07-20", "quantas": 1}], "landsat": []}
