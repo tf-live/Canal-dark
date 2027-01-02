@@ -1,0 +1,897 @@
+{
+ "texto": "47 anos ou 73? Estados Unidos e Irã não concordam nem sobre quando essa briga começou. Ao anunciar o ataque de 1 de janeiro, Trump citou 47 anos. É desde 1979. Estudantes iranianos invadiram a embaixada americana em Tehran, e 52 americanos ficaram reféns por 444 dias. Só que o governo do Irã começa a conta antes. Em 1953, o primeiro ministro do país, Mohamed Mossadeg, tinha tirado dos britânicos o petróleo. Foi derrubado, com a ajuda da CIA e do serviço secreto britânico. Teoria da conspiração? Não. A própria CIA reconheceu 60 anos depois. Trump conta a partir de 1979. O governo do Irã a partir de 1953. Por isso, todo ataque parece resposta para quem atira e agressão para quem recebe. E para você, essa guerra começou quando?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.52,
+   "texto": "47 anos ou 73?",
+   "palavras": [
+    {
+     "w": "47",
+     "ini": 0.0,
+     "fim": 0.52,
+     "p": 0.96
+    },
+    {
+     "w": "anos",
+     "ini": 0.52,
+     "fim": 1.1,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 1.1,
+     "fim": 1.8,
+     "p": 0.86
+    },
+    {
+     "w": "73?",
+     "ini": 1.8,
+     "fim": 2.52,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 3.2,
+   "fim": 7.64,
+   "texto": "Estados Unidos e Irã não concordam nem sobre quando essa briga começou.",
+   "palavras": [
+    {
+     "w": "Estados",
+     "ini": 3.2,
+     "fim": 3.62,
+     "p": 0.99
+    },
+    {
+     "w": "Unidos",
+     "ini": 3.62,
+     "fim": 4.02,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 4.02,
+     "fim": 4.28,
+     "p": 1.0
+    },
+    {
+     "w": "Irã",
+     "ini": 4.28,
+     "fim": 4.56,
+     "p": 0.82
+    },
+    {
+     "w": "não",
+     "ini": 4.56,
+     "fim": 4.86,
+     "p": 0.99
+    },
+    {
+     "w": "concordam",
+     "ini": 4.86,
+     "fim": 5.44,
+     "p": 1.0
+    },
+    {
+     "w": "nem",
+     "ini": 5.44,
+     "fim": 5.74,
+     "p": 1.0
+    },
+    {
+     "w": "sobre",
+     "ini": 5.74,
+     "fim": 6.1,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 6.1,
+     "fim": 6.52,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 6.52,
+     "fim": 6.82,
+     "p": 0.98
+    },
+    {
+     "w": "briga",
+     "ini": 6.82,
+     "fim": 7.16,
+     "p": 0.99
+    },
+    {
+     "w": "começou.",
+     "ini": 7.16,
+     "fim": 7.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 8.12,
+   "fim": 12.86,
+   "texto": "Ao anunciar o ataque de 1 de janeiro, Trump citou 47 anos.",
+   "palavras": [
+    {
+     "w": "Ao",
+     "ini": 8.12,
+     "fim": 8.24,
+     "p": 1.0
+    },
+    {
+     "w": "anunciar",
+     "ini": 8.24,
+     "fim": 8.8,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 8.8,
+     "fim": 8.9,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 8.9,
+     "fim": 9.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 9.24,
+     "fim": 9.5,
+     "p": 0.98
+    },
+    {
+     "w": "1",
+     "ini": 9.5,
+     "fim": 9.78,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 9.78,
+     "fim": 10.1,
+     "p": 0.54
+    },
+    {
+     "w": "janeiro,",
+     "ini": 10.1,
+     "fim": 10.56,
+     "p": 0.95
+    },
+    {
+     "w": "Trump",
+     "ini": 10.92,
+     "fim": 11.06,
+     "p": 0.99
+    },
+    {
+     "w": "citou",
+     "ini": 11.06,
+     "fim": 11.48,
+     "p": 0.99
+    },
+    {
+     "w": "47",
+     "ini": 11.48,
+     "fim": 12.22,
+     "p": 1.0
+    },
+    {
+     "w": "anos.",
+     "ini": 12.22,
+     "fim": 12.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.36,
+   "fim": 14.72,
+   "texto": "É desde 1979.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 13.36,
+     "fim": 13.5,
+     "p": 0.98
+    },
+    {
+     "w": "desde",
+     "ini": 13.5,
+     "fim": 13.9,
+     "p": 0.99
+    },
+    {
+     "w": "1979.",
+     "ini": 13.9,
+     "fim": 14.72,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 16.76,
+   "fim": 20.52,
+   "texto": "Estudantes iranianos invadiram a embaixada americana em Tehran,",
+   "palavras": [
+    {
+     "w": "Estudantes",
+     "ini": 16.76,
+     "fim": 17.28,
+     "p": 0.98
+    },
+    {
+     "w": "iranianos",
+     "ini": 17.28,
+     "fim": 18.0,
+     "p": 0.94
+    },
+    {
+     "w": "invadiram",
+     "ini": 18.0,
+     "fim": 18.68,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 18.68,
+     "fim": 18.84,
+     "p": 0.98
+    },
+    {
+     "w": "embaixada",
+     "ini": 18.84,
+     "fim": 19.3,
+     "p": 0.98
+    },
+    {
+     "w": "americana",
+     "ini": 19.3,
+     "fim": 19.86,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 19.86,
+     "fim": 20.12,
+     "p": 0.84
+    },
+    {
+     "w": "Tehran,",
+     "ini": 20.12,
+     "fim": 20.52,
+     "p": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 20.64,
+   "fim": 26.1,
+   "texto": "e 52 americanos ficaram reféns por 444 dias.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 20.64,
+     "fim": 20.9,
+     "p": 0.99
+    },
+    {
+     "w": "52",
+     "ini": 20.9,
+     "fim": 21.5,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 21.5,
+     "fim": 22.56,
+     "p": 0.99
+    },
+    {
+     "w": "ficaram",
+     "ini": 22.56,
+     "fim": 23.04,
+     "p": 0.99
+    },
+    {
+     "w": "reféns",
+     "ini": 23.04,
+     "fim": 23.6,
+     "p": 0.9
+    },
+    {
+     "w": "por",
+     "ini": 23.6,
+     "fim": 23.78,
+     "p": 1.0
+    },
+    {
+     "w": "444",
+     "ini": 23.78,
+     "fim": 25.7,
+     "p": 0.77
+    },
+    {
+     "w": "dias.",
+     "ini": 25.7,
+     "fim": 26.1,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.1,
+   "fim": 29.54,
+   "texto": "Só que o governo do Irã começa a conta antes.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 26.1,
+     "fim": 26.86,
+     "p": 0.62
+    },
+    {
+     "w": "que",
+     "ini": 26.86,
+     "fim": 27.0,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 27.0,
+     "fim": 27.08,
+     "p": 0.98
+    },
+    {
+     "w": "governo",
+     "ini": 27.08,
+     "fim": 27.46,
+     "p": 0.89
+    },
+    {
+     "w": "do",
+     "ini": 27.46,
+     "fim": 27.72,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 27.72,
+     "fim": 27.96,
+     "p": 0.78
+    },
+    {
+     "w": "começa",
+     "ini": 27.96,
+     "fim": 28.42,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 28.42,
+     "fim": 28.72,
+     "p": 0.63
+    },
+    {
+     "w": "conta",
+     "ini": 28.72,
+     "fim": 28.98,
+     "p": 0.93
+    },
+    {
+     "w": "antes.",
+     "ini": 28.98,
+     "fim": 29.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 30.18,
+   "fim": 35.26,
+   "texto": "Em 1953, o primeiro ministro do país, Mohamed Mossadeg,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 30.18,
+     "fim": 30.34,
+     "p": 0.96
+    },
+    {
+     "w": "1953,",
+     "ini": 30.34,
+     "fim": 31.62,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 32.48,
+     "fim": 32.54,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 32.54,
+     "fim": 32.84,
+     "p": 0.94
+    },
+    {
+     "w": "ministro",
+     "ini": 32.84,
+     "fim": 33.38,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 33.38,
+     "fim": 33.5,
+     "p": 1.0
+    },
+    {
+     "w": "país,",
+     "ini": 33.5,
+     "fim": 33.78,
+     "p": 0.99
+    },
+    {
+     "w": "Mohamed",
+     "ini": 34.16,
+     "fim": 34.64,
+     "p": 0.59
+    },
+    {
+     "w": "Mossadeg,",
+     "ini": 34.64,
+     "fim": 35.26,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 35.52,
+   "fim": 37.66,
+   "texto": "tinha tirado dos britânicos o petróleo.",
+   "palavras": [
+    {
+     "w": "tinha",
+     "ini": 35.52,
+     "fim": 35.72,
+     "p": 0.99
+    },
+    {
+     "w": "tirado",
+     "ini": 35.72,
+     "fim": 36.2,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 36.2,
+     "fim": 36.42,
+     "p": 0.99
+    },
+    {
+     "w": "britânicos",
+     "ini": 36.42,
+     "fim": 36.98,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 36.98,
+     "fim": 37.18,
+     "p": 0.99
+    },
+    {
+     "w": "petróleo.",
+     "ini": 37.18,
+     "fim": 37.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.0,
+   "fim": 42.34,
+   "texto": "Foi derrubado, com a ajuda da CIA e do serviço secreto britânico.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 38.0,
+     "fim": 38.22,
+     "p": 0.99
+    },
+    {
+     "w": "derrubado,",
+     "ini": 38.22,
+     "fim": 38.78,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 39.08,
+     "fim": 39.22,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 39.22,
+     "fim": 39.32,
+     "p": 0.76
+    },
+    {
+     "w": "ajuda",
+     "ini": 39.32,
+     "fim": 39.58,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 39.58,
+     "fim": 39.82,
+     "p": 0.98
+    },
+    {
+     "w": "CIA",
+     "ini": 39.82,
+     "fim": 40.16,
+     "p": 0.78
+    },
+    {
+     "w": "e",
+     "ini": 40.16,
+     "fim": 40.62,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 40.62,
+     "fim": 40.72,
+     "p": 0.99
+    },
+    {
+     "w": "serviço",
+     "ini": 40.72,
+     "fim": 41.24,
+     "p": 0.96
+    },
+    {
+     "w": "secreto",
+     "ini": 41.24,
+     "fim": 41.76,
+     "p": 1.0
+    },
+    {
+     "w": "britânico.",
+     "ini": 41.76,
+     "fim": 42.34,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 42.68,
+   "fim": 44.44,
+   "texto": "Teoria da conspiração? Não.",
+   "palavras": [
+    {
+     "w": "Teoria",
+     "ini": 42.68,
+     "fim": 43.02,
+     "p": 0.94
+    },
+    {
+     "w": "da",
+     "ini": 43.02,
+     "fim": 43.22,
+     "p": 0.99
+    },
+    {
+     "w": "conspiração?",
+     "ini": 43.22,
+     "fim": 43.84,
+     "p": 0.99
+    },
+    {
+     "w": "Não.",
+     "ini": 44.22,
+     "fim": 44.44,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 44.88,
+   "fim": 48.26,
+   "texto": "A própria CIA reconheceu 60 anos depois.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 44.88,
+     "fim": 45.0,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 45.0,
+     "fim": 45.38,
+     "p": 1.0
+    },
+    {
+     "w": "CIA",
+     "ini": 45.38,
+     "fim": 45.94,
+     "p": 1.0
+    },
+    {
+     "w": "reconheceu",
+     "ini": 45.94,
+     "fim": 46.7,
+     "p": 1.0
+    },
+    {
+     "w": "60",
+     "ini": 46.7,
+     "fim": 47.4,
+     "p": 0.68
+    },
+    {
+     "w": "anos",
+     "ini": 47.4,
+     "fim": 47.9,
+     "p": 1.0
+    },
+    {
+     "w": "depois.",
+     "ini": 47.9,
+     "fim": 48.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.86,
+   "fim": 51.76,
+   "texto": "Trump conta a partir de 1979.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 48.86,
+     "fim": 49.22,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 49.22,
+     "fim": 49.6,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 49.6,
+     "fim": 49.8,
+     "p": 0.87
+    },
+    {
+     "w": "partir",
+     "ini": 49.8,
+     "fim": 50.06,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 50.06,
+     "fim": 50.36,
+     "p": 1.0
+    },
+    {
+     "w": "1979.",
+     "ini": 50.36,
+     "fim": 51.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 51.76,
+   "fim": 55.7,
+   "texto": "O governo do Irã a partir de 1953.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 51.76,
+     "fim": 52.64,
+     "p": 0.13
+    },
+    {
+     "w": "governo",
+     "ini": 52.64,
+     "fim": 53.04,
+     "p": 0.92
+    },
+    {
+     "w": "do",
+     "ini": 53.04,
+     "fim": 53.28,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 53.28,
+     "fim": 53.58,
+     "p": 0.78
+    },
+    {
+     "w": "a",
+     "ini": 53.58,
+     "fim": 53.88,
+     "p": 0.63
+    },
+    {
+     "w": "partir",
+     "ini": 53.88,
+     "fim": 54.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 54.18,
+     "fim": 54.4,
+     "p": 1.0
+    },
+    {
+     "w": "1953.",
+     "ini": 54.4,
+     "fim": 55.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 56.68,
+   "fim": 62.02,
+   "texto": "Por isso, todo ataque parece resposta para quem atira e agressão para quem recebe.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 56.68,
+     "fim": 56.94,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 56.94,
+     "fim": 57.22,
+     "p": 1.0
+    },
+    {
+     "w": "todo",
+     "ini": 57.48,
+     "fim": 57.66,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 57.66,
+     "fim": 58.2,
+     "p": 0.76
+    },
+    {
+     "w": "parece",
+     "ini": 58.2,
+     "fim": 58.56,
+     "p": 1.0
+    },
+    {
+     "w": "resposta",
+     "ini": 58.56,
+     "fim": 59.24,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 59.24,
+     "fim": 59.48,
+     "p": 0.85
+    },
+    {
+     "w": "quem",
+     "ini": 59.48,
+     "fim": 59.68,
+     "p": 0.99
+    },
+    {
+     "w": "atira",
+     "ini": 59.68,
+     "fim": 60.12,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 60.12,
+     "fim": 60.48,
+     "p": 0.69
+    },
+    {
+     "w": "agressão",
+     "ini": 60.48,
+     "fim": 61.06,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 61.06,
+     "fim": 61.3,
+     "p": 0.96
+    },
+    {
+     "w": "quem",
+     "ini": 61.3,
+     "fim": 61.5,
+     "p": 1.0
+    },
+    {
+     "w": "recebe.",
+     "ini": 61.5,
+     "fim": 62.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.34,
+   "fim": 64.76,
+   "texto": "E para você, essa guerra começou quando?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 62.34,
+     "fim": 62.48,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 62.48,
+     "fim": 62.62,
+     "p": 0.67
+    },
+    {
+     "w": "você,",
+     "ini": 62.62,
+     "fim": 62.94,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 63.36,
+     "fim": 63.58,
+     "p": 0.94
+    },
+    {
+     "w": "guerra",
+     "ini": 63.58,
+     "fim": 63.92,
+     "p": 0.99
+    },
+    {
+     "w": "começou",
+     "ini": 63.92,
+     "fim": 64.42,
+     "p": 0.99
+    },
+    {
+     "w": "quando?",
+     "ini": 64.42,
+     "fim": 64.76,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "hash": "b2ce4efa1302d1df",
+ "modelo": "eleven_v4",
+ "multivoz": true,
+ "partes": [
+  {
+   "arquivo": "parte_01.mp3",
+   "cenas": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "voz": "narrador",
+   "voz_id": "CstacWqMhJQlnfLPxRG4",
+   "modo": "com-tempos",
+   "caracteres": 1244,
+   "marca": "a9e5181bb50dc237"
+  }
+ ]
+}

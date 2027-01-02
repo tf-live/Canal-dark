@@ -1,0 +1,1116 @@
+{
+ "texto": "Esta filmagem é real, 1º de janeiro de 2027. Na primeira hora do ataque ao Irã, um avião de carga solta a mãe de todas as bombas. São quase 10 toneladas. Ela não cabe num bombardeiro. Por isso, vai num cargueiro e sai pela rampa. O Alvo, uma ilha minúscula do Irã no meio do golfo pérsico. O comunicado não diz uma amedela, nem se ouve vítimas. Parece bomba atômica. Não é. A de Hiroshima era mais de mil vezes mais forte. E esta nem foi feita para furar concreto. Ela explode no ar. E o que destrói é a onda de pressão. Então, para que usar? Em 2003, quando ela foi testada, o próprio secretário de defesa americano tratava a bomba também como arma psicológica. Em combate, só tinha sido usada uma vez. Em 2017, no Afeganistão. Agora, os Estados Unidos dizem que miraram a guarda revolucionária, que ameaçava navios a partir dali. Isso encerra a guerra ou só aumenta a conta?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.22,
+   "texto": "Esta filmagem é real, 1º de janeiro de 2027.",
+   "palavras": [
+    {
+     "w": "Esta",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.45
+    },
+    {
+     "w": "filmagem",
+     "ini": 0.24,
+     "fim": 0.86,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 0.86,
+     "fim": 1.16,
+     "p": 0.98
+    },
+    {
+     "w": "real,",
+     "ini": 1.16,
+     "fim": 1.56,
+     "p": 0.98
+    },
+    {
+     "w": "1º",
+     "ini": 1.92,
+     "fim": 2.5,
+     "p": 0.67
+    },
+    {
+     "w": "de",
+     "ini": 2.5,
+     "fim": 2.6,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 2.6,
+     "fim": 3.04,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 3.04,
+     "fim": 3.2,
+     "p": 1.0
+    },
+    {
+     "w": "2027.",
+     "ini": 3.2,
+     "fim": 4.22,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 4.84,
+   "fim": 10.42,
+   "texto": "Na primeira hora do ataque ao Irã, um avião de carga solta a mãe de todas as bombas.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 4.84,
+     "fim": 5.02,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 5.02,
+     "fim": 5.42,
+     "p": 0.96
+    },
+    {
+     "w": "hora",
+     "ini": 5.42,
+     "fim": 5.8,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 5.8,
+     "fim": 5.98,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 5.98,
+     "fim": 6.32,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 6.32,
+     "fim": 6.52,
+     "p": 0.98
+    },
+    {
+     "w": "Irã,",
+     "ini": 6.52,
+     "fim": 6.76,
+     "p": 0.76
+    },
+    {
+     "w": "um",
+     "ini": 7.12,
+     "fim": 7.24,
+     "p": 0.98
+    },
+    {
+     "w": "avião",
+     "ini": 7.24,
+     "fim": 7.5,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.5,
+     "fim": 7.7,
+     "p": 0.99
+    },
+    {
+     "w": "carga",
+     "ini": 7.7,
+     "fim": 8.02,
+     "p": 0.97
+    },
+    {
+     "w": "solta",
+     "ini": 8.02,
+     "fim": 8.66,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 8.66,
+     "fim": 8.8,
+     "p": 0.96
+    },
+    {
+     "w": "mãe",
+     "ini": 8.8,
+     "fim": 9.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 9.04,
+     "fim": 9.26,
+     "p": 1.0
+    },
+    {
+     "w": "todas",
+     "ini": 9.26,
+     "fim": 9.6,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 9.6,
+     "fim": 9.98,
+     "p": 1.0
+    },
+    {
+     "w": "bombas.",
+     "ini": 9.98,
+     "fim": 10.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.72,
+   "fim": 12.48,
+   "texto": "São quase 10 toneladas.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 10.72,
+     "fim": 11.0,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 11.0,
+     "fim": 11.36,
+     "p": 1.0
+    },
+    {
+     "w": "10",
+     "ini": 11.36,
+     "fim": 11.84,
+     "p": 0.64
+    },
+    {
+     "w": "toneladas.",
+     "ini": 11.84,
+     "fim": 12.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.04,
+   "fim": 14.52,
+   "texto": "Ela não cabe num bombardeiro.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 13.04,
+     "fim": 13.2,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 13.2,
+     "fim": 13.36,
+     "p": 1.0
+    },
+    {
+     "w": "cabe",
+     "ini": 13.36,
+     "fim": 13.66,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 13.66,
+     "fim": 13.84,
+     "p": 0.65
+    },
+    {
+     "w": "bombardeiro.",
+     "ini": 13.84,
+     "fim": 14.52,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 14.84,
+   "fim": 17.46,
+   "texto": "Por isso, vai num cargueiro e sai pela rampa.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 14.84,
+     "fim": 15.04,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 15.04,
+     "fim": 15.28,
+     "p": 1.0
+    },
+    {
+     "w": "vai",
+     "ini": 15.44,
+     "fim": 15.58,
+     "p": 0.98
+    },
+    {
+     "w": "num",
+     "ini": 15.58,
+     "fim": 15.7,
+     "p": 0.93
+    },
+    {
+     "w": "cargueiro",
+     "ini": 15.7,
+     "fim": 16.34,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 16.34,
+     "fim": 16.58,
+     "p": 0.96
+    },
+    {
+     "w": "sai",
+     "ini": 16.58,
+     "fim": 16.82,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 16.82,
+     "fim": 17.06,
+     "p": 0.99
+    },
+    {
+     "w": "rampa.",
+     "ini": 17.06,
+     "fim": 17.46,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 17.84,
+   "fim": 21.96,
+   "texto": "O Alvo, uma ilha minúscula do Irã no meio do golfo pérsico.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 17.84,
+     "fim": 18.0,
+     "p": 0.99
+    },
+    {
+     "w": "Alvo,",
+     "ini": 18.0,
+     "fim": 18.3,
+     "p": 0.77
+    },
+    {
+     "w": "uma",
+     "ini": 18.64,
+     "fim": 18.86,
+     "p": 0.99
+    },
+    {
+     "w": "ilha",
+     "ini": 18.86,
+     "fim": 19.1,
+     "p": 0.99
+    },
+    {
+     "w": "minúscula",
+     "ini": 19.1,
+     "fim": 19.86,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 19.86,
+     "fim": 19.98,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 19.98,
+     "fim": 20.28,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 20.28,
+     "fim": 20.58,
+     "p": 0.72
+    },
+    {
+     "w": "meio",
+     "ini": 20.58,
+     "fim": 20.94,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 20.94,
+     "fim": 21.12,
+     "p": 0.99
+    },
+    {
+     "w": "golfo",
+     "ini": 21.12,
+     "fim": 21.44,
+     "p": 0.67
+    },
+    {
+     "w": "pérsico.",
+     "ini": 21.44,
+     "fim": 21.96,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 22.36,
+   "fim": 25.68,
+   "texto": "O comunicado não diz uma amedela, nem se ouve vítimas.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 22.36,
+     "fim": 22.48,
+     "p": 1.0
+    },
+    {
+     "w": "comunicado",
+     "ini": 22.48,
+     "fim": 23.08,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 23.08,
+     "fim": 23.36,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 23.36,
+     "fim": 23.66,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 23.66,
+     "fim": 23.86,
+     "p": 0.88
+    },
+    {
+     "w": "amedela,",
+     "ini": 23.86,
+     "fim": 24.3,
+     "p": 0.61
+    },
+    {
+     "w": "nem",
+     "ini": 24.54,
+     "fim": 24.78,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 24.78,
+     "fim": 25.02,
+     "p": 1.0
+    },
+    {
+     "w": "ouve",
+     "ini": 25.02,
+     "fim": 25.22,
+     "p": 0.96
+    },
+    {
+     "w": "vítimas.",
+     "ini": 25.22,
+     "fim": 25.68,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.16,
+   "fim": 27.66,
+   "texto": "Parece bomba atômica.",
+   "palavras": [
+    {
+     "w": "Parece",
+     "ini": 26.16,
+     "fim": 26.52,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 26.52,
+     "fim": 27.06,
+     "p": 0.98
+    },
+    {
+     "w": "atômica.",
+     "ini": 27.06,
+     "fim": 27.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.66,
+   "fim": 28.46,
+   "texto": "Não é.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 27.66,
+     "fim": 28.26,
+     "p": 0.62
+    },
+    {
+     "w": "é.",
+     "ini": 28.26,
+     "fim": 28.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.72,
+   "fim": 31.76,
+   "texto": "A de Hiroshima era mais de mil vezes mais forte.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 28.72,
+     "fim": 28.94,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 28.94,
+     "fim": 29.08,
+     "p": 0.97
+    },
+    {
+     "w": "Hiroshima",
+     "ini": 29.08,
+     "fim": 29.6,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 29.6,
+     "fim": 29.84,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 29.84,
+     "fim": 30.08,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 30.08,
+     "fim": 30.26,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 30.26,
+     "fim": 30.6,
+     "p": 0.88
+    },
+    {
+     "w": "vezes",
+     "ini": 30.6,
+     "fim": 31.06,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 31.06,
+     "fim": 31.3,
+     "p": 1.0
+    },
+    {
+     "w": "forte.",
+     "ini": 31.3,
+     "fim": 31.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.12,
+   "fim": 34.48,
+   "texto": "E esta nem foi feita para furar concreto.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 32.12,
+     "fim": 32.3,
+     "p": 0.99
+    },
+    {
+     "w": "esta",
+     "ini": 32.3,
+     "fim": 32.58,
+     "p": 0.95
+    },
+    {
+     "w": "nem",
+     "ini": 32.58,
+     "fim": 32.92,
+     "p": 0.97
+    },
+    {
+     "w": "foi",
+     "ini": 32.92,
+     "fim": 33.16,
+     "p": 1.0
+    },
+    {
+     "w": "feita",
+     "ini": 33.16,
+     "fim": 33.52,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 33.52,
+     "fim": 33.68,
+     "p": 0.73
+    },
+    {
+     "w": "furar",
+     "ini": 33.68,
+     "fim": 33.98,
+     "p": 0.99
+    },
+    {
+     "w": "concreto.",
+     "ini": 33.98,
+     "fim": 34.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.88,
+   "fim": 36.04,
+   "texto": "Ela explode no ar.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 34.88,
+     "fim": 35.08,
+     "p": 0.99
+    },
+    {
+     "w": "explode",
+     "ini": 35.08,
+     "fim": 35.42,
+     "p": 0.78
+    },
+    {
+     "w": "no",
+     "ini": 35.42,
+     "fim": 35.72,
+     "p": 1.0
+    },
+    {
+     "w": "ar.",
+     "ini": 35.72,
+     "fim": 36.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 36.34,
+   "fim": 38.42,
+   "texto": "E o que destrói é a onda de pressão.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 36.34,
+     "fim": 36.46,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 36.46,
+     "fim": 36.52,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 36.52,
+     "fim": 36.58,
+     "p": 1.0
+    },
+    {
+     "w": "destrói",
+     "ini": 36.58,
+     "fim": 37.22,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 37.22,
+     "fim": 37.44,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 37.44,
+     "fim": 37.58,
+     "p": 1.0
+    },
+    {
+     "w": "onda",
+     "ini": 37.58,
+     "fim": 37.8,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 37.8,
+     "fim": 37.96,
+     "p": 1.0
+    },
+    {
+     "w": "pressão.",
+     "ini": 37.96,
+     "fim": 38.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.82,
+   "fim": 40.12,
+   "texto": "Então, para que usar?",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 38.82,
+     "fim": 39.2,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 39.6,
+     "fim": 39.64,
+     "p": 0.52
+    },
+    {
+     "w": "que",
+     "ini": 39.64,
+     "fim": 39.86,
+     "p": 0.67
+    },
+    {
+     "w": "usar?",
+     "ini": 39.86,
+     "fim": 40.12,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 40.66,
+   "fim": 48.3,
+   "texto": "Em 2003, quando ela foi testada, o próprio secretário de defesa americano tratava a bomba também como arma psicológica.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 40.66,
+     "fim": 40.82,
+     "p": 0.99
+    },
+    {
+     "w": "2003,",
+     "ini": 40.82,
+     "fim": 41.44,
+     "p": 0.99
+    },
+    {
+     "w": "quando",
+     "ini": 41.72,
+     "fim": 41.82,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 41.82,
+     "fim": 41.96,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 41.96,
+     "fim": 42.14,
+     "p": 1.0
+    },
+    {
+     "w": "testada,",
+     "ini": 42.14,
+     "fim": 42.68,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 42.98,
+     "fim": 43.1,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 43.1,
+     "fim": 43.48,
+     "p": 1.0
+    },
+    {
+     "w": "secretário",
+     "ini": 43.48,
+     "fim": 44.16,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 44.16,
+     "fim": 44.3,
+     "p": 1.0
+    },
+    {
+     "w": "defesa",
+     "ini": 44.3,
+     "fim": 44.72,
+     "p": 0.82
+    },
+    {
+     "w": "americano",
+     "ini": 44.72,
+     "fim": 45.24,
+     "p": 1.0
+    },
+    {
+     "w": "tratava",
+     "ini": 45.24,
+     "fim": 45.84,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 45.84,
+     "fim": 46.02,
+     "p": 0.94
+    },
+    {
+     "w": "bomba",
+     "ini": 46.02,
+     "fim": 46.32,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 46.32,
+     "fim": 46.82,
+     "p": 0.98
+    },
+    {
+     "w": "como",
+     "ini": 46.82,
+     "fim": 47.08,
+     "p": 1.0
+    },
+    {
+     "w": "arma",
+     "ini": 47.08,
+     "fim": 47.4,
+     "p": 0.98
+    },
+    {
+     "w": "psicológica.",
+     "ini": 47.4,
+     "fim": 48.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.64,
+   "fim": 51.24,
+   "texto": "Em combate, só tinha sido usada uma vez.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 48.64,
+     "fim": 48.78,
+     "p": 0.99
+    },
+    {
+     "w": "combate,",
+     "ini": 48.78,
+     "fim": 49.28,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 49.48,
+     "fim": 49.66,
+     "p": 0.99
+    },
+    {
+     "w": "tinha",
+     "ini": 49.66,
+     "fim": 49.9,
+     "p": 1.0
+    },
+    {
+     "w": "sido",
+     "ini": 49.9,
+     "fim": 50.12,
+     "p": 0.99
+    },
+    {
+     "w": "usada",
+     "ini": 50.12,
+     "fim": 50.52,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 50.52,
+     "fim": 50.88,
+     "p": 0.96
+    },
+    {
+     "w": "vez.",
+     "ini": 50.88,
+     "fim": 51.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 51.6,
+   "fim": 53.8,
+   "texto": "Em 2017, no Afeganistão.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 51.6,
+     "fim": 51.78,
+     "p": 0.99
+    },
+    {
+     "w": "2017,",
+     "ini": 51.78,
+     "fim": 52.68,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 53.08,
+     "fim": 53.14,
+     "p": 0.93
+    },
+    {
+     "w": "Afeganistão.",
+     "ini": 53.14,
+     "fim": 53.8,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 53.8,
+   "fim": 60.38,
+   "texto": "Agora, os Estados Unidos dizem que miraram a guarda revolucionária, que ameaçava navios a partir dali.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 53.8,
+     "fim": 54.52,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 54.86,
+     "fim": 54.98,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 54.98,
+     "fim": 55.26,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos",
+     "ini": 55.26,
+     "fim": 55.64,
+     "p": 1.0
+    },
+    {
+     "w": "dizem",
+     "ini": 55.64,
+     "fim": 56.14,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 56.14,
+     "fim": 56.3,
+     "p": 1.0
+    },
+    {
+     "w": "miraram",
+     "ini": 56.3,
+     "fim": 56.78,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 56.78,
+     "fim": 56.94,
+     "p": 0.98
+    },
+    {
+     "w": "guarda",
+     "ini": 56.94,
+     "fim": 57.38,
+     "p": 0.77
+    },
+    {
+     "w": "revolucionária,",
+     "ini": 57.38,
+     "fim": 58.24,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 58.46,
+     "fim": 58.58,
+     "p": 1.0
+    },
+    {
+     "w": "ameaçava",
+     "ini": 58.58,
+     "fim": 59.14,
+     "p": 0.94
+    },
+    {
+     "w": "navios",
+     "ini": 59.14,
+     "fim": 59.6,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 59.6,
+     "fim": 59.76,
+     "p": 0.94
+    },
+    {
+     "w": "partir",
+     "ini": 59.76,
+     "fim": 60.02,
+     "p": 1.0
+    },
+    {
+     "w": "dali.",
+     "ini": 60.02,
+     "fim": 60.38,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 60.74,
+   "fim": 63.78,
+   "texto": "Isso encerra a guerra ou só aumenta a conta?",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 60.74,
+     "fim": 60.98,
+     "p": 0.97
+    },
+    {
+     "w": "encerra",
+     "ini": 60.98,
+     "fim": 61.62,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 61.62,
+     "fim": 61.7,
+     "p": 0.86
+    },
+    {
+     "w": "guerra",
+     "ini": 61.7,
+     "fim": 61.94,
+     "p": 0.99
+    },
+    {
+     "w": "ou",
+     "ini": 61.94,
+     "fim": 62.58,
+     "p": 0.53
+    },
+    {
+     "w": "só",
+     "ini": 62.58,
+     "fim": 62.92,
+     "p": 0.96
+    },
+    {
+     "w": "aumenta",
+     "ini": 62.92,
+     "fim": 63.46,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 63.46,
+     "fim": 63.48,
+     "p": 0.99
+    },
+    {
+     "w": "conta?",
+     "ini": 63.48,
+     "fim": 63.78,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

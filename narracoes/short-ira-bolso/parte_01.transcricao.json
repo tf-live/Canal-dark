@@ -1,0 +1,981 @@
+{
+ "texto": "Uma guerra do outro lado do mundo pode mexer no preço da sua comida. Este é o estreito de ormuz na porta do Irã. Por ele, passava um quinto do petróleo do mundo. Em 2026, a guerra travou esse corredor. No pico, o barril passou de 120 dólares. E, já nas três primeiras semanas, o diesel subiu mais de 20% nos postos do Brasil. Diesel é caminhão. Caminhão é frete. E frete está no preço de quase tudo o que chega ao mercado. Tem também o adubo. O Brasil importa pelo menos 80% do que usa e parte vem do golfo. O outro lado. Petróleo caro engorda o caixa da Petrobras e do governo. O país ganha num bolso e perde no outro. E, com um novo ataque ao Irã, de 1 de janeiro de 2027, a pergunta voltou. Quanto vai custar?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.26,
+   "texto": "Uma guerra do outro lado do mundo pode mexer no preço da sua comida.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.72
+    },
+    {
+     "w": "guerra",
+     "ini": 0.2,
+     "fim": 0.58,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 0.58,
+     "fim": 0.84,
+     "p": 0.98
+    },
+    {
+     "w": "outro",
+     "ini": 0.84,
+     "fim": 1.16,
+     "p": 0.99
+    },
+    {
+     "w": "lado",
+     "ini": 1.16,
+     "fim": 1.44,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 1.44,
+     "fim": 1.6,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 1.6,
+     "fim": 1.94,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 1.94,
+     "fim": 2.34,
+     "p": 0.97
+    },
+    {
+     "w": "mexer",
+     "ini": 2.34,
+     "fim": 2.78,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 2.78,
+     "fim": 2.94,
+     "p": 1.0
+    },
+    {
+     "w": "preço",
+     "ini": 2.94,
+     "fim": 3.3,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 3.3,
+     "fim": 3.5,
+     "p": 0.98
+    },
+    {
+     "w": "sua",
+     "ini": 3.5,
+     "fim": 3.8,
+     "p": 1.0
+    },
+    {
+     "w": "comida.",
+     "ini": 3.8,
+     "fim": 4.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.8,
+   "fim": 7.82,
+   "texto": "Este é o estreito de ormuz na porta do Irã.",
+   "palavras": [
+    {
+     "w": "Este",
+     "ini": 4.8,
+     "fim": 5.16,
+     "p": 0.86
+    },
+    {
+     "w": "é",
+     "ini": 5.16,
+     "fim": 5.42,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 5.42,
+     "fim": 5.5,
+     "p": 0.99
+    },
+    {
+     "w": "estreito",
+     "ini": 5.5,
+     "fim": 5.94,
+     "p": 0.82
+    },
+    {
+     "w": "de",
+     "ini": 5.94,
+     "fim": 6.14,
+     "p": 0.99
+    },
+    {
+     "w": "ormuz",
+     "ini": 6.14,
+     "fim": 6.62,
+     "p": 0.46
+    },
+    {
+     "w": "na",
+     "ini": 6.62,
+     "fim": 7.0,
+     "p": 0.52
+    },
+    {
+     "w": "porta",
+     "ini": 7.0,
+     "fim": 7.36,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 7.36,
+     "fim": 7.58,
+     "p": 0.96
+    },
+    {
+     "w": "Irã.",
+     "ini": 7.58,
+     "fim": 7.82,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 8.34,
+   "fim": 11.2,
+   "texto": "Por ele, passava um quinto do petróleo do mundo.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 8.34,
+     "fim": 8.56,
+     "p": 0.98
+    },
+    {
+     "w": "ele,",
+     "ini": 8.56,
+     "fim": 8.76,
+     "p": 1.0
+    },
+    {
+     "w": "passava",
+     "ini": 8.92,
+     "fim": 9.32,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 9.32,
+     "fim": 9.54,
+     "p": 0.63
+    },
+    {
+     "w": "quinto",
+     "ini": 9.54,
+     "fim": 10.02,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 10.02,
+     "fim": 10.2,
+     "p": 0.98
+    },
+    {
+     "w": "petróleo",
+     "ini": 10.2,
+     "fim": 10.66,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 10.66,
+     "fim": 10.82,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 10.82,
+     "fim": 11.2,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.78,
+   "fim": 15.0,
+   "texto": "Em 2026, a guerra travou esse corredor.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 11.78,
+     "fim": 11.92,
+     "p": 0.98
+    },
+    {
+     "w": "2026,",
+     "ini": 11.92,
+     "fim": 12.84,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 13.32,
+     "fim": 13.36,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 13.36,
+     "fim": 13.68,
+     "p": 0.99
+    },
+    {
+     "w": "travou",
+     "ini": 13.68,
+     "fim": 14.32,
+     "p": 0.87
+    },
+    {
+     "w": "esse",
+     "ini": 14.32,
+     "fim": 14.52,
+     "p": 0.85
+    },
+    {
+     "w": "corredor.",
+     "ini": 14.52,
+     "fim": 15.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 15.48,
+   "fim": 18.66,
+   "texto": "No pico, o barril passou de 120 dólares.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 15.48,
+     "fim": 15.62,
+     "p": 0.99
+    },
+    {
+     "w": "pico,",
+     "ini": 15.62,
+     "fim": 15.96,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 16.32,
+     "fim": 16.4,
+     "p": 0.99
+    },
+    {
+     "w": "barril",
+     "ini": 16.4,
+     "fim": 16.66,
+     "p": 0.96
+    },
+    {
+     "w": "passou",
+     "ini": 16.66,
+     "fim": 16.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 16.96,
+     "fim": 17.24,
+     "p": 0.99
+    },
+    {
+     "w": "120",
+     "ini": 17.24,
+     "fim": 18.1,
+     "p": 0.79
+    },
+    {
+     "w": "dólares.",
+     "ini": 18.1,
+     "fim": 18.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 19.26,
+   "fim": 25.02,
+   "texto": "E, já nas três primeiras semanas, o diesel subiu mais de 20% nos postos do Brasil.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 19.26,
+     "fim": 19.48,
+     "p": 0.97
+    },
+    {
+     "w": "já",
+     "ini": 19.6,
+     "fim": 19.72,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 19.72,
+     "fim": 19.94,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 19.94,
+     "fim": 20.26,
+     "p": 0.96
+    },
+    {
+     "w": "primeiras",
+     "ini": 20.26,
+     "fim": 20.76,
+     "p": 0.99
+    },
+    {
+     "w": "semanas,",
+     "ini": 20.76,
+     "fim": 21.1,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 21.64,
+     "fim": 21.72,
+     "p": 1.0
+    },
+    {
+     "w": "diesel",
+     "ini": 21.72,
+     "fim": 22.04,
+     "p": 0.8
+    },
+    {
+     "w": "subiu",
+     "ini": 22.04,
+     "fim": 22.48,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 22.48,
+     "fim": 22.72,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 22.72,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "20",
+     "ini": 22.92,
+     "fim": 23.32,
+     "p": 0.99
+    },
+    {
+     "w": "%",
+     "ini": 23.32,
+     "fim": 23.84,
+     "p": 0.97
+    },
+    {
+     "w": "nos",
+     "ini": 23.84,
+     "fim": 24.16,
+     "p": 0.99
+    },
+    {
+     "w": "postos",
+     "ini": 24.16,
+     "fim": 24.62,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 24.62,
+     "fim": 24.74,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil.",
+     "ini": 24.74,
+     "fim": 25.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 25.66,
+   "fim": 26.92,
+   "texto": "Diesel é caminhão.",
+   "palavras": [
+    {
+     "w": "Diesel",
+     "ini": 25.66,
+     "fim": 26.14,
+     "p": 0.65
+    },
+    {
+     "w": "é",
+     "ini": 26.14,
+     "fim": 26.46,
+     "p": 0.99
+    },
+    {
+     "w": "caminhão.",
+     "ini": 26.46,
+     "fim": 26.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.92,
+   "fim": 28.6,
+   "texto": "Caminhão é frete.",
+   "palavras": [
+    {
+     "w": "Caminhão",
+     "ini": 26.92,
+     "fim": 27.82,
+     "p": 0.89
+    },
+    {
+     "w": "é",
+     "ini": 27.82,
+     "fim": 28.1,
+     "p": 0.89
+    },
+    {
+     "w": "frete.",
+     "ini": 28.1,
+     "fim": 28.6,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 28.98,
+   "fim": 32.26,
+   "texto": "E frete está no preço de quase tudo o que chega ao mercado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 28.98,
+     "fim": 29.04,
+     "p": 0.96
+    },
+    {
+     "w": "frete",
+     "ini": 29.04,
+     "fim": 29.52,
+     "p": 0.97
+    },
+    {
+     "w": "está",
+     "ini": 29.52,
+     "fim": 29.84,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 29.84,
+     "fim": 30.0,
+     "p": 0.99
+    },
+    {
+     "w": "preço",
+     "ini": 30.0,
+     "fim": 30.28,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 30.28,
+     "fim": 30.46,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 30.46,
+     "fim": 30.78,
+     "p": 1.0
+    },
+    {
+     "w": "tudo",
+     "ini": 30.78,
+     "fim": 31.26,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 31.26,
+     "fim": 31.46,
+     "p": 0.62
+    },
+    {
+     "w": "que",
+     "ini": 31.46,
+     "fim": 31.5,
+     "p": 1.0
+    },
+    {
+     "w": "chega",
+     "ini": 31.5,
+     "fim": 31.76,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 31.76,
+     "fim": 31.9,
+     "p": 0.99
+    },
+    {
+     "w": "mercado.",
+     "ini": 31.9,
+     "fim": 32.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.72,
+   "fim": 33.86,
+   "texto": "Tem também o adubo.",
+   "palavras": [
+    {
+     "w": "Tem",
+     "ini": 32.72,
+     "fim": 32.92,
+     "p": 0.98
+    },
+    {
+     "w": "também",
+     "ini": 32.92,
+     "fim": 33.26,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 33.26,
+     "fim": 33.42,
+     "p": 0.99
+    },
+    {
+     "w": "adubo.",
+     "ini": 33.42,
+     "fim": 33.86,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 34.22,
+   "fim": 39.24,
+   "texto": "O Brasil importa pelo menos 80% do que usa e parte vem do golfo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 34.22,
+     "fim": 34.34,
+     "p": 0.99
+    },
+    {
+     "w": "Brasil",
+     "ini": 34.34,
+     "fim": 34.64,
+     "p": 0.99
+    },
+    {
+     "w": "importa",
+     "ini": 34.64,
+     "fim": 35.08,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 35.08,
+     "fim": 35.32,
+     "p": 0.96
+    },
+    {
+     "w": "menos",
+     "ini": 35.32,
+     "fim": 35.6,
+     "p": 1.0
+    },
+    {
+     "w": "80",
+     "ini": 35.6,
+     "fim": 36.08,
+     "p": 0.95
+    },
+    {
+     "w": "%",
+     "ini": 36.08,
+     "fim": 36.66,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 36.66,
+     "fim": 36.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 36.94,
+     "fim": 37.08,
+     "p": 1.0
+    },
+    {
+     "w": "usa",
+     "ini": 37.08,
+     "fim": 37.38,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 37.38,
+     "fim": 37.84,
+     "p": 0.48
+    },
+    {
+     "w": "parte",
+     "ini": 37.84,
+     "fim": 38.24,
+     "p": 0.98
+    },
+    {
+     "w": "vem",
+     "ini": 38.24,
+     "fim": 38.62,
+     "p": 0.24
+    },
+    {
+     "w": "do",
+     "ini": 38.62,
+     "fim": 38.78,
+     "p": 1.0
+    },
+    {
+     "w": "golfo.",
+     "ini": 38.78,
+     "fim": 39.24,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 39.6,
+   "fim": 40.34,
+   "texto": "O outro lado.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 39.6,
+     "fim": 39.74,
+     "p": 0.98
+    },
+    {
+     "w": "outro",
+     "ini": 39.74,
+     "fim": 40.0,
+     "p": 1.0
+    },
+    {
+     "w": "lado.",
+     "ini": 40.0,
+     "fim": 40.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.84,
+   "fim": 44.28,
+   "texto": "Petróleo caro engorda o caixa da Petrobras e do governo.",
+   "palavras": [
+    {
+     "w": "Petróleo",
+     "ini": 40.84,
+     "fim": 41.22,
+     "p": 0.95
+    },
+    {
+     "w": "caro",
+     "ini": 41.22,
+     "fim": 41.72,
+     "p": 0.99
+    },
+    {
+     "w": "engorda",
+     "ini": 41.72,
+     "fim": 42.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 42.38,
+     "fim": 42.48,
+     "p": 0.97
+    },
+    {
+     "w": "caixa",
+     "ini": 42.48,
+     "fim": 42.84,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 42.84,
+     "fim": 42.96,
+     "p": 0.98
+    },
+    {
+     "w": "Petrobras",
+     "ini": 42.96,
+     "fim": 43.5,
+     "p": 0.94
+    },
+    {
+     "w": "e",
+     "ini": 43.5,
+     "fim": 43.86,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 43.86,
+     "fim": 43.98,
+     "p": 0.99
+    },
+    {
+     "w": "governo.",
+     "ini": 43.98,
+     "fim": 44.28,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 44.82,
+   "fim": 47.54,
+   "texto": "O país ganha num bolso e perde no outro.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 44.82,
+     "fim": 44.9,
+     "p": 1.0
+    },
+    {
+     "w": "país",
+     "ini": 44.9,
+     "fim": 45.18,
+     "p": 1.0
+    },
+    {
+     "w": "ganha",
+     "ini": 45.18,
+     "fim": 45.68,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 45.68,
+     "fim": 45.78,
+     "p": 0.88
+    },
+    {
+     "w": "bolso",
+     "ini": 45.78,
+     "fim": 46.24,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 46.24,
+     "fim": 46.62,
+     "p": 0.98
+    },
+    {
+     "w": "perde",
+     "ini": 46.62,
+     "fim": 46.98,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 46.98,
+     "fim": 47.22,
+     "p": 0.97
+    },
+    {
+     "w": "outro.",
+     "ini": 47.22,
+     "fim": 47.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 47.96,
+   "fim": 53.42,
+   "texto": "E, com um novo ataque ao Irã, de 1 de janeiro de 2027, a pergunta voltou.",
+   "palavras": [
+    {
+     "w": "E,",
+     "ini": 47.96,
+     "fim": 48.1,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 48.14,
+     "fim": 48.22,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 48.22,
+     "fim": 48.4,
+     "p": 0.41
+    },
+    {
+     "w": "novo",
+     "ini": 48.4,
+     "fim": 48.62,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 48.62,
+     "fim": 48.96,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 48.96,
+     "fim": 49.2,
+     "p": 0.99
+    },
+    {
+     "w": "Irã,",
+     "ini": 49.2,
+     "fim": 49.48,
+     "p": 0.76
+    },
+    {
+     "w": "de",
+     "ini": 49.76,
+     "fim": 49.8,
+     "p": 0.99
+    },
+    {
+     "w": "1",
+     "ini": 49.8,
+     "fim": 50.08,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 50.08,
+     "fim": 50.4,
+     "p": 0.63
+    },
+    {
+     "w": "janeiro",
+     "ini": 50.4,
+     "fim": 50.86,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 50.86,
+     "fim": 51.0,
+     "p": 1.0
+    },
+    {
+     "w": "2027,",
+     "ini": 51.0,
+     "fim": 51.88,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 52.4,
+     "fim": 52.48,
+     "p": 0.99
+    },
+    {
+     "w": "pergunta",
+     "ini": 52.48,
+     "fim": 52.86,
+     "p": 0.99
+    },
+    {
+     "w": "voltou.",
+     "ini": 52.86,
+     "fim": 53.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.04,
+   "fim": 55.02,
+   "texto": "Quanto vai custar?",
+   "palavras": [
+    {
+     "w": "Quanto",
+     "ini": 54.04,
+     "fim": 54.36,
+     "p": 0.89
+    },
+    {
+     "w": "vai",
+     "ini": 54.36,
+     "fim": 54.58,
+     "p": 1.0
+    },
+    {
+     "w": "custar?",
+     "ini": 54.58,
+     "fim": 55.02,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}
