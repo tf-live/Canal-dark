@@ -237,6 +237,7 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 
 ### Para a próxima rodada
 
+- **Ver primeiro se "EUA vs Irã" foi publicado** (produção de outra conversa, registrada acima): se foi, passá-lo para `publicado` na agenda com o id e a hora reais, e conferir se a grade de 5 em 5 dias ainda fecha. A rodada automática não produz nem programa esse vídeo.
 - Nada a fazer até **12/01**, quando abre a produção do longo de 15/01 ("2027: o que já tem data marcada", pauta em `fabrica/pautas/2027-01-15-datas-marcadas.md`). Entre hoje e lá, só conferir 05/01 e 10/01 — e, depois que saírem, passá-los a `publicado` na agenda.
 - **Conferir o tema contra as altas antes de produzir** (lição 1 do caderno): a pauta é de 28/12 e o ângulo "eclipse de 2/8/2027" precisa valer ainda em janeiro.
 - **Crédito é o gargalo**: 34 no vidIQ até 23/01, sem balde renovável. Um vídeo inteiro ainda cabe (2 transcrições = 10; envio, capa, rascunho, programação e conferência custam 0), mas não sobra para pesquisa à toa nem para pontuar título.
