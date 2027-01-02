@@ -1,0 +1,58 @@
+{
+ "titulo": "teste de nomes",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "A môab se chama Massive Ordnance Air Blast, ou Mother of All Bombs. O nome oficial é gê bê u quarenta e três, barra bê.",
+   "fala_voz": "A môab se chama Massive Ordnance Air Blast, ou Mother of All Bombs. O nome oficial é gê bê u quarenta e três, barra bê.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela nasceu em Eglin, na Flórida, com Albert Weimorts, e foi feita em McAlester. Caiu em Nangarhar.",
+   "fala_voz": "Ela nasceu em Eglin, na Flórida, com Albert Weimorts, e foi feita em McAlester. Caiu em Nangarhar.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mohammad Mossadegh foi derrubado com ajuda da Sía. Depois vieram Ali Khamenei e Mojtaba Khamenei.",
+   "fala_voz": "Mohammad Mossadegh foi derrubado com ajuda da Sía. Depois vieram Ali Khamenei e Mojtaba Khamenei.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Houve explosões em Mashhad, em Isfahan e em Qom. Antes, os bê dois atacaram Fordow e Natanz.",
+   "fala_voz": "Houve explosões em Mashhad, em Isfahan e em Qom. Antes, os bê dois atacaram Fordow e Natanz.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Gadi Eisenkot entrou no lugar de Benjamin Netanyahu. Qasem Soleimani e Bashar al-Assad ficaram pra trás.",
+   "fala_voz": "Gadi Eisenkot entrou no lugar de Benjamin Netanyahu. Qasem Soleimani e Bashar al-Assad ficaram pra trás.",
+   "pausa": 0.5,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Jêi Di Vance, Joe Kent e Beth Sanner falaram à cê ene ene. O éfe ême i, a Onu e a á ene pê publicaram números.",
+   "fala_voz": "Jêi Di Vance, Joe Kent e Beth Sanner falaram à cê ene ene. O éfe ême i, a Onu e a á ene pê publicaram números.",
+   "pausa": 0.5,
+   "cena": 1
+  }
+ ]
+}
