@@ -11,7 +11,7 @@ def abre(q):
 @S.plano(d1, d2)
 def solta(q):
     b = q.t(0, 'avião') - .2; c = q.t(0, 'solta') - .15
-    return Pas((0, VF(M7, 4.05, q, .8, 1.5, yc=820)), (c, VF(M7, 8.02, q, .75, 1.75, yc=820))), J(B27(), LV('NA PRIMEIRA HORA DO ATAQUE', 1130, .2, c - .05, tam=50), TV('A MÃE DE TODAS\nAS BOMBAS', 1120, q.t(0, 'Mãe') - .15, tam=96, co=AMB))
+    return Pas((0, VF(M7, 4.05, q, .8, 1.5, yc=820)), (c, VF(M7, 8.06, q, .75, 1.75, yc=820))), J(B27(), LV('NA PRIMEIRA HORA DO ATAQUE', 1130, .2, c - .05, tam=50), TV('A MÃE DE TODAS\nAS BOMBAS', 1120, q.t(0, 'Mãe') - .15, tam=96, co=AMB))
 @S.plano(d2, d3)
 def peso(q):
     a = q.t(1, 'dez') - .1; b = q.t(1, 'não') - .15; c = q.t(1, 'cargueiro') - .2

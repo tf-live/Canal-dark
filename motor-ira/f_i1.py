@@ -11,7 +11,7 @@ def a_doze(q):
 @P(I(3), 'real')
 def a_cargueiro(q):
     b_ = w(q, 2, 'meio') - .05; c_ = w(q, 2, 'rampa') - .25
-    return Passa((0, V27(.05, q, .85, 1.3)), (b_, V27(4.05, q, .58, 1.42, .55)), (c_, V27(8.02, q, .8, 1.3))), J(CC27(), LT('NO MEIO DO GOLFO PÉRSICO', 960, 790, b_ + .1, tam=58, t1=c_ - .1))
+    return Passa((0, V27(.05, q, .85, 1.3)), (b_, V27(4.05, q, .58, 1.42, .55)), (c_, V27(8.06, q, .8, 1.3))), J(CC27(), LT('NO MEIO DO GOLFO PÉRSICO', 960, 790, b_ + .1, tam=58, t1=c_ - .1))
 @P(I(4), 'real')
 def a_solta(q):
     b_ = 1.75; c_ = 3.3
