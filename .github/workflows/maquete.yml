@@ -1,0 +1,81 @@
+# Desenha as cenas 3D de uma maquete (three.js) em varias maquinas ao mesmo tempo e deixa os clipes prontos num ramo.
+# O pacote da maquete (codigo + dados) fica num ramo solto, para nao pesar no principal. Disparado pelo Claude. Nao gasta credito.
+name: Desenhar maquete
+
+on:
+  workflow_dispatch:
+    inputs:
+      ramo:
+        description: "Ramo com o pacote da maquete"
+        required: true
+      saida:
+        description: "Ramo que recebe os clipes"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      lista: ${{ steps.f.outputs.lista }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - id: f
+        run: echo "lista=$(python3 fila.py)" >> "$GITHUB_OUTPUT"
+
+  desenha:
+    needs: fila
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        t: ${{ fromJson(needs.fila.outputs.lista) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - run: npm init -y >/dev/null && npm i --no-audit --no-fund $(cat pacotes.txt) && (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - name: Desenhar
+        env:
+          TAREFAS: ${{ matrix.t.tarefas }}
+        run: |
+          mkdir -p sai
+          for x in $TAREFAS; do IFS=: read -r cena a b fps dur <<< "$x"; node desenha.mjs filme "$cena" "$a" "$b" "$fps" "sai/${cena}__$(printf %06d "$a").mp4" "$dur"; done
+          ls -l sai
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p${{ matrix.t.n }}
+          path: sai
+          retention-days: 3
+          compression-level: 0
+
+  junta:
+    needs: desenha
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ramo }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/p
+          merge-multiple: true
+      - run: (command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)); mkdir -p /tmp/s && python3 junta_clipes.py /tmp/p /tmp/s && ls -l /tmp/s
+      - name: Guardar
+        env:
+          TOKEN: ${{ github.token }}
+          SAIDA: ${{ inputs.saida }}
+        run: |
+          cd /tmp/s
+          git init -q
+          git checkout -q --orphan pronto
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Clipes da maquete"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "pronto:${SAIDA}"
