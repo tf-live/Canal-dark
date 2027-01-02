@@ -1,0 +1,1912 @@
+{
+ "titulo": "EUA vs IRÃ: por que Trump lançou a Mãe de Todas as Bombas",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Noite de primeiro de janeiro de 2027. O mundo ainda guardava os enfeites do Ano-Novo. No Irã, já era madrugada de sábado.",
+   "fala_voz": "Noite de primeiro de janeiro de dois mil e vinte e sete. O mundo ainda guardava os enfeites do Ano-Novo. No Irã, já era madrugada de sábado.",
+   "pausa": 0.6,
+   "cena": 1,
+   "secao": "gancho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Explosões em Teerã. Em Mashhad. Em Isfahan. Em Qom. A imprensa contou explosões em pelo menos doze cidades.",
+   "fala_voz": "Explosões em Teerã. Em Mashhad. Em Isfahan. Em Qom. A imprensa contou explosões em pelo menos doze cidades.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "No meio desse ataque, segundo oficiais americanos ouvidos pela CNN e pelo site Axios, um avião de carga abriu a rampa traseira.",
+   "fala_voz": "No meio desse ataque, segundo oficiais americanos ouvidos pela cê ene ene e pelo site Axios, um avião de carga abriu a rampa traseira.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E soltou a bomba não nuclear mais potente que os Estados Unidos já usaram em combate.",
+   "fala_voz": "E soltou a bomba não nuclear mais potente que os Estados Unidos já usaram em combate.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela tem apelido: a Mãe de Todas as Bombas.",
+   "fala_voz": "Ela tem apelido: a Mãe de Todas as Bombas.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na mesma noite, Donald Trump explicou o ataque com um número: 47 anos.",
+   "fala_voz": "Na mesma noite, Donald Trump explicou o ataque com um número: quarenta e sete anos.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "É o tempo que, segundo ele, o Irã ataca os Estados Unidos.",
+   "fala_voz": "É o tempo que, segundo ele, o Irã ataca os Estados Unidos.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que no Irã a conta é outra. Lá, essa história tem 73 anos.",
+   "fala_voz": "Só que no Irã a conta é outra. Lá, essa história tem setenta e três anos.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a diferença entre esses dois números explica quase tudo.",
+   "fala_voz": "E a diferença entre esses dois números explica quase tudo.",
+   "pausa": 1.1,
+   "cena": 1
+  },
+  {
+   "voz": "polly",
+   "fala": "Por que atacar agora? E que bomba é essa?",
+   "fala_voz": "Por que atacar agora? E que bomba é essa?",
+   "pausa": 0.6,
+   "cena": 2,
+   "secao": "promessa"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Vamos por partes. O que aconteceu nessa noite. O que é essa bomba, o que ela destrói e onde ela é feita.",
+   "fala_voz": "Vamos por partes. O que aconteceu nessa noite. O que é essa bomba, o que ela destrói e onde ela é feita.",
+   "pausa": 0.35,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Como essa briga começou. Onde Israel entra nessa história.",
+   "fala_voz": "Como essa briga começou. Onde Israel entra nessa história.",
+   "pausa": 0.35,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que Trump diz que o levou a atacar, e o que dá pra confirmar.",
+   "fala_voz": "O que Trump diz que o levou a atacar, e o que dá pra confirmar.",
+   "pausa": 0.35,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por que os outros presidentes não fizeram isso. E o que muda no Irã, no mundo e no seu bolso.",
+   "fala_voz": "Por que os outros presidentes não fizeram isso. E o que muda no Irã, no mundo e no seu bolso.",
+   "pausa": 0.6,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um aviso antes: esta é uma guerra em andamento.",
+   "fala_voz": "Um aviso antes: esta é uma guerra em andamento.",
+   "pausa": 0.35,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tudo aqui vale até a noite de primeiro de janeiro de 2027, no horário de Brasília.",
+   "fala_voz": "Tudo aqui vale até a noite de primeiro de janeiro de dois mil e vinte e sete, no horário de Brasília.",
+   "pausa": 1.1,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "O ataque foi feito em conjunto por Estados Unidos e Israel. Os israelenses deram à operação o nome de Aliança Verdadeira.",
+   "fala_voz": "O ataque foi feito em conjunto por Estados Unidos e Israel. Os israelenses deram à operação o nome de Aliança Verdadeira.",
+   "pausa": 0.6,
+   "cena": 3,
+   "secao": "noite"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Exército israelense disse que mirou comandantes militares, bases de mísseis e o programa nuclear.",
+   "fala_voz": "O Exército israelense disse que mirou comandantes militares, bases de mísseis e o programa nuclear.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo a CNN, também entraram na lista locais suspeitos de guardar armas químicas.",
+   "fala_voz": "Segundo a cê ene ene, também entraram na lista locais suspeitos de guardar armas químicas.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Comando Central americano anunciou grandes operações de combate contra a Guarda Revolucionária.",
+   "fala_voz": "O Comando Central americano anunciou grandes operações de combate contra a Guarda Revolucionária.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Guarda é a tropa de elite do regime, que responde direto ao líder supremo.",
+   "fala_voz": "A Guarda é a tropa de elite do regime, que responde direto ao líder supremo.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "E havia um alvo ainda maior. Segundo o New York Times, um bunker foi atingido em Mashhad.",
+   "fala_voz": "E havia um alvo ainda maior. Segundo o New York Times, um bunker foi atingido em Mashhad.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Até agora, ninguém sabe dizer se ele sobreviveu.",
+   "fala_voz": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Até agora, ninguém sabe dizer se ele sobreviveu.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "tico",
+   "fala": "E o Irã, respondeu?",
+   "fala_voz": "E o Irã, respondeu?",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Respondeu. Na mesma madrugada, dezenas de mísseis partiram em direção a Israel.",
+   "fala_voz": "Respondeu. Na mesma madrugada, dezenas de mísseis partiram em direção a Israel.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "As sirenes tocaram em várias regiões do país, e os moradores correram pros abrigos.",
+   "fala_voz": "As sirenes tocaram em várias regiões do país, e os moradores correram pros abrigos.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mísseis também foram na direção de países do Golfo. A Arábia Saudita disse que interceptou cinco.",
+   "fala_voz": "Mísseis também foram na direção de países do Golfo. A Arábia Saudita disse que interceptou cinco.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Irã, a agência Fars falou em pelo menos dois mortos e vinte feridos.",
+   "fala_voz": "No Irã, a agência Fars falou em pelo menos dois mortos e vinte feridos.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma autoridade médica relatou a morte de um menino de dois anos, em Teerã. São números iniciais. Vão mudar.",
+   "fala_voz": "Uma autoridade médica relatou a morte de um menino de dois anos, em Teerã. São números iniciais. Vão mudar.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o governo americano avisou parlamentares: os ataques devem continuar por dias.",
+   "fala_voz": "E o governo americano avisou parlamentares: os ataques devem continuar por dias.",
+   "pausa": 1.1,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, a bomba.",
+   "fala_voz": "Agora, a bomba.",
+   "pausa": 0.6,
+   "cena": 4,
+   "secao": "bomba"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O nome oficial é GBU-43/B.",
+   "fala_voz": "O nome oficial é gê bê u quarenta e três, barra bê.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "A sigla em inglês é MOAB, de Massive Ordnance Air Blast: algo como explosão aérea de grande porte.",
+   "fala_voz": "A sigla em inglês é môab, de Massive Ordnance Air Blast: algo como explosão aérea de grande porte.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os militares trocaram as letras por um apelido, Mother of All Bombs. A Mãe de Todas as Bombas.",
+   "fala_voz": "Os militares trocaram as letras por um apelido, Mother of All Bombs. A Mãe de Todas as Bombas.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeiro, o tamanho. Ela pesa quase dez toneladas. Tem mais de nove metros de comprimento, o tamanho de um micro-ônibus.",
+   "fala_voz": "Primeiro, o tamanho. Ela pesa quase dez toneladas. Tem mais de nove metros de comprimento, o tamanho de um micro-ônibus.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dentro dela vão oito toneladas e meia de explosivo. A força equivale a onze toneladas de TNT.",
+   "fala_voz": "Dentro dela vão oito toneladas e meia de explosivo. A força equivale a onze toneladas de tê ene tê.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "polly",
+   "fala": "É uma bomba atômica?",
+   "fala_voz": "É uma bomba atômica?",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não. E essa diferença importa. A bomba de Hiroshima equivalia a quinze mil toneladas de TNT. A MOAB equivale a onze.",
+   "fala_voz": "Não. E essa diferença importa. A bomba de Hiroshima equivalia a quinze mil toneladas de tê ene tê. A môab equivale a onze.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "É mais de mil vezes mais fraca. Ela não é nuclear e não deixa radiação.",
+   "fala_voz": "É mais de mil vezes mais fraca. Ela não é nuclear e não deixa radiação.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "É a bomba comum mais potente que os Estados Unidos já usaram em combate.",
+   "fala_voz": "É a bomba comum mais potente que os Estados Unidos já usaram em combate.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo: como ela chega ao alvo. Ela é grande demais pra caber num bombardeiro.",
+   "fala_voz": "Segundo: como ela chega ao alvo. Ela é grande demais pra caber num bombardeiro.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso viaja num avião de carga, da família do Hércules C-130. Fica deitada num berço, sobre uma plataforma.",
+   "fala_voz": "Por isso viaja num avião de carga, da família do Hércules cê cento e trinta. Fica deitada num berço, sobre uma plataforma.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na hora, um paraquedas puxa tudo pela rampa traseira. O berço se solta.",
+   "fala_voz": "Na hora, um paraquedas puxa tudo pela rampa traseira. O berço se solta.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a bomba cai sozinha, guiada por GPS, com aletas em forma de grade corrigindo a rota.",
+   "fala_voz": "E a bomba cai sozinha, guiada por gê pê ésse, com aletas em forma de grade corrigindo a rota.",
+   "pausa": 1.4,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Terceiro: o que ela faz. Ela não foi feita pra furar concreto. Ela explode no ar, logo acima do alvo.",
+   "fala_voz": "Terceiro: o que ela faz. Ela não foi feita pra furar concreto. Ela explode no ar, logo acima do alvo.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que destrói é a onda de pressão: um soco de ar que se espalha pra todos os lados.",
+   "fala_voz": "O que destrói é a onda de pressão: um soco de ar que se espalha pra todos os lados.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso ela serve pra alvos na superfície, espalhados por uma área grande.",
+   "fala_voz": "Por isso ela serve pra alvos na superfície, espalhados por uma área grande.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E pra lugares fechados, como vales, cavernas e entradas de túnel, onde a onda fica presa.",
+   "fala_voz": "E pra lugares fechados, como vales, cavernas e entradas de túnel, onde a onda fica presa.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E até onde vai essa destruição? Aqui tem exagero solto por aí. Em 2017, falou-se em raio de um quilômetro e meio.",
+   "fala_voz": "E até onde vai essa destruição? Aqui tem exagero solto por aí. Em dois mil e dezessete, falou-se em raio de um quilômetro e meio.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas uma análise de imagens de satélite, feita depois pela empresa Alcis, achou outra coisa.",
+   "fala_voz": "Mas uma análise de imagens de satélite, feita depois pela empresa Alcis, achou outra coisa.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trinta e oito construções destruídas, todas a até 150 metros do impacto.",
+   "fala_voz": "Trinta e oito construções destruídas, todas a até cento e cinquenta metros do impacto.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "A onda de choque passou dos 135 metros e não chegou aos 450. Continua devastador. São vários quarteirões.",
+   "fala_voz": "A onda de choque passou dos cento e trinta e cinco metros e não chegou aos quatrocentos e cinquenta. Continua devastador. São vários quarteirões.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas não é uma cidade inteira.",
+   "fala_voz": "Mas não é uma cidade inteira.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quarto: onde ela nasceu. O projeto é de 2002, do Laboratório de Pesquisa da Força Aérea, na base de Eglin, na Flórida.",
+   "fala_voz": "Quarto: onde ela nasceu. O projeto é de dois mil e dois, do Laboratório de Pesquisa da Força Aérea, na base de Eglin, na Flórida.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O engenheiro responsável se chamava Albert Weimorts. O teste mais famoso foi em 11 de março de 2003.",
+   "fala_voz": "O engenheiro responsável se chamava Albert Weimorts. O teste mais famoso foi em onze de março de dois mil e três.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O cogumelo de fumaça foi visto a mais de trinta quilômetros.",
+   "fala_voz": "O cogumelo de fumaça foi visto a mais de trinta quilômetros.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "A fabricação ficou com uma fábrica de munição do Exército em McAlester, no estado de Oklahoma. Foram feitas quinze.",
+   "fala_voz": "A fabricação ficou com uma fábrica de munição do Exército em McAlester, no estado de Oklahoma. Foram feitas quinze.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E ela nasceu com um objetivo declarado: assustar. Era a véspera da invasão do Iraque.",
+   "fala_voz": "E ela nasceu com um objetivo declarado: assustar. Era a véspera da invasão do Iraque.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O secretário de Defesa da época, Donald Rumsfeld, disse que a meta era criar uma pressão tão grande que Saddam Hussein cooperasse.",
+   "fala_voz": "O secretário de Defesa da época, Donald Rumsfeld, disse que a meta era criar uma pressão tão grande que Saddam Hussein cooperasse.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Iraque, ela não foi usada. Ficou catorze anos guardada. Até 13 de abril de 2017, no Afeganistão, no primeiro governo Trump.",
+   "fala_voz": "No Iraque, ela não foi usada. Ficou catorze anos guardada. Até treze de abril de dois mil e dezessete, no Afeganistão, no primeiro governo Trump.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O alvo era um complexo de túneis do Estado Islâmico, num vale da província de Nangarhar.",
+   "fala_voz": "O alvo era um complexo de túneis do Estado Islâmico, num vale da província de Nangarhar.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Autoridades afegãs falaram em mais de noventa combatentes mortos. Um deputado afegão disse que um professor e o filho pequeno também morreram.",
+   "fala_voz": "Autoridades afegãs falaram em mais de noventa combatentes mortos. Um deputado afegão disse que um professor e o filho pequeno também morreram.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora, 2027. Segundo oficiais americanos ouvidos pelo Axios, a bomba caiu de um C-130 sobre o Irã.",
+   "fala_voz": "E agora, dois mil e vinte e sete. Segundo oficiais americanos ouvidos pelo Axios, a bomba caiu de um cê cento e trinta sobre o Irã.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um deles disse qual era o alvo: uma base da Guarda Revolucionária. O Pentágono, até agora, não confirmou nada disso oficialmente.",
+   "fala_voz": "Um deles disse qual era o alvo: uma base da Guarda Revolucionária. O Pentágono, até agora, não confirmou nada disso oficialmente.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "tico",
+   "fala": "Mas o Irã esconde o programa nuclear debaixo de montanha. Essa bomba chega lá?",
+   "fala_voz": "Mas o Irã esconde o programa nuclear debaixo de montanha. Essa bomba chega lá?",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não chega. E esse é o ponto que quase ninguém explica. Pra furar montanha existe outra bomba, a GBU-57.",
+   "fala_voz": "Não chega. E esse é o ponto que quase ninguém explica. Pra furar montanha existe outra bomba, a gê bê u cinquenta e sete.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ela é mais pesada, com quase catorze toneladas, e leva menos explosivo, porque quase tudo nela é aço pra perfurar.",
+   "fala_voz": "Ela é mais pesada, com quase catorze toneladas, e leva menos explosivo, porque quase tudo nela é aço pra perfurar.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi ela que os bombardeiros B-2 usaram em 2025, na usina de Fordow.",
+   "fala_voz": "Foi ela que os bombardeiros bê dois usaram em dois mil e vinte e cinco, na usina de Fordow.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "A MOAB é outra coisa. É uma bomba de superfície. Por que ela, agora? Oficialmente, ninguém explicou.",
+   "fala_voz": "A môab é outra coisa. É uma bomba de superfície. Por que ela, agora? Oficialmente, ninguém explicou.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outubro, quando a CNN revelou que ela estava nos planos, uma fonte disse que a principal vantagem dela seria o efeito psicológico.",
+   "fala_voz": "Em outubro, quando a cê ene ene revelou que ela estava nos planos, uma fonte disse que a principal vantagem dela seria o efeito psicológico.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a própria CNN registrou a dúvida: se essa arma mudaria o rumo da guerra.",
+   "fala_voz": "E a própria cê ene ene registrou a dúvida: se essa arma mudaria o rumo da guerra.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um detalhe. Um cargueiro lento é alvo fácil.",
+   "fala_voz": "E tem um detalhe. Um cargueiro lento é alvo fácil.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra chegar em cima do alvo, ele precisa de céu sem defesa antiaérea.",
+   "fala_voz": "Pra chegar em cima do alvo, ele precisa de céu sem defesa antiaérea.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E Israel diz que atacou essas defesas na primeira onda.",
+   "fala_voz": "E Israel diz que atacou essas defesas na primeira onda.",
+   "pausa": 1.1,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra entender por que essa bomba caiu, a gente precisa voltar 73 anos.",
+   "fala_voz": "Pra entender por que essa bomba caiu, a gente precisa voltar setenta e três anos.",
+   "pausa": 0.6,
+   "cena": 5,
+   "secao": "historia"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1953, o Irã tinha um primeiro-ministro chamado Mohammad Mossadegh.",
+   "fala_voz": "Em mil novecentos e cinquenta e três, o Irã tinha um primeiro-ministro chamado Mohammad Mossadegh.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dois anos antes, ele tinha feito algo ousado: tirou das mãos dos britânicos o petróleo do país.",
+   "fala_voz": "Dois anos antes, ele tinha feito algo ousado: tirou das mãos dos britânicos o petróleo do país.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em agosto de 1953, foi derrubado. E não foi só briga interna.",
+   "fala_voz": "Em agosto de mil novecentos e cinquenta e três, foi derrubado. E não foi só briga interna.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A CIA e o serviço secreto britânico ajudaram a organizar o golpe. Isso não é teoria da conspiração.",
+   "fala_voz": "A Sía e o serviço secreto britânico ajudaram a organizar o golpe. Isso não é teoria da conspiração.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A própria CIA reconheceu, sessenta anos depois.",
+   "fala_voz": "A própria Sía reconheceu, sessenta anos depois.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O poder ficou com o xá, um rei aliado dos americanos. Foram mais de vinte e cinco anos de governo autoritário.",
+   "fala_voz": "O poder ficou com o xá, um rei aliado dos americanos. Foram mais de vinte e cinco anos de governo autoritário.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a raiva foi acumulando.",
+   "fala_voz": "E a raiva foi acumulando.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "É aqui que começa o calendário do Irã.",
+   "fala_voz": "É aqui que começa o calendário do Irã.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1979, essa raiva explodiu. O xá fugiu. Os aiatolás tomaram o poder. Em novembro, estudantes invadiram a embaixada americana em Teerã.",
+   "fala_voz": "Em mil novecentos e setenta e nove, essa raiva explodiu. O xá fugiu. Os aiatolás tomaram o poder. Em novembro, estudantes invadiram a embaixada americana em Teerã.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cinquenta e dois americanos ficaram reféns por 444 dias.",
+   "fala_voz": "Cinquenta e dois americanos ficaram reféns por quatrocentos e quarenta e quatro dias.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "É aqui que começa o calendário de Trump.",
+   "fala_voz": "É aqui que começa o calendário de Trump.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daí em diante, cada lado foi juntando os seus mortos. Em 1983, um atentado no Líbano matou 241 militares americanos.",
+   "fala_voz": "Daí em diante, cada lado foi juntando os seus mortos. Em mil novecentos e oitenta e três, um atentado no Líbano matou duzentos e quarenta e um militares americanos.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Washington culpa o Hezbollah, grupo armado que o Irã financia.",
+   "fala_voz": "Washington culpa o Hezbollah, grupo armado que o Irã financia.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 1988, um navio de guerra americano derrubou um avião de passageiros iraniano. Washington diz que foi engano.",
+   "fala_voz": "Em mil novecentos e oitenta e oito, um navio de guerra americano derrubou um avião de passageiros iraniano. Washington diz que foi engano.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã nunca aceitou essa explicação. Morreram 290 pessoas.",
+   "fala_voz": "O Irã nunca aceitou essa explicação. Morreram duzentas e noventa pessoas.",
+   "pausa": 1.4,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Iraque, depois de 2003, bombas de beira de estrada mataram centenas de soldados americanos.",
+   "fala_voz": "No Iraque, depois de dois mil e três, bombas de beira de estrada mataram centenas de soldados americanos.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Pentágono atribui pelo menos 603 dessas mortes a milícias armadas pelo Irã.",
+   "fala_voz": "O Pentágono atribui pelo menos seiscentas e três dessas mortes a milícias armadas pelo Irã.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cada país guardou os seus mortos. E cada um conta a partir de um dia diferente.",
+   "fala_voz": "Cada país guardou os seus mortos. E cada um conta a partir de um dia diferente.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aí entrou o medo maior: a bomba atômica.",
+   "fala_voz": "Aí entrou o medo maior: a bomba atômica.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "polly",
+   "fala": "Mas o Irã tem ou não tem a bomba?",
+   "fala_voz": "Mas o Irã tem ou não tem a bomba?",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até onde se sabe, não tem. O que ele juntou foi o material que leva até ela: urânio enriquecido.",
+   "fala_voz": "Até onde se sabe, não tem. O que ele juntou foi o material que leva até ela: urânio enriquecido.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2015, no governo Obama, veio um acordo. O Irã aceitou limitar o programa e abrir as portas a inspetores.",
+   "fala_voz": "Em dois mil e quinze, no governo Obama, veio um acordo. O Irã aceitou limitar o programa e abrir as portas a inspetores.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em troca, as sanções cairiam. Quem defendia dizia: é a melhor trava possível.",
+   "fala_voz": "Em troca, as sanções cairiam. Quem defendia dizia: é a melhor trava possível.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem criticava dizia: o acordo tem prazo de validade e enche o caixa de um regime perigoso.",
+   "fala_voz": "Quem criticava dizia: o acordo tem prazo de validade e enche o caixa de um regime perigoso.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump estava no segundo grupo. Em maio de 2018, tirou os Estados Unidos do acordo.",
+   "fala_voz": "Trump estava no segundo grupo. Em maio de dois mil e dezoito, tirou os Estados Unidos do acordo.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até ali, os inspetores diziam que o Irã vinha cumprindo.",
+   "fala_voz": "Até ali, os inspetores diziam que o Irã vinha cumprindo.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sem acordo, o Irã acelerou. Passou a enriquecer urânio a sessenta por cento. Pra uma usina de energia, bastam uns cinco.",
+   "fala_voz": "Sem acordo, o Irã acelerou. Passou a enriquecer urânio a sessenta por cento. Pra uma usina de energia, bastam uns cinco.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra uma arma, são noventa.",
+   "fala_voz": "Pra uma arma, são noventa.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em janeiro de 2020, Trump mandou matar o general Qasem Soleimani, o homem que comandava as milícias aliadas do Irã.",
+   "fala_voz": "Em janeiro de dois mil e vinte, Trump mandou matar o general Qasem Soleimani, o homem que comandava as milícias aliadas do Irã.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2024, Irã e Israel trocaram ataques diretos pela primeira vez. E em junho de 2025, veio a Guerra dos Doze Dias.",
+   "fala_voz": "Em dois mil e vinte e quatro, Irã e Israel trocaram ataques diretos pela primeira vez. E em junho de dois mil e vinte e cinco, veio a Guerra dos Doze Dias.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Israel atacou. E os Estados Unidos entraram: bombardeiros B-2 contra Fordow e Natanz, mísseis de cruzeiro contra Isfahan.",
+   "fala_voz": "Israel atacou. E os Estados Unidos entraram: bombardeiros bê dois contra Fordow e Natanz, mísseis de cruzeiro contra Isfahan.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump declarou o programa aniquilado. Mas a história estava longe de acabar.",
+   "fala_voz": "Trump declarou o programa aniquilado. Mas a história estava longe de acabar.",
+   "pausa": 1.1,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O ano de 2026 começou com sangue, dentro do próprio Irã. Em janeiro, o regime esmagou uma onda de protestos.",
+   "fala_voz": "O ano de dois mil e vinte e seis começou com sangue, dentro do próprio Irã. Em janeiro, o regime esmagou uma onda de protestos.",
+   "pausa": 0.35,
+   "cena": 6,
+   "secao": "guerra2026"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo admite 3.117 mortos. Uma organização de direitos humanos, com sede nos Estados Unidos, documentou mais de sete mil.",
+   "fala_voz": "O governo admite três mil cento e dezessete mortos. Uma organização de direitos humanos, com sede nos Estados Unidos, documentou mais de sete mil.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E há estimativas que passam de trinta mil.",
+   "fala_voz": "E há estimativas que passam de trinta mil.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 28 de fevereiro, Estados Unidos e Israel atacaram. Havia uma negociação em curso.",
+   "fala_voz": "Em vinte e oito de fevereiro, Estados Unidos e Israel atacaram. Havia uma negociação em curso.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "No primeiro dia, morreu o líder supremo, Ali Khamenei, no poder desde 1989. O filho dele, Mojtaba, assumiu dias depois.",
+   "fala_voz": "No primeiro dia, morreu o líder supremo, Ali Khamenei, no poder desde mil novecentos e oitenta e nove. O filho dele, Mojtaba, assumiu dias depois.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã respondeu com mísseis contra Israel e contra bases americanas nos países do Golfo.",
+   "fala_voz": "O Irã respondeu com mísseis contra Israel e contra bases americanas nos países do Golfo.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E respondeu onde mais dói: o Estreito de Ormuz.",
+   "fala_voz": "E respondeu onde mais dói: o Estreito de Ormuz.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "tico",
+   "fala": "Por que esse estreito importa tanto?",
+   "fala_voz": "Por que esse estreito importa tanto?",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Porque é um corredor de mar, apertado, por onde passava um quinto do petróleo do mundo.",
+   "fala_voz": "Porque é um corredor de mar, apertado, por onde passava um quinto do petróleo do mundo.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Com ele travado, o barril passou de cento e vinte dólares.",
+   "fala_voz": "Com ele travado, o barril passou de cento e vinte dólares.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra Agência Internacional de Energia, foi a maior interrupção de oferta da história do mercado de petróleo.",
+   "fala_voz": "Pra Agência Internacional de Energia, foi a maior interrupção de oferta da história do mercado de petróleo.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em abril, veio uma trégua, costurada pelo Paquistão.",
+   "fala_voz": "Em abril, veio uma trégua, costurada pelo Paquistão.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dias depois, as conversas travaram, e a Marinha americana passou a bloquear os portos iranianos.",
+   "fala_voz": "Dias depois, as conversas travaram, e a Marinha americana passou a bloquear os portos iranianos.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho, veio um acordo preliminar de catorze pontos, que Trump assinou no Palácio de Versalhes.",
+   "fala_voz": "Em junho, veio um acordo preliminar de catorze pontos, que Trump assinou no Palácio de Versalhes.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Previa o fim desse bloqueio, Ormuz aberto e um fundo de trezentos bilhões de dólares pra reconstruir o Irã.",
+   "fala_voz": "Previa o fim desse bloqueio, Ormuz aberto e um fundo de trezentos bilhões de dólares pra reconstruir o Irã.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Durou três semanas.",
+   "fala_voz": "Durou três semanas.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cada lado conta de um jeito. Washington diz que o Irã voltou a atacar navios comerciais.",
+   "fala_voz": "Cada lado conta de um jeito. Washington diz que o Irã voltou a atacar navios comerciais.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Teerã diz que Israel continuou bombardeando o Líbano, e que os americanos trouxeram as sanções de volta.",
+   "fala_voz": "Teerã diz que Israel continuou bombardeando o Líbano, e que os americanos trouxeram as sanções de volta.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 8 de julho, Trump declarou o acordo morto.",
+   "fala_voz": "Em oito de julho, Trump declarou o acordo morto.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "O segundo semestre foi uma guerra em fogo baixo. O bloqueio voltou. Petroleiros atacados. Nove mil soldados americanos a mais na região.",
+   "fala_voz": "O segundo semestre foi uma guerra em fogo baixo. O bloqueio voltou. Petroleiros atacados. Nove mil soldados americanos a mais na região.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em novembro, os americanos foram às urnas. O partido de Trump perdeu o controle do Congresso.",
+   "fala_voz": "Em novembro, os americanos foram às urnas. O partido de Trump perdeu o controle do Congresso.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "O próprio vice-presidente, J. D. Vance, ligou a derrota à impopularidade da guerra.",
+   "fala_voz": "O próprio vice-presidente, JD Vance, ligou a derrota à impopularidade da guerra.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em dezembro, o Irã atingiu pelo menos oito petroleiros num só dia, segundo fontes de segurança marítima ouvidas pela Reuters.",
+   "fala_voz": "Em dezembro, o Irã atingiu pelo menos oito petroleiros num só dia, segundo fontes de segurança marítima ouvidas pela Reuters.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi o maior número desde o começo da guerra.",
+   "fala_voz": "Foi o maior número desde o começo da guerra.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E no dia 31, perguntaram a Trump se vinha um ataque. Ele respondeu que não era iminente.",
+   "fala_voz": "E no dia trinta e um, perguntaram a Trump se vinha um ataque. Ele respondeu que não era iminente.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segundo um funcionário americano ouvido pelo Axios, foi naquela mesma noite que ele decidiu atacar de novo.",
+   "fala_voz": "Segundo um funcionário americano ouvido pelo Axios, foi naquela mesma noite que ele decidiu atacar de novo.",
+   "pausa": 1.1,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Repare numa coisa. Em quase toda data dessa história aparece um terceiro país: Israel.",
+   "fala_voz": "Repare numa coisa. Em quase toda data dessa história aparece um terceiro país: Israel.",
+   "pausa": 0.6,
+   "cena": 7,
+   "secao": "israel"
+  },
+  {
+   "voz": "tico",
+   "fala": "Mas a briga não era entre Estados Unidos e Irã?",
+   "fala_voz": "Mas a briga não era entre Estados Unidos e Irã?",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "É a três. E não dá pra entender uma parte sem a outra.",
+   "fala_voz": "É a três. E não dá pra entender uma parte sem a outra.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Antes de 1979, Irã e Israel tinham relações. Depois da revolução, o novo regime rompeu.",
+   "fala_voz": "Antes de mil novecentos e setenta e nove, Irã e Israel tinham relações. Depois da revolução, o novo regime rompeu.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Passou a pregar o fim do Estado israelense.",
+   "fala_voz": "Passou a pregar o fim do Estado israelense.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a armar grupos nas fronteiras dele, como o Hezbollah, no Líbano, e o Hamas, em Gaza.",
+   "fala_voz": "E a armar grupos nas fronteiras dele, como o Hezbollah, no Líbano, e o Hamas, em Gaza.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Israel, do seu lado, travou durante anos uma guerra nas sombras.",
+   "fala_voz": "Israel, do seu lado, travou durante anos uma guerra nas sombras.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cientistas nucleares iranianos foram assassinados, em ataques atribuídos ao serviço secreto israelense.",
+   "fala_voz": "Cientistas nucleares iranianos foram assassinados, em ataques atribuídos ao serviço secreto israelense.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um dado que pesa nessa conta: Israel nunca confirmou nem negou, mas é amplamente tido como o único país do Oriente Médio com armas nucleares.",
+   "fala_voz": "E tem um dado que pesa nessa conta: Israel nunca confirmou nem negou, mas é amplamente tido como o único país do Oriente Médio com armas nucleares.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outubro de 2023, o Hamas atacou Israel e matou cerca de mil e duzentas pessoas.",
+   "fala_voz": "Em outubro de dois mil e vinte e três, o Hamas atacou Israel e matou cerca de mil e duzentas pessoas.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A guerra que veio depois arrastou o Hezbollah.",
+   "fala_voz": "A guerra que veio depois arrastou o Hezbollah.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E em 2024, pela primeira vez, pôs Israel e Irã atirando direto um no outro.",
+   "fala_voz": "E em dois mil e vinte e quatro, pela primeira vez, pôs Israel e Irã atirando direto um no outro.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho de 2025, quem atacou primeiro foi Israel: abriu a Guerra dos Doze Dias. Os Estados Unidos entraram nove dias depois.",
+   "fala_voz": "Em junho de dois mil e vinte e cinco, quem atacou primeiro foi Israel: abriu a Guerra dos Doze Dias. Os Estados Unidos entraram nove dias depois.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em fevereiro de 2026, os dois atacaram juntos.",
+   "fala_voz": "Em fevereiro de dois mil e vinte e seis, os dois atacaram juntos.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O ataque que matou o líder supremo, Ali Khamenei, foi executado pela Força Aérea de Israel, com apoio americano.",
+   "fala_voz": "O ataque que matou o líder supremo, Ali Khamenei, foi executado pela Força Aérea de Israel, com apoio americano.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho, dias depois do acordo, o Irã fechou Ormuz de novo. O motivo que ele apontou: a ofensiva israelense no Líbano.",
+   "fala_voz": "Em junho, dias depois do acordo, o Irã fechou Ormuz de novo. O motivo que ele apontou: a ofensiva israelense no Líbano.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, em 2027, a divisão de tarefas se repete. Os americanos anunciaram como alvo a Guarda Revolucionária.",
+   "fala_voz": "Agora, em dois mil e vinte e sete, a divisão de tarefas se repete. Os americanos anunciaram como alvo a Guarda Revolucionária.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E, segundo a imprensa americana e israelense, coube a Israel o ataque ao bunker do líder supremo.",
+   "fala_voz": "E, segundo a imprensa americana e israelense, coube a Israel o ataque ao bunker do líder supremo.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O preço também chega em casa. Nesta madrugada, as sirenes tocaram em várias regiões de Israel. Famílias correram pros abrigos.",
+   "fala_voz": "O preço também chega em casa. Nesta madrugada, as sirenes tocaram em várias regiões de Israel. Famílias correram pros abrigos.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Milhões de pessoas. O país declarou emergência, fechou o espaço aéreo e restringiu atividades.",
+   "fala_voz": "Milhões de pessoas. O país declarou emergência, fechou o espaço aéreo e restringiu atividades.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até o fim da noite, o serviço de resgate contava 59 feridos no caminho dos abrigos. Nenhum por impacto direto.",
+   "fala_voz": "Até o fim da noite, o serviço de resgate contava cinquenta e nove feridos no caminho dos abrigos. Nenhum por impacto direto.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Do outro lado, a imprensa contou explosões em pelo menos doze cidades iranianas.",
+   "fala_voz": "Do outro lado, a imprensa contou explosões em pelo menos doze cidades iranianas.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Crescente Vermelho do país falou em vinte e oito das trinta e uma províncias.",
+   "fala_voz": "O Crescente Vermelho do país falou em vinte e oito das trinta e uma províncias.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nos dois países, quem passou a noite com medo foi gente comum.",
+   "fala_voz": "Nos dois países, quem passou a noite com medo foi gente comum.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um dado novo. Israel trocou de governo.",
+   "fala_voz": "E tem um dado novo. Israel trocou de governo.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em dezembro, depois de uma eleição, Benjamin Netanyahu deu lugar a Gadi Eisenkot, um ex-comandante do Exército.",
+   "fala_voz": "Em dezembro, depois de uma eleição, Benjamin Netanyahu deu lugar a Gadi Eisenkot, um ex-comandante do Exército.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Três semanas depois, o novo primeiro-ministro anunciou a operação conjunta. E avisou que ela pode ser longa.",
+   "fala_voz": "Três semanas depois, o novo primeiro-ministro anunciou a operação conjunta. E avisou que ela pode ser longa.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O governo mudou. A posição sobre o Irã, não.",
+   "fala_voz": "O governo mudou. A posição sobre o Irã, não.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "polly",
+   "fala": "Então quem puxa quem pra essa guerra?",
+   "fala_voz": "Então quem puxa quem pra essa guerra?",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depende de quem responde. Pra Israel, é sobrevivência: um regime que prega o seu fim não pode chegar perto da bomba.",
+   "fala_voz": "Depende de quem responde. Pra Israel, é sobrevivência: um regime que prega o seu fim não pode chegar perto da bomba.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O primeiro-ministro Eisenkot diz que a diplomacia se esgotou. Pros críticos, foi Israel que puxou Washington pra essa guerra.",
+   "fala_voz": "O primeiro-ministro Eisenkot diz que a diplomacia se esgotou. Pros críticos, foi Israel que puxou Washington pra essa guerra.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Foi o que disse Joe Kent, chefe do centro de combate ao terrorismo do próprio governo Trump, ao pedir demissão em março de 2026.",
+   "fala_voz": "Foi o que disse Joe Kent, chefe do centro de combate ao terrorismo do próprio governo Trump, ao pedir demissão em março de dois mil e vinte e seis.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "A Casa Branca rejeitou essa versão. O governo Trump diz que age pelos interesses americanos, depois de 47 anos de ataques.",
+   "fala_voz": "A Casa Branca rejeitou essa versão. O governo Trump diz que age pelos interesses americanos, depois de quarenta e sete anos de ataques.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que dá pra afirmar é isto: nas três últimas rodadas, os dois países atacaram do mesmo lado.",
+   "fala_voz": "O que dá pra afirmar é isto: nas três últimas rodadas, os dois países atacaram do mesmo lado.",
+   "pausa": 1.1,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "No comunicado, Trump listou os motivos. Vamos colocar os principais na mesa, com um carimbo.",
+   "fala_voz": "No comunicado, Trump listou os motivos. Vamos colocar os principais na mesa, com um carimbo.",
+   "pausa": 0.6,
+   "cena": 8,
+   "secao": "motivos"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ataques a navios e o fechamento de Ormuz. Confirmado. Aconteceu de março em diante.",
+   "fala_voz": "Ataques a navios e o fechamento de Ormuz. Confirmado. Aconteceu de março em diante.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Soldados americanos mortos ao longo de décadas. Confirmado, com um porém. Trump fala em milhares.",
+   "fala_voz": "Soldados americanos mortos ao longo de décadas. Confirmado, com um porém. Trump fala em milhares.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O número oficial do Pentágono para o Iraque é 603.",
+   "fala_voz": "O número oficial do Pentágono para o Iraque é seiscentos e três.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O atentado ao navio USS Cole, no ano 2000. Em disputa. Quem atacou foi a Al-Qaeda.",
+   "fala_voz": "O atentado ao navio Cole, no ano dois mil. Em disputa. Quem atacou foi a Al-Qaeda.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas um juiz federal americano condenou o Irã a indenizar as vítimas, por ter apoiado o grupo.",
+   "fala_voz": "Mas um juiz federal americano condenou o Irã a indenizar as vítimas, por ter apoiado o grupo.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "A bomba atômica que estaria a semanas de ficar pronta, em 2025. Em disputa.",
+   "fala_voz": "A bomba atômica que estaria a semanas de ficar pronta, em dois mil e vinte e cinco. Em disputa.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O urânio estava perto do grau de arma, isso é fato. Mas ter o material não é ter a bomba.",
+   "fala_voz": "O urânio estava perto do grau de arma, isso é fato. Mas ter o material não é ter a bomba.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em março daquele ano, a inteligência americana avaliava que o Irã não estava construindo a bomba.",
+   "fala_voz": "Em março daquele ano, a inteligência americana avaliava que o Irã não estava construindo a bomba.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma nova corrida pela bomba agora. Em disputa.",
+   "fala_voz": "Uma nova corrida pela bomba agora. Em disputa.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em março de 2026, a diretora de inteligência do próprio Trump escreveu ao Senado: o programa tinha sido aniquilado, e não havia esforço pra reconstruir.",
+   "fala_voz": "Em março de dois mil e vinte e seis, a diretora de inteligência do próprio Trump escreveu ao Senado: o programa tinha sido aniquilado, e não havia esforço pra reconstruir.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aos senadores, ela disse que a intenção de reconstruir continuava. E Israel afirma que o Irã vinha acelerando.",
+   "fala_voz": "Aos senadores, ela disse que a intenção de reconstruir continuava. E Israel afirma que o Irã vinha acelerando.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Setenta e cinco mil manifestantes mortos. O massacre é real. Esse número não tem fonte conhecida.",
+   "fala_voz": "Setenta e cinco mil manifestantes mortos. O massacre é real. Esse número não tem fonte conhecida.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E foi mudando nos discursos: trinta e dois mil, quarenta e dois mil, setenta e cinco mil, oitenta e um mil.",
+   "fala_voz": "E foi mudando nos discursos: trinta e dois mil, quarenta e dois mil, setenta e cinco mil, oitenta e um mil.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "No comunicado, voltou a setenta e cinco mil. A contagem documentada, lembra, é de sete mil.",
+   "fala_voz": "No comunicado, voltou a setenta e cinco mil. A contagem documentada, lembra, é de sete mil.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um plano pra matar o presidente e outras autoridades.",
+   "fala_voz": "Um plano pra matar o presidente e outras autoridades.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump diz que liberou informações secretas que provam as acusações, e pede que o Congresso examine.",
+   "fala_voz": "Trump diz que liberou informações secretas que provam as acusações, e pede que o Congresso examine.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até o fechamento deste vídeo, elas não tinham aparecido em público.",
+   "fala_voz": "Até o fechamento deste vídeo, elas não tinham aparecido em público.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a última acusação: um plano pra espalhar fentanil, em forma de névoa, sobre grandes cidades. Sem prova pública.",
+   "fala_voz": "E a última acusação: um plano pra espalhar fentanil, em forma de névoa, sobre grandes cidades. Sem prova pública.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Há um pano de fundo: faz anos que o governo americano acusa o Irã de descumprir o tratado de armas químicas.",
+   "fala_voz": "Há um pano de fundo: faz anos que o governo americano acusa o Irã de descumprir o tratado de armas químicas.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas do plano das cidades, nada foi mostrado.",
+   "fala_voz": "Mas do plano das cidades, nada foi mostrado.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E uma ex-vice-diretora de inteligência dos Estados Unidos, Beth Sanner, disse na CNN que a história não faz sentido.",
+   "fala_voz": "E uma ex-vice-diretora de inteligência dos Estados Unidos, Beth Sanner, disse na cê ene ene que a história não faz sentido.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O comunicado cita ainda mísseis de maior alcance, drones de ataque e atentados planejados no Ocidente.",
+   "fala_voz": "O comunicado cita ainda mísseis de maior alcance, drones de ataque e atentados planejados no Ocidente.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sobre eles, o texto não apresenta provas.",
+   "fala_voz": "Sobre eles, o texto não apresenta provas.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "polly",
+   "fala": "Então por que agora?",
+   "fala_voz": "Então por que agora?",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Aqui entram as leituras. E é importante separar: são leituras, não fatos.",
+   "fala_voz": "Aqui entram as leituras. E é importante separar: são leituras, não fatos.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem apoia o ataque aponta dezembro: oito petroleiros atingidos num só dia, e Israel dizendo que o Irã acelerou a busca por armas de destruição em massa.",
+   "fala_voz": "Quem apoia o ataque aponta dezembro: oito petroleiros atingidos num só dia, e Israel dizendo que o Irã acelerou a busca por armas de destruição em massa.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump afirma que a diplomacia teve muitas chances. Pra esse lado, esperar sairia mais caro.",
+   "fala_voz": "Trump afirma que a diplomacia teve muitas chances. Pra esse lado, esperar sairia mais caro.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem critica aponta o calendário.",
+   "fala_voz": "Quem critica aponta o calendário.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O novo Congresso toma posse no dia 3 de janeiro, com maioria da oposição, e promete votar o fim da guerra.",
+   "fala_voz": "O novo Congresso toma posse no dia três de janeiro, com maioria da oposição, e promete votar o fim da guerra.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "O ataque veio menos de 48 horas antes. E esse lado lembra que o Congresso nunca autorizou a guerra.",
+   "fala_voz": "O ataque veio menos de quarenta e oito horas antes. E esse lado lembra que o Congresso nunca autorizou a guerra.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "São duas leituras. Os fatos por trás de cada uma estão na mesa.",
+   "fala_voz": "São duas leituras. Os fatos por trás de cada uma estão na mesa.",
+   "pausa": 1.1,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump escreveu que isso deveria ter sido feito há muito tempo. E que faltou coragem aos antecessores. Vamos ver, um por um.",
+   "fala_voz": "Trump escreveu que isso deveria ter sido feito há muito tempo. E que faltou coragem aos antecessores. Vamos ver, um por um.",
+   "pausa": 0.6,
+   "cena": 9,
+   "secao": "presidentes"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Jimmy Carter tentou resgatar os reféns em 1980. A operação falhou no deserto, e oito militares americanos morreram.",
+   "fala_voz": "Jimmy Carter tentou resgatar os reféns em mil novecentos e oitenta. A operação falhou no deserto, e oito militares americanos morreram.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ronald Reagan atacou a marinha iraniana em 1988. Mas o governo dele também vendeu armas ao Irã, em segredo, no escândalo Irã-Contras.",
+   "fala_voz": "Ronald Reagan atacou a marinha iraniana em mil novecentos e oitenta e oito. Mas o governo dele também vendeu armas ao Irã, em segredo, no escândalo Irã-Contras.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "George W. Bush pôs o Irã no que chamou de eixo do mal.",
+   "fala_voz": "George Bush pôs o Irã no que chamou de eixo do mal.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que já estava atolado em duas guerras, no Afeganistão e no Iraque.",
+   "fala_voz": "Só que já estava atolado em duas guerras, no Afeganistão e no Iraque.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Barack Obama apertou as sanções e fechou o acordo nuclear.",
+   "fala_voz": "Barack Obama apertou as sanções e fechou o acordo nuclear.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Joe Biden tentou voltar ao acordo. Não conseguiu.",
+   "fala_voz": "Joe Biden tentou voltar ao acordo. Não conseguiu.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o próprio Trump, no primeiro mandato? Em junho de 2019, o Irã derrubou um drone americano. Trump ordenou um ataque.",
+   "fala_voz": "E o próprio Trump, no primeiro mandato? Em junho de dois mil e dezenove, o Irã derrubou um drone americano. Trump ordenou um ataque.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E cancelou, segundo ele, dez minutos antes. Disse que 150 mortes seriam uma resposta desproporcional.",
+   "fala_voz": "E cancelou, segundo ele, dez minutos antes. Disse que cento e cinquenta mortes seriam uma resposta desproporcional.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "tico",
+   "fala": "Então todo mundo chegou perto e recuou. Por quê?",
+   "fala_voz": "Então todo mundo chegou perto e recuou. Por quê?",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por três medos, que se repetiam.",
+   "fala_voz": "Por três medos, que se repetiam.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O primeiro: o Irã fechar Ormuz e disparar o preço do petróleo.",
+   "fala_voz": "O primeiro: o Irã fechar Ormuz e disparar o preço do petróleo.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O segundo: a guerra se espalhar pela região.",
+   "fala_voz": "O segundo: a guerra se espalhar pela região.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O terceiro: bombardear só atrasar o programa, e dar ao Irã o motivo que faltava pra buscar a bomba de vez.",
+   "fala_voz": "O terceiro: bombardear só atrasar o programa, e dar ao Irã o motivo que faltava pra buscar a bomba de vez.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem disse isso com todas as letras foi Robert Gates, que chefiou o Pentágono com Bush e com Obama.",
+   "fala_voz": "Quem disse isso com todas as letras foi Robert Gates, que chefiou o Pentágono com Bush e com Obama.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2012, ele avisou que um ataque tornaria a bomba iraniana inevitável.",
+   "fala_voz": "Em dois mil e doze, ele avisou que um ataque tornaria a bomba iraniana inevitável.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o que mudou, então? Os escudos do Irã caíram. Em 2024, Israel matou o líder do Hezbollah e enfraqueceu o grupo.",
+   "fala_voz": "E o que mudou, então? Os escudos do Irã caíram. Em dois mil e vinte e quatro, Israel matou o líder do Hezbollah e enfraqueceu o grupo.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em dezembro daquele ano, caiu o governo de Bashar al-Assad, na Síria, o principal aliado do Irã na região.",
+   "fala_voz": "Em dezembro daquele ano, caiu o governo de Bashar al-Assad, na Síria, o principal aliado do Irã na região.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E ataques israelenses atingiram a defesa antiaérea iraniana. Na leitura de muitos analistas, o risco de atacar ficou menor.",
+   "fala_voz": "E ataques israelenses atingiram a defesa antiaérea iraniana. Na leitura de muitos analistas, o risco de atacar ficou menor.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, o resultado. Quem apoia Trump diz: os outros empurraram o problema, e ele enfrentou.",
+   "fala_voz": "Agora, o resultado. Quem apoia Trump diz: os outros empurraram o problema, e ele enfrentou.",
+   "pausa": 0.35,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quem critica responde: dois dos três medos viraram realidade. Ormuz fechou. E a guerra se espalhou, do Líbano aos países do Golfo.",
+   "fala_voz": "Quem critica responde: dois dos três medos viraram realidade. Ormuz fechou. E a guerra se espalhou, do Líbano aos países do Golfo.",
+   "pausa": 0.6,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "O terceiro medo, o da bomba, ainda é uma pergunta aberta.",
+   "fala_voz": "O terceiro medo, o da bomba, ainda é uma pergunta aberta.",
+   "pausa": 1.1,
+   "cena": 9
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o Irã, como fica?",
+   "fala_voz": "E o Irã, como fica?",
+   "pausa": 0.6,
+   "cena": 10,
+   "secao": "impacto_ira"
+  },
+  {
+   "voz": "narrador",
+   "fala": "As vidas. Desde fevereiro, a guerra matou milhares de pessoas no país.",
+   "fala_voz": "As vidas. Desde fevereiro, a guerra matou milhares de pessoas no país.",
+   "pausa": 0.35,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Ministério da Saúde iraniano fala em três mil e quinhentas.",
+   "fala_voz": "O Ministério da Saúde iraniano fala em três mil e quinhentas.",
+   "pausa": 0.35,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um grupo de direitos humanos contou mais de sete mil e seiscentas, só até o começo de abril.",
+   "fala_voz": "Um grupo de direitos humanos contou mais de sete mil e seiscentas, só até o começo de abril.",
+   "pausa": 0.35,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em outro levantamento independente, quase metade dos mortos eram civis.",
+   "fala_voz": "Em outro levantamento independente, quase metade dos mortos eram civis.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "A economia. Com o bloqueio, as exportações de petróleo por mar desabaram. Eram um milhão e oitocentos mil barris por dia.",
+   "fala_voz": "A economia. Com o bloqueio, as exportações de petróleo por mar desabaram. Eram um milhão e oitocentos mil barris por dia.",
+   "pausa": 0.35,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em dezembro, praticamente zero, segundo o FMI. A moeda derreteu. A inflação disparou.",
+   "fala_voz": "Em dezembro, praticamente zero, segundo o éfe ême i. A moeda derreteu. A inflação disparou.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "O poder. O regime perdeu um líder supremo. Pode ter perdido outro nesta madrugada. E, mesmo assim, até aqui, continuou de pé.",
+   "fala_voz": "O poder. O regime perdeu um líder supremo. Pode ter perdido outro nesta madrugada. E, mesmo assim, até aqui, continuou de pé.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem a população, espremida no meio. De um lado, um governo que atirou nos próprios manifestantes.",
+   "fala_voz": "E tem a população, espremida no meio. De um lado, um governo que atirou nos próprios manifestantes.",
+   "pausa": 0.35,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Do outro, bombas estrangeiras caindo sobre as cidades.",
+   "fala_voz": "Do outro, bombas estrangeiras caindo sobre as cidades.",
+   "pausa": 0.6,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump chegou a convocar os iranianos a derrubar o governo. Até agora, isso não aconteceu.",
+   "fala_voz": "Trump chegou a convocar os iranianos a derrubar o governo. Até agora, isso não aconteceu.",
+   "pausa": 1.1,
+   "cena": 10
+  },
+  {
+   "voz": "narrador",
+   "fala": "Essa guerra nunca ficou só no Irã.",
+   "fala_voz": "Essa guerra nunca ficou só no Irã.",
+   "pausa": 0.6,
+   "cena": 11,
+   "secao": "mundo_brasil"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Líbano, o Ministério da Saúde conta mais de quatro mil e trezentos mortos.",
+   "fala_voz": "No Líbano, o Ministério da Saúde conta mais de quatro mil e trezentos mortos.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em Israel, os ataques iranianos mataram dezenas de pessoas desde fevereiro.",
+   "fala_voz": "Em Israel, os ataques iranianos mataram dezenas de pessoas desde fevereiro.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "No mar, pelo menos vinte e cinco marinheiros morreram em torno de Ormuz até novembro, segundo a ONU.",
+   "fala_voz": "No mar, pelo menos vinte e cinco marinheiros morreram em torno de Ormuz até novembro, segundo a Onu.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Gente que só estava trabalhando.",
+   "fala_voz": "Gente que só estava trabalhando.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Do lado americano, são pelo menos vinte mortos e centenas de feridos.",
+   "fala_voz": "Do lado americano, são pelo menos vinte mortos e centenas de feridos.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E um custo direto de mais de quarenta e sete bilhões de dólares, até meados de outubro, na estimativa que o Pentágono mandou ao Congresso.",
+   "fala_voz": "E um custo direto de mais de quarenta e sete bilhões de dólares, até meados de outubro, na estimativa que o Pentágono mandou ao Congresso.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o petróleo.",
+   "fala_voz": "E o petróleo.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na véspera do ataque, só o medo já tinha feito o barril saltar mais de cinco por cento, pra perto de noventa dólares.",
+   "fala_voz": "Na véspera do ataque, só o medo já tinha feito o barril saltar mais de cinco por cento, pra perto de noventa dólares.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "O mercado reabre no domingo à noite.",
+   "fala_voz": "O mercado reabre no domingo à noite.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "polly",
+   "fala": "E o que isso tem a ver com o Brasil?",
+   "fala_voz": "E o que isso tem a ver com o Brasil?",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem diesel. Tem comida. E tem um lado menos óbvio.",
+   "fala_voz": "Tem diesel. Tem comida. E tem um lado menos óbvio.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em três semanas de guerra, o diesel subiu mais de 20 por cento nos postos, segundo a ANP. A gasolina, quase seis.",
+   "fala_voz": "Em três semanas de guerra, o diesel subiu mais de vinte por cento nos postos, segundo a á ene pê. A gasolina, quase seis.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Diesel é caminhão. Caminhão é frete. E frete está no preço de quase tudo que chega ao mercado.",
+   "fala_voz": "Diesel é caminhão. Caminhão é frete. E frete está no preço de quase tudo que chega ao mercado.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Depois vem o adubo. O Brasil importa pelo menos oitenta por cento do que usa.",
+   "fala_voz": "Depois vem o adubo. O Brasil importa pelo menos oitenta por cento do que usa.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E em 2025, cerca de um terço da ureia importada veio do Irã e dos vizinhos.",
+   "fala_voz": "E em dois mil e vinte e cinco, cerca de um terço da ureia importada veio do Irã e dos vizinhos.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "O outro lado: petróleo caro também engorda o caixa da Petrobras e do governo, com os royalties.",
+   "fala_voz": "O outro lado: petróleo caro também engorda o caixa da Petrobras e do governo, com os royalties.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "O país ganha num bolso e perde no outro. Quem sente primeiro é quem abastece e quem vai ao mercado.",
+   "fala_voz": "O país ganha num bolso e perde no outro. Quem sente primeiro é quem abastece e quem vai ao mercado.",
+   "pausa": 0.6,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a posição oficial? Em fevereiro, o Itamaraty condenou o ataque, feito em meio a negociações.",
+   "fala_voz": "E a posição oficial? Em fevereiro, o Itamaraty condenou o ataque, feito em meio a negociações.",
+   "pausa": 0.35,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Sobre o ataque desta madrugada, até o fechamento deste vídeo, não havia nota.",
+   "fala_voz": "Sobre o ataque desta madrugada, até o fechamento deste vídeo, não havia nota.",
+   "pausa": 1.1,
+   "cena": 11
+  },
+  {
+   "voz": "narrador",
+   "fala": "Daqui pra frente, são três portas.",
+   "fala_voz": "Daqui pra frente, são três portas.",
+   "pausa": 0.6,
+   "cena": 12,
+   "secao": "agora"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A primeira é a escalada.",
+   "fala_voz": "A primeira é a escalada.",
+   "pausa": 0.35,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump avisou: se o Irã atacar a energia da região, a energia e a economia iranianas serão aniquiladas.",
+   "fala_voz": "Trump avisou: se o Irã atacar a energia da região, a energia e a economia iranianas serão aniquiladas.",
+   "pausa": 0.35,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o Irã já provou que sabe revidar.",
+   "fala_voz": "E o Irã já provou que sabe revidar.",
+   "pausa": 0.6,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "A segunda é a política. O novo Congresso promete votar uma lei pra encerrar a guerra já na primeira semana.",
+   "fala_voz": "A segunda é a política. O novo Congresso promete votar uma lei pra encerrar a guerra já na primeira semana.",
+   "pausa": 0.35,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que o presidente pode vetar. E derrubar um veto exige dois terços dos votos nas duas casas.",
+   "fala_voz": "Só que o presidente pode vetar. E derrubar um veto exige dois terços dos votos nas duas casas.",
+   "pausa": 0.6,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "A terceira é a mesa de negociação. O Catar e a Arábia Saudita pediram diálogo.",
+   "fala_voz": "A terceira é a mesa de negociação. O Catar e a Arábia Saudita pediram diálogo.",
+   "pausa": 0.35,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã exige o fim do bloqueio antes de conversar. Essa porta já abriu duas vezes em 2026. E fechou duas vezes.",
+   "fala_voz": "O Irã exige o fim do bloqueio antes de conversar. Essa porta já abriu duas vezes em dois mil e vinte e seis. E fechou duas vezes.",
+   "pausa": 0.6,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Qual delas vai abrir? Quem disser que sabe está chutando.",
+   "fala_voz": "Qual delas vai abrir? Quem disser que sabe está chutando.",
+   "pausa": 1.1,
+   "cena": 12
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra dos dois números? Quarenta e sete. Setenta e três.",
+   "fala_voz": "Lembra dos dois números? Quarenta e sete. Setenta e três.",
+   "pausa": 0.6,
+   "cena": 13,
+   "secao": "fecho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um lado diz que responde a 1979. O outro, a 1953.",
+   "fala_voz": "Um lado diz que responde a mil novecentos e setenta e nove. O outro, a mil novecentos e cinquenta e três.",
+   "pausa": 0.35,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Enquanto cada um contar a partir da sua data, todo ataque vai parecer resposta pra quem atira. E agressão pra quem recebe.",
+   "fala_voz": "Enquanto cada um contar a partir da sua data, todo ataque vai parecer resposta pra quem atira. E agressão pra quem recebe.",
+   "pausa": 0.6,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a Mãe de Todas as Bombas? Ela foi testada, lá em 2003, pra dar um recado.",
+   "fala_voz": "E a Mãe de Todas as Bombas? Ela foi testada, lá em dois mil e três, pra dar um recado.",
+   "pausa": 0.35,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quase vinte e quatro anos depois, o recado foi dado de novo.",
+   "fala_voz": "Quase vinte e quatro anos depois, o recado foi dado de novo.",
+   "pausa": 0.6,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "A pergunta que fica é a mesma de todas as outras bombas dessa história: o recado encerra a briga, ou só entra na conta do outro lado?",
+   "fala_voz": "A pergunta que fica é a mesma de todas as outras bombas dessa história: o recado encerra a briga, ou só entra na conta do outro lado?",
+   "pausa": 1.4,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pode checar: cada número deste vídeo tem fonte na descrição, com a data.",
+   "fala_voz": "Pode checar: cada número deste vídeo tem fonte na descrição, com a data.",
+   "pausa": 0.6,
+   "cena": 13
+  },
+  {
+   "voz": "narrador",
+   "fala": "E me conta aqui embaixo: pra você, essa guerra começou quando?",
+   "fala_voz": "E me conta aqui embaixo: pra você, essa guerra começou quando?",
+   "pausa": 0.6,
+   "cena": 13
+  }
+ ]
+}
