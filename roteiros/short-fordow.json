@@ -1,0 +1,87 @@
+{
+ "titulo": "EUA vs IRÃ: o que tem embaixo desta montanha?",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Olha esta montanha, no Irã. Parece vazia, né?",
+   "fala_voz": "Olha esta montanha, no Irã. Parece vazia, né?",
+   "pausa": 0.6,
+   "cena": 1,
+   "secao": "gancho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Embaixo dela tem uma usina nuclear, Fordow: túneis e um salão de 250 metros.",
+   "fala_voz": "Embaixo dela tem uma usina nuclear, Fôrdou: túneis e um salão de duzentos e cinquenta metros.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho de 2025, tinha ali quase três mil máquinas de enriquecer urânio.",
+   "fala_voz": "Em junho de dois mil e vinte e cinco, tinha ali quase três mil máquinas de enriquecer urânio.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "São uns oitenta metros de rocha por cima. Bomba comum não chega.",
+   "fala_voz": "São uns oitenta metros de rocha por cima. Bomba comum não chega.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, naquele mês, os Estados Unidos jogaram doze bombas de quase catorze toneladas cada. O alvo: os poços de ventilação.",
+   "fala_voz": "Então, naquele mês, os Estados Unidos jogaram doze bombas de quase catorze toneladas cada. O alvo: os poços de ventilação.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em cada poço, segundo o Pentágono, a primeira arrancou a tampa de concreto, e outras quatro foram mandadas buraco abaixo.",
+   "fala_voz": "Em cada poço, segundo o Pentágono, a primeira arrancou a tampa de concreto, e outras quatro foram mandadas buraco abaixo.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que nenhum inspetor da ONU entrou lá depois, pra conferir.",
+   "fala_voz": "Só que nenhum inspetor da Onu entrou lá depois, pra conferir.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E em 2 de janeiro de 2027, Estados Unidos e Israel atacaram Fordow de novo, segundo o próprio Irã.",
+   "fala_voz": "E em dois de janeiro de dois mil e vinte e sete, Estados Unidos e Israel atacaram Fôrdou de novo, segundo o próprio Irã.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que sobrou lá embaixo? Ninguém de fora sabe.",
+   "fala_voz": "O que sobrou lá embaixo? Ninguém de fora sabe.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "No vídeo ligado aqui embaixo, a gente entra nela, em 3D, e avisa o que é estimativa.",
+   "fala_voz": "No vídeo ligado aqui embaixo, a gente entra nela, em três dê, e avisa o que é estimativa.",
+   "pausa": 0.6,
+   "cena": 1
+  }
+ ]
+}
