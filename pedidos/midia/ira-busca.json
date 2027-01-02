@@ -1,0 +1,250 @@
+{
+ "video": "ira-busca",
+ "itens": [
+  {
+   "id": "mapa_ira",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=22,40,42,66&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3900&HEIGHT=3000",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "mapa_oriente",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=10,24,44,70&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=3910&HEIGHT=2890",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "mapa_ormuz",
+   "url": "https://wvs.earthdata.nasa.gov/api/v1/snapshot?REQUEST=GetSnapshot&TIME=2004-08-01&BBOX=22,50,31,62&CRS=EPSG:4326&LAYERS=BlueMarble_ShadedRelief_Bathymetry&WRAP=day&FORMAT=image/jpeg&WIDTH=4000&HEIGHT=3000",
+   "autor": "NASA Blue Marble"
+  },
+  {
+   "id": "moab",
+   "busca": "GBU-43/B MOAB bomb",
+   "quantos": 40
+  },
+  {
+   "id": "moab_teste",
+   "busca": "MOAB test Eglin 2003",
+   "quantos": 30
+  },
+  {
+   "id": "moab_2017",
+   "busca": "MOAB strike Nangarhar Afghanistan 2017",
+   "quantos": 20
+  },
+  {
+   "id": "c130",
+   "busca": "MC-130 cargo ramp airdrop",
+   "quantos": 40
+  },
+  {
+   "id": "c130_voo",
+   "busca": "C-130 Hercules flight night",
+   "quantos": 30
+  },
+  {
+   "id": "b2",
+   "busca": "B-2 Spirit bomber flight",
+   "quantos": 30
+  },
+  {
+   "id": "b1",
+   "busca": "B-1B Lancer takeoff",
+   "quantos": 30
+  },
+  {
+   "id": "gbu57",
+   "busca": "GBU-57 Massive Ordnance Penetrator",
+   "quantos": 20
+  },
+  {
+   "id": "mcalester",
+   "busca": "McAlester Army Ammunition Plant",
+   "quantos": 30
+  },
+  {
+   "id": "eglin",
+   "busca": "Eglin Air Force Base aerial",
+   "quantos": 20
+  },
+  {
+   "id": "teera53",
+   "busca": "Tehran 1953 coup",
+   "quantos": 40
+  },
+  {
+   "id": "mossadegh_rua",
+   "busca": "1953 Iranian coup d'etat tanks street",
+   "quantos": 30
+  },
+  {
+   "id": "oleo_abadan",
+   "busca": "Abadan refinery 1951",
+   "quantos": 30
+  },
+  {
+   "id": "embaixada79",
+   "busca": "Iran hostage crisis embassy Tehran 1979",
+   "quantos": 40
+  },
+  {
+   "id": "beirute83",
+   "busca": "Beirut barracks bombing 1983",
+   "quantos": 30
+  },
+  {
+   "id": "vincennes",
+   "busca": "USS Vincennes CG-49",
+   "quantos": 30
+  },
+  {
+   "id": "praying",
+   "busca": "Operation Praying Mantis 1988",
+   "quantos": 30
+  },
+  {
+   "id": "eagleclaw",
+   "busca": "Operation Eagle Claw helicopter 1980",
+   "quantos": 20
+  },
+  {
+   "id": "cole",
+   "busca": "USS Cole damage 2000",
+   "quantos": 20
+  },
+  {
+   "id": "natanz",
+   "busca": "Natanz nuclear facility",
+   "quantos": 20
+  },
+  {
+   "id": "fordow",
+   "busca": "Fordow nuclear facility satellite",
+   "quantos": 20
+  },
+  {
+   "id": "centrifuga",
+   "busca": "gas centrifuge uranium enrichment",
+   "quantos": 20
+  },
+  {
+   "id": "ormuz",
+   "busca": "Strait of Hormuz satellite",
+   "quantos": 30
+  },
+  {
+   "id": "petroleiro",
+   "busca": "oil tanker Persian Gulf",
+   "quantos": 40
+  },
+  {
+   "id": "marinha_golfo",
+   "busca": "US Navy Strait of Hormuz transit",
+   "quantos": 40
+  },
+  {
+   "id": "teera_hoje",
+   "busca": "Tehran skyline",
+   "quantos": 40
+  },
+  {
+   "id": "teera_rua",
+   "busca": "Tehran street people 2026",
+   "quantos": 30
+  },
+  {
+   "id": "mashhad",
+   "busca": "Mashhad city",
+   "quantos": 30
+  },
+  {
+   "id": "isfahan",
+   "busca": "Isfahan city",
+   "quantos": 20
+  },
+  {
+   "id": "guerra2026",
+   "busca": "2026 Iran war",
+   "quantos": 40
+  },
+  {
+   "id": "danos2026",
+   "busca": "2026 strikes Tehran damage building",
+   "quantos": 40
+  },
+  {
+   "id": "abrigo",
+   "busca": "Israel bomb shelter",
+   "quantos": 30
+  },
+  {
+   "id": "telaviv",
+   "busca": "Tel Aviv skyline",
+   "quantos": 30
+  },
+  {
+   "id": "iron_dome",
+   "busca": "Iron Dome interception",
+   "quantos": 30
+  },
+  {
+   "id": "beirute",
+   "busca": "Beirut southern suburbs 2026",
+   "quantos": 30
+  },
+  {
+   "id": "versalhes",
+   "busca": "Palace of Versailles facade",
+   "quantos": 15
+  },
+  {
+   "id": "capitolio",
+   "busca": "United States Capitol dome",
+   "quantos": 20
+  },
+  {
+   "id": "pentagono",
+   "busca": "Pentagon aerial view",
+   "quantos": 20
+  },
+  {
+   "id": "onu",
+   "busca": "UN Security Council chamber",
+   "quantos": 15
+  },
+  {
+   "id": "posto",
+   "busca": "posto de combustivel Brasil",
+   "quantos": 30
+  },
+  {
+   "id": "caminhao",
+   "busca": "caminhao rodovia Brasil",
+   "quantos": 30
+  },
+  {
+   "id": "porto_br",
+   "busca": "porto de Santos navio",
+   "quantos": 30
+  },
+  {
+   "id": "colheita",
+   "busca": "colheita soja Brasil",
+   "quantos": 30
+  },
+  {
+   "id": "fertilizante",
+   "busca": "fertilizante porto Paranagua",
+   "quantos": 20
+  },
+  {
+   "id": "itamaraty",
+   "busca": "Palacio Itamaraty Brasilia",
+   "quantos": 15
+  },
+  {
+   "id": "rial",
+   "busca": "Iranian rial banknotes",
+   "quantos": 15
+  }
+ ]
+}
