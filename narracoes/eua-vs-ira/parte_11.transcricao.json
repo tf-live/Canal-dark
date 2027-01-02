@@ -1,0 +1,242 @@
+{
+ "texto": "O Pentágono atribui pelo menos 603 dessas mortes a milícias armadas pelo Irã. Cada país guardou seus mortos, e cada um conta a partir de um dia diferente. Aí entrou o medo maior, a bomba atômica.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.4,
+   "texto": "O Pentágono atribui pelo menos 603 dessas mortes a milícias armadas pelo Irã.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.91
+    },
+    {
+     "w": "Pentágono",
+     "ini": 0.12,
+     "fim": 0.7,
+     "p": 0.83
+    },
+    {
+     "w": "atribui",
+     "ini": 0.7,
+     "fim": 1.16,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 1.16,
+     "fim": 1.3,
+     "p": 0.99
+    },
+    {
+     "w": "menos",
+     "ini": 1.3,
+     "fim": 1.56,
+     "p": 1.0
+    },
+    {
+     "w": "603",
+     "ini": 1.56,
+     "fim": 2.74,
+     "p": 0.95
+    },
+    {
+     "w": "dessas",
+     "ini": 2.74,
+     "fim": 3.0,
+     "p": 0.8
+    },
+    {
+     "w": "mortes",
+     "ini": 3.0,
+     "fim": 3.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 3.68,
+     "fim": 3.86,
+     "p": 0.5
+    },
+    {
+     "w": "milícias",
+     "ini": 3.86,
+     "fim": 4.28,
+     "p": 0.98
+    },
+    {
+     "w": "armadas",
+     "ini": 4.28,
+     "fim": 4.82,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 4.82,
+     "fim": 5.06,
+     "p": 1.0
+    },
+    {
+     "w": "Irã.",
+     "ini": 5.06,
+     "fim": 5.4,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 5.94,
+   "fim": 10.92,
+   "texto": "Cada país guardou seus mortos, e cada um conta a partir de um dia diferente.",
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 5.94,
+     "fim": 6.16,
+     "p": 1.0
+    },
+    {
+     "w": "país",
+     "ini": 6.16,
+     "fim": 6.56,
+     "p": 0.99
+    },
+    {
+     "w": "guardou",
+     "ini": 6.56,
+     "fim": 7.12,
+     "p": 1.0
+    },
+    {
+     "w": "seus",
+     "ini": 7.12,
+     "fim": 7.32,
+     "p": 0.78
+    },
+    {
+     "w": "mortos,",
+     "ini": 7.32,
+     "fim": 7.96,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 8.4,
+     "fim": 8.44,
+     "p": 0.99
+    },
+    {
+     "w": "cada",
+     "ini": 8.44,
+     "fim": 8.72,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 8.72,
+     "fim": 9.02,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 9.02,
+     "fim": 9.46,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 9.46,
+     "fim": 9.6,
+     "p": 0.98
+    },
+    {
+     "w": "partir",
+     "ini": 9.6,
+     "fim": 9.88,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 9.88,
+     "fim": 10.1,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 10.1,
+     "fim": 10.2,
+     "p": 1.0
+    },
+    {
+     "w": "dia",
+     "ini": 10.2,
+     "fim": 10.5,
+     "p": 1.0
+    },
+    {
+     "w": "diferente.",
+     "ini": 10.5,
+     "fim": 10.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 11.66,
+   "fim": 15.2,
+   "texto": "Aí entrou o medo maior, a bomba atômica.",
+   "palavras": [
+    {
+     "w": "Aí",
+     "ini": 11.66,
+     "fim": 11.98,
+     "p": 0.98
+    },
+    {
+     "w": "entrou",
+     "ini": 11.98,
+     "fim": 12.68,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 12.68,
+     "fim": 12.8,
+     "p": 0.98
+    },
+    {
+     "w": "medo",
+     "ini": 12.8,
+     "fim": 13.02,
+     "p": 0.88
+    },
+    {
+     "w": "maior,",
+     "ini": 13.02,
+     "fim": 13.44,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 14.1,
+     "fim": 14.18,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 14.18,
+     "fim": 14.62,
+     "p": 0.96
+    },
+    {
+     "w": "atômica.",
+     "ini": 14.62,
+     "fim": 15.2,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

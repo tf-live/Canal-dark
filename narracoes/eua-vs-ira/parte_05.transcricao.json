@@ -1,0 +1,1102 @@
+{
+ "texto": "Respondeu. Na mesma madrugada, dezenas de mísseis partiram em direção a Israel. As sirenes tocaram em várias regiões do país e os moradores correram pros abrigos. Mísseis também foram na direção de países do golfo. A Arabia Saudita disse que interceptou cinco. No Irã, a agência Fars falou em pelo menos dois mortos e vinte feridos. Uma autoridade médica relatou a morte de um menino de dois anos, em Tehran. São números iniciais, vão mudar. E o governo americano avisou parlamentares. Os ataques devem continuar por dias. Agora, a bomba. O nome oficial é GBU 43-B. A sigla em inglês é Moab, de Massive Ordinance Air Blast, algo como explosão aérea de grande porte. Os militares trocaram as letras por um apelido, Mother of All Bombs, a mãe de todas as bombas. Primeiro, o tamanho. Ela pesa quase dez toneladas. Tem mais de nove metros de comprimento, o tamanho de um microônibus. Dentro dela, vão oito toneladas e meia de explosivo. A força equivale a onze toneladas de TNT.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.62,
+   "texto": "Respondeu. Na mesma madrugada, dezenas de mísseis partiram em direção a Israel. As sirenes",
+   "palavras": [
+    {
+     "w": "Respondeu.",
+     "ini": 0.0,
+     "fim": 0.66,
+     "p": 0.83
+    },
+    {
+     "w": "Na",
+     "ini": 1.06,
+     "fim": 1.28,
+     "p": 0.94
+    },
+    {
+     "w": "mesma",
+     "ini": 1.28,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "madrugada,",
+     "ini": 1.62,
+     "fim": 2.32,
+     "p": 1.0
+    },
+    {
+     "w": "dezenas",
+     "ini": 2.72,
+     "fim": 3.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.26,
+     "fim": 3.44,
+     "p": 1.0
+    },
+    {
+     "w": "mísseis",
+     "ini": 3.44,
+     "fim": 3.84,
+     "p": 0.82
+    },
+    {
+     "w": "partiram",
+     "ini": 3.84,
+     "fim": 4.44,
+     "p": 0.67
+    },
+    {
+     "w": "em",
+     "ini": 4.44,
+     "fim": 4.64,
+     "p": 1.0
+    },
+    {
+     "w": "direção",
+     "ini": 4.64,
+     "fim": 5.08,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 5.08,
+     "fim": 5.24,
+     "p": 0.83
+    },
+    {
+     "w": "Israel.",
+     "ini": 5.24,
+     "fim": 5.58,
+     "p": 0.95
+    },
+    {
+     "w": "As",
+     "ini": 6.06,
+     "fim": 6.24,
+     "p": 0.98
+    },
+    {
+     "w": "sirenes",
+     "ini": 6.24,
+     "fim": 6.62,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 6.62,
+   "fim": 13.02,
+   "texto": "tocaram em várias regiões do país e os moradores correram pros abrigos. Mísseis também foram",
+   "palavras": [
+    {
+     "w": "tocaram",
+     "ini": 6.62,
+     "fim": 7.18,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 7.18,
+     "fim": 7.3,
+     "p": 1.0
+    },
+    {
+     "w": "várias",
+     "ini": 7.3,
+     "fim": 7.74,
+     "p": 1.0
+    },
+    {
+     "w": "regiões",
+     "ini": 7.74,
+     "fim": 8.26,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 8.26,
+     "fim": 8.42,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 8.42,
+     "fim": 8.7,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 8.7,
+     "fim": 9.28,
+     "p": 0.43
+    },
+    {
+     "w": "os",
+     "ini": 9.28,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "moradores",
+     "ini": 9.42,
+     "fim": 9.82,
+     "p": 1.0
+    },
+    {
+     "w": "correram",
+     "ini": 9.82,
+     "fim": 10.66,
+     "p": 1.0
+    },
+    {
+     "w": "pros",
+     "ini": 10.66,
+     "fim": 10.8,
+     "p": 0.51
+    },
+    {
+     "w": "abrigos.",
+     "ini": 10.8,
+     "fim": 11.36,
+     "p": 0.99
+    },
+    {
+     "w": "Mísseis",
+     "ini": 11.74,
+     "fim": 12.26,
+     "p": 0.98
+    },
+    {
+     "w": "também",
+     "ini": 12.26,
+     "fim": 12.54,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 12.54,
+     "fim": 13.02,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.02,
+   "fim": 19.62,
+   "texto": "na direção de países do golfo. A Arabia Saudita disse que interceptou cinco. No Irã, a agência",
+   "palavras": [
+    {
+     "w": "na",
+     "ini": 13.02,
+     "fim": 13.2,
+     "p": 1.0
+    },
+    {
+     "w": "direção",
+     "ini": 13.2,
+     "fim": 13.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.62,
+     "fim": 13.8,
+     "p": 0.98
+    },
+    {
+     "w": "países",
+     "ini": 13.8,
+     "fim": 14.18,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 14.18,
+     "fim": 14.44,
+     "p": 0.99
+    },
+    {
+     "w": "golfo.",
+     "ini": 14.44,
+     "fim": 14.96,
+     "p": 0.69
+    },
+    {
+     "w": "A",
+     "ini": 15.26,
+     "fim": 15.42,
+     "p": 0.98
+    },
+    {
+     "w": "Arabia",
+     "ini": 15.42,
+     "fim": 15.66,
+     "p": 0.24
+    },
+    {
+     "w": "Saudita",
+     "ini": 15.66,
+     "fim": 16.26,
+     "p": 0.97
+    },
+    {
+     "w": "disse",
+     "ini": 16.26,
+     "fim": 16.62,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 16.62,
+     "fim": 16.8,
+     "p": 1.0
+    },
+    {
+     "w": "interceptou",
+     "ini": 16.8,
+     "fim": 17.48,
+     "p": 1.0
+    },
+    {
+     "w": "cinco.",
+     "ini": 17.48,
+     "fim": 17.94,
+     "p": 0.59
+    },
+    {
+     "w": "No",
+     "ini": 18.44,
+     "fim": 18.6,
+     "p": 0.98
+    },
+    {
+     "w": "Irã,",
+     "ini": 18.6,
+     "fim": 18.84,
+     "p": 0.82
+    },
+    {
+     "w": "a",
+     "ini": 19.24,
+     "fim": 19.28,
+     "p": 0.99
+    },
+    {
+     "w": "agência",
+     "ini": 19.28,
+     "fim": 19.62,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 19.62,
+   "fim": 25.36,
+   "texto": "Fars falou em pelo menos dois mortos e vinte feridos. Uma autoridade médica relatou",
+   "palavras": [
+    {
+     "w": "Fars",
+     "ini": 19.62,
+     "fim": 20.1,
+     "p": 0.57
+    },
+    {
+     "w": "falou",
+     "ini": 20.1,
+     "fim": 20.46,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 20.46,
+     "fim": 20.66,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 20.66,
+     "fim": 20.8,
+     "p": 0.98
+    },
+    {
+     "w": "menos",
+     "ini": 20.8,
+     "fim": 21.1,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 21.1,
+     "fim": 21.54,
+     "p": 0.97
+    },
+    {
+     "w": "mortos",
+     "ini": 21.54,
+     "fim": 22.1,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 22.1,
+     "fim": 22.42,
+     "p": 1.0
+    },
+    {
+     "w": "vinte",
+     "ini": 22.42,
+     "fim": 22.78,
+     "p": 0.9
+    },
+    {
+     "w": "feridos.",
+     "ini": 22.78,
+     "fim": 23.28,
+     "p": 0.99
+    },
+    {
+     "w": "Uma",
+     "ini": 23.72,
+     "fim": 23.86,
+     "p": 0.99
+    },
+    {
+     "w": "autoridade",
+     "ini": 23.86,
+     "fim": 24.36,
+     "p": 1.0
+    },
+    {
+     "w": "médica",
+     "ini": 24.36,
+     "fim": 24.9,
+     "p": 0.99
+    },
+    {
+     "w": "relatou",
+     "ini": 24.9,
+     "fim": 25.36,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 25.36,
+   "fim": 30.88,
+   "texto": "a morte de um menino de dois anos, em Tehran. São números iniciais, vão mudar.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 25.36,
+     "fim": 25.48,
+     "p": 0.46
+    },
+    {
+     "w": "morte",
+     "ini": 25.48,
+     "fim": 25.72,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 25.72,
+     "fim": 25.94,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 25.94,
+     "fim": 26.06,
+     "p": 0.99
+    },
+    {
+     "w": "menino",
+     "ini": 26.06,
+     "fim": 26.4,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 26.4,
+     "fim": 26.54,
+     "p": 1.0
+    },
+    {
+     "w": "dois",
+     "ini": 26.54,
+     "fim": 26.92,
+     "p": 0.74
+    },
+    {
+     "w": "anos,",
+     "ini": 26.92,
+     "fim": 27.36,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 27.56,
+     "fim": 27.78,
+     "p": 0.18
+    },
+    {
+     "w": "Tehran.",
+     "ini": 27.78,
+     "fim": 28.14,
+     "p": 0.65
+    },
+    {
+     "w": "São",
+     "ini": 28.52,
+     "fim": 28.76,
+     "p": 0.97
+    },
+    {
+     "w": "números",
+     "ini": 28.76,
+     "fim": 29.14,
+     "p": 0.99
+    },
+    {
+     "w": "iniciais,",
+     "ini": 29.14,
+     "fim": 29.92,
+     "p": 0.98
+    },
+    {
+     "w": "vão",
+     "ini": 30.3,
+     "fim": 30.56,
+     "p": 0.98
+    },
+    {
+     "w": "mudar.",
+     "ini": 30.56,
+     "fim": 30.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.38,
+   "fim": 36.82,
+   "texto": "E o governo americano avisou parlamentares. Os ataques devem continuar por dias.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 31.38,
+     "fim": 31.5,
+     "p": 0.86
+    },
+    {
+     "w": "o",
+     "ini": 31.5,
+     "fim": 31.56,
+     "p": 0.99
+    },
+    {
+     "w": "governo",
+     "ini": 31.56,
+     "fim": 31.78,
+     "p": 0.94
+    },
+    {
+     "w": "americano",
+     "ini": 31.78,
+     "fim": 32.44,
+     "p": 0.99
+    },
+    {
+     "w": "avisou",
+     "ini": 32.44,
+     "fim": 33.08,
+     "p": 0.97
+    },
+    {
+     "w": "parlamentares.",
+     "ini": 33.08,
+     "fim": 33.82,
+     "p": 0.97
+    },
+    {
+     "w": "Os",
+     "ini": 34.32,
+     "fim": 34.44,
+     "p": 0.99
+    },
+    {
+     "w": "ataques",
+     "ini": 34.44,
+     "fim": 34.96,
+     "p": 1.0
+    },
+    {
+     "w": "devem",
+     "ini": 34.96,
+     "fim": 35.56,
+     "p": 1.0
+    },
+    {
+     "w": "continuar",
+     "ini": 35.56,
+     "fim": 36.02,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 36.02,
+     "fim": 36.38,
+     "p": 1.0
+    },
+    {
+     "w": "dias.",
+     "ini": 36.38,
+     "fim": 36.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 37.52,
+   "fim": 46.68,
+   "texto": "Agora, a bomba. O nome oficial é GBU 43-B. A sigla em inglês é Moab, de Massive Ordinance",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 37.52,
+     "fim": 37.96,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 38.42,
+     "fim": 38.48,
+     "p": 0.96
+    },
+    {
+     "w": "bomba.",
+     "ini": 38.48,
+     "fim": 38.94,
+     "p": 0.97
+    },
+    {
+     "w": "O",
+     "ini": 39.32,
+     "fim": 39.42,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 39.42,
+     "fim": 39.6,
+     "p": 1.0
+    },
+    {
+     "w": "oficial",
+     "ini": 39.6,
+     "fim": 40.12,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 40.12,
+     "fim": 40.48,
+     "p": 0.99
+    },
+    {
+     "w": "GBU",
+     "ini": 40.48,
+     "fim": 41.26,
+     "p": 0.73
+    },
+    {
+     "w": "43",
+     "ini": 41.26,
+     "fim": 41.98,
+     "p": 0.49
+    },
+    {
+     "w": "-B.",
+     "ini": 41.98,
+     "fim": 42.86,
+     "p": 0.61
+    },
+    {
+     "w": "A",
+     "ini": 43.2,
+     "fim": 43.36,
+     "p": 0.96
+    },
+    {
+     "w": "sigla",
+     "ini": 43.36,
+     "fim": 43.72,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 43.72,
+     "fim": 43.9,
+     "p": 0.99
+    },
+    {
+     "w": "inglês",
+     "ini": 43.9,
+     "fim": 44.34,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 44.34,
+     "fim": 44.58,
+     "p": 0.99
+    },
+    {
+     "w": "Moab,",
+     "ini": 44.58,
+     "fim": 45.1,
+     "p": 0.63
+    },
+    {
+     "w": "de",
+     "ini": 45.44,
+     "fim": 45.54,
+     "p": 0.99
+    },
+    {
+     "w": "Massive",
+     "ini": 45.54,
+     "fim": 46.14,
+     "p": 0.86
+    },
+    {
+     "w": "Ordinance",
+     "ini": 46.14,
+     "fim": 46.68,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 46.68,
+   "fim": 53.12,
+   "texto": "Air Blast, algo como explosão aérea de grande porte. Os militares trocaram as letras",
+   "palavras": [
+    {
+     "w": "Air",
+     "ini": 46.68,
+     "fim": 46.96,
+     "p": 0.98
+    },
+    {
+     "w": "Blast,",
+     "ini": 46.96,
+     "fim": 47.44,
+     "p": 0.76
+    },
+    {
+     "w": "algo",
+     "ini": 47.78,
+     "fim": 48.04,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 48.04,
+     "fim": 48.42,
+     "p": 1.0
+    },
+    {
+     "w": "explosão",
+     "ini": 48.42,
+     "fim": 49.38,
+     "p": 0.55
+    },
+    {
+     "w": "aérea",
+     "ini": 49.38,
+     "fim": 49.94,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 49.94,
+     "fim": 50.1,
+     "p": 0.99
+    },
+    {
+     "w": "grande",
+     "ini": 50.1,
+     "fim": 50.46,
+     "p": 0.8
+    },
+    {
+     "w": "porte.",
+     "ini": 50.46,
+     "fim": 50.88,
+     "p": 0.99
+    },
+    {
+     "w": "Os",
+     "ini": 51.34,
+     "fim": 51.48,
+     "p": 1.0
+    },
+    {
+     "w": "militares",
+     "ini": 51.48,
+     "fim": 52.04,
+     "p": 1.0
+    },
+    {
+     "w": "trocaram",
+     "ini": 52.04,
+     "fim": 52.62,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 52.62,
+     "fim": 52.76,
+     "p": 0.99
+    },
+    {
+     "w": "letras",
+     "ini": 52.76,
+     "fim": 53.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.12,
+   "fim": 60.86,
+   "texto": "por um apelido, Mother of All Bombs, a mãe de todas as bombas. Primeiro, o tamanho. Ela pesa",
+   "palavras": [
+    {
+     "w": "por",
+     "ini": 53.12,
+     "fim": 53.36,
+     "p": 0.91
+    },
+    {
+     "w": "um",
+     "ini": 53.36,
+     "fim": 53.48,
+     "p": 0.99
+    },
+    {
+     "w": "apelido,",
+     "ini": 53.48,
+     "fim": 54.0,
+     "p": 0.99
+    },
+    {
+     "w": "Mother",
+     "ini": 54.38,
+     "fim": 54.76,
+     "p": 0.25
+    },
+    {
+     "w": "of",
+     "ini": 54.76,
+     "fim": 55.06,
+     "p": 0.9
+    },
+    {
+     "w": "All",
+     "ini": 55.06,
+     "fim": 55.36,
+     "p": 0.76
+    },
+    {
+     "w": "Bombs,",
+     "ini": 55.36,
+     "fim": 56.0,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 56.3,
+     "fim": 56.44,
+     "p": 0.98
+    },
+    {
+     "w": "mãe",
+     "ini": 56.44,
+     "fim": 56.74,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 56.74,
+     "fim": 56.98,
+     "p": 1.0
+    },
+    {
+     "w": "todas",
+     "ini": 56.98,
+     "fim": 57.34,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 57.34,
+     "fim": 57.7,
+     "p": 1.0
+    },
+    {
+     "w": "bombas.",
+     "ini": 57.7,
+     "fim": 58.2,
+     "p": 1.0
+    },
+    {
+     "w": "Primeiro,",
+     "ini": 58.6,
+     "fim": 59.16,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 59.4,
+     "fim": 59.42,
+     "p": 1.0
+    },
+    {
+     "w": "tamanho.",
+     "ini": 59.42,
+     "fim": 59.74,
+     "p": 0.99
+    },
+    {
+     "w": "Ela",
+     "ini": 60.32,
+     "fim": 60.48,
+     "p": 0.99
+    },
+    {
+     "w": "pesa",
+     "ini": 60.48,
+     "fim": 60.86,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 60.86,
+   "fim": 67.0,
+   "texto": "quase dez toneladas. Tem mais de nove metros de comprimento, o tamanho de um microônibus.",
+   "palavras": [
+    {
+     "w": "quase",
+     "ini": 60.86,
+     "fim": 61.12,
+     "p": 1.0
+    },
+    {
+     "w": "dez",
+     "ini": 61.12,
+     "fim": 61.72,
+     "p": 0.28
+    },
+    {
+     "w": "toneladas.",
+     "ini": 61.72,
+     "fim": 62.42,
+     "p": 0.98
+    },
+    {
+     "w": "Tem",
+     "ini": 62.92,
+     "fim": 62.96,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 62.96,
+     "fim": 63.22,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 63.22,
+     "fim": 63.4,
+     "p": 1.0
+    },
+    {
+     "w": "nove",
+     "ini": 63.4,
+     "fim": 63.8,
+     "p": 0.84
+    },
+    {
+     "w": "metros",
+     "ini": 63.8,
+     "fim": 64.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 64.3,
+     "fim": 64.48,
+     "p": 1.0
+    },
+    {
+     "w": "comprimento,",
+     "ini": 64.48,
+     "fim": 65.1,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 65.42,
+     "fim": 65.5,
+     "p": 0.98
+    },
+    {
+     "w": "tamanho",
+     "ini": 65.5,
+     "fim": 65.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 65.76,
+     "fim": 65.96,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 65.96,
+     "fim": 66.06,
+     "p": 1.0
+    },
+    {
+     "w": "microônibus.",
+     "ini": 66.06,
+     "fim": 67.0,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 67.34,
+   "fim": 74.7,
+   "texto": "Dentro dela, vão oito toneladas e meia de explosivo. A força equivale a onze toneladas de TNT.",
+   "palavras": [
+    {
+     "w": "Dentro",
+     "ini": 67.34,
+     "fim": 67.64,
+     "p": 0.99
+    },
+    {
+     "w": "dela,",
+     "ini": 67.64,
+     "fim": 67.94,
+     "p": 0.99
+    },
+    {
+     "w": "vão",
+     "ini": 68.24,
+     "fim": 68.36,
+     "p": 0.98
+    },
+    {
+     "w": "oito",
+     "ini": 68.36,
+     "fim": 68.9,
+     "p": 0.92
+    },
+    {
+     "w": "toneladas",
+     "ini": 68.9,
+     "fim": 69.56,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 69.56,
+     "fim": 69.74,
+     "p": 0.99
+    },
+    {
+     "w": "meia",
+     "ini": 69.74,
+     "fim": 70.2,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 70.2,
+     "fim": 70.3,
+     "p": 1.0
+    },
+    {
+     "w": "explosivo.",
+     "ini": 70.3,
+     "fim": 70.94,
+     "p": 0.99
+    },
+    {
+     "w": "A",
+     "ini": 71.26,
+     "fim": 71.34,
+     "p": 0.99
+    },
+    {
+     "w": "força",
+     "ini": 71.34,
+     "fim": 71.78,
+     "p": 1.0
+    },
+    {
+     "w": "equivale",
+     "ini": 71.78,
+     "fim": 72.52,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 72.52,
+     "fim": 72.64,
+     "p": 0.98
+    },
+    {
+     "w": "onze",
+     "ini": 72.64,
+     "fim": 73.06,
+     "p": 0.79
+    },
+    {
+     "w": "toneladas",
+     "ini": 73.06,
+     "fim": 73.86,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 73.86,
+     "fim": 74.06,
+     "p": 1.0
+    },
+    {
+     "w": "TNT.",
+     "ini": 74.06,
+     "fim": 74.7,
+     "p": 0.93
+    }
+   ]
+  }
+ ]
+}

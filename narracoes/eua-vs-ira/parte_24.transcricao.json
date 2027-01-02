@@ -1,0 +1,73 @@
+{
+ "texto": "Então, todo mundo chegou perto e recuou. Por quê?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.5,
+   "texto": "Então, todo mundo chegou perto e recuou.",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.71
+    },
+    {
+     "w": "todo",
+     "ini": 0.44,
+     "fim": 0.68,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 0.68,
+     "fim": 0.98,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 0.98,
+     "fim": 1.26,
+     "p": 0.99
+    },
+    {
+     "w": "perto",
+     "ini": 1.26,
+     "fim": 1.72,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 1.72,
+     "fim": 2.02,
+     "p": 0.99
+    },
+    {
+     "w": "recuou.",
+     "ini": 2.02,
+     "fim": 2.5,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 2.76,
+   "fim": 3.18,
+   "texto": "Por quê?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 2.76,
+     "fim": 3.0,
+     "p": 0.98
+    },
+    {
+     "w": "quê?",
+     "ini": 3.0,
+     "fim": 3.18,
+     "p": 0.72
+    }
+   ]
+  }
+ ]
+}

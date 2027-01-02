@@ -1,0 +1,2742 @@
+{
+ "texto": "Não, e essa diferença importa. A bomba de Hiroshima equivalia a 15 mil toneladas de TNT. A MOAB equivale a 11. É mais de mil vezes mais fraca. Ela não é nuclear e não deixa a radiação. É a bomba comum mais potente que os Estados Unidos já usaram em combate. Segundo, como ela chega ao alvo. Ela é grande demais para caber num bombardeiro. Por isso, viaja num avião de carga da família do Erkulis C-130. Fica deitada num berço sobre uma plataforma. Na hora, um paraquedas puxa tudo pela rampa traseira. O berço se solta. E a bomba cai sozinha, guiada por GPS, com aletas em forma de grade corrigindo a rota. Perceiro, o que ela faz? Ela não foi feita para furar concreto. Ela explode no ar logo acima do alvo. O que destrói é a onda de pressão. Um soco de ar que se espalha para todos os lados. Por isso, ela serve para alvos na superfície, espalhados por uma área grande. E para lugares fechados, como vales, cavernas e entradas de túnel, onde a onda fica presa. E até onde vai essa destruição? Aqui tem exagero solto por aí. Em 2017, falou-se em raio de 1,5 km. Mais uma análise de imagens de satélite, feita depois pela empresa Alces, achou outra coisa. 38 construções destruídas. Todas há até 150 metros do impacto. A onda de choque passou dos 135 metros e não chegou aos 450. Continua devastador. São vários quarteirões, mas não é uma cidade inteira. Quarto, onde ela nasceu? O projeto é de 2002, do laboratório de pesquisa da Força Aérea na base de Eglin, na Flórida. O engenheiro responsável se chamava Albert Weymorz. O teste mais famoso foi em 11 de março de 2003. O cogumelo de fumaça foi visto a mais de 30 km. A fabricação ficou com uma fábrica de munição do exército em McAllister, no estado de Oklahoma. Foram feitas 15. E ela nasceu com um objetivo declarado. Assustar. Era a véspera da invasão do Iraque. O secretário de defesa da época, Donald Rumsfeld, disse que a meta era criar uma pressão tão grande que Saddam Hussein cooperasse. No Iraque, ela não foi usada. Ficou 14 anos guardada. Até 13 de abril de 2017, no Afeganistão, no primeiro governo Trump. O alvo era um complexo de túneis do Estado islâmico, num vale da província de Nangarhar.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.24,
+   "texto": "Não, e essa diferença importa.",
+   "palavras": [
+    {
+     "w": "Não,",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.76
+    },
+    {
+     "w": "e",
+     "ini": 0.66,
+     "fim": 0.86,
+     "p": 0.98
+    },
+    {
+     "w": "essa",
+     "ini": 0.86,
+     "fim": 1.06,
+     "p": 0.99
+    },
+    {
+     "w": "diferença",
+     "ini": 1.06,
+     "fim": 1.52,
+     "p": 1.0
+    },
+    {
+     "w": "importa.",
+     "ini": 1.52,
+     "fim": 2.24,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 2.72,
+   "fim": 7.34,
+   "texto": "A bomba de Hiroshima equivalia a 15 mil toneladas de TNT.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 2.72,
+     "fim": 2.84,
+     "p": 0.98
+    },
+    {
+     "w": "bomba",
+     "ini": 2.84,
+     "fim": 3.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 3.16,
+     "fim": 3.28,
+     "p": 1.0
+    },
+    {
+     "w": "Hiroshima",
+     "ini": 3.28,
+     "fim": 3.8,
+     "p": 0.96
+    },
+    {
+     "w": "equivalia",
+     "ini": 3.8,
+     "fim": 4.58,
+     "p": 0.73
+    },
+    {
+     "w": "a",
+     "ini": 4.58,
+     "fim": 4.76,
+     "p": 0.98
+    },
+    {
+     "w": "15",
+     "ini": 4.76,
+     "fim": 5.24,
+     "p": 0.99
+    },
+    {
+     "w": "mil",
+     "ini": 5.24,
+     "fim": 5.64,
+     "p": 0.88
+    },
+    {
+     "w": "toneladas",
+     "ini": 5.64,
+     "fim": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 6.34,
+     "fim": 6.58,
+     "p": 0.99
+    },
+    {
+     "w": "TNT.",
+     "ini": 6.58,
+     "fim": 7.34,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 7.92,
+   "fim": 9.86,
+   "texto": "A MOAB equivale a 11.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 7.92,
+     "fim": 8.04,
+     "p": 0.95
+    },
+    {
+     "w": "MOAB",
+     "ini": 8.04,
+     "fim": 8.46,
+     "p": 0.64
+    },
+    {
+     "w": "equivale",
+     "ini": 8.46,
+     "fim": 9.16,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 9.16,
+     "fim": 9.46,
+     "p": 0.93
+    },
+    {
+     "w": "11.",
+     "ini": 9.46,
+     "fim": 9.86,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 10.24,
+   "fim": 12.58,
+   "texto": "É mais de mil vezes mais fraca.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 10.24,
+     "fim": 10.4,
+     "p": 0.98
+    },
+    {
+     "w": "mais",
+     "ini": 10.4,
+     "fim": 10.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 10.66,
+     "fim": 10.88,
+     "p": 1.0
+    },
+    {
+     "w": "mil",
+     "ini": 10.88,
+     "fim": 11.34,
+     "p": 0.86
+    },
+    {
+     "w": "vezes",
+     "ini": 11.34,
+     "fim": 11.82,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 11.82,
+     "fim": 12.08,
+     "p": 1.0
+    },
+    {
+     "w": "fraca.",
+     "ini": 12.08,
+     "fim": 12.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 12.92,
+   "fim": 15.58,
+   "texto": "Ela não é nuclear e não deixa a radiação.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 12.92,
+     "fim": 13.08,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 13.08,
+     "fim": 13.32,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 13.32,
+     "fim": 13.46,
+     "p": 1.0
+    },
+    {
+     "w": "nuclear",
+     "ini": 13.46,
+     "fim": 13.76,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 13.76,
+     "fim": 14.28,
+     "p": 0.72
+    },
+    {
+     "w": "não",
+     "ini": 14.28,
+     "fim": 14.54,
+     "p": 1.0
+    },
+    {
+     "w": "deixa",
+     "ini": 14.54,
+     "fim": 14.92,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 14.92,
+     "fim": 15.06,
+     "p": 0.61
+    },
+    {
+     "w": "radiação.",
+     "ini": 15.06,
+     "fim": 15.58,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 15.88,
+   "fim": 20.26,
+   "texto": "É a bomba comum mais potente que os Estados Unidos já usaram em combate.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 15.88,
+     "fim": 16.04,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 16.04,
+     "fim": 16.18,
+     "p": 1.0
+    },
+    {
+     "w": "bomba",
+     "ini": 16.18,
+     "fim": 16.42,
+     "p": 1.0
+    },
+    {
+     "w": "comum",
+     "ini": 16.42,
+     "fim": 16.74,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 16.74,
+     "fim": 17.2,
+     "p": 0.95
+    },
+    {
+     "w": "potente",
+     "ini": 17.2,
+     "fim": 17.76,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 17.76,
+     "fim": 18.0,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 18.0,
+     "fim": 18.1,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 18.1,
+     "fim": 18.38,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos",
+     "ini": 18.38,
+     "fim": 18.8,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 18.8,
+     "fim": 19.18,
+     "p": 1.0
+    },
+    {
+     "w": "usaram",
+     "ini": 19.18,
+     "fim": 19.62,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 19.62,
+     "fim": 19.8,
+     "p": 1.0
+    },
+    {
+     "w": "combate.",
+     "ini": 19.8,
+     "fim": 20.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.02,
+   "fim": 23.5,
+   "texto": "Segundo, como ela chega ao alvo.",
+   "palavras": [
+    {
+     "w": "Segundo,",
+     "ini": 21.02,
+     "fim": 21.64,
+     "p": 0.95
+    },
+    {
+     "w": "como",
+     "ini": 22.04,
+     "fim": 22.3,
+     "p": 0.98
+    },
+    {
+     "w": "ela",
+     "ini": 22.3,
+     "fim": 22.52,
+     "p": 0.99
+    },
+    {
+     "w": "chega",
+     "ini": 22.52,
+     "fim": 22.92,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 22.92,
+     "fim": 23.16,
+     "p": 0.99
+    },
+    {
+     "w": "alvo.",
+     "ini": 23.16,
+     "fim": 23.5,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 23.88,
+   "fim": 26.34,
+   "texto": "Ela é grande demais para caber num bombardeiro.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 23.88,
+     "fim": 24.08,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 24.08,
+     "fim": 24.18,
+     "p": 1.0
+    },
+    {
+     "w": "grande",
+     "ini": 24.18,
+     "fim": 24.52,
+     "p": 0.99
+    },
+    {
+     "w": "demais",
+     "ini": 24.52,
+     "fim": 24.96,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 24.96,
+     "fim": 25.22,
+     "p": 0.6
+    },
+    {
+     "w": "caber",
+     "ini": 25.22,
+     "fim": 25.52,
+     "p": 0.96
+    },
+    {
+     "w": "num",
+     "ini": 25.52,
+     "fim": 25.66,
+     "p": 0.83
+    },
+    {
+     "w": "bombardeiro.",
+     "ini": 25.66,
+     "fim": 26.34,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 26.34,
+   "fim": 30.78,
+   "texto": "Por isso, viaja num avião de carga da família do Erkulis C-130.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 26.34,
+     "fim": 26.7,
+     "p": 0.21
+    },
+    {
+     "w": "isso,",
+     "ini": 26.7,
+     "fim": 27.02,
+     "p": 1.0
+    },
+    {
+     "w": "viaja",
+     "ini": 27.24,
+     "fim": 27.56,
+     "p": 0.95
+    },
+    {
+     "w": "num",
+     "ini": 27.56,
+     "fim": 27.68,
+     "p": 0.68
+    },
+    {
+     "w": "avião",
+     "ini": 27.68,
+     "fim": 28.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 28.02,
+     "fim": 28.2,
+     "p": 1.0
+    },
+    {
+     "w": "carga",
+     "ini": 28.2,
+     "fim": 28.58,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 28.58,
+     "fim": 28.92,
+     "p": 0.74
+    },
+    {
+     "w": "família",
+     "ini": 28.92,
+     "fim": 29.24,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 29.24,
+     "fim": 29.48,
+     "p": 0.97
+    },
+    {
+     "w": "Erkulis",
+     "ini": 29.48,
+     "fim": 29.96,
+     "p": 0.48
+    },
+    {
+     "w": "C",
+     "ini": 29.96,
+     "fim": 30.2,
+     "p": 0.91
+    },
+    {
+     "w": "-130.",
+     "ini": 30.2,
+     "fim": 30.78,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 31.24,
+   "fim": 33.86,
+   "texto": "Fica deitada num berço sobre uma plataforma.",
+   "palavras": [
+    {
+     "w": "Fica",
+     "ini": 31.24,
+     "fim": 31.52,
+     "p": 0.97
+    },
+    {
+     "w": "deitada",
+     "ini": 31.52,
+     "fim": 32.02,
+     "p": 0.99
+    },
+    {
+     "w": "num",
+     "ini": 32.02,
+     "fim": 32.2,
+     "p": 0.91
+    },
+    {
+     "w": "berço",
+     "ini": 32.2,
+     "fim": 32.7,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 32.7,
+     "fim": 33.08,
+     "p": 0.93
+    },
+    {
+     "w": "uma",
+     "ini": 33.08,
+     "fim": 33.28,
+     "p": 1.0
+    },
+    {
+     "w": "plataforma.",
+     "ini": 33.28,
+     "fim": 33.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.4,
+   "fim": 37.84,
+   "texto": "Na hora, um paraquedas puxa tudo pela rampa traseira.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 34.4,
+     "fim": 34.56,
+     "p": 0.99
+    },
+    {
+     "w": "hora,",
+     "ini": 34.56,
+     "fim": 34.84,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 35.1,
+     "fim": 35.18,
+     "p": 0.98
+    },
+    {
+     "w": "paraquedas",
+     "ini": 35.18,
+     "fim": 35.78,
+     "p": 0.89
+    },
+    {
+     "w": "puxa",
+     "ini": 35.78,
+     "fim": 36.3,
+     "p": 0.97
+    },
+    {
+     "w": "tudo",
+     "ini": 36.3,
+     "fim": 36.7,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 36.7,
+     "fim": 37.04,
+     "p": 1.0
+    },
+    {
+     "w": "rampa",
+     "ini": 37.04,
+     "fim": 37.34,
+     "p": 0.96
+    },
+    {
+     "w": "traseira.",
+     "ini": 37.34,
+     "fim": 37.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 38.14,
+   "fim": 39.28,
+   "texto": "O berço se solta.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 38.14,
+     "fim": 38.26,
+     "p": 0.99
+    },
+    {
+     "w": "berço",
+     "ini": 38.26,
+     "fim": 38.6,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 38.6,
+     "fim": 38.78,
+     "p": 1.0
+    },
+    {
+     "w": "solta.",
+     "ini": 38.78,
+     "fim": 39.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.64,
+   "fim": 42.5,
+   "texto": "E a bomba cai sozinha, guiada por GPS,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 39.64,
+     "fim": 39.72,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 39.72,
+     "fim": 39.82,
+     "p": 1.0
+    },
+    {
+     "w": "bomba",
+     "ini": 39.82,
+     "fim": 40.16,
+     "p": 1.0
+    },
+    {
+     "w": "cai",
+     "ini": 40.16,
+     "fim": 40.38,
+     "p": 0.98
+    },
+    {
+     "w": "sozinha,",
+     "ini": 40.38,
+     "fim": 41.0,
+     "p": 1.0
+    },
+    {
+     "w": "guiada",
+     "ini": 41.36,
+     "fim": 41.58,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 41.58,
+     "fim": 41.9,
+     "p": 1.0
+    },
+    {
+     "w": "GPS,",
+     "ini": 41.9,
+     "fim": 42.5,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 43.06,
+   "fim": 45.9,
+   "texto": "com aletas em forma de grade corrigindo a rota.",
+   "palavras": [
+    {
+     "w": "com",
+     "ini": 43.06,
+     "fim": 43.18,
+     "p": 1.0
+    },
+    {
+     "w": "aletas",
+     "ini": 43.18,
+     "fim": 43.58,
+     "p": 0.84
+    },
+    {
+     "w": "em",
+     "ini": 43.58,
+     "fim": 43.84,
+     "p": 0.98
+    },
+    {
+     "w": "forma",
+     "ini": 43.84,
+     "fim": 44.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 44.04,
+     "fim": 44.28,
+     "p": 1.0
+    },
+    {
+     "w": "grade",
+     "ini": 44.28,
+     "fim": 44.64,
+     "p": 0.95
+    },
+    {
+     "w": "corrigindo",
+     "ini": 44.64,
+     "fim": 45.36,
+     "p": 0.82
+    },
+    {
+     "w": "a",
+     "ini": 45.36,
+     "fim": 45.52,
+     "p": 1.0
+    },
+    {
+     "w": "rota.",
+     "ini": 45.52,
+     "fim": 45.9,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 46.58,
+   "fim": 48.46,
+   "texto": "Perceiro, o que ela faz?",
+   "palavras": [
+    {
+     "w": "Perceiro,",
+     "ini": 46.58,
+     "fim": 47.16,
+     "p": 0.86
+    },
+    {
+     "w": "o",
+     "ini": 47.54,
+     "fim": 47.64,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 47.64,
+     "fim": 47.9,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 47.9,
+     "fim": 48.1,
+     "p": 0.99
+    },
+    {
+     "w": "faz?",
+     "ini": 48.1,
+     "fim": 48.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.06,
+   "fim": 51.08,
+   "texto": "Ela não foi feita para furar concreto.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 49.06,
+     "fim": 49.24,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 49.24,
+     "fim": 49.52,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 49.52,
+     "fim": 49.74,
+     "p": 1.0
+    },
+    {
+     "w": "feita",
+     "ini": 49.74,
+     "fim": 50.16,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 50.16,
+     "fim": 50.32,
+     "p": 0.64
+    },
+    {
+     "w": "furar",
+     "ini": 50.32,
+     "fim": 50.64,
+     "p": 1.0
+    },
+    {
+     "w": "concreto.",
+     "ini": 50.64,
+     "fim": 51.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 51.54,
+   "fim": 54.18,
+   "texto": "Ela explode no ar logo acima do alvo.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 51.54,
+     "fim": 51.7,
+     "p": 1.0
+    },
+    {
+     "w": "explode",
+     "ini": 51.7,
+     "fim": 52.04,
+     "p": 0.88
+    },
+    {
+     "w": "no",
+     "ini": 52.04,
+     "fim": 52.38,
+     "p": 0.99
+    },
+    {
+     "w": "ar",
+     "ini": 52.38,
+     "fim": 52.7,
+     "p": 1.0
+    },
+    {
+     "w": "logo",
+     "ini": 52.7,
+     "fim": 53.2,
+     "p": 0.53
+    },
+    {
+     "w": "acima",
+     "ini": 53.2,
+     "fim": 53.7,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 53.7,
+     "fim": 53.88,
+     "p": 1.0
+    },
+    {
+     "w": "alvo.",
+     "ini": 53.88,
+     "fim": 54.18,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 54.18,
+   "fim": 56.54,
+   "texto": "O que destrói é a onda de pressão.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 54.18,
+     "fim": 54.58,
+     "p": 0.29
+    },
+    {
+     "w": "que",
+     "ini": 54.58,
+     "fim": 54.7,
+     "p": 1.0
+    },
+    {
+     "w": "destrói",
+     "ini": 54.7,
+     "fim": 55.3,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 55.3,
+     "fim": 55.48,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 55.48,
+     "fim": 55.64,
+     "p": 0.99
+    },
+    {
+     "w": "onda",
+     "ini": 55.64,
+     "fim": 55.88,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 55.88,
+     "fim": 56.06,
+     "p": 0.99
+    },
+    {
+     "w": "pressão.",
+     "ini": 56.06,
+     "fim": 56.54,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 56.74,
+   "fim": 59.7,
+   "texto": "Um soco de ar que se espalha para todos os lados.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 56.74,
+     "fim": 57.0,
+     "p": 0.98
+    },
+    {
+     "w": "soco",
+     "ini": 57.0,
+     "fim": 57.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 57.48,
+     "fim": 57.7,
+     "p": 1.0
+    },
+    {
+     "w": "ar",
+     "ini": 57.7,
+     "fim": 57.9,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 57.9,
+     "fim": 58.04,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 58.04,
+     "fim": 58.18,
+     "p": 1.0
+    },
+    {
+     "w": "espalha",
+     "ini": 58.18,
+     "fim": 58.56,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 58.56,
+     "fim": 58.76,
+     "p": 0.73
+    },
+    {
+     "w": "todos",
+     "ini": 58.76,
+     "fim": 59.16,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 59.16,
+     "fim": 59.46,
+     "p": 0.99
+    },
+    {
+     "w": "lados.",
+     "ini": 59.46,
+     "fim": 59.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 60.12,
+   "fim": 64.66,
+   "texto": "Por isso, ela serve para alvos na superfície, espalhados por uma área grande.",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 60.12,
+     "fim": 60.34,
+     "p": 0.99
+    },
+    {
+     "w": "isso,",
+     "ini": 60.34,
+     "fim": 60.62,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 60.78,
+     "fim": 60.9,
+     "p": 0.99
+    },
+    {
+     "w": "serve",
+     "ini": 60.9,
+     "fim": 61.22,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 61.22,
+     "fim": 61.48,
+     "p": 0.93
+    },
+    {
+     "w": "alvos",
+     "ini": 61.48,
+     "fim": 61.82,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 61.82,
+     "fim": 62.0,
+     "p": 0.99
+    },
+    {
+     "w": "superfície,",
+     "ini": 62.0,
+     "fim": 62.8,
+     "p": 0.99
+    },
+    {
+     "w": "espalhados",
+     "ini": 63.0,
+     "fim": 63.54,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 63.54,
+     "fim": 63.8,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 63.8,
+     "fim": 63.96,
+     "p": 0.99
+    },
+    {
+     "w": "área",
+     "ini": 63.96,
+     "fim": 64.18,
+     "p": 1.0
+    },
+    {
+     "w": "grande.",
+     "ini": 64.18,
+     "fim": 64.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.92,
+   "fim": 69.12,
+   "texto": "E para lugares fechados, como vales, cavernas e entradas de túnel,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 64.92,
+     "fim": 65.1,
+     "p": 0.95
+    },
+    {
+     "w": "para",
+     "ini": 65.1,
+     "fim": 65.22,
+     "p": 0.94
+    },
+    {
+     "w": "lugares",
+     "ini": 65.22,
+     "fim": 65.56,
+     "p": 0.99
+    },
+    {
+     "w": "fechados,",
+     "ini": 65.56,
+     "fim": 66.16,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 66.38,
+     "fim": 66.54,
+     "p": 1.0
+    },
+    {
+     "w": "vales,",
+     "ini": 66.54,
+     "fim": 67.12,
+     "p": 0.83
+    },
+    {
+     "w": "cavernas",
+     "ini": 67.32,
+     "fim": 67.98,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 67.98,
+     "fim": 68.16,
+     "p": 0.95
+    },
+    {
+     "w": "entradas",
+     "ini": 68.16,
+     "fim": 68.48,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 68.48,
+     "fim": 68.74,
+     "p": 1.0
+    },
+    {
+     "w": "túnel,",
+     "ini": 68.74,
+     "fim": 69.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 69.34,
+   "fim": 70.78,
+   "texto": "onde a onda fica presa.",
+   "palavras": [
+    {
+     "w": "onde",
+     "ini": 69.34,
+     "fim": 69.56,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 69.56,
+     "fim": 69.7,
+     "p": 1.0
+    },
+    {
+     "w": "onda",
+     "ini": 69.7,
+     "fim": 69.96,
+     "p": 1.0
+    },
+    {
+     "w": "fica",
+     "ini": 69.96,
+     "fim": 70.2,
+     "p": 1.0
+    },
+    {
+     "w": "presa.",
+     "ini": 70.2,
+     "fim": 70.78,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.48,
+   "fim": 73.28,
+   "texto": "E até onde vai essa destruição?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 71.48,
+     "fim": 71.64,
+     "p": 0.95
+    },
+    {
+     "w": "até",
+     "ini": 71.64,
+     "fim": 71.88,
+     "p": 0.95
+    },
+    {
+     "w": "onde",
+     "ini": 71.88,
+     "fim": 72.14,
+     "p": 0.83
+    },
+    {
+     "w": "vai",
+     "ini": 72.14,
+     "fim": 72.54,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 72.54,
+     "fim": 72.78,
+     "p": 0.98
+    },
+    {
+     "w": "destruição?",
+     "ini": 72.78,
+     "fim": 73.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 73.82,
+   "fim": 75.94,
+   "texto": "Aqui tem exagero solto por aí.",
+   "palavras": [
+    {
+     "w": "Aqui",
+     "ini": 73.82,
+     "fim": 74.16,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 74.16,
+     "fim": 74.44,
+     "p": 0.94
+    },
+    {
+     "w": "exagero",
+     "ini": 74.44,
+     "fim": 75.02,
+     "p": 0.77
+    },
+    {
+     "w": "solto",
+     "ini": 75.02,
+     "fim": 75.54,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 75.54,
+     "fim": 75.74,
+     "p": 0.99
+    },
+    {
+     "w": "aí.",
+     "ini": 75.74,
+     "fim": 75.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 76.3,
+   "fim": 79.94,
+   "texto": "Em 2017, falou-se em raio de 1,5 km.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 76.3,
+     "fim": 76.42,
+     "p": 0.99
+    },
+    {
+     "w": "2017,",
+     "ini": 76.42,
+     "fim": 77.38,
+     "p": 1.0
+    },
+    {
+     "w": "falou",
+     "ini": 77.62,
+     "fim": 77.92,
+     "p": 0.85
+    },
+    {
+     "w": "-se",
+     "ini": 77.92,
+     "fim": 78.14,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 78.14,
+     "fim": 78.26,
+     "p": 0.96
+    },
+    {
+     "w": "raio",
+     "ini": 78.26,
+     "fim": 78.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 78.62,
+     "fim": 78.8,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 78.8,
+     "fim": 79.1,
+     "p": 0.81
+    },
+    {
+     "w": ",5",
+     "ini": 79.1,
+     "fim": 79.94,
+     "p": 0.91
+    },
+    {
+     "w": "km.",
+     "ini": 79.94,
+     "fim": 79.94,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 79.94,
+   "fim": 85.0,
+   "texto": "Mais uma análise de imagens de satélite, feita depois pela empresa Alces,",
+   "palavras": [
+    {
+     "w": "Mais",
+     "ini": 79.94,
+     "fim": 80.64,
+     "p": 0.13
+    },
+    {
+     "w": "uma",
+     "ini": 80.64,
+     "fim": 80.9,
+     "p": 0.99
+    },
+    {
+     "w": "análise",
+     "ini": 80.9,
+     "fim": 81.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 81.42,
+     "fim": 81.56,
+     "p": 1.0
+    },
+    {
+     "w": "imagens",
+     "ini": 81.56,
+     "fim": 82.02,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 82.02,
+     "fim": 82.2,
+     "p": 1.0
+    },
+    {
+     "w": "satélite,",
+     "ini": 82.2,
+     "fim": 82.82,
+     "p": 0.97
+    },
+    {
+     "w": "feita",
+     "ini": 83.0,
+     "fim": 83.2,
+     "p": 1.0
+    },
+    {
+     "w": "depois",
+     "ini": 83.2,
+     "fim": 83.62,
+     "p": 1.0
+    },
+    {
+     "w": "pela",
+     "ini": 83.62,
+     "fim": 84.0,
+     "p": 0.85
+    },
+    {
+     "w": "empresa",
+     "ini": 84.0,
+     "fim": 84.36,
+     "p": 1.0
+    },
+    {
+     "w": "Alces,",
+     "ini": 84.36,
+     "fim": 85.0,
+     "p": 0.48
+    }
+   ]
+  },
+  {
+   "ini": 85.36,
+   "fim": 86.56,
+   "texto": "achou outra coisa.",
+   "palavras": [
+    {
+     "w": "achou",
+     "ini": 85.36,
+     "fim": 85.72,
+     "p": 1.0
+    },
+    {
+     "w": "outra",
+     "ini": 85.72,
+     "fim": 86.14,
+     "p": 1.0
+    },
+    {
+     "w": "coisa.",
+     "ini": 86.14,
+     "fim": 86.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 86.98,
+   "fim": 89.26,
+   "texto": "38 construções destruídas.",
+   "palavras": [
+    {
+     "w": "38",
+     "ini": 86.98,
+     "fim": 87.6,
+     "p": 0.41
+    },
+    {
+     "w": "construções",
+     "ini": 87.6,
+     "fim": 88.42,
+     "p": 1.0
+    },
+    {
+     "w": "destruídas.",
+     "ini": 88.42,
+     "fim": 89.26,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.42,
+   "fim": 92.44,
+   "texto": "Todas há até 150 metros do impacto.",
+   "palavras": [
+    {
+     "w": "Todas",
+     "ini": 89.42,
+     "fim": 89.94,
+     "p": 1.0
+    },
+    {
+     "w": "há",
+     "ini": 89.94,
+     "fim": 90.18,
+     "p": 0.8
+    },
+    {
+     "w": "até",
+     "ini": 90.18,
+     "fim": 90.44,
+     "p": 1.0
+    },
+    {
+     "w": "150",
+     "ini": 90.44,
+     "fim": 90.98,
+     "p": 0.99
+    },
+    {
+     "w": "metros",
+     "ini": 90.98,
+     "fim": 91.84,
+     "p": 0.93
+    },
+    {
+     "w": "do",
+     "ini": 91.84,
+     "fim": 92.06,
+     "p": 0.99
+    },
+    {
+     "w": "impacto.",
+     "ini": 92.06,
+     "fim": 92.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 92.92,
+   "fim": 97.76,
+   "texto": "A onda de choque passou dos 135 metros e não chegou aos 450.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 92.92,
+     "fim": 93.06,
+     "p": 0.99
+    },
+    {
+     "w": "onda",
+     "ini": 93.06,
+     "fim": 93.24,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 93.24,
+     "fim": 93.4,
+     "p": 1.0
+    },
+    {
+     "w": "choque",
+     "ini": 93.4,
+     "fim": 93.8,
+     "p": 0.97
+    },
+    {
+     "w": "passou",
+     "ini": 93.8,
+     "fim": 94.22,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 94.22,
+     "fim": 94.44,
+     "p": 0.63
+    },
+    {
+     "w": "135",
+     "ini": 94.44,
+     "fim": 95.12,
+     "p": 0.99
+    },
+    {
+     "w": "metros",
+     "ini": 95.12,
+     "fim": 95.9,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 95.9,
+     "fim": 96.36,
+     "p": 0.8
+    },
+    {
+     "w": "não",
+     "ini": 96.36,
+     "fim": 96.6,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 96.6,
+     "fim": 96.94,
+     "p": 1.0
+    },
+    {
+     "w": "aos",
+     "ini": 96.94,
+     "fim": 97.24,
+     "p": 1.0
+    },
+    {
+     "w": "450.",
+     "ini": 97.24,
+     "fim": 97.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 98.78,
+   "fim": 100.32,
+   "texto": "Continua devastador.",
+   "palavras": [
+    {
+     "w": "Continua",
+     "ini": 98.78,
+     "fim": 99.44,
+     "p": 0.97
+    },
+    {
+     "w": "devastador.",
+     "ini": 99.44,
+     "fim": 100.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 100.64,
+   "fim": 104.06,
+   "texto": "São vários quarteirões, mas não é uma cidade inteira.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 100.64,
+     "fim": 100.8,
+     "p": 0.99
+    },
+    {
+     "w": "vários",
+     "ini": 100.8,
+     "fim": 101.28,
+     "p": 0.99
+    },
+    {
+     "w": "quarteirões,",
+     "ini": 101.28,
+     "fim": 101.92,
+     "p": 0.95
+    },
+    {
+     "w": "mas",
+     "ini": 102.32,
+     "fim": 102.62,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 102.62,
+     "fim": 102.9,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 102.9,
+     "fim": 103.08,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 103.08,
+     "fim": 103.24,
+     "p": 1.0
+    },
+    {
+     "w": "cidade",
+     "ini": 103.24,
+     "fim": 103.48,
+     "p": 1.0
+    },
+    {
+     "w": "inteira.",
+     "ini": 103.48,
+     "fim": 104.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 104.86,
+   "fim": 106.8,
+   "texto": "Quarto, onde ela nasceu?",
+   "palavras": [
+    {
+     "w": "Quarto,",
+     "ini": 104.86,
+     "fim": 105.36,
+     "p": 0.9
+    },
+    {
+     "w": "onde",
+     "ini": 105.74,
+     "fim": 106.08,
+     "p": 0.99
+    },
+    {
+     "w": "ela",
+     "ini": 106.08,
+     "fim": 106.34,
+     "p": 0.99
+    },
+    {
+     "w": "nasceu?",
+     "ini": 106.34,
+     "fim": 106.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 106.8,
+   "fim": 113.6,
+   "texto": "O projeto é de 2002, do laboratório de pesquisa da Força Aérea na base de Eglin, na Flórida.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 106.8,
+     "fim": 107.44,
+     "p": 0.51
+    },
+    {
+     "w": "projeto",
+     "ini": 107.44,
+     "fim": 107.8,
+     "p": 0.89
+    },
+    {
+     "w": "é",
+     "ini": 107.8,
+     "fim": 108.1,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 108.1,
+     "fim": 108.18,
+     "p": 1.0
+    },
+    {
+     "w": "2002,",
+     "ini": 108.18,
+     "fim": 109.02,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 109.36,
+     "fim": 109.44,
+     "p": 0.98
+    },
+    {
+     "w": "laboratório",
+     "ini": 109.44,
+     "fim": 110.04,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 110.04,
+     "fim": 110.18,
+     "p": 1.0
+    },
+    {
+     "w": "pesquisa",
+     "ini": 110.18,
+     "fim": 110.68,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 110.68,
+     "fim": 110.88,
+     "p": 0.99
+    },
+    {
+     "w": "Força",
+     "ini": 110.88,
+     "fim": 111.26,
+     "p": 0.79
+    },
+    {
+     "w": "Aérea",
+     "ini": 111.26,
+     "fim": 111.66,
+     "p": 0.93
+    },
+    {
+     "w": "na",
+     "ini": 111.66,
+     "fim": 111.92,
+     "p": 0.72
+    },
+    {
+     "w": "base",
+     "ini": 111.92,
+     "fim": 112.18,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 112.18,
+     "fim": 112.38,
+     "p": 1.0
+    },
+    {
+     "w": "Eglin,",
+     "ini": 112.38,
+     "fim": 112.84,
+     "p": 0.73
+    },
+    {
+     "w": "na",
+     "ini": 113.04,
+     "fim": 113.12,
+     "p": 0.99
+    },
+    {
+     "w": "Flórida.",
+     "ini": 113.12,
+     "fim": 113.6,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 113.96,
+   "fim": 117.1,
+   "texto": "O engenheiro responsável se chamava Albert Weymorz.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 113.96,
+     "fim": 114.06,
+     "p": 0.97
+    },
+    {
+     "w": "engenheiro",
+     "ini": 114.06,
+     "fim": 114.46,
+     "p": 0.98
+    },
+    {
+     "w": "responsável",
+     "ini": 114.46,
+     "fim": 115.2,
+     "p": 0.96
+    },
+    {
+     "w": "se",
+     "ini": 115.2,
+     "fim": 115.44,
+     "p": 0.99
+    },
+    {
+     "w": "chamava",
+     "ini": 115.44,
+     "fim": 115.84,
+     "p": 0.99
+    },
+    {
+     "w": "Albert",
+     "ini": 115.84,
+     "fim": 116.42,
+     "p": 0.96
+    },
+    {
+     "w": "Weymorz.",
+     "ini": 116.42,
+     "fim": 117.1,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 117.5,
+   "fim": 121.08,
+   "texto": "O teste mais famoso foi em 11 de março de 2003.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 117.5,
+     "fim": 117.66,
+     "p": 0.99
+    },
+    {
+     "w": "teste",
+     "ini": 117.66,
+     "fim": 117.9,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 117.9,
+     "fim": 118.3,
+     "p": 1.0
+    },
+    {
+     "w": "famoso",
+     "ini": 118.3,
+     "fim": 118.7,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 118.7,
+     "fim": 119.14,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 119.14,
+     "fim": 119.36,
+     "p": 1.0
+    },
+    {
+     "w": "11",
+     "ini": 119.36,
+     "fim": 119.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 119.62,
+     "fim": 119.82,
+     "p": 0.98
+    },
+    {
+     "w": "março",
+     "ini": 119.82,
+     "fim": 120.22,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 120.22,
+     "fim": 120.36,
+     "p": 0.96
+    },
+    {
+     "w": "2003.",
+     "ini": 120.36,
+     "fim": 121.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.68,
+   "fim": 124.84,
+   "texto": "O cogumelo de fumaça foi visto a mais de 30 km.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 121.68,
+     "fim": 121.78,
+     "p": 0.99
+    },
+    {
+     "w": "cogumelo",
+     "ini": 121.78,
+     "fim": 122.24,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 122.24,
+     "fim": 122.44,
+     "p": 1.0
+    },
+    {
+     "w": "fumaça",
+     "ini": 122.44,
+     "fim": 122.96,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 122.96,
+     "fim": 123.18,
+     "p": 0.99
+    },
+    {
+     "w": "visto",
+     "ini": 123.18,
+     "fim": 123.5,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 123.5,
+     "fim": 123.64,
+     "p": 0.82
+    },
+    {
+     "w": "mais",
+     "ini": 123.64,
+     "fim": 123.84,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 123.84,
+     "fim": 124.0,
+     "p": 1.0
+    },
+    {
+     "w": "30",
+     "ini": 124.0,
+     "fim": 124.5,
+     "p": 0.98
+    },
+    {
+     "w": "km.",
+     "ini": 124.5,
+     "fim": 124.84,
+     "p": 0.23
+    }
+   ]
+  },
+  {
+   "ini": 125.7,
+   "fim": 129.8,
+   "texto": "A fabricação ficou com uma fábrica de munição do exército em McAllister,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 125.7,
+     "fim": 125.84,
+     "p": 0.99
+    },
+    {
+     "w": "fabricação",
+     "ini": 125.84,
+     "fim": 126.44,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 126.44,
+     "fim": 126.74,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 126.74,
+     "fim": 126.98,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 126.98,
+     "fim": 127.18,
+     "p": 1.0
+    },
+    {
+     "w": "fábrica",
+     "ini": 127.18,
+     "fim": 127.62,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 127.62,
+     "fim": 127.76,
+     "p": 1.0
+    },
+    {
+     "w": "munição",
+     "ini": 127.76,
+     "fim": 128.12,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 128.12,
+     "fim": 128.32,
+     "p": 1.0
+    },
+    {
+     "w": "exército",
+     "ini": 128.32,
+     "fim": 128.84,
+     "p": 0.94
+    },
+    {
+     "w": "em",
+     "ini": 128.84,
+     "fim": 129.1,
+     "p": 0.94
+    },
+    {
+     "w": "McAllister,",
+     "ini": 129.1,
+     "fim": 129.8,
+     "p": 0.77
+    }
+   ]
+  },
+  {
+   "ini": 130.04,
+   "fim": 131.02,
+   "texto": "no estado de Oklahoma.",
+   "palavras": [
+    {
+     "w": "no",
+     "ini": 130.04,
+     "fim": 130.12,
+     "p": 0.98
+    },
+    {
+     "w": "estado",
+     "ini": 130.12,
+     "fim": 130.38,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 130.38,
+     "fim": 130.62,
+     "p": 1.0
+    },
+    {
+     "w": "Oklahoma.",
+     "ini": 130.62,
+     "fim": 131.02,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 131.48,
+   "fim": 132.54,
+   "texto": "Foram feitas 15.",
+   "palavras": [
+    {
+     "w": "Foram",
+     "ini": 131.48,
+     "fim": 131.74,
+     "p": 0.97
+    },
+    {
+     "w": "feitas",
+     "ini": 131.74,
+     "fim": 132.06,
+     "p": 0.99
+    },
+    {
+     "w": "15.",
+     "ini": 132.06,
+     "fim": 132.54,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 133.08,
+   "fim": 135.86,
+   "texto": "E ela nasceu com um objetivo declarado.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 133.08,
+     "fim": 133.26,
+     "p": 0.9
+    },
+    {
+     "w": "ela",
+     "ini": 133.26,
+     "fim": 133.4,
+     "p": 0.99
+    },
+    {
+     "w": "nasceu",
+     "ini": 133.4,
+     "fim": 133.84,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 133.84,
+     "fim": 134.08,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 134.08,
+     "fim": 134.32,
+     "p": 0.99
+    },
+    {
+     "w": "objetivo",
+     "ini": 134.32,
+     "fim": 134.8,
+     "p": 0.99
+    },
+    {
+     "w": "declarado.",
+     "ini": 134.8,
+     "fim": 135.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 135.86,
+   "fim": 137.06,
+   "texto": "Assustar.",
+   "palavras": [
+    {
+     "w": "Assustar.",
+     "ini": 135.86,
+     "fim": 137.06,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 137.4,
+   "fim": 139.38,
+   "texto": "Era a véspera da invasão do Iraque.",
+   "palavras": [
+    {
+     "w": "Era",
+     "ini": 137.4,
+     "fim": 137.6,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 137.6,
+     "fim": 137.72,
+     "p": 0.95
+    },
+    {
+     "w": "véspera",
+     "ini": 137.72,
+     "fim": 138.26,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 138.26,
+     "fim": 138.38,
+     "p": 1.0
+    },
+    {
+     "w": "invasão",
+     "ini": 138.38,
+     "fim": 138.82,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 138.82,
+     "fim": 138.94,
+     "p": 0.98
+    },
+    {
+     "w": "Iraque.",
+     "ini": 138.94,
+     "fim": 139.38,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 139.72,
+   "fim": 145.14,
+   "texto": "O secretário de defesa da época, Donald Rumsfeld, disse que a meta era criar uma pressão tão",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 139.72,
+     "fim": 139.8,
+     "p": 0.99
+    },
+    {
+     "w": "secretário",
+     "ini": 139.8,
+     "fim": 140.28,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 140.28,
+     "fim": 140.42,
+     "p": 0.99
+    },
+    {
+     "w": "defesa",
+     "ini": 140.42,
+     "fim": 140.84,
+     "p": 0.9
+    },
+    {
+     "w": "da",
+     "ini": 140.84,
+     "fim": 141.0,
+     "p": 0.99
+    },
+    {
+     "w": "época,",
+     "ini": 141.0,
+     "fim": 141.36,
+     "p": 1.0
+    },
+    {
+     "w": "Donald",
+     "ini": 141.64,
+     "fim": 141.86,
+     "p": 0.99
+    },
+    {
+     "w": "Rumsfeld,",
+     "ini": 141.86,
+     "fim": 142.54,
+     "p": 0.94
+    },
+    {
+     "w": "disse",
+     "ini": 142.8,
+     "fim": 142.98,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 142.98,
+     "fim": 143.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 143.16,
+     "fim": 143.26,
+     "p": 0.99
+    },
+    {
+     "w": "meta",
+     "ini": 143.26,
+     "fim": 143.58,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 143.58,
+     "fim": 143.86,
+     "p": 1.0
+    },
+    {
+     "w": "criar",
+     "ini": 143.86,
+     "fim": 144.14,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 144.14,
+     "fim": 144.36,
+     "p": 1.0
+    },
+    {
+     "w": "pressão",
+     "ini": 144.36,
+     "fim": 144.8,
+     "p": 0.99
+    },
+    {
+     "w": "tão",
+     "ini": 144.8,
+     "fim": 145.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 145.14,
+   "fim": 147.56,
+   "texto": "grande que Saddam Hussein cooperasse.",
+   "palavras": [
+    {
+     "w": "grande",
+     "ini": 145.14,
+     "fim": 145.62,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 145.62,
+     "fim": 145.94,
+     "p": 0.93
+    },
+    {
+     "w": "Saddam",
+     "ini": 145.94,
+     "fim": 146.32,
+     "p": 0.84
+    },
+    {
+     "w": "Hussein",
+     "ini": 146.32,
+     "fim": 146.7,
+     "p": 0.98
+    },
+    {
+     "w": "cooperasse.",
+     "ini": 146.7,
+     "fim": 147.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 148.08,
+   "fim": 149.96,
+   "texto": "No Iraque, ela não foi usada.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 148.08,
+     "fim": 148.24,
+     "p": 0.99
+    },
+    {
+     "w": "Iraque,",
+     "ini": 148.24,
+     "fim": 148.68,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 148.82,
+     "fim": 149.0,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 149.0,
+     "fim": 149.28,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 149.28,
+     "fim": 149.52,
+     "p": 1.0
+    },
+    {
+     "w": "usada.",
+     "ini": 149.52,
+     "fim": 149.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 150.26,
+   "fim": 152.18,
+   "texto": "Ficou 14 anos guardada.",
+   "palavras": [
+    {
+     "w": "Ficou",
+     "ini": 150.26,
+     "fim": 150.52,
+     "p": 0.99
+    },
+    {
+     "w": "14",
+     "ini": 150.52,
+     "fim": 150.98,
+     "p": 0.96
+    },
+    {
+     "w": "anos",
+     "ini": 150.98,
+     "fim": 151.5,
+     "p": 1.0
+    },
+    {
+     "w": "guardada.",
+     "ini": 151.5,
+     "fim": 152.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 152.46,
+   "fim": 157.86,
+   "texto": "Até 13 de abril de 2017, no Afeganistão, no primeiro governo Trump.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 152.46,
+     "fim": 152.74,
+     "p": 1.0
+    },
+    {
+     "w": "13",
+     "ini": 152.74,
+     "fim": 153.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 153.26,
+     "fim": 153.46,
+     "p": 1.0
+    },
+    {
+     "w": "abril",
+     "ini": 153.46,
+     "fim": 153.8,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 153.8,
+     "fim": 153.94,
+     "p": 0.99
+    },
+    {
+     "w": "2017,",
+     "ini": 153.94,
+     "fim": 154.94,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 155.34,
+     "fim": 155.46,
+     "p": 0.98
+    },
+    {
+     "w": "Afeganistão,",
+     "ini": 155.46,
+     "fim": 156.16,
+     "p": 0.91
+    },
+    {
+     "w": "no",
+     "ini": 156.44,
+     "fim": 156.5,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 156.5,
+     "fim": 156.96,
+     "p": 0.95
+    },
+    {
+     "w": "governo",
+     "ini": 156.96,
+     "fim": 157.32,
+     "p": 0.99
+    },
+    {
+     "w": "Trump.",
+     "ini": 157.32,
+     "fim": 157.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 158.28,
+   "fim": 163.38,
+   "texto": "O alvo era um complexo de túneis do Estado islâmico, num vale da província de Nangarhar.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 158.28,
+     "fim": 158.42,
+     "p": 0.99
+    },
+    {
+     "w": "alvo",
+     "ini": 158.42,
+     "fim": 158.74,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 158.74,
+     "fim": 158.98,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 158.98,
+     "fim": 159.08,
+     "p": 0.98
+    },
+    {
+     "w": "complexo",
+     "ini": 159.08,
+     "fim": 159.66,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 159.66,
+     "fim": 159.78,
+     "p": 1.0
+    },
+    {
+     "w": "túneis",
+     "ini": 159.78,
+     "fim": 160.22,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 160.22,
+     "fim": 160.34,
+     "p": 0.99
+    },
+    {
+     "w": "Estado",
+     "ini": 160.34,
+     "fim": 160.66,
+     "p": 0.8
+    },
+    {
+     "w": "islâmico,",
+     "ini": 160.66,
+     "fim": 161.32,
+     "p": 0.82
+    },
+    {
+     "w": "num",
+     "ini": 161.46,
+     "fim": 161.6,
+     "p": 0.91
+    },
+    {
+     "w": "vale",
+     "ini": 161.6,
+     "fim": 161.92,
+     "p": 0.87
+    },
+    {
+     "w": "da",
+     "ini": 161.92,
+     "fim": 162.1,
+     "p": 0.99
+    },
+    {
+     "w": "província",
+     "ini": 162.1,
+     "fim": 162.62,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 162.62,
+     "fim": 162.76,
+     "p": 1.0
+    },
+    {
+     "w": "Nangarhar.",
+     "ini": 162.76,
+     "fim": 163.38,
+     "p": 0.78
+    }
+   ]
+  }
+ ]
+}

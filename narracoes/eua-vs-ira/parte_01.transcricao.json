@@ -1,0 +1,931 @@
+{
+ "texto": "noite de 1º de janeiro de 2027. O mundo ainda guardava os enfeites do ano novo. No Irã, já era madrugada de sábado. Explosões em Tehran, em Mashhad, em Isfahan, em Qom. A imprensa contou explosões em pelo menos 12 cidades. No meio desse ataque, segundo oficiais americanos ouvidos pela CNN e pelo site Axios, um avião de carga abriu a rampa traseira e soltou a bomba não nuclear mais potente que os Estados Unidos já usaram em combate. Ela tem um apelido, a mãe de todas as bombas. Na mesma noite, Donald Trump explicou o ataque com um número, 47 anos. É o tempo que, segundo ele, o Irã ataca os Estados Unidos. Só que no Irã, a conta é outra. Lá, essa história tem 73 anos. E a diferença entre esses dois números explica quase tudo.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.92,
+   "texto": "noite de 1º de janeiro de 2027.",
+   "palavras": [
+    {
+     "w": "noite",
+     "ini": 0.0,
+     "fim": 0.32,
+     "p": 0.53
+    },
+    {
+     "w": "de",
+     "ini": 0.32,
+     "fim": 0.58,
+     "p": 0.96
+    },
+    {
+     "w": "1º",
+     "ini": 0.58,
+     "fim": 1.16,
+     "p": 0.6
+    },
+    {
+     "w": "de",
+     "ini": 1.16,
+     "fim": 1.28,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 1.28,
+     "fim": 1.78,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 1.78,
+     "fim": 1.92,
+     "p": 0.99
+    },
+    {
+     "w": "2027.",
+     "ini": 1.92,
+     "fim": 2.92,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 3.56,
+   "fim": 6.26,
+   "texto": "O mundo ainda guardava os enfeites do ano novo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 3.56,
+     "fim": 3.74,
+     "p": 0.97
+    },
+    {
+     "w": "mundo",
+     "ini": 3.74,
+     "fim": 4.04,
+     "p": 0.99
+    },
+    {
+     "w": "ainda",
+     "ini": 4.04,
+     "fim": 4.3,
+     "p": 0.99
+    },
+    {
+     "w": "guardava",
+     "ini": 4.3,
+     "fim": 4.92,
+     "p": 0.79
+    },
+    {
+     "w": "os",
+     "ini": 4.92,
+     "fim": 5.12,
+     "p": 0.98
+    },
+    {
+     "w": "enfeites",
+     "ini": 5.12,
+     "fim": 5.62,
+     "p": 0.88
+    },
+    {
+     "w": "do",
+     "ini": 5.62,
+     "fim": 5.82,
+     "p": 0.98
+    },
+    {
+     "w": "ano",
+     "ini": 5.82,
+     "fim": 5.92,
+     "p": 0.79
+    },
+    {
+     "w": "novo.",
+     "ini": 5.92,
+     "fim": 6.26,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 6.76,
+   "fim": 9.16,
+   "texto": "No Irã, já era madrugada de sábado.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 6.76,
+     "fim": 6.94,
+     "p": 0.97
+    },
+    {
+     "w": "Irã,",
+     "ini": 6.94,
+     "fim": 7.18,
+     "p": 0.8
+    },
+    {
+     "w": "já",
+     "ini": 7.56,
+     "fim": 7.78,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 7.78,
+     "fim": 7.9,
+     "p": 0.99
+    },
+    {
+     "w": "madrugada",
+     "ini": 7.9,
+     "fim": 8.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 8.48,
+     "fim": 8.68,
+     "p": 1.0
+    },
+    {
+     "w": "sábado.",
+     "ini": 8.68,
+     "fim": 9.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.68,
+   "fim": 13.72,
+   "texto": "Explosões em Tehran, em Mashhad, em Isfahan, em Qom.",
+   "palavras": [
+    {
+     "w": "Explosões",
+     "ini": 9.68,
+     "fim": 10.3,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 10.3,
+     "fim": 10.58,
+     "p": 0.6
+    },
+    {
+     "w": "Tehran,",
+     "ini": 10.58,
+     "fim": 11.0,
+     "p": 0.86
+    },
+    {
+     "w": "em",
+     "ini": 11.36,
+     "fim": 11.42,
+     "p": 0.96
+    },
+    {
+     "w": "Mashhad,",
+     "ini": 11.42,
+     "fim": 11.94,
+     "p": 0.78
+    },
+    {
+     "w": "em",
+     "ini": 12.24,
+     "fim": 12.4,
+     "p": 1.0
+    },
+    {
+     "w": "Isfahan,",
+     "ini": 12.4,
+     "fim": 12.88,
+     "p": 0.81
+    },
+    {
+     "w": "em",
+     "ini": 13.26,
+     "fim": 13.36,
+     "p": 0.99
+    },
+    {
+     "w": "Qom.",
+     "ini": 13.36,
+     "fim": 13.72,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 14.18,
+   "fim": 17.56,
+   "texto": "A imprensa contou explosões em pelo menos 12 cidades.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 14.18,
+     "fim": 14.3,
+     "p": 0.99
+    },
+    {
+     "w": "imprensa",
+     "ini": 14.3,
+     "fim": 14.78,
+     "p": 0.97
+    },
+    {
+     "w": "contou",
+     "ini": 14.78,
+     "fim": 15.14,
+     "p": 0.99
+    },
+    {
+     "w": "explosões",
+     "ini": 15.14,
+     "fim": 15.74,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 15.74,
+     "fim": 15.98,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 15.98,
+     "fim": 16.16,
+     "p": 0.99
+    },
+    {
+     "w": "menos",
+     "ini": 16.16,
+     "fim": 16.46,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 16.46,
+     "fim": 16.92,
+     "p": 0.94
+    },
+    {
+     "w": "cidades.",
+     "ini": 16.92,
+     "fim": 17.56,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 18.14,
+   "fim": 24.18,
+   "texto": "No meio desse ataque, segundo oficiais americanos ouvidos pela CNN e pelo site Axios,",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 18.14,
+     "fim": 18.32,
+     "p": 0.99
+    },
+    {
+     "w": "meio",
+     "ini": 18.32,
+     "fim": 18.6,
+     "p": 1.0
+    },
+    {
+     "w": "desse",
+     "ini": 18.6,
+     "fim": 18.84,
+     "p": 0.89
+    },
+    {
+     "w": "ataque,",
+     "ini": 18.84,
+     "fim": 19.3,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 19.62,
+     "fim": 19.86,
+     "p": 1.0
+    },
+    {
+     "w": "oficiais",
+     "ini": 19.86,
+     "fim": 20.52,
+     "p": 0.97
+    },
+    {
+     "w": "americanos",
+     "ini": 20.52,
+     "fim": 21.14,
+     "p": 0.98
+    },
+    {
+     "w": "ouvidos",
+     "ini": 21.14,
+     "fim": 21.72,
+     "p": 0.95
+    },
+    {
+     "w": "pela",
+     "ini": 21.72,
+     "fim": 21.96,
+     "p": 0.98
+    },
+    {
+     "w": "CNN",
+     "ini": 21.96,
+     "fim": 22.56,
+     "p": 0.77
+    },
+    {
+     "w": "e",
+     "ini": 22.56,
+     "fim": 23.14,
+     "p": 0.97
+    },
+    {
+     "w": "pelo",
+     "ini": 23.14,
+     "fim": 23.32,
+     "p": 0.98
+    },
+    {
+     "w": "site",
+     "ini": 23.32,
+     "fim": 23.6,
+     "p": 0.97
+    },
+    {
+     "w": "Axios,",
+     "ini": 23.6,
+     "fim": 24.18,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 24.52,
+   "fim": 27.12,
+   "texto": "um avião de carga abriu a rampa traseira",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 24.52,
+     "fim": 24.62,
+     "p": 0.99
+    },
+    {
+     "w": "avião",
+     "ini": 24.62,
+     "fim": 24.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 24.96,
+     "fim": 25.2,
+     "p": 0.98
+    },
+    {
+     "w": "carga",
+     "ini": 25.2,
+     "fim": 25.54,
+     "p": 1.0
+    },
+    {
+     "w": "abriu",
+     "ini": 25.54,
+     "fim": 26.22,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 26.22,
+     "fim": 26.32,
+     "p": 0.99
+    },
+    {
+     "w": "rampa",
+     "ini": 26.32,
+     "fim": 26.6,
+     "p": 0.96
+    },
+    {
+     "w": "traseira",
+     "ini": 26.6,
+     "fim": 27.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.12,
+   "fim": 32.94,
+   "texto": "e soltou a bomba não nuclear mais potente que os Estados Unidos já usaram em combate.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 27.12,
+     "fim": 27.54,
+     "p": 0.84
+    },
+    {
+     "w": "soltou",
+     "ini": 27.54,
+     "fim": 27.86,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 27.86,
+     "fim": 28.0,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 28.0,
+     "fim": 28.42,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 28.42,
+     "fim": 28.76,
+     "p": 0.95
+    },
+    {
+     "w": "nuclear",
+     "ini": 28.76,
+     "fim": 29.22,
+     "p": 0.75
+    },
+    {
+     "w": "mais",
+     "ini": 29.22,
+     "fim": 29.8,
+     "p": 0.99
+    },
+    {
+     "w": "potente",
+     "ini": 29.8,
+     "fim": 30.34,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 30.34,
+     "fim": 30.56,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 30.56,
+     "fim": 30.68,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 30.68,
+     "fim": 31.0,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos",
+     "ini": 31.0,
+     "fim": 31.5,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 31.5,
+     "fim": 31.84,
+     "p": 1.0
+    },
+    {
+     "w": "usaram",
+     "ini": 31.84,
+     "fim": 32.28,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 32.28,
+     "fim": 32.46,
+     "p": 1.0
+    },
+    {
+     "w": "combate.",
+     "ini": 32.46,
+     "fim": 32.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 33.14,
+   "fim": 36.56,
+   "texto": "Ela tem um apelido, a mãe de todas as bombas.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 33.14,
+     "fim": 33.52,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 33.52,
+     "fim": 33.74,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 33.74,
+     "fim": 33.86,
+     "p": 0.92
+    },
+    {
+     "w": "apelido,",
+     "ini": 33.86,
+     "fim": 34.32,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 34.78,
+     "fim": 34.84,
+     "p": 0.86
+    },
+    {
+     "w": "mãe",
+     "ini": 34.84,
+     "fim": 35.16,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 35.16,
+     "fim": 35.4,
+     "p": 1.0
+    },
+    {
+     "w": "todas",
+     "ini": 35.4,
+     "fim": 35.76,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 35.76,
+     "fim": 36.16,
+     "p": 1.0
+    },
+    {
+     "w": "bombas.",
+     "ini": 36.16,
+     "fim": 36.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 37.04,
+   "fim": 42.28,
+   "texto": "Na mesma noite, Donald Trump explicou o ataque com um número, 47 anos.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 37.04,
+     "fim": 37.22,
+     "p": 0.99
+    },
+    {
+     "w": "mesma",
+     "ini": 37.22,
+     "fim": 37.46,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 37.46,
+     "fim": 37.88,
+     "p": 1.0
+    },
+    {
+     "w": "Donald",
+     "ini": 38.26,
+     "fim": 38.42,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 38.42,
+     "fim": 38.86,
+     "p": 1.0
+    },
+    {
+     "w": "explicou",
+     "ini": 38.86,
+     "fim": 39.36,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 39.36,
+     "fim": 39.5,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 39.5,
+     "fim": 39.78,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 39.78,
+     "fim": 40.12,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 40.12,
+     "fim": 40.3,
+     "p": 0.97
+    },
+    {
+     "w": "número,",
+     "ini": 40.3,
+     "fim": 40.64,
+     "p": 1.0
+    },
+    {
+     "w": "47",
+     "ini": 40.98,
+     "fim": 41.76,
+     "p": 0.97
+    },
+    {
+     "w": "anos.",
+     "ini": 41.76,
+     "fim": 42.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.74,
+   "fim": 46.46,
+   "texto": "É o tempo que, segundo ele, o Irã ataca os Estados Unidos.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 42.74,
+     "fim": 42.88,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 42.88,
+     "fim": 42.98,
+     "p": 0.99
+    },
+    {
+     "w": "tempo",
+     "ini": 42.98,
+     "fim": 43.24,
+     "p": 1.0
+    },
+    {
+     "w": "que,",
+     "ini": 43.24,
+     "fim": 43.56,
+     "p": 0.98
+    },
+    {
+     "w": "segundo",
+     "ini": 43.68,
+     "fim": 44.02,
+     "p": 1.0
+    },
+    {
+     "w": "ele,",
+     "ini": 44.02,
+     "fim": 44.36,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 44.72,
+     "fim": 44.8,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 44.8,
+     "fim": 45.02,
+     "p": 0.65
+    },
+    {
+     "w": "ataca",
+     "ini": 45.02,
+     "fim": 45.54,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 45.54,
+     "fim": 45.72,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 45.72,
+     "fim": 46.02,
+     "p": 0.97
+    },
+    {
+     "w": "Unidos.",
+     "ini": 46.02,
+     "fim": 46.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.96,
+   "fim": 48.86,
+   "texto": "Só que no Irã, a conta é outra.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 46.96,
+     "fim": 47.18,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 47.18,
+     "fim": 47.3,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 47.3,
+     "fim": 47.42,
+     "p": 0.86
+    },
+    {
+     "w": "Irã,",
+     "ini": 47.42,
+     "fim": 47.74,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 48.04,
+     "fim": 48.14,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 48.14,
+     "fim": 48.38,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 48.38,
+     "fim": 48.54,
+     "p": 1.0
+    },
+    {
+     "w": "outra.",
+     "ini": 48.54,
+     "fim": 48.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 49.34,
+   "fim": 52.28,
+   "texto": "Lá, essa história tem 73 anos.",
+   "palavras": [
+    {
+     "w": "Lá,",
+     "ini": 49.34,
+     "fim": 49.58,
+     "p": 0.87
+    },
+    {
+     "w": "essa",
+     "ini": 49.94,
+     "fim": 50.08,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 50.08,
+     "fim": 50.54,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 50.54,
+     "fim": 50.8,
+     "p": 1.0
+    },
+    {
+     "w": "73",
+     "ini": 50.8,
+     "fim": 51.64,
+     "p": 0.97
+    },
+    {
+     "w": "anos.",
+     "ini": 51.64,
+     "fim": 52.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.7,
+   "fim": 56.44,
+   "texto": "E a diferença entre esses dois números explica quase tudo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 52.7,
+     "fim": 52.86,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 52.86,
+     "fim": 52.92,
+     "p": 0.99
+    },
+    {
+     "w": "diferença",
+     "ini": 52.92,
+     "fim": 53.3,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 53.3,
+     "fim": 53.74,
+     "p": 1.0
+    },
+    {
+     "w": "esses",
+     "ini": 53.74,
+     "fim": 53.98,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 53.98,
+     "fim": 54.3,
+     "p": 0.98
+    },
+    {
+     "w": "números",
+     "ini": 54.3,
+     "fim": 54.78,
+     "p": 1.0
+    },
+    {
+     "w": "explica",
+     "ini": 54.78,
+     "fim": 55.58,
+     "p": 0.97
+    },
+    {
+     "w": "quase",
+     "ini": 55.58,
+     "fim": 56.04,
+     "p": 0.98
+    },
+    {
+     "w": "tudo.",
+     "ini": 56.04,
+     "fim": 56.44,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

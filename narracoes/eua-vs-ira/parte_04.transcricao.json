@@ -1,0 +1,36 @@
+{
+ "texto": "E o Irã respondeu?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.34,
+   "texto": "E o Irã respondeu?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.68
+    },
+    {
+     "w": "o",
+     "ini": 0.18,
+     "fim": 0.28,
+     "p": 0.87
+    },
+    {
+     "w": "Irã",
+     "ini": 0.28,
+     "fim": 0.58,
+     "p": 0.42
+    },
+    {
+     "w": "respondeu?",
+     "ini": 0.58,
+     "fim": 1.34,
+     "p": 0.82
+    }
+   ]
+  }
+ ]
+}

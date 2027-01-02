@@ -1,0 +1,109 @@
+{
+ "texto": "Mas o Irã esconde o programa nuclear de baixo de montanha. Essa bomba chega lá?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.12,
+   "texto": "Mas o Irã esconde o programa nuclear de baixo de montanha.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.77
+    },
+    {
+     "w": "o",
+     "ini": 0.24,
+     "fim": 0.4,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 0.4,
+     "fim": 0.7,
+     "p": 0.83
+    },
+    {
+     "w": "esconde",
+     "ini": 0.7,
+     "fim": 1.12,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 1.12,
+     "fim": 1.18,
+     "p": 0.97
+    },
+    {
+     "w": "programa",
+     "ini": 1.18,
+     "fim": 1.48,
+     "p": 0.95
+    },
+    {
+     "w": "nuclear",
+     "ini": 1.48,
+     "fim": 2.0,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 2.0,
+     "fim": 2.2,
+     "p": 0.5
+    },
+    {
+     "w": "baixo",
+     "ini": 2.2,
+     "fim": 2.42,
+     "p": 0.82
+    },
+    {
+     "w": "de",
+     "ini": 2.42,
+     "fim": 2.6,
+     "p": 0.99
+    },
+    {
+     "w": "montanha.",
+     "ini": 2.6,
+     "fim": 3.12,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 3.4,
+   "fim": 4.6,
+   "texto": "Essa bomba chega lá?",
+   "palavras": [
+    {
+     "w": "Essa",
+     "ini": 3.4,
+     "fim": 3.7,
+     "p": 0.97
+    },
+    {
+     "w": "bomba",
+     "ini": 3.7,
+     "fim": 4.16,
+     "p": 0.99
+    },
+    {
+     "w": "chega",
+     "ini": 4.16,
+     "fim": 4.36,
+     "p": 0.97
+    },
+    {
+     "w": "lá?",
+     "ini": 4.36,
+     "fim": 4.6,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

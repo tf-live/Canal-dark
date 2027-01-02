@@ -1,0 +1,48 @@
+{
+ "texto": "Por que esse estreito importa tanto?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.92,
+   "texto": "Por que esse estreito importa tanto?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 0.0,
+     "fim": 0.22,
+     "p": 0.46
+    },
+    {
+     "w": "que",
+     "ini": 0.22,
+     "fim": 0.42,
+     "p": 0.97
+    },
+    {
+     "w": "esse",
+     "ini": 0.42,
+     "fim": 0.66,
+     "p": 0.95
+    },
+    {
+     "w": "estreito",
+     "ini": 0.66,
+     "fim": 1.12,
+     "p": 0.97
+    },
+    {
+     "w": "importa",
+     "ini": 1.12,
+     "fim": 1.44,
+     "p": 0.99
+    },
+    {
+     "w": "tanto?",
+     "ini": 1.44,
+     "fim": 1.92,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

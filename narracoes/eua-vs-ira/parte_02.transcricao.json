@@ -1,0 +1,66 @@
+{
+ "texto": "Por que atacar agora? E que bomba é essa?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.8,
+   "texto": "Por que atacar agora? E que bomba é essa?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.67
+    },
+    {
+     "w": "que",
+     "ini": 0.2,
+     "fim": 0.4,
+     "p": 0.98
+    },
+    {
+     "w": "atacar",
+     "ini": 0.4,
+     "fim": 0.82,
+     "p": 0.97
+    },
+    {
+     "w": "agora?",
+     "ini": 0.82,
+     "fim": 1.22,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 1.56,
+     "fim": 1.82,
+     "p": 0.89
+    },
+    {
+     "w": "que",
+     "ini": 1.82,
+     "fim": 1.94,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 1.94,
+     "fim": 2.44,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 2.44,
+     "fim": 2.52,
+     "p": 0.99
+    },
+    {
+     "w": "essa?",
+     "ini": 2.52,
+     "fim": 2.8,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

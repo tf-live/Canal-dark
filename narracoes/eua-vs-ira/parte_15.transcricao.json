@@ -1,0 +1,1837 @@
+{
+ "texto": "porque é um corredor de mar apertado, por onde passava um quinto do petróleo do mundo. Com ele travado, o barril passou de 120 dólares. Para a agência internacional de energia, foi a maior interrupção de oferta da história do mercado de petróleo. Em abril veio uma trégua, costurada pelo Paquistão. dias depois, as conversas travaram e a Marinha Americana passou a bloquear os portos iranianos. Em junho, veio um acordo preliminar de 14 pontos, que Trump assinou no Palácio de Versales. Previa o fim desse bloqueio, ormoso aberto e um fundo de 300 bilhões de dólares para reconstruir o Irã. Durou três semanas. Cada lado conta de um jeito. Washington diz que o Irã voltou a atacar navios comerciais. Tehran diz que Israel continuou bombardeando o Líbano e que os americanos trouxeram as sanções de volta. Em 8 de julho, Trump declarou o acordo morto. O segundo semestre foi uma guerra em fogo baixo. O bloqueio voltou. Petroleiros atacados. 9 mil soldados americanos a mais na região. Em novembro, os americanos foram azurnas. O partido de Trump perdeu o controle do Congresso. O próprio vice-presidente, J. D. Vance, ligou a derrota à impopularidade da guerra. Em dezembro, o Irã atingiu pelo menos oito petroleiros num só dia, segundo fontes de segurança marítima ouvidas pela Reuters. Foi o maior número desde o começo da guerra. E no dia 31, perguntaram a Trump se vinha um ataque. Ele respondeu que não era iminente. Segundo um funcionário americano ouvido pelo Axios, foi naquela mesma noite que ele decidiu atacar de novo. Repare numa coisa. Em quase toda a data dessa história, aparece um terceiro país, Israel.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.52,
+   "texto": "porque é um corredor de mar apertado, por onde passava um quinto do petróleo do mundo.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 0.0,
+     "fim": 0.3,
+     "p": 0.63
+    },
+    {
+     "w": "é",
+     "ini": 0.3,
+     "fim": 0.42,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 0.42,
+     "fim": 0.52,
+     "p": 1.0
+    },
+    {
+     "w": "corredor",
+     "ini": 0.52,
+     "fim": 0.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 0.9,
+     "fim": 1.08,
+     "p": 1.0
+    },
+    {
+     "w": "mar",
+     "ini": 1.08,
+     "fim": 1.36,
+     "p": 1.0
+    },
+    {
+     "w": "apertado,",
+     "ini": 1.36,
+     "fim": 2.44,
+     "p": 0.83
+    },
+    {
+     "w": "por",
+     "ini": 2.64,
+     "fim": 2.88,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 2.88,
+     "fim": 3.04,
+     "p": 1.0
+    },
+    {
+     "w": "passava",
+     "ini": 3.04,
+     "fim": 3.58,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 3.58,
+     "fim": 3.92,
+     "p": 0.7
+    },
+    {
+     "w": "quinto",
+     "ini": 3.92,
+     "fim": 4.38,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 4.38,
+     "fim": 4.56,
+     "p": 0.99
+    },
+    {
+     "w": "petróleo",
+     "ini": 4.56,
+     "fim": 5.0,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 5.0,
+     "fim": 5.16,
+     "p": 0.99
+    },
+    {
+     "w": "mundo.",
+     "ini": 5.16,
+     "fim": 5.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 5.92,
+   "fim": 9.46,
+   "texto": "Com ele travado, o barril passou de 120 dólares.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 5.92,
+     "fim": 6.14,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 6.14,
+     "fim": 6.34,
+     "p": 1.0
+    },
+    {
+     "w": "travado,",
+     "ini": 6.34,
+     "fim": 6.9,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.26,
+     "fim": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "barril",
+     "ini": 7.3,
+     "fim": 7.52,
+     "p": 0.93
+    },
+    {
+     "w": "passou",
+     "ini": 7.52,
+     "fim": 7.82,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.82,
+     "fim": 8.06,
+     "p": 0.99
+    },
+    {
+     "w": "120",
+     "ini": 8.06,
+     "fim": 8.9,
+     "p": 0.78
+    },
+    {
+     "w": "dólares.",
+     "ini": 8.9,
+     "fim": 9.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 10.02,
+   "fim": 16.14,
+   "texto": "Para a agência internacional de energia, foi a maior interrupção de oferta da história do mercado de petróleo.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 10.02,
+     "fim": 10.2,
+     "p": 0.76
+    },
+    {
+     "w": "a",
+     "ini": 10.2,
+     "fim": 10.32,
+     "p": 0.95
+    },
+    {
+     "w": "agência",
+     "ini": 10.32,
+     "fim": 10.6,
+     "p": 0.83
+    },
+    {
+     "w": "internacional",
+     "ini": 10.6,
+     "fim": 11.3,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 11.3,
+     "fim": 11.48,
+     "p": 1.0
+    },
+    {
+     "w": "energia,",
+     "ini": 11.48,
+     "fim": 11.88,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 12.2,
+     "fim": 12.44,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 12.44,
+     "fim": 12.54,
+     "p": 1.0
+    },
+    {
+     "w": "maior",
+     "ini": 12.54,
+     "fim": 12.9,
+     "p": 1.0
+    },
+    {
+     "w": "interrupção",
+     "ini": 12.9,
+     "fim": 13.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 13.62,
+     "fim": 13.76,
+     "p": 1.0
+    },
+    {
+     "w": "oferta",
+     "ini": 13.76,
+     "fim": 14.14,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 14.14,
+     "fim": 14.36,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 14.36,
+     "fim": 14.88,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 14.88,
+     "fim": 15.1,
+     "p": 1.0
+    },
+    {
+     "w": "mercado",
+     "ini": 15.1,
+     "fim": 15.46,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 15.46,
+     "fim": 15.64,
+     "p": 0.85
+    },
+    {
+     "w": "petróleo.",
+     "ini": 15.64,
+     "fim": 16.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.7,
+   "fim": 19.84,
+   "texto": "Em abril veio uma trégua, costurada pelo Paquistão.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 16.7,
+     "fim": 16.82,
+     "p": 1.0
+    },
+    {
+     "w": "abril",
+     "ini": 16.82,
+     "fim": 17.2,
+     "p": 0.96
+    },
+    {
+     "w": "veio",
+     "ini": 17.2,
+     "fim": 17.62,
+     "p": 0.62
+    },
+    {
+     "w": "uma",
+     "ini": 17.62,
+     "fim": 17.84,
+     "p": 1.0
+    },
+    {
+     "w": "trégua,",
+     "ini": 17.84,
+     "fim": 18.3,
+     "p": 0.96
+    },
+    {
+     "w": "costurada",
+     "ini": 18.62,
+     "fim": 19.08,
+     "p": 0.99
+    },
+    {
+     "w": "pelo",
+     "ini": 19.08,
+     "fim": 19.32,
+     "p": 1.0
+    },
+    {
+     "w": "Paquistão.",
+     "ini": 19.32,
+     "fim": 19.84,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 20.3,
+   "fim": 26.16,
+   "texto": "dias depois, as conversas travaram e a Marinha Americana passou a bloquear os portos iranianos.",
+   "palavras": [
+    {
+     "w": "dias",
+     "ini": 20.3,
+     "fim": 20.54,
+     "p": 0.35
+    },
+    {
+     "w": "depois,",
+     "ini": 20.54,
+     "fim": 20.86,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 21.28,
+     "fim": 21.44,
+     "p": 1.0
+    },
+    {
+     "w": "conversas",
+     "ini": 21.44,
+     "fim": 21.94,
+     "p": 1.0
+    },
+    {
+     "w": "travaram",
+     "ini": 21.94,
+     "fim": 22.56,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 22.56,
+     "fim": 22.92,
+     "p": 0.58
+    },
+    {
+     "w": "a",
+     "ini": 22.92,
+     "fim": 23.02,
+     "p": 1.0
+    },
+    {
+     "w": "Marinha",
+     "ini": 23.02,
+     "fim": 23.28,
+     "p": 0.69
+    },
+    {
+     "w": "Americana",
+     "ini": 23.28,
+     "fim": 23.8,
+     "p": 0.86
+    },
+    {
+     "w": "passou",
+     "ini": 23.8,
+     "fim": 24.18,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 24.18,
+     "fim": 24.32,
+     "p": 1.0
+    },
+    {
+     "w": "bloquear",
+     "ini": 24.32,
+     "fim": 24.92,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 24.92,
+     "fim": 25.12,
+     "p": 0.99
+    },
+    {
+     "w": "portos",
+     "ini": 25.12,
+     "fim": 25.5,
+     "p": 0.97
+    },
+    {
+     "w": "iranianos.",
+     "ini": 25.5,
+     "fim": 26.16,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.16,
+   "fim": 32.44,
+   "texto": "Em junho, veio um acordo preliminar de 14 pontos, que Trump assinou no Palácio de Versales.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 26.16,
+     "fim": 26.78,
+     "p": 0.52
+    },
+    {
+     "w": "junho,",
+     "ini": 26.78,
+     "fim": 27.32,
+     "p": 0.94
+    },
+    {
+     "w": "veio",
+     "ini": 27.4,
+     "fim": 27.66,
+     "p": 0.63
+    },
+    {
+     "w": "um",
+     "ini": 27.66,
+     "fim": 27.82,
+     "p": 1.0
+    },
+    {
+     "w": "acordo",
+     "ini": 27.82,
+     "fim": 28.16,
+     "p": 0.99
+    },
+    {
+     "w": "preliminar",
+     "ini": 28.16,
+     "fim": 28.84,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 28.84,
+     "fim": 29.06,
+     "p": 0.99
+    },
+    {
+     "w": "14",
+     "ini": 29.06,
+     "fim": 29.5,
+     "p": 0.98
+    },
+    {
+     "w": "pontos,",
+     "ini": 29.5,
+     "fim": 30.0,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 30.34,
+     "fim": 30.52,
+     "p": 0.98
+    },
+    {
+     "w": "Trump",
+     "ini": 30.52,
+     "fim": 30.78,
+     "p": 0.99
+    },
+    {
+     "w": "assinou",
+     "ini": 30.78,
+     "fim": 31.3,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 31.3,
+     "fim": 31.42,
+     "p": 0.99
+    },
+    {
+     "w": "Palácio",
+     "ini": 31.42,
+     "fim": 31.84,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 31.84,
+     "fim": 31.96,
+     "p": 0.96
+    },
+    {
+     "w": "Versales.",
+     "ini": 31.96,
+     "fim": 32.44,
+     "p": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 32.86,
+   "fim": 40.02,
+   "texto": "Previa o fim desse bloqueio, ormoso aberto e um fundo de 300 bilhões de dólares para reconstruir o Irã.",
+   "palavras": [
+    {
+     "w": "Previa",
+     "ini": 32.86,
+     "fim": 33.3,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 33.3,
+     "fim": 33.48,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 33.48,
+     "fim": 33.76,
+     "p": 1.0
+    },
+    {
+     "w": "desse",
+     "ini": 33.76,
+     "fim": 33.96,
+     "p": 0.94
+    },
+    {
+     "w": "bloqueio,",
+     "ini": 33.96,
+     "fim": 34.54,
+     "p": 0.99
+    },
+    {
+     "w": "ormoso",
+     "ini": 34.84,
+     "fim": 35.26,
+     "p": 0.55
+    },
+    {
+     "w": "aberto",
+     "ini": 35.26,
+     "fim": 35.66,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 35.66,
+     "fim": 36.04,
+     "p": 0.83
+    },
+    {
+     "w": "um",
+     "ini": 36.04,
+     "fim": 36.16,
+     "p": 0.99
+    },
+    {
+     "w": "fundo",
+     "ini": 36.16,
+     "fim": 36.46,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 36.46,
+     "fim": 36.66,
+     "p": 1.0
+    },
+    {
+     "w": "300",
+     "ini": 36.66,
+     "fim": 37.1,
+     "p": 0.87
+    },
+    {
+     "w": "bilhões",
+     "ini": 37.1,
+     "fim": 38.02,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 38.02,
+     "fim": 38.22,
+     "p": 1.0
+    },
+    {
+     "w": "dólares",
+     "ini": 38.22,
+     "fim": 38.64,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 38.64,
+     "fim": 38.9,
+     "p": 0.79
+    },
+    {
+     "w": "reconstruir",
+     "ini": 38.9,
+     "fim": 39.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 39.66,
+     "fim": 39.78,
+     "p": 0.99
+    },
+    {
+     "w": "Irã.",
+     "ini": 39.78,
+     "fim": 40.02,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 40.42,
+   "fim": 41.66,
+   "texto": "Durou três semanas.",
+   "palavras": [
+    {
+     "w": "Durou",
+     "ini": 40.42,
+     "fim": 40.76,
+     "p": 0.94
+    },
+    {
+     "w": "três",
+     "ini": 40.76,
+     "fim": 41.22,
+     "p": 0.63
+    },
+    {
+     "w": "semanas.",
+     "ini": 41.22,
+     "fim": 41.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.28,
+   "fim": 43.76,
+   "texto": "Cada lado conta de um jeito.",
+   "palavras": [
+    {
+     "w": "Cada",
+     "ini": 42.28,
+     "fim": 42.5,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 42.5,
+     "fim": 42.86,
+     "p": 1.0
+    },
+    {
+     "w": "conta",
+     "ini": 42.86,
+     "fim": 43.3,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 43.3,
+     "fim": 43.44,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 43.44,
+     "fim": 43.54,
+     "p": 1.0
+    },
+    {
+     "w": "jeito.",
+     "ini": 43.54,
+     "fim": 43.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.24,
+   "fim": 47.64,
+   "texto": "Washington diz que o Irã voltou a atacar navios comerciais.",
+   "palavras": [
+    {
+     "w": "Washington",
+     "ini": 44.24,
+     "fim": 44.68,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 44.68,
+     "fim": 45.06,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 45.06,
+     "fim": 45.22,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 45.22,
+     "fim": 45.3,
+     "p": 1.0
+    },
+    {
+     "w": "Irã",
+     "ini": 45.3,
+     "fim": 45.54,
+     "p": 0.97
+    },
+    {
+     "w": "voltou",
+     "ini": 45.54,
+     "fim": 46.06,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 46.06,
+     "fim": 46.2,
+     "p": 0.98
+    },
+    {
+     "w": "atacar",
+     "ini": 46.2,
+     "fim": 46.64,
+     "p": 1.0
+    },
+    {
+     "w": "navios",
+     "ini": 46.64,
+     "fim": 46.96,
+     "p": 1.0
+    },
+    {
+     "w": "comerciais.",
+     "ini": 46.96,
+     "fim": 47.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.06,
+   "fim": 54.22,
+   "texto": "Tehran diz que Israel continuou bombardeando o Líbano e que os americanos trouxeram as sanções de volta.",
+   "palavras": [
+    {
+     "w": "Tehran",
+     "ini": 48.06,
+     "fim": 48.5,
+     "p": 0.85
+    },
+    {
+     "w": "diz",
+     "ini": 48.5,
+     "fim": 48.94,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 48.94,
+     "fim": 49.12,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 49.12,
+     "fim": 49.52,
+     "p": 0.99
+    },
+    {
+     "w": "continuou",
+     "ini": 49.52,
+     "fim": 50.22,
+     "p": 0.98
+    },
+    {
+     "w": "bombardeando",
+     "ini": 50.22,
+     "fim": 50.98,
+     "p": 0.86
+    },
+    {
+     "w": "o",
+     "ini": 50.98,
+     "fim": 51.16,
+     "p": 0.98
+    },
+    {
+     "w": "Líbano",
+     "ini": 51.16,
+     "fim": 51.5,
+     "p": 0.82
+    },
+    {
+     "w": "e",
+     "ini": 51.5,
+     "fim": 51.84,
+     "p": 0.57
+    },
+    {
+     "w": "que",
+     "ini": 51.84,
+     "fim": 51.9,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 51.9,
+     "fim": 52.02,
+     "p": 1.0
+    },
+    {
+     "w": "americanos",
+     "ini": 52.02,
+     "fim": 52.6,
+     "p": 0.98
+    },
+    {
+     "w": "trouxeram",
+     "ini": 52.6,
+     "fim": 53.28,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 53.28,
+     "fim": 53.42,
+     "p": 0.67
+    },
+    {
+     "w": "sanções",
+     "ini": 53.42,
+     "fim": 53.78,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 53.78,
+     "fim": 53.94,
+     "p": 1.0
+    },
+    {
+     "w": "volta.",
+     "ini": 53.94,
+     "fim": 54.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.22,
+   "fim": 57.96,
+   "texto": "Em 8 de julho, Trump declarou o acordo morto.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 54.22,
+     "fim": 54.82,
+     "p": 0.74
+    },
+    {
+     "w": "8",
+     "ini": 54.82,
+     "fim": 55.06,
+     "p": 0.88
+    },
+    {
+     "w": "de",
+     "ini": 55.06,
+     "fim": 55.24,
+     "p": 1.0
+    },
+    {
+     "w": "julho,",
+     "ini": 55.24,
+     "fim": 55.66,
+     "p": 0.96
+    },
+    {
+     "w": "Trump",
+     "ini": 55.9,
+     "fim": 56.24,
+     "p": 0.99
+    },
+    {
+     "w": "declarou",
+     "ini": 56.24,
+     "fim": 56.84,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 56.84,
+     "fim": 57.0,
+     "p": 0.97
+    },
+    {
+     "w": "acordo",
+     "ini": 57.0,
+     "fim": 57.3,
+     "p": 0.49
+    },
+    {
+     "w": "morto.",
+     "ini": 57.3,
+     "fim": 57.96,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 58.38,
+   "fim": 61.04,
+   "texto": "O segundo semestre foi uma guerra em fogo baixo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 58.38,
+     "fim": 58.48,
+     "p": 0.47
+    },
+    {
+     "w": "segundo",
+     "ini": 58.48,
+     "fim": 58.74,
+     "p": 0.98
+    },
+    {
+     "w": "semestre",
+     "ini": 58.74,
+     "fim": 59.38,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 59.38,
+     "fim": 59.62,
+     "p": 0.94
+    },
+    {
+     "w": "uma",
+     "ini": 59.62,
+     "fim": 59.8,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 59.8,
+     "fim": 60.2,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 60.2,
+     "fim": 60.4,
+     "p": 1.0
+    },
+    {
+     "w": "fogo",
+     "ini": 60.4,
+     "fim": 60.64,
+     "p": 0.98
+    },
+    {
+     "w": "baixo.",
+     "ini": 60.64,
+     "fim": 61.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 61.42,
+   "fim": 62.36,
+   "texto": "O bloqueio voltou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 61.42,
+     "fim": 61.54,
+     "p": 0.99
+    },
+    {
+     "w": "bloqueio",
+     "ini": 61.54,
+     "fim": 61.94,
+     "p": 0.99
+    },
+    {
+     "w": "voltou.",
+     "ini": 61.94,
+     "fim": 62.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.72,
+   "fim": 63.92,
+   "texto": "Petroleiros atacados.",
+   "palavras": [
+    {
+     "w": "Petroleiros",
+     "ini": 62.72,
+     "fim": 63.26,
+     "p": 0.94
+    },
+    {
+     "w": "atacados.",
+     "ini": 63.26,
+     "fim": 63.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 64.42,
+   "fim": 67.24,
+   "texto": "9 mil soldados americanos a mais na região.",
+   "palavras": [
+    {
+     "w": "9",
+     "ini": 64.42,
+     "fim": 64.74,
+     "p": 0.83
+    },
+    {
+     "w": "mil",
+     "ini": 64.74,
+     "fim": 65.06,
+     "p": 0.77
+    },
+    {
+     "w": "soldados",
+     "ini": 65.06,
+     "fim": 65.52,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 65.52,
+     "fim": 66.3,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 66.3,
+     "fim": 66.42,
+     "p": 0.85
+    },
+    {
+     "w": "mais",
+     "ini": 66.42,
+     "fim": 66.76,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 66.76,
+     "fim": 66.88,
+     "p": 0.99
+    },
+    {
+     "w": "região.",
+     "ini": 66.88,
+     "fim": 67.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.74,
+   "fim": 70.06,
+   "texto": "Em novembro, os americanos foram azurnas.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 67.74,
+     "fim": 67.88,
+     "p": 0.99
+    },
+    {
+     "w": "novembro,",
+     "ini": 67.88,
+     "fim": 68.34,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 68.58,
+     "fim": 68.7,
+     "p": 0.99
+    },
+    {
+     "w": "americanos",
+     "ini": 68.7,
+     "fim": 69.3,
+     "p": 1.0
+    },
+    {
+     "w": "foram",
+     "ini": 69.3,
+     "fim": 69.5,
+     "p": 1.0
+    },
+    {
+     "w": "azurnas.",
+     "ini": 69.5,
+     "fim": 70.06,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 70.46,
+   "fim": 73.16,
+   "texto": "O partido de Trump perdeu o controle do Congresso.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 70.46,
+     "fim": 70.56,
+     "p": 0.99
+    },
+    {
+     "w": "partido",
+     "ini": 70.56,
+     "fim": 70.88,
+     "p": 0.81
+    },
+    {
+     "w": "de",
+     "ini": 70.88,
+     "fim": 71.08,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 71.08,
+     "fim": 71.42,
+     "p": 0.99
+    },
+    {
+     "w": "perdeu",
+     "ini": 71.42,
+     "fim": 72.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 72.08,
+     "fim": 72.16,
+     "p": 0.99
+    },
+    {
+     "w": "controle",
+     "ini": 72.16,
+     "fim": 72.54,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 72.54,
+     "fim": 72.72,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso.",
+     "ini": 72.72,
+     "fim": 73.16,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 73.58,
+   "fim": 79.02,
+   "texto": "O próprio vice-presidente, J. D. Vance, ligou a derrota à impopularidade da guerra.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 73.58,
+     "fim": 73.72,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 73.72,
+     "fim": 74.06,
+     "p": 1.0
+    },
+    {
+     "w": "vice",
+     "ini": 74.06,
+     "fim": 74.4,
+     "p": 0.9
+    },
+    {
+     "w": "-presidente,",
+     "ini": 74.4,
+     "fim": 75.02,
+     "p": 0.95
+    },
+    {
+     "w": "J.",
+     "ini": 75.4,
+     "fim": 75.5,
+     "p": 0.42
+    },
+    {
+     "w": "D.",
+     "ini": 75.58,
+     "fim": 75.72,
+     "p": 0.39
+    },
+    {
+     "w": "Vance,",
+     "ini": 75.86,
+     "fim": 76.06,
+     "p": 0.87
+    },
+    {
+     "w": "ligou",
+     "ini": 76.48,
+     "fim": 76.74,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 76.74,
+     "fim": 76.86,
+     "p": 0.67
+    },
+    {
+     "w": "derrota",
+     "ini": 76.86,
+     "fim": 77.28,
+     "p": 1.0
+    },
+    {
+     "w": "à",
+     "ini": 77.28,
+     "fim": 77.58,
+     "p": 0.93
+    },
+    {
+     "w": "impopularidade",
+     "ini": 77.58,
+     "fim": 78.48,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 78.48,
+     "fim": 78.68,
+     "p": 1.0
+    },
+    {
+     "w": "guerra.",
+     "ini": 78.68,
+     "fim": 79.02,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 79.02,
+   "fim": 87.1,
+   "texto": "Em dezembro, o Irã atingiu pelo menos oito petroleiros num só dia, segundo fontes de segurança marítima ouvidas pela Reuters.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 79.02,
+     "fim": 79.56,
+     "p": 0.72
+    },
+    {
+     "w": "dezembro,",
+     "ini": 79.56,
+     "fim": 80.1,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 80.3,
+     "fim": 80.46,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 80.46,
+     "fim": 80.68,
+     "p": 0.67
+    },
+    {
+     "w": "atingiu",
+     "ini": 80.68,
+     "fim": 81.16,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 81.16,
+     "fim": 81.34,
+     "p": 0.99
+    },
+    {
+     "w": "menos",
+     "ini": 81.34,
+     "fim": 81.62,
+     "p": 1.0
+    },
+    {
+     "w": "oito",
+     "ini": 81.62,
+     "fim": 82.16,
+     "p": 0.76
+    },
+    {
+     "w": "petroleiros",
+     "ini": 82.16,
+     "fim": 82.88,
+     "p": 0.91
+    },
+    {
+     "w": "num",
+     "ini": 82.88,
+     "fim": 83.16,
+     "p": 0.89
+    },
+    {
+     "w": "só",
+     "ini": 83.16,
+     "fim": 83.42,
+     "p": 0.95
+    },
+    {
+     "w": "dia,",
+     "ini": 83.42,
+     "fim": 83.74,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 83.96,
+     "fim": 84.3,
+     "p": 1.0
+    },
+    {
+     "w": "fontes",
+     "ini": 84.3,
+     "fim": 84.8,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 84.8,
+     "fim": 84.92,
+     "p": 1.0
+    },
+    {
+     "w": "segurança",
+     "ini": 84.92,
+     "fim": 85.24,
+     "p": 0.96
+    },
+    {
+     "w": "marítima",
+     "ini": 85.24,
+     "fim": 85.9,
+     "p": 0.99
+    },
+    {
+     "w": "ouvidas",
+     "ini": 85.9,
+     "fim": 86.48,
+     "p": 0.97
+    },
+    {
+     "w": "pela",
+     "ini": 86.48,
+     "fim": 86.68,
+     "p": 1.0
+    },
+    {
+     "w": "Reuters.",
+     "ini": 86.68,
+     "fim": 87.1,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 87.56,
+   "fim": 90.16,
+   "texto": "Foi o maior número desde o começo da guerra.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 87.56,
+     "fim": 87.74,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 87.74,
+     "fim": 87.9,
+     "p": 1.0
+    },
+    {
+     "w": "maior",
+     "ini": 87.9,
+     "fim": 88.18,
+     "p": 1.0
+    },
+    {
+     "w": "número",
+     "ini": 88.18,
+     "fim": 88.7,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 88.7,
+     "fim": 89.1,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 89.1,
+     "fim": 89.3,
+     "p": 1.0
+    },
+    {
+     "w": "começo",
+     "ini": 89.3,
+     "fim": 89.62,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 89.62,
+     "fim": 89.86,
+     "p": 1.0
+    },
+    {
+     "w": "guerra.",
+     "ini": 89.86,
+     "fim": 90.16,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 90.62,
+   "fim": 93.86,
+   "texto": "E no dia 31, perguntaram a Trump se vinha um ataque.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 90.62,
+     "fim": 90.68,
+     "p": 0.92
+    },
+    {
+     "w": "no",
+     "ini": 90.68,
+     "fim": 90.76,
+     "p": 0.85
+    },
+    {
+     "w": "dia",
+     "ini": 90.76,
+     "fim": 90.94,
+     "p": 1.0
+    },
+    {
+     "w": "31,",
+     "ini": 90.94,
+     "fim": 91.5,
+     "p": 1.0
+    },
+    {
+     "w": "perguntaram",
+     "ini": 91.8,
+     "fim": 92.42,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 92.42,
+     "fim": 92.52,
+     "p": 0.97
+    },
+    {
+     "w": "Trump",
+     "ini": 92.52,
+     "fim": 92.84,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 92.84,
+     "fim": 93.12,
+     "p": 1.0
+    },
+    {
+     "w": "vinha",
+     "ini": 93.12,
+     "fim": 93.44,
+     "p": 0.93
+    },
+    {
+     "w": "um",
+     "ini": 93.44,
+     "fim": 93.58,
+     "p": 1.0
+    },
+    {
+     "w": "ataque.",
+     "ini": 93.58,
+     "fim": 93.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 94.38,
+   "fim": 96.4,
+   "texto": "Ele respondeu que não era iminente.",
+   "palavras": [
+    {
+     "w": "Ele",
+     "ini": 94.38,
+     "fim": 94.56,
+     "p": 0.99
+    },
+    {
+     "w": "respondeu",
+     "ini": 94.56,
+     "fim": 95.1,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 95.1,
+     "fim": 95.34,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 95.34,
+     "fim": 95.62,
+     "p": 0.94
+    },
+    {
+     "w": "era",
+     "ini": 95.62,
+     "fim": 95.88,
+     "p": 1.0
+    },
+    {
+     "w": "iminente.",
+     "ini": 95.88,
+     "fim": 96.4,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 96.78,
+   "fim": 103.4,
+   "texto": "Segundo um funcionário americano ouvido pelo Axios, foi naquela mesma noite que ele decidiu atacar de novo.",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 96.78,
+     "fim": 97.24,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 97.24,
+     "fim": 97.4,
+     "p": 0.99
+    },
+    {
+     "w": "funcionário",
+     "ini": 97.4,
+     "fim": 97.9,
+     "p": 1.0
+    },
+    {
+     "w": "americano",
+     "ini": 97.9,
+     "fim": 98.44,
+     "p": 1.0
+    },
+    {
+     "w": "ouvido",
+     "ini": 98.44,
+     "fim": 98.84,
+     "p": 0.79
+    },
+    {
+     "w": "pelo",
+     "ini": 98.84,
+     "fim": 99.02,
+     "p": 1.0
+    },
+    {
+     "w": "Axios,",
+     "ini": 99.02,
+     "fim": 99.56,
+     "p": 0.91
+    },
+    {
+     "w": "foi",
+     "ini": 99.92,
+     "fim": 100.02,
+     "p": 1.0
+    },
+    {
+     "w": "naquela",
+     "ini": 100.02,
+     "fim": 100.36,
+     "p": 0.99
+    },
+    {
+     "w": "mesma",
+     "ini": 100.36,
+     "fim": 100.86,
+     "p": 1.0
+    },
+    {
+     "w": "noite",
+     "ini": 100.86,
+     "fim": 101.36,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 101.36,
+     "fim": 101.76,
+     "p": 0.98
+    },
+    {
+     "w": "ele",
+     "ini": 101.76,
+     "fim": 101.86,
+     "p": 0.95
+    },
+    {
+     "w": "decidiu",
+     "ini": 101.86,
+     "fim": 102.38,
+     "p": 1.0
+    },
+    {
+     "w": "atacar",
+     "ini": 102.38,
+     "fim": 102.92,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 102.92,
+     "fim": 103.08,
+     "p": 1.0
+    },
+    {
+     "w": "novo.",
+     "ini": 103.08,
+     "fim": 103.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 103.4,
+   "fim": 104.88,
+   "texto": "Repare numa coisa.",
+   "palavras": [
+    {
+     "w": "Repare",
+     "ini": 103.4,
+     "fim": 104.32,
+     "p": 0.74
+    },
+    {
+     "w": "numa",
+     "ini": 104.32,
+     "fim": 104.48,
+     "p": 0.38
+    },
+    {
+     "w": "coisa.",
+     "ini": 104.48,
+     "fim": 104.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 105.26,
+   "fim": 110.04,
+   "texto": "Em quase toda a data dessa história, aparece um terceiro país, Israel.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 105.26,
+     "fim": 105.38,
+     "p": 0.97
+    },
+    {
+     "w": "quase",
+     "ini": 105.38,
+     "fim": 105.64,
+     "p": 1.0
+    },
+    {
+     "w": "toda",
+     "ini": 105.64,
+     "fim": 106.06,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 106.06,
+     "fim": 106.24,
+     "p": 0.49
+    },
+    {
+     "w": "data",
+     "ini": 106.24,
+     "fim": 106.56,
+     "p": 1.0
+    },
+    {
+     "w": "dessa",
+     "ini": 106.56,
+     "fim": 106.76,
+     "p": 0.85
+    },
+    {
+     "w": "história,",
+     "ini": 106.76,
+     "fim": 107.24,
+     "p": 1.0
+    },
+    {
+     "w": "aparece",
+     "ini": 107.42,
+     "fim": 107.82,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 107.82,
+     "fim": 108.1,
+     "p": 0.99
+    },
+    {
+     "w": "terceiro",
+     "ini": 108.1,
+     "fim": 108.64,
+     "p": 1.0
+    },
+    {
+     "w": "país,",
+     "ini": 108.64,
+     "fim": 108.92,
+     "p": 0.98
+    },
+    {
+     "w": "Israel.",
+     "ini": 109.48,
+     "fim": 110.04,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

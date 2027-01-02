@@ -1,0 +1,2060 @@
+{
+ "texto": "Até onde se sabe, não tem. O que ele juntou foi o material que leva até ela. Urânio enriquecido. Em 2015, no governo Obama, veio um acordo. O Iran aceitou limitar o programa e abrir as portas a inspetores. Em troca, as sanções caíram. Quem defendia dizia, é a melhor trava possível. Quem criticava dizia, o acordo tem prazo de validade e enche o caixa de um regime perigoso. Trump estava no segundo grupo. Em maio de 2018, tirou os Estados Unidos do acordo. Até ali, os inspetores diziam que o Iran vinha cumprindo. Sem acordo, o Iran acelerou. Passou a enriquecer urânio a 60%. Pra uma usina de energia, bastam uns 5. Pra uma arma, são 90. Em janeiro de 2020, Trump mandou matar o general Qasem Soleimani, o homem que comandava as milícias aliadas do Iran. Em 2024, Iran e Israel trocaram ataques diretos pela primeira vez. E em junho de 2025, veio a guerra dos 12 dias. Israel atacou. E os Estados Unidos entraram. Bolbardeiros B-2 contra Fordou e Natanz, mísseis de cruzeiro contra Esfarran. Trump declarou o programa aniquilado. Mas a história estava longe de acabar. O ano de 2026 começou com sangue, dentro do próprio Iran. Em janeiro, o regime esmagou uma onda de protestos. O governo admite 3.117 mortos. Uma organização de direitos humanos, concede nos Estados Unidos, documentou mais de 7 mil e há estimativas que passam de 30 mil. Em 28 de fevereiro, Estados Unidos e Israel atacaram. Havia uma negociação em curso. No primeiro dia, morreu o líder supremo, Ali Khamenei, no poder desde 1989. O filho dele, Mostaba, assumiu dias depois. O Iran respondeu com mísseis contra Israel e contra bases americanas nos países do Golfo e respondeu onde mais dói, o estreito de Hormuz.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.86,
+   "texto": "Até onde se sabe, não tem.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.82
+    },
+    {
+     "w": "onde",
+     "ini": 0.28,
+     "fim": 0.46,
+     "p": 0.91
+    },
+    {
+     "w": "se",
+     "ini": 0.46,
+     "fim": 0.68,
+     "p": 1.0
+    },
+    {
+     "w": "sabe,",
+     "ini": 0.68,
+     "fim": 1.1,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 1.38,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "tem.",
+     "ini": 1.6,
+     "fim": 1.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 2.38,
+   "fim": 5.06,
+   "texto": "O que ele juntou foi o material que leva até ela.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 2.38,
+     "fim": 2.54,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 2.54,
+     "fim": 2.62,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 2.62,
+     "fim": 2.72,
+     "p": 0.99
+    },
+    {
+     "w": "juntou",
+     "ini": 2.72,
+     "fim": 3.22,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 3.22,
+     "fim": 3.5,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 3.5,
+     "fim": 3.58,
+     "p": 0.99
+    },
+    {
+     "w": "material",
+     "ini": 3.58,
+     "fim": 4.02,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 4.02,
+     "fim": 4.26,
+     "p": 1.0
+    },
+    {
+     "w": "leva",
+     "ini": 4.26,
+     "fim": 4.58,
+     "p": 0.99
+    },
+    {
+     "w": "até",
+     "ini": 4.58,
+     "fim": 4.82,
+     "p": 0.95
+    },
+    {
+     "w": "ela.",
+     "ini": 4.82,
+     "fim": 5.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 5.42,
+   "fim": 6.62,
+   "texto": "Urânio enriquecido.",
+   "palavras": [
+    {
+     "w": "Urânio",
+     "ini": 5.42,
+     "fim": 5.9,
+     "p": 0.87
+    },
+    {
+     "w": "enriquecido.",
+     "ini": 5.9,
+     "fim": 6.62,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 7.2,
+   "fim": 10.22,
+   "texto": "Em 2015, no governo Obama, veio um acordo.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 7.2,
+     "fim": 7.36,
+     "p": 0.99
+    },
+    {
+     "w": "2015,",
+     "ini": 7.36,
+     "fim": 8.0,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 8.36,
+     "fim": 8.42,
+     "p": 0.99
+    },
+    {
+     "w": "governo",
+     "ini": 8.42,
+     "fim": 8.68,
+     "p": 0.96
+    },
+    {
+     "w": "Obama,",
+     "ini": 8.68,
+     "fim": 9.16,
+     "p": 0.99
+    },
+    {
+     "w": "veio",
+     "ini": 9.48,
+     "fim": 9.64,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 9.64,
+     "fim": 9.82,
+     "p": 1.0
+    },
+    {
+     "w": "acordo.",
+     "ini": 9.82,
+     "fim": 10.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.74,
+   "fim": 14.6,
+   "texto": "O Iran aceitou limitar o programa e abrir as portas a inspetores.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 10.74,
+     "fim": 10.86,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 10.86,
+     "fim": 11.02,
+     "p": 0.58
+    },
+    {
+     "w": "aceitou",
+     "ini": 11.02,
+     "fim": 11.74,
+     "p": 0.99
+    },
+    {
+     "w": "limitar",
+     "ini": 11.74,
+     "fim": 12.14,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 12.14,
+     "fim": 12.28,
+     "p": 1.0
+    },
+    {
+     "w": "programa",
+     "ini": 12.28,
+     "fim": 12.68,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 12.68,
+     "fim": 13.04,
+     "p": 0.98
+    },
+    {
+     "w": "abrir",
+     "ini": 13.04,
+     "fim": 13.34,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 13.34,
+     "fim": 13.54,
+     "p": 0.99
+    },
+    {
+     "w": "portas",
+     "ini": 13.54,
+     "fim": 13.96,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 13.96,
+     "fim": 14.06,
+     "p": 0.92
+    },
+    {
+     "w": "inspetores.",
+     "ini": 14.06,
+     "fim": 14.6,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 15.12,
+   "fim": 17.12,
+   "texto": "Em troca, as sanções caíram.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 15.12,
+     "fim": 15.28,
+     "p": 1.0
+    },
+    {
+     "w": "troca,",
+     "ini": 15.28,
+     "fim": 15.68,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 16.0,
+     "fim": 16.12,
+     "p": 0.9
+    },
+    {
+     "w": "sanções",
+     "ini": 16.12,
+     "fim": 16.54,
+     "p": 0.86
+    },
+    {
+     "w": "caíram.",
+     "ini": 16.54,
+     "fim": 17.12,
+     "p": 0.66
+    }
+   ]
+  },
+  {
+   "ini": 17.6,
+   "fim": 20.96,
+   "texto": "Quem defendia dizia, é a melhor trava possível.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 17.6,
+     "fim": 17.76,
+     "p": 0.99
+    },
+    {
+     "w": "defendia",
+     "ini": 17.76,
+     "fim": 18.38,
+     "p": 0.99
+    },
+    {
+     "w": "dizia,",
+     "ini": 18.38,
+     "fim": 18.92,
+     "p": 0.78
+    },
+    {
+     "w": "é",
+     "ini": 19.22,
+     "fim": 19.38,
+     "p": 0.27
+    },
+    {
+     "w": "a",
+     "ini": 19.38,
+     "fim": 19.46,
+     "p": 0.99
+    },
+    {
+     "w": "melhor",
+     "ini": 19.46,
+     "fim": 19.86,
+     "p": 1.0
+    },
+    {
+     "w": "trava",
+     "ini": 19.86,
+     "fim": 20.3,
+     "p": 0.76
+    },
+    {
+     "w": "possível.",
+     "ini": 20.3,
+     "fim": 20.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 21.48,
+   "fim": 25.06,
+   "texto": "Quem criticava dizia, o acordo tem prazo de validade",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 21.48,
+     "fim": 21.66,
+     "p": 0.99
+    },
+    {
+     "w": "criticava",
+     "ini": 21.66,
+     "fim": 22.34,
+     "p": 1.0
+    },
+    {
+     "w": "dizia,",
+     "ini": 22.34,
+     "fim": 22.9,
+     "p": 0.91
+    },
+    {
+     "w": "o",
+     "ini": 23.26,
+     "fim": 23.38,
+     "p": 0.75
+    },
+    {
+     "w": "acordo",
+     "ini": 23.38,
+     "fim": 23.72,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 23.72,
+     "fim": 23.94,
+     "p": 1.0
+    },
+    {
+     "w": "prazo",
+     "ini": 23.94,
+     "fim": 24.4,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 24.4,
+     "fim": 24.5,
+     "p": 1.0
+    },
+    {
+     "w": "validade",
+     "ini": 24.5,
+     "fim": 25.06,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 25.06,
+   "fim": 27.64,
+   "texto": "e enche o caixa de um regime perigoso.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 25.06,
+     "fim": 25.5,
+     "p": 0.72
+    },
+    {
+     "w": "enche",
+     "ini": 25.5,
+     "fim": 25.84,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 25.84,
+     "fim": 26.0,
+     "p": 0.99
+    },
+    {
+     "w": "caixa",
+     "ini": 26.0,
+     "fim": 26.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 26.32,
+     "fim": 26.46,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 26.46,
+     "fim": 26.54,
+     "p": 0.98
+    },
+    {
+     "w": "regime",
+     "ini": 26.54,
+     "fim": 26.82,
+     "p": 0.95
+    },
+    {
+     "w": "perigoso.",
+     "ini": 26.82,
+     "fim": 27.64,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.64,
+   "fim": 29.96,
+   "texto": "Trump estava no segundo grupo.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 27.64,
+     "fim": 28.48,
+     "p": 0.68
+    },
+    {
+     "w": "estava",
+     "ini": 28.48,
+     "fim": 29.06,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 29.06,
+     "fim": 29.24,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 29.24,
+     "fim": 29.6,
+     "p": 0.98
+    },
+    {
+     "w": "grupo.",
+     "ini": 29.6,
+     "fim": 29.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.44,
+   "fim": 33.96,
+   "texto": "Em maio de 2018, tirou os Estados Unidos do acordo.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 30.44,
+     "fim": 30.62,
+     "p": 0.99
+    },
+    {
+     "w": "maio",
+     "ini": 30.62,
+     "fim": 30.96,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 30.96,
+     "fim": 31.08,
+     "p": 1.0
+    },
+    {
+     "w": "2018,",
+     "ini": 31.08,
+     "fim": 31.76,
+     "p": 1.0
+    },
+    {
+     "w": "tirou",
+     "ini": 32.12,
+     "fim": 32.52,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 32.52,
+     "fim": 32.7,
+     "p": 0.97
+    },
+    {
+     "w": "Estados",
+     "ini": 32.7,
+     "fim": 33.0,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos",
+     "ini": 33.0,
+     "fim": 33.4,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 33.4,
+     "fim": 33.64,
+     "p": 0.99
+    },
+    {
+     "w": "acordo.",
+     "ini": 33.64,
+     "fim": 33.96,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 34.44,
+   "fim": 37.68,
+   "texto": "Até ali, os inspetores diziam que o Iran vinha cumprindo.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 34.44,
+     "fim": 34.72,
+     "p": 1.0
+    },
+    {
+     "w": "ali,",
+     "ini": 34.72,
+     "fim": 35.0,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 35.3,
+     "fim": 35.34,
+     "p": 1.0
+    },
+    {
+     "w": "inspetores",
+     "ini": 35.34,
+     "fim": 35.86,
+     "p": 0.74
+    },
+    {
+     "w": "diziam",
+     "ini": 35.86,
+     "fim": 36.36,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 36.36,
+     "fim": 36.52,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 36.52,
+     "fim": 36.6,
+     "p": 1.0
+    },
+    {
+     "w": "Iran",
+     "ini": 36.6,
+     "fim": 36.82,
+     "p": 0.55
+    },
+    {
+     "w": "vinha",
+     "ini": 36.82,
+     "fim": 37.16,
+     "p": 0.98
+    },
+    {
+     "w": "cumprindo.",
+     "ini": 37.16,
+     "fim": 37.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 38.2,
+   "fim": 40.46,
+   "texto": "Sem acordo, o Iran acelerou.",
+   "palavras": [
+    {
+     "w": "Sem",
+     "ini": 38.2,
+     "fim": 38.38,
+     "p": 0.99
+    },
+    {
+     "w": "acordo,",
+     "ini": 38.38,
+     "fim": 38.78,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 39.18,
+     "fim": 39.26,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 39.26,
+     "fim": 39.54,
+     "p": 0.96
+    },
+    {
+     "w": "acelerou.",
+     "ini": 39.54,
+     "fim": 40.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 40.92,
+   "fim": 43.88,
+   "texto": "Passou a enriquecer urânio a 60%.",
+   "palavras": [
+    {
+     "w": "Passou",
+     "ini": 40.92,
+     "fim": 41.28,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 41.28,
+     "fim": 41.38,
+     "p": 1.0
+    },
+    {
+     "w": "enriquecer",
+     "ini": 41.38,
+     "fim": 41.84,
+     "p": 0.99
+    },
+    {
+     "w": "urânio",
+     "ini": 41.84,
+     "fim": 42.34,
+     "p": 0.88
+    },
+    {
+     "w": "a",
+     "ini": 42.34,
+     "fim": 42.52,
+     "p": 0.99
+    },
+    {
+     "w": "60%.",
+     "ini": 42.52,
+     "fim": 43.88,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 43.88,
+   "fim": 46.74,
+   "texto": "Pra uma usina de energia, bastam uns 5.",
+   "palavras": [
+    {
+     "w": "Pra",
+     "ini": 43.88,
+     "fim": 44.28,
+     "p": 0.56
+    },
+    {
+     "w": "uma",
+     "ini": 44.28,
+     "fim": 44.42,
+     "p": 1.0
+    },
+    {
+     "w": "usina",
+     "ini": 44.42,
+     "fim": 44.84,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 44.84,
+     "fim": 44.98,
+     "p": 1.0
+    },
+    {
+     "w": "energia,",
+     "ini": 44.98,
+     "fim": 45.4,
+     "p": 1.0
+    },
+    {
+     "w": "bastam",
+     "ini": 45.84,
+     "fim": 46.16,
+     "p": 0.98
+    },
+    {
+     "w": "uns",
+     "ini": 46.16,
+     "fim": 46.32,
+     "p": 0.67
+    },
+    {
+     "w": "5.",
+     "ini": 46.32,
+     "fim": 46.74,
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "ini": 47.18,
+   "fim": 48.96,
+   "texto": "Pra uma arma, são 90.",
+   "palavras": [
+    {
+     "w": "Pra",
+     "ini": 47.18,
+     "fim": 47.36,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 47.36,
+     "fim": 47.54,
+     "p": 1.0
+    },
+    {
+     "w": "arma,",
+     "ini": 47.54,
+     "fim": 47.88,
+     "p": 1.0
+    },
+    {
+     "w": "são",
+     "ini": 48.32,
+     "fim": 48.46,
+     "p": 0.99
+    },
+    {
+     "w": "90.",
+     "ini": 48.46,
+     "fim": 48.96,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 49.78,
+   "fim": 54.46,
+   "texto": "Em janeiro de 2020, Trump mandou matar o general Qasem Soleimani,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 49.78,
+     "fim": 49.96,
+     "p": 0.99
+    },
+    {
+     "w": "janeiro",
+     "ini": 49.96,
+     "fim": 50.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 50.38,
+     "fim": 50.52,
+     "p": 0.99
+    },
+    {
+     "w": "2020,",
+     "ini": 50.52,
+     "fim": 51.12,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 51.66,
+     "fim": 51.84,
+     "p": 0.99
+    },
+    {
+     "w": "mandou",
+     "ini": 51.84,
+     "fim": 52.26,
+     "p": 1.0
+    },
+    {
+     "w": "matar",
+     "ini": 52.26,
+     "fim": 52.6,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 52.6,
+     "fim": 52.88,
+     "p": 0.99
+    },
+    {
+     "w": "general",
+     "ini": 52.88,
+     "fim": 53.22,
+     "p": 0.82
+    },
+    {
+     "w": "Qasem",
+     "ini": 53.22,
+     "fim": 53.84,
+     "p": 0.57
+    },
+    {
+     "w": "Soleimani,",
+     "ini": 53.84,
+     "fim": 54.46,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 54.46,
+   "fim": 57.38,
+   "texto": "o homem que comandava as milícias aliadas do Iran.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 54.46,
+     "fim": 54.9,
+     "p": 0.46
+    },
+    {
+     "w": "homem",
+     "ini": 54.9,
+     "fim": 55.12,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 55.12,
+     "fim": 55.32,
+     "p": 0.99
+    },
+    {
+     "w": "comandava",
+     "ini": 55.32,
+     "fim": 55.88,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 55.88,
+     "fim": 56.08,
+     "p": 0.99
+    },
+    {
+     "w": "milícias",
+     "ini": 56.08,
+     "fim": 56.48,
+     "p": 0.98
+    },
+    {
+     "w": "aliadas",
+     "ini": 56.48,
+     "fim": 57.02,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 57.02,
+     "fim": 57.22,
+     "p": 0.98
+    },
+    {
+     "w": "Iran.",
+     "ini": 57.22,
+     "fim": 57.38,
+     "p": 0.27
+    }
+   ]
+  },
+  {
+   "ini": 57.84,
+   "fim": 63.08,
+   "texto": "Em 2024, Iran e Israel trocaram ataques diretos pela primeira vez.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 57.84,
+     "fim": 58.08,
+     "p": 0.99
+    },
+    {
+     "w": "2024,",
+     "ini": 58.08,
+     "fim": 58.68,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 59.38,
+     "fim": 59.64,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 59.64,
+     "fim": 59.84,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 59.84,
+     "fim": 60.18,
+     "p": 0.98
+    },
+    {
+     "w": "trocaram",
+     "ini": 60.18,
+     "fim": 60.8,
+     "p": 1.0
+    },
+    {
+     "w": "ataques",
+     "ini": 60.8,
+     "fim": 61.18,
+     "p": 1.0
+    },
+    {
+     "w": "diretos",
+     "ini": 61.18,
+     "fim": 61.9,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 61.9,
+     "fim": 62.16,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 62.16,
+     "fim": 62.64,
+     "p": 1.0
+    },
+    {
+     "w": "vez.",
+     "ini": 62.64,
+     "fim": 63.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 63.6,
+   "fim": 67.5,
+   "texto": "E em junho de 2025, veio a guerra dos 12 dias.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 63.6,
+     "fim": 63.74,
+     "p": 0.72
+    },
+    {
+     "w": "em",
+     "ini": 63.74,
+     "fim": 63.88,
+     "p": 0.84
+    },
+    {
+     "w": "junho",
+     "ini": 63.88,
+     "fim": 64.3,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 64.3,
+     "fim": 64.42,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 64.42,
+     "fim": 65.06,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 65.68,
+     "fim": 65.98,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 65.98,
+     "fim": 66.12,
+     "p": 0.96
+    },
+    {
+     "w": "guerra",
+     "ini": 66.12,
+     "fim": 66.5,
+     "p": 0.59
+    },
+    {
+     "w": "dos",
+     "ini": 66.5,
+     "fim": 66.8,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 66.8,
+     "fim": 67.12,
+     "p": 0.87
+    },
+    {
+     "w": "dias.",
+     "ini": 67.12,
+     "fim": 67.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.08,
+   "fim": 69.2,
+   "texto": "Israel atacou.",
+   "palavras": [
+    {
+     "w": "Israel",
+     "ini": 68.08,
+     "fim": 68.56,
+     "p": 0.99
+    },
+    {
+     "w": "atacou.",
+     "ini": 68.56,
+     "fim": 69.2,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 69.6,
+   "fim": 71.08,
+   "texto": "E os Estados Unidos entraram.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 69.6,
+     "fim": 69.68,
+     "p": 0.94
+    },
+    {
+     "w": "os",
+     "ini": 69.68,
+     "fim": 69.78,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 69.78,
+     "fim": 70.08,
+     "p": 0.96
+    },
+    {
+     "w": "Unidos",
+     "ini": 70.08,
+     "fim": 70.46,
+     "p": 1.0
+    },
+    {
+     "w": "entraram.",
+     "ini": 70.46,
+     "fim": 71.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 71.42,
+   "fim": 74.08,
+   "texto": "Bolbardeiros B-2 contra Fordou e Natanz,",
+   "palavras": [
+    {
+     "w": "Bolbardeiros",
+     "ini": 71.42,
+     "fim": 71.98,
+     "p": 0.65
+    },
+    {
+     "w": "B",
+     "ini": 71.98,
+     "fim": 72.28,
+     "p": 0.97
+    },
+    {
+     "w": "-2",
+     "ini": 72.28,
+     "fim": 72.5,
+     "p": 0.78
+    },
+    {
+     "w": "contra",
+     "ini": 72.5,
+     "fim": 72.92,
+     "p": 0.98
+    },
+    {
+     "w": "Fordou",
+     "ini": 72.92,
+     "fim": 73.46,
+     "p": 0.5
+    },
+    {
+     "w": "e",
+     "ini": 73.46,
+     "fim": 73.68,
+     "p": 0.99
+    },
+    {
+     "w": "Natanz,",
+     "ini": 73.68,
+     "fim": 74.08,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 74.5,
+   "fim": 76.48,
+   "texto": "mísseis de cruzeiro contra Esfarran.",
+   "palavras": [
+    {
+     "w": "mísseis",
+     "ini": 74.5,
+     "fim": 75.02,
+     "p": 0.86
+    },
+    {
+     "w": "de",
+     "ini": 75.02,
+     "fim": 75.1,
+     "p": 1.0
+    },
+    {
+     "w": "cruzeiro",
+     "ini": 75.1,
+     "fim": 75.62,
+     "p": 0.94
+    },
+    {
+     "w": "contra",
+     "ini": 75.62,
+     "fim": 75.96,
+     "p": 0.99
+    },
+    {
+     "w": "Esfarran.",
+     "ini": 75.96,
+     "fim": 76.48,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 76.84,
+   "fim": 79.42,
+   "texto": "Trump declarou o programa aniquilado.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 76.84,
+     "fim": 77.22,
+     "p": 1.0
+    },
+    {
+     "w": "declarou",
+     "ini": 77.22,
+     "fim": 77.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 77.8,
+     "fim": 77.92,
+     "p": 0.99
+    },
+    {
+     "w": "programa",
+     "ini": 77.92,
+     "fim": 78.28,
+     "p": 1.0
+    },
+    {
+     "w": "aniquilado.",
+     "ini": 78.28,
+     "fim": 79.42,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 79.88,
+   "fim": 82.08,
+   "texto": "Mas a história estava longe de acabar.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 79.88,
+     "fim": 80.08,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 80.08,
+     "fim": 80.18,
+     "p": 0.98
+    },
+    {
+     "w": "história",
+     "ini": 80.18,
+     "fim": 80.6,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 80.6,
+     "fim": 81.08,
+     "p": 0.98
+    },
+    {
+     "w": "longe",
+     "ini": 81.08,
+     "fim": 81.64,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 81.64,
+     "fim": 81.82,
+     "p": 1.0
+    },
+    {
+     "w": "acabar.",
+     "ini": 81.82,
+     "fim": 82.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 82.6,
+   "fim": 87.2,
+   "texto": "O ano de 2026 começou com sangue, dentro do próprio Iran.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 82.46,
+     "fim": 82.84,
+     "p": 0.15
+    },
+    {
+     "w": "ano",
+     "ini": 82.84,
+     "fim": 83.04,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 83.04,
+     "fim": 83.2,
+     "p": 1.0
+    },
+    {
+     "w": "2026",
+     "ini": 83.2,
+     "fim": 84.2,
+     "p": 0.94
+    },
+    {
+     "w": "começou",
+     "ini": 84.2,
+     "fim": 84.62,
+     "p": 0.98
+    },
+    {
+     "w": "com",
+     "ini": 84.62,
+     "fim": 85.02,
+     "p": 1.0
+    },
+    {
+     "w": "sangue,",
+     "ini": 85.02,
+     "fim": 85.7,
+     "p": 0.95
+    },
+    {
+     "w": "dentro",
+     "ini": 85.86,
+     "fim": 86.26,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 86.26,
+     "fim": 86.56,
+     "p": 1.0
+    },
+    {
+     "w": "próprio",
+     "ini": 86.56,
+     "fim": 86.96,
+     "p": 1.0
+    },
+    {
+     "w": "Iran.",
+     "ini": 86.96,
+     "fim": 87.2,
+     "p": 0.45
+    }
+   ]
+  },
+  {
+   "ini": 87.64,
+   "fim": 91.04,
+   "texto": "Em janeiro, o regime esmagou uma onda de protestos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 87.64,
+     "fim": 87.8,
+     "p": 0.99
+    },
+    {
+     "w": "janeiro,",
+     "ini": 87.8,
+     "fim": 88.26,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 88.58,
+     "fim": 88.62,
+     "p": 1.0
+    },
+    {
+     "w": "regime",
+     "ini": 88.62,
+     "fim": 88.94,
+     "p": 0.97
+    },
+    {
+     "w": "esmagou",
+     "ini": 88.94,
+     "fim": 89.64,
+     "p": 0.92
+    },
+    {
+     "w": "uma",
+     "ini": 89.64,
+     "fim": 89.86,
+     "p": 1.0
+    },
+    {
+     "w": "onda",
+     "ini": 89.86,
+     "fim": 90.2,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 90.2,
+     "fim": 90.36,
+     "p": 1.0
+    },
+    {
+     "w": "protestos.",
+     "ini": 90.36,
+     "fim": 91.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 91.44,
+   "fim": 94.86,
+   "texto": "O governo admite 3.117 mortos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 91.44,
+     "fim": 91.54,
+     "p": 0.99
+    },
+    {
+     "w": "governo",
+     "ini": 91.54,
+     "fim": 91.84,
+     "p": 0.96
+    },
+    {
+     "w": "admite",
+     "ini": 91.84,
+     "fim": 92.4,
+     "p": 0.98
+    },
+    {
+     "w": "3",
+     "ini": 92.4,
+     "fim": 92.82,
+     "p": 0.97
+    },
+    {
+     "w": ".117",
+     "ini": 92.82,
+     "fim": 94.3,
+     "p": 0.96
+    },
+    {
+     "w": "mortos.",
+     "ini": 94.3,
+     "fim": 94.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 95.32,
+   "fim": 98.72,
+   "texto": "Uma organização de direitos humanos, concede nos Estados Unidos,",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 95.32,
+     "fim": 95.48,
+     "p": 1.0
+    },
+    {
+     "w": "organização",
+     "ini": 95.48,
+     "fim": 96.18,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 96.18,
+     "fim": 96.34,
+     "p": 1.0
+    },
+    {
+     "w": "direitos",
+     "ini": 96.34,
+     "fim": 96.7,
+     "p": 0.93
+    },
+    {
+     "w": "humanos,",
+     "ini": 96.7,
+     "fim": 97.14,
+     "p": 0.98
+    },
+    {
+     "w": "concede",
+     "ini": 97.34,
+     "fim": 97.72,
+     "p": 0.51
+    },
+    {
+     "w": "nos",
+     "ini": 97.72,
+     "fim": 97.98,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 97.98,
+     "fim": 98.32,
+     "p": 0.94
+    },
+    {
+     "w": "Unidos,",
+     "ini": 98.32,
+     "fim": 98.72,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.12,
+   "fim": 104.12,
+   "texto": "documentou mais de 7 mil e há estimativas que passam de 30 mil.",
+   "palavras": [
+    {
+     "w": "documentou",
+     "ini": 99.12,
+     "fim": 99.66,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 99.66,
+     "fim": 99.88,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 99.88,
+     "fim": 100.08,
+     "p": 1.0
+    },
+    {
+     "w": "7",
+     "ini": 100.08,
+     "fim": 100.6,
+     "p": 0.95
+    },
+    {
+     "w": "mil",
+     "ini": 100.6,
+     "fim": 100.96,
+     "p": 0.82
+    },
+    {
+     "w": "e",
+     "ini": 100.96,
+     "fim": 101.54,
+     "p": 0.33
+    },
+    {
+     "w": "há",
+     "ini": 101.54,
+     "fim": 101.62,
+     "p": 0.78
+    },
+    {
+     "w": "estimativas",
+     "ini": 101.62,
+     "fim": 102.28,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 102.28,
+     "fim": 102.74,
+     "p": 0.87
+    },
+    {
+     "w": "passam",
+     "ini": 102.74,
+     "fim": 103.12,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 103.12,
+     "fim": 103.28,
+     "p": 1.0
+    },
+    {
+     "w": "30",
+     "ini": 103.28,
+     "fim": 103.8,
+     "p": 0.97
+    },
+    {
+     "w": "mil.",
+     "ini": 103.8,
+     "fim": 104.12,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 104.64,
+   "fim": 108.48,
+   "texto": "Em 28 de fevereiro, Estados Unidos e Israel atacaram.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 104.64,
+     "fim": 104.84,
+     "p": 0.99
+    },
+    {
+     "w": "28",
+     "ini": 104.84,
+     "fim": 105.32,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 105.32,
+     "fim": 105.58,
+     "p": 0.99
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 105.58,
+     "fim": 106.14,
+     "p": 0.97
+    },
+    {
+     "w": "Estados",
+     "ini": 106.36,
+     "fim": 106.74,
+     "p": 0.96
+    },
+    {
+     "w": "Unidos",
+     "ini": 106.74,
+     "fim": 107.16,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 107.16,
+     "fim": 107.4,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 107.4,
+     "fim": 107.76,
+     "p": 0.98
+    },
+    {
+     "w": "atacaram.",
+     "ini": 107.76,
+     "fim": 108.48,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 108.86,
+   "fim": 110.64,
+   "texto": "Havia uma negociação em curso.",
+   "palavras": [
+    {
+     "w": "Havia",
+     "ini": 108.86,
+     "fim": 109.18,
+     "p": 0.98
+    },
+    {
+     "w": "uma",
+     "ini": 109.18,
+     "fim": 109.44,
+     "p": 1.0
+    },
+    {
+     "w": "negociação",
+     "ini": 109.44,
+     "fim": 110.22,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 110.22,
+     "fim": 110.34,
+     "p": 1.0
+    },
+    {
+     "w": "curso.",
+     "ini": 110.34,
+     "fim": 110.64,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 110.64,
+   "fim": 114.7,
+   "texto": "No primeiro dia, morreu o líder supremo, Ali Khamenei,",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 110.64,
+     "fim": 111.28,
+     "p": 0.64
+    },
+    {
+     "w": "primeiro",
+     "ini": 111.28,
+     "fim": 111.62,
+     "p": 0.97
+    },
+    {
+     "w": "dia,",
+     "ini": 111.62,
+     "fim": 112.02,
+     "p": 1.0
+    },
+    {
+     "w": "morreu",
+     "ini": 112.24,
+     "fim": 112.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 112.66,
+     "fim": 112.78,
+     "p": 0.96
+    },
+    {
+     "w": "líder",
+     "ini": 112.78,
+     "fim": 112.98,
+     "p": 0.98
+    },
+    {
+     "w": "supremo,",
+     "ini": 112.98,
+     "fim": 113.82,
+     "p": 0.92
+    },
+    {
+     "w": "Ali",
+     "ini": 113.86,
+     "fim": 114.06,
+     "p": 0.69
+    },
+    {
+     "w": "Khamenei,",
+     "ini": 114.06,
+     "fim": 114.7,
+     "p": 0.82
+    }
+   ]
+  },
+  {
+   "ini": 114.94,
+   "fim": 117.06,
+   "texto": "no poder desde 1989.",
+   "palavras": [
+    {
+     "w": "no",
+     "ini": 114.94,
+     "fim": 115.02,
+     "p": 0.99
+    },
+    {
+     "w": "poder",
+     "ini": 115.02,
+     "fim": 115.34,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 115.34,
+     "fim": 115.68,
+     "p": 0.95
+    },
+    {
+     "w": "1989.",
+     "ini": 115.68,
+     "fim": 117.06,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 118.2,
+   "fim": 121.18,
+   "texto": "O filho dele, Mostaba, assumiu dias depois.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 118.2,
+     "fim": 118.34,
+     "p": 1.0
+    },
+    {
+     "w": "filho",
+     "ini": 118.34,
+     "fim": 118.6,
+     "p": 0.99
+    },
+    {
+     "w": "dele,",
+     "ini": 118.6,
+     "fim": 118.94,
+     "p": 1.0
+    },
+    {
+     "w": "Mostaba,",
+     "ini": 119.28,
+     "fim": 119.72,
+     "p": 0.79
+    },
+    {
+     "w": "assumiu",
+     "ini": 120.1,
+     "fim": 120.48,
+     "p": 1.0
+    },
+    {
+     "w": "dias",
+     "ini": 120.48,
+     "fim": 120.82,
+     "p": 0.98
+    },
+    {
+     "w": "depois.",
+     "ini": 120.82,
+     "fim": 121.18,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.84,
+   "fim": 124.22,
+   "texto": "O Iran respondeu com mísseis contra Israel",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 121.84,
+     "fim": 121.98,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 121.98,
+     "fim": 122.16,
+     "p": 0.61
+    },
+    {
+     "w": "respondeu",
+     "ini": 122.16,
+     "fim": 122.76,
+     "p": 0.97
+    },
+    {
+     "w": "com",
+     "ini": 122.76,
+     "fim": 122.92,
+     "p": 1.0
+    },
+    {
+     "w": "mísseis",
+     "ini": 122.92,
+     "fim": 123.48,
+     "p": 0.9
+    },
+    {
+     "w": "contra",
+     "ini": 123.48,
+     "fim": 123.74,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 123.74,
+     "fim": 124.22,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 124.22,
+   "fim": 127.36,
+   "texto": "e contra bases americanas nos países do Golfo",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 124.22,
+     "fim": 124.58,
+     "p": 0.97
+    },
+    {
+     "w": "contra",
+     "ini": 124.58,
+     "fim": 124.84,
+     "p": 0.92
+    },
+    {
+     "w": "bases",
+     "ini": 124.84,
+     "fim": 125.2,
+     "p": 0.96
+    },
+    {
+     "w": "americanas",
+     "ini": 125.2,
+     "fim": 126.0,
+     "p": 0.95
+    },
+    {
+     "w": "nos",
+     "ini": 126.0,
+     "fim": 126.12,
+     "p": 0.99
+    },
+    {
+     "w": "países",
+     "ini": 126.12,
+     "fim": 126.46,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 126.46,
+     "fim": 126.72,
+     "p": 1.0
+    },
+    {
+     "w": "Golfo",
+     "ini": 126.72,
+     "fim": 127.36,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 127.36,
+   "fim": 130.9,
+   "texto": "e respondeu onde mais dói, o estreito de Hormuz.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 127.36,
+     "fim": 127.56,
+     "p": 0.32
+    },
+    {
+     "w": "respondeu",
+     "ini": 127.56,
+     "fim": 128.18,
+     "p": 1.0
+    },
+    {
+     "w": "onde",
+     "ini": 128.18,
+     "fim": 128.48,
+     "p": 0.86
+    },
+    {
+     "w": "mais",
+     "ini": 128.48,
+     "fim": 128.94,
+     "p": 1.0
+    },
+    {
+     "w": "dói,",
+     "ini": 128.94,
+     "fim": 129.38,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 129.72,
+     "fim": 129.78,
+     "p": 0.96
+    },
+    {
+     "w": "estreito",
+     "ini": 129.78,
+     "fim": 130.32,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 130.32,
+     "fim": 130.46,
+     "p": 0.99
+    },
+    {
+     "w": "Hormuz.",
+     "ini": 130.46,
+     "fim": 130.9,
+     "p": 0.81
+    }
+   ]
+  }
+ ]
+}

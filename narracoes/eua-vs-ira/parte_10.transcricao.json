@@ -1,0 +1,2439 @@
+{
+ "texto": "Não chega. E esse é o ponto que quase ninguém explica. Para furar montanha, existe outra bomba, a GB U57. Ela é mais pesada, com quase 14 toneladas, e leva menos explosivo, porque quase tudo nela é aço para perfurar. Foi ela que os bombardeiros B2 usaram em 2025 na usina de Fordow. A MOAB é outra coisa, é uma bomba de superfície. Por que ela, agora? Oficialmente, ninguém explicou. Em outubro, quando a CNN revelou que ela estava nos planos, uma fonte disse que a principal vantagem dela seria o efeito psicológico. E a própria CNN registrou a dúvida se essa arma mudaria o rumo da guerra. E tem um detalhe. Um cargueiro lento é alvo fácil. Para chegar em cima do alvo, ele precisa de céu sem defesa anti-aérea. Israel disse que atacou essas defesas na primeira onda. Para entender por que essa bomba caiu, a gente precisa voltar 73 anos. Em 1953, o Irã tinha um primeiro ministro chamado Mohamed Mossadeg. Dois anos antes, ele tinha feito algo ousado. Tirou das mãos dos britânicos o petróleo do país. Em agosto de 1953, foi derrubado e não foi só briga interna. A CIA e o serviço secreto britânico ajudaram a organizar o golpe. Isso não é teoria da conspiração. A própria CIA reconheceu 60 anos depois. O poder ficou com o Xá, um rei aliado dos americanos. Foram mais de 25 anos de governo autoritário. E a raiva foi acumulando. É aqui que começa o calendário do Irã. Em 1979, essa raiva explodiu. O Xá fugiu. Os ayatolás tomaram o poder. Em novembro, estudantes invadiram a embaixada americana em Tehran. 52 americanos ficaram reféns por 444 dias. É aqui que começa o calendário de Trump. Daí em diante, cada lado foi juntando seus mortos. Em 1983, um atentado no Libano matou 241 militares americanos. Washington culpa o resbolar, grupo armado que o Irã financia. Em 1988, um navio de guerra americano derrubou um avião de passageiros iraniano. Washington diz que foi engano. O Irã nunca aceitou essa explicação. Morreram 290 pessoas. No Iraque, depois de 2003, bombas de beira de estrada mataram centenas de soldados americanos.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.82,
+   "texto": "Não chega. E esse é o ponto que quase ninguém explica.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.53
+    },
+    {
+     "w": "chega.",
+     "ini": 0.18,
+     "fim": 0.56,
+     "p": 0.99
+    },
+    {
+     "w": "E",
+     "ini": 1.1,
+     "fim": 1.34,
+     "p": 0.96
+    },
+    {
+     "w": "esse",
+     "ini": 1.34,
+     "fim": 1.58,
+     "p": 0.94
+    },
+    {
+     "w": "é",
+     "ini": 1.58,
+     "fim": 1.7,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 1.7,
+     "fim": 1.78,
+     "p": 0.99
+    },
+    {
+     "w": "ponto",
+     "ini": 1.78,
+     "fim": 2.08,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 2.08,
+     "fim": 2.32,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 2.32,
+     "fim": 2.74,
+     "p": 0.99
+    },
+    {
+     "w": "ninguém",
+     "ini": 2.74,
+     "fim": 3.18,
+     "p": 0.99
+    },
+    {
+     "w": "explica.",
+     "ini": 3.18,
+     "fim": 3.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.12,
+   "fim": 8.36,
+   "texto": "Para furar montanha, existe outra bomba, a GB U57.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 4.12,
+     "fim": 4.26,
+     "p": 0.77
+    },
+    {
+     "w": "furar",
+     "ini": 4.26,
+     "fim": 4.54,
+     "p": 0.99
+    },
+    {
+     "w": "montanha,",
+     "ini": 4.54,
+     "fim": 5.14,
+     "p": 0.89
+    },
+    {
+     "w": "existe",
+     "ini": 5.4,
+     "fim": 5.66,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 5.66,
+     "fim": 6.16,
+     "p": 1.0
+    },
+    {
+     "w": "bomba,",
+     "ini": 6.16,
+     "fim": 6.64,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 6.9,
+     "fim": 7.04,
+     "p": 0.98
+    },
+    {
+     "w": "GB",
+     "ini": 7.04,
+     "fim": 7.52,
+     "p": 0.89
+    },
+    {
+     "w": "U57.",
+     "ini": 7.52,
+     "fim": 8.36,
+     "p": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 9.14,
+   "fim": 13.72,
+   "texto": "Ela é mais pesada, com quase 14 toneladas, e leva menos explosivo,",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 9.14,
+     "fim": 9.3,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 9.3,
+     "fim": 9.38,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 9.38,
+     "fim": 9.52,
+     "p": 1.0
+    },
+    {
+     "w": "pesada,",
+     "ini": 9.52,
+     "fim": 10.1,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 10.3,
+     "fim": 10.42,
+     "p": 1.0
+    },
+    {
+     "w": "quase",
+     "ini": 10.42,
+     "fim": 10.72,
+     "p": 1.0
+    },
+    {
+     "w": "14",
+     "ini": 10.72,
+     "fim": 11.34,
+     "p": 0.99
+    },
+    {
+     "w": "toneladas,",
+     "ini": 11.34,
+     "fim": 11.98,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 12.36,
+     "fim": 12.48,
+     "p": 0.99
+    },
+    {
+     "w": "leva",
+     "ini": 12.48,
+     "fim": 12.64,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 12.64,
+     "fim": 13.02,
+     "p": 0.86
+    },
+    {
+     "w": "explosivo,",
+     "ini": 13.02,
+     "fim": 13.72,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 13.9,
+   "fim": 16.6,
+   "texto": "porque quase tudo nela é aço para perfurar.",
+   "palavras": [
+    {
+     "w": "porque",
+     "ini": 13.9,
+     "fim": 14.14,
+     "p": 0.99
+    },
+    {
+     "w": "quase",
+     "ini": 14.14,
+     "fim": 14.58,
+     "p": 0.97
+    },
+    {
+     "w": "tudo",
+     "ini": 14.58,
+     "fim": 14.84,
+     "p": 1.0
+    },
+    {
+     "w": "nela",
+     "ini": 14.84,
+     "fim": 15.28,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 15.28,
+     "fim": 15.6,
+     "p": 0.99
+    },
+    {
+     "w": "aço",
+     "ini": 15.6,
+     "fim": 16.0,
+     "p": 0.9
+    },
+    {
+     "w": "para",
+     "ini": 16.0,
+     "fim": 16.14,
+     "p": 0.89
+    },
+    {
+     "w": "perfurar.",
+     "ini": 16.14,
+     "fim": 16.6,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 16.98,
+   "fim": 22.04,
+   "texto": "Foi ela que os bombardeiros B2 usaram em 2025 na usina de Fordow.",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 16.98,
+     "fim": 17.2,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 17.2,
+     "fim": 17.54,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 17.54,
+     "fim": 17.7,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 17.7,
+     "fim": 17.82,
+     "p": 0.99
+    },
+    {
+     "w": "bombardeiros",
+     "ini": 17.82,
+     "fim": 18.36,
+     "p": 0.92
+    },
+    {
+     "w": "B2",
+     "ini": 18.36,
+     "fim": 18.88,
+     "p": 0.88
+    },
+    {
+     "w": "usaram",
+     "ini": 18.88,
+     "fim": 19.5,
+     "p": 0.92
+    },
+    {
+     "w": "em",
+     "ini": 19.5,
+     "fim": 19.68,
+     "p": 0.98
+    },
+    {
+     "w": "2025",
+     "ini": 19.68,
+     "fim": 20.58,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 20.58,
+     "fim": 21.08,
+     "p": 0.92
+    },
+    {
+     "w": "usina",
+     "ini": 21.08,
+     "fim": 21.4,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 21.4,
+     "fim": 21.56,
+     "p": 1.0
+    },
+    {
+     "w": "Fordow.",
+     "ini": 21.56,
+     "fim": 22.04,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 22.42,
+   "fim": 26.12,
+   "texto": "A MOAB é outra coisa, é uma bomba de superfície.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 22.42,
+     "fim": 22.62,
+     "p": 0.92
+    },
+    {
+     "w": "MOAB",
+     "ini": 22.62,
+     "fim": 23.12,
+     "p": 0.78
+    },
+    {
+     "w": "é",
+     "ini": 23.12,
+     "fim": 23.48,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 23.48,
+     "fim": 23.78,
+     "p": 1.0
+    },
+    {
+     "w": "coisa,",
+     "ini": 23.78,
+     "fim": 24.2,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 24.52,
+     "fim": 24.62,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 24.62,
+     "fim": 24.76,
+     "p": 1.0
+    },
+    {
+     "w": "bomba",
+     "ini": 24.76,
+     "fim": 25.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 25.18,
+     "fim": 25.3,
+     "p": 1.0
+    },
+    {
+     "w": "superfície.",
+     "ini": 25.3,
+     "fim": 26.12,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 26.12,
+   "fim": 27.64,
+   "texto": "Por que ela, agora?",
+   "palavras": [
+    {
+     "w": "Por",
+     "ini": 26.12,
+     "fim": 26.62,
+     "p": 0.17
+    },
+    {
+     "w": "que",
+     "ini": 26.62,
+     "fim": 26.86,
+     "p": 0.95
+    },
+    {
+     "w": "ela,",
+     "ini": 26.86,
+     "fim": 27.18,
+     "p": 0.89
+    },
+    {
+     "w": "agora?",
+     "ini": 27.38,
+     "fim": 27.64,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 28.42,
+   "fim": 30.24,
+   "texto": "Oficialmente, ninguém explicou.",
+   "palavras": [
+    {
+     "w": "Oficialmente,",
+     "ini": 28.42,
+     "fim": 29.06,
+     "p": 0.93
+    },
+    {
+     "w": "ninguém",
+     "ini": 29.3,
+     "fim": 29.62,
+     "p": 1.0
+    },
+    {
+     "w": "explicou.",
+     "ini": 29.62,
+     "fim": 30.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 30.58,
+   "fim": 34.26,
+   "texto": "Em outubro, quando a CNN revelou que ela estava nos planos,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 30.58,
+     "fim": 30.76,
+     "p": 0.99
+    },
+    {
+     "w": "outubro,",
+     "ini": 30.76,
+     "fim": 31.28,
+     "p": 1.0
+    },
+    {
+     "w": "quando",
+     "ini": 31.5,
+     "fim": 31.62,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 31.62,
+     "fim": 31.78,
+     "p": 1.0
+    },
+    {
+     "w": "CNN",
+     "ini": 31.78,
+     "fim": 32.36,
+     "p": 0.91
+    },
+    {
+     "w": "revelou",
+     "ini": 32.36,
+     "fim": 33.06,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 33.06,
+     "fim": 33.2,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 33.2,
+     "fim": 33.28,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 33.28,
+     "fim": 33.6,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 33.6,
+     "fim": 33.8,
+     "p": 0.99
+    },
+    {
+     "w": "planos,",
+     "ini": 33.8,
+     "fim": 34.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.54,
+   "fim": 39.24,
+   "texto": "uma fonte disse que a principal vantagem dela seria o efeito psicológico.",
+   "palavras": [
+    {
+     "w": "uma",
+     "ini": 34.54,
+     "fim": 34.7,
+     "p": 1.0
+    },
+    {
+     "w": "fonte",
+     "ini": 34.7,
+     "fim": 35.02,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 35.02,
+     "fim": 35.4,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 35.4,
+     "fim": 35.62,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 35.62,
+     "fim": 35.7,
+     "p": 1.0
+    },
+    {
+     "w": "principal",
+     "ini": 35.7,
+     "fim": 36.24,
+     "p": 0.99
+    },
+    {
+     "w": "vantagem",
+     "ini": 36.24,
+     "fim": 36.88,
+     "p": 0.99
+    },
+    {
+     "w": "dela",
+     "ini": 36.88,
+     "fim": 37.18,
+     "p": 0.97
+    },
+    {
+     "w": "seria",
+     "ini": 37.18,
+     "fim": 37.64,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 37.64,
+     "fim": 37.84,
+     "p": 0.99
+    },
+    {
+     "w": "efeito",
+     "ini": 37.84,
+     "fim": 38.16,
+     "p": 0.98
+    },
+    {
+     "w": "psicológico.",
+     "ini": 38.16,
+     "fim": 39.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.48,
+   "fim": 44.68,
+   "texto": "E a própria CNN registrou a dúvida se essa arma mudaria o rumo da guerra.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 39.48,
+     "fim": 39.64,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 39.64,
+     "fim": 39.76,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 39.76,
+     "fim": 40.04,
+     "p": 1.0
+    },
+    {
+     "w": "CNN",
+     "ini": 40.04,
+     "fim": 40.7,
+     "p": 1.0
+    },
+    {
+     "w": "registrou",
+     "ini": 40.7,
+     "fim": 41.5,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 41.5,
+     "fim": 41.64,
+     "p": 0.98
+    },
+    {
+     "w": "dúvida",
+     "ini": 41.64,
+     "fim": 42.0,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 42.0,
+     "fim": 42.48,
+     "p": 0.64
+    },
+    {
+     "w": "essa",
+     "ini": 42.48,
+     "fim": 42.78,
+     "p": 0.98
+    },
+    {
+     "w": "arma",
+     "ini": 42.78,
+     "fim": 43.14,
+     "p": 1.0
+    },
+    {
+     "w": "mudaria",
+     "ini": 43.14,
+     "fim": 43.76,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 43.76,
+     "fim": 43.98,
+     "p": 1.0
+    },
+    {
+     "w": "rumo",
+     "ini": 43.98,
+     "fim": 44.24,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 44.24,
+     "fim": 44.34,
+     "p": 1.0
+    },
+    {
+     "w": "guerra.",
+     "ini": 44.34,
+     "fim": 44.68,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 45.12,
+   "fim": 48.44,
+   "texto": "E tem um detalhe. Um cargueiro lento é alvo fácil.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 45.12,
+     "fim": 45.28,
+     "p": 0.96
+    },
+    {
+     "w": "tem",
+     "ini": 45.28,
+     "fim": 45.44,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 45.44,
+     "fim": 45.58,
+     "p": 0.98
+    },
+    {
+     "w": "detalhe.",
+     "ini": 45.58,
+     "fim": 46.06,
+     "p": 1.0
+    },
+    {
+     "w": "Um",
+     "ini": 46.32,
+     "fim": 46.46,
+     "p": 0.98
+    },
+    {
+     "w": "cargueiro",
+     "ini": 46.46,
+     "fim": 46.88,
+     "p": 0.95
+    },
+    {
+     "w": "lento",
+     "ini": 46.88,
+     "fim": 47.34,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 47.34,
+     "fim": 47.68,
+     "p": 0.95
+    },
+    {
+     "w": "alvo",
+     "ini": 47.68,
+     "fim": 47.94,
+     "p": 0.98
+    },
+    {
+     "w": "fácil.",
+     "ini": 47.94,
+     "fim": 48.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 48.82,
+   "fim": 52.92,
+   "texto": "Para chegar em cima do alvo, ele precisa de céu sem defesa anti-aérea.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 48.82,
+     "fim": 48.94,
+     "p": 0.65
+    },
+    {
+     "w": "chegar",
+     "ini": 48.94,
+     "fim": 49.18,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 49.18,
+     "fim": 49.38,
+     "p": 0.99
+    },
+    {
+     "w": "cima",
+     "ini": 49.38,
+     "fim": 49.7,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 49.7,
+     "fim": 49.88,
+     "p": 0.99
+    },
+    {
+     "w": "alvo,",
+     "ini": 49.88,
+     "fim": 50.2,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 50.4,
+     "fim": 50.56,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 50.56,
+     "fim": 50.9,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 50.9,
+     "fim": 51.12,
+     "p": 1.0
+    },
+    {
+     "w": "céu",
+     "ini": 51.12,
+     "fim": 51.48,
+     "p": 0.99
+    },
+    {
+     "w": "sem",
+     "ini": 51.48,
+     "fim": 51.84,
+     "p": 0.99
+    },
+    {
+     "w": "defesa",
+     "ini": 51.84,
+     "fim": 52.3,
+     "p": 0.99
+    },
+    {
+     "w": "anti",
+     "ini": 52.3,
+     "fim": 52.52,
+     "p": 0.73
+    },
+    {
+     "w": "-aérea.",
+     "ini": 52.52,
+     "fim": 52.92,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 52.92,
+   "fim": 56.5,
+   "texto": "Israel disse que atacou essas defesas na primeira onda.",
+   "palavras": [
+    {
+     "w": "Israel",
+     "ini": 52.92,
+     "fim": 53.64,
+     "p": 0.76
+    },
+    {
+     "w": "disse",
+     "ini": 53.64,
+     "fim": 54.06,
+     "p": 0.56
+    },
+    {
+     "w": "que",
+     "ini": 54.06,
+     "fim": 54.2,
+     "p": 1.0
+    },
+    {
+     "w": "atacou",
+     "ini": 54.2,
+     "fim": 54.68,
+     "p": 1.0
+    },
+    {
+     "w": "essas",
+     "ini": 54.68,
+     "fim": 54.9,
+     "p": 0.98
+    },
+    {
+     "w": "defesas",
+     "ini": 54.9,
+     "fim": 55.44,
+     "p": 0.94
+    },
+    {
+     "w": "na",
+     "ini": 55.44,
+     "fim": 55.62,
+     "p": 0.99
+    },
+    {
+     "w": "primeira",
+     "ini": 55.62,
+     "fim": 56.1,
+     "p": 0.85
+    },
+    {
+     "w": "onda.",
+     "ini": 56.1,
+     "fim": 56.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 56.98,
+   "fim": 61.86,
+   "texto": "Para entender por que essa bomba caiu, a gente precisa voltar 73 anos.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 56.98,
+     "fim": 57.06,
+     "p": 0.74
+    },
+    {
+     "w": "entender",
+     "ini": 57.06,
+     "fim": 57.36,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 57.36,
+     "fim": 57.72,
+     "p": 0.81
+    },
+    {
+     "w": "que",
+     "ini": 57.72,
+     "fim": 58.02,
+     "p": 0.89
+    },
+    {
+     "w": "essa",
+     "ini": 58.02,
+     "fim": 58.24,
+     "p": 0.96
+    },
+    {
+     "w": "bomba",
+     "ini": 58.24,
+     "fim": 58.58,
+     "p": 1.0
+    },
+    {
+     "w": "caiu,",
+     "ini": 58.58,
+     "fim": 59.04,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 59.28,
+     "fim": 59.34,
+     "p": 0.98
+    },
+    {
+     "w": "gente",
+     "ini": 59.34,
+     "fim": 59.48,
+     "p": 1.0
+    },
+    {
+     "w": "precisa",
+     "ini": 59.48,
+     "fim": 59.88,
+     "p": 1.0
+    },
+    {
+     "w": "voltar",
+     "ini": 59.88,
+     "fim": 60.28,
+     "p": 1.0
+    },
+    {
+     "w": "73",
+     "ini": 60.28,
+     "fim": 61.16,
+     "p": 0.85
+    },
+    {
+     "w": "anos.",
+     "ini": 61.16,
+     "fim": 61.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.52,
+   "fim": 68.18,
+   "texto": "Em 1953, o Irã tinha um primeiro ministro chamado Mohamed Mossadeg.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 62.52,
+     "fim": 62.74,
+     "p": 0.99
+    },
+    {
+     "w": "1953,",
+     "ini": 62.74,
+     "fim": 63.96,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 64.82,
+     "fim": 64.86,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 64.86,
+     "fim": 65.1,
+     "p": 0.49
+    },
+    {
+     "w": "tinha",
+     "ini": 65.1,
+     "fim": 65.34,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 65.34,
+     "fim": 65.5,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 65.5,
+     "fim": 65.84,
+     "p": 0.98
+    },
+    {
+     "w": "ministro",
+     "ini": 65.84,
+     "fim": 66.36,
+     "p": 0.95
+    },
+    {
+     "w": "chamado",
+     "ini": 66.36,
+     "fim": 66.68,
+     "p": 0.98
+    },
+    {
+     "w": "Mohamed",
+     "ini": 66.68,
+     "fim": 67.46,
+     "p": 0.66
+    },
+    {
+     "w": "Mossadeg.",
+     "ini": 67.46,
+     "fim": 68.18,
+     "p": 0.72
+    }
+   ]
+  },
+  {
+   "ini": 68.5,
+   "fim": 71.38,
+   "texto": "Dois anos antes, ele tinha feito algo ousado.",
+   "palavras": [
+    {
+     "w": "Dois",
+     "ini": 68.5,
+     "fim": 68.84,
+     "p": 0.91
+    },
+    {
+     "w": "anos",
+     "ini": 68.84,
+     "fim": 69.0,
+     "p": 1.0
+    },
+    {
+     "w": "antes,",
+     "ini": 69.0,
+     "fim": 69.4,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 69.68,
+     "fim": 69.84,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 69.84,
+     "fim": 70.04,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 70.04,
+     "fim": 70.36,
+     "p": 1.0
+    },
+    {
+     "w": "algo",
+     "ini": 70.36,
+     "fim": 70.72,
+     "p": 1.0
+    },
+    {
+     "w": "ousado.",
+     "ini": 70.72,
+     "fim": 71.38,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 71.76,
+   "fim": 74.74,
+   "texto": "Tirou das mãos dos britânicos o petróleo do país.",
+   "palavras": [
+    {
+     "w": "Tirou",
+     "ini": 71.76,
+     "fim": 72.12,
+     "p": 0.98
+    },
+    {
+     "w": "das",
+     "ini": 72.12,
+     "fim": 72.36,
+     "p": 0.87
+    },
+    {
+     "w": "mãos",
+     "ini": 72.36,
+     "fim": 72.68,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 72.68,
+     "fim": 72.78,
+     "p": 0.99
+    },
+    {
+     "w": "britânicos",
+     "ini": 72.78,
+     "fim": 73.38,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 73.38,
+     "fim": 73.76,
+     "p": 0.88
+    },
+    {
+     "w": "petróleo",
+     "ini": 73.76,
+     "fim": 74.32,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 74.32,
+     "fim": 74.46,
+     "p": 1.0
+    },
+    {
+     "w": "país.",
+     "ini": 74.46,
+     "fim": 74.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 75.26,
+   "fim": 80.74,
+   "texto": "Em agosto de 1953, foi derrubado e não foi só briga interna.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 75.26,
+     "fim": 75.38,
+     "p": 0.99
+    },
+    {
+     "w": "agosto",
+     "ini": 75.38,
+     "fim": 75.82,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 75.82,
+     "fim": 76.06,
+     "p": 1.0
+    },
+    {
+     "w": "1953,",
+     "ini": 76.06,
+     "fim": 77.12,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 77.12,
+     "fim": 78.12,
+     "p": 1.0
+    },
+    {
+     "w": "derrubado",
+     "ini": 78.12,
+     "fim": 78.84,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 78.84,
+     "fim": 79.24,
+     "p": 0.65
+    },
+    {
+     "w": "não",
+     "ini": 79.24,
+     "fim": 79.36,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 79.36,
+     "fim": 79.62,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 79.62,
+     "fim": 79.86,
+     "p": 0.97
+    },
+    {
+     "w": "briga",
+     "ini": 79.86,
+     "fim": 80.18,
+     "p": 0.97
+    },
+    {
+     "w": "interna.",
+     "ini": 80.18,
+     "fim": 80.74,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 80.74,
+   "fim": 85.34,
+   "texto": "A CIA e o serviço secreto britânico ajudaram a organizar o golpe.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 80.74,
+     "fim": 81.12,
+     "p": 0.28
+    },
+    {
+     "w": "CIA",
+     "ini": 81.12,
+     "fim": 81.5,
+     "p": 0.75
+    },
+    {
+     "w": "e",
+     "ini": 81.5,
+     "fim": 81.8,
+     "p": 0.88
+    },
+    {
+     "w": "o",
+     "ini": 81.8,
+     "fim": 81.88,
+     "p": 0.97
+    },
+    {
+     "w": "serviço",
+     "ini": 81.88,
+     "fim": 82.3,
+     "p": 0.79
+    },
+    {
+     "w": "secreto",
+     "ini": 82.3,
+     "fim": 82.76,
+     "p": 0.99
+    },
+    {
+     "w": "britânico",
+     "ini": 82.76,
+     "fim": 83.34,
+     "p": 0.98
+    },
+    {
+     "w": "ajudaram",
+     "ini": 83.34,
+     "fim": 84.22,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 84.22,
+     "fim": 84.38,
+     "p": 0.99
+    },
+    {
+     "w": "organizar",
+     "ini": 84.38,
+     "fim": 84.94,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.94,
+     "fim": 85.02,
+     "p": 1.0
+    },
+    {
+     "w": "golpe.",
+     "ini": 85.02,
+     "fim": 85.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 85.64,
+   "fim": 87.42,
+   "texto": "Isso não é teoria da conspiração.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 85.64,
+     "fim": 85.86,
+     "p": 0.96
+    },
+    {
+     "w": "não",
+     "ini": 85.86,
+     "fim": 86.06,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 86.06,
+     "fim": 86.24,
+     "p": 1.0
+    },
+    {
+     "w": "teoria",
+     "ini": 86.24,
+     "fim": 86.56,
+     "p": 0.93
+    },
+    {
+     "w": "da",
+     "ini": 86.56,
+     "fim": 86.74,
+     "p": 1.0
+    },
+    {
+     "w": "conspiração.",
+     "ini": 86.74,
+     "fim": 87.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 87.68,
+   "fim": 90.92,
+   "texto": "A própria CIA reconheceu 60 anos depois.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 87.68,
+     "fim": 87.84,
+     "p": 0.99
+    },
+    {
+     "w": "própria",
+     "ini": 87.84,
+     "fim": 88.2,
+     "p": 1.0
+    },
+    {
+     "w": "CIA",
+     "ini": 88.2,
+     "fim": 88.72,
+     "p": 0.99
+    },
+    {
+     "w": "reconheceu",
+     "ini": 88.72,
+     "fim": 89.44,
+     "p": 1.0
+    },
+    {
+     "w": "60",
+     "ini": 89.44,
+     "fim": 90.06,
+     "p": 0.82
+    },
+    {
+     "w": "anos",
+     "ini": 90.06,
+     "fim": 90.56,
+     "p": 1.0
+    },
+    {
+     "w": "depois.",
+     "ini": 90.56,
+     "fim": 90.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 91.52,
+   "fim": 95.14,
+   "texto": "O poder ficou com o Xá, um rei aliado dos americanos.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 91.52,
+     "fim": 91.62,
+     "p": 0.99
+    },
+    {
+     "w": "poder",
+     "ini": 91.62,
+     "fim": 91.96,
+     "p": 0.98
+    },
+    {
+     "w": "ficou",
+     "ini": 91.96,
+     "fim": 92.26,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 92.26,
+     "fim": 92.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 92.48,
+     "fim": 92.62,
+     "p": 0.96
+    },
+    {
+     "w": "Xá,",
+     "ini": 92.62,
+     "fim": 92.94,
+     "p": 0.22
+    },
+    {
+     "w": "um",
+     "ini": 93.28,
+     "fim": 93.4,
+     "p": 0.99
+    },
+    {
+     "w": "rei",
+     "ini": 93.4,
+     "fim": 93.68,
+     "p": 0.95
+    },
+    {
+     "w": "aliado",
+     "ini": 93.68,
+     "fim": 94.22,
+     "p": 0.97
+    },
+    {
+     "w": "dos",
+     "ini": 94.22,
+     "fim": 94.4,
+     "p": 1.0
+    },
+    {
+     "w": "americanos.",
+     "ini": 94.4,
+     "fim": 95.14,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 95.4,
+   "fim": 98.74,
+   "texto": "Foram mais de 25 anos de governo autoritário.",
+   "palavras": [
+    {
+     "w": "Foram",
+     "ini": 95.4,
+     "fim": 95.72,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 95.72,
+     "fim": 95.98,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 95.98,
+     "fim": 96.18,
+     "p": 1.0
+    },
+    {
+     "w": "25",
+     "ini": 96.18,
+     "fim": 96.96,
+     "p": 0.98
+    },
+    {
+     "w": "anos",
+     "ini": 96.96,
+     "fim": 97.38,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 97.38,
+     "fim": 97.58,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 97.58,
+     "fim": 97.94,
+     "p": 0.99
+    },
+    {
+     "w": "autoritário.",
+     "ini": 97.94,
+     "fim": 98.74,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 99.0,
+   "fim": 100.86,
+   "texto": "E a raiva foi acumulando.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 99.0,
+     "fim": 99.18,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 99.18,
+     "fim": 99.26,
+     "p": 1.0
+    },
+    {
+     "w": "raiva",
+     "ini": 99.26,
+     "fim": 99.7,
+     "p": 0.95
+    },
+    {
+     "w": "foi",
+     "ini": 99.7,
+     "fim": 100.1,
+     "p": 1.0
+    },
+    {
+     "w": "acumulando.",
+     "ini": 100.1,
+     "fim": 100.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 101.26,
+   "fim": 103.82,
+   "texto": "É aqui que começa o calendário do Irã.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 101.26,
+     "fim": 101.42,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 101.42,
+     "fim": 101.72,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 101.72,
+     "fim": 102.1,
+     "p": 0.97
+    },
+    {
+     "w": "começa",
+     "ini": 102.1,
+     "fim": 102.52,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 102.52,
+     "fim": 102.7,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 102.7,
+     "fim": 103.4,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 103.4,
+     "fim": 103.56,
+     "p": 0.99
+    },
+    {
+     "w": "Irã.",
+     "ini": 103.56,
+     "fim": 103.82,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 104.2,
+   "fim": 107.96,
+   "texto": "Em 1979, essa raiva explodiu.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 104.2,
+     "fim": 104.42,
+     "p": 1.0
+    },
+    {
+     "w": "1979,",
+     "ini": 104.42,
+     "fim": 105.66,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 106.3,
+     "fim": 106.6,
+     "p": 0.99
+    },
+    {
+     "w": "raiva",
+     "ini": 106.6,
+     "fim": 107.06,
+     "p": 1.0
+    },
+    {
+     "w": "explodiu.",
+     "ini": 107.06,
+     "fim": 107.96,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 107.96,
+   "fim": 109.3,
+   "texto": "O Xá fugiu.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 107.96,
+     "fim": 108.46,
+     "p": 0.05
+    },
+    {
+     "w": "Xá",
+     "ini": 108.46,
+     "fim": 108.76,
+     "p": 0.05
+    },
+    {
+     "w": "fugiu.",
+     "ini": 108.76,
+     "fim": 109.3,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 109.62,
+   "fim": 111.4,
+   "texto": "Os ayatolás tomaram o poder.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 109.62,
+     "fim": 109.78,
+     "p": 0.99
+    },
+    {
+     "w": "ayatolás",
+     "ini": 109.78,
+     "fim": 110.34,
+     "p": 0.7
+    },
+    {
+     "w": "tomaram",
+     "ini": 110.34,
+     "fim": 110.94,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 110.94,
+     "fim": 111.1,
+     "p": 0.99
+    },
+    {
+     "w": "poder.",
+     "ini": 111.1,
+     "fim": 111.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 111.84,
+   "fim": 115.58,
+   "texto": "Em novembro, estudantes invadiram a embaixada americana em Tehran.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 111.84,
+     "fim": 111.94,
+     "p": 0.99
+    },
+    {
+     "w": "novembro,",
+     "ini": 111.94,
+     "fim": 112.42,
+     "p": 0.99
+    },
+    {
+     "w": "estudantes",
+     "ini": 112.64,
+     "fim": 113.2,
+     "p": 0.99
+    },
+    {
+     "w": "invadiram",
+     "ini": 113.2,
+     "fim": 113.9,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 113.9,
+     "fim": 114.06,
+     "p": 0.97
+    },
+    {
+     "w": "embaixada",
+     "ini": 114.06,
+     "fim": 114.46,
+     "p": 0.99
+    },
+    {
+     "w": "americana",
+     "ini": 114.46,
+     "fim": 115.0,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 115.0,
+     "fim": 115.24,
+     "p": 0.9
+    },
+    {
+     "w": "Tehran.",
+     "ini": 115.24,
+     "fim": 115.58,
+     "p": 0.78
+    }
+   ]
+  },
+  {
+   "ini": 115.96,
+   "fim": 120.92,
+   "texto": "52 americanos ficaram reféns por 444 dias.",
+   "palavras": [
+    {
+     "w": "52",
+     "ini": 115.96,
+     "fim": 116.62,
+     "p": 0.98
+    },
+    {
+     "w": "americanos",
+     "ini": 116.62,
+     "fim": 117.6,
+     "p": 0.98
+    },
+    {
+     "w": "ficaram",
+     "ini": 117.6,
+     "fim": 117.96,
+     "p": 1.0
+    },
+    {
+     "w": "reféns",
+     "ini": 117.96,
+     "fim": 118.5,
+     "p": 0.89
+    },
+    {
+     "w": "por",
+     "ini": 118.5,
+     "fim": 118.64,
+     "p": 1.0
+    },
+    {
+     "w": "444",
+     "ini": 118.64,
+     "fim": 120.46,
+     "p": 0.7
+    },
+    {
+     "w": "dias.",
+     "ini": 120.46,
+     "fim": 120.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 121.42,
+   "fim": 124.08,
+   "texto": "É aqui que começa o calendário de Trump.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 121.42,
+     "fim": 121.62,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 121.62,
+     "fim": 121.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 121.94,
+     "fim": 122.34,
+     "p": 0.96
+    },
+    {
+     "w": "começa",
+     "ini": 122.34,
+     "fim": 122.74,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 122.74,
+     "fim": 122.94,
+     "p": 1.0
+    },
+    {
+     "w": "calendário",
+     "ini": 122.94,
+     "fim": 123.56,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 123.56,
+     "fim": 123.72,
+     "p": 1.0
+    },
+    {
+     "w": "Trump.",
+     "ini": 123.72,
+     "fim": 124.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 124.56,
+   "fim": 127.82,
+   "texto": "Daí em diante, cada lado foi juntando seus mortos.",
+   "palavras": [
+    {
+     "w": "Daí",
+     "ini": 124.56,
+     "fim": 124.88,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 124.88,
+     "fim": 125.0,
+     "p": 0.63
+    },
+    {
+     "w": "diante,",
+     "ini": 125.0,
+     "fim": 125.4,
+     "p": 0.99
+    },
+    {
+     "w": "cada",
+     "ini": 125.68,
+     "fim": 125.9,
+     "p": 1.0
+    },
+    {
+     "w": "lado",
+     "ini": 125.9,
+     "fim": 126.32,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 126.32,
+     "fim": 126.54,
+     "p": 1.0
+    },
+    {
+     "w": "juntando",
+     "ini": 126.54,
+     "fim": 127.1,
+     "p": 1.0
+    },
+    {
+     "w": "seus",
+     "ini": 127.1,
+     "fim": 127.32,
+     "p": 0.75
+    },
+    {
+     "w": "mortos.",
+     "ini": 127.32,
+     "fim": 127.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 128.28,
+   "fim": 134.6,
+   "texto": "Em 1983, um atentado no Libano matou 241 militares americanos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 128.28,
+     "fim": 128.46,
+     "p": 1.0
+    },
+    {
+     "w": "1983,",
+     "ini": 128.46,
+     "fim": 129.5,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 130.22,
+     "fim": 130.42,
+     "p": 1.0
+    },
+    {
+     "w": "atentado",
+     "ini": 130.42,
+     "fim": 130.88,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 130.88,
+     "fim": 131.06,
+     "p": 0.99
+    },
+    {
+     "w": "Libano",
+     "ini": 131.06,
+     "fim": 131.48,
+     "p": 0.71
+    },
+    {
+     "w": "matou",
+     "ini": 131.48,
+     "fim": 131.86,
+     "p": 0.99
+    },
+    {
+     "w": "241",
+     "ini": 131.86,
+     "fim": 133.3,
+     "p": 0.99
+    },
+    {
+     "w": "militares",
+     "ini": 133.3,
+     "fim": 133.84,
+     "p": 0.99
+    },
+    {
+     "w": "americanos.",
+     "ini": 133.84,
+     "fim": 134.6,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 134.6,
+   "fim": 138.6,
+   "texto": "Washington culpa o resbolar, grupo armado que o Irã financia.",
+   "palavras": [
+    {
+     "w": "Washington",
+     "ini": 134.6,
+     "fim": 135.34,
+     "p": 0.97
+    },
+    {
+     "w": "culpa",
+     "ini": 135.34,
+     "fim": 135.76,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 135.76,
+     "fim": 135.94,
+     "p": 0.86
+    },
+    {
+     "w": "resbolar,",
+     "ini": 135.94,
+     "fim": 136.46,
+     "p": 0.79
+    },
+    {
+     "w": "grupo",
+     "ini": 136.8,
+     "fim": 136.96,
+     "p": 0.98
+    },
+    {
+     "w": "armado",
+     "ini": 136.96,
+     "fim": 137.48,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 137.48,
+     "fim": 137.68,
+     "p": 0.67
+    },
+    {
+     "w": "o",
+     "ini": 137.68,
+     "fim": 137.76,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 137.76,
+     "fim": 138.02,
+     "p": 0.66
+    },
+    {
+     "w": "financia.",
+     "ini": 138.02,
+     "fim": 138.6,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 139.0,
+   "fim": 144.96,
+   "texto": "Em 1988, um navio de guerra americano derrubou um avião de passageiros iraniano.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 139.0,
+     "fim": 139.2,
+     "p": 1.0
+    },
+    {
+     "w": "1988,",
+     "ini": 139.2,
+     "fim": 140.14,
+     "p": 0.98
+    },
+    {
+     "w": "um",
+     "ini": 140.98,
+     "fim": 141.12,
+     "p": 0.97
+    },
+    {
+     "w": "navio",
+     "ini": 141.12,
+     "fim": 141.42,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 141.42,
+     "fim": 141.56,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 141.56,
+     "fim": 141.82,
+     "p": 0.99
+    },
+    {
+     "w": "americano",
+     "ini": 141.82,
+     "fim": 142.46,
+     "p": 1.0
+    },
+    {
+     "w": "derrubou",
+     "ini": 142.46,
+     "fim": 143.16,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 143.16,
+     "fim": 143.28,
+     "p": 1.0
+    },
+    {
+     "w": "avião",
+     "ini": 143.28,
+     "fim": 143.56,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 143.56,
+     "fim": 143.72,
+     "p": 1.0
+    },
+    {
+     "w": "passageiros",
+     "ini": 143.72,
+     "fim": 144.36,
+     "p": 0.99
+    },
+    {
+     "w": "iraniano.",
+     "ini": 144.36,
+     "fim": 144.96,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 145.24,
+   "fim": 146.74,
+   "texto": "Washington diz que foi engano.",
+   "palavras": [
+    {
+     "w": "Washington",
+     "ini": 145.24,
+     "fim": 145.68,
+     "p": 0.99
+    },
+    {
+     "w": "diz",
+     "ini": 145.68,
+     "fim": 146.04,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 146.04,
+     "fim": 146.16,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 146.16,
+     "fim": 146.34,
+     "p": 1.0
+    },
+    {
+     "w": "engano.",
+     "ini": 146.34,
+     "fim": 146.74,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 147.12,
+   "fim": 149.3,
+   "texto": "O Irã nunca aceitou essa explicação.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 147.12,
+     "fim": 147.2,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 147.2,
+     "fim": 147.5,
+     "p": 0.95
+    },
+    {
+     "w": "nunca",
+     "ini": 147.5,
+     "fim": 147.96,
+     "p": 0.98
+    },
+    {
+     "w": "aceitou",
+     "ini": 147.96,
+     "fim": 148.58,
+     "p": 1.0
+    },
+    {
+     "w": "essa",
+     "ini": 148.58,
+     "fim": 148.74,
+     "p": 0.98
+    },
+    {
+     "w": "explicação.",
+     "ini": 148.74,
+     "fim": 149.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.68,
+   "fim": 151.76,
+   "texto": "Morreram 290 pessoas.",
+   "palavras": [
+    {
+     "w": "Morreram",
+     "ini": 149.68,
+     "fim": 150.1,
+     "p": 0.94
+    },
+    {
+     "w": "290",
+     "ini": 150.1,
+     "fim": 150.86,
+     "p": 0.78
+    },
+    {
+     "w": "pessoas.",
+     "ini": 150.86,
+     "fim": 151.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 152.44,
+   "fim": 158.74,
+   "texto": "No Iraque, depois de 2003, bombas de beira de estrada mataram centenas de soldados americanos.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 152.44,
+     "fim": 152.58,
+     "p": 0.99
+    },
+    {
+     "w": "Iraque,",
+     "ini": 152.58,
+     "fim": 153.06,
+     "p": 0.94
+    },
+    {
+     "w": "depois",
+     "ini": 153.34,
+     "fim": 153.44,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 153.44,
+     "fim": 153.62,
+     "p": 1.0
+    },
+    {
+     "w": "2003,",
+     "ini": 153.62,
+     "fim": 154.3,
+     "p": 1.0
+    },
+    {
+     "w": "bombas",
+     "ini": 154.82,
+     "fim": 155.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 155.16,
+     "fim": 155.28,
+     "p": 1.0
+    },
+    {
+     "w": "beira",
+     "ini": 155.28,
+     "fim": 155.56,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 155.56,
+     "fim": 155.7,
+     "p": 0.94
+    },
+    {
+     "w": "estrada",
+     "ini": 155.7,
+     "fim": 156.14,
+     "p": 0.99
+    },
+    {
+     "w": "mataram",
+     "ini": 156.14,
+     "fim": 156.58,
+     "p": 0.96
+    },
+    {
+     "w": "centenas",
+     "ini": 156.58,
+     "fim": 157.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 157.32,
+     "fim": 157.5,
+     "p": 1.0
+    },
+    {
+     "w": "soldados",
+     "ini": 157.5,
+     "fim": 157.98,
+     "p": 1.0
+    },
+    {
+     "w": "americanos.",
+     "ini": 157.98,
+     "fim": 158.74,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

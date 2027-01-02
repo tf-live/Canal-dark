@@ -1,0 +1,1754 @@
+{
+ "texto": "Aqui entram as leituras. E é importante separar. São leituras, não fatos. Quem apoia o ataque aponta dezembro. Oito petroleiros atingidos num só dia. Israel dizendo que o Irã acelerou a busca por armas de destruição em massa. Trump afirma que a diplomacia teve muitas chances. Pra esse lado, esperar sairia mais caro. Quem critica aponta o calendário. O novo Congresso toma posse no dia 3 de janeiro, com maioria da oposição, e promete votar o fim da guerra. O ataque veio menos de 48 horas antes. E esse lado lembra que o Congresso nunca autorizou a guerra. São duas leituras. Os fatos por trás de cada uma estão na mesa. Trump escreveu que isso deveria ter sido feito há muito tempo e que faltou coragem aos antecessores. Vamos ver. Um por um. Jimmy Carter tentou resgatar os reféns em 1980. A operação falhou no deserto, e oito militares americanos morreram. Ronald Reagan atacou a marinha iraniana em 1988. Mas o governo dele também vendeu armas ao Irã, em segredo, no escândalo Irã Contras. George Bush pôs o Irano que chamou de eixo do mal. Só que já estava atolado em duas guerras, no Afeganistão e no Iraque. Barack Obama apertou as sanções e fechou o acordo nuclear. Joe Biden tentou voltar ao acordo. Não conseguiu. E o próprio Trump, no primeiro mandato? Em junho de 2019, o Irã derrubou um drone americano. Trump ordenou um ataque. E cancelou, segundo ele, dez minutos antes. Diz-se que 150 mortes seriam uma resposta desproporcional.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "texto": "Aqui entram as leituras.",
+   "palavras": [
+    {
+     "w": "Aqui",
+     "ini": 0.0,
+     "fim": 0.44,
+     "p": 0.79
+    },
+    {
+     "w": "entram",
+     "ini": 0.44,
+     "fim": 0.82,
+     "p": 0.92
+    },
+    {
+     "w": "as",
+     "ini": 0.82,
+     "fim": 1.0,
+     "p": 0.99
+    },
+    {
+     "w": "leituras.",
+     "ini": 1.0,
+     "fim": 1.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 1.94,
+   "fim": 3.28,
+   "texto": "E é importante separar.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 1.94,
+     "fim": 2.14,
+     "p": 0.71
+    },
+    {
+     "w": "é",
+     "ini": 2.14,
+     "fim": 2.2,
+     "p": 0.99
+    },
+    {
+     "w": "importante",
+     "ini": 2.2,
+     "fim": 2.6,
+     "p": 1.0
+    },
+    {
+     "w": "separar.",
+     "ini": 2.6,
+     "fim": 3.28,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 3.7,
+   "fim": 5.92,
+   "texto": "São leituras, não fatos.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 3.7,
+     "fim": 3.84,
+     "p": 0.99
+    },
+    {
+     "w": "leituras,",
+     "ini": 3.84,
+     "fim": 4.54,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 4.94,
+     "fim": 5.3,
+     "p": 0.99
+    },
+    {
+     "w": "fatos.",
+     "ini": 5.3,
+     "fim": 5.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.52,
+   "fim": 8.86,
+   "texto": "Quem apoia o ataque aponta dezembro.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 6.52,
+     "fim": 6.62,
+     "p": 0.96
+    },
+    {
+     "w": "apoia",
+     "ini": 6.62,
+     "fim": 7.04,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 7.04,
+     "fim": 7.16,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 7.16,
+     "fim": 7.52,
+     "p": 0.99
+    },
+    {
+     "w": "aponta",
+     "ini": 7.52,
+     "fim": 8.2,
+     "p": 0.92
+    },
+    {
+     "w": "dezembro.",
+     "ini": 8.2,
+     "fim": 8.86,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 9.24,
+   "fim": 11.76,
+   "texto": "Oito petroleiros atingidos num só dia.",
+   "palavras": [
+    {
+     "w": "Oito",
+     "ini": 9.24,
+     "fim": 9.5,
+     "p": 0.94
+    },
+    {
+     "w": "petroleiros",
+     "ini": 9.5,
+     "fim": 10.18,
+     "p": 0.9
+    },
+    {
+     "w": "atingidos",
+     "ini": 10.18,
+     "fim": 10.82,
+     "p": 1.0
+    },
+    {
+     "w": "num",
+     "ini": 10.82,
+     "fim": 11.2,
+     "p": 0.77
+    },
+    {
+     "w": "só",
+     "ini": 11.2,
+     "fim": 11.44,
+     "p": 0.91
+    },
+    {
+     "w": "dia.",
+     "ini": 11.44,
+     "fim": 11.76,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 12.1,
+   "fim": 16.84,
+   "texto": "Israel dizendo que o Irã acelerou a busca por armas de destruição em massa.",
+   "palavras": [
+    {
+     "w": "Israel",
+     "ini": 12.1,
+     "fim": 12.58,
+     "p": 0.68
+    },
+    {
+     "w": "dizendo",
+     "ini": 12.58,
+     "fim": 13.08,
+     "p": 0.9
+    },
+    {
+     "w": "que",
+     "ini": 13.08,
+     "fim": 13.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 13.38,
+     "fim": 13.48,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 13.48,
+     "fim": 13.76,
+     "p": 0.74
+    },
+    {
+     "w": "acelerou",
+     "ini": 13.76,
+     "fim": 14.38,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 14.38,
+     "fim": 14.54,
+     "p": 0.99
+    },
+    {
+     "w": "busca",
+     "ini": 14.54,
+     "fim": 14.82,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 14.82,
+     "fim": 15.12,
+     "p": 0.99
+    },
+    {
+     "w": "armas",
+     "ini": 15.12,
+     "fim": 15.42,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 15.42,
+     "fim": 15.64,
+     "p": 1.0
+    },
+    {
+     "w": "destruição",
+     "ini": 15.64,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 16.3,
+     "fim": 16.52,
+     "p": 0.99
+    },
+    {
+     "w": "massa.",
+     "ini": 16.52,
+     "fim": 16.84,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 17.24,
+   "fim": 20.12,
+   "texto": "Trump afirma que a diplomacia teve muitas chances.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 17.24,
+     "fim": 17.56,
+     "p": 0.99
+    },
+    {
+     "w": "afirma",
+     "ini": 17.56,
+     "fim": 18.08,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.08,
+     "fim": 18.22,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.22,
+     "fim": 18.26,
+     "p": 1.0
+    },
+    {
+     "w": "diplomacia",
+     "ini": 18.26,
+     "fim": 18.86,
+     "p": 0.95
+    },
+    {
+     "w": "teve",
+     "ini": 18.86,
+     "fim": 19.18,
+     "p": 1.0
+    },
+    {
+     "w": "muitas",
+     "ini": 19.18,
+     "fim": 19.72,
+     "p": 0.98
+    },
+    {
+     "w": "chances.",
+     "ini": 19.72,
+     "fim": 20.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 20.64,
+   "fim": 23.52,
+   "texto": "Pra esse lado, esperar sairia mais caro.",
+   "palavras": [
+    {
+     "w": "Pra",
+     "ini": 20.64,
+     "fim": 20.8,
+     "p": 0.38
+    },
+    {
+     "w": "esse",
+     "ini": 20.8,
+     "fim": 21.0,
+     "p": 0.95
+    },
+    {
+     "w": "lado,",
+     "ini": 21.0,
+     "fim": 21.36,
+     "p": 1.0
+    },
+    {
+     "w": "esperar",
+     "ini": 21.7,
+     "fim": 22.08,
+     "p": 0.99
+    },
+    {
+     "w": "sairia",
+     "ini": 22.08,
+     "fim": 22.74,
+     "p": 0.96
+    },
+    {
+     "w": "mais",
+     "ini": 22.74,
+     "fim": 22.98,
+     "p": 1.0
+    },
+    {
+     "w": "caro.",
+     "ini": 22.98,
+     "fim": 23.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.88,
+   "fim": 26.14,
+   "texto": "Quem critica aponta o calendário.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 23.88,
+     "fim": 24.06,
+     "p": 0.99
+    },
+    {
+     "w": "critica",
+     "ini": 24.06,
+     "fim": 24.68,
+     "p": 0.95
+    },
+    {
+     "w": "aponta",
+     "ini": 24.68,
+     "fim": 25.3,
+     "p": 0.93
+    },
+    {
+     "w": "o",
+     "ini": 25.3,
+     "fim": 25.48,
+     "p": 0.98
+    },
+    {
+     "w": "calendário.",
+     "ini": 25.48,
+     "fim": 26.14,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 26.14,
+   "fim": 30.96,
+   "texto": "O novo Congresso toma posse no dia 3 de janeiro, com maioria da oposição,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 26.14,
+     "fim": 26.56,
+     "p": 0.38
+    },
+    {
+     "w": "novo",
+     "ini": 26.56,
+     "fim": 26.76,
+     "p": 0.92
+    },
+    {
+     "w": "Congresso",
+     "ini": 26.76,
+     "fim": 27.3,
+     "p": 0.85
+    },
+    {
+     "w": "toma",
+     "ini": 27.3,
+     "fim": 27.54,
+     "p": 0.98
+    },
+    {
+     "w": "posse",
+     "ini": 27.54,
+     "fim": 28.02,
+     "p": 0.85
+    },
+    {
+     "w": "no",
+     "ini": 28.02,
+     "fim": 28.12,
+     "p": 0.98
+    },
+    {
+     "w": "dia",
+     "ini": 28.12,
+     "fim": 28.32,
+     "p": 1.0
+    },
+    {
+     "w": "3",
+     "ini": 28.32,
+     "fim": 28.72,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 28.72,
+     "fim": 28.86,
+     "p": 0.99
+    },
+    {
+     "w": "janeiro,",
+     "ini": 28.86,
+     "fim": 29.36,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 29.48,
+     "fim": 29.68,
+     "p": 0.99
+    },
+    {
+     "w": "maioria",
+     "ini": 29.68,
+     "fim": 30.08,
+     "p": 0.65
+    },
+    {
+     "w": "da",
+     "ini": 30.08,
+     "fim": 30.36,
+     "p": 1.0
+    },
+    {
+     "w": "oposição,",
+     "ini": 30.36,
+     "fim": 30.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 31.3,
+   "fim": 33.16,
+   "texto": "e promete votar o fim da guerra.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 31.3,
+     "fim": 31.42,
+     "p": 0.98
+    },
+    {
+     "w": "promete",
+     "ini": 31.42,
+     "fim": 31.86,
+     "p": 1.0
+    },
+    {
+     "w": "votar",
+     "ini": 31.86,
+     "fim": 32.28,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 32.28,
+     "fim": 32.44,
+     "p": 0.98
+    },
+    {
+     "w": "fim",
+     "ini": 32.44,
+     "fim": 32.7,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 32.7,
+     "fim": 32.84,
+     "p": 1.0
+    },
+    {
+     "w": "guerra.",
+     "ini": 32.84,
+     "fim": 33.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 33.48,
+   "fim": 36.52,
+   "texto": "O ataque veio menos de 48 horas antes.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 33.48,
+     "fim": 33.62,
+     "p": 0.98
+    },
+    {
+     "w": "ataque",
+     "ini": 33.62,
+     "fim": 33.92,
+     "p": 1.0
+    },
+    {
+     "w": "veio",
+     "ini": 33.92,
+     "fim": 34.26,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 34.26,
+     "fim": 34.72,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 34.72,
+     "fim": 34.9,
+     "p": 1.0
+    },
+    {
+     "w": "48",
+     "ini": 34.9,
+     "fim": 35.6,
+     "p": 0.99
+    },
+    {
+     "w": "horas",
+     "ini": 35.6,
+     "fim": 36.04,
+     "p": 0.98
+    },
+    {
+     "w": "antes.",
+     "ini": 36.04,
+     "fim": 36.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 37.06,
+   "fim": 40.3,
+   "texto": "E esse lado lembra que o Congresso nunca autorizou a guerra.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 37.06,
+     "fim": 37.16,
+     "p": 0.87
+    },
+    {
+     "w": "esse",
+     "ini": 37.16,
+     "fim": 37.34,
+     "p": 0.87
+    },
+    {
+     "w": "lado",
+     "ini": 37.34,
+     "fim": 37.66,
+     "p": 0.99
+    },
+    {
+     "w": "lembra",
+     "ini": 37.66,
+     "fim": 38.06,
+     "p": 0.93
+    },
+    {
+     "w": "que",
+     "ini": 38.06,
+     "fim": 38.2,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 38.2,
+     "fim": 38.26,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 38.26,
+     "fim": 38.76,
+     "p": 0.95
+    },
+    {
+     "w": "nunca",
+     "ini": 38.76,
+     "fim": 39.2,
+     "p": 0.99
+    },
+    {
+     "w": "autorizou",
+     "ini": 39.2,
+     "fim": 39.9,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 39.9,
+     "fim": 40.02,
+     "p": 0.98
+    },
+    {
+     "w": "guerra.",
+     "ini": 40.02,
+     "fim": 40.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 40.72,
+   "fim": 41.86,
+   "texto": "São duas leituras.",
+   "palavras": [
+    {
+     "w": "São",
+     "ini": 40.72,
+     "fim": 40.96,
+     "p": 0.99
+    },
+    {
+     "w": "duas",
+     "ini": 40.96,
+     "fim": 41.38,
+     "p": 0.98
+    },
+    {
+     "w": "leituras.",
+     "ini": 41.38,
+     "fim": 41.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 42.36,
+   "fim": 45.24,
+   "texto": "Os fatos por trás de cada uma estão na mesa.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 42.36,
+     "fim": 42.56,
+     "p": 0.99
+    },
+    {
+     "w": "fatos",
+     "ini": 42.56,
+     "fim": 42.94,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 42.94,
+     "fim": 43.14,
+     "p": 0.98
+    },
+    {
+     "w": "trás",
+     "ini": 43.14,
+     "fim": 43.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 43.4,
+     "fim": 43.6,
+     "p": 1.0
+    },
+    {
+     "w": "cada",
+     "ini": 43.6,
+     "fim": 43.9,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 43.9,
+     "fim": 44.26,
+     "p": 0.99
+    },
+    {
+     "w": "estão",
+     "ini": 44.26,
+     "fim": 44.74,
+     "p": 0.98
+    },
+    {
+     "w": "na",
+     "ini": 44.74,
+     "fim": 44.94,
+     "p": 1.0
+    },
+    {
+     "w": "mesa.",
+     "ini": 44.94,
+     "fim": 45.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 45.64,
+   "fim": 49.06,
+   "texto": "Trump escreveu que isso deveria ter sido feito há muito tempo",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 45.64,
+     "fim": 45.9,
+     "p": 0.98
+    },
+    {
+     "w": "escreveu",
+     "ini": 45.9,
+     "fim": 46.54,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 46.54,
+     "fim": 46.7,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 46.7,
+     "fim": 46.88,
+     "p": 0.99
+    },
+    {
+     "w": "deveria",
+     "ini": 46.88,
+     "fim": 47.3,
+     "p": 1.0
+    },
+    {
+     "w": "ter",
+     "ini": 47.3,
+     "fim": 47.46,
+     "p": 1.0
+    },
+    {
+     "w": "sido",
+     "ini": 47.46,
+     "fim": 47.66,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 47.66,
+     "fim": 48.0,
+     "p": 1.0
+    },
+    {
+     "w": "há",
+     "ini": 48.0,
+     "fim": 48.2,
+     "p": 0.96
+    },
+    {
+     "w": "muito",
+     "ini": 48.2,
+     "fim": 48.62,
+     "p": 0.99
+    },
+    {
+     "w": "tempo",
+     "ini": 48.62,
+     "fim": 49.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 49.06,
+   "fim": 51.42,
+   "texto": "e que faltou coragem aos antecessores.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 49.06,
+     "fim": 49.48,
+     "p": 0.35
+    },
+    {
+     "w": "que",
+     "ini": 49.48,
+     "fim": 49.58,
+     "p": 0.99
+    },
+    {
+     "w": "faltou",
+     "ini": 49.58,
+     "fim": 49.96,
+     "p": 1.0
+    },
+    {
+     "w": "coragem",
+     "ini": 49.96,
+     "fim": 50.52,
+     "p": 1.0
+    },
+    {
+     "w": "aos",
+     "ini": 50.52,
+     "fim": 50.7,
+     "p": 0.99
+    },
+    {
+     "w": "antecessores.",
+     "ini": 50.7,
+     "fim": 51.42,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 51.84,
+   "fim": 52.44,
+   "texto": "Vamos ver.",
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 51.84,
+     "fim": 52.16,
+     "p": 0.99
+    },
+    {
+     "w": "ver.",
+     "ini": 52.16,
+     "fim": 52.44,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 52.78,
+   "fim": 53.24,
+   "texto": "Um por um.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 52.78,
+     "fim": 52.92,
+     "p": 0.85
+    },
+    {
+     "w": "por",
+     "ini": 52.92,
+     "fim": 53.1,
+     "p": 1.0
+    },
+    {
+     "w": "um.",
+     "ini": 53.1,
+     "fim": 53.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.24,
+   "fim": 56.94,
+   "texto": "Jimmy Carter tentou resgatar os reféns em 1980.",
+   "palavras": [
+    {
+     "w": "Jimmy",
+     "ini": 53.24,
+     "fim": 53.86,
+     "p": 0.56
+    },
+    {
+     "w": "Carter",
+     "ini": 53.86,
+     "fim": 54.3,
+     "p": 1.0
+    },
+    {
+     "w": "tentou",
+     "ini": 54.3,
+     "fim": 54.84,
+     "p": 0.99
+    },
+    {
+     "w": "resgatar",
+     "ini": 54.84,
+     "fim": 55.26,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 55.26,
+     "fim": 55.5,
+     "p": 0.98
+    },
+    {
+     "w": "reféns",
+     "ini": 55.5,
+     "fim": 56.0,
+     "p": 0.84
+    },
+    {
+     "w": "em",
+     "ini": 56.0,
+     "fim": 56.12,
+     "p": 0.99
+    },
+    {
+     "w": "1980.",
+     "ini": 56.12,
+     "fim": 56.94,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 57.86,
+   "fim": 62.02,
+   "texto": "A operação falhou no deserto, e oito militares americanos morreram.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 57.86,
+     "fim": 57.98,
+     "p": 0.98
+    },
+    {
+     "w": "operação",
+     "ini": 57.98,
+     "fim": 58.46,
+     "p": 0.99
+    },
+    {
+     "w": "falhou",
+     "ini": 58.46,
+     "fim": 58.94,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 58.94,
+     "fim": 59.08,
+     "p": 1.0
+    },
+    {
+     "w": "deserto,",
+     "ini": 59.08,
+     "fim": 59.76,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 59.86,
+     "fim": 60.06,
+     "p": 0.99
+    },
+    {
+     "w": "oito",
+     "ini": 60.06,
+     "fim": 60.34,
+     "p": 0.9
+    },
+    {
+     "w": "militares",
+     "ini": 60.34,
+     "fim": 60.84,
+     "p": 1.0
+    },
+    {
+     "w": "americanos",
+     "ini": 60.84,
+     "fim": 61.52,
+     "p": 0.99
+    },
+    {
+     "w": "morreram.",
+     "ini": 61.52,
+     "fim": 62.02,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.32,
+   "fim": 66.32,
+   "texto": "Ronald Reagan atacou a marinha iraniana em 1988.",
+   "palavras": [
+    {
+     "w": "Ronald",
+     "ini": 62.32,
+     "fim": 62.66,
+     "p": 1.0
+    },
+    {
+     "w": "Reagan",
+     "ini": 62.66,
+     "fim": 63.1,
+     "p": 1.0
+    },
+    {
+     "w": "atacou",
+     "ini": 63.1,
+     "fim": 63.74,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 63.74,
+     "fim": 63.86,
+     "p": 0.99
+    },
+    {
+     "w": "marinha",
+     "ini": 63.86,
+     "fim": 64.22,
+     "p": 0.78
+    },
+    {
+     "w": "iraniana",
+     "ini": 64.22,
+     "fim": 64.76,
+     "p": 0.85
+    },
+    {
+     "w": "em",
+     "ini": 64.76,
+     "fim": 65.0,
+     "p": 0.99
+    },
+    {
+     "w": "1988.",
+     "ini": 65.0,
+     "fim": 66.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 66.98,
+   "fim": 72.64,
+   "texto": "Mas o governo dele também vendeu armas ao Irã, em segredo, no escândalo Irã Contras.",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 66.98,
+     "fim": 67.18,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 67.18,
+     "fim": 67.3,
+     "p": 0.96
+    },
+    {
+     "w": "governo",
+     "ini": 67.3,
+     "fim": 67.64,
+     "p": 0.98
+    },
+    {
+     "w": "dele",
+     "ini": 67.64,
+     "fim": 67.98,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 67.98,
+     "fim": 68.38,
+     "p": 0.99
+    },
+    {
+     "w": "vendeu",
+     "ini": 68.38,
+     "fim": 68.92,
+     "p": 0.98
+    },
+    {
+     "w": "armas",
+     "ini": 68.92,
+     "fim": 69.26,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 69.26,
+     "fim": 69.52,
+     "p": 0.99
+    },
+    {
+     "w": "Irã,",
+     "ini": 69.52,
+     "fim": 69.8,
+     "p": 0.72
+    },
+    {
+     "w": "em",
+     "ini": 70.04,
+     "fim": 70.16,
+     "p": 1.0
+    },
+    {
+     "w": "segredo,",
+     "ini": 70.16,
+     "fim": 70.84,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 71.02,
+     "fim": 71.12,
+     "p": 0.99
+    },
+    {
+     "w": "escândalo",
+     "ini": 71.12,
+     "fim": 71.64,
+     "p": 0.98
+    },
+    {
+     "w": "Irã",
+     "ini": 71.64,
+     "fim": 72.12,
+     "p": 0.75
+    },
+    {
+     "w": "Contras.",
+     "ini": 72.12,
+     "fim": 72.64,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 73.08,
+   "fim": 76.36,
+   "texto": "George Bush pôs o Irano que chamou de eixo do mal.",
+   "palavras": [
+    {
+     "w": "George",
+     "ini": 73.08,
+     "fim": 73.42,
+     "p": 0.99
+    },
+    {
+     "w": "Bush",
+     "ini": 73.42,
+     "fim": 73.82,
+     "p": 1.0
+    },
+    {
+     "w": "pôs",
+     "ini": 73.82,
+     "fim": 74.24,
+     "p": 0.8
+    },
+    {
+     "w": "o",
+     "ini": 74.24,
+     "fim": 74.36,
+     "p": 0.99
+    },
+    {
+     "w": "Irano",
+     "ini": 74.36,
+     "fim": 74.66,
+     "p": 0.85
+    },
+    {
+     "w": "que",
+     "ini": 74.66,
+     "fim": 74.84,
+     "p": 0.82
+    },
+    {
+     "w": "chamou",
+     "ini": 74.84,
+     "fim": 75.22,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 75.22,
+     "fim": 75.44,
+     "p": 0.98
+    },
+    {
+     "w": "eixo",
+     "ini": 75.44,
+     "fim": 75.92,
+     "p": 0.69
+    },
+    {
+     "w": "do",
+     "ini": 75.92,
+     "fim": 76.1,
+     "p": 0.99
+    },
+    {
+     "w": "mal.",
+     "ini": 76.1,
+     "fim": 76.36,
+     "p": 0.91
+    }
+   ]
+  },
+  {
+   "ini": 76.64,
+   "fim": 80.98,
+   "texto": "Só que já estava atolado em duas guerras, no Afeganistão e no Iraque.",
+   "palavras": [
+    {
+     "w": "Só",
+     "ini": 76.64,
+     "fim": 76.86,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 76.86,
+     "fim": 77.02,
+     "p": 1.0
+    },
+    {
+     "w": "já",
+     "ini": 77.02,
+     "fim": 77.2,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 77.2,
+     "fim": 77.54,
+     "p": 0.99
+    },
+    {
+     "w": "atolado",
+     "ini": 77.54,
+     "fim": 78.06,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 78.06,
+     "fim": 78.26,
+     "p": 1.0
+    },
+    {
+     "w": "duas",
+     "ini": 78.26,
+     "fim": 78.62,
+     "p": 0.98
+    },
+    {
+     "w": "guerras,",
+     "ini": 78.62,
+     "fim": 79.1,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 79.4,
+     "fim": 79.52,
+     "p": 0.97
+    },
+    {
+     "w": "Afeganistão",
+     "ini": 79.52,
+     "fim": 80.18,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 80.18,
+     "fim": 80.5,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 80.5,
+     "fim": 80.6,
+     "p": 0.98
+    },
+    {
+     "w": "Iraque.",
+     "ini": 80.6,
+     "fim": 80.98,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 80.98,
+   "fim": 85.08,
+   "texto": "Barack Obama apertou as sanções e fechou o acordo nuclear.",
+   "palavras": [
+    {
+     "w": "Barack",
+     "ini": 80.98,
+     "fim": 81.52,
+     "p": 0.34
+    },
+    {
+     "w": "Obama",
+     "ini": 81.52,
+     "fim": 82.06,
+     "p": 0.99
+    },
+    {
+     "w": "apertou",
+     "ini": 82.06,
+     "fim": 82.74,
+     "p": 0.99
+    },
+    {
+     "w": "as",
+     "ini": 82.74,
+     "fim": 82.9,
+     "p": 0.86
+    },
+    {
+     "w": "sanções",
+     "ini": 82.9,
+     "fim": 83.36,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 83.36,
+     "fim": 83.72,
+     "p": 0.98
+    },
+    {
+     "w": "fechou",
+     "ini": 83.72,
+     "fim": 84.14,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 84.14,
+     "fim": 84.28,
+     "p": 1.0
+    },
+    {
+     "w": "acordo",
+     "ini": 84.28,
+     "fim": 84.62,
+     "p": 0.83
+    },
+    {
+     "w": "nuclear.",
+     "ini": 84.62,
+     "fim": 85.08,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 85.42,
+   "fim": 87.7,
+   "texto": "Joe Biden tentou voltar ao acordo.",
+   "palavras": [
+    {
+     "w": "Joe",
+     "ini": 85.42,
+     "fim": 85.7,
+     "p": 1.0
+    },
+    {
+     "w": "Biden",
+     "ini": 85.7,
+     "fim": 86.1,
+     "p": 1.0
+    },
+    {
+     "w": "tentou",
+     "ini": 86.1,
+     "fim": 86.62,
+     "p": 1.0
+    },
+    {
+     "w": "voltar",
+     "ini": 86.62,
+     "fim": 87.08,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 87.08,
+     "fim": 87.32,
+     "p": 0.99
+    },
+    {
+     "w": "acordo.",
+     "ini": 87.32,
+     "fim": 87.7,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 88.18,
+   "fim": 88.9,
+   "texto": "Não conseguiu.",
+   "palavras": [
+    {
+     "w": "Não",
+     "ini": 88.18,
+     "fim": 88.34,
+     "p": 0.99
+    },
+    {
+     "w": "conseguiu.",
+     "ini": 88.34,
+     "fim": 88.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 89.26,
+   "fim": 91.22,
+   "texto": "E o próprio Trump, no primeiro mandato?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 89.26,
+     "fim": 89.36,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 89.36,
+     "fim": 89.46,
+     "p": 0.99
+    },
+    {
+     "w": "próprio",
+     "ini": 89.46,
+     "fim": 89.74,
+     "p": 1.0
+    },
+    {
+     "w": "Trump,",
+     "ini": 89.74,
+     "fim": 90.16,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 90.42,
+     "fim": 90.48,
+     "p": 0.99
+    },
+    {
+     "w": "primeiro",
+     "ini": 90.48,
+     "fim": 90.76,
+     "p": 0.98
+    },
+    {
+     "w": "mandato?",
+     "ini": 90.76,
+     "fim": 91.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 91.62,
+   "fim": 95.4,
+   "texto": "Em junho de 2019, o Irã derrubou um drone americano.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 91.62,
+     "fim": 91.74,
+     "p": 0.99
+    },
+    {
+     "w": "junho",
+     "ini": 91.74,
+     "fim": 92.18,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 92.18,
+     "fim": 92.28,
+     "p": 1.0
+    },
+    {
+     "w": "2019,",
+     "ini": 92.28,
+     "fim": 93.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 93.46,
+     "fim": 93.62,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 93.62,
+     "fim": 93.86,
+     "p": 0.58
+    },
+    {
+     "w": "derrubou",
+     "ini": 93.86,
+     "fim": 94.36,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 94.36,
+     "fim": 94.5,
+     "p": 1.0
+    },
+    {
+     "w": "drone",
+     "ini": 94.5,
+     "fim": 94.74,
+     "p": 0.9
+    },
+    {
+     "w": "americano.",
+     "ini": 94.74,
+     "fim": 95.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 95.68,
+   "fim": 97.3,
+   "texto": "Trump ordenou um ataque.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 95.68,
+     "fim": 96.04,
+     "p": 1.0
+    },
+    {
+     "w": "ordenou",
+     "ini": 96.04,
+     "fim": 96.78,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 96.78,
+     "fim": 96.9,
+     "p": 1.0
+    },
+    {
+     "w": "ataque.",
+     "ini": 96.9,
+     "fim": 97.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 97.72,
+   "fim": 100.7,
+   "texto": "E cancelou, segundo ele, dez minutos antes.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 97.72,
+     "fim": 97.8,
+     "p": 0.95
+    },
+    {
+     "w": "cancelou,",
+     "ini": 97.8,
+     "fim": 98.38,
+     "p": 1.0
+    },
+    {
+     "w": "segundo",
+     "ini": 98.52,
+     "fim": 98.82,
+     "p": 1.0
+    },
+    {
+     "w": "ele,",
+     "ini": 98.82,
+     "fim": 99.16,
+     "p": 1.0
+    },
+    {
+     "w": "dez",
+     "ini": 99.54,
+     "fim": 99.74,
+     "p": 0.61
+    },
+    {
+     "w": "minutos",
+     "ini": 99.74,
+     "fim": 100.16,
+     "p": 1.0
+    },
+    {
+     "w": "antes.",
+     "ini": 100.16,
+     "fim": 100.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 101.18,
+   "fim": 105.46,
+   "texto": "Diz-se que 150 mortes seriam uma resposta desproporcional.",
+   "palavras": [
+    {
+     "w": "Diz",
+     "ini": 101.18,
+     "fim": 101.46,
+     "p": 0.58
+    },
+    {
+     "w": "-se",
+     "ini": 101.46,
+     "fim": 101.56,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 101.56,
+     "fim": 101.68,
+     "p": 1.0
+    },
+    {
+     "w": "150",
+     "ini": 101.68,
+     "fim": 102.16,
+     "p": 0.9
+    },
+    {
+     "w": "mortes",
+     "ini": 102.16,
+     "fim": 103.14,
+     "p": 1.0
+    },
+    {
+     "w": "seriam",
+     "ini": 103.14,
+     "fim": 103.6,
+     "p": 0.97
+    },
+    {
+     "w": "uma",
+     "ini": 103.6,
+     "fim": 103.76,
+     "p": 1.0
+    },
+    {
+     "w": "resposta",
+     "ini": 103.76,
+     "fim": 104.32,
+     "p": 0.99
+    },
+    {
+     "w": "desproporcional.",
+     "ini": 104.32,
+     "fim": 105.46,
+     "p": 0.87
+    }
+   ]
+  }
+ ]
+}

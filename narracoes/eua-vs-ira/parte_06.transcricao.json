@@ -1,0 +1,36 @@
+{
+ "texto": "É uma bomba atômica?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.26,
+   "texto": "É uma bomba atômica?",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.69
+    },
+    {
+     "w": "uma",
+     "ini": 0.12,
+     "fim": 0.26,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 0.26,
+     "fim": 0.7,
+     "p": 0.99
+    },
+    {
+     "w": "atômica?",
+     "ini": 0.7,
+     "fim": 1.26,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

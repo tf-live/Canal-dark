@@ -1,0 +1,599 @@
+{
+ "texto": "E a última acusação. Um plano para espalhar Fentanyu em forma de névoa sobre grandes cidades, sem prova pública. Há um pano de fundo. Faz anos que o governo americano acusa o Irã de descomprir o tratado de armas químicas. Mas do plano das cidades, nada foi mostrado. E uma ex-vice-diretora de inteligência dos Estados Unidos, Beth Sanner, disse na CNN que a história não faz sentido. O comunicado cita ainda mísseis de maior alcance, drones de ataque e atentados planejados no ocidente. Sobre eles, o texto não apresenta provas.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.42,
+   "texto": "E a última acusação. Um plano para espalhar Fentanyu em forma de névoa sobre grandes cidades,",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.5
+    },
+    {
+     "w": "a",
+     "ini": 0.18,
+     "fim": 0.28,
+     "p": 0.98
+    },
+    {
+     "w": "última",
+     "ini": 0.28,
+     "fim": 0.56,
+     "p": 0.98
+    },
+    {
+     "w": "acusação.",
+     "ini": 0.56,
+     "fim": 1.2,
+     "p": 0.98
+    },
+    {
+     "w": "Um",
+     "ini": 1.74,
+     "fim": 1.88,
+     "p": 0.95
+    },
+    {
+     "w": "plano",
+     "ini": 1.88,
+     "fim": 2.26,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 2.26,
+     "fim": 2.5,
+     "p": 0.7
+    },
+    {
+     "w": "espalhar",
+     "ini": 2.5,
+     "fim": 2.9,
+     "p": 0.99
+    },
+    {
+     "w": "Fentanyu",
+     "ini": 2.9,
+     "fim": 3.82,
+     "p": 0.77
+    },
+    {
+     "w": "em",
+     "ini": 3.82,
+     "fim": 4.1,
+     "p": 0.62
+    },
+    {
+     "w": "forma",
+     "ini": 4.1,
+     "fim": 4.32,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 4.32,
+     "fim": 4.54,
+     "p": 1.0
+    },
+    {
+     "w": "névoa",
+     "ini": 4.54,
+     "fim": 5.1,
+     "p": 0.97
+    },
+    {
+     "w": "sobre",
+     "ini": 5.1,
+     "fim": 5.38,
+     "p": 0.95
+    },
+    {
+     "w": "grandes",
+     "ini": 5.38,
+     "fim": 5.86,
+     "p": 0.95
+    },
+    {
+     "w": "cidades,",
+     "ini": 5.86,
+     "fim": 6.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 6.92,
+   "fim": 12.9,
+   "texto": "sem prova pública. Há um pano de fundo. Faz anos que o governo americano acusa o Irã",
+   "palavras": [
+    {
+     "w": "sem",
+     "ini": 6.92,
+     "fim": 7.26,
+     "p": 0.99
+    },
+    {
+     "w": "prova",
+     "ini": 7.26,
+     "fim": 7.58,
+     "p": 0.97
+    },
+    {
+     "w": "pública.",
+     "ini": 7.58,
+     "fim": 8.08,
+     "p": 0.99
+    },
+    {
+     "w": "Há",
+     "ini": 8.72,
+     "fim": 8.92,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 8.92,
+     "fim": 9.06,
+     "p": 1.0
+    },
+    {
+     "w": "pano",
+     "ini": 9.06,
+     "fim": 9.3,
+     "p": 0.94
+    },
+    {
+     "w": "de",
+     "ini": 9.3,
+     "fim": 9.42,
+     "p": 1.0
+    },
+    {
+     "w": "fundo.",
+     "ini": 9.42,
+     "fim": 9.72,
+     "p": 1.0
+    },
+    {
+     "w": "Faz",
+     "ini": 10.3,
+     "fim": 10.44,
+     "p": 0.94
+    },
+    {
+     "w": "anos",
+     "ini": 10.44,
+     "fim": 10.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 10.92,
+     "fim": 11.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 11.14,
+     "fim": 11.2,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 11.2,
+     "fim": 11.42,
+     "p": 0.96
+    },
+    {
+     "w": "americano",
+     "ini": 11.42,
+     "fim": 12.02,
+     "p": 1.0
+    },
+    {
+     "w": "acusa",
+     "ini": 12.02,
+     "fim": 12.5,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 12.5,
+     "fim": 12.64,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 12.64,
+     "fim": 12.9,
+     "p": 0.8
+    }
+   ]
+  },
+  {
+   "ini": 12.9,
+   "fim": 18.94,
+   "texto": "de descomprir o tratado de armas químicas. Mas do plano das cidades, nada foi mostrado.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 12.9,
+     "fim": 13.1,
+     "p": 0.99
+    },
+    {
+     "w": "descomprir",
+     "ini": 13.1,
+     "fim": 13.92,
+     "p": 0.78
+    },
+    {
+     "w": "o",
+     "ini": 13.92,
+     "fim": 14.04,
+     "p": 0.99
+    },
+    {
+     "w": "tratado",
+     "ini": 14.04,
+     "fim": 14.56,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 14.56,
+     "fim": 14.72,
+     "p": 1.0
+    },
+    {
+     "w": "armas",
+     "ini": 14.72,
+     "fim": 14.88,
+     "p": 0.99
+    },
+    {
+     "w": "químicas.",
+     "ini": 14.88,
+     "fim": 15.44,
+     "p": 1.0
+    },
+    {
+     "w": "Mas",
+     "ini": 16.0,
+     "fim": 16.32,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 16.32,
+     "fim": 16.54,
+     "p": 0.54
+    },
+    {
+     "w": "plano",
+     "ini": 16.54,
+     "fim": 16.8,
+     "p": 0.99
+    },
+    {
+     "w": "das",
+     "ini": 16.8,
+     "fim": 16.98,
+     "p": 0.98
+    },
+    {
+     "w": "cidades,",
+     "ini": 16.98,
+     "fim": 17.46,
+     "p": 1.0
+    },
+    {
+     "w": "nada",
+     "ini": 17.84,
+     "fim": 18.2,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 18.2,
+     "fim": 18.42,
+     "p": 1.0
+    },
+    {
+     "w": "mostrado.",
+     "ini": 18.42,
+     "fim": 18.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 19.44,
+   "fim": 24.4,
+   "texto": "E uma ex-vice-diretora de inteligência dos Estados Unidos, Beth Sanner, disse na",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 19.44,
+     "fim": 19.54,
+     "p": 0.92
+    },
+    {
+     "w": "uma",
+     "ini": 19.54,
+     "fim": 19.72,
+     "p": 1.0
+    },
+    {
+     "w": "ex",
+     "ini": 19.72,
+     "fim": 19.98,
+     "p": 0.99
+    },
+    {
+     "w": "-vice",
+     "ini": 19.98,
+     "fim": 20.24,
+     "p": 0.6
+    },
+    {
+     "w": "-diretora",
+     "ini": 20.24,
+     "fim": 20.76,
+     "p": 0.82
+    },
+    {
+     "w": "de",
+     "ini": 20.76,
+     "fim": 20.96,
+     "p": 0.98
+    },
+    {
+     "w": "inteligência",
+     "ini": 20.96,
+     "fim": 21.62,
+     "p": 0.81
+    },
+    {
+     "w": "dos",
+     "ini": 21.62,
+     "fim": 21.8,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 21.8,
+     "fim": 22.12,
+     "p": 0.92
+    },
+    {
+     "w": "Unidos,",
+     "ini": 22.12,
+     "fim": 22.6,
+     "p": 1.0
+    },
+    {
+     "w": "Beth",
+     "ini": 23.02,
+     "fim": 23.16,
+     "p": 0.99
+    },
+    {
+     "w": "Sanner,",
+     "ini": 23.16,
+     "fim": 23.58,
+     "p": 0.75
+    },
+    {
+     "w": "disse",
+     "ini": 23.98,
+     "fim": 24.18,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 24.18,
+     "fim": 24.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 24.4,
+   "fim": 30.7,
+   "texto": "CNN que a história não faz sentido. O comunicado cita ainda mísseis de maior alcance,",
+   "palavras": [
+    {
+     "w": "CNN",
+     "ini": 24.4,
+     "fim": 24.88,
+     "p": 0.37
+    },
+    {
+     "w": "que",
+     "ini": 24.88,
+     "fim": 25.44,
+     "p": 0.35
+    },
+    {
+     "w": "a",
+     "ini": 25.44,
+     "fim": 25.52,
+     "p": 0.99
+    },
+    {
+     "w": "história",
+     "ini": 25.52,
+     "fim": 25.88,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 25.88,
+     "fim": 26.3,
+     "p": 1.0
+    },
+    {
+     "w": "faz",
+     "ini": 26.3,
+     "fim": 26.62,
+     "p": 1.0
+    },
+    {
+     "w": "sentido.",
+     "ini": 26.62,
+     "fim": 27.12,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 27.62,
+     "fim": 27.82,
+     "p": 0.99
+    },
+    {
+     "w": "comunicado",
+     "ini": 27.82,
+     "fim": 28.48,
+     "p": 0.99
+    },
+    {
+     "w": "cita",
+     "ini": 28.48,
+     "fim": 28.86,
+     "p": 1.0
+    },
+    {
+     "w": "ainda",
+     "ini": 28.86,
+     "fim": 29.12,
+     "p": 1.0
+    },
+    {
+     "w": "mísseis",
+     "ini": 29.12,
+     "fim": 29.78,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 29.78,
+     "fim": 29.88,
+     "p": 1.0
+    },
+    {
+     "w": "maior",
+     "ini": 29.88,
+     "fim": 30.12,
+     "p": 1.0
+    },
+    {
+     "w": "alcance,",
+     "ini": 30.12,
+     "fim": 30.7,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 31.04,
+   "fim": 37.56,
+   "texto": "drones de ataque e atentados planejados no ocidente. Sobre eles, o texto não apresenta provas.",
+   "palavras": [
+    {
+     "w": "drones",
+     "ini": 31.04,
+     "fim": 31.34,
+     "p": 0.95
+    },
+    {
+     "w": "de",
+     "ini": 31.34,
+     "fim": 31.56,
+     "p": 1.0
+    },
+    {
+     "w": "ataque",
+     "ini": 31.56,
+     "fim": 31.94,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 31.94,
+     "fim": 32.34,
+     "p": 0.95
+    },
+    {
+     "w": "atentados",
+     "ini": 32.34,
+     "fim": 32.92,
+     "p": 0.99
+    },
+    {
+     "w": "planejados",
+     "ini": 32.92,
+     "fim": 33.64,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 33.64,
+     "fim": 33.82,
+     "p": 0.99
+    },
+    {
+     "w": "ocidente.",
+     "ini": 33.82,
+     "fim": 34.3,
+     "p": 0.86
+    },
+    {
+     "w": "Sobre",
+     "ini": 34.82,
+     "fim": 35.12,
+     "p": 0.94
+    },
+    {
+     "w": "eles,",
+     "ini": 35.12,
+     "fim": 35.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 35.74,
+     "fim": 35.82,
+     "p": 1.0
+    },
+    {
+     "w": "texto",
+     "ini": 35.82,
+     "fim": 36.08,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 36.08,
+     "fim": 36.52,
+     "p": 0.99
+    },
+    {
+     "w": "apresenta",
+     "ini": 36.52,
+     "fim": 37.02,
+     "p": 0.99
+    },
+    {
+     "w": "provas.",
+     "ini": 37.02,
+     "fim": 37.56,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2554 @@
+{
+ "texto": "Depende de quem responde. Para Israel é sobrevivência. Um regime que prega o seu fim não pode chegar perto da bomba. O primeiro ministro Eisencott diz que a diplomacia se esgotou. Para os críticos, foi Israel que puxou Washington para essa guerra. Foi o que disse Joe Kent, chefe do Centro de Combate ao Terrorismo do próprio governo Trump ao pedir demissão em março de 2026. A Casa Branca rejeitou essa versão. O governo Trump diz que age pelos interesses americanos depois de 47 anos de ataques. O que dá para afirmar é isto. Nas três últimas rodadas, os dois países atacaram do mesmo lado. No comunicado, Trump listou os motivos. Vamos colocar os principais na mesa. Com um carimbo. Ataques a navios e o fechamento de ormos. Confirmado. Aconteceu de março em diante. Soldados americanos mortos ao longo de décadas. Confirmado. Com um porém, Trump fala em milhares. O número oficial do pentágono para o Iraque é 603. O atentado ao navio Coal no ano 2000. Em disputa. Quem atacou foi a Al-Qaeda, mas um juiz federal americano condenou o Irã a indenizar as vítimas por ter apoiado o grupo. A bomba atômica que estaria há semanas de ficar pronta em 2025. Em disputa. O urano estava perto do grau de arma. Isso é fato, mas ter o material não é ter a bomba. Em março daquele ano, a inteligência americana avaliava que o Irã não estava construindo a bomba. Uma nova corrida pela bomba agora. Em disputa. Em março de 2026, a diretora de inteligência do próprio Trump escreveu ao Senado. O programa tinha sido aniquilado e não havia esforço para reconstruir. Ao Senadores, ela disse que a intenção de reconstruir continuava. E Israel afirma que o Irã vinha acelerando. 75 mil manifestantes mortos. O massacre é real. Esse número não tem fonte conhecida. E foi mudando nos discursos. 32 mil, 42 mil, 75 mil, 81 mil. No comunicado, voltou a 75 mil. A contagem documentada, lembra, é de 7 mil. Um plano para matar o presidente e outras autoridades. Trump diz que liberou informações secretas que provam as acusações e pede que o Congresso examine. Até o fechamento deste vídeo, elas não tinham aparecido em público.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.52,
+   "texto": "Depende de quem responde.",
+   "palavras": [
+    {
+     "w": "Depende",
+     "ini": 0.0,
+     "fim": 0.46,
+     "p": 0.89
+    },
+    {
+     "w": "de",
+     "ini": 0.46,
+     "fim": 0.66,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 0.66,
+     "fim": 0.86,
+     "p": 0.99
+    },
+    {
+     "w": "responde.",
+     "ini": 0.86,
+     "fim": 1.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 1.92,
+   "fim": 3.94,
+   "texto": "Para Israel é sobrevivência.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 1.92,
+     "fim": 2.08,
+     "p": 0.8
+    },
+    {
+     "w": "Israel",
+     "ini": 2.08,
+     "fim": 2.42,
+     "p": 0.95
+    },
+    {
+     "w": "é",
+     "ini": 2.42,
+     "fim": 2.92,
+     "p": 0.5
+    },
+    {
+     "w": "sobrevivência.",
+     "ini": 2.92,
+     "fim": 3.94,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 4.32,
+   "fim": 8.28,
+   "texto": "Um regime que prega o seu fim não pode chegar perto da bomba.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 4.32,
+     "fim": 4.48,
+     "p": 0.98
+    },
+    {
+     "w": "regime",
+     "ini": 4.48,
+     "fim": 4.84,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 4.84,
+     "fim": 5.08,
+     "p": 1.0
+    },
+    {
+     "w": "prega",
+     "ini": 5.08,
+     "fim": 5.44,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 5.44,
+     "fim": 5.56,
+     "p": 0.65
+    },
+    {
+     "w": "seu",
+     "ini": 5.56,
+     "fim": 5.66,
+     "p": 0.99
+    },
+    {
+     "w": "fim",
+     "ini": 5.66,
+     "fim": 6.0,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 6.0,
+     "fim": 6.48,
+     "p": 0.97
+    },
+    {
+     "w": "pode",
+     "ini": 6.48,
+     "fim": 6.9,
+     "p": 1.0
+    },
+    {
+     "w": "chegar",
+     "ini": 6.9,
+     "fim": 7.18,
+     "p": 1.0
+    },
+    {
+     "w": "perto",
+     "ini": 7.18,
+     "fim": 7.68,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 7.68,
+     "fim": 7.9,
+     "p": 0.99
+    },
+    {
+     "w": "bomba.",
+     "ini": 7.9,
+     "fim": 8.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 8.7,
+   "fim": 12.16,
+   "texto": "O primeiro ministro Eisencott diz que a diplomacia se esgotou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 8.7,
+     "fim": 8.78,
+     "p": 0.98
+    },
+    {
+     "w": "primeiro",
+     "ini": 8.78,
+     "fim": 9.04,
+     "p": 0.84
+    },
+    {
+     "w": "ministro",
+     "ini": 9.04,
+     "fim": 9.48,
+     "p": 0.72
+    },
+    {
+     "w": "Eisencott",
+     "ini": 9.48,
+     "fim": 10.1,
+     "p": 0.45
+    },
+    {
+     "w": "diz",
+     "ini": 10.1,
+     "fim": 10.48,
+     "p": 0.78
+    },
+    {
+     "w": "que",
+     "ini": 10.48,
+     "fim": 10.62,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 10.62,
+     "fim": 10.66,
+     "p": 1.0
+    },
+    {
+     "w": "diplomacia",
+     "ini": 10.66,
+     "fim": 11.34,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 11.34,
+     "fim": 11.64,
+     "p": 0.99
+    },
+    {
+     "w": "esgotou.",
+     "ini": 11.64,
+     "fim": 12.16,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 12.6,
+   "fim": 16.22,
+   "texto": "Para os críticos, foi Israel que puxou Washington para essa guerra.",
+   "palavras": [
+    {
+     "w": "Para",
+     "ini": 12.6,
+     "fim": 12.8,
+     "p": 0.68
+    },
+    {
+     "w": "os",
+     "ini": 12.8,
+     "fim": 12.94,
+     "p": 0.99
+    },
+    {
+     "w": "críticos,",
+     "ini": 12.94,
+     "fim": 13.38,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 13.62,
+     "fim": 13.8,
+     "p": 0.99
+    },
+    {
+     "w": "Israel",
+     "ini": 13.8,
+     "fim": 14.22,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 14.22,
+     "fim": 14.54,
+     "p": 1.0
+    },
+    {
+     "w": "puxou",
+     "ini": 14.54,
+     "fim": 14.84,
+     "p": 0.98
+    },
+    {
+     "w": "Washington",
+     "ini": 14.84,
+     "fim": 15.44,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 15.44,
+     "fim": 15.7,
+     "p": 0.93
+    },
+    {
+     "w": "essa",
+     "ini": 15.7,
+     "fim": 15.88,
+     "p": 0.95
+    },
+    {
+     "w": "guerra.",
+     "ini": 15.88,
+     "fim": 16.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.64,
+   "fim": 21.24,
+   "texto": "Foi o que disse Joe Kent, chefe do Centro de Combate ao Terrorismo do próprio governo",
+   "palavras": [
+    {
+     "w": "Foi",
+     "ini": 16.64,
+     "fim": 16.82,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 16.82,
+     "fim": 16.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 16.92,
+     "fim": 17.0,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 17.0,
+     "fim": 17.24,
+     "p": 0.97
+    },
+    {
+     "w": "Joe",
+     "ini": 17.24,
+     "fim": 17.56,
+     "p": 0.97
+    },
+    {
+     "w": "Kent,",
+     "ini": 17.56,
+     "fim": 17.94,
+     "p": 0.78
+    },
+    {
+     "w": "chefe",
+     "ini": 18.22,
+     "fim": 18.64,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 18.64,
+     "fim": 18.78,
+     "p": 0.99
+    },
+    {
+     "w": "Centro",
+     "ini": 18.78,
+     "fim": 19.14,
+     "p": 0.79
+    },
+    {
+     "w": "de",
+     "ini": 19.14,
+     "fim": 19.26,
+     "p": 0.99
+    },
+    {
+     "w": "Combate",
+     "ini": 19.26,
+     "fim": 19.7,
+     "p": 0.9
+    },
+    {
+     "w": "ao",
+     "ini": 19.7,
+     "fim": 19.84,
+     "p": 0.98
+    },
+    {
+     "w": "Terrorismo",
+     "ini": 19.84,
+     "fim": 20.36,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 20.36,
+     "fim": 20.56,
+     "p": 0.67
+    },
+    {
+     "w": "próprio",
+     "ini": 20.56,
+     "fim": 20.96,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 20.96,
+     "fim": 21.24,
+     "p": 0.9
+    }
+   ]
+  },
+  {
+   "ini": 21.24,
+   "fim": 24.62,
+   "texto": "Trump ao pedir demissão em março de 2026.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 21.24,
+     "fim": 21.78,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 21.78,
+     "fim": 22.14,
+     "p": 0.45
+    },
+    {
+     "w": "pedir",
+     "ini": 22.14,
+     "fim": 22.42,
+     "p": 0.99
+    },
+    {
+     "w": "demissão",
+     "ini": 22.42,
+     "fim": 23.08,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 23.08,
+     "fim": 23.28,
+     "p": 0.96
+    },
+    {
+     "w": "março",
+     "ini": 23.28,
+     "fim": 23.68,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 23.68,
+     "fim": 23.82,
+     "p": 1.0
+    },
+    {
+     "w": "2026.",
+     "ini": 23.82,
+     "fim": 24.62,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 25.26,
+   "fim": 27.28,
+   "texto": "A Casa Branca rejeitou essa versão.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 25.26,
+     "fim": 25.42,
+     "p": 0.99
+    },
+    {
+     "w": "Casa",
+     "ini": 25.42,
+     "fim": 25.58,
+     "p": 0.98
+    },
+    {
+     "w": "Branca",
+     "ini": 25.58,
+     "fim": 25.98,
+     "p": 0.98
+    },
+    {
+     "w": "rejeitou",
+     "ini": 25.98,
+     "fim": 26.76,
+     "p": 0.98
+    },
+    {
+     "w": "essa",
+     "ini": 26.76,
+     "fim": 26.94,
+     "p": 0.98
+    },
+    {
+     "w": "versão.",
+     "ini": 26.94,
+     "fim": 27.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 27.28,
+   "fim": 33.88,
+   "texto": "O governo Trump diz que age pelos interesses americanos depois de 47 anos de ataques.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 27.28,
+     "fim": 27.94,
+     "p": 0.39
+    },
+    {
+     "w": "governo",
+     "ini": 27.94,
+     "fim": 28.2,
+     "p": 0.92
+    },
+    {
+     "w": "Trump",
+     "ini": 28.2,
+     "fim": 28.72,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 28.72,
+     "fim": 29.0,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 29.0,
+     "fim": 29.16,
+     "p": 1.0
+    },
+    {
+     "w": "age",
+     "ini": 29.16,
+     "fim": 29.38,
+     "p": 0.97
+    },
+    {
+     "w": "pelos",
+     "ini": 29.38,
+     "fim": 29.68,
+     "p": 0.98
+    },
+    {
+     "w": "interesses",
+     "ini": 29.68,
+     "fim": 30.34,
+     "p": 0.97
+    },
+    {
+     "w": "americanos",
+     "ini": 30.34,
+     "fim": 31.14,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 31.14,
+     "fim": 31.54,
+     "p": 0.84
+    },
+    {
+     "w": "de",
+     "ini": 31.54,
+     "fim": 31.76,
+     "p": 1.0
+    },
+    {
+     "w": "47",
+     "ini": 31.76,
+     "fim": 32.7,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 32.7,
+     "fim": 33.24,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.24,
+     "fim": 33.42,
+     "p": 1.0
+    },
+    {
+     "w": "ataques.",
+     "ini": 33.42,
+     "fim": 33.88,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 34.38,
+   "fim": 36.12,
+   "texto": "O que dá para afirmar é isto.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 34.38,
+     "fim": 34.62,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 34.62,
+     "fim": 34.74,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 34.74,
+     "fim": 34.86,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 34.86,
+     "fim": 35.02,
+     "p": 0.68
+    },
+    {
+     "w": "afirmar",
+     "ini": 35.02,
+     "fim": 35.48,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 35.48,
+     "fim": 35.8,
+     "p": 0.87
+    },
+    {
+     "w": "isto.",
+     "ini": 35.8,
+     "fim": 36.12,
+     "p": 0.7
+    }
+   ]
+  },
+  {
+   "ini": 36.58,
+   "fim": 41.08,
+   "texto": "Nas três últimas rodadas, os dois países atacaram do mesmo lado.",
+   "palavras": [
+    {
+     "w": "Nas",
+     "ini": 36.58,
+     "fim": 36.7,
+     "p": 0.98
+    },
+    {
+     "w": "três",
+     "ini": 36.7,
+     "fim": 37.06,
+     "p": 0.87
+    },
+    {
+     "w": "últimas",
+     "ini": 37.06,
+     "fim": 37.62,
+     "p": 0.99
+    },
+    {
+     "w": "rodadas,",
+     "ini": 37.62,
+     "fim": 38.12,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 38.48,
+     "fim": 38.62,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 38.62,
+     "fim": 38.88,
+     "p": 1.0
+    },
+    {
+     "w": "países",
+     "ini": 38.88,
+     "fim": 39.44,
+     "p": 1.0
+    },
+    {
+     "w": "atacaram",
+     "ini": 39.44,
+     "fim": 40.06,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 40.06,
+     "fim": 40.26,
+     "p": 1.0
+    },
+    {
+     "w": "mesmo",
+     "ini": 40.26,
+     "fim": 40.6,
+     "p": 1.0
+    },
+    {
+     "w": "lado.",
+     "ini": 40.6,
+     "fim": 41.08,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 41.6,
+   "fim": 43.98,
+   "texto": "No comunicado, Trump listou os motivos.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 41.6,
+     "fim": 41.7,
+     "p": 0.98
+    },
+    {
+     "w": "comunicado,",
+     "ini": 41.7,
+     "fim": 42.34,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 42.66,
+     "fim": 42.84,
+     "p": 0.98
+    },
+    {
+     "w": "listou",
+     "ini": 42.84,
+     "fim": 43.34,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 43.34,
+     "fim": 43.44,
+     "p": 1.0
+    },
+    {
+     "w": "motivos.",
+     "ini": 43.44,
+     "fim": 43.98,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.44,
+   "fim": 46.26,
+   "texto": "Vamos colocar os principais na mesa.",
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 44.44,
+     "fim": 44.6,
+     "p": 0.99
+    },
+    {
+     "w": "colocar",
+     "ini": 44.6,
+     "fim": 44.98,
+     "p": 1.0
+    },
+    {
+     "w": "os",
+     "ini": 44.98,
+     "fim": 45.14,
+     "p": 1.0
+    },
+    {
+     "w": "principais",
+     "ini": 45.14,
+     "fim": 45.78,
+     "p": 1.0
+    },
+    {
+     "w": "na",
+     "ini": 45.78,
+     "fim": 45.92,
+     "p": 0.99
+    },
+    {
+     "w": "mesa.",
+     "ini": 45.92,
+     "fim": 46.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 46.66,
+   "fim": 47.34,
+   "texto": "Com um carimbo.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 46.66,
+     "fim": 46.76,
+     "p": 0.95
+    },
+    {
+     "w": "um",
+     "ini": 46.76,
+     "fim": 46.88,
+     "p": 0.37
+    },
+    {
+     "w": "carimbo.",
+     "ini": 46.88,
+     "fim": 47.34,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 47.84,
+   "fim": 50.3,
+   "texto": "Ataques a navios e o fechamento de ormos.",
+   "palavras": [
+    {
+     "w": "Ataques",
+     "ini": 47.84,
+     "fim": 48.28,
+     "p": 0.87
+    },
+    {
+     "w": "a",
+     "ini": 48.28,
+     "fim": 48.46,
+     "p": 0.76
+    },
+    {
+     "w": "navios",
+     "ini": 48.46,
+     "fim": 48.86,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 48.86,
+     "fim": 49.14,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 49.14,
+     "fim": 49.24,
+     "p": 0.95
+    },
+    {
+     "w": "fechamento",
+     "ini": 49.24,
+     "fim": 49.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 49.76,
+     "fim": 50.02,
+     "p": 1.0
+    },
+    {
+     "w": "ormos.",
+     "ini": 50.02,
+     "fim": 50.3,
+     "p": 0.42
+    }
+   ]
+  },
+  {
+   "ini": 50.8,
+   "fim": 51.52,
+   "texto": "Confirmado.",
+   "palavras": [
+    {
+     "w": "Confirmado.",
+     "ini": 50.8,
+     "fim": 51.52,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 51.82,
+   "fim": 53.48,
+   "texto": "Aconteceu de março em diante.",
+   "palavras": [
+    {
+     "w": "Aconteceu",
+     "ini": 51.82,
+     "fim": 52.38,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 52.38,
+     "fim": 52.56,
+     "p": 0.99
+    },
+    {
+     "w": "março",
+     "ini": 52.56,
+     "fim": 53.0,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 53.0,
+     "fim": 53.12,
+     "p": 0.99
+    },
+    {
+     "w": "diante.",
+     "ini": 53.12,
+     "fim": 53.48,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 54.0,
+   "fim": 56.96,
+   "texto": "Soldados americanos mortos ao longo de décadas.",
+   "palavras": [
+    {
+     "w": "Soldados",
+     "ini": 54.0,
+     "fim": 54.5,
+     "p": 0.64
+    },
+    {
+     "w": "americanos",
+     "ini": 54.5,
+     "fim": 55.24,
+     "p": 0.98
+    },
+    {
+     "w": "mortos",
+     "ini": 55.24,
+     "fim": 55.76,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 55.76,
+     "fim": 55.98,
+     "p": 0.94
+    },
+    {
+     "w": "longo",
+     "ini": 55.98,
+     "fim": 56.2,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 56.2,
+     "fim": 56.38,
+     "p": 1.0
+    },
+    {
+     "w": "décadas.",
+     "ini": 56.38,
+     "fim": 56.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 57.58,
+   "fim": 58.14,
+   "texto": "Confirmado.",
+   "palavras": [
+    {
+     "w": "Confirmado.",
+     "ini": 57.58,
+     "fim": 58.14,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 58.46,
+   "fim": 60.88,
+   "texto": "Com um porém, Trump fala em milhares.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 58.46,
+     "fim": 58.58,
+     "p": 0.92
+    },
+    {
+     "w": "um",
+     "ini": 58.58,
+     "fim": 58.7,
+     "p": 0.83
+    },
+    {
+     "w": "porém,",
+     "ini": 58.7,
+     "fim": 59.1,
+     "p": 0.96
+    },
+    {
+     "w": "Trump",
+     "ini": 59.52,
+     "fim": 59.68,
+     "p": 0.98
+    },
+    {
+     "w": "fala",
+     "ini": 59.68,
+     "fim": 60.04,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 60.04,
+     "fim": 60.26,
+     "p": 1.0
+    },
+    {
+     "w": "milhares.",
+     "ini": 60.26,
+     "fim": 60.88,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 61.26,
+   "fim": 64.94,
+   "texto": "O número oficial do pentágono para o Iraque é 603.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 61.26,
+     "fim": 61.32,
+     "p": 0.98
+    },
+    {
+     "w": "número",
+     "ini": 61.32,
+     "fim": 61.52,
+     "p": 0.99
+    },
+    {
+     "w": "oficial",
+     "ini": 61.52,
+     "fim": 62.08,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 62.08,
+     "fim": 62.28,
+     "p": 1.0
+    },
+    {
+     "w": "pentágono",
+     "ini": 62.28,
+     "fim": 62.84,
+     "p": 0.69
+    },
+    {
+     "w": "para",
+     "ini": 62.84,
+     "fim": 63.08,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 63.08,
+     "fim": 63.16,
+     "p": 1.0
+    },
+    {
+     "w": "Iraque",
+     "ini": 63.16,
+     "fim": 63.58,
+     "p": 0.89
+    },
+    {
+     "w": "é",
+     "ini": 63.58,
+     "fim": 63.92,
+     "p": 0.99
+    },
+    {
+     "w": "603.",
+     "ini": 63.92,
+     "fim": 64.94,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 65.64,
+   "fim": 67.98,
+   "texto": "O atentado ao navio Coal no ano 2000.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 65.64,
+     "fim": 65.76,
+     "p": 0.95
+    },
+    {
+     "w": "atentado",
+     "ini": 65.76,
+     "fim": 66.26,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 66.26,
+     "fim": 66.4,
+     "p": 0.7
+    },
+    {
+     "w": "navio",
+     "ini": 66.4,
+     "fim": 66.68,
+     "p": 0.92
+    },
+    {
+     "w": "Coal",
+     "ini": 66.68,
+     "fim": 67.18,
+     "p": 0.48
+    },
+    {
+     "w": "no",
+     "ini": 67.18,
+     "fim": 67.4,
+     "p": 0.43
+    },
+    {
+     "w": "ano",
+     "ini": 67.4,
+     "fim": 67.54,
+     "p": 1.0
+    },
+    {
+     "w": "2000.",
+     "ini": 67.54,
+     "fim": 67.98,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 68.46,
+   "fim": 69.22,
+   "texto": "Em disputa.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 68.46,
+     "fim": 68.62,
+     "p": 0.98
+    },
+    {
+     "w": "disputa.",
+     "ini": 68.62,
+     "fim": 69.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 69.5,
+   "fim": 72.8,
+   "texto": "Quem atacou foi a Al-Qaeda, mas um juiz federal americano",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 69.5,
+     "fim": 69.62,
+     "p": 0.99
+    },
+    {
+     "w": "atacou",
+     "ini": 69.62,
+     "fim": 70.08,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 70.08,
+     "fim": 70.32,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 70.32,
+     "fim": 70.46,
+     "p": 0.81
+    },
+    {
+     "w": "Al",
+     "ini": 70.46,
+     "fim": 70.62,
+     "p": 0.84
+    },
+    {
+     "w": "-Qaeda,",
+     "ini": 70.62,
+     "fim": 70.92,
+     "p": 0.82
+    },
+    {
+     "w": "mas",
+     "ini": 71.18,
+     "fim": 71.32,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 71.32,
+     "fim": 71.48,
+     "p": 0.99
+    },
+    {
+     "w": "juiz",
+     "ini": 71.48,
+     "fim": 71.82,
+     "p": 0.94
+    },
+    {
+     "w": "federal",
+     "ini": 71.82,
+     "fim": 72.18,
+     "p": 0.97
+    },
+    {
+     "w": "americano",
+     "ini": 72.18,
+     "fim": 72.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 72.8,
+   "fim": 76.86,
+   "texto": "condenou o Irã a indenizar as vítimas por ter apoiado o grupo.",
+   "palavras": [
+    {
+     "w": "condenou",
+     "ini": 72.8,
+     "fim": 73.54,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 73.54,
+     "fim": 73.72,
+     "p": 0.96
+    },
+    {
+     "w": "Irã",
+     "ini": 73.72,
+     "fim": 73.96,
+     "p": 0.78
+    },
+    {
+     "w": "a",
+     "ini": 73.96,
+     "fim": 74.2,
+     "p": 0.98
+    },
+    {
+     "w": "indenizar",
+     "ini": 74.2,
+     "fim": 74.7,
+     "p": 0.86
+    },
+    {
+     "w": "as",
+     "ini": 74.7,
+     "fim": 74.98,
+     "p": 0.9
+    },
+    {
+     "w": "vítimas",
+     "ini": 74.98,
+     "fim": 75.4,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 75.4,
+     "fim": 75.76,
+     "p": 0.9
+    },
+    {
+     "w": "ter",
+     "ini": 75.76,
+     "fim": 75.92,
+     "p": 1.0
+    },
+    {
+     "w": "apoiado",
+     "ini": 75.92,
+     "fim": 76.48,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 76.48,
+     "fim": 76.62,
+     "p": 1.0
+    },
+    {
+     "w": "grupo.",
+     "ini": 76.62,
+     "fim": 76.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 77.4,
+   "fim": 81.54,
+   "texto": "A bomba atômica que estaria há semanas de ficar pronta em 2025.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 77.4,
+     "fim": 77.58,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 77.58,
+     "fim": 77.86,
+     "p": 0.99
+    },
+    {
+     "w": "atômica",
+     "ini": 77.86,
+     "fim": 78.4,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 78.4,
+     "fim": 78.56,
+     "p": 0.77
+    },
+    {
+     "w": "estaria",
+     "ini": 78.56,
+     "fim": 78.98,
+     "p": 0.99
+    },
+    {
+     "w": "há",
+     "ini": 78.98,
+     "fim": 79.12,
+     "p": 0.74
+    },
+    {
+     "w": "semanas",
+     "ini": 79.12,
+     "fim": 79.58,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 79.58,
+     "fim": 79.86,
+     "p": 1.0
+    },
+    {
+     "w": "ficar",
+     "ini": 79.86,
+     "fim": 80.12,
+     "p": 1.0
+    },
+    {
+     "w": "pronta",
+     "ini": 80.12,
+     "fim": 80.58,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 80.58,
+     "fim": 80.86,
+     "p": 0.97
+    },
+    {
+     "w": "2025.",
+     "ini": 80.86,
+     "fim": 81.54,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 82.3,
+   "fim": 83.08,
+   "texto": "Em disputa.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 82.15,
+     "fim": 82.48,
+     "p": 0.58
+    },
+    {
+     "w": "disputa.",
+     "ini": 82.48,
+     "fim": 83.08,
+     "p": 0.5
+    }
+   ]
+  },
+  {
+   "ini": 83.3,
+   "fim": 85.5,
+   "texto": "O urano estava perto do grau de arma.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 83.3,
+     "fim": 83.5,
+     "p": 0.93
+    },
+    {
+     "w": "urano",
+     "ini": 83.5,
+     "fim": 83.8,
+     "p": 0.63
+    },
+    {
+     "w": "estava",
+     "ini": 83.8,
+     "fim": 84.12,
+     "p": 1.0
+    },
+    {
+     "w": "perto",
+     "ini": 84.12,
+     "fim": 84.6,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 84.6,
+     "fim": 84.8,
+     "p": 0.99
+    },
+    {
+     "w": "grau",
+     "ini": 84.8,
+     "fim": 85.06,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 85.06,
+     "fim": 85.22,
+     "p": 0.98
+    },
+    {
+     "w": "arma.",
+     "ini": 85.22,
+     "fim": 85.5,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 85.76,
+   "fim": 89.22,
+   "texto": "Isso é fato, mas ter o material não é ter a bomba.",
+   "palavras": [
+    {
+     "w": "Isso",
+     "ini": 85.76,
+     "fim": 85.88,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 85.88,
+     "fim": 86.0,
+     "p": 1.0
+    },
+    {
+     "w": "fato,",
+     "ini": 86.0,
+     "fim": 86.3,
+     "p": 1.0
+    },
+    {
+     "w": "mas",
+     "ini": 86.62,
+     "fim": 86.84,
+     "p": 0.99
+    },
+    {
+     "w": "ter",
+     "ini": 86.84,
+     "fim": 87.12,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 87.12,
+     "fim": 87.26,
+     "p": 0.9
+    },
+    {
+     "w": "material",
+     "ini": 87.26,
+     "fim": 87.72,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 87.72,
+     "fim": 88.2,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 88.2,
+     "fim": 88.5,
+     "p": 0.99
+    },
+    {
+     "w": "ter",
+     "ini": 88.5,
+     "fim": 88.68,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 88.68,
+     "fim": 88.8,
+     "p": 0.97
+    },
+    {
+     "w": "bomba.",
+     "ini": 88.8,
+     "fim": 89.22,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 89.56,
+   "fim": 95.28,
+   "texto": "Em março daquele ano, a inteligência americana avaliava que o Irã não estava construindo a bomba.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 89.56,
+     "fim": 89.72,
+     "p": 0.99
+    },
+    {
+     "w": "março",
+     "ini": 89.72,
+     "fim": 90.06,
+     "p": 0.99
+    },
+    {
+     "w": "daquele",
+     "ini": 90.06,
+     "fim": 90.32,
+     "p": 0.93
+    },
+    {
+     "w": "ano,",
+     "ini": 90.32,
+     "fim": 90.7,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 90.96,
+     "fim": 90.98,
+     "p": 1.0
+    },
+    {
+     "w": "inteligência",
+     "ini": 90.98,
+     "fim": 91.48,
+     "p": 0.93
+    },
+    {
+     "w": "americana",
+     "ini": 91.48,
+     "fim": 92.06,
+     "p": 1.0
+    },
+    {
+     "w": "avaliava",
+     "ini": 92.06,
+     "fim": 92.62,
+     "p": 0.9
+    },
+    {
+     "w": "que",
+     "ini": 92.62,
+     "fim": 92.8,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 92.8,
+     "fim": 92.9,
+     "p": 1.0
+    },
+    {
+     "w": "Irã",
+     "ini": 92.9,
+     "fim": 93.16,
+     "p": 0.64
+    },
+    {
+     "w": "não",
+     "ini": 93.16,
+     "fim": 93.64,
+     "p": 0.99
+    },
+    {
+     "w": "estava",
+     "ini": 93.64,
+     "fim": 94.16,
+     "p": 0.99
+    },
+    {
+     "w": "construindo",
+     "ini": 94.16,
+     "fim": 94.8,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 94.8,
+     "fim": 94.94,
+     "p": 1.0
+    },
+    {
+     "w": "bomba.",
+     "ini": 94.94,
+     "fim": 95.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 95.68,
+   "fim": 97.82,
+   "texto": "Uma nova corrida pela bomba agora.",
+   "palavras": [
+    {
+     "w": "Uma",
+     "ini": 95.68,
+     "fim": 95.9,
+     "p": 0.97
+    },
+    {
+     "w": "nova",
+     "ini": 95.9,
+     "fim": 96.32,
+     "p": 1.0
+    },
+    {
+     "w": "corrida",
+     "ini": 96.32,
+     "fim": 96.86,
+     "p": 1.0
+    },
+    {
+     "w": "pela",
+     "ini": 96.86,
+     "fim": 97.1,
+     "p": 1.0
+    },
+    {
+     "w": "bomba",
+     "ini": 97.1,
+     "fim": 97.56,
+     "p": 0.99
+    },
+    {
+     "w": "agora.",
+     "ini": 97.56,
+     "fim": 97.82,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 98.32,
+   "fim": 99.04,
+   "texto": "Em disputa.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 98.32,
+     "fim": 98.46,
+     "p": 0.99
+    },
+    {
+     "w": "disputa.",
+     "ini": 98.46,
+     "fim": 99.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 99.4,
+   "fim": 104.82,
+   "texto": "Em março de 2026, a diretora de inteligência do próprio Trump escreveu ao Senado.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 99.4,
+     "fim": 99.52,
+     "p": 0.99
+    },
+    {
+     "w": "março",
+     "ini": 99.52,
+     "fim": 99.9,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 99.9,
+     "fim": 100.02,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 100.02,
+     "fim": 100.82,
+     "p": 0.89
+    },
+    {
+     "w": "a",
+     "ini": 101.3,
+     "fim": 101.32,
+     "p": 0.99
+    },
+    {
+     "w": "diretora",
+     "ini": 101.32,
+     "fim": 101.76,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 101.76,
+     "fim": 101.92,
+     "p": 0.97
+    },
+    {
+     "w": "inteligência",
+     "ini": 101.92,
+     "fim": 102.58,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 102.58,
+     "fim": 102.74,
+     "p": 0.83
+    },
+    {
+     "w": "próprio",
+     "ini": 102.74,
+     "fim": 103.08,
+     "p": 1.0
+    },
+    {
+     "w": "Trump",
+     "ini": 103.08,
+     "fim": 103.5,
+     "p": 1.0
+    },
+    {
+     "w": "escreveu",
+     "ini": 103.5,
+     "fim": 104.24,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 104.24,
+     "fim": 104.36,
+     "p": 0.72
+    },
+    {
+     "w": "Senado.",
+     "ini": 104.36,
+     "fim": 104.82,
+     "p": 0.86
+    }
+   ]
+  },
+  {
+   "ini": 105.18,
+   "fim": 109.66,
+   "texto": "O programa tinha sido aniquilado e não havia esforço para reconstruir.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 105.18,
+     "fim": 105.28,
+     "p": 0.98
+    },
+    {
+     "w": "programa",
+     "ini": 105.28,
+     "fim": 105.68,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 105.68,
+     "fim": 106.02,
+     "p": 1.0
+    },
+    {
+     "w": "sido",
+     "ini": 106.02,
+     "fim": 106.36,
+     "p": 1.0
+    },
+    {
+     "w": "aniquilado",
+     "ini": 106.36,
+     "fim": 107.28,
+     "p": 0.98
+    },
+    {
+     "w": "e",
+     "ini": 107.28,
+     "fim": 107.64,
+     "p": 0.83
+    },
+    {
+     "w": "não",
+     "ini": 107.64,
+     "fim": 107.86,
+     "p": 1.0
+    },
+    {
+     "w": "havia",
+     "ini": 107.86,
+     "fim": 108.2,
+     "p": 1.0
+    },
+    {
+     "w": "esforço",
+     "ini": 108.2,
+     "fim": 108.76,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 108.76,
+     "fim": 108.94,
+     "p": 0.84
+    },
+    {
+     "w": "reconstruir.",
+     "ini": 108.94,
+     "fim": 109.66,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 109.66,
+   "fim": 114.0,
+   "texto": "Ao Senadores, ela disse que a intenção de reconstruir continuava.",
+   "palavras": [
+    {
+     "w": "Ao",
+     "ini": 109.66,
+     "fim": 110.14,
+     "p": 0.29
+    },
+    {
+     "w": "Senadores,",
+     "ini": 110.14,
+     "fim": 110.66,
+     "p": 0.75
+    },
+    {
+     "w": "ela",
+     "ini": 110.98,
+     "fim": 111.14,
+     "p": 0.98
+    },
+    {
+     "w": "disse",
+     "ini": 111.14,
+     "fim": 111.42,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 111.42,
+     "fim": 111.6,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 111.6,
+     "fim": 111.66,
+     "p": 0.99
+    },
+    {
+     "w": "intenção",
+     "ini": 111.66,
+     "fim": 112.22,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 112.22,
+     "fim": 112.38,
+     "p": 1.0
+    },
+    {
+     "w": "reconstruir",
+     "ini": 112.38,
+     "fim": 113.14,
+     "p": 1.0
+    },
+    {
+     "w": "continuava.",
+     "ini": 113.14,
+     "fim": 114.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 114.34,
+   "fim": 117.3,
+   "texto": "E Israel afirma que o Irã vinha acelerando.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 114.34,
+     "fim": 114.52,
+     "p": 0.76
+    },
+    {
+     "w": "Israel",
+     "ini": 114.52,
+     "fim": 114.9,
+     "p": 0.99
+    },
+    {
+     "w": "afirma",
+     "ini": 114.9,
+     "fim": 115.62,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 115.62,
+     "fim": 115.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 115.76,
+     "fim": 115.86,
+     "p": 0.99
+    },
+    {
+     "w": "Irã",
+     "ini": 115.86,
+     "fim": 116.14,
+     "p": 0.69
+    },
+    {
+     "w": "vinha",
+     "ini": 116.14,
+     "fim": 116.52,
+     "p": 0.98
+    },
+    {
+     "w": "acelerando.",
+     "ini": 116.52,
+     "fim": 117.3,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 117.9,
+   "fim": 120.68,
+   "texto": "75 mil manifestantes mortos.",
+   "palavras": [
+    {
+     "w": "75",
+     "ini": 117.9,
+     "fim": 118.42,
+     "p": 0.27
+    },
+    {
+     "w": "mil",
+     "ini": 118.42,
+     "fim": 119.26,
+     "p": 0.89
+    },
+    {
+     "w": "manifestantes",
+     "ini": 119.26,
+     "fim": 120.02,
+     "p": 1.0
+    },
+    {
+     "w": "mortos.",
+     "ini": 120.02,
+     "fim": 120.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.12,
+   "fim": 122.46,
+   "texto": "O massacre é real.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 121.12,
+     "fim": 121.26,
+     "p": 0.96
+    },
+    {
+     "w": "massacre",
+     "ini": 121.26,
+     "fim": 121.64,
+     "p": 0.77
+    },
+    {
+     "w": "é",
+     "ini": 121.64,
+     "fim": 122.1,
+     "p": 1.0
+    },
+    {
+     "w": "real.",
+     "ini": 122.1,
+     "fim": 122.46,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 122.84,
+   "fim": 125.0,
+   "texto": "Esse número não tem fonte conhecida.",
+   "palavras": [
+    {
+     "w": "Esse",
+     "ini": 122.84,
+     "fim": 123.04,
+     "p": 0.97
+    },
+    {
+     "w": "número",
+     "ini": 123.04,
+     "fim": 123.46,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 123.46,
+     "fim": 123.74,
+     "p": 0.99
+    },
+    {
+     "w": "tem",
+     "ini": 123.74,
+     "fim": 124.06,
+     "p": 1.0
+    },
+    {
+     "w": "fonte",
+     "ini": 124.06,
+     "fim": 124.4,
+     "p": 1.0
+    },
+    {
+     "w": "conhecida.",
+     "ini": 124.4,
+     "fim": 125.0,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 125.36,
+   "fim": 126.88,
+   "texto": "E foi mudando nos discursos.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 125.36,
+     "fim": 125.46,
+     "p": 0.82
+    },
+    {
+     "w": "foi",
+     "ini": 125.46,
+     "fim": 125.62,
+     "p": 1.0
+    },
+    {
+     "w": "mudando",
+     "ini": 125.62,
+     "fim": 126.04,
+     "p": 0.99
+    },
+    {
+     "w": "nos",
+     "ini": 126.04,
+     "fim": 126.28,
+     "p": 0.99
+    },
+    {
+     "w": "discursos.",
+     "ini": 126.28,
+     "fim": 126.88,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 127.32,
+   "fim": 132.36,
+   "texto": "32 mil, 42 mil, 75 mil, 81 mil.",
+   "palavras": [
+    {
+     "w": "32",
+     "ini": 127.32,
+     "fim": 127.56,
+     "p": 0.29
+    },
+    {
+     "w": "mil,",
+     "ini": 127.56,
+     "fim": 128.1,
+     "p": 0.94
+    },
+    {
+     "w": "42",
+     "ini": 128.4,
+     "fim": 128.84,
+     "p": 1.0
+    },
+    {
+     "w": "mil,",
+     "ini": 128.84,
+     "fim": 129.4,
+     "p": 0.99
+    },
+    {
+     "w": "75",
+     "ini": 129.72,
+     "fim": 130.2,
+     "p": 1.0
+    },
+    {
+     "w": "mil,",
+     "ini": 130.2,
+     "fim": 130.96,
+     "p": 0.99
+    },
+    {
+     "w": "81",
+     "ini": 131.24,
+     "fim": 131.76,
+     "p": 0.99
+    },
+    {
+     "w": "mil.",
+     "ini": 131.76,
+     "fim": 132.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 132.72,
+   "fim": 135.42,
+   "texto": "No comunicado, voltou a 75 mil.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 132.72,
+     "fim": 132.9,
+     "p": 0.98
+    },
+    {
+     "w": "comunicado,",
+     "ini": 132.9,
+     "fim": 133.5,
+     "p": 1.0
+    },
+    {
+     "w": "voltou",
+     "ini": 133.8,
+     "fim": 134.22,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 134.22,
+     "fim": 134.36,
+     "p": 0.96
+    },
+    {
+     "w": "75",
+     "ini": 134.36,
+     "fim": 134.82,
+     "p": 0.99
+    },
+    {
+     "w": "mil.",
+     "ini": 134.82,
+     "fim": 135.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 135.82,
+   "fim": 138.82,
+   "texto": "A contagem documentada, lembra, é de 7 mil.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 135.82,
+     "fim": 135.96,
+     "p": 0.99
+    },
+    {
+     "w": "contagem",
+     "ini": 135.96,
+     "fim": 136.4,
+     "p": 1.0
+    },
+    {
+     "w": "documentada,",
+     "ini": 136.4,
+     "fim": 137.18,
+     "p": 1.0
+    },
+    {
+     "w": "lembra,",
+     "ini": 137.24,
+     "fim": 137.62,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 137.9,
+     "fim": 137.96,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 137.96,
+     "fim": 138.08,
+     "p": 1.0
+    },
+    {
+     "w": "7",
+     "ini": 138.08,
+     "fim": 138.5,
+     "p": 0.97
+    },
+    {
+     "w": "mil.",
+     "ini": 138.5,
+     "fim": 138.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 139.34,
+   "fim": 142.56,
+   "texto": "Um plano para matar o presidente e outras autoridades.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 139.07,
+     "fim": 139.44,
+     "p": 0.08
+    },
+    {
+     "w": "plano",
+     "ini": 139.44,
+     "fim": 139.88,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 139.88,
+     "fim": 140.1,
+     "p": 0.77
+    },
+    {
+     "w": "matar",
+     "ini": 140.1,
+     "fim": 140.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 140.5,
+     "fim": 140.66,
+     "p": 1.0
+    },
+    {
+     "w": "presidente",
+     "ini": 140.66,
+     "fim": 141.08,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 141.08,
+     "fim": 141.56,
+     "p": 0.98
+    },
+    {
+     "w": "outras",
+     "ini": 141.56,
+     "fim": 141.84,
+     "p": 1.0
+    },
+    {
+     "w": "autoridades.",
+     "ini": 141.84,
+     "fim": 142.56,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 143.12,
+   "fim": 148.44,
+   "texto": "Trump diz que liberou informações secretas que provam as acusações e pede que o Congresso",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 143.12,
+     "fim": 143.4,
+     "p": 1.0
+    },
+    {
+     "w": "diz",
+     "ini": 143.4,
+     "fim": 143.7,
+     "p": 0.7
+    },
+    {
+     "w": "que",
+     "ini": 143.7,
+     "fim": 143.86,
+     "p": 1.0
+    },
+    {
+     "w": "liberou",
+     "ini": 143.86,
+     "fim": 144.26,
+     "p": 1.0
+    },
+    {
+     "w": "informações",
+     "ini": 144.26,
+     "fim": 144.86,
+     "p": 1.0
+    },
+    {
+     "w": "secretas",
+     "ini": 144.86,
+     "fim": 145.58,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 145.58,
+     "fim": 145.72,
+     "p": 0.98
+    },
+    {
+     "w": "provam",
+     "ini": 145.72,
+     "fim": 146.24,
+     "p": 0.95
+    },
+    {
+     "w": "as",
+     "ini": 146.24,
+     "fim": 146.38,
+     "p": 0.99
+    },
+    {
+     "w": "acusações",
+     "ini": 146.38,
+     "fim": 146.98,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 146.98,
+     "fim": 147.42,
+     "p": 0.76
+    },
+    {
+     "w": "pede",
+     "ini": 147.42,
+     "fim": 147.78,
+     "p": 0.94
+    },
+    {
+     "w": "que",
+     "ini": 147.78,
+     "fim": 147.94,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 147.94,
+     "fim": 148.02,
+     "p": 1.0
+    },
+    {
+     "w": "Congresso",
+     "ini": 148.02,
+     "fim": 148.44,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 148.44,
+   "fim": 148.88,
+   "texto": "examine.",
+   "palavras": [
+    {
+     "w": "examine.",
+     "ini": 148.44,
+     "fim": 148.88,
+     "p": 0.58
+    }
+   ]
+  },
+  {
+   "ini": 149.34,
+   "fim": 153.06,
+   "texto": "Até o fechamento deste vídeo, elas não tinham aparecido em público.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 149.34,
+     "fim": 149.64,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 149.64,
+     "fim": 149.76,
+     "p": 0.99
+    },
+    {
+     "w": "fechamento",
+     "ini": 149.76,
+     "fim": 150.24,
+     "p": 1.0
+    },
+    {
+     "w": "deste",
+     "ini": 150.24,
+     "fim": 150.5,
+     "p": 0.98
+    },
+    {
+     "w": "vídeo,",
+     "ini": 150.5,
+     "fim": 150.9,
+     "p": 0.99
+    },
+    {
+     "w": "elas",
+     "ini": 151.1,
+     "fim": 151.3,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 151.3,
+     "fim": 151.62,
+     "p": 1.0
+    },
+    {
+     "w": "tinham",
+     "ini": 151.62,
+     "fim": 152.0,
+     "p": 1.0
+    },
+    {
+     "w": "aparecido",
+     "ini": 152.0,
+     "fim": 152.66,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 152.66,
+     "fim": 152.76,
+     "p": 0.99
+    },
+    {
+     "w": "público.",
+     "ini": 152.76,
+     "fim": 153.06,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

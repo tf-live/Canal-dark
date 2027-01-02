@@ -1,0 +1,80 @@
+{
+ "texto": "O governo mudou. A posição sobre o IRAN? Não.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 1.04,
+   "texto": "O governo mudou.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.12,
+     "p": 0.84
+    },
+    {
+     "w": "governo",
+     "ini": 0.12,
+     "fim": 0.5,
+     "p": 0.96
+    },
+    {
+     "w": "mudou.",
+     "ini": 0.5,
+     "fim": 1.04,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 1.42,
+   "fim": 2.82,
+   "texto": "A posição sobre o IRAN?",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 1.42,
+     "fim": 1.56,
+     "p": 0.69
+    },
+    {
+     "w": "posição",
+     "ini": 1.56,
+     "fim": 1.94,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 1.94,
+     "fim": 2.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 2.34,
+     "fim": 2.48,
+     "p": 0.97
+    },
+    {
+     "w": "IRAN?",
+     "ini": 2.48,
+     "fim": 2.82,
+     "p": 0.3
+    }
+   ]
+  },
+  {
+   "ini": 3.04,
+   "fim": 3.34,
+   "texto": "Não.",
+   "palavras": [
+    {
+     "w": "Não.",
+     "ini": 3.04,
+     "fim": 3.34,
+     "p": 0.97
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "texto": "Autoridades afegãs falaram em mais de 90 combatentes mortos. Um deputado afegão disse que um professor e o filho pequeno também morreram. E agora, 2027. Segundo oficiais americanos ouvidos pelo Axios, a bomba caiu de um C-130 sobre o Irã. Um deles disse qual era o alvo, uma base da guarda revolucionária. O pentágono, até agora, não confirmou nada disso oficialmente.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.14,
+   "texto": "Autoridades afegãs falaram em mais de 90 combatentes mortos.",
+   "palavras": [
+    {
+     "w": "Autoridades",
+     "ini": 0.0,
+     "fim": 0.6,
+     "p": 0.95
+    },
+    {
+     "w": "afegãs",
+     "ini": 0.6,
+     "fim": 1.36,
+     "p": 0.77
+    },
+    {
+     "w": "falaram",
+     "ini": 1.36,
+     "fim": 1.72,
+     "p": 0.96
+    },
+    {
+     "w": "em",
+     "ini": 1.72,
+     "fim": 1.9,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 1.9,
+     "fim": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 2.1,
+     "fim": 2.3,
+     "p": 1.0
+    },
+    {
+     "w": "90",
+     "ini": 2.3,
+     "fim": 2.88,
+     "p": 0.92
+    },
+    {
+     "w": "combatentes",
+     "ini": 2.88,
+     "fim": 3.5,
+     "p": 0.99
+    },
+    {
+     "w": "mortos.",
+     "ini": 3.5,
+     "fim": 4.14,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.7,
+   "fim": 9.26,
+   "texto": "Um deputado afegão disse que um professor e o filho pequeno também morreram.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 4.7,
+     "fim": 4.8,
+     "p": 0.99
+    },
+    {
+     "w": "deputado",
+     "ini": 4.8,
+     "fim": 5.22,
+     "p": 1.0
+    },
+    {
+     "w": "afegão",
+     "ini": 5.22,
+     "fim": 5.7,
+     "p": 0.97
+    },
+    {
+     "w": "disse",
+     "ini": 5.7,
+     "fim": 6.08,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 6.08,
+     "fim": 6.26,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 6.26,
+     "fim": 6.36,
+     "p": 0.99
+    },
+    {
+     "w": "professor",
+     "ini": 6.36,
+     "fim": 6.9,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 6.9,
+     "fim": 7.3,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 7.3,
+     "fim": 7.4,
+     "p": 0.93
+    },
+    {
+     "w": "filho",
+     "ini": 7.4,
+     "fim": 7.62,
+     "p": 0.99
+    },
+    {
+     "w": "pequeno",
+     "ini": 7.62,
+     "fim": 8.14,
+     "p": 1.0
+    },
+    {
+     "w": "também",
+     "ini": 8.14,
+     "fim": 8.66,
+     "p": 0.99
+    },
+    {
+     "w": "morreram.",
+     "ini": 8.66,
+     "fim": 9.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 9.8,
+   "fim": 11.7,
+   "texto": "E agora, 2027.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 9.8,
+     "fim": 9.9,
+     "p": 0.93
+    },
+    {
+     "w": "agora,",
+     "ini": 9.9,
+     "fim": 10.2,
+     "p": 0.97
+    },
+    {
+     "w": "2027.",
+     "ini": 10.62,
+     "fim": 11.7,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 12.46,
+   "fim": 18.52,
+   "texto": "Segundo oficiais americanos ouvidos pelo Axios, a bomba caiu de um C-130 sobre o Irã.",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 12.46,
+     "fim": 12.8,
+     "p": 0.99
+    },
+    {
+     "w": "oficiais",
+     "ini": 12.8,
+     "fim": 13.38,
+     "p": 0.93
+    },
+    {
+     "w": "americanos",
+     "ini": 13.38,
+     "fim": 14.08,
+     "p": 0.99
+    },
+    {
+     "w": "ouvidos",
+     "ini": 14.08,
+     "fim": 14.52,
+     "p": 0.93
+    },
+    {
+     "w": "pelo",
+     "ini": 14.52,
+     "fim": 14.74,
+     "p": 0.99
+    },
+    {
+     "w": "Axios,",
+     "ini": 14.74,
+     "fim": 15.22,
+     "p": 0.89
+    },
+    {
+     "w": "a",
+     "ini": 15.66,
+     "fim": 15.72,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 15.72,
+     "fim": 16.12,
+     "p": 0.99
+    },
+    {
+     "w": "caiu",
+     "ini": 16.12,
+     "fim": 16.48,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 16.48,
+     "fim": 16.6,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 16.6,
+     "fim": 16.7,
+     "p": 0.9
+    },
+    {
+     "w": "C",
+     "ini": 16.7,
+     "fim": 16.96,
+     "p": 0.51
+    },
+    {
+     "w": "-130",
+     "ini": 16.96,
+     "fim": 17.54,
+     "p": 0.9
+    },
+    {
+     "w": "sobre",
+     "ini": 17.54,
+     "fim": 18.1,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 18.1,
+     "fim": 18.24,
+     "p": 0.99
+    },
+    {
+     "w": "Irã.",
+     "ini": 18.24,
+     "fim": 18.52,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 18.98,
+   "fim": 23.4,
+   "texto": "Um deles disse qual era o alvo, uma base da guarda revolucionária.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 18.98,
+     "fim": 19.14,
+     "p": 0.99
+    },
+    {
+     "w": "deles",
+     "ini": 19.14,
+     "fim": 19.38,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 19.38,
+     "fim": 19.84,
+     "p": 1.0
+    },
+    {
+     "w": "qual",
+     "ini": 19.84,
+     "fim": 20.2,
+     "p": 0.97
+    },
+    {
+     "w": "era",
+     "ini": 20.2,
+     "fim": 20.44,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 20.44,
+     "fim": 20.58,
+     "p": 1.0
+    },
+    {
+     "w": "alvo,",
+     "ini": 20.58,
+     "fim": 20.88,
+     "p": 0.96
+    },
+    {
+     "w": "uma",
+     "ini": 21.24,
+     "fim": 21.44,
+     "p": 0.99
+    },
+    {
+     "w": "base",
+     "ini": 21.44,
+     "fim": 21.88,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 21.88,
+     "fim": 22.08,
+     "p": 0.99
+    },
+    {
+     "w": "guarda",
+     "ini": 22.08,
+     "fim": 22.54,
+     "p": 0.82
+    },
+    {
+     "w": "revolucionária.",
+     "ini": 22.54,
+     "fim": 23.4,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 23.9,
+   "fim": 28.08,
+   "texto": "O pentágono, até agora, não confirmou nada disso oficialmente.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 23.9,
+     "fim": 24.0,
+     "p": 1.0
+    },
+    {
+     "w": "pentágono,",
+     "ini": 24.0,
+     "fim": 24.58,
+     "p": 0.72
+    },
+    {
+     "w": "até",
+     "ini": 24.72,
+     "fim": 24.98,
+     "p": 1.0
+    },
+    {
+     "w": "agora,",
+     "ini": 24.98,
+     "fim": 25.32,
+     "p": 1.0
+    },
+    {
+     "w": "não",
+     "ini": 25.72,
+     "fim": 25.84,
+     "p": 1.0
+    },
+    {
+     "w": "confirmou",
+     "ini": 25.84,
+     "fim": 26.44,
+     "p": 1.0
+    },
+    {
+     "w": "nada",
+     "ini": 26.44,
+     "fim": 26.86,
+     "p": 1.0
+    },
+    {
+     "w": "disso",
+     "ini": 26.86,
+     "fim": 27.28,
+     "p": 1.0
+    },
+    {
+     "w": "oficialmente.",
+     "ini": 27.28,
+     "fim": 28.08,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

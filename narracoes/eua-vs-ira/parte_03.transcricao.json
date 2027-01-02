@@ -1,0 +1,1308 @@
+{
+ "texto": "Vamos por partes. O que aconteceu nessa noite? O que é essa bomba? O que ela destrói e onde ela é feita? Como essa briga começou? Onde Israel entra nessa história? O que Trump diz que o levou a atacar e o que dá para confirmar? Porque os outros presidentes não fizeram isso, e o que muda no Iran, no mundo e no seu bolso. Um aviso antes. Esta é uma guerra em andamento. Tudo aqui vale até a noite de 1º de janeiro de 2027, no horário de Brasília. O ataque foi feito em conjunto por Estados Unidos e Israel. Os israelenses deram à operação o nome de Aliança Verdadeira. O exército israelense disse que mirou comandantes militares, bases de mísseis e o programa nuclear. Segundo a CNN, também entraram na lista locais suspeitos de guardar armas químicas. O Comando Central Americano anunciou grandes operações de combate contra a guarda revolucionária. A guarda é a tropa de elite do regime que responde direto ao líder supremo e havia um alvo ainda maior. Segundo o New York Times, um bunker foi atingido em Mashhad. Dentro dele, estaria o líder supremo do Iran, Mostaba Kamenei. Até agora, ninguém sabe dizer se ele sobreviveu.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 6.4,
+   "texto": "Vamos por partes. O que aconteceu nessa noite? O que é essa bomba? O que ela destrói e onde",
+   "palavras": [
+    {
+     "w": "Vamos",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.95
+    },
+    {
+     "w": "por",
+     "ini": 0.24,
+     "fim": 0.48,
+     "p": 0.99
+    },
+    {
+     "w": "partes.",
+     "ini": 0.48,
+     "fim": 0.88,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 1.44,
+     "fim": 1.54,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 1.54,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu",
+     "ini": 1.62,
+     "fim": 2.12,
+     "p": 1.0
+    },
+    {
+     "w": "nessa",
+     "ini": 2.12,
+     "fim": 2.44,
+     "p": 0.76
+    },
+    {
+     "w": "noite?",
+     "ini": 2.44,
+     "fim": 2.82,
+     "p": 0.99
+    },
+    {
+     "w": "O",
+     "ini": 3.28,
+     "fim": 3.42,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 3.42,
+     "fim": 3.56,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 3.56,
+     "fim": 3.74,
+     "p": 0.97
+    },
+    {
+     "w": "essa",
+     "ini": 3.74,
+     "fim": 3.94,
+     "p": 0.99
+    },
+    {
+     "w": "bomba?",
+     "ini": 3.94,
+     "fim": 4.38,
+     "p": 0.99
+    },
+    {
+     "w": "O",
+     "ini": 4.62,
+     "fim": 4.78,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 4.78,
+     "fim": 4.96,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 4.96,
+     "fim": 5.14,
+     "p": 0.99
+    },
+    {
+     "w": "destrói",
+     "ini": 5.14,
+     "fim": 5.8,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 5.8,
+     "fim": 6.1,
+     "p": 0.38
+    },
+    {
+     "w": "onde",
+     "ini": 6.1,
+     "fim": 6.4,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 6.4,
+   "fim": 11.82,
+   "texto": "ela é feita? Como essa briga começou? Onde Israel entra nessa história? O que Trump",
+   "palavras": [
+    {
+     "w": "ela",
+     "ini": 6.4,
+     "fim": 6.56,
+     "p": 0.97
+    },
+    {
+     "w": "é",
+     "ini": 6.56,
+     "fim": 6.68,
+     "p": 1.0
+    },
+    {
+     "w": "feita?",
+     "ini": 6.68,
+     "fim": 7.02,
+     "p": 1.0
+    },
+    {
+     "w": "Como",
+     "ini": 7.4,
+     "fim": 7.62,
+     "p": 0.99
+    },
+    {
+     "w": "essa",
+     "ini": 7.62,
+     "fim": 7.82,
+     "p": 0.99
+    },
+    {
+     "w": "briga",
+     "ini": 7.82,
+     "fim": 8.16,
+     "p": 0.99
+    },
+    {
+     "w": "começou?",
+     "ini": 8.16,
+     "fim": 8.64,
+     "p": 0.99
+    },
+    {
+     "w": "Onde",
+     "ini": 9.1,
+     "fim": 9.4,
+     "p": 0.99
+    },
+    {
+     "w": "Israel",
+     "ini": 9.4,
+     "fim": 9.78,
+     "p": 0.98
+    },
+    {
+     "w": "entra",
+     "ini": 9.78,
+     "fim": 10.2,
+     "p": 1.0
+    },
+    {
+     "w": "nessa",
+     "ini": 10.2,
+     "fim": 10.42,
+     "p": 0.96
+    },
+    {
+     "w": "história?",
+     "ini": 10.42,
+     "fim": 10.88,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 11.3,
+     "fim": 11.4,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 11.4,
+     "fim": 11.5,
+     "p": 0.99
+    },
+    {
+     "w": "Trump",
+     "ini": 11.5,
+     "fim": 11.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 11.82,
+   "fim": 17.26,
+   "texto": "diz que o levou a atacar e o que dá para confirmar? Porque os outros presidentes não",
+   "palavras": [
+    {
+     "w": "diz",
+     "ini": 11.82,
+     "fim": 12.2,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 12.2,
+     "fim": 12.38,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 12.38,
+     "fim": 12.46,
+     "p": 0.99
+    },
+    {
+     "w": "levou",
+     "ini": 12.46,
+     "fim": 12.78,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 12.78,
+     "fim": 12.92,
+     "p": 0.99
+    },
+    {
+     "w": "atacar",
+     "ini": 12.92,
+     "fim": 13.5,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 13.5,
+     "fim": 13.8,
+     "p": 0.52
+    },
+    {
+     "w": "o",
+     "ini": 13.8,
+     "fim": 13.9,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 13.9,
+     "fim": 14.02,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 14.02,
+     "fim": 14.24,
+     "p": 0.99
+    },
+    {
+     "w": "para",
+     "ini": 14.24,
+     "fim": 14.38,
+     "p": 0.51
+    },
+    {
+     "w": "confirmar?",
+     "ini": 14.38,
+     "fim": 15.0,
+     "p": 0.99
+    },
+    {
+     "w": "Porque",
+     "ini": 15.34,
+     "fim": 15.6,
+     "p": 0.76
+    },
+    {
+     "w": "os",
+     "ini": 15.6,
+     "fim": 15.9,
+     "p": 0.98
+    },
+    {
+     "w": "outros",
+     "ini": 15.9,
+     "fim": 16.14,
+     "p": 1.0
+    },
+    {
+     "w": "presidentes",
+     "ini": 16.14,
+     "fim": 16.96,
+     "p": 0.97
+    },
+    {
+     "w": "não",
+     "ini": 16.96,
+     "fim": 17.26,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 17.26,
+   "fim": 21.66,
+   "texto": "fizeram isso, e o que muda no Iran, no mundo e no seu bolso.",
+   "palavras": [
+    {
+     "w": "fizeram",
+     "ini": 17.26,
+     "fim": 17.78,
+     "p": 1.0
+    },
+    {
+     "w": "isso,",
+     "ini": 17.78,
+     "fim": 18.06,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 18.38,
+     "fim": 18.56,
+     "p": 0.97
+    },
+    {
+     "w": "o",
+     "ini": 18.56,
+     "fim": 18.64,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 18.64,
+     "fim": 18.74,
+     "p": 1.0
+    },
+    {
+     "w": "muda",
+     "ini": 18.74,
+     "fim": 19.14,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 19.14,
+     "fim": 19.26,
+     "p": 0.99
+    },
+    {
+     "w": "Iran,",
+     "ini": 19.26,
+     "fim": 19.5,
+     "p": 0.67
+    },
+    {
+     "w": "no",
+     "ini": 19.84,
+     "fim": 20.0,
+     "p": 0.99
+    },
+    {
+     "w": "mundo",
+     "ini": 20.0,
+     "fim": 20.34,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 20.34,
+     "fim": 20.8,
+     "p": 0.9
+    },
+    {
+     "w": "no",
+     "ini": 20.8,
+     "fim": 20.9,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 20.9,
+     "fim": 21.18,
+     "p": 1.0
+    },
+    {
+     "w": "bolso.",
+     "ini": 21.18,
+     "fim": 21.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.08,
+   "fim": 28.68,
+   "texto": "Um aviso antes. Esta é uma guerra em andamento. Tudo aqui vale até a noite de 1º de janeiro",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 22.08,
+     "fim": 22.28,
+     "p": 0.99
+    },
+    {
+     "w": "aviso",
+     "ini": 22.28,
+     "fim": 22.62,
+     "p": 1.0
+    },
+    {
+     "w": "antes.",
+     "ini": 22.62,
+     "fim": 22.98,
+     "p": 1.0
+    },
+    {
+     "w": "Esta",
+     "ini": 23.52,
+     "fim": 23.86,
+     "p": 0.94
+    },
+    {
+     "w": "é",
+     "ini": 23.86,
+     "fim": 24.06,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 24.06,
+     "fim": 24.2,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 24.2,
+     "fim": 24.58,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 24.58,
+     "fim": 24.78,
+     "p": 1.0
+    },
+    {
+     "w": "andamento.",
+     "ini": 24.78,
+     "fim": 25.34,
+     "p": 0.99
+    },
+    {
+     "w": "Tudo",
+     "ini": 25.86,
+     "fim": 26.04,
+     "p": 0.99
+    },
+    {
+     "w": "aqui",
+     "ini": 26.04,
+     "fim": 26.36,
+     "p": 1.0
+    },
+    {
+     "w": "vale",
+     "ini": 26.36,
+     "fim": 26.7,
+     "p": 0.97
+    },
+    {
+     "w": "até",
+     "ini": 26.7,
+     "fim": 27.04,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 27.04,
+     "fim": 27.16,
+     "p": 0.65
+    },
+    {
+     "w": "noite",
+     "ini": 27.16,
+     "fim": 27.4,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 27.4,
+     "fim": 27.6,
+     "p": 0.86
+    },
+    {
+     "w": "1º",
+     "ini": 27.6,
+     "fim": 28.14,
+     "p": 0.7
+    },
+    {
+     "w": "de",
+     "ini": 28.14,
+     "fim": 28.24,
+     "p": 1.0
+    },
+    {
+     "w": "janeiro",
+     "ini": 28.24,
+     "fim": 28.68,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 28.68,
+   "fim": 35.12,
+   "texto": "de 2027, no horário de Brasília. O ataque foi feito em conjunto por Estados Unidos e Israel.",
+   "palavras": [
+    {
+     "w": "de",
+     "ini": 28.68,
+     "fim": 28.82,
+     "p": 0.96
+    },
+    {
+     "w": "2027,",
+     "ini": 28.82,
+     "fim": 29.76,
+     "p": 0.95
+    },
+    {
+     "w": "no",
+     "ini": 30.16,
+     "fim": 30.28,
+     "p": 0.99
+    },
+    {
+     "w": "horário",
+     "ini": 30.28,
+     "fim": 30.58,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 30.58,
+     "fim": 30.72,
+     "p": 1.0
+    },
+    {
+     "w": "Brasília.",
+     "ini": 30.72,
+     "fim": 31.16,
+     "p": 0.99
+    },
+    {
+     "w": "O",
+     "ini": 31.78,
+     "fim": 31.92,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 31.92,
+     "fim": 32.18,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 32.18,
+     "fim": 32.48,
+     "p": 1.0
+    },
+    {
+     "w": "feito",
+     "ini": 32.48,
+     "fim": 32.76,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 32.76,
+     "fim": 32.9,
+     "p": 1.0
+    },
+    {
+     "w": "conjunto",
+     "ini": 32.9,
+     "fim": 33.36,
+     "p": 1.0
+    },
+    {
+     "w": "por",
+     "ini": 33.36,
+     "fim": 33.66,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 33.66,
+     "fim": 33.98,
+     "p": 0.98
+    },
+    {
+     "w": "Unidos",
+     "ini": 33.98,
+     "fim": 34.42,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 34.42,
+     "fim": 34.8,
+     "p": 1.0
+    },
+    {
+     "w": "Israel.",
+     "ini": 34.8,
+     "fim": 35.12,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.68,
+   "fim": 41.86,
+   "texto": "Os israelenses deram à operação o nome de Aliança Verdadeira. O exército israelense disse",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 35.68,
+     "fim": 35.8,
+     "p": 1.0
+    },
+    {
+     "w": "israelenses",
+     "ini": 35.8,
+     "fim": 36.46,
+     "p": 0.87
+    },
+    {
+     "w": "deram",
+     "ini": 36.46,
+     "fim": 36.92,
+     "p": 0.98
+    },
+    {
+     "w": "à",
+     "ini": 36.92,
+     "fim": 37.02,
+     "p": 0.88
+    },
+    {
+     "w": "operação",
+     "ini": 37.02,
+     "fim": 37.54,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 37.54,
+     "fim": 37.88,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 37.88,
+     "fim": 38.14,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 38.14,
+     "fim": 38.4,
+     "p": 0.98
+    },
+    {
+     "w": "Aliança",
+     "ini": 38.4,
+     "fim": 39.2,
+     "p": 0.83
+    },
+    {
+     "w": "Verdadeira.",
+     "ini": 39.2,
+     "fim": 39.88,
+     "p": 0.95
+    },
+    {
+     "w": "O",
+     "ini": 40.28,
+     "fim": 40.38,
+     "p": 0.99
+    },
+    {
+     "w": "exército",
+     "ini": 40.38,
+     "fim": 40.84,
+     "p": 0.85
+    },
+    {
+     "w": "israelense",
+     "ini": 40.84,
+     "fim": 41.52,
+     "p": 0.98
+    },
+    {
+     "w": "disse",
+     "ini": 41.52,
+     "fim": 41.86,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 41.86,
+   "fim": 47.8,
+   "texto": "que mirou comandantes militares, bases de mísseis e o programa nuclear. Segundo a CNN,",
+   "palavras": [
+    {
+     "w": "que",
+     "ini": 41.86,
+     "fim": 42.06,
+     "p": 1.0
+    },
+    {
+     "w": "mirou",
+     "ini": 42.06,
+     "fim": 42.36,
+     "p": 0.94
+    },
+    {
+     "w": "comandantes",
+     "ini": 42.36,
+     "fim": 42.96,
+     "p": 0.98
+    },
+    {
+     "w": "militares,",
+     "ini": 42.96,
+     "fim": 43.7,
+     "p": 0.99
+    },
+    {
+     "w": "bases",
+     "ini": 44.0,
+     "fim": 44.26,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 44.26,
+     "fim": 44.48,
+     "p": 1.0
+    },
+    {
+     "w": "mísseis",
+     "ini": 44.48,
+     "fim": 44.98,
+     "p": 0.89
+    },
+    {
+     "w": "e",
+     "ini": 44.98,
+     "fim": 45.2,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 45.2,
+     "fim": 45.3,
+     "p": 0.96
+    },
+    {
+     "w": "programa",
+     "ini": 45.3,
+     "fim": 45.66,
+     "p": 0.97
+    },
+    {
+     "w": "nuclear.",
+     "ini": 45.66,
+     "fim": 46.04,
+     "p": 0.94
+    },
+    {
+     "w": "Segundo",
+     "ini": 46.56,
+     "fim": 47.0,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 47.0,
+     "fim": 47.16,
+     "p": 0.99
+    },
+    {
+     "w": "CNN,",
+     "ini": 47.16,
+     "fim": 47.8,
+     "p": 0.69
+    }
+   ]
+  },
+  {
+   "ini": 48.4,
+   "fim": 53.72,
+   "texto": "também entraram na lista locais suspeitos de guardar armas químicas. O Comando Central",
+   "palavras": [
+    {
+     "w": "também",
+     "ini": 48.4,
+     "fim": 48.64,
+     "p": 1.0
+    },
+    {
+     "w": "entraram",
+     "ini": 48.64,
+     "fim": 49.18,
+     "p": 0.99
+    },
+    {
+     "w": "na",
+     "ini": 49.18,
+     "fim": 49.34,
+     "p": 1.0
+    },
+    {
+     "w": "lista",
+     "ini": 49.34,
+     "fim": 49.62,
+     "p": 1.0
+    },
+    {
+     "w": "locais",
+     "ini": 49.62,
+     "fim": 50.3,
+     "p": 0.99
+    },
+    {
+     "w": "suspeitos",
+     "ini": 50.3,
+     "fim": 50.94,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 50.94,
+     "fim": 51.14,
+     "p": 1.0
+    },
+    {
+     "w": "guardar",
+     "ini": 51.14,
+     "fim": 51.56,
+     "p": 1.0
+    },
+    {
+     "w": "armas",
+     "ini": 51.56,
+     "fim": 51.84,
+     "p": 0.98
+    },
+    {
+     "w": "químicas.",
+     "ini": 51.84,
+     "fim": 52.4,
+     "p": 1.0
+    },
+    {
+     "w": "O",
+     "ini": 52.9,
+     "fim": 53.04,
+     "p": 1.0
+    },
+    {
+     "w": "Comando",
+     "ini": 53.04,
+     "fim": 53.34,
+     "p": 0.84
+    },
+    {
+     "w": "Central",
+     "ini": 53.34,
+     "fim": 53.72,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 53.72,
+   "fim": 59.0,
+   "texto": "Americano anunciou grandes operações de combate contra a guarda revolucionária. A",
+   "palavras": [
+    {
+     "w": "Americano",
+     "ini": 53.72,
+     "fim": 54.54,
+     "p": 0.5
+    },
+    {
+     "w": "anunciou",
+     "ini": 54.54,
+     "fim": 55.08,
+     "p": 0.95
+    },
+    {
+     "w": "grandes",
+     "ini": 55.08,
+     "fim": 55.5,
+     "p": 1.0
+    },
+    {
+     "w": "operações",
+     "ini": 55.5,
+     "fim": 56.16,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 56.16,
+     "fim": 56.34,
+     "p": 1.0
+    },
+    {
+     "w": "combate",
+     "ini": 56.34,
+     "fim": 56.84,
+     "p": 1.0
+    },
+    {
+     "w": "contra",
+     "ini": 56.84,
+     "fim": 57.18,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 57.18,
+     "fim": 57.38,
+     "p": 0.95
+    },
+    {
+     "w": "guarda",
+     "ini": 57.38,
+     "fim": 57.7,
+     "p": 0.84
+    },
+    {
+     "w": "revolucionária.",
+     "ini": 57.7,
+     "fim": 58.5,
+     "p": 1.0
+    },
+    {
+     "w": "A",
+     "ini": 58.92,
+     "fim": 59.0,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 59.0,
+   "fim": 65.66,
+   "texto": "guarda é a tropa de elite do regime que responde direto ao líder supremo e havia um alvo ainda maior.",
+   "palavras": [
+    {
+     "w": "guarda",
+     "ini": 59.0,
+     "fim": 59.48,
+     "p": 0.91
+    },
+    {
+     "w": "é",
+     "ini": 59.48,
+     "fim": 59.66,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 59.66,
+     "fim": 59.74,
+     "p": 0.99
+    },
+    {
+     "w": "tropa",
+     "ini": 59.74,
+     "fim": 60.16,
+     "p": 0.93
+    },
+    {
+     "w": "de",
+     "ini": 60.16,
+     "fim": 60.28,
+     "p": 1.0
+    },
+    {
+     "w": "elite",
+     "ini": 60.28,
+     "fim": 60.62,
+     "p": 0.91
+    },
+    {
+     "w": "do",
+     "ini": 60.62,
+     "fim": 60.82,
+     "p": 1.0
+    },
+    {
+     "w": "regime",
+     "ini": 60.82,
+     "fim": 61.16,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 61.16,
+     "fim": 61.54,
+     "p": 0.93
+    },
+    {
+     "w": "responde",
+     "ini": 61.54,
+     "fim": 62.1,
+     "p": 1.0
+    },
+    {
+     "w": "direto",
+     "ini": 62.1,
+     "fim": 62.62,
+     "p": 0.97
+    },
+    {
+     "w": "ao",
+     "ini": 62.62,
+     "fim": 62.74,
+     "p": 1.0
+    },
+    {
+     "w": "líder",
+     "ini": 62.74,
+     "fim": 62.98,
+     "p": 0.99
+    },
+    {
+     "w": "supremo",
+     "ini": 62.98,
+     "fim": 63.68,
+     "p": 0.92
+    },
+    {
+     "w": "e",
+     "ini": 63.68,
+     "fim": 63.96,
+     "p": 0.38
+    },
+    {
+     "w": "havia",
+     "ini": 63.96,
+     "fim": 64.22,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 64.22,
+     "fim": 64.5,
+     "p": 1.0
+    },
+    {
+     "w": "alvo",
+     "ini": 64.5,
+     "fim": 64.86,
+     "p": 0.99
+    },
+    {
+     "w": "ainda",
+     "ini": 64.86,
+     "fim": 65.24,
+     "p": 1.0
+    },
+    {
+     "w": "maior.",
+     "ini": 65.24,
+     "fim": 65.66,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 66.16,
+   "fim": 71.86,
+   "texto": "Segundo o New York Times, um bunker foi atingido em Mashhad. Dentro dele, estaria o líder",
+   "palavras": [
+    {
+     "w": "Segundo",
+     "ini": 66.16,
+     "fim": 66.64,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 66.64,
+     "fim": 66.78,
+     "p": 0.83
+    },
+    {
+     "w": "New",
+     "ini": 66.78,
+     "fim": 66.88,
+     "p": 0.91
+    },
+    {
+     "w": "York",
+     "ini": 66.88,
+     "fim": 67.1,
+     "p": 1.0
+    },
+    {
+     "w": "Times,",
+     "ini": 67.1,
+     "fim": 67.52,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 67.82,
+     "fim": 67.92,
+     "p": 0.99
+    },
+    {
+     "w": "bunker",
+     "ini": 67.92,
+     "fim": 68.3,
+     "p": 0.6
+    },
+    {
+     "w": "foi",
+     "ini": 68.3,
+     "fim": 68.58,
+     "p": 1.0
+    },
+    {
+     "w": "atingido",
+     "ini": 68.58,
+     "fim": 69.14,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 69.14,
+     "fim": 69.26,
+     "p": 0.99
+    },
+    {
+     "w": "Mashhad.",
+     "ini": 69.26,
+     "fim": 69.8,
+     "p": 0.67
+    },
+    {
+     "w": "Dentro",
+     "ini": 70.2,
+     "fim": 70.56,
+     "p": 0.99
+    },
+    {
+     "w": "dele,",
+     "ini": 70.56,
+     "fim": 70.88,
+     "p": 1.0
+    },
+    {
+     "w": "estaria",
+     "ini": 71.08,
+     "fim": 71.48,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 71.48,
+     "fim": 71.56,
+     "p": 1.0
+    },
+    {
+     "w": "líder",
+     "ini": 71.56,
+     "fim": 71.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 72.48,
+   "fim": 77.74,
+   "texto": "supremo do Iran, Mostaba Kamenei. Até agora, ninguém sabe dizer se ele sobreviveu.",
+   "palavras": [
+    {
+     "w": "supremo",
+     "ini": 72.2,
+     "fim": 72.54,
+     "p": 0.96
+    },
+    {
+     "w": "do",
+     "ini": 72.54,
+     "fim": 72.6,
+     "p": 0.99
+    },
+    {
+     "w": "Iran,",
+     "ini": 72.6,
+     "fim": 72.86,
+     "p": 0.34
+    },
+    {
+     "w": "Mostaba",
+     "ini": 73.18,
+     "fim": 73.68,
+     "p": 0.62
+    },
+    {
+     "w": "Kamenei.",
+     "ini": 73.68,
+     "fim": 74.36,
+     "p": 0.73
+    },
+    {
+     "w": "Até",
+     "ini": 74.6,
+     "fim": 74.8,
+     "p": 1.0
+    },
+    {
+     "w": "agora,",
+     "ini": 74.8,
+     "fim": 75.16,
+     "p": 1.0
+    },
+    {
+     "w": "ninguém",
+     "ini": 75.42,
+     "fim": 75.8,
+     "p": 1.0
+    },
+    {
+     "w": "sabe",
+     "ini": 75.8,
+     "fim": 76.22,
+     "p": 1.0
+    },
+    {
+     "w": "dizer",
+     "ini": 76.22,
+     "fim": 76.62,
+     "p": 1.0
+    },
+    {
+     "w": "se",
+     "ini": 76.62,
+     "fim": 76.92,
+     "p": 1.0
+    },
+    {
+     "w": "ele",
+     "ini": 76.92,
+     "fim": 77.06,
+     "p": 0.99
+    },
+    {
+     "w": "sobreviveu.",
+     "ini": 77.06,
+     "fim": 77.74,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2651 @@
+{
+ "texto": "por três medos que se repetiam. O primeiro, o Iran fechar ormuz e disparar o preço do petróleo. O segundo, a guerra se espalhar pela região. O terceiro, bombardear só atrasar o programa e dar ao Iran o motivo que faltava para buscar a bomba de vez. Quem disse isso com todas as letras foi Robert Gates, que chefeou o pentágono com Bush e com Obama. Em 2012, ele avisou que um ataque tornaria a bomba iraniana inevitável. E o que mudou, então? Os escudos do Iran caíram. Em 2024, Israel matou o líder do resbolar e enfraqueceu o grupo. Em dezembro daquele ano, caiu o governo de Bashar al-Assadz, na Síria, o principal aliado do Irano à região. E ataques israelenses atingiram a defesa anti-aérea iraniana. Na leitura de muitos analistas, o risco de atacar ficou menor. Agora, o resultado. Quem apoia Trump diz. Os outros empurraram o problema e ele enfrentou. Quem critica responde. Dois dos três medos viraram realidade. Ormuz fechou. E a guerra se espalhou, do Líbano aos países do Golfo. O terceiro medo, o da bomba, ainda é uma pergunta aberta. E o Iran? Como fica? As vidas. Desde fevereiro, a guerra matou milhares de pessoas no país. O Ministério da Saúde iraniano fala em 3.500. Um grupo de direitos humanos contou mais de 7.600, só até o começo de abril. Em outro levantamento independente, quase metade dos mortos eram civis. A economia. Com o bloqueio, as exportações de petróleo por mar desabaram. Eram 1.800.000 barris por dia. Em dezembro, praticamente zero, segundo o FMI. A moeda derreteu, a inflação disparou. O poder. O regime perdeu um líder supremo. Pode ter perdido outro nesta madrugada. E mesmo assim, até aqui, continuou de pé. E tem a população, espremida no meio. De um lado, um governo que atirou nos próprios manifestantes. Do outro, bombas estrangeiras caindo sobre as cidades. Trump chegou a convocar os iranianos a derrubar o governo. Até agora, isso não aconteceu. Essa guerra nunca ficou só no Irã. No Líbano, o Ministério da Saúde conta mais de 4.300 mortos. Em Israel, os ataques iranianos mataram dezenas de pessoas desde fevereiro. No mar, pelo menos 25 marinheiros morreram em torno de ormuz até novembro, segundo a ONU. Gente, que só estava trabalhando.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.18,
+   "texto": "por três medos que se repetiam.",
+   "palavras": [
+    {
+     "w": "por",
+     "ini": 0.0,
+     "fim": 0.14,
+     "p": 0.83
+    },
+    {
+     "w": "três",
+     "ini": 0.14,
+     "fim": 0.54,
+     "p": 0.74
+    },
+    {
+     "w": "medos",
+     "ini": 0.54,
+     "fim": 1.08,
+     "p": 0.92
+    },
+    {
+     "w": "que",
+     "ini": 1.08,
+     "fim": 1.48,
+     "p": 0.62
+    },
+    {
+     "w": "se",
+     "ini": 1.48,
+     "fim": 1.6,
+     "p": 1.0
+    },
+    {
+     "w": "repetiam.",
+     "ini": 1.6,
+     "fim": 2.18,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 2.64,
+   "fim": 6.92,
+   "texto": "O primeiro, o Iran fechar ormuz e disparar o preço do petróleo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 2.64,
+     "fim": 2.82,
+     "p": 0.89
+    },
+    {
+     "w": "primeiro,",
+     "ini": 2.82,
+     "fim": 3.1,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 3.74,
+     "fim": 3.84,
+     "p": 0.98
+    },
+    {
+     "w": "Iran",
+     "ini": 3.84,
+     "fim": 4.04,
+     "p": 0.4
+    },
+    {
+     "w": "fechar",
+     "ini": 4.04,
+     "fim": 4.52,
+     "p": 1.0
+    },
+    {
+     "w": "ormuz",
+     "ini": 4.52,
+     "fim": 5.02,
+     "p": 0.51
+    },
+    {
+     "w": "e",
+     "ini": 5.02,
+     "fim": 5.28,
+     "p": 0.99
+    },
+    {
+     "w": "disparar",
+     "ini": 5.28,
+     "fim": 5.84,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 5.84,
+     "fim": 6.0,
+     "p": 1.0
+    },
+    {
+     "w": "preço",
+     "ini": 6.0,
+     "fim": 6.26,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 6.26,
+     "fim": 6.42,
+     "p": 0.99
+    },
+    {
+     "w": "petróleo.",
+     "ini": 6.42,
+     "fim": 6.92,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 7.38,
+   "fim": 10.16,
+   "texto": "O segundo, a guerra se espalhar pela região.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 7.38,
+     "fim": 7.54,
+     "p": 0.97
+    },
+    {
+     "w": "segundo,",
+     "ini": 7.54,
+     "fim": 7.9,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 8.4,
+     "fim": 8.48,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 8.48,
+     "fim": 8.82,
+     "p": 0.99
+    },
+    {
+     "w": "se",
+     "ini": 8.82,
+     "fim": 9.04,
+     "p": 1.0
+    },
+    {
+     "w": "espalhar",
+     "ini": 9.04,
+     "fim": 9.52,
+     "p": 1.0
+    },
+    {
+     "w": "pela",
+     "ini": 9.52,
+     "fim": 9.78,
+     "p": 1.0
+    },
+    {
+     "w": "região.",
+     "ini": 9.78,
+     "fim": 10.16,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 10.74,
+   "fim": 16.82,
+   "texto": "O terceiro, bombardear só atrasar o programa e dar ao Iran o motivo que faltava para buscar",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 10.74,
+     "fim": 10.84,
+     "p": 0.99
+    },
+    {
+     "w": "terceiro,",
+     "ini": 10.84,
+     "fim": 11.34,
+     "p": 1.0
+    },
+    {
+     "w": "bombardear",
+     "ini": 11.74,
+     "fim": 12.34,
+     "p": 0.85
+    },
+    {
+     "w": "só",
+     "ini": 12.34,
+     "fim": 12.76,
+     "p": 0.82
+    },
+    {
+     "w": "atrasar",
+     "ini": 12.76,
+     "fim": 13.34,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 13.34,
+     "fim": 13.42,
+     "p": 1.0
+    },
+    {
+     "w": "programa",
+     "ini": 13.42,
+     "fim": 13.8,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 13.8,
+     "fim": 14.32,
+     "p": 0.7
+    },
+    {
+     "w": "dar",
+     "ini": 14.32,
+     "fim": 14.48,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 14.48,
+     "fim": 14.64,
+     "p": 0.93
+    },
+    {
+     "w": "Iran",
+     "ini": 14.64,
+     "fim": 14.9,
+     "p": 0.73
+    },
+    {
+     "w": "o",
+     "ini": 14.9,
+     "fim": 15.1,
+     "p": 0.98
+    },
+    {
+     "w": "motivo",
+     "ini": 15.1,
+     "fim": 15.44,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 15.44,
+     "fim": 15.66,
+     "p": 1.0
+    },
+    {
+     "w": "faltava",
+     "ini": 15.66,
+     "fim": 16.24,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 16.24,
+     "fim": 16.42,
+     "p": 0.78
+    },
+    {
+     "w": "buscar",
+     "ini": 16.42,
+     "fim": 16.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 16.82,
+   "fim": 17.68,
+   "texto": "a bomba de vez.",
+   "palavras": [
+    {
+     "w": "a",
+     "ini": 16.82,
+     "fim": 17.02,
+     "p": 0.99
+    },
+    {
+     "w": "bomba",
+     "ini": 17.02,
+     "fim": 17.34,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 17.34,
+     "fim": 17.44,
+     "p": 1.0
+    },
+    {
+     "w": "vez.",
+     "ini": 17.44,
+     "fim": 17.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 18.38,
+   "fim": 23.32,
+   "texto": "Quem disse isso com todas as letras foi Robert Gates, que chefeou o pentágono com",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 18.38,
+     "fim": 18.64,
+     "p": 0.99
+    },
+    {
+     "w": "disse",
+     "ini": 18.64,
+     "fim": 18.88,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 18.88,
+     "fim": 19.26,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 19.26,
+     "fim": 19.44,
+     "p": 0.86
+    },
+    {
+     "w": "todas",
+     "ini": 19.44,
+     "fim": 19.82,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 19.82,
+     "fim": 20.08,
+     "p": 1.0
+    },
+    {
+     "w": "letras",
+     "ini": 20.08,
+     "fim": 20.46,
+     "p": 1.0
+    },
+    {
+     "w": "foi",
+     "ini": 20.46,
+     "fim": 20.8,
+     "p": 0.96
+    },
+    {
+     "w": "Robert",
+     "ini": 20.8,
+     "fim": 21.14,
+     "p": 0.94
+    },
+    {
+     "w": "Gates,",
+     "ini": 21.14,
+     "fim": 21.66,
+     "p": 0.97
+    },
+    {
+     "w": "que",
+     "ini": 22.02,
+     "fim": 22.04,
+     "p": 0.95
+    },
+    {
+     "w": "chefeou",
+     "ini": 22.04,
+     "fim": 22.52,
+     "p": 0.81
+    },
+    {
+     "w": "o",
+     "ini": 22.52,
+     "fim": 22.64,
+     "p": 0.99
+    },
+    {
+     "w": "pentágono",
+     "ini": 22.64,
+     "fim": 23.14,
+     "p": 0.74
+    },
+    {
+     "w": "com",
+     "ini": 23.14,
+     "fim": 23.32,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 23.32,
+   "fim": 24.5,
+   "texto": "Bush e com Obama.",
+   "palavras": [
+    {
+     "w": "Bush",
+     "ini": 23.32,
+     "fim": 23.7,
+     "p": 0.96
+    },
+    {
+     "w": "e",
+     "ini": 23.7,
+     "fim": 23.98,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 23.98,
+     "fim": 24.12,
+     "p": 0.99
+    },
+    {
+     "w": "Obama.",
+     "ini": 24.12,
+     "fim": 24.5,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 24.5,
+   "fim": 30.26,
+   "texto": "Em 2012, ele avisou que um ataque tornaria a bomba iraniana inevitável.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 24.5,
+     "fim": 25.06,
+     "p": 0.18
+    },
+    {
+     "w": "2012,",
+     "ini": 25.06,
+     "fim": 25.44,
+     "p": 0.99
+    },
+    {
+     "w": "ele",
+     "ini": 26.04,
+     "fim": 26.22,
+     "p": 0.99
+    },
+    {
+     "w": "avisou",
+     "ini": 26.22,
+     "fim": 26.62,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 26.62,
+     "fim": 26.76,
+     "p": 1.0
+    },
+    {
+     "w": "um",
+     "ini": 26.76,
+     "fim": 26.88,
+     "p": 0.99
+    },
+    {
+     "w": "ataque",
+     "ini": 26.88,
+     "fim": 27.32,
+     "p": 0.99
+    },
+    {
+     "w": "tornaria",
+     "ini": 27.32,
+     "fim": 27.94,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 27.94,
+     "fim": 28.16,
+     "p": 0.97
+    },
+    {
+     "w": "bomba",
+     "ini": 28.16,
+     "fim": 28.44,
+     "p": 0.99
+    },
+    {
+     "w": "iraniana",
+     "ini": 28.44,
+     "fim": 28.98,
+     "p": 0.87
+    },
+    {
+     "w": "inevitável.",
+     "ini": 28.98,
+     "fim": 30.26,
+     "p": 0.88
+    }
+   ]
+  },
+  {
+   "ini": 30.66,
+   "fim": 31.68,
+   "texto": "E o que mudou, então?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 30.66,
+     "fim": 30.88,
+     "p": 0.96
+    },
+    {
+     "w": "o",
+     "ini": 30.88,
+     "fim": 30.96,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 30.96,
+     "fim": 31.04,
+     "p": 1.0
+    },
+    {
+     "w": "mudou,",
+     "ini": 31.04,
+     "fim": 31.4,
+     "p": 1.0
+    },
+    {
+     "w": "então?",
+     "ini": 31.46,
+     "fim": 31.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 32.3,
+   "fim": 34.02,
+   "texto": "Os escudos do Iran caíram.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 32.3,
+     "fim": 32.46,
+     "p": 0.99
+    },
+    {
+     "w": "escudos",
+     "ini": 32.46,
+     "fim": 32.88,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 32.88,
+     "fim": 33.12,
+     "p": 0.98
+    },
+    {
+     "w": "Iran",
+     "ini": 33.12,
+     "fim": 33.38,
+     "p": 0.44
+    },
+    {
+     "w": "caíram.",
+     "ini": 33.38,
+     "fim": 34.02,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 34.38,
+   "fim": 39.28,
+   "texto": "Em 2024, Israel matou o líder do resbolar e enfraqueceu o grupo.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 34.38,
+     "fim": 34.52,
+     "p": 0.99
+    },
+    {
+     "w": "2024,",
+     "ini": 34.52,
+     "fim": 35.12,
+     "p": 0.99
+    },
+    {
+     "w": "Israel",
+     "ini": 35.86,
+     "fim": 36.12,
+     "p": 0.99
+    },
+    {
+     "w": "matou",
+     "ini": 36.12,
+     "fim": 36.76,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 36.76,
+     "fim": 36.94,
+     "p": 0.98
+    },
+    {
+     "w": "líder",
+     "ini": 36.94,
+     "fim": 37.12,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 37.12,
+     "fim": 37.32,
+     "p": 0.99
+    },
+    {
+     "w": "resbolar",
+     "ini": 37.32,
+     "fim": 37.76,
+     "p": 0.8
+    },
+    {
+     "w": "e",
+     "ini": 37.76,
+     "fim": 38.16,
+     "p": 0.99
+    },
+    {
+     "w": "enfraqueceu",
+     "ini": 38.16,
+     "fim": 38.88,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 38.88,
+     "fim": 39.04,
+     "p": 1.0
+    },
+    {
+     "w": "grupo.",
+     "ini": 39.04,
+     "fim": 39.28,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 39.72,
+   "fim": 44.02,
+   "texto": "Em dezembro daquele ano, caiu o governo de Bashar al-Assadz, na Síria,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 39.72,
+     "fim": 39.88,
+     "p": 0.99
+    },
+    {
+     "w": "dezembro",
+     "ini": 39.88,
+     "fim": 40.36,
+     "p": 0.98
+    },
+    {
+     "w": "daquele",
+     "ini": 40.36,
+     "fim": 40.64,
+     "p": 0.95
+    },
+    {
+     "w": "ano,",
+     "ini": 40.64,
+     "fim": 41.0,
+     "p": 1.0
+    },
+    {
+     "w": "caiu",
+     "ini": 41.24,
+     "fim": 41.64,
+     "p": 0.87
+    },
+    {
+     "w": "o",
+     "ini": 41.64,
+     "fim": 41.72,
+     "p": 1.0
+    },
+    {
+     "w": "governo",
+     "ini": 41.72,
+     "fim": 42.12,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 42.12,
+     "fim": 42.34,
+     "p": 0.99
+    },
+    {
+     "w": "Bashar",
+     "ini": 42.34,
+     "fim": 42.8,
+     "p": 0.72
+    },
+    {
+     "w": "al",
+     "ini": 42.8,
+     "fim": 42.94,
+     "p": 0.62
+    },
+    {
+     "w": "-Assadz,",
+     "ini": 42.94,
+     "fim": 43.5,
+     "p": 0.83
+    },
+    {
+     "w": "na",
+     "ini": 43.52,
+     "fim": 43.6,
+     "p": 0.98
+    },
+    {
+     "w": "Síria,",
+     "ini": 43.6,
+     "fim": 44.02,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 44.34,
+   "fim": 46.42,
+   "texto": "o principal aliado do Irano à região.",
+   "palavras": [
+    {
+     "w": "o",
+     "ini": 44.34,
+     "fim": 44.46,
+     "p": 0.99
+    },
+    {
+     "w": "principal",
+     "ini": 44.46,
+     "fim": 44.84,
+     "p": 1.0
+    },
+    {
+     "w": "aliado",
+     "ini": 44.84,
+     "fim": 45.6,
+     "p": 0.98
+    },
+    {
+     "w": "do",
+     "ini": 45.6,
+     "fim": 45.76,
+     "p": 0.98
+    },
+    {
+     "w": "Irano",
+     "ini": 45.76,
+     "fim": 46.02,
+     "p": 0.58
+    },
+    {
+     "w": "à",
+     "ini": 46.02,
+     "fim": 46.16,
+     "p": 0.84
+    },
+    {
+     "w": "região.",
+     "ini": 46.16,
+     "fim": 46.42,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 46.88,
+   "fim": 50.8,
+   "texto": "E ataques israelenses atingiram a defesa anti-aérea iraniana.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 46.88,
+     "fim": 47.0,
+     "p": 0.92
+    },
+    {
+     "w": "ataques",
+     "ini": 47.0,
+     "fim": 47.42,
+     "p": 1.0
+    },
+    {
+     "w": "israelenses",
+     "ini": 47.42,
+     "fim": 48.2,
+     "p": 0.99
+    },
+    {
+     "w": "atingiram",
+     "ini": 48.2,
+     "fim": 48.92,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 48.92,
+     "fim": 49.06,
+     "p": 0.92
+    },
+    {
+     "w": "defesa",
+     "ini": 49.06,
+     "fim": 49.52,
+     "p": 0.98
+    },
+    {
+     "w": "anti",
+     "ini": 49.52,
+     "fim": 49.78,
+     "p": 0.88
+    },
+    {
+     "w": "-aérea",
+     "ini": 49.78,
+     "fim": 50.16,
+     "p": 0.96
+    },
+    {
+     "w": "iraniana.",
+     "ini": 50.16,
+     "fim": 50.8,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 50.8,
+   "fim": 54.96,
+   "texto": "Na leitura de muitos analistas, o risco de atacar ficou menor.",
+   "palavras": [
+    {
+     "w": "Na",
+     "ini": 50.8,
+     "fim": 51.28,
+     "p": 0.54
+    },
+    {
+     "w": "leitura",
+     "ini": 51.28,
+     "fim": 51.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 51.62,
+     "fim": 51.82,
+     "p": 1.0
+    },
+    {
+     "w": "muitos",
+     "ini": 51.82,
+     "fim": 52.16,
+     "p": 0.99
+    },
+    {
+     "w": "analistas,",
+     "ini": 52.16,
+     "fim": 52.78,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 53.18,
+     "fim": 53.3,
+     "p": 0.98
+    },
+    {
+     "w": "risco",
+     "ini": 53.3,
+     "fim": 53.64,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 53.64,
+     "fim": 53.76,
+     "p": 1.0
+    },
+    {
+     "w": "atacar",
+     "ini": 53.76,
+     "fim": 54.26,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 54.26,
+     "fim": 54.6,
+     "p": 1.0
+    },
+    {
+     "w": "menor.",
+     "ini": 54.6,
+     "fim": 54.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 55.5,
+   "fim": 56.78,
+   "texto": "Agora, o resultado.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 55.5,
+     "fim": 55.84,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 56.24,
+     "fim": 56.28,
+     "p": 0.99
+    },
+    {
+     "w": "resultado.",
+     "ini": 56.28,
+     "fim": 56.78,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 57.52,
+   "fim": 58.88,
+   "texto": "Quem apoia Trump diz.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 57.52,
+     "fim": 57.64,
+     "p": 0.96
+    },
+    {
+     "w": "apoia",
+     "ini": 57.64,
+     "fim": 58.08,
+     "p": 0.94
+    },
+    {
+     "w": "Trump",
+     "ini": 58.08,
+     "fim": 58.54,
+     "p": 0.96
+    },
+    {
+     "w": "diz.",
+     "ini": 58.54,
+     "fim": 58.88,
+     "p": 0.65
+    }
+   ]
+  },
+  {
+   "ini": 59.4,
+   "fim": 62.34,
+   "texto": "Os outros empurraram o problema e ele enfrentou.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 59.4,
+     "fim": 59.62,
+     "p": 0.99
+    },
+    {
+     "w": "outros",
+     "ini": 59.62,
+     "fim": 59.94,
+     "p": 1.0
+    },
+    {
+     "w": "empurraram",
+     "ini": 59.94,
+     "fim": 60.76,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 60.76,
+     "fim": 60.86,
+     "p": 0.99
+    },
+    {
+     "w": "problema",
+     "ini": 60.86,
+     "fim": 61.24,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 61.24,
+     "fim": 61.68,
+     "p": 0.79
+    },
+    {
+     "w": "ele",
+     "ini": 61.68,
+     "fim": 61.86,
+     "p": 1.0
+    },
+    {
+     "w": "enfrentou.",
+     "ini": 61.86,
+     "fim": 62.34,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 62.76,
+   "fim": 64.12,
+   "texto": "Quem critica responde.",
+   "palavras": [
+    {
+     "w": "Quem",
+     "ini": 62.76,
+     "fim": 62.92,
+     "p": 0.99
+    },
+    {
+     "w": "critica",
+     "ini": 62.92,
+     "fim": 63.48,
+     "p": 0.94
+    },
+    {
+     "w": "responde.",
+     "ini": 63.48,
+     "fim": 64.12,
+     "p": 0.83
+    }
+   ]
+  },
+  {
+   "ini": 64.52,
+   "fim": 66.84,
+   "texto": "Dois dos três medos viraram realidade.",
+   "palavras": [
+    {
+     "w": "Dois",
+     "ini": 64.52,
+     "fim": 64.86,
+     "p": 0.68
+    },
+    {
+     "w": "dos",
+     "ini": 64.86,
+     "fim": 64.98,
+     "p": 0.99
+    },
+    {
+     "w": "três",
+     "ini": 64.98,
+     "fim": 65.36,
+     "p": 0.81
+    },
+    {
+     "w": "medos",
+     "ini": 65.36,
+     "fim": 65.9,
+     "p": 0.93
+    },
+    {
+     "w": "viraram",
+     "ini": 65.9,
+     "fim": 66.36,
+     "p": 1.0
+    },
+    {
+     "w": "realidade.",
+     "ini": 66.36,
+     "fim": 66.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 67.42,
+   "fim": 68.36,
+   "texto": "Ormuz fechou.",
+   "palavras": [
+    {
+     "w": "Ormuz",
+     "ini": 67.42,
+     "fim": 67.88,
+     "p": 0.46
+    },
+    {
+     "w": "fechou.",
+     "ini": 67.88,
+     "fim": 68.36,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 68.78,
+   "fim": 72.06,
+   "texto": "E a guerra se espalhou, do Líbano aos países do Golfo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 68.78,
+     "fim": 68.82,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 68.82,
+     "fim": 68.92,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 68.92,
+     "fim": 69.2,
+     "p": 0.97
+    },
+    {
+     "w": "se",
+     "ini": 69.2,
+     "fim": 69.42,
+     "p": 1.0
+    },
+    {
+     "w": "espalhou,",
+     "ini": 69.42,
+     "fim": 69.84,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 70.16,
+     "fim": 70.3,
+     "p": 0.99
+    },
+    {
+     "w": "Líbano",
+     "ini": 70.3,
+     "fim": 70.72,
+     "p": 0.8
+    },
+    {
+     "w": "aos",
+     "ini": 70.72,
+     "fim": 71.02,
+     "p": 0.97
+    },
+    {
+     "w": "países",
+     "ini": 71.02,
+     "fim": 71.38,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 71.38,
+     "fim": 71.62,
+     "p": 1.0
+    },
+    {
+     "w": "Golfo.",
+     "ini": 71.62,
+     "fim": 72.06,
+     "p": 0.71
+    }
+   ]
+  },
+  {
+   "ini": 72.42,
+   "fim": 75.82,
+   "texto": "O terceiro medo, o da bomba, ainda é uma pergunta aberta.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 72.42,
+     "fim": 72.54,
+     "p": 0.98
+    },
+    {
+     "w": "terceiro",
+     "ini": 72.54,
+     "fim": 72.94,
+     "p": 0.95
+    },
+    {
+     "w": "medo,",
+     "ini": 72.94,
+     "fim": 73.28,
+     "p": 0.85
+    },
+    {
+     "w": "o",
+     "ini": 73.52,
+     "fim": 73.66,
+     "p": 0.77
+    },
+    {
+     "w": "da",
+     "ini": 73.66,
+     "fim": 73.76,
+     "p": 0.99
+    },
+    {
+     "w": "bomba,",
+     "ini": 73.76,
+     "fim": 74.18,
+     "p": 0.95
+    },
+    {
+     "w": "ainda",
+     "ini": 74.4,
+     "fim": 74.7,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 74.7,
+     "fim": 74.9,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 74.9,
+     "fim": 74.98,
+     "p": 1.0
+    },
+    {
+     "w": "pergunta",
+     "ini": 74.98,
+     "fim": 75.34,
+     "p": 1.0
+    },
+    {
+     "w": "aberta.",
+     "ini": 75.34,
+     "fim": 75.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 76.46,
+   "fim": 77.8,
+   "texto": "E o Iran? Como fica?",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 76.46,
+     "fim": 76.58,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 76.58,
+     "fim": 76.66,
+     "p": 0.99
+    },
+    {
+     "w": "Iran?",
+     "ini": 76.66,
+     "fim": 76.9,
+     "p": 0.2
+    },
+    {
+     "w": "Como",
+     "ini": 77.3,
+     "fim": 77.42,
+     "p": 0.98
+    },
+    {
+     "w": "fica?",
+     "ini": 77.42,
+     "fim": 77.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 78.46,
+   "fim": 79.08,
+   "texto": "As vidas.",
+   "palavras": [
+    {
+     "w": "As",
+     "ini": 78.46,
+     "fim": 78.66,
+     "p": 0.85
+    },
+    {
+     "w": "vidas.",
+     "ini": 78.66,
+     "fim": 79.08,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 79.64,
+   "fim": 83.36,
+   "texto": "Desde fevereiro, a guerra matou milhares de pessoas no país.",
+   "palavras": [
+    {
+     "w": "Desde",
+     "ini": 79.56,
+     "fim": 79.92,
+     "p": 0.55
+    },
+    {
+     "w": "fevereiro,",
+     "ini": 79.92,
+     "fim": 80.68,
+     "p": 0.92
+    },
+    {
+     "w": "a",
+     "ini": 80.92,
+     "fim": 81.0,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 81.0,
+     "fim": 81.18,
+     "p": 0.97
+    },
+    {
+     "w": "matou",
+     "ini": 81.18,
+     "fim": 81.6,
+     "p": 0.99
+    },
+    {
+     "w": "milhares",
+     "ini": 81.6,
+     "fim": 82.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 82.28,
+     "fim": 82.42,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas",
+     "ini": 82.42,
+     "fim": 82.84,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 82.84,
+     "fim": 83.06,
+     "p": 0.99
+    },
+    {
+     "w": "país.",
+     "ini": 83.06,
+     "fim": 83.36,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 83.82,
+   "fim": 86.9,
+   "texto": "O Ministério da Saúde iraniano fala em 3.500.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 83.82,
+     "fim": 83.96,
+     "p": 0.98
+    },
+    {
+     "w": "Ministério",
+     "ini": 83.96,
+     "fim": 84.4,
+     "p": 0.96
+    },
+    {
+     "w": "da",
+     "ini": 84.4,
+     "fim": 84.56,
+     "p": 1.0
+    },
+    {
+     "w": "Saúde",
+     "ini": 84.56,
+     "fim": 84.94,
+     "p": 0.99
+    },
+    {
+     "w": "iraniano",
+     "ini": 84.94,
+     "fim": 85.36,
+     "p": 0.67
+    },
+    {
+     "w": "fala",
+     "ini": 85.36,
+     "fim": 85.82,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 85.82,
+     "fim": 86.0,
+     "p": 1.0
+    },
+    {
+     "w": "3",
+     "ini": 86.0,
+     "fim": 86.4,
+     "p": 0.6
+    },
+    {
+     "w": ".500.",
+     "ini": 86.4,
+     "fim": 86.9,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 87.66,
+   "fim": 93.26,
+   "texto": "Um grupo de direitos humanos contou mais de 7.600, só até o começo de abril.",
+   "palavras": [
+    {
+     "w": "Um",
+     "ini": 87.66,
+     "fim": 87.88,
+     "p": 0.99
+    },
+    {
+     "w": "grupo",
+     "ini": 87.88,
+     "fim": 88.08,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 88.08,
+     "fim": 88.28,
+     "p": 1.0
+    },
+    {
+     "w": "direitos",
+     "ini": 88.28,
+     "fim": 88.62,
+     "p": 0.95
+    },
+    {
+     "w": "humanos",
+     "ini": 88.62,
+     "fim": 89.04,
+     "p": 0.99
+    },
+    {
+     "w": "contou",
+     "ini": 89.04,
+     "fim": 89.54,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 89.54,
+     "fim": 89.82,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 89.82,
+     "fim": 90.02,
+     "p": 1.0
+    },
+    {
+     "w": "7",
+     "ini": 90.02,
+     "fim": 90.46,
+     "p": 0.95
+    },
+    {
+     "w": ".600,",
+     "ini": 90.46,
+     "fim": 91.22,
+     "p": 0.96
+    },
+    {
+     "w": "só",
+     "ini": 91.82,
+     "fim": 92.18,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 92.18,
+     "fim": 92.38,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 92.38,
+     "fim": 92.46,
+     "p": 0.99
+    },
+    {
+     "w": "começo",
+     "ini": 92.46,
+     "fim": 92.76,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 92.76,
+     "fim": 92.98,
+     "p": 1.0
+    },
+    {
+     "w": "abril.",
+     "ini": 92.98,
+     "fim": 93.26,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 93.68,
+   "fim": 98.28,
+   "texto": "Em outro levantamento independente, quase metade dos mortos eram civis.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 93.68,
+     "fim": 93.84,
+     "p": 1.0
+    },
+    {
+     "w": "outro",
+     "ini": 93.84,
+     "fim": 94.04,
+     "p": 1.0
+    },
+    {
+     "w": "levantamento",
+     "ini": 94.04,
+     "fim": 94.72,
+     "p": 1.0
+    },
+    {
+     "w": "independente,",
+     "ini": 94.72,
+     "fim": 95.46,
+     "p": 0.9
+    },
+    {
+     "w": "quase",
+     "ini": 95.84,
+     "fim": 95.98,
+     "p": 1.0
+    },
+    {
+     "w": "metade",
+     "ini": 95.98,
+     "fim": 96.62,
+     "p": 1.0
+    },
+    {
+     "w": "dos",
+     "ini": 96.62,
+     "fim": 96.82,
+     "p": 0.99
+    },
+    {
+     "w": "mortos",
+     "ini": 96.82,
+     "fim": 97.32,
+     "p": 1.0
+    },
+    {
+     "w": "eram",
+     "ini": 97.32,
+     "fim": 97.7,
+     "p": 0.98
+    },
+    {
+     "w": "civis.",
+     "ini": 97.7,
+     "fim": 98.28,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 98.94,
+   "fim": 99.76,
+   "texto": "A economia.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 98.94,
+     "fim": 99.04,
+     "p": 0.67
+    },
+    {
+     "w": "economia.",
+     "ini": 99.04,
+     "fim": 99.76,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 100.12,
+   "fim": 103.92,
+   "texto": "Com o bloqueio, as exportações de petróleo por mar desabaram.",
+   "palavras": [
+    {
+     "w": "Com",
+     "ini": 100.12,
+     "fim": 100.36,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 100.36,
+     "fim": 100.48,
+     "p": 0.97
+    },
+    {
+     "w": "bloqueio,",
+     "ini": 100.48,
+     "fim": 101.0,
+     "p": 0.98
+    },
+    {
+     "w": "as",
+     "ini": 101.22,
+     "fim": 101.3,
+     "p": 1.0
+    },
+    {
+     "w": "exportações",
+     "ini": 101.3,
+     "fim": 101.9,
+     "p": 0.96
+    },
+    {
+     "w": "de",
+     "ini": 101.9,
+     "fim": 102.1,
+     "p": 1.0
+    },
+    {
+     "w": "petróleo",
+     "ini": 102.1,
+     "fim": 102.58,
+     "p": 0.99
+    },
+    {
+     "w": "por",
+     "ini": 102.58,
+     "fim": 102.78,
+     "p": 0.99
+    },
+    {
+     "w": "mar",
+     "ini": 102.78,
+     "fim": 103.04,
+     "p": 1.0
+    },
+    {
+     "w": "desabaram.",
+     "ini": 103.04,
+     "fim": 103.92,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 103.92,
+   "fim": 107.38,
+   "texto": "Eram 1.800.000 barris por dia.",
+   "palavras": [
+    {
+     "w": "Eram",
+     "ini": 103.92,
+     "fim": 104.46,
+     "p": 0.03
+    },
+    {
+     "w": "1",
+     "ini": 104.46,
+     "fim": 104.9,
+     "p": 0.62
+    },
+    {
+     "w": ".800",
+     "ini": 104.9,
+     "fim": 105.52,
+     "p": 0.56
+    },
+    {
+     "w": ".000",
+     "ini": 105.52,
+     "fim": 106.36,
+     "p": 0.95
+    },
+    {
+     "w": "barris",
+     "ini": 106.36,
+     "fim": 106.76,
+     "p": 0.95
+    },
+    {
+     "w": "por",
+     "ini": 106.76,
+     "fim": 107.0,
+     "p": 0.99
+    },
+    {
+     "w": "dia.",
+     "ini": 107.0,
+     "fim": 107.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 107.72,
+   "fim": 111.3,
+   "texto": "Em dezembro, praticamente zero, segundo o FMI.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 107.72,
+     "fim": 107.88,
+     "p": 0.98
+    },
+    {
+     "w": "dezembro,",
+     "ini": 107.88,
+     "fim": 108.4,
+     "p": 0.97
+    },
+    {
+     "w": "praticamente",
+     "ini": 108.6,
+     "fim": 108.96,
+     "p": 0.99
+    },
+    {
+     "w": "zero,",
+     "ini": 108.96,
+     "fim": 109.82,
+     "p": 0.83
+    },
+    {
+     "w": "segundo",
+     "ini": 110.06,
+     "fim": 110.48,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 110.48,
+     "fim": 110.64,
+     "p": 0.98
+    },
+    {
+     "w": "FMI.",
+     "ini": 110.64,
+     "fim": 111.3,
+     "p": 0.85
+    }
+   ]
+  },
+  {
+   "ini": 111.68,
+   "fim": 114.84,
+   "texto": "A moeda derreteu, a inflação disparou.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 111.68,
+     "fim": 111.82,
+     "p": 0.97
+    },
+    {
+     "w": "moeda",
+     "ini": 111.82,
+     "fim": 112.22,
+     "p": 0.99
+    },
+    {
+     "w": "derreteu,",
+     "ini": 112.22,
+     "fim": 113.04,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 113.34,
+     "fim": 113.44,
+     "p": 0.99
+    },
+    {
+     "w": "inflação",
+     "ini": 113.44,
+     "fim": 114.0,
+     "p": 1.0
+    },
+    {
+     "w": "disparou.",
+     "ini": 114.0,
+     "fim": 114.84,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 115.48,
+   "fim": 115.96,
+   "texto": "O poder.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 115.48,
+     "fim": 115.6,
+     "p": 0.98
+    },
+    {
+     "w": "poder.",
+     "ini": 115.6,
+     "fim": 115.96,
+     "p": 0.87
+    }
+   ]
+  },
+  {
+   "ini": 116.44,
+   "fim": 118.62,
+   "texto": "O regime perdeu um líder supremo.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 116.44,
+     "fim": 116.58,
+     "p": 0.99
+    },
+    {
+     "w": "regime",
+     "ini": 116.58,
+     "fim": 116.96,
+     "p": 0.95
+    },
+    {
+     "w": "perdeu",
+     "ini": 116.96,
+     "fim": 117.5,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 117.5,
+     "fim": 117.62,
+     "p": 0.99
+    },
+    {
+     "w": "líder",
+     "ini": 117.62,
+     "fim": 117.86,
+     "p": 1.0
+    },
+    {
+     "w": "supremo.",
+     "ini": 117.86,
+     "fim": 118.62,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 118.82,
+   "fim": 120.94,
+   "texto": "Pode ter perdido outro nesta madrugada.",
+   "palavras": [
+    {
+     "w": "Pode",
+     "ini": 118.82,
+     "fim": 119.04,
+     "p": 0.99
+    },
+    {
+     "w": "ter",
+     "ini": 119.04,
+     "fim": 119.24,
+     "p": 1.0
+    },
+    {
+     "w": "perdido",
+     "ini": 119.24,
+     "fim": 119.6,
+     "p": 0.99
+    },
+    {
+     "w": "outro",
+     "ini": 119.6,
+     "fim": 120.02,
+     "p": 0.56
+    },
+    {
+     "w": "nesta",
+     "ini": 120.02,
+     "fim": 120.36,
+     "p": 0.97
+    },
+    {
+     "w": "madrugada.",
+     "ini": 120.36,
+     "fim": 120.94,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 121.36,
+   "fim": 124.46,
+   "texto": "E mesmo assim, até aqui, continuou de pé.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 121.36,
+     "fim": 121.48,
+     "p": 0.94
+    },
+    {
+     "w": "mesmo",
+     "ini": 121.48,
+     "fim": 121.74,
+     "p": 0.6
+    },
+    {
+     "w": "assim,",
+     "ini": 121.74,
+     "fim": 122.14,
+     "p": 1.0
+    },
+    {
+     "w": "até",
+     "ini": 122.48,
+     "fim": 122.76,
+     "p": 1.0
+    },
+    {
+     "w": "aqui,",
+     "ini": 122.76,
+     "fim": 123.12,
+     "p": 1.0
+    },
+    {
+     "w": "continuou",
+     "ini": 123.44,
+     "fim": 124.04,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 124.04,
+     "fim": 124.22,
+     "p": 1.0
+    },
+    {
+     "w": "pé.",
+     "ini": 124.22,
+     "fim": 124.46,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 124.96,
+   "fim": 127.62,
+   "texto": "E tem a população, espremida no meio.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 124.96,
+     "fim": 125.12,
+     "p": 0.94
+    },
+    {
+     "w": "tem",
+     "ini": 125.12,
+     "fim": 125.34,
+     "p": 0.97
+    },
+    {
+     "w": "a",
+     "ini": 125.34,
+     "fim": 125.46,
+     "p": 1.0
+    },
+    {
+     "w": "população,",
+     "ini": 125.46,
+     "fim": 126.26,
+     "p": 1.0
+    },
+    {
+     "w": "espremida",
+     "ini": 126.46,
+     "fim": 127.22,
+     "p": 0.83
+    },
+    {
+     "w": "no",
+     "ini": 127.22,
+     "fim": 127.36,
+     "p": 0.96
+    },
+    {
+     "w": "meio.",
+     "ini": 127.36,
+     "fim": 127.62,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 127.98,
+   "fim": 131.3,
+   "texto": "De um lado, um governo que atirou nos próprios manifestantes.",
+   "palavras": [
+    {
+     "w": "De",
+     "ini": 127.98,
+     "fim": 128.12,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 128.12,
+     "fim": 128.22,
+     "p": 1.0
+    },
+    {
+     "w": "lado,",
+     "ini": 128.22,
+     "fim": 128.48,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 128.76,
+     "fim": 128.84,
+     "p": 0.98
+    },
+    {
+     "w": "governo",
+     "ini": 128.84,
+     "fim": 129.24,
+     "p": 0.98
+    },
+    {
+     "w": "que",
+     "ini": 129.24,
+     "fim": 129.5,
+     "p": 0.99
+    },
+    {
+     "w": "atirou",
+     "ini": 129.5,
+     "fim": 129.86,
+     "p": 1.0
+    },
+    {
+     "w": "nos",
+     "ini": 129.86,
+     "fim": 130.06,
+     "p": 0.98
+    },
+    {
+     "w": "próprios",
+     "ini": 130.06,
+     "fim": 130.52,
+     "p": 1.0
+    },
+    {
+     "w": "manifestantes.",
+     "ini": 130.52,
+     "fim": 131.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 131.3,
+   "fim": 134.96,
+   "texto": "Do outro, bombas estrangeiras caindo sobre as cidades.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 131.3,
+     "fim": 131.88,
+     "p": 0.07
+    },
+    {
+     "w": "outro,",
+     "ini": 131.88,
+     "fim": 132.24,
+     "p": 1.0
+    },
+    {
+     "w": "bombas",
+     "ini": 132.54,
+     "fim": 132.9,
+     "p": 0.99
+    },
+    {
+     "w": "estrangeiras",
+     "ini": 132.9,
+     "fim": 133.6,
+     "p": 1.0
+    },
+    {
+     "w": "caindo",
+     "ini": 133.6,
+     "fim": 134.12,
+     "p": 0.98
+    },
+    {
+     "w": "sobre",
+     "ini": 134.12,
+     "fim": 134.4,
+     "p": 0.97
+    },
+    {
+     "w": "as",
+     "ini": 134.4,
+     "fim": 134.58,
+     "p": 0.98
+    },
+    {
+     "w": "cidades.",
+     "ini": 134.58,
+     "fim": 134.96,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 135.42,
+   "fim": 138.82,
+   "texto": "Trump chegou a convocar os iranianos a derrubar o governo.",
+   "palavras": [
+    {
+     "w": "Trump",
+     "ini": 135.42,
+     "fim": 135.78,
+     "p": 1.0
+    },
+    {
+     "w": "chegou",
+     "ini": 135.78,
+     "fim": 136.06,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 136.06,
+     "fim": 136.24,
+     "p": 1.0
+    },
+    {
+     "w": "convocar",
+     "ini": 136.24,
+     "fim": 136.78,
+     "p": 0.99
+    },
+    {
+     "w": "os",
+     "ini": 136.78,
+     "fim": 137.0,
+     "p": 0.98
+    },
+    {
+     "w": "iranianos",
+     "ini": 137.0,
+     "fim": 137.58,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 137.58,
+     "fim": 137.76,
+     "p": 0.99
+    },
+    {
+     "w": "derrubar",
+     "ini": 137.76,
+     "fim": 138.3,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 138.3,
+     "fim": 138.44,
+     "p": 1.0
+    },
+    {
+     "w": "governo.",
+     "ini": 138.44,
+     "fim": 138.82,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 139.24,
+   "fim": 141.06,
+   "texto": "Até agora, isso não aconteceu.",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 139.24,
+     "fim": 139.5,
+     "p": 1.0
+    },
+    {
+     "w": "agora,",
+     "ini": 139.5,
+     "fim": 139.88,
+     "p": 1.0
+    },
+    {
+     "w": "isso",
+     "ini": 140.14,
+     "fim": 140.36,
+     "p": 0.99
+    },
+    {
+     "w": "não",
+     "ini": 140.36,
+     "fim": 140.62,
+     "p": 1.0
+    },
+    {
+     "w": "aconteceu.",
+     "ini": 140.62,
+     "fim": 141.06,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 141.76,
+   "fim": 144.2,
+   "texto": "Essa guerra nunca ficou só no Irã.",
+   "palavras": [
+    {
+     "w": "Essa",
+     "ini": 141.76,
+     "fim": 142.0,
+     "p": 0.97
+    },
+    {
+     "w": "guerra",
+     "ini": 142.0,
+     "fim": 142.4,
+     "p": 1.0
+    },
+    {
+     "w": "nunca",
+     "ini": 142.4,
+     "fim": 142.9,
+     "p": 1.0
+    },
+    {
+     "w": "ficou",
+     "ini": 142.9,
+     "fim": 143.38,
+     "p": 1.0
+    },
+    {
+     "w": "só",
+     "ini": 143.38,
+     "fim": 143.8,
+     "p": 1.0
+    },
+    {
+     "w": "no",
+     "ini": 143.8,
+     "fim": 143.96,
+     "p": 1.0
+    },
+    {
+     "w": "Irã.",
+     "ini": 143.96,
+     "fim": 144.2,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 144.6,
+   "fim": 149.22,
+   "texto": "No Líbano, o Ministério da Saúde conta mais de 4.300 mortos.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 144.6,
+     "fim": 144.74,
+     "p": 0.99
+    },
+    {
+     "w": "Líbano,",
+     "ini": 144.74,
+     "fim": 145.12,
+     "p": 0.85
+    },
+    {
+     "w": "o",
+     "ini": 145.42,
+     "fim": 145.46,
+     "p": 0.99
+    },
+    {
+     "w": "Ministério",
+     "ini": 145.46,
+     "fim": 145.9,
+     "p": 0.98
+    },
+    {
+     "w": "da",
+     "ini": 145.9,
+     "fim": 146.06,
+     "p": 1.0
+    },
+    {
+     "w": "Saúde",
+     "ini": 146.06,
+     "fim": 146.48,
+     "p": 0.99
+    },
+    {
+     "w": "conta",
+     "ini": 146.48,
+     "fim": 146.82,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 146.82,
+     "fim": 147.12,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 147.12,
+     "fim": 147.28,
+     "p": 1.0
+    },
+    {
+     "w": "4",
+     "ini": 147.28,
+     "fim": 147.68,
+     "p": 0.96
+    },
+    {
+     "w": ".300",
+     "ini": 147.68,
+     "fim": 148.36,
+     "p": 0.92
+    },
+    {
+     "w": "mortos.",
+     "ini": 148.36,
+     "fim": 149.22,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.68,
+   "fim": 154.58,
+   "texto": "Em Israel, os ataques iranianos mataram dezenas de pessoas desde fevereiro.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 149.68,
+     "fim": 149.82,
+     "p": 0.99
+    },
+    {
+     "w": "Israel,",
+     "ini": 149.82,
+     "fim": 150.12,
+     "p": 0.98
+    },
+    {
+     "w": "os",
+     "ini": 150.58,
+     "fim": 150.66,
+     "p": 1.0
+    },
+    {
+     "w": "ataques",
+     "ini": 150.66,
+     "fim": 151.04,
+     "p": 1.0
+    },
+    {
+     "w": "iranianos",
+     "ini": 151.04,
+     "fim": 151.76,
+     "p": 0.99
+    },
+    {
+     "w": "mataram",
+     "ini": 151.76,
+     "fim": 152.18,
+     "p": 0.97
+    },
+    {
+     "w": "dezenas",
+     "ini": 152.18,
+     "fim": 152.9,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 152.9,
+     "fim": 153.02,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas",
+     "ini": 153.02,
+     "fim": 153.46,
+     "p": 1.0
+    },
+    {
+     "w": "desde",
+     "ini": 153.46,
+     "fim": 153.86,
+     "p": 0.97
+    },
+    {
+     "w": "fevereiro.",
+     "ini": 153.86,
+     "fim": 154.58,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 154.58,
+   "fim": 161.14,
+   "texto": "No mar, pelo menos 25 marinheiros morreram em torno de ormuz até novembro, segundo a ONU.",
+   "palavras": [
+    {
+     "w": "No",
+     "ini": 154.58,
+     "fim": 155.06,
+     "p": 0.74
+    },
+    {
+     "w": "mar,",
+     "ini": 155.06,
+     "fim": 155.32,
+     "p": 0.98
+    },
+    {
+     "w": "pelo",
+     "ini": 155.6,
+     "fim": 155.74,
+     "p": 1.0
+    },
+    {
+     "w": "menos",
+     "ini": 155.74,
+     "fim": 156.02,
+     "p": 1.0
+    },
+    {
+     "w": "25",
+     "ini": 156.02,
+     "fim": 156.78,
+     "p": 0.97
+    },
+    {
+     "w": "marinheiros",
+     "ini": 156.78,
+     "fim": 157.5,
+     "p": 0.92
+    },
+    {
+     "w": "morreram",
+     "ini": 157.5,
+     "fim": 158.1,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 158.1,
+     "fim": 158.28,
+     "p": 0.99
+    },
+    {
+     "w": "torno",
+     "ini": 158.28,
+     "fim": 158.54,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 158.54,
+     "fim": 158.68,
+     "p": 1.0
+    },
+    {
+     "w": "ormuz",
+     "ini": 158.68,
+     "fim": 159.1,
+     "p": 0.59
+    },
+    {
+     "w": "até",
+     "ini": 159.1,
+     "fim": 159.42,
+     "p": 0.97
+    },
+    {
+     "w": "novembro,",
+     "ini": 159.42,
+     "fim": 160.1,
+     "p": 0.99
+    },
+    {
+     "w": "segundo",
+     "ini": 160.2,
+     "fim": 160.5,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 160.5,
+     "fim": 160.74,
+     "p": 0.77
+    },
+    {
+     "w": "ONU.",
+     "ini": 160.74,
+     "fim": 161.14,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 161.28,
+   "fim": 163.22,
+   "texto": "Gente, que só estava trabalhando.",
+   "palavras": [
+    {
+     "w": "Gente,",
+     "ini": 161.28,
+     "fim": 161.6,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 161.84,
+     "fim": 161.9,
+     "p": 0.99
+    },
+    {
+     "w": "só",
+     "ini": 161.9,
+     "fim": 162.18,
+     "p": 1.0
+    },
+    {
+     "w": "estava",
+     "ini": 162.18,
+     "fim": 162.6,
+     "p": 0.99
+    },
+    {
+     "w": "trabalhando.",
+     "ini": 162.6,
+     "fim": 163.22,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

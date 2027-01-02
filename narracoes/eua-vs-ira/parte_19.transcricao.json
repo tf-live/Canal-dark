@@ -1,0 +1,54 @@
+{
+ "texto": "Então, quem puxa quem para essa guerra?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.24,
+   "texto": "Então, quem puxa quem para essa guerra?",
+   "palavras": [
+    {
+     "w": "Então,",
+     "ini": 0.0,
+     "fim": 0.28,
+     "p": 0.92
+    },
+    {
+     "w": "quem",
+     "ini": 0.68,
+     "fim": 0.8,
+     "p": 0.98
+    },
+    {
+     "w": "puxa",
+     "ini": 0.8,
+     "fim": 1.24,
+     "p": 0.97
+    },
+    {
+     "w": "quem",
+     "ini": 1.24,
+     "fim": 1.54,
+     "p": 0.98
+    },
+    {
+     "w": "para",
+     "ini": 1.54,
+     "fim": 1.78,
+     "p": 0.69
+    },
+    {
+     "w": "essa",
+     "ini": 1.78,
+     "fim": 1.96,
+     "p": 0.85
+    },
+    {
+     "w": "guerra?",
+     "ini": 1.96,
+     "fim": 2.24,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

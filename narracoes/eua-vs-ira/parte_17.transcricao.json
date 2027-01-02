@@ -1,0 +1,2576 @@
+{
+ "texto": "É a três. E não dá para entender uma parte sem a outra. Antes de 1979, Iran e Israel tinham relações. Depois da revolução, o novo regime rompeu. Passou a pregar o fim do Estado israelense. E a armar grupos nas fronteiras dele, como o Resbolá, no Líbano e o Hamas, em Gaza. Israel, do seu lado, travou durante anos uma guerra nas sombras. Cientistas nucleares iranianos foram assassinados em ataques atribuídos ao serviço secreto israelense, e tem um dado que pesa nessa conta. Israel nunca confirmou nem negou, mas é amplamente tido como o único país do Oriente Médio com armas nucleares. Em outubro de 2023, o Hamas atacou Israel e matou cerca de 1.200 pessoas. A guerra que veio depois arrastou o Resbolá, e em 2024, pela primeira vez, pôs Israel e Iran atirando direto um no outro. Em junho de 2025, quem atacou primeiro foi Israel. Abriu a guerra dos 12 dias. Os Estados Unidos entraram 9 dias depois. Em fevereiro de 2026, os dois atacaram juntos. O ataque que matou o líder supremo, Ali Khamenei, foi executado pela Força Aérea de Israel com apoio americano. Em junho, dias depois do acordo, o Iran fechou o hormul de novo. O motivo que ele apontou, a ofensiva israelense no Líbano. Agora, em 2027, a divisão de tarefa se repete. Os americanos anunciaram como alvo a Guarda Revolucionária, e, segundo a imprensa americana e israelense, coube a Israel o ataque ao banquer do líder supremo. O preço também chega em casa. Nesta madrugada, as sirenes tocaram em várias regiões de Israel. Famílias correram para os abrigos, milhões de pessoas. O país declarou emergência, fechou o espaço aéreo e restringiu atividades. Até o fim da noite, o serviço de resgate contava 59 feridos no caminho dos abrigos, nenhum por impacto direto. Do outro lado, a imprensa contou explosões em pelo menos 12 cidades iranianas. O crescente vermelho do país falou em 28 das 31 províncias. Nos dois países, quem passou a noite com medo foi gente comum. E tem um dado novo. Israel trocou de governo. Em dezembro, depois de uma eleição, Benjamin Netanyahu deu lugar a Gadiai Zenkot, um ex-comandante do exército. Três semanas depois, o novo Primeiro-Ministro anunciou a operação conjunta e avisou que ela pode ser longa.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 3.52,
+   "texto": "É a três. E não dá para entender uma parte sem a outra.",
+   "palavras": [
+    {
+     "w": "É",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.45
+    },
+    {
+     "w": "a",
+     "ini": 0.2,
+     "fim": 0.34,
+     "p": 0.92
+    },
+    {
+     "w": "três.",
+     "ini": 0.34,
+     "fim": 0.64,
+     "p": 0.38
+    },
+    {
+     "w": "E",
+     "ini": 1.18,
+     "fim": 1.36,
+     "p": 0.94
+    },
+    {
+     "w": "não",
+     "ini": 1.36,
+     "fim": 1.46,
+     "p": 1.0
+    },
+    {
+     "w": "dá",
+     "ini": 1.46,
+     "fim": 1.68,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 1.68,
+     "fim": 1.8,
+     "p": 0.61
+    },
+    {
+     "w": "entender",
+     "ini": 1.8,
+     "fim": 2.1,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 2.1,
+     "fim": 2.36,
+     "p": 1.0
+    },
+    {
+     "w": "parte",
+     "ini": 2.36,
+     "fim": 2.84,
+     "p": 1.0
+    },
+    {
+     "w": "sem",
+     "ini": 2.84,
+     "fim": 3.1,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 3.1,
+     "fim": 3.24,
+     "p": 1.0
+    },
+    {
+     "w": "outra.",
+     "ini": 3.24,
+     "fim": 3.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 4.18,
+   "fim": 8.96,
+   "texto": "Antes de 1979, Iran e Israel tinham relações.",
+   "palavras": [
+    {
+     "w": "Antes",
+     "ini": 4.18,
+     "fim": 4.5,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 4.5,
+     "fim": 4.76,
+     "p": 1.0
+    },
+    {
+     "w": "1979,",
+     "ini": 4.76,
+     "fim": 6.14,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 7.0,
+     "fim": 7.28,
+     "p": 0.81
+    },
+    {
+     "w": "e",
+     "ini": 7.28,
+     "fim": 7.46,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 7.46,
+     "fim": 7.86,
+     "p": 0.99
+    },
+    {
+     "w": "tinham",
+     "ini": 7.86,
+     "fim": 8.38,
+     "p": 0.99
+    },
+    {
+     "w": "relações.",
+     "ini": 8.38,
+     "fim": 8.96,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 9.5,
+   "fim": 12.56,
+   "texto": "Depois da revolução, o novo regime rompeu.",
+   "palavras": [
+    {
+     "w": "Depois",
+     "ini": 9.5,
+     "fim": 9.9,
+     "p": 0.99
+    },
+    {
+     "w": "da",
+     "ini": 9.9,
+     "fim": 10.08,
+     "p": 1.0
+    },
+    {
+     "w": "revolução,",
+     "ini": 10.08,
+     "fim": 10.6,
+     "p": 0.94
+    },
+    {
+     "w": "o",
+     "ini": 11.0,
+     "fim": 11.06,
+     "p": 0.99
+    },
+    {
+     "w": "novo",
+     "ini": 11.06,
+     "fim": 11.34,
+     "p": 0.99
+    },
+    {
+     "w": "regime",
+     "ini": 11.34,
+     "fim": 11.84,
+     "p": 0.96
+    },
+    {
+     "w": "rompeu.",
+     "ini": 11.84,
+     "fim": 12.56,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 12.84,
+   "fim": 15.36,
+   "texto": "Passou a pregar o fim do Estado israelense.",
+   "palavras": [
+    {
+     "w": "Passou",
+     "ini": 12.84,
+     "fim": 13.16,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 13.16,
+     "fim": 13.24,
+     "p": 1.0
+    },
+    {
+     "w": "pregar",
+     "ini": 13.24,
+     "fim": 13.56,
+     "p": 0.98
+    },
+    {
+     "w": "o",
+     "ini": 13.56,
+     "fim": 13.74,
+     "p": 1.0
+    },
+    {
+     "w": "fim",
+     "ini": 13.74,
+     "fim": 14.06,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 14.06,
+     "fim": 14.28,
+     "p": 1.0
+    },
+    {
+     "w": "Estado",
+     "ini": 14.28,
+     "fim": 14.62,
+     "p": 0.62
+    },
+    {
+     "w": "israelense.",
+     "ini": 14.62,
+     "fim": 15.36,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 15.74,
+   "fim": 21.1,
+   "texto": "E a armar grupos nas fronteiras dele, como o Resbolá, no Líbano e o Hamas, em Gaza.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 15.74,
+     "fim": 15.9,
+     "p": 0.94
+    },
+    {
+     "w": "a",
+     "ini": 15.9,
+     "fim": 15.98,
+     "p": 0.97
+    },
+    {
+     "w": "armar",
+     "ini": 15.98,
+     "fim": 16.28,
+     "p": 0.98
+    },
+    {
+     "w": "grupos",
+     "ini": 16.28,
+     "fim": 16.72,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 16.72,
+     "fim": 16.94,
+     "p": 0.98
+    },
+    {
+     "w": "fronteiras",
+     "ini": 16.94,
+     "fim": 17.54,
+     "p": 0.99
+    },
+    {
+     "w": "dele,",
+     "ini": 17.54,
+     "fim": 17.88,
+     "p": 1.0
+    },
+    {
+     "w": "como",
+     "ini": 18.12,
+     "fim": 18.36,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 18.36,
+     "fim": 18.5,
+     "p": 0.96
+    },
+    {
+     "w": "Resbolá,",
+     "ini": 18.5,
+     "fim": 19.02,
+     "p": 0.79
+    },
+    {
+     "w": "no",
+     "ini": 19.12,
+     "fim": 19.2,
+     "p": 0.95
+    },
+    {
+     "w": "Líbano",
+     "ini": 19.2,
+     "fim": 19.54,
+     "p": 0.78
+    },
+    {
+     "w": "e",
+     "ini": 19.54,
+     "fim": 19.96,
+     "p": 0.57
+    },
+    {
+     "w": "o",
+     "ini": 19.96,
+     "fim": 20.04,
+     "p": 0.95
+    },
+    {
+     "w": "Hamas,",
+     "ini": 20.04,
+     "fim": 20.56,
+     "p": 0.9
+    },
+    {
+     "w": "em",
+     "ini": 20.76,
+     "fim": 20.86,
+     "p": 1.0
+    },
+    {
+     "w": "Gaza.",
+     "ini": 20.86,
+     "fim": 21.1,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 21.66,
+   "fim": 25.82,
+   "texto": "Israel, do seu lado, travou durante anos uma guerra nas sombras.",
+   "palavras": [
+    {
+     "w": "Israel,",
+     "ini": 21.66,
+     "fim": 22.12,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 22.32,
+     "fim": 22.4,
+     "p": 0.99
+    },
+    {
+     "w": "seu",
+     "ini": 22.4,
+     "fim": 22.52,
+     "p": 0.99
+    },
+    {
+     "w": "lado,",
+     "ini": 22.52,
+     "fim": 22.82,
+     "p": 1.0
+    },
+    {
+     "w": "travou",
+     "ini": 23.16,
+     "fim": 23.52,
+     "p": 0.92
+    },
+    {
+     "w": "durante",
+     "ini": 23.52,
+     "fim": 23.74,
+     "p": 0.99
+    },
+    {
+     "w": "anos",
+     "ini": 23.74,
+     "fim": 24.44,
+     "p": 0.99
+    },
+    {
+     "w": "uma",
+     "ini": 24.44,
+     "fim": 24.72,
+     "p": 1.0
+    },
+    {
+     "w": "guerra",
+     "ini": 24.72,
+     "fim": 25.14,
+     "p": 0.99
+    },
+    {
+     "w": "nas",
+     "ini": 25.14,
+     "fim": 25.34,
+     "p": 0.99
+    },
+    {
+     "w": "sombras.",
+     "ini": 25.34,
+     "fim": 25.82,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 25.82,
+   "fim": 32.84,
+   "texto": "Cientistas nucleares iranianos foram assassinados em ataques atribuídos ao serviço secreto israelense,",
+   "palavras": [
+    {
+     "w": "Cientistas",
+     "ini": 25.82,
+     "fim": 26.96,
+     "p": 0.69
+    },
+    {
+     "w": "nucleares",
+     "ini": 26.96,
+     "fim": 27.56,
+     "p": 0.98
+    },
+    {
+     "w": "iranianos",
+     "ini": 27.56,
+     "fim": 28.28,
+     "p": 0.96
+    },
+    {
+     "w": "foram",
+     "ini": 28.28,
+     "fim": 28.52,
+     "p": 0.99
+    },
+    {
+     "w": "assassinados",
+     "ini": 28.52,
+     "fim": 29.44,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 29.44,
+     "fim": 29.88,
+     "p": 0.93
+    },
+    {
+     "w": "ataques",
+     "ini": 29.88,
+     "fim": 30.32,
+     "p": 1.0
+    },
+    {
+     "w": "atribuídos",
+     "ini": 30.32,
+     "fim": 30.98,
+     "p": 0.99
+    },
+    {
+     "w": "ao",
+     "ini": 30.98,
+     "fim": 31.14,
+     "p": 0.99
+    },
+    {
+     "w": "serviço",
+     "ini": 31.14,
+     "fim": 31.62,
+     "p": 0.97
+    },
+    {
+     "w": "secreto",
+     "ini": 31.62,
+     "fim": 32.18,
+     "p": 1.0
+    },
+    {
+     "w": "israelense,",
+     "ini": 32.18,
+     "fim": 32.84,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 33.26,
+   "fim": 35.24,
+   "texto": "e tem um dado que pesa nessa conta.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 33.26,
+     "fim": 33.38,
+     "p": 0.98
+    },
+    {
+     "w": "tem",
+     "ini": 33.38,
+     "fim": 33.48,
+     "p": 0.73
+    },
+    {
+     "w": "um",
+     "ini": 33.48,
+     "fim": 33.64,
+     "p": 0.99
+    },
+    {
+     "w": "dado",
+     "ini": 33.64,
+     "fim": 33.92,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 33.92,
+     "fim": 34.14,
+     "p": 1.0
+    },
+    {
+     "w": "pesa",
+     "ini": 34.14,
+     "fim": 34.66,
+     "p": 0.97
+    },
+    {
+     "w": "nessa",
+     "ini": 34.66,
+     "fim": 34.82,
+     "p": 0.94
+    },
+    {
+     "w": "conta.",
+     "ini": 34.82,
+     "fim": 35.24,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 35.74,
+   "fim": 38.4,
+   "texto": "Israel nunca confirmou nem negou,",
+   "palavras": [
+    {
+     "w": "Israel",
+     "ini": 35.74,
+     "fim": 36.06,
+     "p": 0.93
+    },
+    {
+     "w": "nunca",
+     "ini": 36.06,
+     "fim": 36.76,
+     "p": 0.99
+    },
+    {
+     "w": "confirmou",
+     "ini": 36.76,
+     "fim": 37.58,
+     "p": 0.99
+    },
+    {
+     "w": "nem",
+     "ini": 37.58,
+     "fim": 38.0,
+     "p": 0.85
+    },
+    {
+     "w": "negou,",
+     "ini": 38.0,
+     "fim": 38.4,
+     "p": 0.97
+    }
+   ]
+  },
+  {
+   "ini": 38.76,
+   "fim": 43.92,
+   "texto": "mas é amplamente tido como o único país do Oriente Médio com armas nucleares.",
+   "palavras": [
+    {
+     "w": "mas",
+     "ini": 38.76,
+     "fim": 38.96,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 38.96,
+     "fim": 39.16,
+     "p": 1.0
+    },
+    {
+     "w": "amplamente",
+     "ini": 39.16,
+     "fim": 39.86,
+     "p": 0.98
+    },
+    {
+     "w": "tido",
+     "ini": 39.86,
+     "fim": 40.32,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 40.32,
+     "fim": 40.66,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 40.66,
+     "fim": 40.88,
+     "p": 0.98
+    },
+    {
+     "w": "único",
+     "ini": 40.88,
+     "fim": 41.14,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 41.14,
+     "fim": 41.5,
+     "p": 0.99
+    },
+    {
+     "w": "do",
+     "ini": 41.5,
+     "fim": 41.76,
+     "p": 1.0
+    },
+    {
+     "w": "Oriente",
+     "ini": 41.76,
+     "fim": 42.12,
+     "p": 0.81
+    },
+    {
+     "w": "Médio",
+     "ini": 42.12,
+     "fim": 42.56,
+     "p": 0.94
+    },
+    {
+     "w": "com",
+     "ini": 42.56,
+     "fim": 42.92,
+     "p": 0.96
+    },
+    {
+     "w": "armas",
+     "ini": 42.92,
+     "fim": 43.28,
+     "p": 0.99
+    },
+    {
+     "w": "nucleares.",
+     "ini": 43.28,
+     "fim": 43.92,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 44.54,
+   "fim": 50.82,
+   "texto": "Em outubro de 2023, o Hamas atacou Israel e matou cerca de 1.200 pessoas.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 44.54,
+     "fim": 44.7,
+     "p": 0.99
+    },
+    {
+     "w": "outubro",
+     "ini": 44.7,
+     "fim": 45.18,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 45.18,
+     "fim": 45.36,
+     "p": 1.0
+    },
+    {
+     "w": "2023,",
+     "ini": 45.36,
+     "fim": 46.2,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 46.72,
+     "fim": 46.84,
+     "p": 0.94
+    },
+    {
+     "w": "Hamas",
+     "ini": 46.84,
+     "fim": 47.2,
+     "p": 0.9
+    },
+    {
+     "w": "atacou",
+     "ini": 47.2,
+     "fim": 47.74,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 47.74,
+     "fim": 48.18,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 48.18,
+     "fim": 48.56,
+     "p": 0.97
+    },
+    {
+     "w": "matou",
+     "ini": 48.56,
+     "fim": 48.86,
+     "p": 1.0
+    },
+    {
+     "w": "cerca",
+     "ini": 48.86,
+     "fim": 49.16,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 49.16,
+     "fim": 49.42,
+     "p": 1.0
+    },
+    {
+     "w": "1",
+     "ini": 49.42,
+     "fim": 49.64,
+     "p": 0.52
+    },
+    {
+     "w": ".200",
+     "ini": 49.64,
+     "fim": 50.06,
+     "p": 0.9
+    },
+    {
+     "w": "pessoas.",
+     "ini": 50.06,
+     "fim": 50.82,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 51.44,
+   "fim": 54.26,
+   "texto": "A guerra que veio depois arrastou o Resbolá,",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 51.18,
+     "fim": 51.56,
+     "p": 0.06
+    },
+    {
+     "w": "guerra",
+     "ini": 51.56,
+     "fim": 51.86,
+     "p": 0.88
+    },
+    {
+     "w": "que",
+     "ini": 51.86,
+     "fim": 52.08,
+     "p": 0.9
+    },
+    {
+     "w": "veio",
+     "ini": 52.08,
+     "fim": 52.26,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 52.26,
+     "fim": 52.7,
+     "p": 1.0
+    },
+    {
+     "w": "arrastou",
+     "ini": 52.7,
+     "fim": 53.64,
+     "p": 0.89
+    },
+    {
+     "w": "o",
+     "ini": 53.64,
+     "fim": 53.76,
+     "p": 0.96
+    },
+    {
+     "w": "Resbolá,",
+     "ini": 53.76,
+     "fim": 54.26,
+     "p": 0.59
+    }
+   ]
+  },
+  {
+   "ini": 54.4,
+   "fim": 60.84,
+   "texto": "e em 2024, pela primeira vez, pôs Israel e Iran atirando direto um no outro.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 54.4,
+     "fim": 54.66,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 54.66,
+     "fim": 54.76,
+     "p": 0.84
+    },
+    {
+     "w": "2024,",
+     "ini": 54.76,
+     "fim": 55.58,
+     "p": 0.99
+    },
+    {
+     "w": "pela",
+     "ini": 56.06,
+     "fim": 56.26,
+     "p": 1.0
+    },
+    {
+     "w": "primeira",
+     "ini": 56.26,
+     "fim": 56.76,
+     "p": 1.0
+    },
+    {
+     "w": "vez,",
+     "ini": 56.76,
+     "fim": 57.2,
+     "p": 1.0
+    },
+    {
+     "w": "pôs",
+     "ini": 57.52,
+     "fim": 57.78,
+     "p": 0.85
+    },
+    {
+     "w": "Israel",
+     "ini": 57.78,
+     "fim": 58.18,
+     "p": 0.95
+    },
+    {
+     "w": "e",
+     "ini": 58.18,
+     "fim": 58.48,
+     "p": 1.0
+    },
+    {
+     "w": "Iran",
+     "ini": 58.48,
+     "fim": 58.76,
+     "p": 0.2
+    },
+    {
+     "w": "atirando",
+     "ini": 58.76,
+     "fim": 59.42,
+     "p": 1.0
+    },
+    {
+     "w": "direto",
+     "ini": 59.42,
+     "fim": 60.1,
+     "p": 0.99
+    },
+    {
+     "w": "um",
+     "ini": 60.1,
+     "fim": 60.38,
+     "p": 0.97
+    },
+    {
+     "w": "no",
+     "ini": 60.38,
+     "fim": 60.56,
+     "p": 0.94
+    },
+    {
+     "w": "outro.",
+     "ini": 60.56,
+     "fim": 60.84,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 61.3,
+   "fim": 65.12,
+   "texto": "Em junho de 2025, quem atacou primeiro foi Israel.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 61.3,
+     "fim": 61.52,
+     "p": 0.99
+    },
+    {
+     "w": "junho",
+     "ini": 61.52,
+     "fim": 61.92,
+     "p": 0.97
+    },
+    {
+     "w": "de",
+     "ini": 61.92,
+     "fim": 62.04,
+     "p": 1.0
+    },
+    {
+     "w": "2025,",
+     "ini": 62.04,
+     "fim": 62.88,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 63.34,
+     "fim": 63.48,
+     "p": 0.99
+    },
+    {
+     "w": "atacou",
+     "ini": 63.48,
+     "fim": 63.88,
+     "p": 1.0
+    },
+    {
+     "w": "primeiro",
+     "ini": 63.88,
+     "fim": 64.3,
+     "p": 0.85
+    },
+    {
+     "w": "foi",
+     "ini": 64.3,
+     "fim": 64.7,
+     "p": 0.85
+    },
+    {
+     "w": "Israel.",
+     "ini": 64.7,
+     "fim": 65.12,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 65.52,
+   "fim": 67.42,
+   "texto": "Abriu a guerra dos 12 dias.",
+   "palavras": [
+    {
+     "w": "Abriu",
+     "ini": 65.52,
+     "fim": 65.92,
+     "p": 0.77
+    },
+    {
+     "w": "a",
+     "ini": 65.92,
+     "fim": 66.08,
+     "p": 0.99
+    },
+    {
+     "w": "guerra",
+     "ini": 66.08,
+     "fim": 66.4,
+     "p": 0.57
+    },
+    {
+     "w": "dos",
+     "ini": 66.4,
+     "fim": 66.68,
+     "p": 0.99
+    },
+    {
+     "w": "12",
+     "ini": 66.68,
+     "fim": 67.06,
+     "p": 0.95
+    },
+    {
+     "w": "dias.",
+     "ini": 67.06,
+     "fim": 67.42,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 67.88,
+   "fim": 70.54,
+   "texto": "Os Estados Unidos entraram 9 dias depois.",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 67.88,
+     "fim": 68.04,
+     "p": 0.99
+    },
+    {
+     "w": "Estados",
+     "ini": 68.04,
+     "fim": 68.32,
+     "p": 0.96
+    },
+    {
+     "w": "Unidos",
+     "ini": 68.32,
+     "fim": 68.72,
+     "p": 1.0
+    },
+    {
+     "w": "entraram",
+     "ini": 68.72,
+     "fim": 69.44,
+     "p": 0.99
+    },
+    {
+     "w": "9",
+     "ini": 69.44,
+     "fim": 69.82,
+     "p": 0.54
+    },
+    {
+     "w": "dias",
+     "ini": 69.82,
+     "fim": 70.18,
+     "p": 1.0
+    },
+    {
+     "w": "depois.",
+     "ini": 70.18,
+     "fim": 70.54,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 71.12,
+   "fim": 74.86,
+   "texto": "Em fevereiro de 2026, os dois atacaram juntos.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 71.12,
+     "fim": 71.36,
+     "p": 1.0
+    },
+    {
+     "w": "fevereiro",
+     "ini": 71.36,
+     "fim": 71.92,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 71.92,
+     "fim": 72.08,
+     "p": 1.0
+    },
+    {
+     "w": "2026,",
+     "ini": 72.08,
+     "fim": 72.96,
+     "p": 0.75
+    },
+    {
+     "w": "os",
+     "ini": 73.42,
+     "fim": 73.6,
+     "p": 0.99
+    },
+    {
+     "w": "dois",
+     "ini": 73.6,
+     "fim": 73.86,
+     "p": 0.98
+    },
+    {
+     "w": "atacaram",
+     "ini": 73.86,
+     "fim": 74.44,
+     "p": 0.99
+    },
+    {
+     "w": "juntos.",
+     "ini": 74.44,
+     "fim": 74.86,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 75.42,
+   "fim": 78.48,
+   "texto": "O ataque que matou o líder supremo, Ali Khamenei,",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 75.2,
+     "fim": 75.56,
+     "p": 0.08
+    },
+    {
+     "w": "ataque",
+     "ini": 75.56,
+     "fim": 75.88,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 75.88,
+     "fim": 76.12,
+     "p": 0.99
+    },
+    {
+     "w": "matou",
+     "ini": 76.12,
+     "fim": 76.5,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 76.5,
+     "fim": 76.66,
+     "p": 0.99
+    },
+    {
+     "w": "líder",
+     "ini": 76.66,
+     "fim": 76.82,
+     "p": 1.0
+    },
+    {
+     "w": "supremo,",
+     "ini": 76.82,
+     "fim": 77.56,
+     "p": 0.89
+    },
+    {
+     "w": "Ali",
+     "ini": 77.64,
+     "fim": 77.88,
+     "p": 0.76
+    },
+    {
+     "w": "Khamenei,",
+     "ini": 77.88,
+     "fim": 78.48,
+     "p": 0.81
+    }
+   ]
+  },
+  {
+   "ini": 78.74,
+   "fim": 82.52,
+   "texto": "foi executado pela Força Aérea de Israel com apoio americano.",
+   "palavras": [
+    {
+     "w": "foi",
+     "ini": 78.74,
+     "fim": 78.86,
+     "p": 1.0
+    },
+    {
+     "w": "executado",
+     "ini": 78.86,
+     "fim": 79.48,
+     "p": 1.0
+    },
+    {
+     "w": "pela",
+     "ini": 79.48,
+     "fim": 79.72,
+     "p": 1.0
+    },
+    {
+     "w": "Força",
+     "ini": 79.72,
+     "fim": 80.22,
+     "p": 0.72
+    },
+    {
+     "w": "Aérea",
+     "ini": 80.22,
+     "fim": 80.58,
+     "p": 0.9
+    },
+    {
+     "w": "de",
+     "ini": 80.58,
+     "fim": 80.74,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 80.74,
+     "fim": 81.06,
+     "p": 0.96
+    },
+    {
+     "w": "com",
+     "ini": 81.06,
+     "fim": 81.56,
+     "p": 0.64
+    },
+    {
+     "w": "apoio",
+     "ini": 81.56,
+     "fim": 81.98,
+     "p": 0.94
+    },
+    {
+     "w": "americano.",
+     "ini": 81.98,
+     "fim": 82.52,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 82.98,
+   "fim": 87.32,
+   "texto": "Em junho, dias depois do acordo, o Iran fechou o hormul de novo.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 82.98,
+     "fim": 83.18,
+     "p": 0.99
+    },
+    {
+     "w": "junho,",
+     "ini": 83.18,
+     "fim": 83.66,
+     "p": 0.98
+    },
+    {
+     "w": "dias",
+     "ini": 83.88,
+     "fim": 84.16,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 84.16,
+     "fim": 84.52,
+     "p": 1.0
+    },
+    {
+     "w": "do",
+     "ini": 84.52,
+     "fim": 84.76,
+     "p": 1.0
+    },
+    {
+     "w": "acordo,",
+     "ini": 84.76,
+     "fim": 85.14,
+     "p": 0.99
+    },
+    {
+     "w": "o",
+     "ini": 85.56,
+     "fim": 85.62,
+     "p": 0.99
+    },
+    {
+     "w": "Iran",
+     "ini": 85.62,
+     "fim": 85.82,
+     "p": 0.6
+    },
+    {
+     "w": "fechou",
+     "ini": 85.82,
+     "fim": 86.32,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 86.32,
+     "fim": 86.44,
+     "p": 0.64
+    },
+    {
+     "w": "hormul",
+     "ini": 86.44,
+     "fim": 86.7,
+     "p": 0.34
+    },
+    {
+     "w": "de",
+     "ini": 86.7,
+     "fim": 86.94,
+     "p": 0.77
+    },
+    {
+     "w": "novo.",
+     "ini": 86.94,
+     "fim": 87.32,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 87.72,
+   "fim": 91.46,
+   "texto": "O motivo que ele apontou, a ofensiva israelense no Líbano.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 87.72,
+     "fim": 87.86,
+     "p": 0.96
+    },
+    {
+     "w": "motivo",
+     "ini": 87.86,
+     "fim": 88.2,
+     "p": 1.0
+    },
+    {
+     "w": "que",
+     "ini": 88.2,
+     "fim": 88.6,
+     "p": 0.92
+    },
+    {
+     "w": "ele",
+     "ini": 88.6,
+     "fim": 88.68,
+     "p": 0.99
+    },
+    {
+     "w": "apontou,",
+     "ini": 88.68,
+     "fim": 89.1,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 89.46,
+     "fim": 89.58,
+     "p": 0.98
+    },
+    {
+     "w": "ofensiva",
+     "ini": 89.58,
+     "fim": 90.24,
+     "p": 0.99
+    },
+    {
+     "w": "israelense",
+     "ini": 90.24,
+     "fim": 90.9,
+     "p": 0.93
+    },
+    {
+     "w": "no",
+     "ini": 90.9,
+     "fim": 91.1,
+     "p": 0.97
+    },
+    {
+     "w": "Líbano.",
+     "ini": 91.1,
+     "fim": 91.46,
+     "p": 0.76
+    }
+   ]
+  },
+  {
+   "ini": 91.9,
+   "fim": 95.8,
+   "texto": "Agora, em 2027, a divisão de tarefa se repete.",
+   "palavras": [
+    {
+     "w": "Agora,",
+     "ini": 91.9,
+     "fim": 92.3,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 92.6,
+     "fim": 92.68,
+     "p": 1.0
+    },
+    {
+     "w": "2027,",
+     "ini": 92.68,
+     "fim": 93.6,
+     "p": 0.9
+    },
+    {
+     "w": "a",
+     "ini": 94.06,
+     "fim": 94.1,
+     "p": 0.99
+    },
+    {
+     "w": "divisão",
+     "ini": 94.1,
+     "fim": 94.54,
+     "p": 0.83
+    },
+    {
+     "w": "de",
+     "ini": 94.54,
+     "fim": 94.66,
+     "p": 1.0
+    },
+    {
+     "w": "tarefa",
+     "ini": 94.66,
+     "fim": 95.12,
+     "p": 0.86
+    },
+    {
+     "w": "se",
+     "ini": 95.12,
+     "fim": 95.34,
+     "p": 1.0
+    },
+    {
+     "w": "repete.",
+     "ini": 95.34,
+     "fim": 95.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 96.22,
+   "fim": 99.68,
+   "texto": "Os americanos anunciaram como alvo a Guarda Revolucionária,",
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 96.22,
+     "fim": 96.34,
+     "p": 1.0
+    },
+    {
+     "w": "americanos",
+     "ini": 96.34,
+     "fim": 96.96,
+     "p": 0.97
+    },
+    {
+     "w": "anunciaram",
+     "ini": 96.96,
+     "fim": 97.56,
+     "p": 0.99
+    },
+    {
+     "w": "como",
+     "ini": 97.56,
+     "fim": 97.8,
+     "p": 0.97
+    },
+    {
+     "w": "alvo",
+     "ini": 97.8,
+     "fim": 98.22,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 98.22,
+     "fim": 98.38,
+     "p": 0.96
+    },
+    {
+     "w": "Guarda",
+     "ini": 98.38,
+     "fim": 98.88,
+     "p": 0.71
+    },
+    {
+     "w": "Revolucionária,",
+     "ini": 98.88,
+     "fim": 99.68,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 99.68,
+   "fim": 102.64,
+   "texto": "e, segundo a imprensa americana e israelense,",
+   "palavras": [
+    {
+     "w": "e,",
+     "ini": 99.68,
+     "fim": 100.16,
+     "p": 0.46
+    },
+    {
+     "w": "segundo",
+     "ini": 100.18,
+     "fim": 100.6,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 100.6,
+     "fim": 100.76,
+     "p": 1.0
+    },
+    {
+     "w": "imprensa",
+     "ini": 100.76,
+     "fim": 101.14,
+     "p": 0.98
+    },
+    {
+     "w": "americana",
+     "ini": 101.14,
+     "fim": 101.74,
+     "p": 0.99
+    },
+    {
+     "w": "e",
+     "ini": 101.74,
+     "fim": 102.0,
+     "p": 0.99
+    },
+    {
+     "w": "israelense,",
+     "ini": 102.0,
+     "fim": 102.64,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 102.98,
+   "fim": 106.3,
+   "texto": "coube a Israel o ataque ao banquer do líder supremo.",
+   "palavras": [
+    {
+     "w": "coube",
+     "ini": 102.98,
+     "fim": 103.28,
+     "p": 0.65
+    },
+    {
+     "w": "a",
+     "ini": 103.28,
+     "fim": 103.4,
+     "p": 0.84
+    },
+    {
+     "w": "Israel",
+     "ini": 103.4,
+     "fim": 103.82,
+     "p": 0.65
+    },
+    {
+     "w": "o",
+     "ini": 103.82,
+     "fim": 104.2,
+     "p": 0.98
+    },
+    {
+     "w": "ataque",
+     "ini": 104.2,
+     "fim": 104.48,
+     "p": 1.0
+    },
+    {
+     "w": "ao",
+     "ini": 104.48,
+     "fim": 104.74,
+     "p": 0.99
+    },
+    {
+     "w": "banquer",
+     "ini": 104.74,
+     "fim": 105.2,
+     "p": 0.59
+    },
+    {
+     "w": "do",
+     "ini": 105.2,
+     "fim": 105.38,
+     "p": 0.99
+    },
+    {
+     "w": "líder",
+     "ini": 105.38,
+     "fim": 105.64,
+     "p": 1.0
+    },
+    {
+     "w": "supremo.",
+     "ini": 105.64,
+     "fim": 106.3,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 106.64,
+   "fim": 108.52,
+   "texto": "O preço também chega em casa.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 106.64,
+     "fim": 106.78,
+     "p": 0.98
+    },
+    {
+     "w": "preço",
+     "ini": 106.78,
+     "fim": 107.1,
+     "p": 0.99
+    },
+    {
+     "w": "também",
+     "ini": 107.1,
+     "fim": 107.72,
+     "p": 0.99
+    },
+    {
+     "w": "chega",
+     "ini": 107.72,
+     "fim": 108.04,
+     "p": 0.97
+    },
+    {
+     "w": "em",
+     "ini": 108.04,
+     "fim": 108.18,
+     "p": 1.0
+    },
+    {
+     "w": "casa.",
+     "ini": 108.18,
+     "fim": 108.52,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 108.92,
+   "fim": 112.8,
+   "texto": "Nesta madrugada, as sirenes tocaram em várias regiões de Israel.",
+   "palavras": [
+    {
+     "w": "Nesta",
+     "ini": 108.92,
+     "fim": 109.24,
+     "p": 0.98
+    },
+    {
+     "w": "madrugada,",
+     "ini": 109.24,
+     "fim": 109.86,
+     "p": 1.0
+    },
+    {
+     "w": "as",
+     "ini": 110.2,
+     "fim": 110.3,
+     "p": 0.93
+    },
+    {
+     "w": "sirenes",
+     "ini": 110.3,
+     "fim": 110.58,
+     "p": 0.88
+    },
+    {
+     "w": "tocaram",
+     "ini": 110.58,
+     "fim": 111.16,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 111.16,
+     "fim": 111.28,
+     "p": 1.0
+    },
+    {
+     "w": "várias",
+     "ini": 111.28,
+     "fim": 111.7,
+     "p": 1.0
+    },
+    {
+     "w": "regiões",
+     "ini": 111.7,
+     "fim": 112.28,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 112.28,
+     "fim": 112.48,
+     "p": 0.99
+    },
+    {
+     "w": "Israel.",
+     "ini": 112.48,
+     "fim": 112.8,
+     "p": 0.98
+    }
+   ]
+  },
+  {
+   "ini": 113.34,
+   "fim": 116.68,
+   "texto": "Famílias correram para os abrigos, milhões de pessoas.",
+   "palavras": [
+    {
+     "w": "Famílias",
+     "ini": 113.34,
+     "fim": 113.88,
+     "p": 0.98
+    },
+    {
+     "w": "correram",
+     "ini": 113.88,
+     "fim": 114.48,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 114.48,
+     "fim": 114.6,
+     "p": 0.55
+    },
+    {
+     "w": "os",
+     "ini": 114.6,
+     "fim": 114.7,
+     "p": 0.99
+    },
+    {
+     "w": "abrigos,",
+     "ini": 114.7,
+     "fim": 115.18,
+     "p": 1.0
+    },
+    {
+     "w": "milhões",
+     "ini": 115.54,
+     "fim": 116.02,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 116.02,
+     "fim": 116.28,
+     "p": 1.0
+    },
+    {
+     "w": "pessoas.",
+     "ini": 116.28,
+     "fim": 116.68,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 117.26,
+   "fim": 122.0,
+   "texto": "O país declarou emergência, fechou o espaço aéreo e restringiu atividades.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 117.26,
+     "fim": 117.38,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 117.38,
+     "fim": 117.62,
+     "p": 0.97
+    },
+    {
+     "w": "declarou",
+     "ini": 117.62,
+     "fim": 118.2,
+     "p": 1.0
+    },
+    {
+     "w": "emergência,",
+     "ini": 118.2,
+     "fim": 118.84,
+     "p": 0.99
+    },
+    {
+     "w": "fechou",
+     "ini": 119.14,
+     "fim": 119.56,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 119.56,
+     "fim": 119.68,
+     "p": 0.91
+    },
+    {
+     "w": "espaço",
+     "ini": 119.68,
+     "fim": 119.96,
+     "p": 1.0
+    },
+    {
+     "w": "aéreo",
+     "ini": 119.96,
+     "fim": 120.54,
+     "p": 0.97
+    },
+    {
+     "w": "e",
+     "ini": 120.54,
+     "fim": 120.74,
+     "p": 0.95
+    },
+    {
+     "w": "restringiu",
+     "ini": 120.74,
+     "fim": 121.36,
+     "p": 0.99
+    },
+    {
+     "w": "atividades.",
+     "ini": 121.36,
+     "fim": 122.0,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 122.44,
+   "fim": 128.38,
+   "texto": "Até o fim da noite, o serviço de resgate contava 59 feridos no caminho dos abrigos,",
+   "palavras": [
+    {
+     "w": "Até",
+     "ini": 122.44,
+     "fim": 122.76,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 122.76,
+     "fim": 122.94,
+     "p": 0.95
+    },
+    {
+     "w": "fim",
+     "ini": 122.94,
+     "fim": 123.06,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 123.06,
+     "fim": 123.2,
+     "p": 1.0
+    },
+    {
+     "w": "noite,",
+     "ini": 123.2,
+     "fim": 123.48,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 123.86,
+     "fim": 123.92,
+     "p": 0.99
+    },
+    {
+     "w": "serviço",
+     "ini": 123.92,
+     "fim": 124.32,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 124.32,
+     "fim": 124.42,
+     "p": 0.99
+    },
+    {
+     "w": "resgate",
+     "ini": 124.42,
+     "fim": 124.9,
+     "p": 0.98
+    },
+    {
+     "w": "contava",
+     "ini": 124.9,
+     "fim": 125.46,
+     "p": 1.0
+    },
+    {
+     "w": "59",
+     "ini": 125.46,
+     "fim": 126.18,
+     "p": 0.99
+    },
+    {
+     "w": "feridos",
+     "ini": 126.18,
+     "fim": 127.08,
+     "p": 0.99
+    },
+    {
+     "w": "no",
+     "ini": 127.08,
+     "fim": 127.28,
+     "p": 0.99
+    },
+    {
+     "w": "caminho",
+     "ini": 127.28,
+     "fim": 127.54,
+     "p": 0.98
+    },
+    {
+     "w": "dos",
+     "ini": 127.54,
+     "fim": 127.8,
+     "p": 1.0
+    },
+    {
+     "w": "abrigos,",
+     "ini": 127.8,
+     "fim": 128.38,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 128.38,
+   "fim": 130.26,
+   "texto": "nenhum por impacto direto.",
+   "palavras": [
+    {
+     "w": "nenhum",
+     "ini": 128.38,
+     "fim": 128.94,
+     "p": 0.03
+    },
+    {
+     "w": "por",
+     "ini": 128.94,
+     "fim": 129.32,
+     "p": 0.98
+    },
+    {
+     "w": "impacto",
+     "ini": 129.32,
+     "fim": 129.68,
+     "p": 1.0
+    },
+    {
+     "w": "direto.",
+     "ini": 129.68,
+     "fim": 130.26,
+     "p": 0.96
+    }
+   ]
+  },
+  {
+   "ini": 130.56,
+   "fim": 135.74,
+   "texto": "Do outro lado, a imprensa contou explosões em pelo menos 12 cidades iranianas.",
+   "palavras": [
+    {
+     "w": "Do",
+     "ini": 130.56,
+     "fim": 130.78,
+     "p": 0.94
+    },
+    {
+     "w": "outro",
+     "ini": 130.78,
+     "fim": 131.02,
+     "p": 1.0
+    },
+    {
+     "w": "lado,",
+     "ini": 131.02,
+     "fim": 131.36,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 131.68,
+     "fim": 131.76,
+     "p": 0.99
+    },
+    {
+     "w": "imprensa",
+     "ini": 131.76,
+     "fim": 132.18,
+     "p": 0.99
+    },
+    {
+     "w": "contou",
+     "ini": 132.18,
+     "fim": 132.56,
+     "p": 1.0
+    },
+    {
+     "w": "explosões",
+     "ini": 132.56,
+     "fim": 133.18,
+     "p": 0.99
+    },
+    {
+     "w": "em",
+     "ini": 133.18,
+     "fim": 133.42,
+     "p": 1.0
+    },
+    {
+     "w": "pelo",
+     "ini": 133.42,
+     "fim": 133.6,
+     "p": 0.98
+    },
+    {
+     "w": "menos",
+     "ini": 133.6,
+     "fim": 133.86,
+     "p": 1.0
+    },
+    {
+     "w": "12",
+     "ini": 133.86,
+     "fim": 134.36,
+     "p": 0.94
+    },
+    {
+     "w": "cidades",
+     "ini": 134.36,
+     "fim": 134.98,
+     "p": 0.99
+    },
+    {
+     "w": "iranianas.",
+     "ini": 134.98,
+     "fim": 135.74,
+     "p": 0.94
+    }
+   ]
+  },
+  {
+   "ini": 136.1,
+   "fim": 140.76,
+   "texto": "O crescente vermelho do país falou em 28 das 31 províncias.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 136.1,
+     "fim": 136.22,
+     "p": 0.99
+    },
+    {
+     "w": "crescente",
+     "ini": 136.22,
+     "fim": 136.64,
+     "p": 1.0
+    },
+    {
+     "w": "vermelho",
+     "ini": 136.64,
+     "fim": 137.18,
+     "p": 0.95
+    },
+    {
+     "w": "do",
+     "ini": 137.18,
+     "fim": 137.28,
+     "p": 0.99
+    },
+    {
+     "w": "país",
+     "ini": 137.28,
+     "fim": 137.6,
+     "p": 1.0
+    },
+    {
+     "w": "falou",
+     "ini": 137.6,
+     "fim": 138.2,
+     "p": 0.91
+    },
+    {
+     "w": "em",
+     "ini": 138.2,
+     "fim": 138.42,
+     "p": 0.98
+    },
+    {
+     "w": "28",
+     "ini": 138.42,
+     "fim": 139.04,
+     "p": 0.96
+    },
+    {
+     "w": "das",
+     "ini": 139.04,
+     "fim": 139.38,
+     "p": 0.97
+    },
+    {
+     "w": "31",
+     "ini": 139.38,
+     "fim": 139.98,
+     "p": 0.99
+    },
+    {
+     "w": "províncias.",
+     "ini": 139.98,
+     "fim": 140.76,
+     "p": 0.95
+    }
+   ]
+  },
+  {
+   "ini": 141.28,
+   "fim": 145.3,
+   "texto": "Nos dois países, quem passou a noite com medo foi gente comum.",
+   "palavras": [
+    {
+     "w": "Nos",
+     "ini": 141.28,
+     "fim": 141.48,
+     "p": 0.98
+    },
+    {
+     "w": "dois",
+     "ini": 141.48,
+     "fim": 141.74,
+     "p": 0.98
+    },
+    {
+     "w": "países,",
+     "ini": 141.74,
+     "fim": 142.26,
+     "p": 1.0
+    },
+    {
+     "w": "quem",
+     "ini": 142.64,
+     "fim": 142.7,
+     "p": 1.0
+    },
+    {
+     "w": "passou",
+     "ini": 142.7,
+     "fim": 143.1,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 143.1,
+     "fim": 143.26,
+     "p": 0.64
+    },
+    {
+     "w": "noite",
+     "ini": 143.26,
+     "fim": 143.46,
+     "p": 1.0
+    },
+    {
+     "w": "com",
+     "ini": 143.46,
+     "fim": 143.72,
+     "p": 1.0
+    },
+    {
+     "w": "medo",
+     "ini": 143.72,
+     "fim": 144.06,
+     "p": 0.98
+    },
+    {
+     "w": "foi",
+     "ini": 144.06,
+     "fim": 144.52,
+     "p": 0.77
+    },
+    {
+     "w": "gente",
+     "ini": 144.52,
+     "fim": 144.92,
+     "p": 0.97
+    },
+    {
+     "w": "comum.",
+     "ini": 144.92,
+     "fim": 145.3,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 145.82,
+   "fim": 148.9,
+   "texto": "E tem um dado novo. Israel trocou de governo.",
+   "palavras": [
+    {
+     "w": "E",
+     "ini": 145.82,
+     "fim": 145.94,
+     "p": 0.89
+    },
+    {
+     "w": "tem",
+     "ini": 145.94,
+     "fim": 146.06,
+     "p": 0.97
+    },
+    {
+     "w": "um",
+     "ini": 146.06,
+     "fim": 146.22,
+     "p": 0.99
+    },
+    {
+     "w": "dado",
+     "ini": 146.22,
+     "fim": 146.4,
+     "p": 0.99
+    },
+    {
+     "w": "novo.",
+     "ini": 146.4,
+     "fim": 146.78,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 147.22,
+     "fim": 147.62,
+     "p": 0.96
+    },
+    {
+     "w": "trocou",
+     "ini": 147.62,
+     "fim": 148.3,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 148.3,
+     "fim": 148.46,
+     "p": 1.0
+    },
+    {
+     "w": "governo.",
+     "ini": 148.46,
+     "fim": 148.9,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 149.34,
+   "fim": 154.48,
+   "texto": "Em dezembro, depois de uma eleição, Benjamin Netanyahu deu lugar a Gadiai Zenkot,",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 149.34,
+     "fim": 149.48,
+     "p": 1.0
+    },
+    {
+     "w": "dezembro,",
+     "ini": 149.48,
+     "fim": 150.04,
+     "p": 0.99
+    },
+    {
+     "w": "depois",
+     "ini": 150.48,
+     "fim": 150.48,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 150.48,
+     "fim": 150.62,
+     "p": 1.0
+    },
+    {
+     "w": "uma",
+     "ini": 150.62,
+     "fim": 150.74,
+     "p": 1.0
+    },
+    {
+     "w": "eleição,",
+     "ini": 150.74,
+     "fim": 151.14,
+     "p": 1.0
+    },
+    {
+     "w": "Benjamin",
+     "ini": 151.58,
+     "fim": 151.8,
+     "p": 0.92
+    },
+    {
+     "w": "Netanyahu",
+     "ini": 151.8,
+     "fim": 152.68,
+     "p": 0.9
+    },
+    {
+     "w": "deu",
+     "ini": 152.68,
+     "fim": 152.92,
+     "p": 0.99
+    },
+    {
+     "w": "lugar",
+     "ini": 152.92,
+     "fim": 153.26,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 153.26,
+     "fim": 153.44,
+     "p": 0.79
+    },
+    {
+     "w": "Gadiai",
+     "ini": 153.44,
+     "fim": 154.1,
+     "p": 0.32
+    },
+    {
+     "w": "Zenkot,",
+     "ini": 154.1,
+     "fim": 154.48,
+     "p": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 154.82,
+   "fim": 156.44,
+   "texto": "um ex-comandante do exército.",
+   "palavras": [
+    {
+     "w": "um",
+     "ini": 154.82,
+     "fim": 155.02,
+     "p": 0.99
+    },
+    {
+     "w": "ex",
+     "ini": 155.02,
+     "fim": 155.2,
+     "p": 0.96
+    },
+    {
+     "w": "-comandante",
+     "ini": 155.2,
+     "fim": 155.76,
+     "p": 0.97
+    },
+    {
+     "w": "do",
+     "ini": 155.76,
+     "fim": 155.94,
+     "p": 1.0
+    },
+    {
+     "w": "exército.",
+     "ini": 155.94,
+     "fim": 156.44,
+     "p": 0.89
+    }
+   ]
+  },
+  {
+   "ini": 156.44,
+   "fim": 161.7,
+   "texto": "Três semanas depois, o novo Primeiro-Ministro anunciou a operação conjunta",
+   "palavras": [
+    {
+     "w": "Três",
+     "ini": 156.44,
+     "fim": 157.16,
+     "p": 0.98
+    },
+    {
+     "w": "semanas",
+     "ini": 157.16,
+     "fim": 157.44,
+     "p": 0.99
+    },
+    {
+     "w": "depois,",
+     "ini": 157.44,
+     "fim": 157.82,
+     "p": 1.0
+    },
+    {
+     "w": "o",
+     "ini": 158.28,
+     "fim": 158.38,
+     "p": 0.95
+    },
+    {
+     "w": "novo",
+     "ini": 158.38,
+     "fim": 158.66,
+     "p": 0.99
+    },
+    {
+     "w": "Primeiro",
+     "ini": 158.66,
+     "fim": 159.14,
+     "p": 0.85
+    },
+    {
+     "w": "-Ministro",
+     "ini": 159.14,
+     "fim": 159.7,
+     "p": 0.95
+    },
+    {
+     "w": "anunciou",
+     "ini": 159.7,
+     "fim": 160.32,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 160.32,
+     "fim": 160.42,
+     "p": 0.99
+    },
+    {
+     "w": "operação",
+     "ini": 160.42,
+     "fim": 160.96,
+     "p": 0.96
+    },
+    {
+     "w": "conjunta",
+     "ini": 160.96,
+     "fim": 161.7,
+     "p": 0.93
+    }
+   ]
+  },
+  {
+   "ini": 161.7,
+   "fim": 163.86,
+   "texto": "e avisou que ela pode ser longa.",
+   "palavras": [
+    {
+     "w": "e",
+     "ini": 161.7,
+     "fim": 162.02,
+     "p": 0.81
+    },
+    {
+     "w": "avisou",
+     "ini": 162.02,
+     "fim": 162.48,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 162.48,
+     "fim": 162.66,
+     "p": 1.0
+    },
+    {
+     "w": "ela",
+     "ini": 162.66,
+     "fim": 162.76,
+     "p": 1.0
+    },
+    {
+     "w": "pode",
+     "ini": 162.76,
+     "fim": 163.02,
+     "p": 0.99
+    },
+    {
+     "w": "ser",
+     "ini": 163.02,
+     "fim": 163.32,
+     "p": 1.0
+    },
+    {
+     "w": "longa.",
+     "ini": 163.32,
+     "fim": 163.86,
+     "p": 0.98
+    }
+   ]
+  }
+ ]
+}

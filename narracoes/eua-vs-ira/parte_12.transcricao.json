@@ -1,0 +1,66 @@
+{
+ "texto": "Mas o Iran tem ou não tem a bomba?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.46,
+   "texto": "Mas o Iran tem ou não tem a bomba?",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 0.0,
+     "fim": 0.24,
+     "p": 0.87
+    },
+    {
+     "w": "o",
+     "ini": 0.24,
+     "fim": 0.38,
+     "p": 0.98
+    },
+    {
+     "w": "Iran",
+     "ini": 0.38,
+     "fim": 0.6,
+     "p": 0.39
+    },
+    {
+     "w": "tem",
+     "ini": 0.6,
+     "fim": 1.14,
+     "p": 0.9
+    },
+    {
+     "w": "ou",
+     "ini": 1.14,
+     "fim": 1.48,
+     "p": 0.95
+    },
+    {
+     "w": "não",
+     "ini": 1.48,
+     "fim": 1.62,
+     "p": 1.0
+    },
+    {
+     "w": "tem",
+     "ini": 1.62,
+     "fim": 1.92,
+     "p": 0.98
+    },
+    {
+     "w": "a",
+     "ini": 1.92,
+     "fim": 2.06,
+     "p": 0.99
+    },
+    {
+     "w": "bomba?",
+     "ini": 2.06,
+     "fim": 2.46,
+     "p": 0.99
+    }
+   ]
+  }
+ ]
+}

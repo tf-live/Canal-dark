@@ -1,0 +1,72 @@
+{
+ "texto": "Mas a briga não era entre Estados Unidos e Irã?",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 2.76,
+   "texto": "Mas a briga não era entre Estados Unidos e Irã?",
+   "palavras": [
+    {
+     "w": "Mas",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.76
+    },
+    {
+     "w": "a",
+     "ini": 0.2,
+     "fim": 0.36,
+     "p": 0.99
+    },
+    {
+     "w": "briga",
+     "ini": 0.36,
+     "fim": 0.68,
+     "p": 0.98
+    },
+    {
+     "w": "não",
+     "ini": 0.68,
+     "fim": 0.9,
+     "p": 0.99
+    },
+    {
+     "w": "era",
+     "ini": 0.9,
+     "fim": 1.1,
+     "p": 1.0
+    },
+    {
+     "w": "entre",
+     "ini": 1.1,
+     "fim": 1.4,
+     "p": 1.0
+    },
+    {
+     "w": "Estados",
+     "ini": 1.4,
+     "fim": 1.76,
+     "p": 0.93
+    },
+    {
+     "w": "Unidos",
+     "ini": 1.76,
+     "fim": 2.22,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 2.22,
+     "fim": 2.5,
+     "p": 1.0
+    },
+    {
+     "w": "Irã?",
+     "ini": 2.5,
+     "fim": 2.76,
+     "p": 0.73
+    }
+   ]
+  }
+ ]
+}
