@@ -1,4 +1,1 @@
-transcrito: narracoes/ira-remendo2/parte_01.mp3
-transcrito: narracoes/short-ira-bolso/parte_01.mp3
-transcrito: narracoes/short-ira-bomba/parte_01.mp3
-transcrito: narracoes/short-ira-datas/parte_01.mp3
+transcrito: narracoes/teste-fordow/parte_01.mp3

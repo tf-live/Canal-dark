@@ -1,0 +1,572 @@
+{
+ "texto": "Em inglês, chamam de pickaxe, picareta, a ferramenta. Ela é mais funda que fordol. Em inglês, chamam de pickaxe, picareta, a ferramenta. Ela é mais funda que fordol. O chanceler de Israel e a Irlapide deu o motivo da operação. O chanceler de Israel e a Irlapide deu o motivo da operação. O general Dan Cain, chefe militar dos Estados Unidos, disse outra coisa. Pelos papéis, a obra tinha nome de código, Al-Gadir. Pelos papéis, a obra tinha nome de código, Al-Gadir.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 4.04,
+   "texto": "Em inglês, chamam de pickaxe, picareta, a ferramenta.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 0.0,
+     "fim": 0.18,
+     "p": 0.73
+    },
+    {
+     "w": "inglês,",
+     "ini": 0.18,
+     "fim": 0.68,
+     "p": 0.96
+    },
+    {
+     "w": "chamam",
+     "ini": 0.82,
+     "fim": 1.14,
+     "p": 0.98
+    },
+    {
+     "w": "de",
+     "ini": 1.14,
+     "fim": 1.34,
+     "p": 0.99
+    },
+    {
+     "w": "pickaxe,",
+     "ini": 1.34,
+     "fim": 2.32,
+     "p": 0.46
+    },
+    {
+     "w": "picareta,",
+     "ini": 2.38,
+     "fim": 3.08,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 3.38,
+     "fim": 3.48,
+     "p": 0.88
+    },
+    {
+     "w": "ferramenta.",
+     "ini": 3.48,
+     "fim": 4.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 4.44,
+   "fim": 6.1,
+   "texto": "Ela é mais funda que fordol.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 4.44,
+     "fim": 4.64,
+     "p": 0.93
+    },
+    {
+     "w": "é",
+     "ini": 4.64,
+     "fim": 4.74,
+     "p": 0.99
+    },
+    {
+     "w": "mais",
+     "ini": 4.74,
+     "fim": 4.88,
+     "p": 1.0
+    },
+    {
+     "w": "funda",
+     "ini": 4.88,
+     "fim": 5.46,
+     "p": 0.74
+    },
+    {
+     "w": "que",
+     "ini": 5.46,
+     "fim": 5.58,
+     "p": 0.98
+    },
+    {
+     "w": "fordol.",
+     "ini": 5.58,
+     "fim": 6.1,
+     "p": 0.53
+    }
+   ]
+  },
+  {
+   "ini": 6.54,
+   "fim": 10.5,
+   "texto": "Em inglês, chamam de pickaxe, picareta, a ferramenta.",
+   "palavras": [
+    {
+     "w": "Em",
+     "ini": 6.54,
+     "fim": 6.7,
+     "p": 0.89
+    },
+    {
+     "w": "inglês,",
+     "ini": 6.7,
+     "fim": 7.14,
+     "p": 1.0
+    },
+    {
+     "w": "chamam",
+     "ini": 7.36,
+     "fim": 7.62,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 7.62,
+     "fim": 7.82,
+     "p": 1.0
+    },
+    {
+     "w": "pickaxe,",
+     "ini": 7.82,
+     "fim": 8.74,
+     "p": 0.98
+    },
+    {
+     "w": "picareta,",
+     "ini": 8.96,
+     "fim": 9.54,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 9.88,
+     "fim": 9.98,
+     "p": 1.0
+    },
+    {
+     "w": "ferramenta.",
+     "ini": 9.98,
+     "fim": 10.5,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 10.98,
+   "fim": 12.58,
+   "texto": "Ela é mais funda que fordol.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 10.98,
+     "fim": 11.12,
+     "p": 0.99
+    },
+    {
+     "w": "é",
+     "ini": 11.12,
+     "fim": 11.2,
+     "p": 1.0
+    },
+    {
+     "w": "mais",
+     "ini": 11.2,
+     "fim": 11.38,
+     "p": 1.0
+    },
+    {
+     "w": "funda",
+     "ini": 11.38,
+     "fim": 11.94,
+     "p": 0.99
+    },
+    {
+     "w": "que",
+     "ini": 11.94,
+     "fim": 12.06,
+     "p": 1.0
+    },
+    {
+     "w": "fordol.",
+     "ini": 12.06,
+     "fim": 12.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 13.06,
+   "fim": 17.04,
+   "texto": "O chanceler de Israel e a Irlapide deu o motivo da operação.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 13.06,
+     "fim": 13.12,
+     "p": 0.96
+    },
+    {
+     "w": "chanceler",
+     "ini": 13.12,
+     "fim": 13.52,
+     "p": 0.91
+    },
+    {
+     "w": "de",
+     "ini": 13.52,
+     "fim": 13.82,
+     "p": 0.99
+    },
+    {
+     "w": "Israel",
+     "ini": 13.82,
+     "fim": 14.18,
+     "p": 0.93
+    },
+    {
+     "w": "e",
+     "ini": 14.18,
+     "fim": 14.6,
+     "p": 0.95
+    },
+    {
+     "w": "a",
+     "ini": 14.6,
+     "fim": 14.72,
+     "p": 0.97
+    },
+    {
+     "w": "Irlapide",
+     "ini": 14.72,
+     "fim": 15.32,
+     "p": 0.56
+    },
+    {
+     "w": "deu",
+     "ini": 15.32,
+     "fim": 15.76,
+     "p": 0.64
+    },
+    {
+     "w": "o",
+     "ini": 15.76,
+     "fim": 15.9,
+     "p": 0.92
+    },
+    {
+     "w": "motivo",
+     "ini": 15.9,
+     "fim": 16.3,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 16.3,
+     "fim": 16.52,
+     "p": 0.98
+    },
+    {
+     "w": "operação.",
+     "ini": 16.52,
+     "fim": 17.04,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 17.48,
+   "fim": 21.58,
+   "texto": "O chanceler de Israel e a Irlapide deu o motivo da operação.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 17.48,
+     "fim": 17.64,
+     "p": 0.98
+    },
+    {
+     "w": "chanceler",
+     "ini": 17.64,
+     "fim": 18.0,
+     "p": 0.85
+    },
+    {
+     "w": "de",
+     "ini": 18.0,
+     "fim": 18.32,
+     "p": 1.0
+    },
+    {
+     "w": "Israel",
+     "ini": 18.32,
+     "fim": 18.66,
+     "p": 1.0
+    },
+    {
+     "w": "e",
+     "ini": 18.66,
+     "fim": 19.08,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 19.08,
+     "fim": 19.2,
+     "p": 0.99
+    },
+    {
+     "w": "Irlapide",
+     "ini": 19.2,
+     "fim": 19.86,
+     "p": 1.0
+    },
+    {
+     "w": "deu",
+     "ini": 19.86,
+     "fim": 20.3,
+     "p": 0.95
+    },
+    {
+     "w": "o",
+     "ini": 20.3,
+     "fim": 20.46,
+     "p": 0.99
+    },
+    {
+     "w": "motivo",
+     "ini": 20.46,
+     "fim": 20.86,
+     "p": 1.0
+    },
+    {
+     "w": "da",
+     "ini": 20.86,
+     "fim": 21.06,
+     "p": 1.0
+    },
+    {
+     "w": "operação.",
+     "ini": 21.06,
+     "fim": 21.58,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 22.04,
+   "fim": 26.8,
+   "texto": "O general Dan Cain, chefe militar dos Estados Unidos, disse outra coisa.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 22.04,
+     "fim": 22.16,
+     "p": 0.99
+    },
+    {
+     "w": "general",
+     "ini": 22.16,
+     "fim": 22.48,
+     "p": 0.87
+    },
+    {
+     "w": "Dan",
+     "ini": 22.48,
+     "fim": 22.92,
+     "p": 0.99
+    },
+    {
+     "w": "Cain,",
+     "ini": 22.92,
+     "fim": 23.34,
+     "p": 0.58
+    },
+    {
+     "w": "chefe",
+     "ini": 23.66,
+     "fim": 23.9,
+     "p": 0.98
+    },
+    {
+     "w": "militar",
+     "ini": 23.9,
+     "fim": 24.22,
+     "p": 0.99
+    },
+    {
+     "w": "dos",
+     "ini": 24.22,
+     "fim": 24.6,
+     "p": 0.98
+    },
+    {
+     "w": "Estados",
+     "ini": 24.6,
+     "fim": 24.84,
+     "p": 0.93
+    },
+    {
+     "w": "Unidos,",
+     "ini": 24.84,
+     "fim": 25.3,
+     "p": 1.0
+    },
+    {
+     "w": "disse",
+     "ini": 25.76,
+     "fim": 25.88,
+     "p": 0.99
+    },
+    {
+     "w": "outra",
+     "ini": 25.88,
+     "fim": 26.38,
+     "p": 0.99
+    },
+    {
+     "w": "coisa.",
+     "ini": 26.38,
+     "fim": 26.8,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 26.8,
+   "fim": 31.1,
+   "texto": "Pelos papéis, a obra tinha nome de código, Al-Gadir.",
+   "palavras": [
+    {
+     "w": "Pelos",
+     "ini": 26.8,
+     "fim": 27.54,
+     "p": 0.64
+    },
+    {
+     "w": "papéis,",
+     "ini": 27.54,
+     "fim": 28.12,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 28.32,
+     "fim": 28.44,
+     "p": 0.98
+    },
+    {
+     "w": "obra",
+     "ini": 28.44,
+     "fim": 28.66,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 28.66,
+     "fim": 28.94,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 28.94,
+     "fim": 29.3,
+     "p": 0.99
+    },
+    {
+     "w": "de",
+     "ini": 29.3,
+     "fim": 29.46,
+     "p": 1.0
+    },
+    {
+     "w": "código,",
+     "ini": 29.46,
+     "fim": 29.92,
+     "p": 0.92
+    },
+    {
+     "w": "Al",
+     "ini": 30.3,
+     "fim": 30.52,
+     "p": 0.26
+    },
+    {
+     "w": "-Gadir.",
+     "ini": 30.52,
+     "fim": 31.1,
+     "p": 0.62
+    }
+   ]
+  },
+  {
+   "ini": 31.4,
+   "fim": 35.22,
+   "texto": "Pelos papéis, a obra tinha nome de código, Al-Gadir.",
+   "palavras": [
+    {
+     "w": "Pelos",
+     "ini": 31.4,
+     "fim": 31.74,
+     "p": 0.93
+    },
+    {
+     "w": "papéis,",
+     "ini": 31.74,
+     "fim": 32.3,
+     "p": 0.99
+    },
+    {
+     "w": "a",
+     "ini": 32.54,
+     "fim": 32.64,
+     "p": 1.0
+    },
+    {
+     "w": "obra",
+     "ini": 32.64,
+     "fim": 32.86,
+     "p": 1.0
+    },
+    {
+     "w": "tinha",
+     "ini": 32.86,
+     "fim": 33.12,
+     "p": 0.99
+    },
+    {
+     "w": "nome",
+     "ini": 33.12,
+     "fim": 33.46,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 33.46,
+     "fim": 33.62,
+     "p": 1.0
+    },
+    {
+     "w": "código,",
+     "ini": 33.62,
+     "fim": 34.08,
+     "p": 1.0
+    },
+    {
+     "w": "Al",
+     "ini": 34.46,
+     "fim": 34.66,
+     "p": 1.0
+    },
+    {
+     "w": "-Gadir.",
+     "ini": 34.66,
+     "fim": 35.22,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}
