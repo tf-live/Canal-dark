@@ -1,0 +1,516 @@
+{
+ "video": "ira-1",
+ "itens": [
+  {
+   "id": "f_moab",
+   "commons": "MOAB bomb.jpg",
+   "lado": 2272
+  },
+  {
+   "id": "v_moab2003",
+   "commons": "GBU-43B MOAB 2003 test B-Roll (Color).ogv"
+  },
+  {
+   "id": "v_moab2017",
+   "commons": "Aerial Footage of MOAB Bomb Striking Cave, Tunnel System.webm"
+  },
+  {
+   "id": "f_aletas",
+   "commons": "MOAB grid fins.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_moabmuseu",
+   "commons": "MOABAFAM.JPG",
+   "lado": 2400
+  },
+  {
+   "id": "v_moabdepois",
+   "commons": "MOAB Aftermath.ogv"
+  },
+  {
+   "id": "f_b2",
+   "commons": "B-2 Spirit original.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_b2noite",
+   "commons": "B-2 Spirit stealth bomber lands at Amberley (8595727).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_b2deserto",
+   "commons": "B-2 first flight 071201-F-9999J-034.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "v_mop",
+   "commons": "GBU-57 drop.webm"
+  },
+  {
+   "id": "f_mop",
+   "commons": "Off loading of MOP cropped.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_moptunel",
+   "commons": "Inside Tunnel MOP cropped.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_natanz",
+   "commons": "NASA FIRMS 2025-06-19 Natanz (close-up).png",
+   "lado": 2000
+  },
+  {
+   "id": "f_natanzrua",
+   "commons": "Atomanlage Natanz (2022).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_rh53",
+   "commons": "RH-53Ds of HM-16 in flight April 1980.JPEG",
+   "lado": 2400
+  },
+  {
+   "id": "f_rh53b",
+   "commons": "RH-53Ds taking off from USS Nimitz 1980.JPEG",
+   "lado": 2400
+  },
+  {
+   "id": "f_vincennes",
+   "commons": "USS Vincennes (CG-49) underway at sea, in 1988.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_vincennes2",
+   "commons": "USS Vincennes returns to San Diego Oct 1988.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_sahand",
+   "commons": "Bild-Prayingmantis5sahand.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_sassan",
+   "commons": "Sassan Oil Platform Burns 1988.jpeg",
+   "lado": 2400
+  },
+  {
+   "id": "f_cole",
+   "commons": "Defense.gov News Photo 001012-N-0000N-001.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_cole2",
+   "commons": "MV Blue Marlin carrying USS Cole cropped.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_beirute83",
+   "commons": "Beirutbarr.jpg",
+   "lado": 2000
+  },
+  {
+   "id": "f_quartel",
+   "commons": "Marine Barracks, Beirut 1982.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_teera1",
+   "commons": "Tehran skyline- Alborz Mountains on background-20150401.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_teera2",
+   "commons": "North of Tehran Skyline view.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_teera3",
+   "commons": "Tehran Skyline and Alborz Mountains.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_teera4",
+   "commons": "Tehran skyline may 2007.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_isfahan",
+   "commons": "Naghshe Jahan Square Isfahan modified2.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_ta1",
+   "commons": "Tel Aviv Skyline 02.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_ta_noite",
+   "commons": "Tel Aviv Skyline At Night.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_ta_noite2",
+   "commons": "Tel Aviv Skyline (night) - 2.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_domo",
+   "commons": "Iron Dome in Operation Protective Edge.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_domo2",
+   "commons": "IronDome246.jpg",
+   "lado": 2000
+  },
+  {
+   "id": "f_abrigo",
+   "commons": "Bomb shelter - Sderot.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_petro1",
+   "commons": "US Navy 051111-N-8163B-032 An oil tanker docked to the Al Basrah Oil Terminal (ABOT) takes on crude oil in the Persian Gulf.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_petro2",
+   "commons": "US Navy 041207-N-6932B-014 The oil tanker Omala is one of hundreds of oil tankers from around the world that receives its payload from Iraq's Al Basrah Oil Terminal (ABOT).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_abadan",
+   "commons": "Iran Over Volcano - Abadan, the center of refining.png",
+   "lado": 2400
+  },
+  {
+   "id": "f_ormuz",
+   "commons": "Strait of Hormuz (MODIS 2020-12-04).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_ormuz_noite",
+   "commons": "ISS-46 Gulf of Oman with Strait of Hormuz at night.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_ormuz2",
+   "commons": "Iss064e046338.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_porta1",
+   "commons": "Flickr - Official U.S. Navy Imagery - U.S. Navy ships transit the Strait of Hormuz..jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_porta2",
+   "commons": "Flickr - Official U.S. Navy Imagery - USS Carl Vinson transits the Strait of Hormuz..jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_navio_sol",
+   "commons": "US Navy 051009-N-7897L-001 The amphibious assault ship USS Tarawa (LHA 1) transits the Strait of Hormuz as it prepares to enter the Persian Gulf.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_navio3",
+   "commons": "Flickr - Official U.S. Navy Imagery - USS Porter transits the Strait of Hormuz..jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_posto",
+   "commons": "Posto de Combustível - Vila Rica - MT.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_caminhao",
+   "commons": "Divisa entre Distrito Federal e Goiás - Movimento em estradas- placas de sinalização, movimento de caminhões e carros (14998782281).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_soja",
+   "commons": "Ronodonópolis colheita soja (Roosevelt Pinheiro) 28mar09.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_soja2",
+   "commons": "Ronodonópolis colheita soja 2 (Roosevelt Pinheiro) 28mar09.JPG",
+   "lado": 2400
+  },
+  {
+   "id": "f_estrada",
+   "commons": "Rondonópolis transporte soja (Roosevelt Pinheiro) 28mar09.JPG",
+   "lado": 2400
+  },
+  {
+   "id": "f_santos",
+   "commons": "Navio cargueiro atracado no Porto de Santos - 2024 (53639935936).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_c130noite",
+   "commons": "110314-F-NW653-104 C-130 rearview Yokota at night.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_c130luz",
+   "commons": "Airlift operations rule the night at 386th AEW DVIDS341621.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_c130voo",
+   "commons": "A C-130 Hercules from the 36th Airlift Squadron conducts a night flight mission over Yokota Air Base (26385249024).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_b1",
+   "commons": "B-1B Lancers takeoff for conditioning flight (9678481).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_b1b",
+   "commons": "B-1B Lancers takeoff for conditioning flight (9678365).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_capitolio",
+   "commons": "US Capitol dome Jan 2006.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_capitolio2",
+   "commons": "Capitol Building Full View.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_pentagono",
+   "commons": "Aerial view of the Pentagon, Arlington, VA (38285035892).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_versalhes",
+   "commons": "Main Façade, Palace of Versailles, Cour Royale.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_rial",
+   "commons": "500 IRR 1981 Type 2 Back.jpg",
+   "lado": 2000
+  },
+  {
+   "id": "f_centri",
+   "commons": "Gas centrifuge cascade.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_53a",
+   "commons": "1953 Iranian coup d'état - Tehran rally.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_53b",
+   "commons": "1953 Iranian coup d'état by Stephen Langlie (1).png",
+   "lado": 2400
+  },
+  {
+   "id": "f_53c",
+   "commons": "1953 Iranian coup d'état by Stephen Langlie (2).png",
+   "lado": 2400
+  },
+  {
+   "id": "f_53d",
+   "commons": "Tehran Toopkhaneh Square 1953.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_53e",
+   "commons": "Coup 53 Burning Kiosk.jpg",
+   "lado": 2000
+  },
+  {
+   "id": "f_79a",
+   "commons": "Iran hostage crisis - Iraninan students comes up U.S. embassy in Tehran.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_79b",
+   "commons": "Former US embassy in Tehran (1484119048).jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_79c",
+   "commons": "Shredded Documents of US Embassy.jpg",
+   "lado": 2000
+  },
+  {
+   "id": "f_26a",
+   "commons": "Attack on a residential town in Tehran 21.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26b",
+   "commons": "Attack on synagogue in Tehran 15.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26c",
+   "commons": "Attack on synagogue in Tehran 7.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26d",
+   "commons": "Attack on synagogue in Tehran 8.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26e",
+   "commons": "Attack on synagogue in Tehran 19.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26f",
+   "commons": "Attack on synagogue in Tehran 30.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "f_26g",
+   "commons": "Attack on a residential town in Tehran 3.jpg",
+   "lado": 2400
+  },
+  {
+   "id": "n_mashhad",
+   "busca": "Mashhad",
+   "quantos": 30
+  },
+  {
+   "id": "n_mashhad2",
+   "busca": "Imam Reza shrine aerial",
+   "quantos": 15
+  },
+  {
+   "id": "n_beirute",
+   "busca": "Beirut skyline",
+   "quantos": 20
+  },
+  {
+   "id": "n_beirute2",
+   "busca": "Beirut airstrike 2024 damage",
+   "quantos": 20
+  },
+  {
+   "id": "n_onu",
+   "busca": "United Nations Security Council",
+   "quantos": 20
+  },
+  {
+   "id": "n_itamaraty",
+   "busca": "Itamaraty Palace",
+   "quantos": 20
+  },
+  {
+   "id": "n_tanker",
+   "busca": "supertanker VLCC at sea",
+   "quantos": 30
+  },
+  {
+   "id": "n_tanker2",
+   "busca": "oil tanker aerial",
+   "quantos": 30
+  },
+  {
+   "id": "n_ramp",
+   "busca": "C-130 ramp open flight cargo airdrop",
+   "quantos": 30
+  },
+  {
+   "id": "n_airdrop",
+   "busca": "container delivery system airdrop C-130",
+   "quantos": 20
+  },
+  {
+   "id": "n_teera26",
+   "busca": "Tehran 2026",
+   "quantos": 40
+  },
+  {
+   "id": "n_teera26b",
+   "busca": "Tasnim Tehran bazaar 2026",
+   "quantos": 30
+  },
+  {
+   "id": "n_missil",
+   "busca": "Iranian ballistic missile launch Tasnim",
+   "quantos": 30
+  },
+  {
+   "id": "n_drone",
+   "busca": "Global Hawk RQ-4 drone",
+   "quantos": 15
+  },
+  {
+   "id": "n_paradrone",
+   "busca": "RQ-4A wreckage Iran 2019",
+   "quantos": 15
+  },
+  {
+   "id": "n_urania",
+   "busca": "uranium yellowcake",
+   "quantos": 15
+  },
+  {
+   "id": "n_refinaria",
+   "busca": "refinaria Petrobras",
+   "quantos": 20
+  },
+  {
+   "id": "n_casabranca",
+   "busca": "White House north facade night",
+   "quantos": 20
+  },
+  {
+   "id": "n_eleicao",
+   "busca": "vote here sign United States",
+   "quantos": 15
+  },
+  {
+   "id": "n_islamabad",
+   "busca": "Islamabad skyline",
+   "quantos": 15
+  },
+  {
+   "id": "n_porto_ab",
+   "busca": "Bandar Abbas port",
+   "quantos": 20
+  },
+  {
+   "id": "n_senado",
+   "busca": "Senate Intelligence Committee hearing room",
+   "quantos": 15
+  },
+  {
+   "id": "n_bushehr",
+   "busca": "Bushehr nuclear power plant",
+   "quantos": 15
+  },
+  {
+   "id": "n_sirene",
+   "busca": "air raid siren Israel",
+   "quantos": 15
+  },
+  {
+   "id": "n_ruatelaviv",
+   "busca": "Tel Aviv empty street 2026",
+   "quantos": 20
+  },
+  {
+   "id": "n_hangar",
+   "busca": "Eglin Air Force Base climatic laboratory hangar",
+   "quantos": 15
+  }
+ ]
+}
