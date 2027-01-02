@@ -79,7 +79,7 @@ def f_contas(q):
     a = w(q, 108, '3.117'); b_ = w(q, 108, 'mais'); c_ = w(q, 109, 'trinta'); return NOITE(), J(Cal(0), Anim(barras([(a, 'O GOVERNO ADMITE', 3117, IRA_, '3.117'), (b_, 'ORGANIZAÇÃO DE DIREITOS HUMANOS, NOS EUA', 7000, AMB, '+7.000'), (c_, 'ESTIMATIVAS, SEM VERIFICAÇÃO INDEPENDENTE', 30000, '#8d8778', '+30.000')], x0=260, y0=300, w=1400, hb=100, vao=96, maxv=31000.)))
 @P(I(111), 'real')
 def f_28fev(q):
-    f = FR('f_26g', q, (.5, .45, 1.02), (.45, .35, 1.22), .9); return f, J(Cal(1, t0=-1.), dia('FEVEREIRO', 28, '2026', 420, 440, w(q, 110, '28'), esc=1.05, giro=-3.), LT('ESTADOS UNIDOS E ISRAEL ATACAM', 1230, 690, w(q, 110, 'Estados'), tam=54), LT('NO MEIO DE UMA NEGOCIAÇÃO', 1230, 800, w(q, 110, 'negociação') - .3, tam=50, co=CIN), LT('FOTO: TEERÃ, MARÇO DE 2026', 1560, 190, .2, tam=34, co=CIN))
+    return VI('v_portaavioes26', 23.6, q, 1., (.5, .5, 1.)), J(Cal(1, t0=-1.), dia('FEVEREIRO', 28, '2026', 420, 440, w(q, 110, '28'), esc=1.05, giro=-3.), LT('ESTADOS UNIDOS E ISRAEL ATACAM', 1230, 690, w(q, 110, 'Estados'), tam=54), LT('NO MEIO DE UMA NEGOCIAÇÃO', 1230, 800, w(q, 110, 'negociação') - .3, tam=50, co=CIN), LT('28 FEV 2026: PORTA-AVIÕES ABRAHAM LINCOLN', 1420, 190, .2, tam=34, co=CIN))
 @P(I(112))
 def f_khamenei(q):
     a = w(q, 111, 'Ali'); b_ = w(q, 111, 'Mojtaba'); return BO('f_santuario', q, .32), J(Cal(1, t0=-1.), FI('ALI KHAMENEI', 560, 400, a, ('líder supremo desde 1989', 'morto no primeiro dia'), co=IRA_, w=760, tam=76, tl=48, letra='#ffffff', giro=-1.5), Anim(setas([(770, 530, 970, 630, b_ - .3, AMB)])), FI('MOJTABA KHAMENEI', 1380, 640, b_, ('o filho, assume dias depois',), co=IRA_, w=760, tam=70, tl=48, letra='#ffffff', giro=1.5))

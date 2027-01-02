@@ -37,13 +37,15 @@ class De:
     def __init__(s, t0_, o): s.t, s.o = t0_, o
     def __call__(s, im, t): return s.o(im, t - s.t) if t >= s.t else im
 NOITE = lambda: Solido((12, 14, 20), (24, 28, 38))
+def V27(ini, q, vel=1., z=1.22, cy=.53): return VI('v_moab2027', ini, q, vel, (.5, cy, z))   # a filmagem do Comando Central: zoom tira o selo verde do alto e a borda preta
+CC27 = lambda t0_=.1, t1=99.: DT('1º JAN 2027', 'filmagem do Comando Central dos EUA', t0_, t1)
 DT = lambda quando, onde='', t0_=.1, t1=99.: Ano(quando, t0_, t1, sub=onde)
 VEU = lambda k=.35, t0_=0., t1_=99.: Escurece(k, t0_, t1_)
 IRAB = Base('mapa_ira.jpg', (40, 22, 66, 42), 1., estados=0, paises=4, costa=3); ORI = Base('mapa_oriente.jpg', (24, 10, 70, 44), 1., estados=0, paises=4, costa=3); HOR = Base('mapa_ormuz.jpg', (50, 22, 62, 31), 1., estados=0, paises=4, costa=3)
 def MAPA(base, q, k0, k1, esc=.30): return Mapa(base, (0, *k0), (q.dur, *k1), escuro=esc)
 w = lambda q, b, p_, n=1: q.t(b, p_, n) - .28
 AZUL, VERD, OSSO, RUBRO = hexrgb(GOV), hexrgb(IRA_), (226, 218, 196), hexrgb(VRM)
-CID.update(khorram=(48.36, 33.49), hamadan=(48.52, 34.80), qazvin=(50.0, 36.28), ilam=(46.42, 33.64), marivan=(46.18, 35.52), washington=(-77.04, 38.90))
+CID.update(farsi=(50.17, 27.99), khorram=(48.36, 33.49), hamadan=(48.52, 34.80), qazvin=(50.0, 36.28), ilam=(46.42, 33.64), marivan=(46.18, 35.52), washington=(-77.04, 38.90))
 DOZE = ('teera', 'karaj', 'mashhad', 'isfahan', 'qom', 'tabriz', 'khorram', 'hamadan', 'ahvaz', 'qazvin', 'ilam', 'marivan')
 IRV = ((53.2, 32.6, 25.5), (53.2, 32.9, 23.))
 class Pulsa:

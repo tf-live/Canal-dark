@@ -7,7 +7,9 @@ import filme as V, voz_mapa as VM
 from filme import p, t0, t1, ABRE, TOTAL, PL, ROT
 F = sys.modules[V.fb.PL[0][3].__module__]
 N = {n: (a, z) for n, a, z, *_ in PL}; A = lambda n: N[n][0]; Z = lambda n: N[n][1]
-vz, _ = VM.vozes(V.fb.NOME, ROT, t0, dict(tico=-.12, nino=.12, polly=.06, teo=-.06, nara=.06))
+vz, _ = VM.vozes(V.fb.NOME, '/home/claude/canal-dark/roteiros/eua-vs-ira.json', t0, dict(tico=-.12, nino=.12, polly=.06, teo=-.06, nara=.06))
+for k_, r_ in json.load(open('/home/claude/work/ira/remendo_mapa.json')).items():   # falas refeitas na madrugada de 2/1
+    v_ = [v for v in vz if v['cena'] == int(k_)][0]; v_.update(arquivo=r_['arq'], de=r_['de'], ate=r_['ate'], em=round(t0(int(k_)) - (r_['q0'] - r_['de']), 3))
 AVISO = []
 def w(b, palavra, n=1):
     try: return p(b, palavra, n)
@@ -55,7 +57,7 @@ T('epico', ABRE[0], ABRE[1], .85, 'segue', marcos=(), assina=True)
 # 2. promessa
 T('tecnico', ABRE[1] + .1, Z('b_partes') - .2, [.32, .50]); TT_('misterio', 'b_aviso', 'b_aviso', [.30, .24], 'nota')
 # 3. a noite do ataque: narrar
-TT_('tensao', 'c_juntos', 'c_bunker', [.34, .60]); T('suspense', A('c_mojtaba') + .05, w(22, 'ninguém') - .45, [.40, .52])
+TT_('tensao', 'c_juntos', 'c_bunker', [.34, .60]); T('suspense', A('c_mojtaba') + .05, w(22, 'Irã', 2) - .47, [.40, .52])
 TT_('tensao', 'c_resposta', 'c_golfo', [.38, .62]); T('misterio', A('c_mortos') + .05, w(28, 'morte') - .5, [.24, .30])
 T('misterio', A('c_dias') + .05, Z('c_dias') - .3, [.30, .50], 'seco')
 # 4. a bomba: explicar
@@ -136,11 +138,11 @@ def E(nome, t, nivel=0, lado=0, **k):
 # a mao: o que o plano nao conta sozinho. Os baques da bomba caem no quadro da explosao (12,8 s do filme de 2003)
 import f_i
 _boom = lambda plano, chave, vel: A(plano) + (12.8 - f_i.VT[chave]) / vel
-MAO = [('grave-cai', _boom('d_pressao', 'estouro', 1.), 2, 0, {}), ('grave-cai', _boom('m_recado', 'fim', .8), 0, 0, {}), ('ar-passa', A('a_solta') + 2.1, 2, 0, {}), ('ar-passa', A('d_saida') + .5, 0, .2, {}),
+MAO = [('grave-cai', _boom('d_pressao', 'estouro', 1.), 2, 0, {}), ('grave-cai', _boom('m_recado', 'fim', .8), 0, 0, {}), ('ar-passa', A('a_cargueiro') + w(2, 'rampa') - A('a_cargueiro') + .1, 2, 0, {}), ('grave-cai', A('a_solta') + 3.32, 1, 0, {}), ('grave-cai', w(265, 'recado') - 1.08, 0, 0, {}), ('grave-cai', w(62, 'bomba') - .08, -2, 0, {}), ('ar-passa', A('d_saida') + .5, 0, .2, {}),
        ('relogio', A('a_47') + .3, 2, .2, {}), ('relogio', w(207, 'dez') - .3, 2, 0, dict(dur=2.4))]
 for nome, t, nv, ld, k in MAO: E(nome, t, nv, ld, **k)
 def antes(b, palavra, n=1, f=.5): x = w(b, palavra, n); return (x - f, x - .06)
-CALA = [(A('a_solta') - .5, A('a_solta') + .02), (w(22, 'ninguém') - .4, t1(22) + .2), (w(28, 'morte') - .45, w(28, 'São') - .1), (A('d_pressao') + .2, _boom('d_pressao', 'estouro', 1.) - .03),
+CALA = [(A('a_solta') - .5, A('a_solta') + .02), (w(22, 'Irã', 2) - .42, t1(22) + .2), (w(28, 'morte') - .45, w(28, 'São') - .1), (A('d_pressao') + .2, _boom('d_pressao', 'estouro', 1.) - .03),
         antes(28, 'Vão'), antes(38, 'mil'), antes(52, 'não'), antes(79, 'sessenta'), antes(109, 'trinta'), antes(122, 'Durou'), antes(156, 'gente'), antes(220, 'pergunta'), (w(228, 'Pode', 2) - .4, w(228, 'E') - .1),
         antes(236, 'Gente'), antes(260, 'Quem'), antes(263, 'agressão'), (w(266, 'recado') - .45, t1(266) + .25)]
 ocupado = sorted(e['t'] for e in ef)

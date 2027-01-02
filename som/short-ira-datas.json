@@ -1,0 +1,478 @@
+{
+ "video": "short-ira-datas",
+ "canal": "dark",
+ "duracao": 65.5,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 7.645,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 8.035,
+   "de": 8.035,
+   "ate": 25.835,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 26.245,
+   "de": 26.245,
+   "ate": 37.165,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 37.455,
+   "de": 37.455,
+   "ate": 41.805,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 42.195,
+   "de": 42.195,
+   "ate": 47.78,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 48.19,
+   "de": 48.19,
+   "ate": 55.745,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 56.115,
+   "de": 56.115,
+   "ate": 61.33,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-datas/vozes/narrador.wav",
+   "em": 61.78,
+   "de": 61.78,
+   "ate": 64.335,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "estudio",
+   "de": 0.0,
+   "ate": 16.233,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 16.233,
+   "ate": 20.133,
+   "nivel": -12
+  },
+  {
+   "nome": "estudio",
+   "de": 20.133,
+   "ate": 29.467,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 29.467,
+   "ate": 34.75,
+   "nivel": -12
+  },
+  {
+   "nome": "estudio",
+   "de": 34.75,
+   "ate": 37.383,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 37.383,
+   "ate": 38.95,
+   "nivel": -12
+  },
+  {
+   "nome": "estudio",
+   "de": 38.95,
+   "ate": 56.067,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 56.067,
+   "ate": 61.717,
+   "nivel": -9
+  },
+  {
+   "nome": "estudio",
+   "de": 61.717,
+   "ate": 65.5,
+   "nivel": -3
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.05,
+   "ate": 7.917,
+   "forca": [
+    0.38,
+    0.56
+   ],
+   "marcos": [
+    3.0
+   ],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "suspense",
+   "de": 7.967,
+   "ate": 26.117,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    16.233,
+    20.133
+   ],
+   "fecho": "seco",
+   "semente": 4
+  },
+  {
+   "clima": "epoca",
+   "de": 26.167,
+   "ate": 37.333,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    29.467,
+    34.75
+   ],
+   "fecho": "seco",
+   "semente": 5
+  },
+  {
+   "clima": "tensao",
+   "de": 37.383,
+   "ate": 48.05,
+   "forca": [
+    0.38,
+    0.58
+   ],
+   "marcos": [
+    38.95,
+    42.083
+   ],
+   "fecho": "seco",
+   "semente": 2
+  },
+  {
+   "clima": "misterio",
+   "de": 48.1,
+   "ate": 61.367,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [
+    56.067
+   ],
+   "fecho": "seco",
+   "semente": 6
+  },
+  {
+   "clima": "misterio",
+   "de": 61.817,
+   "ate": 65.42,
+   "forca": [
+    0.44,
+    0.56
+   ],
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 7
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque",
+   "t": 0.085,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1.545,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 3.15,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque",
+   "t": 6.045,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "pagina",
+   "t": 8.117,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "var": 0,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 11.56,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 13.74,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque",
+   "t": 16.633,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "tecla",
+   "t": 20.225,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 23.155,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "papel",
+   "t": 26.367,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 27.49,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "ar-fino",
+   "t": 29.557,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "mouse",
+   "t": 33.42,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 35.05,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 37.68,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque",
+   "t": 39.02,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "botao",
+   "t": 40.0,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 42.233,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "trava",
+   "t": 43.535,
+   "nivel": -2,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "papel",
+   "t": 45.115,
+   "nivel": -4,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 48.25,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque",
+   "t": 49.755,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 53.695,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "grave-cai",
+   "t": 56.167,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 57.87,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque",
+   "t": 59.605,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 62.017,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 63.665,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  }
+ ],
+ "silencios": [
+  {
+   "de": 43.095,
+   "ate": 43.475
+  },
+  {
+   "de": 61.317,
+   "ate": 61.697
+  }
+ ],
+ "fim": 0.6
+}

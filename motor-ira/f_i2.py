@@ -87,8 +87,9 @@ def d_2017(q):
     return VI('v_moab2017', VT['a17'], q, VT['v17']), J(DT('13 ABR 2017', 'Nangarhar, Afeganistão'), LT('TÚNEIS DO ESTADO ISLÂMICO', 960, 800, w(q, 60, 'túneis'), t1=a, tam=60), LT('MAIS DE 90 COMBATENTES MORTOS', 960, 700, a + .2, tam=54, sub='segundo autoridades afegãs', ts=.58), LT('UM PROFESSOR E O FILHO PEQUENO', 960, 826, b_ + .6, tam=46, sub='segundo um deputado afegão', ts=.6, co=VRM))
 @P(P0('t03'), 'real')
 def d_agora(q):
-    m_ = MAPA(IRAB, q, (53.2, 32.6, 26.), (53.2, 32.9, 23.), .6); a = w(q, 62, 'Axios'); b_ = w(q, 63, 'base'); c_ = w(q, 63, 'Pentágono')
-    return m_, J(AcendePais(m_, 'IRN', 0., co=(150, 120, 60), f=.2), TI('2027', 300, 170, .2, tam=150, co=AMB), FI('OFICIAIS AMERICANOS, AO AXIOS', 960, 370, a, ('a bomba caiu de um C-130 sobre o Irã', 'alvo: uma base da Guarda Revolucionária'), co=CIN, w=1100, tam=60, tl=48), CB('NÃO CONFIRMADO', 960, 690, c_, tam=92, sub='pelo Pentágono'))
+    a = w(q, 62, 'Comando'); b_ = w(q, 62, 'bomba') - .1; c_ = q.i(63) - .12; d_ = w(q, 63, 'chegou') - .1; m_ = MAPA(IRAB, q, (51.2, 28.6, 15.), (50.9, 28.3, 9.5), .42)
+    return Passa((0, MAPA(IRAB, q, (53.2, 32.6, 26.), (53.0, 31.5, 22.), .6)), (b_, V27(16.57, q, .62, 1.25, .51)), (c_, V27(10.69, q, 1.42 / max(d_ - c_, 1.5), 1.18)), (d_, m_)), J(TI('2027', 300, 170, .2, tam=150, co=AMB, t1=b_ - .05), LT('COMANDO CENTRAL DOS EUA', 960, 430, a, tam=66, co=GOV, t1=b_ - .05), LT('CONFIRMADO', 960, 590, w(q, 62, 'confirmou'), tam=110, co=IRA_, t1=b_ - .05),
+        CC27(b_ + .05, d_ - .1), LT('O VÍDEO OFICIAL: UMA ILHA DO IRÃ', 960, 800, b_ + .6, tam=58, t1=c_ - .05), LT('A CNN COMPAROU A IMAGEM COM O MAPA', 960, 800, w(q, 63, 'comparou'), tam=58, t1=d_ - .05), De(d_, J(AcendePais(m_, 'IRN', 0., co=(150, 120, 60), f=.16))), Pulsa(m_, 'farsi', d_ + .3), Pin(m_, 'farsi', 'ILHA DE FARSI', -60, -190, w(q, 63, 'Farsi'), tam=60), LT('BASE NAVAL DA GUARDA REVOLUCIONÁRIA', 960, 810, w(q, 63, 'Guarda'), tam=56))
 TOON('t03')
 @P(I(66))
 def d_monte(q):
@@ -98,10 +99,14 @@ def d_duas(q):
     a = w(q, 66, 'catorze'); b_ = w(q, 66, 'explosivo'); c_ = w(q, 66, 'aço')
     return NOITE(), J(Anim(duas_bombas(-1, .1)), LT('MOAB', 240, 300, .1, tam=64), LT('GBU-57', 250, 620, .2, tam=64), LT('QUASE 14 TONELADAS', 1600, 620, a, tam=44), LT('EXPLOSIVO', 1060, 470, b_, tam=44, co='#e5533f'), LT('O RESTO É AÇO PRA PERFURAR', 1060, 780, c_ - .2, tam=54, co=CIN))
 @P(I(68), 'real')
-def d_b2(q): return VI('v_mop', VT['mop'], q, 1., (.5, .5, 1.05)), J(DT('ARQUIVO', 'B-2 solta uma GBU-57 em teste'), LT('USADA EM 2025, NA USINA DE FORDOW', 960, 800, w(q, 67, '2025'), tam=60))
+def d_b2(q):
+    c_ = w(q, 67, 'Nesta') - .15; m_ = MAPA(IRAB, q, (52.4, 34.2, 15.), (51.4, 34.6, 9.), .42); fo = (50.99, 34.88)
+    return Passa((0, VI('v_mop', VT['mop'], q, 1., (.5, .5, 1.05))), (c_, m_)), J(DT('ARQUIVO', 'B-2 solta uma GBU-57 em teste', .1, c_ - .05), LT('USADA EM 2025, NA USINA DE FORDOW', 960, 800, w(q, 67, '2025'), tam=60, t1=c_ - .05), De(c_, AcendePais(m_, 'IRN', 0., co=(150, 120, 60), f=.14)), Pulsa(m_, fo, w(q, 67, 'Fordow', 2)), Pin(m_, fo, 'FORDOW', -190, -170, c_ + .3, tam=60, sub='segundo o Irã, atacada de novo'), LT('COM QUAL BOMBA? AINDA NÃO SE SABE', 960, 812, w(q, 67, 'Ainda'), tam=58, co=CIN))
 @P(I(69), 'real')
 def d_porque(q):
-    f = FR('f_moabmuseu', q, (.3, .55, 1.5), (.55, .55, 1.15), .6); a = w(q, 68, 'superfície'); b_ = w(q, 68, 'agora'); return f, J(DT('2006', 'MOAB em museu, na Flórida'), LT('UMA BOMBA DE SUPERFÍCIE', 960, 300, a, tam=62), TI('POR QUE ELA, AGORA?', 960, 510, b_ - .5, tam=120, co=AMB), LT('OFICIALMENTE, NINGUÉM EXPLICOU', 960, 760, w(q, 68, 'Oficialmente'), tam=58, co=CIN))
+    a = w(q, 68, 'superfície'); b_ = w(q, 68, 'agora'); c_ = w(q, 68, 'Comando') - .25; d_ = w(q, 68, 'seiscentos') - .2
+    m_ = MAPA(IRAB, q, (53.3, 27.6, 11.5), (53.3, 27.4, 10.6), .42)
+    return Passa((0, FR('f_moabmuseu', q, (.3, .55, 1.5), (.45, .55, 1.25), .6)), (c_, m_)), J(DT('2006', 'MOAB em museu, na Flórida', .1, c_ - .05), LT('UMA BOMBA DE SUPERFÍCIE', 960, 300, a, tam=62, t1=c_ - .05), TI('POR QUE ELA, AGORA?', 960, 510, b_ - .5, tam=120, co=AMB, t1=c_ - .05), De(c_, AcendePais(m_, 'IRN', 0., co=(150, 120, 60), f=.14)), LT('COMANDO CENTRAL: ILHA USADA PRA AMEAÇAR VIZINHOS E NAVIOS', 960, 130, w(q, 68, 'ameaçar'), tam=48, co=GOV), Pin(m_, 'farsi', 'FARSI', -40, -150, c_ + .3, tam=54), Pin(m_, (56.25, 26.57), 'ESTREITO DE ORMUZ', -110, -210, w(q, 68, 'Ormuz'), tam=50), Rota(m_, CID['farsi'], (56.25, 26.57), d_ - .3, 1.0, curva=.10), LT('UNS 600 KM, PERTO DA ROTA DOS NAVIOS', 960, 812, d_ + .1, tam=56))
 @P(t0(70) - .24, 'real')
 def d_psico(q):
     return FR('f_moab', q, (.3, .6, 1.5), (.45, .5, 1.15), .5), J(DT('2003', 'a MOAB, na base de Eglin, Flórida'), LT('OUTUBRO DE 2026', 960, 300, .3, tam=58), FI('UMA FONTE, À CNN', 960, 560, w(q, 69, 'fonte'), ('a principal vantagem seria', 'o efeito psicológico'), co=CIN, w=980, tam=62, tl=56))

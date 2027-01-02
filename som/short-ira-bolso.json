@@ -1,0 +1,433 @@
+{
+ "video": "short-ira-bolso",
+ "canal": "dark",
+ "duracao": 54.8,
+ "semente": 5,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 0.08,
+   "de": 0.08,
+   "ate": 4.52,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 4.89,
+   "de": 4.89,
+   "ate": 11.105,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 11.475,
+   "de": 11.475,
+   "ate": 18.455,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 18.745,
+   "de": 18.745,
+   "ate": 24.725,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 25.135,
+   "de": 25.135,
+   "ate": 31.64,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 32.01,
+   "de": 32.01,
+   "ate": 38.265,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 38.675,
+   "de": 38.675,
+   "ate": 43.48,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "/home/claude/canal-dark/saida/short-ira-bolso/vozes/narrador.wav",
+   "em": 43.89,
+   "de": 43.89,
+   "ate": 53.63,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "mar",
+   "de": 0.0,
+   "ate": 4.817,
+   "nivel": -9
+  },
+  {
+   "nome": "mar",
+   "de": 4.817,
+   "ate": 7.15,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 7.15,
+   "ate": 11.4,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 11.4,
+   "ate": 14.867,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 14.867,
+   "ate": 25.083,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 25.083,
+   "ate": 27.95,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 27.95,
+   "ate": 46.733,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 46.733,
+   "ate": 52.333,
+   "nivel": -8
+  },
+  {
+   "nome": "estudio",
+   "de": 52.333,
+   "ate": 54.8,
+   "nivel": -3
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "tensao",
+   "de": 0.05,
+   "ate": 4.767,
+   "forca": [
+    0.42,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 3
+  },
+  {
+   "clima": "tecnico",
+   "de": 4.817,
+   "ate": 18.583,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    7.15,
+    11.4,
+    14.867
+   ],
+   "fecho": "seco",
+   "semente": 4
+  },
+  {
+   "clima": "suspense",
+   "de": 18.633,
+   "ate": 38.533,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [
+    25.083,
+    27.95,
+    31.967
+   ],
+   "fecho": "seco",
+   "semente": 5
+  },
+  {
+   "clima": "curioso",
+   "de": 38.583,
+   "ate": 46.683,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [
+    43.817
+   ],
+   "fecho": "seco",
+   "semente": 2
+  },
+  {
+   "clima": "tensao",
+   "de": 46.733,
+   "ate": 52.033,
+   "forca": [
+    0.4,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco",
+   "semente": 6
+  },
+  {
+   "clima": "misterio",
+   "de": 52.383,
+   "ate": 54.72,
+   "forca": [
+    0.46,
+    0.56
+   ],
+   "marcos": [],
+   "fecho": "nota",
+   "semente": 7
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "grave-cai",
+   "t": 0.08,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 3.1,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "botao",
+   "t": 5.167,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "botao",
+   "t": 7.505,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "baque-grao",
+   "t": 9.24,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 11.55,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 13.505,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "papel",
+   "t": 15.017,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 16.375,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "mouse",
+   "t": 18.883,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "baque-grao",
+   "t": 22.19,
+   "nivel": -4,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "baque",
+   "t": 25.233,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "ar-fino",
+   "t": 28.04,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 28.915,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 32.057,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "tecla",
+   "t": 34.595,
+   "nivel": -1,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "tecla",
+   "t": 36.845,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "ar-fino",
+   "t": 38.673,
+   "nivel": -4,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  },
+  {
+   "nome": "baque",
+   "t": 39.675,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "baque-grao",
+   "t": 40.655,
+   "nivel": -5,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1
+  },
+  {
+   "nome": "botao",
+   "t": 44.395,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
+   "nome": "papel",
+   "t": 45.815,
+   "nivel": -3,
+   "lado": -0.2,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "grave-cai",
+   "t": 46.763,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 52.483,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false,
+   "var": 2
+  }
+ ],
+ "silencios": [
+  {
+   "de": 46.333,
+   "ate": 46.713
+  },
+  {
+   "de": 51.933,
+   "ate": 52.313
+  }
+ ],
+ "fim": 0.6
+}

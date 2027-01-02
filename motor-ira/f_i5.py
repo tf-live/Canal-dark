@@ -96,7 +96,8 @@ def m_dois(q): return Mesa(), J(LT('LEMBRA DOS DOIS NÚMEROS?', 960, 800, .15, t
 def m_linha(q): return NOITE(), J(Anim(historia(ini79=w(q, 262, '1979'), ini53=w(q, 262, '1953'), y=390)), LT('RESPOSTA, PRA QUEM ATIRA', 560, 790, w(q, 263, 'resposta') - .2, tam=58), LT('AGRESSÃO, PRA QUEM RECEBE', 1390, 790, w(q, 263, 'agressão') - .2, tam=58, co=VRM))
 @P(I(266), 'real')
 def m_recado(q):
-    b_ = q.i(265); return VI('v_moab2003', VT['fim'], q, .8, (.5, .66, 1.06)), J(DT('2003', 'teste da bomba, nos Estados Unidos'), LT('TESTADA PRA DAR UM RECADO', 960, 720, w(q, 264, 'recado') - .5, tam=60), LT('QUASE 24 ANOS DEPOIS, O RECADO DE NOVO', 960, 826, b_ + .2, tam=58))
+    b_ = q.i(265) - .1; c_ = w(q, 265, 'recado') - 1.1
+    return Passa((0, VI('v_moab2003', VT['fim'], q, .8, (.5, .66, 1.06))), (b_, V27(10.69, q, 1.42 / max(c_ - b_, 1.4), 1.18)), (c_, V27(16.57, q, .7, 1.25, .51))), J(DT('2003', 'teste da bomba, nos Estados Unidos', .1, b_ - .1), LT('TESTADA PRA DAR UM RECADO', 960, 812, w(q, 264, 'recado') - .5, tam=60, t1=b_ - .1), CC27(b_ + .05), LT('QUASE 24 ANOS DEPOIS, O RECADO DE NOVO', 960, 812, b_ + .2, tam=58))
 @P(I(267), 'real')
 def m_pergunta(q):
     a = w(q, 266, 'recado'); b_ = w(q, 266, 'conta') - .8; return FR('f_26d', q, (.5, .5, 1.02), (.55, .5, 1.2), .6), J(DT('7 ABR 2026', 'Teerã'), TI('ENCERRA A BRIGA?', 960, 400, a, tam=130), TI('OU ENTRA NA CONTA?', 960, 620, b_, tam=130, co=AMB))
