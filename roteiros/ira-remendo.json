@@ -1,0 +1,86 @@
+{
+ "titulo": "EUA vs IRÃ: falas refeitas com a confirmação da madrugada",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Na primeira hora do ataque, no meio do Golfo Pérsico, um avião de carga abriu a rampa traseira.",
+   "fala_voz": "Na primeira hora do ataque, no meio do Golfo Pérsico, um avião de carga abriu a rampa traseira.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tudo aqui vale até a madrugada de 2 de janeiro de 2027, no horário de Brasília.",
+   "fala_voz": "Tudo aqui vale até a madrugada de dois de janeiro de dois mil e vinte e sete, no horário de Brasília.",
+   "pausa": 1.1,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Trump disse que a chance de ele ter morrido é de 50 por cento, talvez 70. O Irã não confirmou.",
+   "fala_voz": "Dentro dele estaria o líder supremo do Irã, Mojtaba Khamenei. Trump disse que a chance de ele ter morrido é de cinquenta por cento, talvez setenta. O Irã não confirmou.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "No Irã, a TV estatal confirmou a morte de Saeed Jalili, um dos nomes mais duros do regime. E, em Bandar Abbas, autoridades falaram em quatro mortos.",
+   "fala_voz": "No Irã, a tê vê estatal confirmou a morte de Saíd Jalíli, um dos nomes mais duros do regime. E, em Bândar Abás, autoridades falaram em quatro mortos.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E agora, 2027. O Comando Central americano confirmou: na primeira hora do ataque, a bomba caiu sobre uma ilha do Irã.",
+   "fala_voz": "E agora, dois mil e vinte e sete. O Comando Central americano confirmou: na primeira hora do ataque, a bomba caiu sobre uma ilha do Irã.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O comunicado não disse qual. A CNN comparou o vídeo oficial com o mapa e chegou à ilha de Farsi, no meio do Golfo Pérsico, onde a Guarda Revolucionária mantém uma base naval.",
+   "fala_voz": "O comunicado não disse qual. A cê ene ene comparou o vídeo oficial com o mapa e chegou à ilha de Fársi, no meio do Golfo Pérsico, onde a Guarda Revolucionária mantém uma base naval.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "A MOAB é outra coisa. É uma bomba de superfície. Por que ela, agora? O Comando Central diz que a ilha era usada pra ameaçar navios em Ormuz. Só que ela fica a uns seiscentos quilômetros do estreito.",
+   "fala_voz": "A môab é outra coisa. É uma bomba de superfície. Por que ela, agora? O Comando Central diz que a ilha era usada pra ameaçar navios em Ormuz. Só que ela fica a uns seiscentos quilômetros do estreito.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o bunker do líder supremo? A imprensa americana e israelense atribui o ataque a Israel. Trump disse que foi americano.",
+   "fala_voz": "E o bunker do líder supremo? A imprensa americana e israelense atribui o ataque a Israel. Trump disse que foi americano.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na mesma noite, a Casa Branca liberou documentos secretos, cheios de tarjas. Eles dizem que o Irã ampliou os planos de ataque no exterior.",
+   "fala_voz": "Na mesma noite, a Casa Branca liberou documentos secretos, cheios de tarjas. Eles dizem que o Irã ampliou os planos de ataque no exterior.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E que, em poucas semanas, teria material químico ou biológico pra armar um míssil. São avaliações. As provas por trás delas continuam cobertas.",
+   "fala_voz": "E que, em poucas semanas, teria material químico ou biológico pra armar um míssil. São avaliações. As provas por trás delas continuam cobertas.",
+   "pausa": 0.6,
+   "cena": 1
+  }
+ ]
+}
