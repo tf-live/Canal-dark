@@ -1,0 +1,136 @@
+[
+ {
+  "id": "f_insp3",
+  "baixado": 10109538,
+  "segundos": 1,
+  "arquivo": "f_insp3.jpg",
+  "tamanho": 1443148
+ },
+ {
+  "id": "f_viena",
+  "baixado": 2253309,
+  "segundos": 0,
+  "arquivo": "f_viena.jpg",
+  "tamanho": 1586489
+ },
+ {
+  "id": "f_domocal",
+  "baixado": 10813128,
+  "segundos": 1,
+  "arquivo": "f_domocal.jpg",
+  "tamanho": 3264648
+ },
+ {
+  "id": "f_insp4",
+  "baixado": 10478992,
+  "segundos": 1,
+  "arquivo": "f_insp4.jpg",
+  "tamanho": 1505608
+ },
+ {
+  "id": "f_viena2",
+  "baixado": 3289794,
+  "segundos": 0,
+  "arquivo": "f_viena2.jpg",
+  "tamanho": 1778653
+ },
+ {
+  "id": "v_b2hammer",
+  "versao": [
+   854,
+   480
+  ],
+  "baixado": 9627724,
+  "segundos": 0,
+  "arquivo": "v_b2hammer.webm",
+  "tamanho": 9627724
+ },
+ {
+  "id": "f_libia",
+  "baixado": 232397,
+  "segundos": 0,
+  "arquivo": "f_libia.jpg",
+  "tamanho": 232397
+ },
+ {
+  "id": "f_qom2",
+  "baixado": 11572235,
+  "segundos": 1,
+  "arquivo": "f_qom2.jpg",
+  "tamanho": 1635369
+ },
+ {
+  "id": "mapa_natanz",
+  "baixado": 779240,
+  "segundos": 2,
+  "arquivo": "mapa_natanz.jpg",
+  "tamanho": 779240
+ },
+ {
+  "id": "f_tambores",
+  "baixado": 8106096,
+  "segundos": 0,
+  "arquivo": "f_tambores.jpg",
+  "tamanho": 1316672
+ },
+ {
+  "id": "f_qom",
+  "baixado": 33044553,
+  "segundos": 1,
+  "arquivo": "f_qom.jpg",
+  "tamanho": 1943260
+ },
+ {
+  "id": "v_b2mop",
+  "versao": [
+   1920,
+   1080
+  ],
+  "baixado": 20059621,
+  "segundos": 1,
+  "arquivo": "v_b2mop.webm",
+  "tamanho": 20059621
+ },
+ {
+  "id": "f_insp1",
+  "baixado": 10559242,
+  "segundos": 1,
+  "arquivo": "f_insp1.jpg",
+  "tamanho": 1537264
+ },
+ {
+  "id": "f_cascata",
+  "baixado": 2140145,
+  "segundos": 0,
+  "arquivo": "f_cascata.jpg",
+  "tamanho": 1882693
+ },
+ {
+  "id": "f_b2verde",
+  "baixado": 904466,
+  "segundos": 0,
+  "arquivo": "f_b2verde.jpg",
+  "tamanho": 745929
+ },
+ {
+  "id": "f_insp2",
+  "baixado": 9648635,
+  "segundos": 0,
+  "arquivo": "f_insp2.jpg",
+  "tamanho": 1363000
+ },
+ {
+  "id": "f_reuniao",
+  "baixado": 23502186,
+  "segundos": 1,
+  "arquivo": "f_reuniao.jpg",
+  "tamanho": 1439957
+ },
+ {
+  "id": "f_baia",
+  "baixado": 470431,
+  "segundos": 0,
+  "arquivo": "f_baia.jpg",
+  "tamanho": 470431
+ }
+]
