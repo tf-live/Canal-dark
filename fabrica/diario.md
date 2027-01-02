@@ -242,3 +242,15 @@ Os vídeos de 27/12, 05/01 e 10/01 e os dois Shorts foram agendados à mão, com
 - **Conferir o tema contra as altas antes de produzir** (lição 1 do caderno): a pauta é de 28/12 e o ângulo "eclipse de 2/8/2027" precisa valer ainda em janeiro.
 - **Crédito é o gargalo**: 34 no vidIQ até 23/01, sem balde renovável. Um vídeo inteiro ainda cabe (2 transcrições = 10; envio, capa, rascunho, programação e conferência custam 0), mas não sobra para pesquisa à toa nem para pontuar título.
 - Pendência velha, ainda aberta: `m_ceara.jpg` está deitada 90 graus dentro do arquivo e aparece borrada, de fundo, no longo `bVUvrz-9hDA`.
+
+## 2027-01-02 — EUA vs Irã (pedido do Tiago, fora da rodada)
+
+- 02:46 | eua-vs-ira | publicado | longo `rX8fc-UH1Pk`, 30min08s, público, com capa, capítulos e aviso de conteúdo sintético. Exame e som LIBERADO.
+- 02:59 | short-ira-* | publicado | `xWEhRChsoJE` (bomba), `Pcpg73JEHnc` (datas) e `3846UC_eYr4` (bolso), públicos. Exame e som LIBERADO.
+- **Pendente**: ligar o Vídeo relacionado dos três Shorts ao longo no Studio (precisa do login do Tiago) e conferir na página pública.
+
+### Lições
+
+1. Notícia quente muda durante a produção: o Comando Central confirmou a bomba e soltou a filmagem com o filme já em render. Conferir as novidades antes do render e de novo antes de publicar.
+2. Trocar fala depois do filme pronto: `motor-ira/cola_remendo.py` emenda só as falas regravadas, em quadro inteiro, sem refazer a narração toda.
+3. Agente de exame sem web não fica preso em pedido de permissão. Os fatos vão conferidos à parte.

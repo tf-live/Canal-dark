@@ -36,7 +36,7 @@ def d_berco(q):
 @P(I(44), 'real')
 def d_saida(q):
     b_ = w(q, 42, 'paraquedas'); c_ = w(q, 42, 'solta') - .1; d_ = w(q, 43, 'guiada'); e_ = w(q, 43, 'aletas'); v = .62
-    return Passa((0, VI('v_moab2003', max(5.95, 7.85 - v * c_), q, v, lambda t: (.5, .50 + .07 * sv(c_ - .2, d_, t), 1.06))), (d_ - .1, FR('f_aletas', q, (.5, .45, 1.04), (.6, .4, 1.3), .9))), J(DT('2003', 'teste da bomba, nos Estados Unidos', .1, d_ - .15), LT('O PARAQUEDAS PUXA', 960, 690, b_, t1=d_ - .15, tam=58), LT('O BERÇO SE SOLTA', 960, 800, c_, t1=d_ - .15, tam=58), DT('2006', 'as aletas em grade da MOAB', d_), LT('GUIADA POR GPS', 960, 690, w(q, 43, 'GPS'), tam=62), LT('AS ALETAS CORRIGEM A ROTA', 960, 800, e_, tam=58))
+    return Passa((0, VI('v_moab2003', max(5.95, 7.85 - v * c_), q, v, lambda t: (.5, .50 - .04 * sv(c_ - .2, d_, t), 1.06 + .14 * sv(c_ - .6, c_ + .3, t)))), (d_ - .1, FR('f_aletas', q, (.5, .45, 1.04), (.6, .4, 1.3), .9))), J(DT('2003', 'teste da bomba, nos Estados Unidos', .1, d_ - .15), LT('O PARAQUEDAS PUXA', 960, 690, b_, t1=d_ - .15, tam=58), LT('O BERÇO SE SOLTA', 960, 800, c_, t1=d_ - .15, tam=58), DT('2006', 'as aletas em grade da MOAB', d_), LT('GUIADA POR GPS', 960, 690, w(q, 43, 'GPS'), tam=62), LT('AS ALETAS CORRIGEM A ROTA', 960, 800, e_, tam=58))
 @P(I(45), 'real')
 def d_explode(q):
     c_ = w(q, 44, 'explode'); a = w(q, 44, 'furar')
@@ -84,7 +84,7 @@ def d_14anos(q):
 @P(I(62), 'real')
 def d_2017(q):
     a = w(q, 61, 'Autoridades'); b_ = w(q, 61, 'deputado')
-    return VI('v_moab2017', VT['a17'], q, VT['v17']), J(DT('13 ABR 2017', 'Nangarhar, Afeganistão'), LT('TÚNEIS DO ESTADO ISLÂMICO', 960, 800, w(q, 60, 'túneis'), t1=a, tam=60), LT('MAIS DE 90 COMBATENTES MORTOS', 960, 700, a + .2, tam=54, sub='segundo autoridades afegãs', ts=.58), LT('UM PROFESSOR E O FILHO PEQUENO', 960, 826, b_ + .6, tam=46, sub='segundo um deputado afegão', ts=.6, co=VRM))
+    return VI('v_moab2017', VT['a17'], q, VT['v17']), J(DT('13 ABR 2017', 'Nangarhar, Afeganistão'), LT('TÚNEIS DO ESTADO ISLÂMICO', 960, 800, w(q, 60, 'túneis'), t1=a, tam=60), LT('MAIS DE 90 COMBATENTES MORTOS', 960, 700, a + .2, tam=54, sub='segundo autoridades afegãs', ts=.58), LT('UM PROFESSOR E O FILHO PEQUENO', 960, 826, b_ + .6, tam=46, sub='segundo um deputado afegão', ts=.6, co='#ff7b66'))
 @P(P0('t03'), 'real')
 def d_agora(q):
     a = w(q, 62, 'Comando'); b_ = w(q, 62, 'bomba') - .1; c_ = q.i(63) - .12; d_ = w(q, 63, 'chegou') - .1; m_ = MAPA(IRAB, q, (51.2, 28.6, 15.), (50.9, 28.3, 9.5), .42)

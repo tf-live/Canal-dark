@@ -1,7 +1,7 @@
 # ================================================================ 7. ISRAEL
 @P(P0('t06'), 'real')
 def g_terceiro(q):
-    m_ = MAPA(ORI, q, (46, 31, 38), (41, 32, 24), .45); a = w(q, 133, 'terceiro'); return m_, J(AcendePais(m_, 'IRN', .1, co=VERD, f=.25), AcendePais(m_, 'ISR', a, co=OSSO, f=.7), Pin(m_, 'telaviv', 'ISRAEL', -150, -120, w(q, 133, 'Israel'), co=ISR, tam=70), LT('EM QUASE TODA DATA, UM TERCEIRO PAÍS', 960, 800, w(q, 133, 'quase'), tam=56))
+    m_ = MAPA(ORI, q, (46, 31, 38), (41, 32, 24), .45); a = w(q, 133, 'terceiro'); return m_, J(AcendePais(m_, 'IRN', .1, co=VERD, f=.25), AcendePais(m_, 'ISR', a, co=OSSO, f=.7), Pin(m_, 'telaviv', 'ISRAEL', -150, -120, w(q, 133, 'Israel'), co=ISR, tam=70), LT('UM TERCEIRO PAÍS NESSA HISTÓRIA', 960, 800, w(q, 133, 'quase'), tam=56))
 TOON('t06')
 @P(I(136))
 def g_tres(q):

@@ -410,15 +410,23 @@
   },
   {
    "nome": "baque",
-   "t": 49.755,
+   "t": 49.605,
    "nivel": -5,
    "lado": 0,
    "cena": false,
    "var": 0
   },
   {
+   "nome": "mouse",
+   "t": 51.77,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 0
+  },
+  {
    "nome": "baque-grao",
-   "t": 53.695,
+   "t": 53.545,
    "nivel": -5,
    "lado": -0.2,
    "cena": false,

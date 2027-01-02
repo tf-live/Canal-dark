@@ -37,7 +37,7 @@ def e_1988(q):
     return f, J(DT('1988', 'o navio USS Vincennes'), LT('DERRUBOU UM AVIÃO DE PASSAGEIROS IRANIANO', 960, 800, a, t1=b_, tam=56), LT('WASHINGTON DIZ: FOI ENGANO', 560, 700, b_, t1=d_ - .1, tam=48, co=GOV), LT('O IRÃ NUNCA ACEITOU', 1400, 700, c_, t1=d_ - .1, tam=48, co=IRA_), LT('290 MORTOS', 960, 760, d_, tam=110, co=IRA_))
 @P(I(92))
 def e_603(q):
-    a = w(q, 90, 'bombas'); b_ = w(q, 91, '603'); return NOITE(), J(Anim(historia([(.1, 1983, '241 AMERICANOS', GOV, -1, 110), (.2, 1988, '290 IRANIANOS', IRA_, -1, 210), (.6, 2003, 'GUERRA DO IRAQUE', GOV, -1, 110)], y=400)), LT('BOMBAS DE BEIRA DE ESTRADA', 960, 560, a, tam=52), Num(ate(0, 603, b_, b_ + .7), 960, 700, b_, tam=130, co='#9db9ee', sub='SOLDADOS AMERICANOS, NA CONTA DO PENTÁGONO', subtam=.28))
+    a = w(q, 90, 'bombas'); b_ = w(q, 91, '603'); return NOITE(), J(Anim(historia([(.1, 1983, '241 AMERICANOS', GOV, -1, 110), (.2, 1988, '290 NO VOO 655', IRA_, 1, 75), (.6, 2003, 'GUERRA DO IRAQUE', GOV, -1, 110)], y=400)), LT('BOMBAS DE BEIRA DE ESTRADA', 960, 560, a, tam=52), Num(ate(0, 603, b_, b_ + .7), 960, 700, b_, tam=130, co='#9db9ee', sub='SOLDADOS AMERICANOS, NA CONTA DO PENTÁGONO', subtam=.28))
 @P(I(93))
 def e_mortos(q): return NOITE(), J(Anim(historia(ini53=-5., ini79=-5., y=400)), LT('CADA PAÍS GUARDOU OS SEUS MORTOS', 960, 190, w(q, 92, 'guardou'), tam=60), LT('E CONTA A PARTIR DE UM DIA DIFERENTE', 960, 790, w(q, 92, 'conta'), tam=58))
 @P(P0('t04'), 'real')
@@ -93,7 +93,7 @@ TOON('t05')
 @P(I(116), 'real')
 def f_corredor(q):
     m_ = MAPA(HOR, q, (56., 26.3, 11), (56.3, 26.3, 7.5), .25); a = w(q, 115, 'corredor'); b_ = w(q, 115, 'quinto') - .3
-    return m_, J(Rota(m_, (53.2, 26.0), (56.5, 26.52), a, 1., co=AMB, curva=-.10), Rota(m_, (56.5, 26.52), (58.6, 24.9), a + .8, 1., co=AMB, curva=-.18), Pin(m_, (54.2, 28.2), 'IRÃ', 40, -60, .3, co=IRA_, tam=56, raio=4), Pin(m_, (56.5, 26.52), 'ORMUZ', 190, 90, a, tam=52), LT('1 EM CADA 5 BARRIS DO MUNDO PASSAVA AQUI', 960, 800, b_, tam=58))
+    return m_, J(Rota(m_, (53.2, 26.0), (56.5, 26.52), a, 1., co=AMB, curva=-.10), Rota(m_, (56.5, 26.52), (58.6, 24.9), a + .8, 1., co=AMB, curva=.18), Pin(m_, (54.6, 27.35), 'IRÃ', 40, -60, .3, co=IRA_, tam=56, raio=4), Pin(m_, (56.5, 26.52), 'ORMUZ', 190, 90, a, tam=52), LT('1 EM CADA 5 BARRIS DO MUNDO PASSAVA AQUI', 960, 800, b_, tam=58))
 @P(I(118), 'real')
 def f_120(q):
     a = w(q, 116, 'cento'); b_ = w(q, 117, 'maior'); f = BO('f_petro2', q, .42); return f, J(Num(ate(70, 120, a - .4, a + .6), 960, 320, a - .4, tam=280, sub='DÓLARES O BARRIL', subtam=.2, fmt=lambda n: f'+{int(round(n))}' if n > 119 else f'{int(round(n))}'), LT('A MAIOR INTERRUPÇÃO DE OFERTA DA HISTÓRIA DO PETRÓLEO', 960, 710, b_, tam=54, sub='segundo a Agência Internacional de Energia', ts=.6))
@@ -113,10 +113,10 @@ def f_baixo(q):
     f = FR('f_navio_sol', q, (.5, .5, 1.02), (.5, .5, 1.22), 1.); return f, J(Cal(7, 9, .3, 4.), LT('FOTO: NAVIO AMERICANO EM ORMUZ, 2005', 1460, 836, .2, tam=32, co=CIN), LT('GUERRA EM FOGO BAIXO', 960, 300, w(q, 126, 'guerra'), tam=70), LT('O BLOQUEIO VOLTOU', 960, 560, w(q, 126, 'bloqueio') - .2, tam=54), LT('PETROLEIROS ATACADOS', 960, 660, w(q, 126, 'Petroleiros'), tam=54), LT('+9 MIL SOLDADOS AMERICANOS NA REGIÃO', 960, 770, w(q, 126, 'Nove'), tam=54, co=GOV))
 @P(I(129), 'real')
 def f_urnas(q):
-    b0 = q.i(128) - .1; return Passa((0, FR('f_vota', q, (.5, .5, 1.02), (.5, .45, 1.25), .85)), (b0, FR('f_capitolio2', q, (.5, .5, 1.02), (.5, .42, 1.25), .7))), J(Cal(10), LT('O PARTIDO DE TRUMP PERDE O CONGRESSO', 960, 620, w(q, 127, 'perdeu'), tam=62), FI('J. D. VANCE, O VICE', 960, 780, w(q, 128, 'vice') if False else q.i(128) + .3, ('ligou a derrota à impopularidade da guerra',), co=GOV, w=1000, tam=52, tl=44, letra='#ffffff'))
+    b0 = q.i(128) - .1; return Passa((0, FR('f_vota', q, (.5, .5, 1.02), (.5, .45, 1.25), .85)), (b0, FR('f_capitolio2', q, (.5, .5, 1.02), (.5, .42, 1.25), .7))), J(Cal(10), LT('FOTO: MINNEAPOLIS, 2020', 1560, 190, .2, t1=b0 - .05, tam=34, co=CIN), LT('O PARTIDO DE TRUMP PERDE O CONGRESSO', 960, 620, w(q, 127, 'perdeu'), tam=62), FI('J. D. VANCE, O VICE', 960, 780, w(q, 128, 'vice') if False else q.i(128) + .3, ('ligou a derrota à impopularidade da guerra',), co=GOV, w=1000, tam=52, tl=44, letra='#ffffff'))
 @P(I(131), 'real')
 def f_oito(q):
-    f = BO('f_petro1', q, .42); a = w(q, 129, 'oito'); return f, J(Cal(11), Num(lambda t: 8, 960, 380, a, tam=300, sub='PETROLEIROS ATINGIDOS NUM SÓ DIA', subtam=.19, fmt=lambda n: '8'), LT('FONTES DE SEGURANÇA MARÍTIMA, À REUTERS', 960, 730, w(q, 129, 'fontes'), tam=46, co=CIN), LT('O MAIOR NÚMERO DESDE O COMEÇO DA GUERRA', 960, 826, w(q, 130, 'maior'), tam=50))
+    f = BO('f_petro1', q, .42); a = w(q, 129, 'oito'); return f, J(Cal(11), Num(lambda t: 8, 960, 380, a, tam=300, sub='PETROLEIROS, PELO MENOS, NUM SÓ DIA', subtam=.19, fmt=lambda n: '8'), LT('FONTES DE SEGURANÇA MARÍTIMA, À REUTERS', 960, 730, w(q, 129, 'fontes'), tam=46, co=CIN), LT('O MAIOR NÚMERO DESDE O COMEÇO DA GUERRA', 960, 826, w(q, 130, 'maior'), tam=50))
 @P(I(133))
 def f_31(q):
     a = w(q, 131, '31'); b_ = w(q, 131, 'iminente') - .2; c_ = w(q, 132, 'mesma'); return Mesa(), J(dia('DEZEMBRO', 31, '2026', 440, 430, a, esc=1.25, giro=-3.), FI('TRUMP, AOS REPÓRTERES', 1260, 280, w(q, 131, 'respondeu'), ('um ataque “não era iminente”',), co=GOV, w=980, tam=58, tl=52, letra='#ffffff', giro=1.), FI('UM FUNCIONÁRIO, AO AXIOS', 1260, 590, w(q, 132, 'mesma') - 1.0, ('na mesma noite, ele decidiu', 'atacar de novo'), co=CIN, w=980, tam=58, tl=52, giro=-1.))

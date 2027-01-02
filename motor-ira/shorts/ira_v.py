@@ -75,13 +75,13 @@ def doc(titulo='ACORDO', sub='compras experimentais', linhas=('Pentágono e Spac
 
 class VF:
     """video deitado na tela em pe: faixa nitida (z = quanto a faixa cresce) e, em volta, ele mesmo escuro e fora de foco. yc = altura do meio da faixa"""
-    def __init__(s, arq, ini, q, vel=1., z=1.3, yc=800, cx=.5, brilho=1., corta=0):
+    def __init__(s, arq, ini, q, vel=1., z=1.3, yc=800, cx=.5, brilho=1., corta=0, corta_pe=0):
         """corta = quantos pontos do alto da faixa ficam de fora (codigo de tempo, selo)"""
-        s.v = B.Video(arq, ini, q.dur, vel, (.5, .5, 1.), larg=1280); s.p = (z, yc, cx, brilho, corta)
+        s.v = B.Video(arq, ini, q.dur, vel, (.5, .5, 1.), larg=1280); s.p = (z, yc, cx, brilho, corta, corta_pe)
     def __call__(s, t):
-        z, yc, cx, br, ct = s.p; s.v(t); im = s.v.q; h, w = im.shape[:2]; e = W / w * z; hb = int(h * e); f = cv2.resize(cv2.GaussianBlur(cv2.resize(im[:, int(w * .30):int(w * .70)], (W // 12, H // 12), interpolation=cv2.INTER_AREA), (0, 0), 6), (W, H), interpolation=cv2.INTER_CUBIC)
+        z, yc, cx, br, ct, cb = s.p; s.v(t); im = s.v.q; h, w = im.shape[:2]; e = W / w * z; hb = int(h * e); f = cv2.resize(cv2.GaussianBlur(cv2.resize(im[:, int(w * .30):int(w * .70)], (W // 12, H // 12), interpolation=cv2.INTER_AREA), (0, 0), 6), (W, H), interpolation=cv2.INTER_CUBIC)
         f = cv2.convertScaleAbs(f, alpha=.42); M_ = np.float32([[e, 0, W / 2 - cx * w * e], [0, e, yc - .5 * h * e]]); o = cv2.warpAffine(im, M_, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
-        y = np.arange(H, dtype=np.float32); k = np.clip(np.minimum(y - (yc - hb / 2 + ct), yc + hb / 2 - y) / 70, 0, 1)[:, None, None]; r = f * (1 - k) + o * k
+        y = np.arange(H, dtype=np.float32); k = np.clip(np.minimum(y - (yc - hb / 2 + ct), yc + hb / 2 - cb - y) / 70, 0, 1)[:, None, None]; r = f * (1 - k) + o * k
         return np.clip(r * br, 0, 255).astype(np.uint8)
 def VC(arq, ini, q, vel=1., rec=(.5, .5, 1.), **k):
     """video enchendo a tela em pe (corta os lados)"""

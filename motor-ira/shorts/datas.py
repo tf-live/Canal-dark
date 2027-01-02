@@ -23,7 +23,7 @@ def discorda(q):
 @S.plano(d2, d3)
 def trump(q):
     b = q.t(1, 'mil') - .1
-    return MESA('noite'), J(DIA('JANEIRO', 1, '2027', 540, 420, .1, esc=1.35, giro=-3., t1=q.t(1, 'quarenta') - .12), LV('O PRESIDENTE DOS EUA CITOU', 260, q.t(1, 'citou') - .1, tam=50, co=GOV), TV('47 ANOS', 520, q.t(1, 'quarenta') - .08, tam=250, co=AZ47), TV('DESDE 1979', 800, b, tam=130))
+    return MESA('noite'), J(DIA('JANEIRO', 1, '2027', 540, 420, .1, esc=1.35, giro=-3., t1=q.t(1, 'citou') - .15), LV('O PRESIDENTE DOS EUA CITOU', 260, q.t(1, 'citou') - .1, tam=50, co=GOV), TV('47 ANOS', 520, q.t(1, 'quarenta') - .08, tam=250, co=AZ47), TV('DESDE 1979', 800, b, tam=130))
 @S.plano(d3, d4)
 def embaixada(q):
     return FF('f_79a', q, (.30, .45, 1.10), (.27, .40, 1.28), y0=420, y1=1180), J(CARI(quando='NOVEMBRO DE 1979', sub='embaixada dos Estados Unidos em Teerã', co=CIN), TV('ESTUDANTES IRANIANOS\nINVADEM A EMBAIXADA', 1090, .35, tam=72))
@@ -53,12 +53,12 @@ def teoria(q):
     return BO('f_53c', q, .30, 9.), J(TV('TEORIA DA\nCONSPIRAÇÃO?', 430, .1, tam=120), CV('NÃO', 720, a, tam=190, giro=-5.), LV('A PRÓPRIA CIA RECONHECEU', 960, b, sub='em 2013, sessenta anos depois', tam=52, co=GOV))
 @S.plano(d11, d12)
 def conta(q):
-    a = q.t(5, 'mil') - .1; b = q.t(5, 'mil', 2) - .1
-    return MESA('noite'), J(Anim(barras(a, b)), TV('DESDE 1979', 830, a + .15, tam=58, x=640), TV('DESDE 1953', 660, b + .15, tam=58, x=540), LV('TRUMP', 950, a, tam=56, co=AZ47), LV('GOVERNO DO IRÃ', 520, b, tam=56, co=VD73), TV('2027', 400, .1, tam=90, x=880))
+    a = .15; b = q.t(5, 'governo') - .1; c = q.t(5, 'mil') - .1; d = q.t(5, 'mil', 2) - .1
+    return MESA('noite'), J(Anim(barras(a, b)), TV('DESDE 1979', 830, c, tam=58, x=640), TV('DESDE 1953', 660, d, tam=58, x=540), LV('TRUMP', 950, a, tam=56, co=AZ47), LV('GOVERNO DO IRÃ', 520, b, tam=56, co=VD73), TV('2027', 400, .1, tam=84, x=840))
 @S.plano(d12, d13)
 def espelho(q):
     a = q.t(6, 'resposta') - .15; b = q.t(6, 'agressão') - .15
-    return VF('v_tomahawk2027', 1.0, q, .55, 1.5, yc=800), J(CARI(quando='1º JAN 2027', sub='navio dos EUA na abertura do ataque'), TV('RESPOSTA, PRA QUEM ATIRA', 480, a, tam=78), TV('AGRESSÃO,\nPRA QUEM RECEBE', 1080, b, tam=84, co='#ff6a55'))
+    return VF('v_tomahawk2027', 1.0, q, .55, 1.5, yc=800), J(CARI(quando='1º JAN 2027', sub='navio dos EUA na abertura do ataque'), TV('RESPOSTA,\nPRA QUEM ATIRA', 500, a, tam=84), TV('AGRESSÃO,\nPRA QUEM RECEBE', 1080, b, tam=84, co='#ff6a55'))
 @S.plano(d13, TOT)
 def fim(q):
     a = q.t(7, 'quando') - .2

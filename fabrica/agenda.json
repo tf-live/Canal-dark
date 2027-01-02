@@ -53,6 +53,16 @@
       "motor": "motor-meridian"
     },
     {
+      "dia": "2027-01-02",
+      "tema": "EUA vs Irã: a Mãe de Todas as Bombas e como chegamos até aqui",
+      "estado": "publicado",
+      "arquivo": "roteiros/eua-vs-ira.json",
+      "youtube": "rX8fc-UH1Pk",
+      "nota": "PEDIDO DO TIAGO em 01/01/2027, em conversa à parte (fora da lista da fábrica). 30min08s, legendado, sem Libras e sem imagem de Trump. Ordem dele às 23h41 e 23h44: subir direto e público, com 3 Shorts. Exame final com 4 travas, consertadas; reexame LIBERADO; som LIBERADO. O roteiro narrado de verdade está em motor-ira/roteiro-final.json (20 falas regravadas). PRODUZIDO NAQUELA CONVERSA: a rodada automática não mexe.",
+      "publicado_em": "2027-01-02T02:46:00-03:00",
+      "motor": "motor-ira"
+    },
+    {
       "dia": "2027-01-05",
       "tema": "5 bichos que a ciência demorou séculos pra achar",
       "estado": "agendado",
@@ -189,6 +199,36 @@
       "nota": "Publicado com o ok do Tiago ('Publica tudo', 01/01/2027 18h05), público. Exame com 2 travas, consertos e reexame LIBERADO por agente separado; som LIBERADO. Vídeo relacionado ligado ao longo lAoPXLQ0SfM no Studio e visto na página pública do Short no mesmo dia.",
       "publicado_em": "2027-01-01T18:05:00-03:00",
       "relacionado_conferido": "2027-01-01"
+    },
+    {
+      "dia": "2027-01-02",
+      "tema": "A filmagem da Mãe de Todas as Bombas caindo no Irã",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-ira-bomba.json",
+      "youtube": "xWEhRChsoJE",
+      "pai": "rX8fc-UH1Pk",
+      "nota": "Publicado por ordem do Tiago (01/01 23h44), público. Exame e som LIBERADO. FALTA ligar o Vídeo relacionado ao longo no Studio: depende do login dele no navegador.",
+      "publicado_em": "2027-01-02T02:59:00-03:00"
+    },
+    {
+      "dia": "2027-01-02",
+      "tema": "EUA vs Irã: 47 ou 73 anos? Quando essa briga começou",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-ira-datas.json",
+      "youtube": "Pcpg73JEHnc",
+      "pai": "rX8fc-UH1Pk",
+      "nota": "Publicado por ordem do Tiago (01/01 23h44), público. Exame e som LIBERADO. FALTA ligar o Vídeo relacionado ao longo no Studio: depende do login dele no navegador.",
+      "publicado_em": "2027-01-02T02:59:00-03:00"
+    },
+    {
+      "dia": "2027-01-02",
+      "tema": "A guerra no Irã pode mexer no preço da sua comida",
+      "estado": "publicado",
+      "arquivo": "roteiros/short-ira-bolso.json",
+      "youtube": "3846UC_eYr4",
+      "pai": "rX8fc-UH1Pk",
+      "nota": "Publicado por ordem do Tiago (01/01 23h44), público. Exame e som LIBERADO. FALTA ligar o Vídeo relacionado ao longo no Studio: depende do login dele no navegador.",
+      "publicado_em": "2027-01-02T02:59:00-03:00"
     }
   ],
   "ja_feitos": [

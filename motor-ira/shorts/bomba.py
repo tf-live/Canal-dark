@@ -7,7 +7,7 @@ d1 = L.corte(p(0, 'Na')); d2 = t0(1) - .14; d3 = t0(2) - .14; d4 = t0(3) - .14; 
 B27 = lambda **k: CARI(**k)
 @S.plano(0, d1)
 def abre(q):
-    return VC(M7, 16.57, q, 2.9 / max(q.dur, 2.9), (.385, .54, 1.16)), J(B27(), TV('FILMAGEM REAL', 1120, q.t(0, 'real') - .25, tam=110, co=AMB))
+    return VC(M7, 16.80, q, 2.65 / max(q.dur, 2.65), (.385, .54, 1.16)), J(B27(), TV('FILMAGEM REAL', 1120, q.t(0, 'real') - .25, tam=110, co=AMB))
 @S.plano(d1, d2)
 def solta(q):
     b = q.t(0, 'avião') - .2; c = q.t(0, 'solta') - .15
@@ -38,16 +38,16 @@ def ar(q):
 def assusta(q):
     a = q.t(5, 'usar') - .3; b = q.t(5, 'dois') - .1 if False else q.t(5, 'quando') - 1.0; c = q.t(5, 'arma') - .15
     d = q.t(5, 'próprio') - .25
-    return Pas((0, FF('f_moab', q, (.42, .55, 1.0), (.34, .55, 1.14), y0=430, y1=1180)), (d, VF('v_moab2003', 9.95, q, 1.85 / (q.dur - d), 1.55, yc=800, corta=120))), J(CARI(quando='2003', sub='a MOAB na base de Eglin, Flórida', co=CIN, t1=d - .03), CARI(quando='2003', sub='teste nos Estados Unidos', co=CIN, t0=d), TV('PRA QUE USAR?', 470, a, tam=110, t1=b - .05), LV('SECRETÁRIO DE DEFESA DOS EUA', 440, q.t(5, 'secretário') - .1, tam=48, co=GOV), TV('ARMA PSICOLÓGICA', 1120, c, tam=92, co=AMB))
+    return Pas((0, FF('f_moab', q, (.42, .55, 1.0), (.34, .55, 1.14), y0=430, y1=1180)), (d, VF('v_moab2003', 9.95, q, 1.85 / (q.dur - d), 1.55, yc=800, corta=120, corta_pe=130))), J(CARI(quando='2003', sub='a MOAB na base de Eglin, Flórida', co=CIN, t1=d - .03), CARI(quando='2003', sub='teste nos Estados Unidos', co=CIN, t0=d), TV('PRA QUE USAR?', 470, a, tam=110, t1=b - .05), LV('SECRETÁRIO DE DEFESA DOS EUA', 440, q.t(5, 'secretário') - .1, tam=48, co=GOV), TV('ARMA PSICOLÓGICA', 1120, c, tam=92, co=AMB))
 @S.plano(d9, d10)
 def afeg(q):
-    return VF('v_moab2017', 4.9, q, 1.1, 1.5, yc=800), J(CARI(quando='ABRIL DE 2017', sub='Afeganistão: a única vez em combate', co=CIN), TV('SÓ UMA VEZ', 1130, q.t(6, 'uma') - .15, tam=110))
+    return VF('v_moab2017', 4.9, q, 1.1, 1.5, yc=800), J(CARI(quando='ABRIL DE 2017', sub='Afeganistão: o primeiro uso em combate', co=CIN), TV('SÓ UMA VEZ\nATÉ ENTÃO', 1085, q.t(6, 'uma') - .15, tam=92))
 @S.plano(d10, d11)
 def alvo(q):
     a = q.t(7, 'Guarda') - .15; b = q.t(7, 'ameaçava') - .15
-    return VC(M7, 10.69, q, 1.4 / max(q.dur, 1.4), (.45, .57, 1.28)), J(B27(), LV('OS ESTADOS UNIDOS DIZEM', 440, .15, tam=52, co=GOV), TV('O ALVO ERA A GUARDA\nREVOLUCIONÁRIA', 560, a, tam=74), TV('QUE AMEAÇAVA NAVIOS', 1130, b, tam=72, co=AMB))
+    return VC(M7, 10.69, q, 1.4 / max(q.dur, 1.4), (.45, .57, 1.28)), J(B27(), LV('OS ESTADOS UNIDOS DIZEM', 440, .15, tam=52, co=GOV), TV('O ALVO ERA A GUARDA\nREVOLUCIONÁRIA', 605, a, tam=74), TV('QUE AMEAÇAVA NAVIOS', 1130, b, tam=72, co=AMB))
 @S.plano(d11, TOT)
 def fim(q):
     a = q.t(7, 'encerra') - .15; b = q.t(7, 'aumenta') - .2
-    return VC(M7, 16.57, q, .62, (.385, .54, 1.16)), J(B27(), TV('ENCERRA A GUERRA?', 470, a, tam=92), TV('OU AUMENTA A CONTA?', 1120, b, tam=84, co=AMB))
+    return VC(M7, 16.80, q, .6, (.385, .54, 1.16)), J(B27(), TV('ENCERRA A GUERRA?', 470, a, tam=92), TV('OU AUMENTA A CONTA?', 1120, b, tam=84, co=AMB))
 if __name__ == '__main__': roda(S)

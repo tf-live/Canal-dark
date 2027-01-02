@@ -50,7 +50,7 @@ def c_alvos(q):
 @P(I(21), 'real')
 def c_guarda(q):
     f = FR('f_b1', q, (.45, .5, 1.02), (.55, .5, 1.2)); a = w(q, 19, 'Guarda')
-    return f, J(DT('ABRIL DE 2026', 'B-1B em base do Comando Central'), FI('COMANDO CENTRAL DOS EUA', 620, 640, w(q, 19, 'Comando'), ('“grandes operações de combate”',), co=GOV, w=800, tam=58, tl=44, letra='#ffffff'), FI('GUARDA REVOLUCIONÁRIA', 1420, 660, a, ('tropa de elite do regime', 'responde ao líder supremo'), co=IRA_, w=720, tam=56, tl=42, letra='#ffffff'))
+    return f, J(DT('ABRIL DE 2026', 'B-1B em base de apoio ao Comando Central'), FI('COMANDO CENTRAL DOS EUA', 620, 640, w(q, 19, 'Comando'), ('“grandes operações de combate”',), co=GOV, w=800, tam=58, tl=44, letra='#ffffff'), FI('GUARDA REVOLUCIONÁRIA', 1420, 660, a, ('tropa de elite do regime', 'responde ao líder supremo'), co=IRA_, w=720, tam=56, tl=42, letra='#ffffff'))
 @P(t0(22) - .24, 'real')
 def c_bunker(q):
     m_ = MAPA(IRAB, q, (55.5, 33.6, 20.), (58.6, 35.6, 12.), .5); a = w(q, 21, 'bunker')
