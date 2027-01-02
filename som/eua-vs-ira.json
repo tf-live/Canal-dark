@@ -1,0 +1,6863 @@
+{
+ "video": "eua-vs-ira",
+ "canal": "dark",
+ "duracao": 1763.41,
+ "semente": 47,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 9.395,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 10.817,
+   "de": 9.657,
+   "ate": 17.91,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 19.501,
+   "de": 18.141,
+   "ate": 27.281,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 28.938,
+   "de": 27.348,
+   "ate": 33.136,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 35.071,
+   "de": 33.331,
+   "ate": 36.819,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 39.14,
+   "de": 37.04,
+   "ate": 42.641,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 45.053,
+   "de": 42.763,
+   "ate": 46.78,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 49.467,
+   "de": 46.977,
+   "ate": 52.643,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_01.mp3",
+   "em": 55.706,
+   "de": 52.736,
+   "ate": 56.72,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_02.mp3",
+   "em": 65.07,
+   "de": 0.0,
+   "ate": 3.12,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 68.87,
+   "de": 0.0,
+   "ate": 7.23,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 76.407,
+   "de": 7.387,
+   "ate": 11.135,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 80.473,
+   "de": 11.263,
+   "ate": 15.166,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 84.696,
+   "de": 15.296,
+   "ate": 21.874,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 91.879,
+   "de": 22.119,
+   "ate": 25.652,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 95.647,
+   "de": 25.857,
+   "ate": 31.378,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 103.047,
+   "de": 31.777,
+   "ate": 40.094,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 111.966,
+   "de": 40.256,
+   "ate": 46.436,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 118.407,
+   "de": 46.547,
+   "ate": 52.758,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 124.946,
+   "de": 52.896,
+   "ate": 58.686,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 130.942,
+   "de": 58.862,
+   "ate": 63.724,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 136.294,
+   "de": 63.854,
+   "ate": 70.012,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_03.mp3",
+   "em": 142.724,
+   "de": 70.134,
+   "ate": 77.917,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 22
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-vs-ira/parte_04.mp3",
+   "em": 151.191,
+   "de": 0.001,
+   "ate": 1.588,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 153.474,
+   "de": 0.004,
+   "ate": 5.867,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 159.654,
+   "de": 6.034,
+   "ate": 11.619,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 25
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 165.547,
+   "de": 11.777,
+   "ate": 18.302,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 172.448,
+   "de": 18.398,
+   "ate": 23.628,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 177.937,
+   "de": 23.697,
+   "ate": 31.205,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 186.029,
+   "de": 31.349,
+   "ate": 37.238,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 193.723,
+   "de": 37.523,
+   "ate": 39.103,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 195.917,
+   "de": 39.277,
+   "ate": 43.051,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 199.981,
+   "de": 43.191,
+   "ate": 51.167,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 208.289,
+   "de": 51.309,
+   "ate": 58.405,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 216.005,
+   "de": 58.665,
+   "ate": 67.208,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_05.mp3",
+   "em": 224.79,
+   "de": 67.26,
+   "ate": 75.158,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_06.mp3",
+   "em": 233.41,
+   "de": 0.0,
+   "ate": 1.6,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 235.69,
+   "de": 0.0,
+   "ate": 10.153,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 246.139,
+   "de": 10.259,
+   "ate": 15.756,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 251.957,
+   "de": 15.887,
+   "ate": 20.486,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 257.332,
+   "de": 21.102,
+   "ate": 26.524,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 263.156,
+   "de": 26.616,
+   "ate": 34.202,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 271.161,
+   "de": 34.351,
+   "ate": 39.474,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 276.701,
+   "de": 39.581,
+   "ate": 46.047,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 284.381,
+   "de": 46.581,
+   "ate": 54.372,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 292.382,
+   "de": 54.472,
+   "ate": 60.082,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 298.566,
+   "de": 60.176,
+   "ate": 64.896,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 303.597,
+   "de": 64.977,
+   "ate": 70.909,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 310.114,
+   "de": 71.494,
+   "ate": 80.319,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 319.28,
+   "de": 80.43,
+   "ate": 86.789,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 325.976,
+   "de": 86.976,
+   "ate": 92.762,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 332.137,
+   "de": 92.867,
+   "ate": 102.271,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 341.81,
+   "de": 102.35,
+   "ate": 104.233,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 344.534,
+   "de": 104.954,
+   "ate": 113.824,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 353.794,
+   "de": 113.904,
+   "ate": 121.533,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 361.843,
+   "de": 121.63,
+   "ate": 125.533,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 366.319,
+   "de": 125.706,
+   "ate": 132.926,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 374.244,
+   "de": 133.071,
+   "ate": 139.56,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 380.95,
+   "de": 139.667,
+   "ate": 147.806,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 389.5,
+   "de": 148.097,
+   "ate": 158.152,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_07.mp3",
+   "em": 399.69,
+   "de": 158.257,
+   "ate": 163.6,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 60
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_08.mp3",
+   "em": 405.463,
+   "de": 0.0,
+   "ate": 9.435,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_08.mp3",
+   "em": 415.357,
+   "de": 9.774,
+   "ate": 18.698,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_08.mp3",
+   "em": 424.635,
+   "de": 18.942,
+   "ate": 28.311,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-vs-ira/parte_09.mp3",
+   "em": 434.613,
+   "de": 0.0,
+   "ate": 4.88,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 440.173,
+   "de": 0.0,
+   "ate": 9.005,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 449.601,
+   "de": 9.118,
+   "ate": 16.864,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 457.783,
+   "de": 16.99,
+   "ate": 22.221,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 67
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 463.8,
+   "de": 22.447,
+   "ate": 30.414,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 472.092,
+   "de": 30.589,
+   "ate": 39.402,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 481.315,
+   "de": 39.502,
+   "ate": 44.896,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 487.31,
+   "de": 45.097,
+   "ate": 48.712,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 491.26,
+   "de": 48.817,
+   "ate": 53.07,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 495.93,
+   "de": 53.177,
+   "ate": 56.721,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 501.294,
+   "de": 56.941,
+   "ate": 62.228,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 506.979,
+   "de": 62.506,
+   "ate": 68.342,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 512.963,
+   "de": 68.46,
+   "ate": 75.133,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 519.913,
+   "de": 75.22,
+   "ate": 80.882,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 77
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 525.921,
+   "de": 80.958,
+   "ate": 87.623,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 532.855,
+   "de": 87.662,
+   "ate": 91.343,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 536.944,
+   "de": 91.471,
+   "ate": 98.9,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 544.583,
+   "de": 99.0,
+   "ate": 101.108,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 547.251,
+   "de": 101.228,
+   "ate": 104.004,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 550.732,
+   "de": 104.189,
+   "ate": 115.76,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 562.683,
+   "de": 115.87,
+   "ate": 121.283,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 84
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 568.757,
+   "de": 121.424,
+   "ate": 124.457,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 85
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 572.079,
+   "de": 124.546,
+   "ate": 134.793,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 86
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 582.594,
+   "de": 134.871,
+   "ate": 138.805,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 87
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 586.961,
+   "de": 138.968,
+   "ate": 146.989,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 88
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 595.373,
+   "de": 147.07,
+   "ate": 152.281,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 89
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_10.mp3",
+   "em": 602.093,
+   "de": 152.43,
+   "ate": 158.96,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 90
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_11.mp3",
+   "em": 609.053,
+   "de": 0.0,
+   "ate": 5.596,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 91
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_11.mp3",
+   "em": 615.35,
+   "de": 5.977,
+   "ate": 11.401,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 92
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_11.mp3",
+   "em": 621.367,
+   "de": 11.634,
+   "ate": 15.421,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 93
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_12.mp3",
+   "em": 625.853,
+   "de": 0.0,
+   "ate": 2.72,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 94
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 629.258,
+   "de": 0.005,
+   "ate": 6.868,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 95
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 636.817,
+   "de": 7.204,
+   "ate": 14.95,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 96
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 644.758,
+   "de": 15.115,
+   "ate": 21.218,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 97
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 651.133,
+   "de": 21.49,
+   "ate": 27.875,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 98
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 657.943,
+   "de": 28.18,
+   "ate": 34.232,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 99
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 664.374,
+   "de": 34.461,
+   "ate": 38.109,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 100
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 668.502,
+   "de": 38.109,
+   "ate": 47.003,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 101
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 677.92,
+   "de": 47.217,
+   "ate": 49.377,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 102
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 680.765,
+   "de": 49.782,
+   "ate": 57.625,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 103
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 689.177,
+   "de": 57.924,
+   "ate": 67.876,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 104
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 699.5,
+   "de": 68.137,
+   "ate": 76.696,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 105
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 708.646,
+   "de": 76.883,
+   "ate": 82.451,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 106
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 715.86,
+   "de": 82.697,
+   "ate": 91.281,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 107
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 724.743,
+   "de": 91.39,
+   "ate": 101.211,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 108
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 734.886,
+   "de": 101.383,
+   "ate": 104.333,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 109
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 738.669,
+   "de": 104.646,
+   "ate": 110.928,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 110
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 745.483,
+   "de": 111.15,
+   "ate": 121.637,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 111
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 756.726,
+   "de": 121.833,
+   "ate": 127.317,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 112
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_13.mp3",
+   "em": 762.66,
+   "de": 127.457,
+   "ate": 131.174,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 113
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-vs-ira/parte_14.mp3",
+   "em": 767.097,
+   "de": 0.014,
+   "ate": 2.318,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 114
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 770.113,
+   "de": 0.03,
+   "ate": 5.774,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 115
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 776.21,
+   "de": 5.977,
+   "ate": 9.866,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 116
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 780.405,
+   "de": 10.022,
+   "ate": 16.314,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 117
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 787.371,
+   "de": 16.668,
+   "ate": 20.018,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 118
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 790.909,
+   "de": 20.206,
+   "ate": 26.407,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 119
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 797.46,
+   "de": 26.607,
+   "ate": 32.786,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 120
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 803.855,
+   "de": 32.892,
+   "ate": 40.197,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 121
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 811.585,
+   "de": 40.422,
+   "ate": 42.098,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 122
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 813.852,
+   "de": 42.289,
+   "ate": 47.954,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 123
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 819.835,
+   "de": 48.082,
+   "ate": 54.481,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 124
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 826.554,
+   "de": 54.651,
+   "ate": 58.126,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 125
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 830.45,
+   "de": 58.347,
+   "ate": 67.514,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 126
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 840.241,
+   "de": 67.738,
+   "ate": 73.431,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 127
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 846.237,
+   "de": 73.544,
+   "ate": 79.236,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 128
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 852.384,
+   "de": 79.411,
+   "ate": 87.436,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 129
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 860.676,
+   "de": 87.513,
+   "ate": 90.375,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 130
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 864.146,
+   "de": 90.543,
+   "ate": 96.627,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 131
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 870.539,
+   "de": 96.786,
+   "ate": 103.603,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 132
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_15.mp3",
+   "em": 879.2,
+   "de": 103.927,
+   "ate": 110.441,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 133
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-vs-ira/parte_16.mp3",
+   "em": 886.433,
+   "de": 0.0,
+   "ate": 2.96,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 134
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 890.077,
+   "de": 0.004,
+   "ate": 3.758,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 135
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 894.535,
+   "de": 4.182,
+   "ate": 12.666,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 136
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 903.24,
+   "de": 12.857,
+   "ate": 15.586,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 137
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 906.31,
+   "de": 15.737,
+   "ate": 21.411,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 138
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 912.433,
+   "de": 21.66,
+   "ate": 26.174,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 139
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 917.299,
+   "de": 26.376,
+   "ate": 33.063,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 140
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 924.18,
+   "de": 33.227,
+   "ate": 44.278,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 141
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 935.849,
+   "de": 44.536,
+   "ate": 51.239,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 142
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 942.76,
+   "de": 51.417,
+   "ate": 54.417,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 143
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 945.974,
+   "de": 54.521,
+   "ate": 61.067,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 144
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 953.133,
+   "de": 61.32,
+   "ate": 70.989,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 145
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 963.404,
+   "de": 71.191,
+   "ate": 75.302,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 146
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 967.822,
+   "de": 75.419,
+   "ate": 82.762,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 147
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 975.58,
+   "de": 82.977,
+   "ate": 91.676,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 148
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 984.867,
+   "de": 91.904,
+   "ate": 99.895,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 149
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 993.05,
+   "de": 99.977,
+   "ate": 106.391,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 150
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1000.065,
+   "de": 106.592,
+   "ate": 115.447,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 151
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1009.163,
+   "de": 115.5,
+   "ate": 122.338,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 152
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1016.31,
+   "de": 122.457,
+   "ate": 130.452,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 153
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1024.718,
+   "de": 130.585,
+   "ate": 135.963,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 154
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1030.38,
+   "de": 136.057,
+   "ate": 141.085,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 155
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1035.73,
+   "de": 141.257,
+   "ate": 145.557,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 156
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1040.46,
+   "de": 145.787,
+   "ate": 149.161,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 157
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1044.017,
+   "de": 149.314,
+   "ate": 156.682,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 158
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_17.mp3",
+   "em": 1051.83,
+   "de": 156.857,
+   "ate": 164.035,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 159
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_18.mp3",
+   "em": 1059.733,
+   "de": 0.0,
+   "ate": 3.605,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 160
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_19.mp3",
+   "em": 1064.093,
+   "de": 0.0,
+   "ate": 2.64,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 161
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1067.413,
+   "de": 0.0,
+   "ate": 8.445,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 162
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1076.371,
+   "de": 8.648,
+   "ate": 16.449,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 163
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1084.655,
+   "de": 16.622,
+   "ate": 25.064,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 164
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1093.603,
+   "de": 25.26,
+   "ate": 34.208,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 165
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1103.185,
+   "de": 34.482,
+   "ate": 41.319,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 166
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1111.679,
+   "de": 41.576,
+   "ate": 47.525,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 167
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1118.266,
+   "de": 47.803,
+   "ate": 53.738,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 168
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1124.58,
+   "de": 53.997,
+   "ate": 61.161,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 169
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1131.997,
+   "de": 61.184,
+   "ate": 65.362,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 170
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1136.55,
+   "de": 65.617,
+   "ate": 71.139,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 171
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1142.34,
+   "de": 71.177,
+   "ate": 77.179,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 172
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1148.94,
+   "de": 77.417,
+   "ate": 83.23,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 173
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1155.05,
+   "de": 83.337,
+   "ate": 89.378,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 174
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1161.44,
+   "de": 89.537,
+   "ate": 95.44,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 175
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1167.959,
+   "de": 95.696,
+   "ate": 99.197,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 176
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1171.83,
+   "de": 99.377,
+   "ate": 109.816,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 177
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1182.471,
+   "de": 109.988,
+   "ate": 117.524,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 178
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1190.585,
+   "de": 117.782,
+   "ate": 125.243,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 179
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1198.254,
+   "de": 125.341,
+   "ate": 132.588,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 180
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1205.814,
+   "de": 132.751,
+   "ate": 139.065,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 181
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1212.936,
+   "de": 139.313,
+   "ate": 142.934,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 182
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1216.858,
+   "de": 143.125,
+   "ate": 149.221,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 183
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_20.mp3",
+   "em": 1223.32,
+   "de": 149.357,
+   "ate": 153.427,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 184
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1228.093,
+   "de": 0.01,
+   "ate": 8.329,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 185
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1236.856,
+   "de": 8.743,
+   "ate": 15.785,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 186
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1244.145,
+   "de": 16.032,
+   "ate": 19.15,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 187
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1247.53,
+   "de": 19.417,
+   "ate": 27.381,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 188
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1256.142,
+   "de": 27.709,
+   "ate": 34.564,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 189
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_21.mp3",
+   "em": 1263.359,
+   "de": 34.816,
+   "ate": 37.76,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 190
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_22.mp3",
+   "em": 1266.983,
+   "de": 0.0,
+   "ate": 1.68,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 191
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1269.343,
+   "de": 0.0,
+   "ate": 6.151,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 192
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1275.92,
+   "de": 6.457,
+   "ate": 17.073,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 193
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1286.852,
+   "de": 17.239,
+   "ate": 23.641,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 194
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1293.865,
+   "de": 23.892,
+   "ate": 26.307,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 195
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1296.594,
+   "de": 26.431,
+   "ate": 33.382,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 196
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1303.739,
+   "de": 33.466,
+   "ate": 40.515,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 197
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1311.174,
+   "de": 40.701,
+   "ate": 45.447,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 198
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1317.56,
+   "de": 45.607,
+   "ate": 53.414,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 199
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1325.725,
+   "de": 53.572,
+   "ate": 62.179,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 200
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1334.871,
+   "de": 62.318,
+   "ate": 72.94,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 201
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1345.869,
+   "de": 73.036,
+   "ate": 76.573,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 202
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1349.596,
+   "de": 76.653,
+   "ate": 81.178,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 203
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1354.646,
+   "de": 81.263,
+   "ate": 85.38,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 204
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1359.263,
+   "de": 85.44,
+   "ate": 89.063,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 205
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1363.44,
+   "de": 89.217,
+   "ate": 97.587,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 206
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_23.mp3",
+   "em": 1372.114,
+   "de": 97.661,
+   "ate": 105.744,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 207
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/eua-vs-ira/parte_24.mp3",
+   "em": 1380.893,
+   "de": 0.0,
+   "ate": 3.44,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 208
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1385.013,
+   "de": 0.0,
+   "ate": 2.399,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 209
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1388.045,
+   "de": 2.672,
+   "ate": 7.099,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 210
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1393.114,
+   "de": 7.381,
+   "ate": 10.454,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 211
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1396.99,
+   "de": 10.697,
+   "ate": 18.053,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 212
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1404.799,
+   "de": 18.476,
+   "ate": 24.737,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 213
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1411.41,
+   "de": 24.937,
+   "ate": 30.429,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 214
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1417.341,
+   "de": 30.748,
+   "ate": 39.566,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 215
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1426.48,
+   "de": 39.737,
+   "ate": 46.721,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 216
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1433.795,
+   "de": 46.862,
+   "ate": 55.248,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 217
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1442.79,
+   "de": 55.537,
+   "ate": 62.557,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 218
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1450.151,
+   "de": 62.748,
+   "ate": 72.19,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 219
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1460.344,
+   "de": 72.381,
+   "ate": 76.078,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 220
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1465.916,
+   "de": 76.433,
+   "ate": 78.031,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 221
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1468.19,
+   "de": 78.427,
+   "ate": 83.722,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 222
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1473.781,
+   "de": 83.828,
+   "ate": 87.586,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 223
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1477.973,
+   "de": 87.71,
+   "ate": 93.465,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 224
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1483.937,
+   "de": 93.644,
+   "ate": 98.505,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 225
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1489.47,
+   "de": 98.897,
+   "ate": 107.59,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 226
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1498.473,
+   "de": 107.71,
+   "ate": 115.047,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 227
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1506.5,
+   "de": 115.457,
+   "ate": 124.635,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 228
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1516.354,
+   "de": 124.951,
+   "ate": 131.655,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 229
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1523.22,
+   "de": 131.707,
+   "ate": 135.327,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 230
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1527.236,
+   "de": 135.443,
+   "ate": 141.432,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 231
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1535.09,
+   "de": 141.777,
+   "ate": 144.403,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 232
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1538.272,
+   "de": 144.559,
+   "ate": 149.531,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 233
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1543.539,
+   "de": 149.636,
+   "ate": 154.758,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 234
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1549.083,
+   "de": 154.91,
+   "ate": 161.169,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 235
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_25.mp3",
+   "em": 1555.753,
+   "de": 161.31,
+   "ate": 163.433,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 236
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_26.mp3",
+   "em": 1558.643,
+   "de": 0.0,
+   "ate": 4.824,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 237
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_26.mp3",
+   "em": 1563.828,
+   "de": 5.075,
+   "ate": 13.574,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 238
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_26.mp3",
+   "em": 1572.753,
+   "de": 13.96,
+   "ate": 15.001,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 239
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_26.mp3",
+   "em": 1574.099,
+   "de": 15.156,
+   "ate": 22.863,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 240
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_26.mp3",
+   "em": 1582.04,
+   "de": 23.097,
+   "ate": 25.419,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 241
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/eua-vs-ira/parte_27.mp3",
+   "em": 1585.063,
+   "de": 0.0,
+   "ate": 2.08,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 242
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1587.743,
+   "de": 0.0,
+   "ate": 4.273,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 243
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1592.604,
+   "de": 4.461,
+   "ate": 13.029,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 244
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1601.5,
+   "de": 13.237,
+   "ate": 20.374,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 245
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1609.28,
+   "de": 20.657,
+   "ate": 26.026,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 246
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1614.838,
+   "de": 26.185,
+   "ate": 32.499,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 247
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1621.727,
+   "de": 32.714,
+   "ate": 39.427,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 248
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1628.637,
+   "de": 39.594,
+   "ate": 46.334,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 249
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1636.139,
+   "de": 46.536,
+   "ate": 53.287,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 250
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1643.35,
+   "de": 53.477,
+   "ate": 58.536,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 251
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1650.342,
+   "de": 58.749,
+   "ate": 61.307,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 252
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1653.587,
+   "de": 61.434,
+   "ate": 63.192,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 253
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1655.683,
+   "de": 63.38,
+   "ate": 71.3,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 254
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1663.914,
+   "de": 71.421,
+   "ate": 74.063,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 255
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1666.99,
+   "de": 74.217,
+   "ate": 81.16,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 256
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1674.073,
+   "de": 81.27,
+   "ate": 88.248,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 257
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1681.624,
+   "de": 88.381,
+   "ate": 94.128,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 258
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1687.704,
+   "de": 94.271,
+   "ate": 103.428,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 259
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1697.449,
+   "de": 103.616,
+   "ate": 107.58,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 260
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1703.211,
+   "de": 107.778,
+   "ate": 111.884,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 261
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1708.023,
+   "de": 112.03,
+   "ate": 118.997,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 262
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1715.409,
+   "de": 119.186,
+   "ate": 127.505,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 263
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1724.338,
+   "de": 127.715,
+   "ate": 133.374,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 264
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1730.19,
+   "de": 133.537,
+   "ate": 137.798,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 265
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1735.166,
+   "de": 137.953,
+   "ate": 146.808,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 266
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1745.313,
+   "de": 147.02,
+   "ate": 151.622,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 267
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/eua-vs-ira/parte_28.mp3",
+   "em": 1750.383,
+   "de": 151.73,
+   "ate": 155.734,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 268
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "noite",
+   "de": 0,
+   "ate": 10.6,
+   "nivel": -12
+  },
+  {
+   "nome": "espaco",
+   "de": 10.6,
+   "ate": 19.283,
+   "nivel": -4
+  },
+  {
+   "nome": "noite",
+   "de": 19.283,
+   "ate": 28.717,
+   "nivel": -12
+  },
+  {
+   "nome": "deserto",
+   "de": 28.717,
+   "ate": 34.867,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 34.867,
+   "ate": 60.217,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 60.217,
+   "ate": 64.717,
+   "nivel": 0
+  },
+  {
+   "nome": "estudio",
+   "de": 64.717,
+   "ate": 102.867,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 102.867,
+   "ate": 111.717,
+   "nivel": -12
+  },
+  {
+   "nome": "espaco",
+   "de": 111.717,
+   "ate": 124.683,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 124.683,
+   "ate": 136.033,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 136.033,
+   "ate": 142.583,
+   "nivel": -11
+  },
+  {
+   "nome": "noite",
+   "de": 142.583,
+   "ate": 150.95,
+   "nivel": -12
+  },
+  {
+   "nome": "estudio",
+   "de": 150.95,
+   "ate": 153.233,
+   "nivel": -3
+  },
+  {
+   "nome": "noite",
+   "de": 153.233,
+   "ate": 159.467,
+   "nivel": -12
+  },
+  {
+   "nome": "rua",
+   "de": 159.467,
+   "ate": 165.367,
+   "nivel": -11
+  },
+  {
+   "nome": "espaco",
+   "de": 165.367,
+   "ate": 172.283,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 172.283,
+   "ate": 193.567,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 193.567,
+   "ate": 195.683,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 195.683,
+   "ate": 257.183,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 257.183,
+   "ate": 262.983,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 262.983,
+   "ate": 271.05,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 271.05,
+   "ate": 298.317,
+   "nivel": -7
+  },
+  {
+   "nome": "deserto",
+   "de": 298.317,
+   "ate": 309.9,
+   "nivel": -5
+  },
+  {
+   "nome": "estudio",
+   "de": 309.9,
+   "ate": 319.217,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 319.217,
+   "ate": 325.8,
+   "nivel": -5
+  },
+  {
+   "nome": "estudio",
+   "de": 325.8,
+   "ate": 344.383,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 344.383,
+   "ate": 353.617,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 353.617,
+   "ate": 366.133,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 366.133,
+   "ate": 399.517,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 399.517,
+   "ate": 415.183,
+   "nivel": -5
+  },
+  {
+   "nome": "estudio",
+   "de": 415.183,
+   "ate": 457.633,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 457.633,
+   "ate": 463.633,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 463.633,
+   "ate": 487.1,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 487.1,
+   "ate": 501.067,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 501.067,
+   "ate": 506.8,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 506.8,
+   "ate": 512.817,
+   "nivel": -4
+  },
+  {
+   "nome": "mar",
+   "de": 512.817,
+   "ate": 519.733,
+   "nivel": -10
+  },
+  {
+   "nome": "rua",
+   "de": 519.733,
+   "ate": 525.767,
+   "nivel": -11
+  },
+  {
+   "nome": "biblioteca",
+   "de": 525.767,
+   "ate": 536.75,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 536.75,
+   "ate": 550.55,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 550.55,
+   "ate": 562.567,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 562.567,
+   "ate": 586.8,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 586.8,
+   "ate": 601.95,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 601.95,
+   "ate": 644.517,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 644.517,
+   "ate": 657.767,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 657.767,
+   "ate": 699.283,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 699.283,
+   "ate": 708.483,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 708.483,
+   "ate": 715.65,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 715.65,
+   "ate": 724.55,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 724.55,
+   "ate": 756.533,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 756.533,
+   "ate": 762.45,
+   "nivel": -10
+  },
+  {
+   "nome": "espaco",
+   "de": 762.45,
+   "ate": 766.85,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 766.85,
+   "ate": 769.85,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 769.85,
+   "ate": 776.0,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 776.0,
+   "ate": 787.183,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 787.183,
+   "ate": 797.25,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 797.25,
+   "ate": 803.6,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 803.6,
+   "ate": 813.65,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 813.65,
+   "ate": 830.267,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 830.267,
+   "ate": 840.017,
+   "nivel": -10
+  },
+  {
+   "nome": "rua",
+   "de": 840.017,
+   "ate": 852.167,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 852.167,
+   "ate": 863.917,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 863.917,
+   "ate": 879.033,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 879.033,
+   "ate": 906.1,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 906.1,
+   "ate": 912.217,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 912.217,
+   "ate": 999.867,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 999.867,
+   "ate": 1016.1,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1016.1,
+   "ate": 1024.533,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 1024.533,
+   "ate": 1040.267,
+   "nivel": -4
+  },
+  {
+   "nome": "rua",
+   "de": 1040.267,
+   "ate": 1051.7,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1051.7,
+   "ate": 1118.067,
+   "nivel": -3
+  },
+  {
+   "nome": "mar",
+   "de": 1118.067,
+   "ate": 1124.417,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1124.417,
+   "ate": 1167.783,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 1167.783,
+   "ate": 1190.483,
+   "nivel": -4
+  },
+  {
+   "nome": "rua",
+   "de": 1190.483,
+   "ate": 1212.783,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1212.783,
+   "ate": 1247.317,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 1247.317,
+   "ate": 1255.95,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1255.95,
+   "ate": 1325.6,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 1325.6,
+   "ate": 1334.717,
+   "nivel": -5
+  },
+  {
+   "nome": "mar",
+   "de": 1334.717,
+   "ate": 1345.717,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1345.717,
+   "ate": 1404.567,
+   "nivel": -3
+  },
+  {
+   "nome": "biblioteca",
+   "de": 1404.567,
+   "ate": 1417.15,
+   "nivel": -4
+  },
+  {
+   "nome": "estudio",
+   "de": 1417.15,
+   "ate": 1468.0,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1468.0,
+   "ate": 1489.3,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1489.3,
+   "ate": 1516.117,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1516.117,
+   "ate": 1534.917,
+   "nivel": -11
+  },
+  {
+   "nome": "espaco",
+   "de": 1534.917,
+   "ate": 1548.967,
+   "nivel": -4
+  },
+  {
+   "nome": "mar",
+   "de": 1548.967,
+   "ate": 1558.4,
+   "nivel": -10
+  },
+  {
+   "nome": "estudio",
+   "de": 1558.4,
+   "ate": 1592.383,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1592.383,
+   "ate": 1609.1,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1609.1,
+   "ate": 1621.567,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1621.567,
+   "ate": 1650.233,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1650.233,
+   "ate": 1666.767,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 1666.767,
+   "ate": 1681.4,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 1681.4,
+   "ate": 1724.15,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 1724.15,
+   "ate": 1735.017,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 1735.017,
+   "ate": 1763.417,
+   "nivel": -3
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "tensao",
+   "de": 0.12,
+   "ate": 28.167,
+   "forca": [
+    0.34,
+    0.62
+   ],
+   "marcos": [
+    10.6,
+    19.283
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 28.767,
+   "ate": 38.683,
+   "forca": [
+    0.58,
+    0.72
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 38.983,
+   "ate": 60.067,
+   "forca": [
+    0.34,
+    0.6
+   ],
+   "marcos": [
+    49.283
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 60.217,
+   "ate": 64.717,
+   "forca": 0.85,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "tecnico",
+   "de": 64.817,
+   "ate": 91.483,
+   "forca": [
+    0.32,
+    0.5
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 91.703,
+   "ate": 102.567,
+   "forca": [
+    0.3,
+    0.24
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 102.887,
+   "ate": 142.283,
+   "forca": [
+    0.34,
+    0.6
+   ],
+   "marcos": [
+    111.717,
+    124.683,
+    136.033
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 142.633,
+   "ate": 147.605,
+   "forca": [
+    0.4,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "tensao",
+   "de": 153.253,
+   "ate": 171.983,
+   "forca": [
+    0.38,
+    0.62
+   ],
+   "marcos": [
+    159.467
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 172.333,
+   "ate": 179.195,
+   "forca": [
+    0.24,
+    0.3
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 185.85,
+   "ate": 193.267,
+   "forca": [
+    0.3,
+    0.5
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 193.617,
+   "ate": 215.517,
+   "forca": [
+    0.48,
+    0.6
+   ],
+   "marcos": [
+    208.1
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 215.837,
+   "ate": 232.867,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    224.65
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 235.47,
+   "ate": 256.883,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [
+    245.967
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 257.203,
+   "ate": 283.9,
+   "forca": [
+    0.34,
+    0.58
+   ],
+   "marcos": [
+    262.983,
+    271.05
+   ],
+   "fecho": "segue"
+  },
+  {
+   "clima": "suspense",
+   "de": 284.25,
+   "ate": 291.85,
+   "forca": [
+    0.5,
+    0.62
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 293.2,
+   "ate": 318.917,
+   "forca": [
+    0.56,
+    0.46
+   ],
+   "marcos": [
+    298.317,
+    309.9
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 319.237,
+   "ate": 344.083,
+   "forca": [
+    0.32,
+    0.46
+   ],
+   "marcos": [
+    325.8
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 344.403,
+   "ate": 373.8,
+   "forca": [
+    0.32,
+    0.5
+   ],
+   "marcos": [
+    353.617,
+    366.133
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 374.12,
+   "ate": 414.883,
+   "forca": [
+    0.36,
+    0.6
+   ],
+   "marcos": [
+    389.317,
+    399.517
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 415.203,
+   "ate": 434.067,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 439.953,
+   "ate": 471.6,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    449.4,
+    457.633
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 471.92,
+   "ate": 486.8,
+   "forca": [
+    0.32,
+    0.46
+   ],
+   "marcos": [
+    481.133
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 487.12,
+   "ate": 500.767,
+   "forca": [
+    0.36,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epoca",
+   "de": 501.087,
+   "ate": 519.433,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    506.8
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 519.753,
+   "ate": 546.767,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    525.767,
+    536.75
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 547.087,
+   "ate": 571.633,
+   "forca": [
+    0.36,
+    0.62
+   ],
+   "marcos": [
+    562.567
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 571.953,
+   "ate": 601.65,
+   "forca": [
+    0.32,
+    0.48
+   ],
+   "marcos": [
+    586.8
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 601.97,
+   "ate": 620.867,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    615.133
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 621.187,
+   "ate": 636.267,
+   "forca": [
+    0.38,
+    0.5
+   ],
+   "marcos": [
+    625.617
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 636.587,
+   "ate": 657.467,
+   "forca": [
+    0.32,
+    0.46
+   ],
+   "marcos": [
+    644.517
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 657.787,
+   "ate": 680.283,
+   "forca": [
+    0.36,
+    0.6
+   ],
+   "marcos": [
+    668.433
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 680.603,
+   "ate": 715.35,
+   "forca": [
+    0.38,
+    0.64
+   ],
+   "marcos": [
+    689.017,
+    699.283,
+    708.483
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 715.7,
+   "ate": 738.2,
+   "forca": [
+    0.26,
+    0.38
+   ],
+   "marcos": [
+    724.55
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 738.52,
+   "ate": 766.55,
+   "forca": [
+    0.38,
+    0.62
+   ],
+   "marcos": [
+    745.333,
+    756.533
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 769.87,
+   "ate": 786.883,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    776.0
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 787.203,
+   "ate": 813.35,
+   "forca": [
+    0.32,
+    0.44
+   ],
+   "marcos": [
+    797.25
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 813.67,
+   "ate": 839.717,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    830.267
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 840.037,
+   "ate": 851.867,
+   "forca": [
+    0.32,
+    0.44
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 852.187,
+   "ate": 878.733,
+   "forca": [
+    0.38,
+    0.66
+   ],
+   "marcos": [
+    863.917
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 879.053,
+   "ate": 905.8,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [
+    886.2,
+    894.35
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 906.12,
+   "ate": 935.333,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    912.217,
+    924.0
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 935.653,
+   "ate": 975.1,
+   "forca": [
+    0.32,
+    0.58
+   ],
+   "marcos": [
+    952.933,
+    967.6
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 975.42,
+   "ate": 999.567,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    984.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 999.887,
+   "ate": 1039.967,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    1016.1,
+    1024.533
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1040.287,
+   "ate": 1063.55,
+   "forca": [
+    0.32,
+    0.48
+   ],
+   "marcos": [
+    1051.7
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1067.187,
+   "ate": 1102.65,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    1076.167,
+    1084.467
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1102.97,
+   "ate": 1111.167,
+   "forca": [
+    0.34,
+    0.44
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1111.487,
+   "ate": 1136.067,
+   "forca": [
+    0.34,
+    0.46
+   ],
+   "marcos": [
+    1118.067
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1136.387,
+   "ate": 1167.483,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    1148.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1167.803,
+   "ate": 1190.183,
+   "forca": [
+    0.32,
+    0.46
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 1190.503,
+   "ate": 1227.55,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    1212.783
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1227.87,
+   "ate": 1266.45,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [
+    1236.667,
+    1247.317,
+    1255.95
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 1269.12,
+   "ate": 1310.733,
+   "forca": [
+    0.32,
+    0.56
+   ],
+   "marcos": [
+    1275.7,
+    1293.65
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1311.053,
+   "ate": 1317.1,
+   "forca": [
+    0.34,
+    0.42
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 1317.42,
+   "ate": 1354.2,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    1325.6,
+    1334.717,
+    1345.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1354.52,
+   "ate": 1380.35,
+   "forca": [
+    0.32,
+    0.52
+   ],
+   "marcos": [
+    1363.267
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1384.787,
+   "ate": 1416.85,
+   "forca": [
+    0.38,
+    0.6
+   ],
+   "marcos": [
+    1404.567
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1417.17,
+   "ate": 1442.317,
+   "forca": [
+    0.32,
+    0.48
+   ],
+   "marcos": [
+    1433.567
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 1442.637,
+   "ate": 1465.417,
+   "forca": [
+    0.34,
+    0.56
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "emocao",
+   "de": 1468.05,
+   "ate": 1489.0,
+   "forca": [
+    0.28,
+    0.4
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 1489.32,
+   "ate": 1506.017,
+   "forca": [
+    0.32,
+    0.46
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1506.367,
+   "ate": 1509.48,
+   "forca": [
+    0.34,
+    0.44
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "emocao",
+   "de": 1516.137,
+   "ate": 1534.617,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    1527.067
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 1534.937,
+   "ate": 1558.1,
+   "forca": [
+    0.3,
+    0.44
+   ],
+   "marcos": [
+    1548.967
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 1558.42,
+   "ate": 1584.517,
+   "forca": [
+    0.34,
+    0.56
+   ],
+   "marcos": [
+    1572.55
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1587.52,
+   "ate": 1635.667,
+   "forca": [
+    0.32,
+    0.5
+   ],
+   "marcos": [
+    1592.383,
+    1601.383,
+    1609.1,
+    1621.567
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1635.987,
+   "ate": 1649.933,
+   "forca": [
+    0.3,
+    0.4
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 1650.253,
+   "ate": 1666.467,
+   "forca": [
+    0.38,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 1666.787,
+   "ate": 1696.967,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    1681.4
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1697.287,
+   "ate": 1707.567,
+   "forca": [
+    0.36,
+    0.46
+   ],
+   "marcos": [
+    1703.033
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "epoca",
+   "de": 1707.887,
+   "ate": 1723.85,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 1725.15,
+   "ate": 1734.717,
+   "forca": [
+    0.52,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1735.067,
+   "ate": 1739.49,
+   "forca": [
+    0.32,
+    0.3
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 1745.15,
+   "ate": 1758.41,
+   "forca": [
+    0.38,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 1758.51,
+   "ate": 1763.31,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "baque",
+   "t": 0.3,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 8.295,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 11.35,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 17.545,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 23.145,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 30.817,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 36.355,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 39.283,
+   "nivel": 2,
+   "lado": 0.2,
+   "cena": false,
+   "dur": 3.4
+  },
+  {
+   "nome": "baque-grao",
+   "t": 45.44,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 55.63,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 68.983,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 72.655,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 76.715,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 80.555,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 85.15,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 87.99,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 91.883,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 97.17,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-grao",
+   "t": 99.79,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 104.72,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 109.605,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 114.07,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 116.925,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 123.435,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 129.17,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 136.73,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 140.215,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 145.59,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 153.333,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 155.805,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 159.595,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 163.765,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 166.117,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 170.15,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 175.08,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 176.27,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 183.25,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 187.105,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 189.815,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 193.627,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 196.889,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 202.109,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 208.45,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 211.155,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 218.39,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 225.889,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 230.134,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 235.65,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 249.179,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 252.8,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 258.57,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 265.835,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 268.585,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 271.55,
+   "nivel": 0,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 275.395,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 278.794,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 284.32,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 287.614,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 292.85,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 300.279,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 303.614,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 308.464,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 319.554,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 326.15,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 329.37,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 336.314,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 339.914,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 342.569,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 347.529,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "ar-fino",
+   "t": 353.737,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 357.339,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 363.872,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 366.393,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 369.557,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 373.107,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 377.087,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 382.762,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 389.567,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 394.182,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque",
+   "t": 400.977,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 405.433,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 410.647,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 415.433,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 420.252,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 429.492,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 440.183,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 446.977,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 449.65,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 453.372,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 460.227,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 466.522,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 469.367,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 472.25,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 476.077,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 481.283,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 488.942,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 493.037,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 495.922,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 501.617,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 507.55,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 511.212,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 515.977,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 522.617,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 525.922,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 528.772,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 533.817,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 537.917,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 541.432,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 544.607,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 548.492,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 554.797,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 558.542,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 565.232,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 570.022,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 579.202,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 582.453,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 586.86,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 591.062,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 594.102,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 598.132,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 604.207,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 610.487,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 615.792,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 622.242,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 630.462,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 634.472,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 639.212,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 644.782,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 647.307,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 651.192,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 660.112,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 661.677,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 665.042,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 669.867,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 680.643,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 684.207,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 689.217,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 697.142,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 700.942,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 710.107,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 715.71,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 720.637,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 725.722,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 732.867,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 738.652,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "papel",
+   "t": 742.947,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 748.002,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 753.387,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 758.492,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 763.772,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 770.6,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 773.506,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 777.681,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 782.656,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 787.433,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 792.501,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 798.861,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 802.577,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 805.646,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 811.747,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 816.682,
+   "nivel": -3,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 820.836,
+   "nivel": -3,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 824.361,
+   "nivel": -4,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "trava",
+   "t": 828.877,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 831.727,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 834.592,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 840.137,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 843.852,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 846.713,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 854.631,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 860.741,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 864.367,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "mouse",
+   "t": 868.042,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 873.072,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 880.437,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 883.171,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 891.671,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 894.6,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 899.646,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 902.121,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 906.251,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 908.916,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 915.306,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 921.081,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 927.606,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 931.441,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 935.833,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 940.321,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 944.936,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 950.301,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 953.183,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 957.631,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 963.401,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 967.92,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 971.096,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 975.85,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 980.166,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 984.967,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 990.686,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 993.591,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 999.987,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1003.481,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1009.033,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1011.676,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1016.35,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1019.136,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1022.326,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1025.283,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1027.931,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1032.531,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1037.806,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1041.726,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1046.081,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1054.741,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1057.696,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1060.481,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1069.971,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1076.587,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1080.466,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1084.717,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1094.246,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1103.2,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1105.606,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1108.431,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 1111.887,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1118.367,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1122.791,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1127.846,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1130.636,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1133.941,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1136.667,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque",
+   "t": 1142.426,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1149.017,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1154.951,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1162.696,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1168.103,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1173.586,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1183.461,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1186.961,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1196.296,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1200.026,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1202.371,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1208.811,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1213.103,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1217.441,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1228.001,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1237.001,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1245.381,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 1247.937,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1256.15,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1259.271,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1264.581,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1270.146,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1274.031,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 1278.541,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1281.401,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1286.733,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1291.021,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1294.0,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 1298.216,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1301.501,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1304.361,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1308.621,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1312.836,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1317.72,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1324.621,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1330.446,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1335.525,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1340.946,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1348.21,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1350.966,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1355.295,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1359.811,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1366.27,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1368.535,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1372.031,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "relogio",
+   "t": 1373.576,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false,
+   "dur": 2.4
+  },
+  {
+   "nome": "papel",
+   "t": 1384.88,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "botao",
+   "t": 1389.416,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1394.026,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1397.831,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1405.017,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1411.321,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1418.831,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1423.001,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1428.101,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1434.661,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1438.606,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1443.037,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1450.423,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1454.655,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1456.095,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1460.265,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1466.067,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1475.77,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1480.2,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1485.84,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1489.45,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 1495.03,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1500.09,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1503.94,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1507.97,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1513.69,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1516.585,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1520.025,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1523.225,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1527.775,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1530.835,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1535.267,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1540.55,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 1543.683,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1545.945,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1550.125,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1560.29,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1565.02,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1569.425,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1578.23,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1579.905,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1587.82,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1590.045,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1595.365,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1598.98,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1601.633,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1605.23,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1612.01,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1616.8,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 1621.687,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1624.97,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1631.52,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1636.217,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "tecla",
+   "t": 1643.6,
+   "nivel": -1,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1655.713,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1659.82,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1663.983,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 1669.24,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 1675.3,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 1677.5,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 1684.36,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 1688.185,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1692.125,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "revela",
+   "t": 1695.06,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1703.233,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 1719.65,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 1725.025,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 1728.575,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "mouse",
+   "t": 1735.077,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 1745.3,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 1750.43,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 28.217,
+   "ate": 28.737
+  },
+  {
+   "de": 147.655,
+   "ate": 150.79
+  },
+  {
+   "de": 179.245,
+   "ate": 182.725
+  },
+  {
+   "de": 184.09,
+   "ate": 184.53
+  },
+  {
+   "de": 246.339,
+   "ate": 246.779
+  },
+  {
+   "de": 292.35,
+   "ate": 292.82
+  },
+  {
+   "de": 341.724,
+   "ate": 342.164
+  },
+  {
+   "de": 534.372,
+   "ate": 534.812
+  },
+  {
+   "de": 736.482,
+   "ate": 736.922
+  },
+  {
+   "de": 811.147,
+   "ate": 811.587
+  },
+  {
+   "de": 1038.536,
+   "ate": 1038.976
+  },
+  {
+   "de": 1462.47,
+   "ate": 1462.91
+  },
+  {
+   "de": 1509.53,
+   "ate": 1512.295
+  },
+  {
+   "de": 1555.383,
+   "ate": 1555.823
+  },
+  {
+   "de": 1698.505,
+   "ate": 1698.945
+  },
+  {
+   "de": 1721.5,
+   "ate": 1721.94
+  },
+  {
+   "de": 1739.54,
+   "ate": 1744.183
+  }
+ ],
+ "fim": 0.7
+}
