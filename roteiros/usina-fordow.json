@@ -1,0 +1,794 @@
+{
+ "titulo": "EUA vs IRÃ: usina de Fordow, o estopim dos ataques",
+ "vozes_por_bloco": true,
+ "elenco": {
+  "narrador": "CstacWqMhJQlnfLPxRG4",
+  "tico": "tS45q0QcrDHqHoaWdCDR",
+  "polly": "33B4UnXyTNbgLmdEDh5P"
+ },
+ "elenco_nomes": {
+  "narrador": "Will",
+  "tico": "TiCo",
+  "polly": "Polly"
+ },
+ "cenas": [
+  {
+   "voz": "narrador",
+   "fala": "Esta montanha fica no Irã, a uns trinta quilômetros da cidade de Qom. Olhando de cima, não parece nada.",
+   "fala_voz": "Esta montanha fica no Irã, a uns trinta quilômetros da cidade de Qom. Olhando de cima, não parece nada.",
+   "pausa": 0.35,
+   "cena": 1,
+   "secao": "gancho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Estrada, terra seca, um galpão branco.",
+   "fala_voz": "Estrada, terra seca, um galpão branco.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora olha o que tem embaixo.",
+   "fala_voz": "Agora olha o que tem embaixo.",
+   "pausa": 1.4,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uns oitenta metros de rocha. Debaixo dela, túneis e um salão de 250 metros.",
+   "fala_voz": "Uns oitenta metros de rocha. Debaixo dela, túneis e um salão de duzentos e cinquenta metros.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho de 2025, tinha ali quase três mil máquinas de enriquecer urânio.",
+   "fala_voz": "Em junho de dois mil e vinte e cinco, tinha ali quase três mil máquinas de enriquecer urânio.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "O nome é Fordow. Naquele mês, os Estados Unidos entraram na guerra entre Israel e Irã. E o alvo principal era ela.",
+   "fala_voz": "O nome é Fôrdou. Naquele mês, os Estados Unidos entraram na guerra entre Israel e Irã. E o alvo principal era ela.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra nós, foi o estopim.",
+   "fala_voz": "Pra nós, foi o estopim.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "E na madrugada deste sábado, 2 de janeiro de 2027, Estados Unidos e Israel atacaram o Irã de novo.",
+   "fala_voz": "E na madrugada deste sábado, dois de janeiro de dois mil e vinte e sete, Estados Unidos e Israel atacaram o Irã de novo.",
+   "pausa": 0.35,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "Fordow também, segundo o próprio Irã.",
+   "fala_voz": "Fôrdou também, segundo o próprio Irã.",
+   "pausa": 0.6,
+   "cena": 1
+  },
+  {
+   "voz": "polly",
+   "fala": "E o que ainda tinha lá dentro?",
+   "fala_voz": "E o que ainda tinha lá dentro?",
+   "pausa": 1.1,
+   "cena": 1
+  },
+  {
+   "voz": "narrador",
+   "fala": "É o que a gente vai reconstruir, em 3D. O relevo da montanha é o de verdade, medido por satélite.",
+   "fala_voz": "É o que a gente vai reconstruir, em três dê. O relevo da montanha é o de verdade, medido por satélite.",
+   "pausa": 0.35,
+   "cena": 2,
+   "secao": "promessa"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os túneis seguem a planta que Israel tirou do arquivo nuclear do próprio Irã.",
+   "fala_voz": "Os túneis seguem a planta que Israel tirou do arquivo nuclear do próprio Irã.",
+   "pausa": 0.6,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o que não tem planta nem foto, eu vou avisar: é estimativa.",
+   "fala_voz": "E o que não tem planta nem foto, eu vou avisar: é estimativa.",
+   "pausa": 1.1,
+   "cena": 2
+  },
+  {
+   "voz": "narrador",
+   "fala": "Essa história começa escondida.",
+   "fala_voz": "Essa história começa escondida.",
+   "pausa": 0.6,
+   "cena": 3,
+   "secao": "segredo"
+  },
+  {
+   "voz": "narrador",
+   "fala": "No começo dos anos 2000, o Irã abriu uma obra secreta nesta montanha, numa base da Guarda Revolucionária, a tropa de elite do regime.",
+   "fala_voz": "No começo dos anos dois mil, o Irã abriu uma obra secreta nesta montanha, numa base da Guarda Revolucionária, a tropa de elite do regime.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Não avisou a agência nuclear da ONU. A obra avançou por anos, longe dos inspetores.",
+   "fala_voz": "Não avisou a agência nuclear da Onu. A obra avançou por anos, longe dos inspetores.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que a espionagem do Ocidente estava de olho.",
+   "fala_voz": "Só que a espionagem do Ocidente estava de olho.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em setembro de 2009, já descoberto, o regime mandou uma carta contando que a usina existia.",
+   "fala_voz": "Em setembro de dois mil e nove, já descoberto, o regime mandou uma carta contando que a usina existia.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quatro dias depois, Estados Unidos, França e Reino Unido mostraram o segredo ao mundo.",
+   "fala_voz": "Quatro dias depois, Estados Unidos, França e Reino Unido mostraram o segredo ao mundo.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã garantiu que a obra era recente, de 2007. Não era. Na foto de satélite de 2001, não aparece nada ali.",
+   "fala_voz": "O Irã garantiu que a obra era recente, de dois mil e sete. Não era. Na foto de satélite de dois mil e um, não aparece nada ali.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na de outubro de 2004, já aparece escavação na encosta.",
+   "fala_voz": "Na de outubro de dois mil e quatro, já aparece escavação na encosta.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem uma cena que eu acho inacreditável. Outubro de 2009. Os inspetores entram na montanha pela primeira vez. Encontram dois salões.",
+   "fala_voz": "E tem uma cena que eu acho inacreditável. Outubro de dois mil e nove. Os inspetores entram na montanha pela primeira vez. Encontram dois salões.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Num deles, os operários estão arrancando a tubulação inteira.",
+   "fala_voz": "Num deles, os operários estão arrancando a tubulação inteira.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Os inspetores perguntam por quê. E ouvem que era pra corrigir uns erros. Um: precisavam de equipamento maior.",
+   "fala_voz": "Os inspetores perguntam por quê. E ouvem que era pra corrigir uns erros. Um: precisavam de equipamento maior.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Outro: tinham esquecido de pintar o teto.",
+   "fala_voz": "Outro: tinham esquecido de pintar o teto.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "tico",
+   "fala": "Esqueceram de pintar... o teto?",
+   "fala_voz": "Esqueceram de pintar... o teto?",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Duas semanas depois, não tinha mais um cano. E cano, ali, conta história.",
+   "fala_voz": "Duas semanas depois, não tinha mais um cano. E cano, ali, conta história.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pelo desenho dele, um especialista descobre até onde queriam enriquecer o urânio.",
+   "fala_voz": "Pelo desenho dele, um especialista descobre até onde queriam enriquecer o urânio.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Vários inspetores saíram de lá com a mesma desconfiança: ali, o urânio era pra bomba.",
+   "fala_voz": "Vários inspetores saíram de lá com a mesma desconfiança: ali, o urânio era pra bomba.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em 2018, agentes de Israel levaram de um galpão em Teerã o arquivo nuclear do país.",
+   "fala_voz": "Em dois mil e dezoito, agentes de Israel levaram de um galpão em Teerã o arquivo nuclear do país.",
+   "pausa": 0.35,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Um instituto de Washington, especializado no assunto, estudou os papéis.",
+   "fala_voz": "Um instituto de Washington, especializado no assunto, estudou os papéis.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pelos papéis, a obra tinha nome de código: Al Ghadir. E tinha meta: material pra uma ou duas bombas atômicas por ano.",
+   "fala_voz": "Pelos papéis, a obra tinha nome de código: Al Gadir. E tinha meta: material pra uma ou duas bombas atômicas por ano.",
+   "pausa": 0.6,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã diz que esse arquivo é falso. Mas a planta bate com as entradas que o satélite vê na montanha.",
+   "fala_voz": "O Irã diz que esse arquivo é falso. Mas a planta bate com as entradas que o satélite vê na montanha.",
+   "pausa": 1.1,
+   "cena": 3
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então vamos entrar. Um aviso: as curvas e o tamanho vêm da planta.",
+   "fala_voz": "Então vamos entrar. Um aviso: as curvas e o tamanho vêm da planta.",
+   "pausa": 0.35,
+   "cena": 4,
+   "secao": "dentro"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Cor, luz, cano e o lugar exato dos poços são estimativa nossa.",
+   "fala_voz": "Cor, luz, cano e o lugar exato dos poços são estimativa nossa.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O túnel não vai reto. Ele faz curva, e nas curvas tem bolsões sem saída. É de propósito.",
+   "fala_voz": "O túnel não vai reto. Ele faz curva, e nas curvas tem bolsões sem saída. É de propósito.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se uma bomba explode na porta, a pancada de ar entra no bolsão e morre ali.",
+   "fala_voz": "Se uma bomba explode na porta, a pancada de ar entra no bolsão e morre ali.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "No fim do caminho, o salão principal. São 250 metros de comprimento por 13 de largura.",
+   "fala_voz": "No fim do caminho, o salão principal. São duzentos e cinquenta metros de comprimento por treze de largura.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "No comprimento, cabem mais de dois campos de futebol, em fila.",
+   "fala_voz": "No comprimento, cabem mais de dois campos de futebol, em fila.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E aqui estão elas: as centrífugas. Por fora, um tubo de metal, parado.",
+   "fala_voz": "E aqui estão elas: as centrífugas. Por fora, um tubo de metal, parado.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por dentro, outro gira na velocidade do som, ou mais. As mais antigas têm a altura de uma pessoa.",
+   "fala_voz": "Por dentro, outro gira na velocidade do som, ou mais. As mais antigas têm a altura de uma pessoa.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O urânio entra como gás. O giro joga a parte pesada pra parede.",
+   "fala_voz": "O urânio entra como gás. O giro joga a parte pesada pra parede.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "No meio fica a leve, que é a que interessa. Cada máquina separa um tiquinho.",
+   "fala_voz": "No meio fica a leve, que é a que interessa. Cada máquina separa um tiquinho.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Por isso elas trabalham em fila, às centenas, uma passando pra outra.",
+   "fala_voz": "Por isso elas trabalham em fila, às centenas, uma passando pra outra.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que importa é a porcentagem dessa parte leve. Usina de energia usa de três a cinco por cento. Bomba, noventa.",
+   "fala_voz": "O que importa é a porcentagem dessa parte leve. Usina de energia usa de três a cinco por cento. Bomba, noventa.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Fordow chegou a sessenta.",
+   "fala_voz": "Fôrdou chegou a sessenta.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E em 2023, inspetores acharam ali partículas a 83,7 por cento. O Irã disse que foi oscilação, sem querer.",
+   "fala_voz": "E em dois mil e vinte e três, inspetores acharam ali partículas a oitenta e três vírgula sete por cento. O Irã disse que foi oscilação, sem querer.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em junho de 2025, eram dezesseis conjuntos montados. Umas 2.780 máquinas.",
+   "fala_voz": "Em junho de dois mil e vinte e cinco, eram dezesseis conjuntos montados. Umas duas mil setecentas e oitenta máquinas.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na conta daquele instituto de Washington, com o urânio que o Irã já tinha, dava pra tirar dali material pra nove bombas em três semanas.",
+   "fala_voz": "Na conta daquele instituto de Washington, com o urânio que o Irã já tinha, dava pra tirar dali material pra nove bombas em três semanas.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "Material, não bomba pronta. Em março de 2025, os serviços de inteligência dos Estados Unidos diziam: o Irã não está fabricando uma.",
+   "fala_voz": "Material, não bomba pronta. Em março de dois mil e vinte e cinco, os serviços de inteligência dos Estados Unidos diziam: o Irã não está fabricando uma.",
+   "pausa": 0.6,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã sempre disse que o programa é pacífico, e que enterrou a usina com medo de ataque.",
+   "fala_voz": "O Irã sempre disse que o programa é pacífico, e que enterrou a usina com medo de ataque.",
+   "pausa": 0.35,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "O general Dan Caine, chefe militar dos Estados Unidos, disse outra coisa: ninguém constrói um bunker com centrífugas, dentro de uma montanha, pra fim pacífico.",
+   "fala_voz": "O general Dan Caine, chefe militar dos Estados Unidos, disse outra coisa: ninguém constrói um bunker com centrífugas, dentro de uma montanha, pra fim pacífico.",
+   "pausa": 1.1,
+   "cena": 4
+  },
+  {
+   "voz": "narrador",
+   "fala": "E é aqui que Fordow vira o estopim.",
+   "fala_voz": "E é aqui que Fôrdou vira o estopim.",
+   "pausa": 0.6,
+   "cena": 5,
+   "secao": "estopim"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Junho de 2025. Israel bombardeia o programa nuclear iraniano. Mas em Fordow, só arranha.",
+   "fala_voz": "Junho de dois mil e vinte e cinco. Israel bombardeia o programa nuclear iraniano. Mas em Fôrdou, só arranha.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra chegar lá embaixo faltava a bomba certa, e faltava um avião que aguentasse o peso dela.",
+   "fala_voz": "Pra chegar lá embaixo faltava a bomba certa, e faltava um avião que aguentasse o peso dela.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só um país tinha os dois.",
+   "fala_voz": "Só um país tinha os dois.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E já se preparava fazia tempo. Em 2009, um analista militar americano foi levado a uma sala-cofre.",
+   "fala_voz": "E já se preparava fazia tempo. Em dois mil e nove, um analista militar americano foi levado a uma sala-cofre.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá, viu as fotos desta montanha. Ele e um colega passaram mais de quinze anos estudando este lugar.",
+   "fala_voz": "Lá, viu as fotos desta montanha. Ele e um colega passaram mais de quinze anos estudando este lugar.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A rocha, a obra, a ventilação.",
+   "fala_voz": "A rocha, a obra, a ventilação.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "A ventilação. Era por ali que dava pra entrar.",
+   "fala_voz": "A ventilação. Era por ali que dava pra entrar.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Na madrugada de 22 de junho, seis bombardeiros B-2 chegaram a Fordow, depois de dezoito horas de voo. Levavam a GBU-57.",
+   "fala_voz": "Na madrugada de vinte e dois de junho, seis bombardeiros bê dois chegaram a Fôrdou, depois de dezoito horas de voo. Levavam a gê bê u cinquenta e sete.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Quase catorze toneladas, feita pra furar rocha.",
+   "fala_voz": "Quase catorze toneladas, feita pra furar rocha.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Pentágono conta assim. O Irã tinha tampado os dois poços de ar com concreto. A primeira bomba arrancou a tampa.",
+   "fala_voz": "O Pentágono conta assim. O Irã tinha tampado os dois poços de ar com concreto. A primeira bomba arrancou a tampa.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora. A sexta era a reserva.",
+   "fala_voz": "As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora. A sexta era a reserva.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Seis em cada poço. Doze no total.",
+   "fala_voz": "Seis em cada poço. Doze no total.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lá dentro, o que destrói é a pressão. O ar vira uma parede e corre pelos túneis.",
+   "fala_voz": "Lá dentro, o que destrói é a pressão. O ar vira uma parede e corre pelos túneis.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump disse: totalmente aniquilada. O chefe da agência da ONU disse que quase todo o equipamento sensível foi destruído.",
+   "fala_voz": "Trump disse: totalmente aniquilada. O chefe da agência da Onu disse que quase todo o equipamento sensível foi destruído.",
+   "pausa": 0.35,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "E o próprio chanceler do Irã falou em instalação destruída.",
+   "fala_voz": "E o próprio chanceler do Irã falou em instalação destruída.",
+   "pausa": 0.6,
+   "cena": 5
+  },
+  {
+   "voz": "polly",
+   "fala": "Então Fordow acabou?",
+   "fala_voz": "Então Fôrdou acabou?",
+   "pausa": 1.1,
+   "cena": 5
+  },
+  {
+   "voz": "narrador",
+   "fala": "Ninguém de fora entrou lá pra conferir. Desde junho de 2025, nenhum inspetor pisa em Fordow.",
+   "fala_voz": "Ninguém de fora entrou lá pra conferir. Desde junho de dois mil e vinte e cinco, nenhum inspetor pisa em Fôrdou.",
+   "pausa": 0.35,
+   "cena": 6,
+   "secao": "sobrou"
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que sobra é olhar de cima.",
+   "fala_voz": "O que sobra é olhar de cima.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "E a gente olhou. Estas imagens são do satélite europeu Sentinel.",
+   "fala_voz": "E a gente olhou. Estas imagens são do satélite europeu Sentinel.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Esta é a montanha em 20 de junho de 2025, dois dias antes das bombas. E esta, treze dias depois.",
+   "fala_voz": "Esta é a montanha em vinte de junho de dois mil e vinte e cinco, dois dias antes das bombas. E esta, treze dias depois.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "A mancha clara é a poeira que subiu das explosões.",
+   "fala_voz": "A mancha clara é a poeira que subiu das explosões.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Este risco na crista é uma estrada nova, aberta pelo Irã pra chegar aos buracos.",
+   "fala_voz": "Este risco na crista é uma estrada nova, aberta pelo Irã pra chegar aos buracos.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em maio de 2026, as quatro entradas continuavam enterradas.",
+   "fala_voz": "Em maio de dois mil e vinte e seis, as quatro entradas continuavam enterradas.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Só que surgiram montes de terra no caminho, do tipo que atrasa quem chega correndo.",
+   "fala_voz": "Só que surgiram montes de terra no caminho, do tipo que atrasa quem chega correndo.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Leitura minha: ninguém põe tranca em casa vazia.",
+   "fala_voz": "Leitura minha: ninguém põe tranca em casa vazia.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, o que podia ter lá dentro? São três possibilidades, e as três são estimativa.",
+   "fala_voz": "Então, o que podia ter lá dentro? São três possibilidades, e as três são estimativa.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Primeira: máquina. Centrífuga gira no limite, e um tranco já quebra. As quase três mil, muito provavelmente, viraram sucata.",
+   "fala_voz": "Primeira: máquina. Centrífuga gira no limite, e um tranco já quebra. As quase três mil, muito provavelmente, viraram sucata.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Mas o Irã ia instalar mais mil, novas. Elas podem ter ficado guardadas ali.",
+   "fala_voz": "Mas o Irã ia instalar mais mil, novas. Elas podem ter ficado guardadas ali.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Segunda: urânio. Em abril de 2026, a agência da ONU dizia que ainda tinha material nuclear em Fordow.",
+   "fala_voz": "Segunda: urânio. Em abril de dois mil e vinte e seis, a agência da Onu dizia que ainda tinha material nuclear em Fôrdou.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Uma conta não oficial fala em até oitenta quilos, a sessenta por cento.",
+   "fala_voz": "Uma conta não oficial fala em até oitenta quilos, a sessenta por cento.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Se for isso, cabe em poucos cilindros, parecidos com os de mergulho.",
+   "fala_voz": "Se for isso, cabe em poucos cilindros, parecidos com os de mergulho.",
+   "pausa": 0.6,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Terceira: quase nada. Dias antes das bombas de 2025, o satélite viu uma fila de caminhões na porta.",
+   "fala_voz": "Terceira: quase nada. Dias antes das bombas de dois mil e vinte e cinco, o satélite viu uma fila de caminhões na porta.",
+   "pausa": 0.35,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Pra uns, era o urânio indo embora. Trump disse que era só o pessoal do concreto.",
+   "fala_voz": "Pra uns, era o urânio indo embora. Trump disse que era só o pessoal do concreto.",
+   "pausa": 1.1,
+   "cena": 6
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, o ataque de hoje. Em fevereiro de 2026, Estados Unidos e Israel já tinham voltado a atacar o Irã.",
+   "fala_voz": "Agora, o ataque de hoje. Em fevereiro de dois mil e vinte e seis, Estados Unidos e Israel já tinham voltado a atacar o Irã.",
+   "pausa": 0.35,
+   "cena": 7,
+   "secao": "hoje"
+  },
+  {
+   "voz": "narrador",
+   "fala": "A trégua que veio depois não durou. Nesta madrugada, atacaram juntos outra vez.",
+   "fala_voz": "A trégua que veio depois não durou. Nesta madrugada, atacaram juntos outra vez.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O Irã informou à agência da ONU: Fordow sofreu ataque aéreo e de mísseis.",
+   "fala_voz": "O Irã informou à agência da Onu: Fôrdou sofreu ataque aéreo e de mísseis.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E diz que a radiação do lado de fora não subiu. Isfahan também foi atingida, diz o Irã.",
+   "fala_voz": "E diz que a radiação do lado de fora não subiu. Isfahan também foi atingida, diz o Irã.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E Israel anunciou um ataque a uma usina na área de Natanz.",
+   "fala_voz": "E Israel anunciou um ataque a uma usina na área de Natanz.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O chanceler de Israel, Yair Lapid, deu o motivo da operação: impedir que o regime dos aiatolás tenha armas nucleares e não convencionais.",
+   "fala_voz": "O chanceler de Israel, Iaír Lapíd, deu o motivo da operação: impedir que o regime dos aiatolás tenha armas nucleares e não convencionais.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Trump pôs mais coisa na lista, como os ataques a navios.",
+   "fala_voz": "Trump pôs mais coisa na lista, como os ataques a navios.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "O que não se sabe é que arma atingiu Fordow, o que ela acertou e o que sobrou.",
+   "fala_voz": "O que não se sabe é que arma atingiu Fôrdou, o que ela acertou e o que sobrou.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "E tem um dado que embaralha tudo. Trump falou ao New York Times do estoque de urânio do Irã.",
+   "fala_voz": "E tem um dado que embaralha tudo. Trump falou ao New York Times do estoque de urânio do Irã.",
+   "pausa": 0.35,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Disse que não viu sinal do Irã tentando chegar nele.",
+   "fala_voz": "Disse que não viu sinal do Irã tentando chegar nele.",
+   "pausa": 0.6,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Então, quem crava hoje que Fordow foi destruída de vez está chutando. Quem diz que não aconteceu nada, também.",
+   "fala_voz": "Então, quem crava hoje que Fôrdou foi destruída de vez está chutando. Quem diz que não aconteceu nada, também.",
+   "pausa": 1.1,
+   "cena": 7
+  },
+  {
+   "voz": "narrador",
+   "fala": "Agora, a opinião do canal. Um regime que esconde usina dentro de montanha. Que mente a data da obra.",
+   "fala_voz": "Agora, a opinião do canal. Um regime que esconde usina dentro de montanha. Que mente a data da obra.",
+   "pausa": 0.35,
+   "cena": 8,
+   "secao": "fecho"
+  },
+  {
+   "voz": "narrador",
+   "fala": "Que, em janeiro de 2026, atirou no próprio povo. Esse regime não pode ter a bomba atômica.",
+   "fala_voz": "Que, em janeiro de dois mil e vinte e seis, atirou no próprio povo. Esse regime não pode ter a bomba atômica.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E com governo assim, papel assinado, sem força por trás, não segura nada.",
+   "fala_voz": "E com governo assim, papel assinado, sem força por trás, não segura nada.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Tem quem discorde, e o argumento é sério. Em 2015, o Irã assinou um acordo e aceitou limites.",
+   "fala_voz": "Tem quem discorde, e o argumento é sério. Em dois mil e quinze, o Irã assinou um acordo e aceitou limites.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Até os Estados Unidos saírem, em 2018, os inspetores diziam que ele cumpria.",
+   "fala_voz": "Até os Estados Unidos saírem, em dois mil e dezoito, os inspetores diziam que ele cumpria.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E bombardear, dizem os críticos, não encerra nada: o Irã cava mais fundo.",
+   "fala_voz": "E bombardear, dizem os críticos, não encerra nada: o Irã cava mais fundo.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Nisso, eles têm um ponto. Perto de Natanz, desde antes das bombas de 2025, o Irã cava outra montanha.",
+   "fala_voz": "Nisso, eles têm um ponto. Perto de Natanz, desde antes das bombas de dois mil e vinte e cinco, o Irã cava outra montanha.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em inglês, chamam de Pickaxe: picareta, a ferramenta. Ela é mais funda que Fordow.",
+   "fala_voz": "Em inglês, chamam de Pickaxe: picareta, a ferramenta. Ela é mais funda que Fôrdou.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Lembra da montanha do começo? Na nossa última foto limpa, de 24 de dezembro, ela voltou a não parecer nada.",
+   "fala_voz": "Lembra da montanha do começo? Na nossa última foto limpa, de vinte e quatro de dezembro, ela voltou a não parecer nada.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Estrada, terra seca, um galpão branco. E é por isso que ela assusta.",
+   "fala_voz": "Estrada, terra seca, um galpão branco. E é por isso que ela assusta.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "Em Fordow, o perigo nunca foi o que dava pra ver.",
+   "fala_voz": "Em Fôrdou, o perigo nunca foi o que dava pra ver.",
+   "pausa": 0.6,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "As fontes estão na descrição, pode checar. Lá também tá o vídeo da guerra inteira.",
+   "fala_voz": "As fontes estão na descrição, pode checar. Lá também tá o vídeo da guerra inteira.",
+   "pausa": 0.35,
+   "cena": 8
+  },
+  {
+   "voz": "narrador",
+   "fala": "E me conta: pra você, Fordow acabou, ou só mudou de endereço?",
+   "fala_voz": "E me conta: pra você, Fôrdou acabou, ou só mudou de endereço?",
+   "pausa": 0.6,
+   "cena": 8
+  }
+ ]
+}
