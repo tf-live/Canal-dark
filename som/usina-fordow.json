@@ -1,0 +1,3234 @@
+{
+ "video": "usina-fordow",
+ "canal": "dark",
+ "duracao": 698.858,
+ "semente": 61,
+ "vozes": [
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 0.8,
+   "de": 0.0,
+   "ate": 6.915,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 0
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 7.982,
+   "de": 6.992,
+   "ate": 10.137,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 1
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 11.727,
+   "de": 10.377,
+   "ate": 12.385,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 2
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 16.001,
+   "de": 12.511,
+   "ate": 19.619,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 3
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 23.42,
+   "de": 19.78,
+   "ate": 25.346,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 4
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 29.696,
+   "de": 25.516,
+   "ate": 34.154,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 5
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 38.852,
+   "de": 34.349,
+   "ate": 36.101,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 6
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 41.32,
+   "de": 36.257,
+   "ate": 43.954,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 7
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_01.mp3",
+   "em": 49.442,
+   "de": 44.109,
+   "ate": 46.602,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 8
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/usina-fordow/parte_02.mp3",
+   "em": 52.653,
+   "de": 0.0,
+   "ate": 2.0,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 9
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 60.133,
+   "de": 0.0,
+   "ate": 6.799,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 10
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 67.273,
+   "de": 6.99,
+   "ate": 11.745,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 11
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 72.637,
+   "de": 11.954,
+   "ate": 16.417,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 12
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 78.28,
+   "de": 16.817,
+   "ate": 19.237,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 13
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 81.161,
+   "de": 19.418,
+   "ate": 28.244,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 14
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 90.359,
+   "de": 28.416,
+   "ate": 34.487,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 15
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 96.978,
+   "de": 34.635,
+   "ate": 37.615,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 16
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 100.18,
+   "de": 37.807,
+   "ate": 44.448,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 17
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 106.998,
+   "de": 44.675,
+   "ate": 50.842,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 18
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 113.566,
+   "de": 50.963,
+   "ate": 59.965,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 19
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 122.925,
+   "de": 60.172,
+   "ate": 64.363,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 20
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 127.742,
+   "de": 64.549,
+   "ate": 74.916,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 21
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 138.235,
+   "de": 75.012,
+   "ate": 78.848,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 22
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 142.68,
+   "de": 79.017,
+   "ate": 87.125,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 23
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_03.mp3",
+   "em": 151.081,
+   "de": 87.268,
+   "ate": 90.215,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 24
+  },
+  {
+   "quem": "tico",
+   "arquivo": "narracoes/usina-fordow/parte_04.mp3",
+   "em": 154.833,
+   "de": 0.0,
+   "ate": 2.72,
+   "jeito": "narracao",
+   "lado": -0.12,
+   "cena": 25
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 158.533,
+   "de": 0.0,
+   "ate": 6.21,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 26
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 164.94,
+   "de": 6.457,
+   "ate": 11.349,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 27
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 170.469,
+   "de": 11.526,
+   "ate": 17.99,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 28
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 177.657,
+   "de": 18.434,
+   "ate": 24.796,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 29
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 184.361,
+   "de": 24.988,
+   "ate": 29.231,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 30
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 189.07,
+   "de": 29.417,
+   "ate": 38.277,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 31
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 198.331,
+   "de": 38.558,
+   "ate": 44.47,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 32
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 205.346,
+   "de": 44.713,
+   "ate": 49.823,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 33
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 210.763,
+   "de": 49.98,
+   "ate": 54.972,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 34
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 216.2,
+   "de": 55.137,
+   "ate": 61.936,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 35
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 223.207,
+   "de": 62.034,
+   "ate": 66.934,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 36
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 228.59,
+   "de": 67.297,
+   "ate": 74.208,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 37
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 235.833,
+   "de": 74.35,
+   "ate": 78.545,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 38
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 240.496,
+   "de": 78.813,
+   "ate": 84.548,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 39
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 246.683,
+   "de": 84.73,
+   "ate": 91.421,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 40
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 253.982,
+   "de": 91.629,
+   "ate": 96.302,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 41
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 258.925,
+   "de": 96.382,
+   "ate": 101.414,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 42
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 264.313,
+   "de": 101.58,
+   "ate": 105.98,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 43
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 269.326,
+   "de": 106.193,
+   "ate": 114.264,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 44
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 277.634,
+   "de": 114.391,
+   "ate": 116.239,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 45
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 280.026,
+   "de": 116.343,
+   "ate": 125.791,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 46
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 290.108,
+   "de": 126.065,
+   "ate": 133.864,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 47
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 298.62,
+   "de": 134.057,
+   "ate": 142.384,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 48
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 307.263,
+   "de": 142.51,
+   "ate": 152.641,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 49
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_05.mp3",
+   "em": 318.05,
+   "de": 152.977,
+   "ate": 158.113,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 50
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 323.663,
+   "de": 0.0,
+   "ate": 10.604,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 51
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 335.633,
+   "de": 10.91,
+   "ate": 13.641,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 52
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 339.273,
+   "de": 14.03,
+   "ate": 21.509,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 53
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 347.308,
+   "de": 21.742,
+   "ate": 27.79,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 54
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 353.916,
+   "de": 27.79,
+   "ate": 29.693,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 55
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 356.463,
+   "de": 29.817,
+   "ate": 36.795,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 56
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 363.906,
+   "de": 36.99,
+   "ate": 43.922,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 57
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 371.255,
+   "de": 44.029,
+   "ate": 46.712,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 58
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 374.716,
+   "de": 46.93,
+   "ate": 50.537,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 59
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 379.115,
+   "de": 50.859,
+   "ate": 60.867,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 60
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 389.556,
+   "de": 60.99,
+   "ate": 64.729,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 61
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 394.048,
+   "de": 64.909,
+   "ate": 72.6,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 62
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 402.509,
+   "de": 72.75,
+   "ate": 80.269,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 63
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 411.048,
+   "de": 80.269,
+   "ate": 83.038,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 64
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 414.819,
+   "de": 83.23,
+   "ate": 89.05,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 65
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 422.639,
+   "de": 89.31,
+   "ate": 97.384,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 66
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_06.mp3",
+   "em": 431.109,
+   "de": 97.47,
+   "ate": 101.576,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 67
+  },
+  {
+   "quem": "polly",
+   "arquivo": "narracoes/usina-fordow/parte_07.mp3",
+   "em": 435.919,
+   "de": 0.0,
+   "ate": 1.76,
+   "jeito": "narracao",
+   "lado": 0.06,
+   "cena": 68
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 438.859,
+   "de": 0.0,
+   "ate": 7.307,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 69
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 446.674,
+   "de": 7.505,
+   "ate": 9.493,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 70
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 449.114,
+   "de": 9.825,
+   "ate": 14.126,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 71
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 453.77,
+   "de": 14.291,
+   "ate": 22.733,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 72
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 462.8,
+   "de": 22.921,
+   "ate": 26.347,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 73
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 466.526,
+   "de": 26.497,
+   "ate": 31.892,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 74
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 472.458,
+   "de": 32.029,
+   "ate": 36.719,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 75
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 477.462,
+   "de": 36.843,
+   "ate": 41.841,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 76
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 483.048,
+   "de": 42.029,
+   "ate": 45.322,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 77
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 487.329,
+   "de": 45.53,
+   "ate": 51.729,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 78
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 494.222,
+   "de": 51.983,
+   "ate": 61.255,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 79
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 503.925,
+   "de": 61.416,
+   "ate": 66.737,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 80
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 509.852,
+   "de": 67.023,
+   "ate": 74.564,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 81
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 517.85,
+   "de": 74.711,
+   "ate": 79.8,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 82
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 523.399,
+   "de": 79.95,
+   "ate": 83.978,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 83
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 528.106,
+   "de": 84.297,
+   "ate": 91.944,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 84
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 536.016,
+   "de": 92.097,
+   "ate": 97.183,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 85
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 542.036,
+   "de": 97.497,
+   "ate": 105.307,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 86
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 550.248,
+   "de": 105.399,
+   "ate": 111.455,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 87
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 556.993,
+   "de": 111.584,
+   "ate": 116.809,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 88
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 562.616,
+   "de": 116.897,
+   "ate": 122.949,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 89
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 569.102,
+   "de": 123.073,
+   "ate": 127.047,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 90
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 573.771,
+   "de": 127.182,
+   "ate": 136.438,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 91
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 583.318,
+   "de": 136.579,
+   "ate": 140.264,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 92
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 587.715,
+   "de": 140.416,
+   "ate": 145.818,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 93
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 593.315,
+   "de": 145.986,
+   "ate": 151.988,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 94
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_08.mp3",
+   "em": 599.58,
+   "de": 152.061,
+   "ate": 155.394,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 95
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 603.639,
+   "de": 0.0,
+   "ate": 7.548,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 96
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 612.129,
+   "de": 7.87,
+   "ate": 15.134,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 97
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 619.711,
+   "de": 15.302,
+   "ate": 22.279,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 98
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 627.107,
+   "de": 22.428,
+   "ate": 27.518,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 99
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 633.131,
+   "de": 27.792,
+   "ate": 34.147,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 100
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 639.648,
+   "de": 34.279,
+   "ate": 39.583,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 101
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 645.299,
+   "de": 39.74,
+   "ate": 44.951,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 102
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 651.091,
+   "de": 45.172,
+   "ate": 52.966,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 103
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 659.218,
+   "de": 53.149,
+   "ate": 58.836,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 104
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 665.526,
+   "de": 59.017,
+   "ate": 65.909,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 105
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 672.756,
+   "de": 66.057,
+   "ate": 70.938,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 106
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 677.971,
+   "de": 71.082,
+   "ate": 74.393,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 107
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 681.873,
+   "de": 74.624,
+   "ate": 79.261,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 108
+  },
+  {
+   "quem": "narrador",
+   "arquivo": "narracoes/usina-fordow/parte_09.mp3",
+   "em": 686.872,
+   "de": 79.433,
+   "ate": 83.852,
+   "jeito": "narracao",
+   "lado": 0,
+   "cena": 109
+  }
+ ],
+ "ambientes": [
+  {
+   "nome": "deserto",
+   "de": 0,
+   "ate": 11.517,
+   "nivel": -5
+  },
+  {
+   "nome": "caverna",
+   "de": 11.517,
+   "ate": 29.467,
+   "nivel": -6
+  },
+  {
+   "nome": "servidor",
+   "de": 29.467,
+   "ate": 41.1,
+   "nivel": -7
+  },
+  {
+   "nome": "noite",
+   "de": 41.1,
+   "ate": 52.417,
+   "nivel": -8
+  },
+  {
+   "nome": "estudio",
+   "de": 52.417,
+   "ate": 55.483,
+   "nivel": -3
+  },
+  {
+   "nome": "espaco",
+   "de": 55.483,
+   "ate": 59.983,
+   "nivel": 0
+  },
+  {
+   "nome": "espaco",
+   "de": 59.983,
+   "ate": 78.1,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 78.1,
+   "ate": 90.267,
+   "nivel": -5
+  },
+  {
+   "nome": "saguao",
+   "de": 90.267,
+   "ate": 96.817,
+   "nivel": -10
+  },
+  {
+   "nome": "espaco",
+   "de": 96.817,
+   "ate": 99.967,
+   "nivel": -5
+  },
+  {
+   "nome": "biblioteca",
+   "de": 99.967,
+   "ate": 118.617,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 118.617,
+   "ate": 127.517,
+   "nivel": -5
+  },
+  {
+   "nome": "caverna",
+   "de": 127.517,
+   "ate": 138.1,
+   "nivel": -6
+  },
+  {
+   "nome": "obra",
+   "de": 138.1,
+   "ate": 150.933,
+   "nivel": -13
+  },
+  {
+   "nome": "bastidor",
+   "de": 150.933,
+   "ate": 154.6,
+   "nivel": -8
+  },
+  {
+   "nome": "estudio",
+   "de": 154.6,
+   "ate": 158.3,
+   "nivel": -3
+  },
+  {
+   "nome": "saguao",
+   "de": 158.3,
+   "ate": 177.467,
+   "nivel": -10
+  },
+  {
+   "nome": "rua",
+   "de": 177.467,
+   "ate": 184.167,
+   "nivel": -11
+  },
+  {
+   "nome": "biblioteca",
+   "de": 184.167,
+   "ate": 198.167,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 198.167,
+   "ate": 205.2,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 205.2,
+   "ate": 216.017,
+   "nivel": -7
+  },
+  {
+   "nome": "caverna",
+   "de": 216.017,
+   "ate": 223.017,
+   "nivel": -6
+  },
+  {
+   "nome": "deserto",
+   "de": 223.017,
+   "ate": 228.417,
+   "nivel": -8
+  },
+  {
+   "nome": "servidor",
+   "de": 228.417,
+   "ate": 235.65,
+   "nivel": -7
+  },
+  {
+   "nome": "servidor",
+   "de": 235.65,
+   "ate": 240.317,
+   "nivel": -12
+  },
+  {
+   "nome": "servidor",
+   "de": 240.317,
+   "ate": 246.517,
+   "nivel": -7
+  },
+  {
+   "nome": "laboratorio",
+   "de": 246.517,
+   "ate": 250.75,
+   "nivel": -8
+  },
+  {
+   "nome": "servidor",
+   "de": 250.75,
+   "ate": 253.8,
+   "nivel": -7
+  },
+  {
+   "nome": "laboratorio",
+   "de": 253.8,
+   "ate": 289.967,
+   "nivel": -8
+  },
+  {
+   "nome": "servidor",
+   "de": 289.967,
+   "ate": 307.067,
+   "nivel": -7
+  },
+  {
+   "nome": "estudio",
+   "de": 307.067,
+   "ate": 317.867,
+   "nivel": -3
+  },
+  {
+   "nome": "rua",
+   "de": 317.867,
+   "ate": 323.417,
+   "nivel": -11
+  },
+  {
+   "nome": "estudio",
+   "de": 323.417,
+   "ate": 335.483,
+   "nivel": -3
+  },
+  {
+   "nome": "deserto",
+   "de": 335.483,
+   "ate": 339.167,
+   "nivel": -5
+  },
+  {
+   "nome": "espaco",
+   "de": 339.167,
+   "ate": 344.717,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 344.717,
+   "ate": 353.767,
+   "nivel": -5
+  },
+  {
+   "nome": "noite",
+   "de": 353.767,
+   "ate": 356.333,
+   "nivel": -8
+  },
+  {
+   "nome": "biblioteca",
+   "de": 356.333,
+   "ate": 371.1,
+   "nivel": -4
+  },
+  {
+   "nome": "espaco",
+   "de": 371.1,
+   "ate": 378.983,
+   "nivel": -5
+  },
+  {
+   "nome": "noite",
+   "de": 378.983,
+   "ate": 386.4,
+   "nivel": -8
+  },
+  {
+   "nome": "deserto",
+   "de": 386.4,
+   "ate": 393.883,
+   "nivel": -7
+  },
+  {
+   "nome": "caverna",
+   "de": 393.883,
+   "ate": 410.933,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 410.933,
+   "ate": 414.667,
+   "nivel": -5
+  },
+  {
+   "nome": "caverna",
+   "de": 414.667,
+   "ate": 422.617,
+   "nivel": -6
+  },
+  {
+   "nome": "espaco",
+   "de": 422.617,
+   "ate": 435.683,
+   "nivel": -5
+  },
+  {
+   "nome": "estudio",
+   "de": 435.683,
+   "ate": 438.617,
+   "nivel": -3
+  },
+  {
+   "nome": "museu",
+   "de": 438.617,
+   "ate": 446.483,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 446.483,
+   "ate": 472.267,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 472.267,
+   "ate": 487.2,
+   "nivel": -5
+  },
+  {
+   "nome": "espaco",
+   "de": 487.2,
+   "ate": 494.167,
+   "nivel": -5
+  },
+  {
+   "nome": "caverna",
+   "de": 494.167,
+   "ate": 503.783,
+   "nivel": -6
+  },
+  {
+   "nome": "saguao",
+   "de": 503.783,
+   "ate": 509.717,
+   "nivel": -10
+  },
+  {
+   "nome": "caverna",
+   "de": 509.717,
+   "ate": 527.883,
+   "nivel": -9
+  },
+  {
+   "nome": "deserto",
+   "de": 527.883,
+   "ate": 541.817,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 541.817,
+   "ate": 556.817,
+   "nivel": -8
+  },
+  {
+   "nome": "espaco",
+   "de": 556.817,
+   "ate": 573.583,
+   "nivel": -5
+  },
+  {
+   "nome": "rua",
+   "de": 573.583,
+   "ate": 583.133,
+   "nivel": -11
+  },
+  {
+   "nome": "mar",
+   "de": 583.133,
+   "ate": 587.5,
+   "nivel": -10
+  },
+  {
+   "nome": "deserto",
+   "de": 587.5,
+   "ate": 593.083,
+   "nivel": -8
+  },
+  {
+   "nome": "museu",
+   "de": 593.083,
+   "ate": 603.4,
+   "nivel": -9
+  },
+  {
+   "nome": "espaco",
+   "de": 603.4,
+   "ate": 611.933,
+   "nivel": -5
+  },
+  {
+   "nome": "servidor",
+   "de": 611.933,
+   "ate": 619.533,
+   "nivel": -7
+  },
+  {
+   "nome": "rua",
+   "de": 619.533,
+   "ate": 626.917,
+   "nivel": -11
+  },
+  {
+   "nome": "biblioteca",
+   "de": 626.917,
+   "ate": 632.933,
+   "nivel": -4
+  },
+  {
+   "nome": "saguao",
+   "de": 632.933,
+   "ate": 645.083,
+   "nivel": -10
+  },
+  {
+   "nome": "caverna",
+   "de": 645.083,
+   "ate": 650.967,
+   "nivel": -6
+  },
+  {
+   "nome": "deserto",
+   "de": 650.967,
+   "ate": 659.033,
+   "nivel": -5
+  },
+  {
+   "nome": "espaco",
+   "de": 659.033,
+   "ate": 677.767,
+   "nivel": -5
+  },
+  {
+   "nome": "deserto",
+   "de": 677.767,
+   "ate": 698.85,
+   "nivel": -5
+  }
+ ],
+ "trilha": [
+  {
+   "clima": "misterio",
+   "de": 0.12,
+   "ate": 11.215,
+   "forca": [
+    0.36,
+    0.56
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 13.85,
+   "ate": 29.167,
+   "forca": [
+    0.56,
+    0.7
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 29.487,
+   "ate": 52.117,
+   "forca": [
+    0.46,
+    0.68
+   ],
+   "marcos": [
+    41.1
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "epico",
+   "de": 55.483,
+   "ate": 59.983,
+   "forca": 0.85,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": true
+  },
+  {
+   "clima": "tecnico",
+   "de": 60.083,
+   "ate": 77.8,
+   "forca": [
+    0.32,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "segue"
+  },
+  {
+   "clima": "misterio",
+   "de": 78.12,
+   "ate": 96.517,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    90.267
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 96.837,
+   "ate": 113.1,
+   "forca": [
+    0.38,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 113.42,
+   "ate": 127.217,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    118.617
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 127.537,
+   "ate": 150.633,
+   "forca": [
+    0.38,
+    0.62
+   ],
+   "marcos": [
+    138.1
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "curioso",
+   "de": 150.983,
+   "ate": 156.348,
+   "forca": [
+    0.32,
+    0.4
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 158.35,
+   "ate": 174.703,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 177.487,
+   "ate": 188.55,
+   "forca": [
+    0.36,
+    0.52
+   ],
+   "marcos": [
+    184.167
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 188.87,
+   "ate": 197.867,
+   "forca": [
+    0.38,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 198.187,
+   "ate": 204.9,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 205.22,
+   "ate": 222.717,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [
+    216.017
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 223.037,
+   "ate": 228.117,
+   "forca": [
+    0.36,
+    0.48
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 228.437,
+   "ate": 246.217,
+   "forca": [
+    0.4,
+    0.62
+   ],
+   "marcos": [
+    235.65
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 246.537,
+   "ate": 268.833,
+   "forca": [
+    0.34,
+    0.54
+   ],
+   "marcos": [
+    250.75
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 269.153,
+   "ate": 289.667,
+   "forca": [
+    0.36,
+    0.6
+   ],
+   "marcos": [
+    279.85
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 290.017,
+   "ate": 298.473,
+   "forca": [
+    0.4,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 298.723,
+   "ate": 306.767,
+   "forca": [
+    0.5,
+    0.66
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 307.087,
+   "ate": 323.117,
+   "forca": [
+    0.34,
+    0.46
+   ],
+   "marcos": [
+    317.867
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 323.437,
+   "ate": 335.183,
+   "forca": [
+    0.36,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 335.503,
+   "ate": 353.467,
+   "forca": [
+    0.48,
+    0.64
+   ],
+   "marcos": [
+    344.717
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 356.353,
+   "ate": 370.8,
+   "forca": [
+    0.36,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 371.12,
+   "ate": 378.683,
+   "forca": [
+    0.46,
+    0.62
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 379.003,
+   "ate": 393.583,
+   "forca": [
+    0.52,
+    0.7
+   ],
+   "marcos": [
+    386.4
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 393.933,
+   "ate": 400.553,
+   "forca": [
+    0.42,
+    0.6
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 402.053,
+   "ate": 414.367,
+   "forca": [
+    0.5,
+    0.7
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 418.458,
+   "ate": 422.317,
+   "forca": [
+    0.44,
+    0.36
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tecnico",
+   "de": 422.637,
+   "ate": 435.383,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 438.637,
+   "ate": 453.267,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [
+    446.483
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 453.587,
+   "ate": 471.967,
+   "forca": [
+    0.34,
+    0.52
+   ],
+   "marcos": [
+    462.6
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 472.317,
+   "ate": 483.693,
+   "forca": [
+    0.38,
+    0.56
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 487.22,
+   "ate": 493.867,
+   "forca": [
+    0.38,
+    0.5
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 494.187,
+   "ate": 509.417,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [
+    503.783
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 509.737,
+   "ate": 527.583,
+   "forca": [
+    0.36,
+    0.58
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 527.903,
+   "ate": 541.517,
+   "forca": [
+    0.34,
+    0.48
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "tensao",
+   "de": 541.837,
+   "ate": 573.283,
+   "forca": [
+    0.44,
+    0.66
+   ],
+   "marcos": [
+    556.817,
+    565.7
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tecnico",
+   "de": 573.603,
+   "ate": 587.2,
+   "forca": [
+    0.34,
+    0.5
+   ],
+   "marcos": [
+    583.133
+   ],
+   "fecho": "nota"
+  },
+  {
+   "clima": "misterio",
+   "de": 587.52,
+   "ate": 603.1,
+   "forca": [
+    0.36,
+    0.54
+   ],
+   "marcos": [
+    593.083
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "suspense",
+   "de": 603.45,
+   "ate": 610.188,
+   "forca": [
+    0.36,
+    0.46
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "tensao",
+   "de": 611.953,
+   "ate": 632.633,
+   "forca": [
+    0.4,
+    0.64
+   ],
+   "marcos": [
+    619.533,
+    626.917
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 632.953,
+   "ate": 644.783,
+   "forca": [
+    0.34,
+    0.46
+   ],
+   "marcos": [],
+   "fecho": "nota"
+  },
+  {
+   "clima": "suspense",
+   "de": 645.103,
+   "ate": 665.017,
+   "forca": [
+    0.38,
+    0.6
+   ],
+   "marcos": [
+    650.967,
+    659.033
+   ],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 665.367,
+   "ate": 678.868,
+   "forca": [
+    0.36,
+    0.52
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 681.783,
+   "ate": 688.033,
+   "forca": [
+    0.36,
+    0.42
+   ],
+   "marcos": [],
+   "fecho": "seco"
+  },
+  {
+   "clima": "misterio",
+   "de": 693.958,
+   "ate": 698.758,
+   "forca": 0.7,
+   "marcos": [],
+   "fecho": "segue",
+   "assina": "fim"
+  }
+ ],
+ "efeitos": [
+  {
+   "nome": "mouse",
+   "t": 0.56,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 7.93,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-metal",
+   "t": 13.75,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 14.85,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 20.805,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 25.665,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 30.33,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 36.105,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 41.408,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 45.428,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 49.403,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 63.208,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 68.453,
+   "nivel": -3,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 75.763,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 81.138,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 83.603,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 91.183,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 97.173,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 100.527,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "papel",
+   "t": 104.183,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "pagina",
+   "t": 107.153,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "botao",
+   "t": 113.618,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 117.793,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 120.738,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 125.608,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 131.013,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "faisca",
+   "t": 138.7,
+   "nivel": -7,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "queda",
+   "t": 139.15,
+   "nivel": -9,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "faisca",
+   "t": 141.2,
+   "nivel": -8,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "queda",
+   "t": 143.1,
+   "nivel": -10,
+   "lado": -0.2,
+   "cena": false
+  },
+  {
+   "nome": "faisca",
+   "t": 145.5,
+   "nivel": -8,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 149.418,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 152.738,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 158.6,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 162.508,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 164.973,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "interruptor",
+   "t": 171.373,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "interruptor",
+   "t": 172.671,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "interruptor",
+   "t": 173.97,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "interruptor",
+   "t": 175.268,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 182.013,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 184.467,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 188.95,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 191.973,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque",
+   "t": 199.233,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 201.888,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 208.207,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 211.013,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 218.248,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "explosao-longe",
+   "t": 223.792,
+   "nivel": -6,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 224.992,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 231.362,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 234.182,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 236.858,
+   "nivel": -2,
+   "lado": 0.2,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 242.152,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 246.617,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 251.888,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 257.197,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 265.988,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 270.268,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 279.97,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 286.523,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 294.782,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 299.023,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 303.753,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 307.317,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 314.777,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 319.582,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 323.887,
+   "nivel": -1,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "pagina",
+   "t": 328.798,
+   "nivel": 1,
+   "lado": 0,
+   "cena": false,
+   "dur": 1.3
+  },
+  {
+   "nome": "grave-cai",
+   "t": 339.203,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 341.797,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "explosao-longe",
+   "t": 346.097,
+   "nivel": -7,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "explosao-longe",
+   "t": 346.747,
+   "nivel": -8,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "explosao-longe",
+   "t": 347.347,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 350.78,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 354.26,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 356.683,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 359.925,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 364.265,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false,
+   "var": 2,
+   "dur": 1.2
+  },
+  {
+   "nome": "papel",
+   "t": 365.565,
+   "nivel": 4,
+   "lado": 0,
+   "cena": false,
+   "var": 3,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 368.41,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 372.965,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 376.155,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 381.205,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 384.71,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 389.735,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 401.053,
+   "nivel": 2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "explosao-longe",
+   "t": 401.073,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 405.368,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 406.218,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 407.068,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 407.918,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 412.528,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 416.958,
+   "nivel": 3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-rapido",
+   "t": 417.108,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "vibracao",
+   "t": 417.258,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 422.749,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 425.543,
+   "nivel": -2,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 431.703,
+   "nivel": -2,
+   "lado": -0.3,
+   "cena": false
+  },
+  {
+   "nome": "mouse",
+   "t": 438.677,
+   "nivel": -5,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 443.728,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 447.233,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 451.453,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 454.317,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 459.603,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 463.35,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 466.763,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 474.308,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 478.078,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 484.528,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 490.178,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 494.873,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 502.298,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 505.358,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 507.888,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 510.608,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 514.818,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 519.873,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 524.563,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 536.199,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 544.148,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 550.318,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 553.973,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 557.567,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 560.068,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 562.928,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 566.6,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "tecla",
+   "t": 574.548,
+   "nivel": -1,
+   "lado": 0.3,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 577.848,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 583.383,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 589.218,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 592.133,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "estalo-dedo",
+   "t": 595.588,
+   "nivel": -2,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 599.808,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 604.15,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-mesa",
+   "t": 607.743,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 614.993,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 617.668,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 621.598,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 624.503,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "papel",
+   "t": 627.167,
+   "nivel": 5,
+   "lado": 0,
+   "cena": false,
+   "var": 1,
+   "dur": 1.2
+  },
+  {
+   "nome": "baque-grao",
+   "t": 633.183,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 642.883,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 648.983,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque",
+   "t": 652.848,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-passa",
+   "t": 659.933,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "baque-grao",
+   "t": 663.143,
+   "nivel": -6,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-sobe",
+   "t": 666.067,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "botao",
+   "t": 672.688,
+   "nivel": -3,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "revela",
+   "t": 681.953,
+   "nivel": -8,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "ar-fino",
+   "t": 684.963,
+   "nivel": -4,
+   "lado": 0,
+   "cena": false
+  },
+  {
+   "nome": "grave-cai",
+   "t": 688.283,
+   "nivel": 0,
+   "lado": 0,
+   "cena": false
+  }
+ ],
+ "silencios": [
+  {
+   "de": 11.265,
+   "ate": 11.705
+  },
+  {
+   "de": 13.5,
+   "ate": 13.74
+  },
+  {
+   "de": 156.418,
+   "ate": 156.838
+  },
+  {
+   "de": 174.753,
+   "ate": 175.143
+  },
+  {
+   "de": 353.506,
+   "ate": 353.946
+  },
+  {
+   "de": 400.633,
+   "ate": 401.023
+  },
+  {
+   "de": 416.408,
+   "ate": 416.928
+  },
+  {
+   "de": 435.639,
+   "ate": 435.859
+  },
+  {
+   "de": 483.743,
+   "ate": 484.133
+  },
+  {
+   "de": 610.238,
+   "ate": 610.578
+  },
+  {
+   "de": 678.918,
+   "ate": 679.308
+  },
+  {
+   "de": 688.083,
+   "ate": 688.473
+  }
+ ],
+ "fim": 0.7
+}

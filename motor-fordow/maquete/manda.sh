@@ -1,0 +1,3 @@
+#!/bin/bash
+# manda o pacote da maquete para o ramo solto e dispara o desenho. uso: manda.sh <ramo> <saida>
+set -e; cd "$(dirname "$0")"; D=$(mktemp -d); cp -r assa.py base.js cenas.js cenas_pe.js fora.js desenha.mjs maquete.html fila.py junta_clipes.py pacotes.txt pedido.json dados "$D"/; cd "$D"; U=$(git -C /home/claude/canal-dark remote get-url origin); git init -q; git checkout -q --orphan p; git add -A; git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Pacote da maquete [skip ci]"; git push -q -f "$U" "p:$1" 2>/dev/null; cd /; rm -rf "$D"; gh api -X POST repos/tf-live/Canal-dark/actions/workflows/maquete.yml/dispatches -f ref=main -f "inputs[ramo]=$1" -f "inputs[saida]=$2"; echo enviado

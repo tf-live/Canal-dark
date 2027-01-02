@@ -2,70 +2,69 @@
 N|Esta montanha fica no Irã, a uns trinta quilômetros da cidade de Qom. Olhando de cima, não parece nada. Estrada, terra seca, um galpão branco.
 N|Agora olha o que tem embaixo.
 @ corte da montanha; silêncio
-N|Uns oitenta metros de rocha. Debaixo dela, um salão de 250 metros. E, dentro dele, quase três mil máquinas de enriquecer urânio.
-N|O nome é Fordow. Foi esta usina que puxou os Estados Unidos pra dentro da guerra com o Irã.
-N|E na madrugada deste sábado, 2 de janeiro de 2027, ela foi atacada de novo.
+N|Uns oitenta metros de rocha. Debaixo dela, túneis e um salão de 250 metros. Em junho de 2025, tinha ali quase três mil máquinas de enriquecer urânio.
+N|O nome é Fordow. Naquele mês, os Estados Unidos entraram na guerra entre Israel e Irã. E o alvo principal era ela. Pra nós, foi o estopim.
+N|E na madrugada deste sábado, 2 de janeiro de 2027, Estados Unidos e Israel atacaram o Irã de novo. Fordow também, segundo o próprio Irã.
 P|E o que ainda tinha lá dentro?
 # promessa
 N|É o que a gente vai reconstruir, em 3D. O relevo da montanha é o de verdade, medido por satélite. Os túneis seguem a planta que Israel tirou do arquivo nuclear do próprio Irã.
-N|E o que ninguém de fora viu, eu vou avisar: é estimativa.
+N|E o que não tem planta nem foto, eu vou avisar: é estimativa.
 # segredo
 N|Essa história começa escondida.
 N|No começo dos anos 2000, o Irã abriu uma obra secreta nesta montanha, numa base da Guarda Revolucionária, a tropa de elite do regime.
-N|Não avisou a agência nuclear da ONU. E a obra foi crescendo, ano após ano, longe dos inspetores.
+N|Não avisou a agência nuclear da ONU. A obra avançou por anos, longe dos inspetores.
 N|Só que a espionagem do Ocidente estava de olho. Em setembro de 2009, já descoberto, o regime mandou uma carta contando que a usina existia. Quatro dias depois, Estados Unidos, França e Reino Unido mostraram o segredo ao mundo.
-N|O Irã garantiu que a obra era recente, de 2007. Não era.
-N|Em 2018, agentes de Israel levaram de um galpão em Teerã o arquivo nuclear do país. Um instituto de Washington, especializado no assunto, estudou os papéis. A obra era mesmo do começo dos anos 2000.
-N|Tinha nome de código: Al Ghadir. E tinha meta: material pra uma ou duas bombas atômicas por ano.
-N|O Irã diz que esse arquivo é falso. Mas a planta dos túneis bate com o que o satélite vê na montanha.
-N|E tem uma cena que eu acho inacreditável. Outubro de 2009. Os inspetores entram na montanha pela primeira vez. Encontram dois salões. No primeiro, tudo montado, como o Irã tinha dito.
-N|No segundo, os operários estão arrancando a tubulação inteira.
-N|Os inspetores perguntam por quê. E ouvem que era pra corrigir uns erros. Um deles: tinham esquecido de pintar o teto.
+N|O Irã garantiu que a obra era recente, de 2007. Não era. Na foto de satélite de 2001, não aparece nada ali. Na de outubro de 2004, já aparece escavação na encosta.
+N|E tem uma cena que eu acho inacreditável. Outubro de 2009. Os inspetores entram na montanha pela primeira vez. Encontram dois salões. Num deles, os operários estão arrancando a tubulação inteira.
+N|Os inspetores perguntam por quê. E ouvem que era pra corrigir uns erros. Um: precisavam de equipamento maior. Outro: tinham esquecido de pintar o teto.
 T|Esqueceram de pintar... o teto?
 N|Duas semanas depois, não tinha mais um cano. E cano, ali, conta história. Pelo desenho dele, um especialista descobre até onde queriam enriquecer o urânio.
-N|Vários inspetores saíram de lá com a mesma desconfiança: aquele era o salão da bomba.
+N|Vários inspetores saíram de lá com a mesma desconfiança: ali, o urânio era pra bomba.
+N|Em 2018, agentes de Israel levaram de um galpão em Teerã o arquivo nuclear do país. Um instituto de Washington, especializado no assunto, estudou os papéis.
+N|Pelos papéis, a obra tinha nome de código: Al Ghadir. E tinha meta: material pra uma ou duas bombas atômicas por ano.
+N|O Irã diz que esse arquivo é falso. Mas a planta bate com as entradas que o satélite vê na montanha.
 # dentro
-N|Então vamos entrar.
+N|Então vamos entrar. Um aviso: as curvas e o tamanho vêm da planta. Cor, luz, cano e o lugar exato dos poços são estimativa nossa.
 N|O túnel não vai reto. Ele faz curva, e nas curvas tem bolsões sem saída. É de propósito. Se uma bomba explode na porta, a pancada de ar entra no bolsão e morre ali.
-N|No fim do caminho, o salão principal. São 250 metros de comprimento por 13 de largura. Mais de dois campos de futebol em fila, debaixo da terra.
-N|E aqui estão elas: as centrífugas. Tubos de metal que giram mais rápido que o som. As mais antigas têm a altura de uma pessoa.
-N|O urânio entra como gás. O giro joga a parte pesada pra parede e deixa no meio a que interessa. Cada máquina separa um tiquinho. Por isso elas trabalham em fila, às centenas, uma passando pra outra.
-N|O que importa é a porcentagem. Usina de energia usa de três a cinco. Bomba, noventa. Fordow chegou a sessenta.
-N|E em 2023, inspetores acharam ali partículas de 83,7. O Irã disse que foi oscilação, sem querer.
+N|No fim do caminho, o salão principal. São 250 metros de comprimento por 13 de largura. No comprimento, cabem mais de dois campos de futebol, em fila.
+N|E aqui estão elas: as centrífugas. Por fora, um tubo de metal, parado. Por dentro, outro gira na velocidade do som, ou mais. As mais antigas têm a altura de uma pessoa.
+N|O urânio entra como gás. O giro joga a parte pesada pra parede. No meio fica a leve, que é a que interessa. Cada máquina separa um tiquinho. Por isso elas trabalham em fila, às centenas, uma passando pra outra.
+N|O que importa é a porcentagem dessa parte leve. Usina de energia usa de três a cinco por cento. Bomba, noventa. Fordow chegou a sessenta.
+N|E em 2023, inspetores acharam ali partículas a 83,7 por cento. O Irã disse que foi oscilação, sem querer.
 N|Em junho de 2025, eram dezesseis conjuntos montados. Umas 2.780 máquinas.
-N|Na conta daquele instituto de Washington, com o urânio que o Irã já tinha, dava pra tirar dali material pra nove bombas em três semanas.
-N|O Irã sempre disse que o programa é pacífico, e que enterrou a usina com medo de ataque. O general Dan Caine, chefe militar dos Estados Unidos, respondeu assim: ninguém constrói um bunker com centrífugas dentro de uma montanha pra fim pacífico.
+N|Na conta daquele instituto de Washington, com o urânio que o Irã já tinha, dava pra tirar dali material pra nove bombas em três semanas. Material, não bomba pronta. Em março de 2025, os serviços de inteligência dos Estados Unidos diziam: o Irã não está fabricando uma.
+N|O Irã sempre disse que o programa é pacífico, e que enterrou a usina com medo de ataque. O general Dan Caine, chefe militar dos Estados Unidos, disse outra coisa: ninguém constrói um bunker com centrífugas, dentro de uma montanha, pra fim pacífico.
 # estopim
 N|E é aqui que Fordow vira o estopim.
 N|Junho de 2025. Israel bombardeia o programa nuclear iraniano. Mas em Fordow, só arranha. Pra chegar lá embaixo faltava a bomba certa, e faltava um avião que aguentasse o peso dela.
 N|Só um país tinha os dois.
-N|E já se preparava fazia tempo. Em 2009, um analista militar americano foi levado a uma sala-cofre e viu as fotos desta montanha. Ele e um colega passaram mais de quinze anos estudando este lugar. A rocha, a obra, a ventilação.
+N|E já se preparava fazia tempo. Em 2009, um analista militar americano foi levado a uma sala-cofre. Lá, viu as fotos desta montanha. Ele e um colega passaram mais de quinze anos estudando este lugar. A rocha, a obra, a ventilação.
 N|A ventilação. Era por ali que dava pra entrar.
 N|Na madrugada de 22 de junho, seis bombardeiros B-2 chegaram a Fordow, depois de dezoito horas de voo. Levavam a GBU-57. Quase catorze toneladas, feita pra furar rocha.
-N|O Irã tinha tampado os poços de ar com concreto. A primeira bomba arrancou a tampa. As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora. A sexta era a reserva.
+N|O Pentágono conta assim. O Irã tinha tampado os dois poços de ar com concreto. A primeira bomba arrancou a tampa. As quatro seguintes foram mandadas buraco abaixo, a mais de mil quilômetros por hora. A sexta era a reserva.
 N|Seis em cada poço. Doze no total.
 N|Lá dentro, o que destrói é a pressão. O ar vira uma parede e corre pelos túneis.
 N|Trump disse: totalmente aniquilada. O chefe da agência da ONU disse que quase todo o equipamento sensível foi destruído. E o próprio chanceler do Irã falou em instalação destruída.
-P|Então por que atacar de novo?
+P|Então Fordow acabou?
 # sobrou
-N|Porque ninguém de fora entrou lá pra conferir. Desde junho de 2025, nenhum inspetor pisa em Fordow. O que sobra é olhar de cima.
-N|E a gente olhou. Estas imagens são do satélite europeu Sentinel. Esta é a montanha dois dias antes das bombas. E esta, dez dias depois.
-N|A mancha clara é a poeira que subiu das explosões. E este risco na crista é uma estrada nova, aberta pelo Irã pra chegar aos buracos.
+N|Ninguém de fora entrou lá pra conferir. Desde junho de 2025, nenhum inspetor pisa em Fordow. O que sobra é olhar de cima.
+N|E a gente olhou. Estas imagens são do satélite europeu Sentinel. Esta é a montanha em 20 de junho de 2025, dois dias antes das bombas. E esta, treze dias depois.
+N|A mancha clara é a poeira que subiu das explosões. Este risco na crista é uma estrada nova, aberta pelo Irã pra chegar aos buracos.
 N|Em maio de 2026, as quatro entradas continuavam enterradas. Só que surgiram montes de terra no caminho, do tipo que atrasa quem chega correndo.
-N|Repara: ninguém põe tranca em casa vazia.
-N|Então, o que podia ter lá dentro? Daqui pra frente, é estimativa. São três possibilidades.
+N|Leitura minha: ninguém põe tranca em casa vazia.
+N|Então, o que podia ter lá dentro? São três possibilidades, e as três são estimativa.
 N|Primeira: máquina. Centrífuga gira no limite, e um tranco já quebra. As quase três mil, muito provavelmente, viraram sucata. Mas o Irã ia instalar mais mil, novas. Elas podem ter ficado guardadas ali.
-N|Segunda: urânio. A agência da ONU diz que ainda tem material nuclear em Fordow. As reportagens falam em até oitenta quilos, a sessenta por cento. Essa conta não é oficial. Mas cabe em poucos cilindros, parecidos com os de mergulho.
-N|Terceira: quase nada. Dias antes das bombas, o satélite viu uma fila de caminhões na porta. Pra uns, era o urânio indo embora. Trump disse que era só o pessoal do concreto.
+N|Segunda: urânio. Em abril de 2026, a agência da ONU dizia que ainda tinha material nuclear em Fordow. Uma conta não oficial fala em até oitenta quilos, a sessenta por cento. Se for isso, cabe em poucos cilindros, parecidos com os de mergulho.
+N|Terceira: quase nada. Dias antes das bombas de 2025, o satélite viu uma fila de caminhões na porta. Pra uns, era o urânio indo embora. Trump disse que era só o pessoal do concreto.
 # hoje
-N|Agora, o ataque desta madrugada. O Irã confirmou à agência da ONU: Fordow sofreu ataque aéreo e de mísseis. E diz que a radiação do lado de fora não subiu.
-N|O chanceler de Israel, Yair Lapid, deu o motivo da operação: impedir que o regime dos aiatolás chegue à arma nuclear.
-N|O que não se sabe é que bomba caiu em Fordow, o que ela acertou e o que sobrou. E tem um dado que embaralha tudo: Trump disse ao New York Times que não viu sinal de o Irã tentando alcançar o urânio enterrado.
-N|Então, quem crava hoje que Fordow foi destruída de vez está chutando. E quem diz que não aconteceu nada, também.
+N|Agora, o ataque de hoje. Em fevereiro de 2026, Estados Unidos e Israel já tinham voltado a atacar o Irã. A trégua que veio depois não durou. Nesta madrugada, atacaram juntos outra vez.
+N|O Irã informou à agência da ONU: Fordow sofreu ataque aéreo e de mísseis. E diz que a radiação do lado de fora não subiu. Isfahan também foi atingida, diz o Irã. E Israel anunciou um ataque a uma usina na área de Natanz.
+N|O chanceler de Israel, Yair Lapid, deu o motivo da operação: impedir que o regime dos aiatolás tenha armas nucleares e não convencionais. Trump pôs mais coisa na lista, como os ataques a navios.
+N|O que não se sabe é que arma atingiu Fordow, o que ela acertou e o que sobrou. E tem um dado que embaralha tudo. Trump falou ao New York Times do estoque de urânio do Irã. Disse que não viu sinal do Irã tentando chegar nele.
+N|Então, quem crava hoje que Fordow foi destruída de vez está chutando. Quem diz que não aconteceu nada, também.
 # fecho
-N|Agora, a opinião do canal. Um regime que esconde usina dentro de montanha, mente a data da obra e atira no próprio povo não pode ter a bomba atômica. E com governo assim, papel assinado, sem força por trás, não segura nada.
-N|Tem quem discorde, e o argumento é sério. Até os Estados Unidos saírem do acordo, em 2018, os inspetores diziam que o Irã cumpria a parte dele. E bombardear, dizem os críticos, só ensina a cavar mais fundo.
-N|Nisso, eles têm um ponto. Perto de Natanz, o Irã já cava outra montanha. Os americanos chamam de Pickaxe, picareta. E ela é mais funda que Fordow.
-N|Lembra da montanha do começo? De cima, ela continua não parecendo nada. E é por isso que ela assusta. Em Fordow, o perigo nunca foi o que dava pra ver.
-N|As fontes estão na descrição, pode checar. E me conta: pra você, Fordow acabou, ou só mudou de endereço?
-N|E se quiser entender essa guerra inteira, desde 1953, o vídeo completo também tá na descrição.
+N|Agora, a opinião do canal. Um regime que esconde usina dentro de montanha. Que mente a data da obra. Que, em janeiro de 2026, atirou no próprio povo. Esse regime não pode ter a bomba atômica. E com governo assim, papel assinado, sem força por trás, não segura nada.
+N|Tem quem discorde, e o argumento é sério. Em 2015, o Irã assinou um acordo e aceitou limites. Até os Estados Unidos saírem, em 2018, os inspetores diziam que ele cumpria. E bombardear, dizem os críticos, não encerra nada: o Irã cava mais fundo.
+N|Nisso, eles têm um ponto. Perto de Natanz, desde antes das bombas de 2025, o Irã cava outra montanha. Em inglês, chamam de Pickaxe: picareta, a ferramenta. Ela é mais funda que Fordow.
+N|Lembra da montanha do começo? Na nossa última foto limpa, de 24 de dezembro, ela voltou a não parecer nada. Estrada, terra seca, um galpão branco. E é por isso que ela assusta. Em Fordow, o perigo nunca foi o que dava pra ver.
+N|As fontes estão na descrição, pode checar. Lá também tá o vídeo da guerra inteira. E me conta: pra você, Fordow acabou, ou só mudou de endereço?

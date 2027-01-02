@@ -8,3 +8,8 @@ saida/
 *.sons.json
 # partes de narracao remendadas: sao refeitas por motor-meridian/remendo_spacex.py
 narracoes/*/remendo/*.flac
+# maquete 3D: dados pesados e pacotes ficam no ramo solto de cada maquete (ex.: maquete-fordow-2)
+motor-*/maquete/dados/*.bin
+motor-*/maquete/dados/*.idx
+motor-*/maquete/dados/*.jpg
+motor-*/maquete/node_modules

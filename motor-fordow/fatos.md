@@ -35,3 +35,21 @@
 | 31 | O regime atirou nos manifestantes em janeiro de 2026 | vídeo EUA vs IRÃ, fatos.md | confere |
 
 Reconstrução 3D: relevo do Copernicus DEM (ESA) e textura do Sentinel-2; túneis e salão pela planta publicada em 2019; posição aproximada dos poços pelos buracos de 2025; interior (cores, lâmpadas, canos, caixas, cilindros) é estimativa.
+
+## Conferência de 02/01/2027, 08h50 (Brasília)
+
+| Nº | Fato | Fontes |
+|---|---|---|
+| 32 | A AIEA diz ter sido informada pelo Irã de que Isfahan também sofreu "ataques aéreos e de mísseis" na manhã de 2/1/2027, sem aumento de radiação do lado de fora. O Exército de Israel anunciou um ataque extenso à usina da área de Natanz. | Times of Israel, liveblog de 2/1/2027: https://www.timesofisrael.com/liveblog-january-2-2027/ ; CNN ao vivo: https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes |
+| 33 | Segunda fonte da fala de Trump ao New York Times: os Estados Unidos não viram sinal de o Irã tentar acessar as cerca de 20 mil libras de material nuclear do estoque (o do país inteiro, não só o de Fordow). | ABC News (Austrália): https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110 ; Khaleej Times: https://www.khaleejtimes.com/world/mena/iran-us-israel-war-fordow-nuclear-facility-attacked |
+| 34 | A AIEA não descreveu dano em Fordow; o dado de radiação vem do Irã. A imprensa estatal iraniana atribuiu o ataque a Fordow a Estados Unidos e Israel. | Interesting Engineering: https://interestingengineering.com/military/iran-fordow-nuclear-facility-attack ; CNN ao vivo |
+| 35 | Nossas fotos: Landsat 7 de 15/09/2001 mostra a encosta sem obra; a de 08/10/2004 mostra estrada e clareiras de escavação. Sentinel-2 de 20/06/2025, 05/07/2025 (poeira e estrada nova na crista) e 24/12/2026 (galpão de pé). | Landsat, USGS; Copernicus Sentinel-2 |
+
+## Conferência de 02/01/2027, 10h30 (Brasília), antes de publicar
+
+| Nº | Fato | Fontes |
+|---|---|---|
+| 36 | Nada mudou no que o vídeo diz: o Irã avisou a AIEA dos ataques a Fordow e a Isfahan, sem radiação do lado de fora; Israel anunciou ataque à maior usina de enriquecimento, na área de Natanz; não há avaliação independente do dano. | Axios: https://www.axios.com/2027/01/02/iran-nuclear-us-israel ; Israel.com: https://www.israel.com/news/idf-announces-strike-on-natanz-irans-largest-uranium-enrichment-site ; JKN: https://news.jkn.co.kr/editions/english/post/1223330 |
+| 37 | Trump avisou que a montanha Pickaxe pode ser o próximo alvo. Não está no vídeo; entrou na descrição e serve para um Short de atualização. | Business Today: https://www.businesstoday.in/world/story/us-israel-strikes-iran-tells-iaea-fordow-nuclear-site-hit-is-pickaxe-mountain-next-576814-2027-01-02 |
+| 38 | Os críticos da fala "não encerra nada: o Irã cava mais fundo": bomba atrasa, mas não apaga o que o país já sabe, e empurra o programa para mais fundo e para longe dos inspetores. | Arms Control Association: https://www.armscontrol.org/act/2025-07/focus/israeli-us-strikes-iran-strategic-blunder ; Carnegie: https://carnegieendowment.org/emissary/2025/06/iran-strikes-us-impacts-iaea-nuclear-weapons-monitoring |
+| 39 | A de 8/10/2004 (Landsat 7) foi completada com as passagens de 1 e 17/10/2004, porque esse satélite deixa faixas vazias desde 2003. Fotos em preto e branco da sala-cofre: ASTER de 28/7/2001 e 2/6/2004. | USGS; NASA/METI/AIST/Japan Space Systems |
