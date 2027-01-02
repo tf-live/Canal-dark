@@ -114,6 +114,7 @@ def main(pedido, saida):
             pega = lambda f: np.concatenate([le(f["assets"][k]["href"] + "?" + tok, epsg, tr, n, Resampling.bilinear if j.get("completa") else Resampling.cubic, [1]) for k in ("red", "green", "blue")]).astype("float32")
             f = fs[0]
             b = pega(f)
+            origem = np.zeros(b.shape[1:], "uint8")   # de qual passagem veio cada ponto (0 = a principal)
             # o Landsat 7 tem faixas pretas desde maio de 2003: completa com a passagem mais perto, no mesmo tom (pratica comum do USGS)
             for g in (fs[1:] if j.get("completa") else []):
                 falta = borda(b.min(0) < 7300, 5) if g is fs[1] else buraco
@@ -131,10 +132,13 @@ def main(pedido, saida):
                     c[i] = (c[i] - x.mean()) * (y.std() / max(1e-3, x.std())) + y.mean()
                 usa = falta & bom
                 b[:, usa] = c[:, usa]
+                origem[usa] = origem.max() + 1
                 buraco = falta & ~usa
                 lista["cenas"].append({"nome": j["nome"] + "_remendo", "data": g["properties"]["datetime"], "nuvem": g["properties"].get("eo:cloud_cover"), "codigo": g["id"]})
             r = np.clip((b * 2.75e-5 - .2) / .45, 0, 1) ** (1 / 1.6)
             dia = f["properties"]["datetime"][:10]
+            if j.get("completa"):
+                np.savez_compressed(f"{saida}/{j['nome']}_{dia}_origem.npz", o=origem, b=b.astype("uint16"))
             Image.fromarray((np.moveaxis(r, 0, -1) * 255).astype("uint8")).save(f"{saida}/{j['nome']}_{dia}.png")
             lista["cenas"].append({"nome": j["nome"], "data": f["properties"]["datetime"], "nuvem": f["properties"].get("eo:cloud_cover"), "codigo": f["id"]})
             print(j["nome"], f["id"], flush=True)
