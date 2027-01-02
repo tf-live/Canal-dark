@@ -231,7 +231,7 @@ def main():
             r["baixado"] = baixar(url, bruto)
             r["segundos"] = round(time.time() - t0)
             base = os.path.join(saida, it["id"])
-            f = (video if mime.startswith("video") else foto)(bruto, base, it)
+            f = (video if mime.startswith("video") or mime == "application/ogg" else foto)(bruto, base, it)   # .ogv do Commons vem como application/ogg
             r["arquivo"], r["tamanho"] = os.path.basename(f), os.path.getsize(f)
             if r["tamanho"] > LIMITE:
                 os.remove(f)

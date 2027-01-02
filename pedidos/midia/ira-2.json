@@ -1,0 +1,101 @@
+{
+ "video": "ira-2",
+ "itens": [
+  {
+   "id": "f_mashhad",
+   "commons": "حرم امام رضا و شهر مشهد از هواپیما.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_santuario",
+   "commons": "Ali al Ridha Dome - Aerial view (3).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_teera26",
+   "commons": "Tehran spring 2026.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_missil",
+   "commons": "2019 Sacred Defence Week parade (573).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_missil2",
+   "commons": "2023 Sacred Defence exhibition in Bandar Abbas (17).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_c130dentro",
+   "commons": "Bayji, Iraq, operational re-supply airdrop 141011-F-UL677-267.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_c130noite2",
+   "commons": "Bayji, Iraq, operational re-supply airdrop 141011-F-UL677-307.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_c130ar",
+   "commons": "An Air Force Reserve C-130 Hercules transport aircraft approaches a drop zone during the Airlift Rodeo '90 container delivery system phase DF-ST-92-06090.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_beirutear",
+   "commons": "North of Beirut Port.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_itamaraty",
+   "commons": "Itamaraty2.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_vota",
+   "commons": "Vote Here sign in Minneapolis, Minnesota (50563905866).jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_sirene",
+   "commons": "Israeli Electronic Air Raid Siren 2014.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "f_refinaria",
+   "commons": "Refinaria Petrobras - panoramio.jpg",
+   "lado": 2600
+  },
+  {
+   "id": "v_moab2003",
+   "commons": "GBU-43B MOAB 2003 test B-Roll (Color).ogv",
+   "inteiro": true
+  },
+  {
+   "id": "v_moab2017",
+   "commons": "Aerial Footage of MOAB Bomb Striking Cave, Tunnel System.webm",
+   "inteiro": true,
+   "de": 0,
+   "ate": 90
+  },
+  {
+   "id": "v_moabdepois",
+   "commons": "MOAB Aftermath.ogv",
+   "inteiro": true,
+   "de": 0,
+   "ate": 75
+  },
+  {
+   "id": "v_mop",
+   "commons": "GBU-57 drop.webm",
+   "inteiro": true
+  },
+  {
+   "id": "v_moptest",
+   "commons": "GBU-57 Massive Ordinance Penetrator Test DOD 111098941 250626-F-HK977-9675 968143.webm",
+   "inteiro": true,
+   "de": 0,
+   "ate": 60
+  }
+ ]
+}
