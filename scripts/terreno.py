@@ -56,9 +56,19 @@ def main(pedido, saida):
     lat, lon, raio = p["lat"], p["lon"], p.get("raio_m", 4000)
     epsg, x0, y0, tr, n = grade(lat, lon, raio, 10)
     lista = {"epsg": epsg, "x": x0, "y": y0, "lat": lat, "lon": lon, "raio_m": raio, "cenas": []}
-    la, lo = math.floor(lat), math.floor(lon)
-    nome = f"Copernicus_DSM_COG_10_{'N' if la >= 0 else 'S'}{abs(la):02d}_00_{'E' if lo >= 0 else 'W'}{abs(lo):03d}_00_DEM"
-    z = le(f"/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{nome}/{nome}.tif", epsg, tr, n, bandas=1)
+    gr = raio / 111320 * 1.15   # o lugar pode cair na emenda de duas folhas do relevo: junta todas as que tocam a area
+    z = np.zeros((n, n), "float32")
+    for la in range(math.floor(lat - gr), math.floor(lat + gr) + 1):
+        for lo in range(math.floor(lon - gr / math.cos(math.radians(lat))), math.floor(lon + gr / math.cos(math.radians(lat))) + 1):
+            nome = f"Copernicus_DSM_COG_10_{'N' if la >= 0 else 'S'}{abs(la):02d}_00_{'E' if lo >= 0 else 'W'}{abs(lo):03d}_00_DEM"
+            try:
+                # vizinho mais proximo na borda e cubico dentro: a emenda some porque cada folha so preenche o que e dela
+                q = le(f"/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{nome}/{nome}.tif", epsg, tr, n, bandas=1).astype("float32")
+                m = le(f"/vsicurl/https://copernicus-dem-30m.s3.amazonaws.com/{nome}/{nome}.tif", epsg, tr, n, Resampling.nearest, 1) > 0
+                z = np.where(m & (q > 0) & (z == 0), q, z)
+                print("folha", nome, float(m.mean()), flush=True)
+            except Exception as e:
+                print("folha falhou", nome, repr(e)[:200], flush=True)
     np.savez_compressed(f"{saida}/relevo.npz", z=z.astype("float32"))
     lista["relevo"] = {"min": float(z.min()), "max": float(z.max()), "centro": float(z[n // 2, n // 2])}
     print("relevo", lista["relevo"], flush=True)
