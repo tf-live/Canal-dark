@@ -1,0 +1,700 @@
+{
+ "texto": "A MOAB se chama Massive Ordinance Air Blast, ou Mother of All Bombs. O nome oficial é GBU-43-B. Ela nasceu em Eglin, na Flórida, com Albert Weymurts, e foi feita em McAllister. Caiu em Nangarhar. Mohamed Mossadeg foi derrubado com a ajuda da CIA. Depois vieram Ali Khamenei e Mostaba Khamenei. Houve explosões em Machad, em Isfahan e em Com. Antes, os B2 atacaram Fordou e Natanz. Gad Eisencott entrou no lugar de Benjamin Netanyahu, Cassens Oleimane e Bachar Alassad ficaram para trás. Jade Evans, Joe Kent e Beth Sanner falaram a CNN. O FMI, Aono e a ANP publicaram números.",
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 5.22,
+   "texto": "A MOAB se chama Massive Ordinance Air Blast, ou Mother of All Bombs.",
+   "palavras": [
+    {
+     "w": "A",
+     "ini": 0.0,
+     "fim": 0.2,
+     "p": 0.22
+    },
+    {
+     "w": "MOAB",
+     "ini": 0.2,
+     "fim": 0.58,
+     "p": 0.66
+    },
+    {
+     "w": "se",
+     "ini": 0.58,
+     "fim": 0.82,
+     "p": 0.99
+    },
+    {
+     "w": "chama",
+     "ini": 0.82,
+     "fim": 1.14,
+     "p": 0.99
+    },
+    {
+     "w": "Massive",
+     "ini": 1.14,
+     "fim": 1.84,
+     "p": 0.87
+    },
+    {
+     "w": "Ordinance",
+     "ini": 1.84,
+     "fim": 2.36,
+     "p": 0.88
+    },
+    {
+     "w": "Air",
+     "ini": 2.36,
+     "fim": 2.64,
+     "p": 0.97
+    },
+    {
+     "w": "Blast,",
+     "ini": 2.64,
+     "fim": 3.1,
+     "p": 0.79
+    },
+    {
+     "w": "ou",
+     "ini": 3.3,
+     "fim": 3.54,
+     "p": 0.95
+    },
+    {
+     "w": "Mother",
+     "ini": 3.54,
+     "fim": 4.12,
+     "p": 0.57
+    },
+    {
+     "w": "of",
+     "ini": 4.12,
+     "fim": 4.38,
+     "p": 0.94
+    },
+    {
+     "w": "All",
+     "ini": 4.38,
+     "fim": 4.64,
+     "p": 0.89
+    },
+    {
+     "w": "Bombs.",
+     "ini": 4.64,
+     "fim": 5.22,
+     "p": 0.92
+    }
+   ]
+  },
+  {
+   "ini": 5.6,
+   "fim": 9.04,
+   "texto": "O nome oficial é GBU-43-B.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 5.6,
+     "fim": 5.68,
+     "p": 0.98
+    },
+    {
+     "w": "nome",
+     "ini": 5.68,
+     "fim": 5.84,
+     "p": 0.98
+    },
+    {
+     "w": "oficial",
+     "ini": 5.84,
+     "fim": 6.3,
+     "p": 1.0
+    },
+    {
+     "w": "é",
+     "ini": 6.3,
+     "fim": 6.72,
+     "p": 1.0
+    },
+    {
+     "w": "GBU",
+     "ini": 6.72,
+     "fim": 7.5,
+     "p": 0.74
+    },
+    {
+     "w": "-43",
+     "ini": 7.5,
+     "fim": 8.2,
+     "p": 0.64
+    },
+    {
+     "w": "-B.",
+     "ini": 8.2,
+     "fim": 9.04,
+     "p": 0.67
+    }
+   ]
+  },
+  {
+   "ini": 9.44,
+   "fim": 14.56,
+   "texto": "Ela nasceu em Eglin, na Flórida, com Albert Weymurts, e foi feita em McAllister.",
+   "palavras": [
+    {
+     "w": "Ela",
+     "ini": 9.44,
+     "fim": 9.64,
+     "p": 0.98
+    },
+    {
+     "w": "nasceu",
+     "ini": 9.64,
+     "fim": 10.02,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 10.02,
+     "fim": 10.24,
+     "p": 0.99
+    },
+    {
+     "w": "Eglin,",
+     "ini": 10.24,
+     "fim": 10.68,
+     "p": 0.85
+    },
+    {
+     "w": "na",
+     "ini": 10.9,
+     "fim": 10.96,
+     "p": 0.99
+    },
+    {
+     "w": "Flórida,",
+     "ini": 10.96,
+     "fim": 11.46,
+     "p": 0.87
+    },
+    {
+     "w": "com",
+     "ini": 11.68,
+     "fim": 11.78,
+     "p": 1.0
+    },
+    {
+     "w": "Albert",
+     "ini": 11.78,
+     "fim": 12.22,
+     "p": 0.95
+    },
+    {
+     "w": "Weymurts,",
+     "ini": 12.22,
+     "fim": 12.9,
+     "p": 0.74
+    },
+    {
+     "w": "e",
+     "ini": 13.14,
+     "fim": 13.2,
+     "p": 0.99
+    },
+    {
+     "w": "foi",
+     "ini": 13.2,
+     "fim": 13.34,
+     "p": 1.0
+    },
+    {
+     "w": "feita",
+     "ini": 13.34,
+     "fim": 13.72,
+     "p": 1.0
+    },
+    {
+     "w": "em",
+     "ini": 13.72,
+     "fim": 13.9,
+     "p": 1.0
+    },
+    {
+     "w": "McAllister.",
+     "ini": 13.9,
+     "fim": 14.56,
+     "p": 0.75
+    }
+   ]
+  },
+  {
+   "ini": 15.04,
+   "fim": 16.38,
+   "texto": "Caiu em Nangarhar.",
+   "palavras": [
+    {
+     "w": "Caiu",
+     "ini": 15.04,
+     "fim": 15.42,
+     "p": 0.54
+    },
+    {
+     "w": "em",
+     "ini": 15.42,
+     "fim": 15.68,
+     "p": 0.99
+    },
+    {
+     "w": "Nangarhar.",
+     "ini": 15.68,
+     "fim": 16.38,
+     "p": 0.68
+    }
+   ]
+  },
+  {
+   "ini": 16.82,
+   "fim": 19.74,
+   "texto": "Mohamed Mossadeg foi derrubado com a ajuda da CIA.",
+   "palavras": [
+    {
+     "w": "Mohamed",
+     "ini": 16.82,
+     "fim": 17.22,
+     "p": 0.46
+    },
+    {
+     "w": "Mossadeg",
+     "ini": 17.22,
+     "fim": 17.9,
+     "p": 0.68
+    },
+    {
+     "w": "foi",
+     "ini": 17.9,
+     "fim": 18.08,
+     "p": 1.0
+    },
+    {
+     "w": "derrubado",
+     "ini": 18.08,
+     "fim": 18.62,
+     "p": 0.99
+    },
+    {
+     "w": "com",
+     "ini": 18.62,
+     "fim": 18.8,
+     "p": 1.0
+    },
+    {
+     "w": "a",
+     "ini": 18.8,
+     "fim": 18.92,
+     "p": 0.7
+    },
+    {
+     "w": "ajuda",
+     "ini": 18.92,
+     "fim": 19.18,
+     "p": 0.95
+    },
+    {
+     "w": "da",
+     "ini": 19.18,
+     "fim": 19.36,
+     "p": 0.96
+    },
+    {
+     "w": "CIA.",
+     "ini": 19.36,
+     "fim": 19.74,
+     "p": 0.49
+    }
+   ]
+  },
+  {
+   "ini": 20.12,
+   "fim": 23.24,
+   "texto": "Depois vieram Ali Khamenei e Mostaba Khamenei.",
+   "palavras": [
+    {
+     "w": "Depois",
+     "ini": 20.12,
+     "fim": 20.48,
+     "p": 1.0
+    },
+    {
+     "w": "vieram",
+     "ini": 20.48,
+     "fim": 21.06,
+     "p": 0.88
+    },
+    {
+     "w": "Ali",
+     "ini": 21.06,
+     "fim": 21.36,
+     "p": 0.41
+    },
+    {
+     "w": "Khamenei",
+     "ini": 21.36,
+     "fim": 21.96,
+     "p": 0.72
+    },
+    {
+     "w": "e",
+     "ini": 21.96,
+     "fim": 22.18,
+     "p": 0.98
+    },
+    {
+     "w": "Mostaba",
+     "ini": 22.18,
+     "fim": 22.68,
+     "p": 0.76
+    },
+    {
+     "w": "Khamenei.",
+     "ini": 22.68,
+     "fim": 23.24,
+     "p": 0.99
+    }
+   ]
+  },
+  {
+   "ini": 23.52,
+   "fim": 26.5,
+   "texto": "Houve explosões em Machad, em Isfahan e em Com.",
+   "palavras": [
+    {
+     "w": "Houve",
+     "ini": 23.52,
+     "fim": 23.72,
+     "p": 0.97
+    },
+    {
+     "w": "explosões",
+     "ini": 23.72,
+     "fim": 24.26,
+     "p": 0.98
+    },
+    {
+     "w": "em",
+     "ini": 24.26,
+     "fim": 24.48,
+     "p": 0.99
+    },
+    {
+     "w": "Machad,",
+     "ini": 24.48,
+     "fim": 25.02,
+     "p": 0.69
+    },
+    {
+     "w": "em",
+     "ini": 25.3,
+     "fim": 25.36,
+     "p": 0.99
+    },
+    {
+     "w": "Isfahan",
+     "ini": 25.36,
+     "fim": 25.78,
+     "p": 0.74
+    },
+    {
+     "w": "e",
+     "ini": 25.78,
+     "fim": 26.16,
+     "p": 0.83
+    },
+    {
+     "w": "em",
+     "ini": 26.16,
+     "fim": 26.36,
+     "p": 0.97
+    },
+    {
+     "w": "Com.",
+     "ini": 26.36,
+     "fim": 26.5,
+     "p": 0.54
+    }
+   ]
+  },
+  {
+   "ini": 26.5,
+   "fim": 29.96,
+   "texto": "Antes, os B2 atacaram Fordou e Natanz.",
+   "palavras": [
+    {
+     "w": "Antes,",
+     "ini": 26.5,
+     "fim": 27.16,
+     "p": 0.68
+    },
+    {
+     "w": "os",
+     "ini": 27.58,
+     "fim": 27.66,
+     "p": 0.98
+    },
+    {
+     "w": "B2",
+     "ini": 27.66,
+     "fim": 28.04,
+     "p": 0.88
+    },
+    {
+     "w": "atacaram",
+     "ini": 28.04,
+     "fim": 28.68,
+     "p": 0.98
+    },
+    {
+     "w": "Fordou",
+     "ini": 28.68,
+     "fim": 29.22,
+     "p": 0.29
+    },
+    {
+     "w": "e",
+     "ini": 29.22,
+     "fim": 29.46,
+     "p": 0.99
+    },
+    {
+     "w": "Natanz.",
+     "ini": 29.46,
+     "fim": 29.96,
+     "p": 0.84
+    }
+   ]
+  },
+  {
+   "ini": 30.38,
+   "fim": 37.08,
+   "texto": "Gad Eisencott entrou no lugar de Benjamin Netanyahu, Cassens Oleimane e Bachar Alassad ficaram para trás.",
+   "palavras": [
+    {
+     "w": "Gad",
+     "ini": 30.38,
+     "fim": 30.68,
+     "p": 0.76
+    },
+    {
+     "w": "Eisencott",
+     "ini": 30.68,
+     "fim": 31.34,
+     "p": 0.46
+    },
+    {
+     "w": "entrou",
+     "ini": 31.34,
+     "fim": 31.84,
+     "p": 0.98
+    },
+    {
+     "w": "no",
+     "ini": 31.84,
+     "fim": 31.96,
+     "p": 0.97
+    },
+    {
+     "w": "lugar",
+     "ini": 31.96,
+     "fim": 32.26,
+     "p": 1.0
+    },
+    {
+     "w": "de",
+     "ini": 32.26,
+     "fim": 32.46,
+     "p": 1.0
+    },
+    {
+     "w": "Benjamin",
+     "ini": 32.46,
+     "fim": 32.84,
+     "p": 0.88
+    },
+    {
+     "w": "Netanyahu,",
+     "ini": 32.84,
+     "fim": 33.62,
+     "p": 0.95
+    },
+    {
+     "w": "Cassens",
+     "ini": 33.88,
+     "fim": 34.28,
+     "p": 0.46
+    },
+    {
+     "w": "Oleimane",
+     "ini": 34.28,
+     "fim": 34.92,
+     "p": 0.59
+    },
+    {
+     "w": "e",
+     "ini": 34.92,
+     "fim": 35.12,
+     "p": 0.9
+    },
+    {
+     "w": "Bachar",
+     "ini": 35.12,
+     "fim": 35.54,
+     "p": 0.68
+    },
+    {
+     "w": "Alassad",
+     "ini": 35.54,
+     "fim": 36.1,
+     "p": 0.68
+    },
+    {
+     "w": "ficaram",
+     "ini": 36.1,
+     "fim": 36.64,
+     "p": 1.0
+    },
+    {
+     "w": "para",
+     "ini": 36.64,
+     "fim": 36.76,
+     "p": 0.54
+    },
+    {
+     "w": "trás.",
+     "ini": 36.76,
+     "fim": 37.08,
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "ini": 37.48,
+   "fim": 41.42,
+   "texto": "Jade Evans, Joe Kent e Beth Sanner falaram a CNN.",
+   "palavras": [
+    {
+     "w": "Jade",
+     "ini": 37.48,
+     "fim": 37.82,
+     "p": 0.76
+    },
+    {
+     "w": "Evans,",
+     "ini": 37.82,
+     "fim": 38.24,
+     "p": 0.37
+    },
+    {
+     "w": "Joe",
+     "ini": 38.62,
+     "fim": 38.82,
+     "p": 0.94
+    },
+    {
+     "w": "Kent",
+     "ini": 38.82,
+     "fim": 39.14,
+     "p": 0.85
+    },
+    {
+     "w": "e",
+     "ini": 39.14,
+     "fim": 39.42,
+     "p": 0.98
+    },
+    {
+     "w": "Beth",
+     "ini": 39.42,
+     "fim": 39.68,
+     "p": 1.0
+    },
+    {
+     "w": "Sanner",
+     "ini": 39.68,
+     "fim": 40.1,
+     "p": 0.74
+    },
+    {
+     "w": "falaram",
+     "ini": 40.1,
+     "fim": 40.76,
+     "p": 0.91
+    },
+    {
+     "w": "a",
+     "ini": 40.76,
+     "fim": 40.92,
+     "p": 0.81
+    },
+    {
+     "w": "CNN.",
+     "ini": 40.92,
+     "fim": 41.42,
+     "p": 0.79
+    }
+   ]
+  },
+  {
+   "ini": 42.06,
+   "fim": 45.84,
+   "texto": "O FMI, Aono e a ANP publicaram números.",
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 42.06,
+     "fim": 42.16,
+     "p": 0.92
+    },
+    {
+     "w": "FMI,",
+     "ini": 42.16,
+     "fim": 42.84,
+     "p": 0.86
+    },
+    {
+     "w": "Aono",
+     "ini": 43.18,
+     "fim": 43.58,
+     "p": 0.45
+    },
+    {
+     "w": "e",
+     "ini": 43.58,
+     "fim": 43.92,
+     "p": 0.96
+    },
+    {
+     "w": "a",
+     "ini": 43.92,
+     "fim": 44.02,
+     "p": 0.84
+    },
+    {
+     "w": "ANP",
+     "ini": 44.02,
+     "fim": 44.74,
+     "p": 0.93
+    },
+    {
+     "w": "publicaram",
+     "ini": 44.74,
+     "fim": 45.46,
+     "p": 0.97
+    },
+    {
+     "w": "números.",
+     "ini": 45.46,
+     "fim": 45.84,
+     "p": 1.0
+    }
+   ]
+  }
+ ]
+}

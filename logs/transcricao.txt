@@ -1,2 +1,1 @@
-transcrito: narracoes/remendo-spacex-d/parte_01.mp3
-transcrito: narracoes/remendo-spacex-d/parte_02.mp3
+transcrito: narracoes/teste-ira/parte_01.mp3
